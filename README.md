@@ -2,6 +2,10 @@
 
 Formal mathematics, auditable Lean 4 proofs, reproducible experiments, and careful attribution.
 
+## Active research
+
+- [Erdős Problem 64 — Power-of-two cycles](Research/Erdos64/README.md) — research in progress; no complete resolution claimed.
+
 ## Case 027 · Araki’s outerplanar spanning-tree conjecture
 
 Conjecture 6.2 is true. For each $k\ge4$, an explicit 3-connected triangulated disc has a $k$-outerplanar embedding and lacks a pair of completely independent spanning trees. Lean verifies the obstruction uniformly in the number of added triangular layers.

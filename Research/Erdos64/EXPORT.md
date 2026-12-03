@@ -13,9 +13,11 @@ Two of the latest written proofs extend the wall estimates to bounded mean physi
 
 For every fixed odd prime $p$, a globally least counterexample containing a wall of side $t$ with every link stretched to $p$ edges must have order at least $c_p t^3$. The proof allows unbounded degrees. It gives a smaller graph of minimum degree three when the bound fails. The two simultaneous identifications and the physical return paths received independent written review. [Two-anchor proof](work/shore_push/PrimeWallTwoAnchorDescent.md)
 
+The latest extension allows different physical lengths on the wall links. If their sum is at most $At^2$ and none is divisible by four, a globally least counterexample containing this wall of side $t$ has order at least $c_A t^3$. The general proof received independent written review. Its finite geometry checker verifies 2,376 physically simple returns, including twenty exact dyadic examples. [Weighted proof](work/shore_push/WeightedWallAnchorReturn.md) · [Attachment and uniform-length argument](work/shore_push/FailedWallCapFusion.md) · [Executable check](work/shore_push/weighted_anchor_return_check.py)
+
 ## Restore the evidence
 
-The source tree exposes the principal human-readable files. The numbered archive parts also include datasets, proof certificates, execution records and the earlier versions needed for independent replay. The first archive is the independently reviewed 175,670,255-byte checkpoint with SHA-256 `b242719cea12e8f667873063e6427631e6efdf6c5927ce2292c245a302bec4a7`. The second contains additional and updated files. The third adds the three wall proofs linked above. [Archive and part hashes](CHECKSUMS.json)
+The source tree exposes the principal human-readable files. The numbered archive parts also include datasets, proof certificates, execution records and the earlier versions needed for independent replay. The first archive is the independently reviewed 175,670,255-byte checkpoint with SHA-256 `b242719cea12e8f667873063e6427631e6efdf6c5927ce2292c245a302bec4a7`. The second contains additional and updated files. The third adds the subsequent wall proofs and their path checker linked above. [Archive and part hashes](CHECKSUMS.json)
 
 From this directory run the following with Python 3.11 or later. The script verifies every part, all reassembled archives and their CRCs before extracting into a new or empty directory. It applies the updates after the reviewed checkpoint. Paths in the older handoffs are relative to that restored directory. [Restore script](restore_checkpoint.py)
 

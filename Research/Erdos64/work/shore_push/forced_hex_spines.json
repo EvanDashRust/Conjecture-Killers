@@ -1,0 +1,26 @@
+{
+  "edges": 4428,
+  "external_chord_spans": {
+    "205": 12,
+    "287": 20,
+    "1189": 4
+  },
+  "girth": 6,
+  "graph_order": 2952,
+  "pole_order": 41,
+  "pole_spanning_port_counts": {
+    "0,1": 2048,
+    "0,2": 0,
+    "1,2": 0
+  },
+  "seam_cycle_length": 2048,
+  "seam_cycle_sha256": "1690f4e7ef9ab4afd909bdecd8c0a43e58db68bce1525d2887f8b73d25e1bfa7",
+  "torus_side": 6,
+  "two_pole_path_lengths": [
+    5,
+    7,
+    9,
+    11,
+    13
+  ]
+}

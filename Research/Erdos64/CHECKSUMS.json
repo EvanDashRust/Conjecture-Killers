@@ -235,13 +235,13 @@
   },
   {
     "path": "Erdos64_Wall_Descent_Supplement.zip",
-    "bytes": 93393,
-    "sha256": "2dcf30cb57296c3c67e26252cc8d7a28cb7aa5feaf22663e519c2390ddf8c9c9",
+    "bytes": 114909,
+    "sha256": "619844b7a7e5fa9a8b763cfce60e9828a713c2004f9f71dd50d08b6625db1c1e",
     "parts": [
       {
         "path": "Erdos64_Wall_Descent_Supplement.zip.part001",
-        "bytes": 93393,
-        "sha256": "2dcf30cb57296c3c67e26252cc8d7a28cb7aa5feaf22663e519c2390ddf8c9c9"
+        "bytes": 114909,
+        "sha256": "619844b7a7e5fa9a8b763cfce60e9828a713c2004f9f71dd50d08b6625db1c1e"
       }
     ]
   }

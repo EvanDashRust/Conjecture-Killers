@@ -1,0 +1,204 @@
+[
+  {
+    "k": 4,
+    "defects": 0,
+    "required": 1,
+    "nodes": 2,
+    "matches": 0,
+    "witness": null
+  },
+  {
+    "k": 6,
+    "defects": 0,
+    "required": 2,
+    "nodes": 4,
+    "matches": 0,
+    "witness": null
+  },
+  {
+    "k": 8,
+    "defects": 0,
+    "required": 3,
+    "nodes": 13,
+    "matches": 0,
+    "witness": null
+  },
+  {
+    "k": 10,
+    "defects": 0,
+    "required": 4,
+    "nodes": 20,
+    "matches": 0,
+    "witness": null
+  },
+  {
+    "k": 12,
+    "defects": 0,
+    "required": 5,
+    "nodes": 23,
+    "matches": 0,
+    "witness": null
+  },
+  {
+    "k": 14,
+    "defects": 0,
+    "required": 6,
+    "nodes": 42,
+    "matches": 0,
+    "witness": null
+  },
+  {
+    "k": 16,
+    "defects": 0,
+    "required": 7,
+    "nodes": 121,
+    "matches": 0,
+    "witness": null
+  },
+  {
+    "k": 18,
+    "defects": 0,
+    "required": 8,
+    "nodes": 268,
+    "matches": 0,
+    "witness": null
+  },
+  {
+    "k": 20,
+    "defects": 0,
+    "required": 9,
+    "nodes": 571,
+    "matches": 0,
+    "witness": null
+  },
+  {
+    "k": 22,
+    "defects": 0,
+    "required": 10,
+    "nodes": 1221,
+    "matches": 0,
+    "witness": null
+  },
+  {
+    "k": 3,
+    "defects": 1,
+    "required": 1,
+    "nodes": 3,
+    "matches": 1,
+    "witness": [
+      [
+        0,
+        2
+      ]
+    ]
+  },
+  {
+    "k": 5,
+    "defects": 1,
+    "required": 2,
+    "nodes": 3,
+    "matches": 0,
+    "witness": null
+  },
+  {
+    "k": 7,
+    "defects": 1,
+    "required": 3,
+    "nodes": 10,
+    "matches": 1,
+    "witness": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        4,
+        6
+      ]
+    ]
+  },
+  {
+    "k": 9,
+    "defects": 1,
+    "required": 4,
+    "nodes": 36,
+    "matches": 0,
+    "witness": null
+  },
+  {
+    "k": 11,
+    "defects": 1,
+    "required": 5,
+    "nodes": 79,
+    "matches": 0,
+    "witness": null
+  },
+  {
+    "k": 13,
+    "defects": 1,
+    "required": 6,
+    "nodes": 106,
+    "matches": 0,
+    "witness": null
+  },
+  {
+    "k": 15,
+    "defects": 1,
+    "required": 7,
+    "nodes": 203,
+    "matches": 0,
+    "witness": null
+  },
+  {
+    "k": 17,
+    "defects": 1,
+    "required": 8,
+    "nodes": 644,
+    "matches": 0,
+    "witness": null
+  },
+  {
+    "k": 4,
+    "defects": 2,
+    "required": 2,
+    "nodes": 3,
+    "matches": 0,
+    "witness": null
+  },
+  {
+    "k": 6,
+    "defects": 2,
+    "required": 3,
+    "nodes": 6,
+    "matches": 0,
+    "witness": null
+  },
+  {
+    "k": 8,
+    "defects": 2,
+    "required": 4,
+    "nodes": 17,
+    "matches": 0,
+    "witness": null
+  },
+  {
+    "k": 10,
+    "defects": 2,
+    "required": 5,
+    "nodes": 74,
+    "matches": 0,
+    "witness": null
+  },
+  {
+    "k": 12,
+    "defects": 2,
+    "required": 6,
+    "nodes": 194,
+    "matches": 0,
+    "witness": null
+  }
+]

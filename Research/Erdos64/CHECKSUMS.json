@@ -304,5 +304,17 @@
         "sha256": "6e13ccb1a20b878a043dee9f0681cdc0a38f0d91fba5353e06e1b40fca502cbe"
       }
     ]
+  },
+  {
+    "path": "Erdos64_Physical_Perimeter_Review.zip",
+    "bytes": 19829,
+    "sha256": "66af8dc84ed4ee3eb577d3ba5fd6cf6de7912add4f4ed32ce09b64d51bf0b181",
+    "parts": [
+      {
+        "path": "Erdos64_Physical_Perimeter_Review.zip.part001",
+        "bytes": 19829,
+        "sha256": "66af8dc84ed4ee3eb577d3ba5fd6cf6de7912add4f4ed32ce09b64d51bf0b181"
+      }
+    ]
   }
 ]

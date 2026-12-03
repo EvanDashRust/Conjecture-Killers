@@ -1,0 +1,567 @@
+[
+  {
+    "sigma": 0,
+    "order": 273,
+    "size": 367,
+    "degree_counts": {
+      "2": 162,
+      "3": 34,
+      "4": 77
+    },
+    "physical_internal_cycle_lengths": [
+      3,
+      7
+    ],
+    "original_winding": [
+      129,
+      255
+    ],
+    "singleton_caps": {
+      "Q": {
+        "edge": [
+          64
+        ],
+        "identified": [
+          64
+        ]
+      },
+      "P0": {
+        "edge": [
+          8
+        ],
+        "identified": [
+          4,
+          8
+        ]
+      }
+    },
+    "proper_cases": {
+      "with_Q": 167,
+      "with_Q_without_contraction": 15,
+      "without_Q": 152
+    },
+    "dyadic_free_proper_comparisons": []
+  },
+  {
+    "sigma": 1,
+    "order": 273,
+    "size": 367,
+    "degree_counts": {
+      "2": 162,
+      "3": 34,
+      "4": 77
+    },
+    "physical_internal_cycle_lengths": [
+      3,
+      5,
+      7,
+      9
+    ],
+    "original_winding": [
+      129,
+      255
+    ],
+    "singleton_caps": {
+      "Q": {
+        "edge": [
+          64
+        ],
+        "identified": [
+          64
+        ]
+      },
+      "P1": {
+        "edge": [
+          8
+        ],
+        "identified": [
+          4,
+          8
+        ]
+      },
+      "P0": {
+        "edge": [
+          8
+        ],
+        "identified": [
+          4,
+          8
+        ]
+      }
+    },
+    "proper_cases": {
+      "with_Q": 317,
+      "with_Q_without_contraction": 30,
+      "without_Q": 287
+    },
+    "dyadic_free_proper_comparisons": []
+  },
+  {
+    "sigma": 2,
+    "order": 273,
+    "size": 367,
+    "degree_counts": {
+      "2": 162,
+      "3": 34,
+      "4": 77
+    },
+    "physical_internal_cycle_lengths": [
+      3,
+      5,
+      7,
+      11
+    ],
+    "original_winding": [
+      129,
+      255
+    ],
+    "singleton_caps": {
+      "Q": {
+        "edge": [
+          64
+        ],
+        "identified": [
+          64
+        ]
+      },
+      "P1": {
+        "edge": [
+          8
+        ],
+        "identified": [
+          4,
+          8
+        ]
+      },
+      "P0": {
+        "edge": [
+          8
+        ],
+        "identified": [
+          4,
+          8
+        ]
+      }
+    },
+    "proper_cases": {
+      "with_Q": 447,
+      "with_Q_without_contraction": 43,
+      "without_Q": 404
+    },
+    "dyadic_free_proper_comparisons": []
+  },
+  {
+    "sigma": 3,
+    "order": 273,
+    "size": 367,
+    "degree_counts": {
+      "2": 162,
+      "3": 34,
+      "4": 77
+    },
+    "physical_internal_cycle_lengths": [
+      3,
+      5,
+      7,
+      13
+    ],
+    "original_winding": [
+      129,
+      255
+    ],
+    "singleton_caps": {
+      "Q": {
+        "edge": [
+          64
+        ],
+        "identified": [
+          64
+        ]
+      },
+      "P1": {
+        "edge": [
+          8
+        ],
+        "identified": [
+          4,
+          8
+        ]
+      },
+      "P0": {
+        "edge": [
+          8
+        ],
+        "identified": [
+          4,
+          8
+        ]
+      }
+    },
+    "proper_cases": {
+      "with_Q": 557,
+      "with_Q_without_contraction": 54,
+      "without_Q": 503
+    },
+    "dyadic_free_proper_comparisons": []
+  },
+  {
+    "sigma": 4,
+    "order": 273,
+    "size": 367,
+    "degree_counts": {
+      "2": 162,
+      "3": 34,
+      "4": 77
+    },
+    "physical_internal_cycle_lengths": [
+      3,
+      5,
+      7,
+      15
+    ],
+    "original_winding": [
+      129,
+      255
+    ],
+    "singleton_caps": {
+      "Q": {
+        "edge": [
+          64
+        ],
+        "identified": [
+          64
+        ]
+      },
+      "P1": {
+        "edge": [
+          8
+        ],
+        "identified": [
+          4,
+          8
+        ]
+      },
+      "P0": {
+        "edge": [
+          8
+        ],
+        "identified": [
+          4,
+          8
+        ]
+      }
+    },
+    "proper_cases": {
+      "with_Q": 647,
+      "with_Q_without_contraction": 63,
+      "without_Q": 584
+    },
+    "dyadic_free_proper_comparisons": [
+      [
+        4,
+        0,
+        4,
+        65,
+        127
+      ]
+    ]
+  },
+  {
+    "sigma": 5,
+    "order": 273,
+    "size": 367,
+    "degree_counts": {
+      "2": 162,
+      "3": 34,
+      "4": 77
+    },
+    "physical_internal_cycle_lengths": [
+      3,
+      5,
+      7,
+      17
+    ],
+    "original_winding": [
+      129,
+      255
+    ],
+    "singleton_caps": {
+      "Q": {
+        "edge": [
+          64
+        ],
+        "identified": [
+          64
+        ]
+      },
+      "P1": {
+        "edge": [
+          8
+        ],
+        "identified": [
+          4,
+          8
+        ]
+      },
+      "P0": {
+        "edge": [
+          8
+        ],
+        "identified": [
+          4,
+          8
+        ]
+      }
+    },
+    "proper_cases": {
+      "with_Q": 717,
+      "with_Q_without_contraction": 70,
+      "without_Q": 647
+    },
+    "dyadic_free_proper_comparisons": [
+      [
+        4,
+        0,
+        3,
+        66,
+        127
+      ],
+      [
+        4,
+        0,
+        4,
+        65,
+        126
+      ],
+      [
+        4,
+        1,
+        4,
+        65,
+        127
+      ]
+    ]
+  },
+  {
+    "sigma": 6,
+    "order": 273,
+    "size": 367,
+    "degree_counts": {
+      "2": 162,
+      "3": 34,
+      "4": 77
+    },
+    "physical_internal_cycle_lengths": [
+      3,
+      5,
+      7,
+      19
+    ],
+    "original_winding": [
+      129,
+      255
+    ],
+    "singleton_caps": {
+      "Q": {
+        "edge": [
+          64
+        ],
+        "identified": [
+          64
+        ]
+      },
+      "P1": {
+        "edge": [
+          8
+        ],
+        "identified": [
+          4,
+          8
+        ]
+      },
+      "P0": {
+        "edge": [
+          8
+        ],
+        "identified": [
+          4,
+          8
+        ]
+      }
+    },
+    "proper_cases": {
+      "with_Q": 767,
+      "with_Q_without_contraction": 75,
+      "without_Q": 692
+    },
+    "dyadic_free_proper_comparisons": [
+      [
+        4,
+        0,
+        2,
+        67,
+        127
+      ],
+      [
+        4,
+        0,
+        3,
+        66,
+        126
+      ],
+      [
+        4,
+        0,
+        4,
+        65,
+        125
+      ],
+      [
+        4,
+        1,
+        3,
+        66,
+        127
+      ],
+      [
+        4,
+        1,
+        4,
+        65,
+        126
+      ],
+      [
+        4,
+        2,
+        4,
+        65,
+        127
+      ]
+    ]
+  },
+  {
+    "sigma": 7,
+    "order": 273,
+    "size": 367,
+    "degree_counts": {
+      "2": 162,
+      "3": 34,
+      "4": 77
+    },
+    "physical_internal_cycle_lengths": [
+      3,
+      5,
+      7,
+      21
+    ],
+    "original_winding": [
+      129,
+      255
+    ],
+    "singleton_caps": {
+      "Q": {
+        "edge": [
+          64
+        ],
+        "identified": [
+          64
+        ]
+      },
+      "P1": {
+        "edge": [
+          8
+        ],
+        "identified": [
+          4,
+          8
+        ]
+      },
+      "P0": {
+        "edge": [
+          8
+        ],
+        "identified": [
+          4,
+          8
+        ]
+      }
+    },
+    "proper_cases": {
+      "with_Q": 797,
+      "with_Q_without_contraction": 78,
+      "without_Q": 719
+    },
+    "dyadic_free_proper_comparisons": [
+      [
+        4,
+        0,
+        1,
+        68,
+        127
+      ],
+      [
+        4,
+        0,
+        2,
+        67,
+        126
+      ],
+      [
+        4,
+        0,
+        3,
+        66,
+        125
+      ],
+      [
+        4,
+        0,
+        4,
+        65,
+        124
+      ],
+      [
+        4,
+        1,
+        2,
+        67,
+        127
+      ],
+      [
+        4,
+        1,
+        3,
+        66,
+        126
+      ],
+      [
+        4,
+        1,
+        4,
+        65,
+        125
+      ],
+      [
+        4,
+        2,
+        3,
+        66,
+        127
+      ],
+      [
+        4,
+        2,
+        4,
+        65,
+        126
+      ],
+      [
+        4,
+        3,
+        4,
+        65,
+        127
+      ]
+    ]
+  }
+]

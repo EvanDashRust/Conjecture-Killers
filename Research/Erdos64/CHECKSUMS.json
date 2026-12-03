@@ -256,5 +256,17 @@
         "sha256": "8d15ac1045a32a4e4d97411ce9fc97b58b4eb366f493d84c8dccdc2f3074b045"
       }
     ]
+  },
+  {
+    "path": "Erdos64_Growing_Spans.zip",
+    "bytes": 38769,
+    "sha256": "ba829315dbe8b4d7a6882f4362575cedf71ee901d2b0ace7201d1d68ba5c7e7a",
+    "parts": [
+      {
+        "path": "Erdos64_Growing_Spans.zip.part001",
+        "bytes": 38769,
+        "sha256": "ba829315dbe8b4d7a6882f4362575cedf71ee901d2b0ace7201d1d68ba5c7e7a"
+      }
+    ]
   }
 ]

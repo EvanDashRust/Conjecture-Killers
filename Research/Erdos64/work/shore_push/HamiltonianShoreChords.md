@@ -1,0 +1,33 @@
+# Interleaved chords and alternative Hamiltonian spines
+
+Let $P$ be a finite simple two-pole with distinct bivalent terminals $s,t$ and every interior vertex trivalent. Suppose it has a vertex-spanning simple $s,t$-path $H$ with $n$ vertices. Relative to $H$ every site has precisely one spare incidence, so the remaining edges form a perfect chord matching. No chord duplicates a spine edge. The results below use the physical shore, and do not assert that all shores have Hamiltonian terminal paths.
+
+## A linear supply of chord-disjoint reversals
+
+If $P$ contains no four-cycle, then *every* maximal matching in the crossing graph of the chords on $H$ contains at least $n/20$ pairs. Two chords cross when their distinct endpoints interleave along the path. Each such pair gives one valid physical path reversing the spine segment between its two middle feet. Two pairs in this count have no common chord.
+
+**Proof.** Remove the $2k$ chords of a maximal crossing matching. The others cannot cross one another. Their closed spine intervals form a forest ordered by proper containment, with disjoint siblings. There are $4k$ exposed feet where chords were removed. For every leaf interval, the spine segment between its endpoints contains an exposed foot, since an empty segment would duplicate a spine edge. If an interval has exactly one child and there are no exposed feet between its endpoints and the child's interval, the corresponding two nested chords and the two unit edges between their respective ends form a physical square. Each leaf or unary interval can therefore be assigned a private exposed site in its interior outside its children. These regions are disjoint. The number of branching intervals is at most the number of leaves, by the edge count of a rooted forest. There are at most $8k$ surviving chords, so $n/2\le10k$.
+
+Length and compatibility do not follow from this count. For interleaved chord feet $a<b<c<d$ with chords $ac,bd$ (indices count unit edges), the two single-chord losses are $c-a-1$ and $d-b-1$. Taking both and reversing the middle gives the loss $(b-a)+(d-c)-2$. The three internal theta cycles have lengths $c-a+1,d-b+1,(b-a)+(d-c)+2$. Internal dyadic-freeness excludes all three from the dyadic set. The last equality is also an independent check on which two gaps enter a two-chord internal cycle.
+
+## All reversal envelopes can share one gap at arbitrarily high fixed girth
+
+For every fixed integer $g\ge4$ there is a two-pole as above of girth at least $g$ in which **every chord of the specified Hamiltonian spine crosses the same central gap**. In particular it admits no two disjoint crossing-pair envelopes along that spine.
+
+Start with the path on $2N$ sites split into halves of size $N$. Grow a matching between the halves, keeping girth at least $g$. Set $V=1+3(2^g-1)$, an upper bound on any radius-$g$ ball in the current subcubic graph, and take $N>3V$. Choose a free left site $u$. If a free right site $v$ is outside its radius-$g$ ball, add $uv$. Otherwise there are at most $V$ free sites on either side. Choose any free right site $v$. There are more than $2V$ matched edges, so some matched edge $xy$, with $x$ in the left half, has both endpoints outside the two radius-$g$ balls about $u,v$. Delete $xy$ and insert $uy,xv$. The new edges are simple and distinct and the matching size rises by one.
+
+For a cycle using only one new edge, its old connecting path is longer than $g$. For a cycle using both, the two old arcs pair $u$ with $x$ and $v$ with $y$, or pair $u$ with $v$ and $x$ with $y$. In the first case both old paths are long by distance. In the second, an old $x,y$-path following deletion of $xy$ has length at least $g-1$ by the previous girth. No short cycle is introduced. At the end the physical terminals are bivalent, all others trivalent, and adding a terminal cap gives a spanning cycle and hence 2-connectivity. Taking two copies and inserting two seam edges makes a genuine connected cubic graph with equal terminal spans. The girth conclusion concerns each shore. The claim addresses the specified spine, allowing other Hamiltonian spines.
+
+A deterministic smaller example has 1,024 physical sites and exact girth 11, verified by shortest alternate paths for every chord. It contains a simple 16-cycle with vertices $0,968,969,970,971,972,973,974,975,976,977,978,4,3,2,1$ in that order. The missing unrestricted hypothesis is explicit. [Chord matching](central_gap_chords.json) · [Construction and shortest-path checker](central_gap_chords.py)
+
+    python work/shore_push/central_gap_chords.py --check work/shore_push/central_gap_chords.json
+
+## Alternative spines or an outside incidence
+
+In a Hamiltonian cubic shore there are at least two distinct Hamiltonian $s,t$-paths if there is one. This is the edge-parity principle of Smith and Thomason applied to the marked cap. An alternative Hamiltonian spine must reorder contacts with the first, since it uses all of the same vertices. This rules out directly importing the unique-spine property of the degree-deficient Wheatstone family. [Thomason's primary proof](https://www.dpmms.cam.ac.uk/~agt2/HC.pdf) · [Wheatstone family](WheatstoneEarReversal.md)
+
+More generally take any simple $s,t$ path $H$ in a cubic two-pole, on $W=V(H)$, with $|W|\ge3$. From the path rooted at $s$, one can either reach a different spanning $s,t$ path of the same length on $W$, or reach a path on all of $W$ whose far endpoint has an actual neighbor outside $W$. If $t$ has degree one in $P[W]$, the original path already has the latter property. Otherwise $t$ has degree two in $P[W]$.
+
+Consider the graph whose vertices are the oriented Hamilton paths in $P[W]$ with first site $s$. From an ending $z$, choose any neighbor besides its predecessor; pivot at that neighbor by reversing the path's final segment, including the case where the pivot is $s$. These moves are involutive and distinct neighbors yield distinct new endpoints. The degree of such a path is $\deg_{P[W]}(z)-1\le2$. Our starting path has degree one. Its finite component is a path, with another degree-one endpoint. That endpoint either ends at $t$ again, or ends at an internal site of degree two in $P[W]$. Such an interior site has a third physical neighbor outside $W$. If $W$ is the entire shore only the different-spine outcome is possible. When the second endpoint is interior, the extension by its outside neighbor has a different terminal and does not by itself give a longer $s,t$ path.
+
+All general assertions here are written proofs. The finite check verifies the displayed central-gap example.

@@ -1,0 +1,400 @@
+[
+  {
+    "longest": 14,
+    "mode": "two-exact",
+    "caps": [
+      2,
+      2
+    ],
+    "depthLimit": 6,
+    "nodeLimit": 5000,
+    "nodes": 61,
+    "contradictions": 38,
+    "saturated": 0,
+    "depthStops": 0,
+    "budgetStops": 0,
+    "nodesByDepth": [
+      1,
+      16,
+      38,
+      6
+    ],
+    "firstSurvivor": null
+  },
+  {
+    "longest": 14,
+    "mode": "--one-free",
+    "caps": [
+      2,
+      "unbounded"
+    ],
+    "depthLimit": 6,
+    "nodeLimit": 5000,
+    "nodes": 76,
+    "contradictions": 45,
+    "saturated": 0,
+    "depthStops": 0,
+    "budgetStops": 0,
+    "nodesByDepth": [
+      1,
+      16,
+      43,
+      14,
+      2
+    ],
+    "firstSurvivor": null
+  },
+  {
+    "longest": 14,
+    "mode": "--free-terminals",
+    "caps": [
+      "unbounded",
+      "unbounded"
+    ],
+    "depthLimit": 6,
+    "nodeLimit": 5000,
+    "nodes": 88,
+    "contradictions": 52,
+    "saturated": 0,
+    "depthStops": 0,
+    "budgetStops": 0,
+    "nodesByDepth": [
+      1,
+      16,
+      48,
+      18,
+      5
+    ],
+    "firstSurvivor": null
+  },
+  {
+    "longest": 4,
+    "mode": "--first-leaf",
+    "caps": [
+      "unbounded",
+      "unbounded"
+    ],
+    "depthLimit": 6,
+    "nodeLimit": 5000,
+    "nodes": 1,
+    "contradictions": 1,
+    "saturated": 0,
+    "depthStops": 0,
+    "budgetStops": 0,
+    "nodesByDepth": [
+      1
+    ],
+    "firstSurvivor": null
+  },
+  {
+    "longest": 7,
+    "mode": "--first-leaf",
+    "caps": [
+      "unbounded",
+      "unbounded"
+    ],
+    "depthLimit": 6,
+    "nodeLimit": 5000,
+    "nodes": 4,
+    "contradictions": 3,
+    "saturated": 0,
+    "depthStops": 0,
+    "budgetStops": 0,
+    "nodesByDepth": [
+      1,
+      3
+    ],
+    "firstSurvivor": null
+  },
+  {
+    "longest": 8,
+    "mode": "--first-leaf",
+    "caps": [
+      "unbounded",
+      "unbounded"
+    ],
+    "depthLimit": 6,
+    "nodeLimit": 5000,
+    "nodes": 23,
+    "contradictions": 14,
+    "saturated": 0,
+    "depthStops": 0,
+    "budgetStops": 0,
+    "nodesByDepth": [
+      1,
+      8,
+      12,
+      2
+    ],
+    "firstSurvivor": null
+  },
+  {
+    "longest": 9,
+    "mode": "--first-leaf",
+    "caps": [
+      "unbounded",
+      "unbounded"
+    ],
+    "depthLimit": 6,
+    "nodeLimit": 5000,
+    "nodes": 106,
+    "contradictions": 59,
+    "saturated": 0,
+    "depthStops": 0,
+    "budgetStops": 0,
+    "nodesByDepth": [
+      1,
+      12,
+      35,
+      16,
+      24,
+      18
+    ],
+    "firstSurvivor": null
+  },
+  {
+    "longest": 10,
+    "mode": "--first-leaf",
+    "caps": [
+      "unbounded",
+      "unbounded"
+    ],
+    "depthLimit": 6,
+    "nodeLimit": 5000,
+    "nodes": 215,
+    "contradictions": 122,
+    "saturated": 0,
+    "depthStops": 0,
+    "budgetStops": 0,
+    "nodesByDepth": [
+      1,
+      18,
+      76,
+      64,
+      24,
+      23,
+      9
+    ],
+    "firstSurvivor": null
+  },
+  {
+    "longest": 14,
+    "mode": "--first-leaf",
+    "caps": [
+      "unbounded",
+      "unbounded"
+    ],
+    "depthLimit": 6,
+    "nodeLimit": 5000,
+    "nodes": 88,
+    "contradictions": 52,
+    "saturated": 0,
+    "depthStops": 0,
+    "budgetStops": 0,
+    "nodesByDepth": [
+      1,
+      16,
+      48,
+      18,
+      5
+    ],
+    "firstSurvivor": null
+  },
+  {
+    "longest": 4,
+    "mode": "--one-spare",
+    "caps": [
+      "unbounded",
+      "unbounded"
+    ],
+    "depthLimit": 6,
+    "nodeLimit": 5000,
+    "nodes": 3,
+    "contradictions": 2,
+    "saturated": 0,
+    "depthStops": 0,
+    "budgetStops": 0,
+    "nodesByDepth": [
+      2,
+      1
+    ],
+    "firstSurvivor": null
+  },
+  {
+    "longest": 7,
+    "mode": "--one-spare",
+    "caps": [
+      "unbounded",
+      "unbounded"
+    ],
+    "depthLimit": 6,
+    "nodeLimit": 5000,
+    "nodes": 14,
+    "contradictions": 9,
+    "saturated": 0,
+    "depthStops": 0,
+    "budgetStops": 0,
+    "nodesByDepth": [
+      2,
+      9,
+      1,
+      1,
+      1
+    ],
+    "firstSurvivor": null
+  },
+  {
+    "longest": 8,
+    "mode": "--one-spare",
+    "caps": [
+      "unbounded",
+      "unbounded"
+    ],
+    "depthLimit": 6,
+    "nodeLimit": 5000,
+    "nodes": 171,
+    "contradictions": 100,
+    "saturated": 0,
+    "depthStops": 0,
+    "budgetStops": 0,
+    "nodesByDepth": [
+      2,
+      26,
+      70,
+      32,
+      29,
+      11,
+      1
+    ],
+    "firstSurvivor": null
+  },
+  {
+    "longest": 9,
+    "mode": "--one-spare",
+    "caps": [
+      "unbounded",
+      "unbounded"
+    ],
+    "depthLimit": 6,
+    "nodeLimit": 5000,
+    "nodes": 502,
+    "contradictions": 296,
+    "saturated": 0,
+    "depthStops": 2,
+    "budgetStops": 0,
+    "nodesByDepth": [
+      2,
+      36,
+      159,
+      152,
+      83,
+      43,
+      27
+    ],
+    "firstSurvivor": null
+  },
+  {
+    "longest": 10,
+    "mode": "--one-spare",
+    "caps": [
+      "unbounded",
+      "unbounded"
+    ],
+    "depthLimit": 6,
+    "nodeLimit": 5000,
+    "nodes": 2778,
+    "contradictions": 1339,
+    "saturated": 0,
+    "depthStops": 392,
+    "budgetStops": 0,
+    "nodesByDepth": [
+      2,
+      55,
+      350,
+      554,
+      385,
+      538,
+      894
+    ],
+    "firstSurvivor": null
+  },
+  {
+    "longest": 14,
+    "mode": "--one-spare",
+    "caps": [
+      "unbounded",
+      "unbounded"
+    ],
+    "depthLimit": 6,
+    "nodeLimit": 5000,
+    "nodes": 432,
+    "contradictions": 276,
+    "saturated": 0,
+    "depthStops": 0,
+    "budgetStops": 0,
+    "nodesByDepth": [
+      2,
+      49,
+      208,
+      129,
+      40,
+      2,
+      2
+    ],
+    "firstSurvivor": null
+  },
+  {
+    "longest": 9,
+    "mode": "--one-spare",
+    "caps": [
+      "unbounded",
+      "unbounded"
+    ],
+    "depthLimit": 10,
+    "nodeLimit": 5000,
+    "nodes": 504,
+    "contradictions": 298,
+    "saturated": 0,
+    "depthStops": 0,
+    "budgetStops": 0,
+    "nodesByDepth": [
+      2,
+      36,
+      159,
+      152,
+      83,
+      43,
+      27,
+      2
+    ],
+    "firstSurvivor": null
+  },
+  {
+    "longest": 10,
+    "mode": "--one-spare",
+    "caps": [
+      "unbounded",
+      "unbounded"
+    ],
+    "depthLimit": 10,
+    "nodeLimit": 5000,
+    "nodes": 3705,
+    "contradictions": 2084,
+    "saturated": 0,
+    "depthStops": 0,
+    "budgetStops": 0,
+    "nodesByDepth": [
+      2,
+      55,
+      350,
+      554,
+      385,
+      538,
+      894,
+      685,
+      215,
+      27
+    ],
+    "firstSurvivor": null
+  }
+]

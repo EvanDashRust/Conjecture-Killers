@@ -244,5 +244,17 @@
         "sha256": "619844b7a7e5fa9a8b763cfce60e9828a713c2004f9f71dd50d08b6625db1c1e"
       }
     ]
+  },
+  {
+    "path": "Erdos64_Sparse_Shore_Checkpoint.zip",
+    "bytes": 21282,
+    "sha256": "8d15ac1045a32a4e4d97411ce9fc97b58b4eb366f493d84c8dccdc2f3074b045",
+    "parts": [
+      {
+        "path": "Erdos64_Sparse_Shore_Checkpoint.zip.part001",
+        "bytes": 21282,
+        "sha256": "8d15ac1045a32a4e4d97411ce9fc97b58b4eb366f493d84c8dccdc2f3074b045"
+      }
+    ]
   }
 ]

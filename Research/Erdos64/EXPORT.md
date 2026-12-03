@@ -4,6 +4,8 @@ The question asks whether every finite nonempty simple undirected graph of minim
 
 ## Research
 
+The December 3 sparse-cut checkpoint excludes the six terminal-path lengths $\{4,7,8,9,10,14\}$ as an entire spectrum or a containing set for either shore of a distinct-ended two-edge cut in a globally least counterexample. A physical opposite-shore construction turns this into an exact winding-cycle test. A second proof gives a degree-preserving induced comparison for arbitrary minimum-degree-three graphs when the terminal span of a 2-connected cap is bounded. The first argument has exhaustive finite checks, the second has independent written review. A four-palette replay checks the earlier three-piece surgery. [Current results and continuation](work/shore_push/SparseShoreEarTransfer.md) · [Bounded terminal span](work/shore_push/BoundedTerminalSpanComparison.md) · [Reproduce the checks](work/shore_push/sparse_shore_replay.py)
+
 - The December 2 handoff describes the earlier proof chain, the rooted census, exact graph constructions, negative experiments and remaining obligations. [Research handoff](RESEARCH_HANDOFF.md) · [Proof and experiment index](handoff-2026-12-02/PROOF_AND_EXPERIMENT_INDEX.md)
 - Later written arguments address high girth and expansion, weighted crossing kernels, physical cycle calibration on walls and the role of exterior connections. Each theorem states its graph and degree hypotheses. [High girth](work/shore_push/HighGirthPhysicalCalibration.md) · [Weighted crossing kernels](work/shore_push/HeavyLinkTerminalRigidity.md) · [Bounded-stretch walls](work/shore_push/BoundedStretchWall.md)
 - The modular one-apex example has no dyadic cycle, but its arm interiors have degree two. It tests an intermediate lifting claim. [Construction and certificate](work/shore_push/ApexModularWall.md)
@@ -29,7 +31,7 @@ For each fixed positive vertex-expansion constant, the new written reduction tak
 
 The source tree exposes the principal human-readable files. The numbered archive parts also include datasets, proof certificates, execution records and the earlier versions needed for independent replay. The first archive is the independently reviewed 175,670,255-byte checkpoint with SHA-256 `b242719cea12e8f667873063e6427631e6efdf6c5927ce2292c245a302bec4a7`. The second contains additional and updated files. The third adds the subsequent wall proofs and their path checker linked above. [Archive and part hashes](CHECKSUMS.json)
 
-From this directory run the following with Python 3.11 or later. The script verifies every part, all reassembled archives and their CRCs before extracting into a new or empty directory. It applies the updates after the reviewed checkpoint. Paths in the older handoffs are relative to that restored directory. [Restore script](restore_checkpoint.py)
+The fourth archive adds the December 3 sparse-shore proofs, finite checks and explicit graph. From this directory run the following with Python 3.11 or later. The script verifies every part, all reassembled archives and their CRCs before extracting into a new or empty directory. It applies the updates after the reviewed checkpoint. Paths in the older handoffs are relative to that restored directory. [Restore script](restore_checkpoint.py)
 
 ```sh
 python restore_checkpoint.py ../erdos64-restored

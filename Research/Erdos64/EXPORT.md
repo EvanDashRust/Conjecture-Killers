@@ -1,6 +1,6 @@
 # Erdős #64 research export
 
-The question asks whether every finite nonempty simple undirected graph of minimum degree at least three contains a simple cycle of length (2^k) for some integer (k\ge 2). No complete proof or certified counterexample is claimed. [Canonical statement](https://www.erdosproblems.com/64)
+The question asks whether every finite nonempty simple undirected graph of minimum degree at least three contains a simple cycle of length $2^k$ for some integer $k\ge 2$. No complete proof or certified counterexample is claimed. [Canonical statement](https://www.erdosproblems.com/64)
 
 ## Research
 
@@ -9,11 +9,13 @@ The question asks whether every finite nonempty simple undirected graph of minim
 - The modular one-apex example has no dyadic cycle, but its arm interiors have degree two. It tests an intermediate lifting claim. [Construction and certificate](work/shore_push/ApexModularWall.md)
 - Lean 4.33.1 checked the exact terminal-path closure and recurring-residue interval lemmas. Their printed axiom sets are `propext`, `Classical.choice` and `Quot.sound`. The full wall and expansion arguments have written proof reviews. [Lean source](work/shore_push/TerminalProgression.lean) · [Kernel output](work/shore_push/TerminalProgression.verification.log) · [Earlier verification record](handoff-2026-12-02/VERIFICATION.md)
 
+The latest two written proofs extend the wall estimates to bounded mean physical stretch and give a degree-preserving descent for groups supported directly on horizontal rows. Both received independent written review. The full graph arguments have no Lean replay. [Mean-stretch proof](work/shore_push/MeanStretchWallDescent.md) · [Anchor identification proof](work/shore_push/AnchorFusionDescent.md)
+
 ## Restore the evidence
 
-The source tree exposes the principal human-readable files. The two sets of numbered archive parts also include datasets, proof certificates, execution records and the earlier versions needed for independent replay. The first archive is the independently reviewed 175,670,255-byte checkpoint with SHA-256 `b242719cea12e8f667873063e6427631e6efdf6c5927ce2292c245a302bec4a7`. The second contains additional and updated files. [Archive and part hashes](CHECKSUMS.json)
+The source tree exposes the principal human-readable files. The numbered archive parts also include datasets, proof certificates, execution records and the earlier versions needed for independent replay. The first archive is the independently reviewed 175,670,255-byte checkpoint with SHA-256 `b242719cea12e8f667873063e6427631e6efdf6c5927ce2292c245a302bec4a7`. The second contains additional and updated files. The third adds the two wall proofs linked above. [Archive and part hashes](CHECKSUMS.json)
 
-From this directory run the following with Python 3.11 or later. The script verifies every part, both reassembled archives and their CRCs before extracting into a new or empty directory. It applies the updates after the reviewed checkpoint. Paths in the older handoffs are relative to that restored directory. [Restore script](restore_checkpoint.py)
+From this directory run the following with Python 3.11 or later. The script verifies every part, all reassembled archives and their CRCs before extracting into a new or empty directory. It applies the updates after the reviewed checkpoint. Paths in the older handoffs are relative to that restored directory. [Restore script](restore_checkpoint.py)
 
 ```sh
 python restore_checkpoint.py ../erdos64-restored

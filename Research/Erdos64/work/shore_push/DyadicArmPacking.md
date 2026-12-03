@@ -1,0 +1,15 @@
+# Dyadic arms on a physical path
+
+Let z_1,...,z_n be the consecutive sites of any simple physical path, indexed from 1, and I a subset of its sites. At each i in I there is a private simple arm of length r_i, a positive power of two, to a hub outside the path. Interiors of all arms avoid the path, all hubs, and one another. End hubs may coincide. Let L bound the r_i, with L itself a power of two. A hub-link below with coincident ends is a physical simple cycle; otherwise it is one actual simple path between distinct hubs. All powers detected are at least four.
+
+If no dyadic hub-link occurs using two of these arms and their intervening path segment, then both maps i -> i-r_i and i -> i+r_i are injective. Indeed equality of the first at i<j gives j-i=r_j-r_i>0, hence a physical link of length 2r_j. Equality of the second gives 2r_i instead. The doubled radius is at least four since the two positive powers were unequal. Next the sets {i-r_i+4L} and {j+r_j} are disjoint: an intersection gives j-i=4L-r_i-r_j>=2L>0, and a physical link of length 4L. Both sets lie among the n+4L-2 integers from 2 to n+4L-1. Consequently
+
+    2|I| <= n+4L-2.
+
+The bound applies separately to the sites with arm length at most L even if other sites have longer arms. In particular 4L-1 consecutive sites admitting such arms force a dyadic link. When every site of a long path has a dyadic arm and no such link occurs, choose a dyadic L in (n/16,n/8]; at least n/4 sites have length greater than L, so the sum of the private arm lengths exceeds n²/64. This estimate needs only n>=8.
+
+On a simple cycle of n>4L-2 sites the sharper bound is 2|I|<=n. Use the same maps modulo n. Their self-collisions give an actual arc of length the positive difference of the two distinct radii (the zero difference cannot relate two distinct positions). For a cross collision use the clockwise distance 4L-r_i-r_j, between 2L and 4L-2 inclusive, strictly less than n. The proof can be used directly with equal hubs. With different hubs, witnesses on mutually disjoint private paths or cycles can instead be charged by their dyadic lengths in a simple link graph on the hubs.
+
+The density coefficient one half is sharp for paths. Give every marked site radius L and mark positions 0 through 2L-1 modulo 4L. A positive distance that would close to a power is always 2L modulo 4L, since the link length is larger than 2L. Two marked positions never have that separation. The same example works round cycles of length a sufficiently large multiple of 4L for the two-arm assertion. This numerical packing does not complete the nonmarked degrees of a graph.
+
+Thus covering a long genuine strand with bounded dyadic arms leaves a dyadic link or spends quadratic physical length, irrespective of how many different radii occur or of any modular primitive-root condition. The estimate by itself allows up to half the sites to be marked on a long path. Turning rigidity of a rooted slot into a larger simultaneously traversable supply of marked sites is a remaining structural question. The injections and sharp example received independent written review.

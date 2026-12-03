@@ -1,0 +1,33 @@
+{
+  "sites_per_rail": 3726,
+  "marked_blocks": 117,
+  "singleton_blocks": 3258,
+  "upper_anchors": [
+    524,
+    732
+  ],
+  "lower_anchors": [
+    591,
+    2587
+  ],
+  "baseline": 2206,
+  "upper_detour": [
+    31,
+    166
+  ],
+  "lower_removed": [
+    2183,
+    2477
+  ],
+  "gain": -157,
+  "odd_switch_upper": [
+    576,
+    578
+  ],
+  "odd_switch_lower": [
+    671,
+    670
+  ],
+  "final": 2048,
+  "walk_sha256": "99928f6ff022d223fce3af92d931675e3df0873ed102aded979c1bbec1a16a51"
+}

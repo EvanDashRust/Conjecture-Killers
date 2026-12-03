@@ -292,5 +292,17 @@
         "sha256": "2ce372860ea08ab23573c9a44a37f916248397c410cc08c7e029badd826d988d"
       }
     ]
+  },
+  {
+    "path": "Erdos64_Scattered_Block_Synchronization.zip",
+    "bytes": 39459,
+    "sha256": "6e13ccb1a20b878a043dee9f0681cdc0a38f0d91fba5353e06e1b40fca502cbe",
+    "parts": [
+      {
+        "path": "Erdos64_Scattered_Block_Synchronization.zip.part001",
+        "bytes": 39459,
+        "sha256": "6e13ccb1a20b878a043dee9f0681cdc0a38f0d91fba5353e06e1b40fca502cbe"
+      }
+    ]
   }
 ]

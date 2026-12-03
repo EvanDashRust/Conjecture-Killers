@@ -1,0 +1,60 @@
+{
+  "permutations": 40320,
+  "literal_theta_pairs": 131040,
+  "mixed_examples": [
+    {
+      "triad": [
+        [
+          35,
+          77
+        ],
+        [
+          38,
+          65
+        ],
+        [
+          43,
+          78
+        ]
+      ],
+      "outside": [
+        51,
+        49
+      ],
+      "minimum_discrepancy": 7,
+      "rectangle_lengths": [
+        46,
+        31,
+        39
+      ],
+      "cycle": 32
+    },
+    {
+      "triad": [
+        [
+          1051,
+          804
+        ],
+        [
+          1059,
+          807
+        ],
+        [
+          1067,
+          805
+        ]
+      ],
+      "outside": [
+        1253,
+        748
+      ],
+      "minimum_discrepancy": 5,
+      "rectangle_lengths": [
+        260,
+        255,
+        245
+      ],
+      "cycle": 256
+    }
+  ]
+}

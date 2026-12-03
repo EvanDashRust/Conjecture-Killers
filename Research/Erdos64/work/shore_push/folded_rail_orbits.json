@@ -1,0 +1,121 @@
+[
+  {
+    "sites": 32,
+    "aligned": [
+      64
+    ],
+    "after_two_rungs": [
+      24,
+      40
+    ],
+    "other_two_rung_dyadic": [
+      0,
+      4,
+      4,
+      6,
+      8
+    ]
+  },
+  {
+    "sites": 64,
+    "aligned": [
+      128
+    ],
+    "after_two_rungs": [
+      24,
+      104
+    ],
+    "other_two_rung_dyadic": [
+      0,
+      4,
+      4,
+      6,
+      8
+    ]
+  },
+  {
+    "sites": 128,
+    "aligned": [
+      256
+    ],
+    "after_two_rungs": [
+      24,
+      232
+    ],
+    "other_two_rung_dyadic": [
+      0,
+      4,
+      4,
+      6,
+      8
+    ]
+  },
+  {
+    "sites": 256,
+    "aligned": [
+      512
+    ],
+    "after_two_rungs": [
+      24,
+      488
+    ],
+    "other_two_rung_dyadic": [
+      0,
+      4,
+      4,
+      6,
+      8
+    ]
+  },
+  {
+    "sites": 512,
+    "aligned": [
+      1024
+    ],
+    "after_two_rungs": [
+      24,
+      1000
+    ],
+    "other_two_rung_dyadic": [
+      0,
+      4,
+      4,
+      6,
+      8
+    ]
+  },
+  {
+    "sites": 1024,
+    "aligned": [
+      2048
+    ],
+    "after_two_rungs": [
+      24,
+      2024
+    ],
+    "other_two_rung_dyadic": [
+      0,
+      4,
+      4,
+      6,
+      8
+    ]
+  },
+  {
+    "sites": 2048,
+    "aligned": [
+      4096
+    ],
+    "after_two_rungs": [
+      24,
+      4072
+    ],
+    "other_two_rung_dyadic": [
+      0,
+      4,
+      4,
+      6,
+      8
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Source SHA-256 146618e086430e267eda6f835159bf20a092c163bd60a230a26cac8c8300dae4
+From work/mathlib4: lake env lean -R ../shore_push -o <temp>/NestedPhysicalEars.olean ../shore_push/NestedPhysicalEars.lean
+'Erdos64.NestedPhysicalEars.FourPaths.circuit_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.NestedPhysicalEars.physical_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.NestedPhysicalEars.left_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.NestedPhysicalEars.right_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.NestedPhysicalEars.shifted_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.NestedPhysicalEars.short_teeth_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.NestedPhysicalEars.short_teeth_force' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean exit code 0
+Built olean SHA-256 6fafc854841a661c8291605df454280d1c487623798e7560ea848000ebded971
+With <temp> prepended to pinned Lake LEAN_PATH: leanchecker --verbose NestedPhysicalEars
+replaying NestedPhysicalEars
+Targeted kernel replay exit code 0

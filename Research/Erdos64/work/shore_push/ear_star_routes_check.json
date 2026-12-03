@@ -1,0 +1,18 @@
+{
+  "shared_foot_checks": {
+    "star_graphs": 1780,
+    "strict_crossing_tests": 1260,
+    "end_join_tests": 1040
+  },
+  "unequal_theta": {
+    "cycles": [
+      10,
+      18,
+      26
+    ],
+    "terminal_paths": [
+      13,
+      15
+    ]
+  }
+}

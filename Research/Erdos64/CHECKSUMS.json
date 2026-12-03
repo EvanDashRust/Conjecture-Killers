@@ -328,5 +328,17 @@
         "sha256": "f6ff5ab1e49e8772056728d3a06ac4cc971d6509cffa6d9b0d39d67e948f4262"
       }
     ]
+  },
+  {
+    "path": "Erdos64_Shore_Ears_and_Feedback.zip",
+    "bytes": 22185,
+    "sha256": "488e370229429c185b73bf7a5293ebc648c68a78542aa347df546b161ccbeb05",
+    "parts": [
+      {
+        "path": "Erdos64_Shore_Ears_and_Feedback.zip.part001",
+        "bytes": 22185,
+        "sha256": "488e370229429c185b73bf7a5293ebc648c68a78542aa347df546b161ccbeb05"
+      }
+    ]
   }
 ]

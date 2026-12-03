@@ -1,0 +1,133 @@
+A dyadic-multiple lemma for finite nilpotent covers, and all mixed networks
+2026-11-29 06:29 UTC. This supersedes the class-two special case.
+
+Dumbbell lemma. Let two vertex-disjoint simple circuits of lengths a,b be
+joined by a path of length d whose interior avoids both. In a regular cover
+with finite nilpotent deck group, transport their two circuit voltages t,u
+to the same sheet frame using this path. If t,u are both nonidentity, the
+full physical graph contains a SIMPLE cycle of length 2^h*(a+b+2d) for
+some h>=0. In particular it contains an actual dyadic when a+b+2d is dyadic.
+No hypothesis on the nilpotence class or parity of the group order is needed.
+
+Restrict to one component of the inverse image of the dumbbell; choose
+coordinates so the connector voltage is 1. Its deck group is H=<t,u>.
+Induct on |H|. If t,u commute and t=u or t=u^{-1}, orient the two laps
+to cancel and cross the path on two distinct sheets. This gives one
+simple circuit of length a+b+2d. Otherwise traverse t, cross, u, return,
+t^{-1}, cross, u^{-1}, return. At the joining roots the four connector
+sheets 1,t,tu,u are distinct; the copies of each circuit segment and each
+connector have distinct endpoint sheets except at the intended joins.
+Thus the lifted cycle is simple of length 2(a+b+2d).
+
+If H is nonabelian, there is a nontrivial cyclic quotient in which t
+is trivial and u nontrivial. Indeed a nonabelian nilpotent group cannot
+have cyclic abelianization: cyclic abelianization implies H/gamma_3 is
+abelian (a group modulo its center being cyclic makes that group abelian),
+then gamma_2=gamma_3 and nilpotence gives gamma_2=1. Take
+H/(<t> H') where H' is the commutator subgroup. In the corresponding
+intermediate regular cover two different copies of the first circuit
+are joined by a simple path: cross the first connecting stem, lift one
+whole second circuit from the first layer to the second, and take the
+second stem back. The two stems are in different layers. The middle
+portion follows a base simple circuit and has distinct lifted ends.
+This new path meets each of the chosen circuits only at its end.
+The resulting dumbbell has lengths a,a,2d+b, and charge exactly twice
+the original charge. Its two residual circuit voltages, with a common
+frame, are t and a conjugate of t, both nonidentity. They belong to a
+proper subgroup (the kernel of the chosen nontrivial quotient). Apply
+the induction hypothesis to this embedded dumbbell and its full inverse
+image. A cycle in that inverse image is literally a cycle in the full cover.
+
+Theta lemma. For three internally disjoint paths from x to y of lengths
+a,b,c, suppose the three arm transports are pairwise different in a common
+frame. A finite regular nilpotent cover contains a simple cycle of length
+2^h*(a+b+c). Ground the first path and call the other transports t,u.
+If they commute, the six-arm tour traversing the arms in order 1,2,3,1,2,3
+closes and is simple since 1,t,u are pairwise different. If they do not
+commute, use the same cyclic quotient killing t but not u; the first two
+arms form an (a+b)-circuit in each of two adjacent layers. The third arm
+connects these disjoint circuits by a simple path of length c. Apply the
+dumbbell lemma (charge 2(a+b+c)). In particular a dyadic-free regular
+nilpotent cover forces the two theta generators to commute whenever its
+arm-length sum is dyadic. Similarly the two generators of a dyadic-charge
+dumbbell must commute, since one must be trivial.
+
+Local consequence. In the explicit H7A and H15 networks, every finite
+regular nilpotent cover avoiding dyadic cycles would have abelian
+monodromy on each single pole. Choose the spanning tree / cotree in
+nilpotent_A7_dyadic.json and nilpotent_H15_dyadic.json. On each listed
+theta or dumbbell the preceding results force commutation of two specific
+fundamental circuits (transporting a circuit around a path changes it
+by conjugation in the local group). In the quotient by gamma_3,
+commutators are central, so the exterior product of the signed cotree
+counts represents its commutator. The integral vectors of all rows span
+the complete exterior lattice, index ONE for both poles: H7A has two
+dyadic thetas and one dumbbell; H15 has 26 thetas and 17 dumbbells,
+of charges 8 or 16. Hence every cotree commutator vanishes modulo gamma_3.
+Nilpotence turns gamma_2=gamma_3 into gamma_2=1. The independent verifier
+records explicit integer combinations for all 3 or 21 exterior coordinates.
+
+Global theorem. Replace each vertex of any finite simple cubic graph Q by
+the specified H7A or H15 pole, in arbitrary mixture, matching its three edges
+bijectively to the three ports. EVERY FINITE REGULAR NILPOTENT COVER of
+this graph contains a simple cycle of length 2^k for an integer k>=2.
+In particular covers of the Exoo 78-vertex and corrected Garcia 450-vertex
+examples are included. A further regular normal 2-group extension of any
+such cover retains a dyadic by winding over a 2-group.
+
+Pass down by the normal Sylow-2 subgroup if necessary; every downstairs
+dyadic lifts dyadically. Each local group is now abelian by the preceding
+lemma. The existing pole rigidity certificates therefore concentrate its
+voltage on a single coedge (one of nine H7A edges, or the central class in
+H15). Call a nontrivially twisted pole active. If t,u are active twists
+connected by a simple route across r<=3 ordinary poles, the directed
+conjugate-copy certificates rule this out. For commuting t,u the prior
+odd abelian pair check applies in their subgroup. For noncommuting t,u
+one can take cyclic intermediate layers with t trivial and u generating
+a prime cycle; choose an odd prime p dividing the order of [t,u] modulo
+gamma_3 of <t,u>. The commutator congruences give a map t->0,u->1 in C_p.
+A one- or two-lap u transit connects two different layers, since p>=3.
+
+Construct a dumbbell in these layers using two actual A-pole circuits
+of nonzero twist t, one in each layer. They may be different base circuits
+and have different stems. Their twists after transport are conjugates of
+t^{+/-1}. The intermediate connecting path uses two passages through
+the ordinary poles in distinct layers, and one or two u traversals inside
+B. Each visit in B is in its own copy; paths from the entering port to a
+twist endpoint or from the opposite endpoint to the exiting port are free
+simple paths in B with twist edge removed. For an extra lap, independently
+join the twist ends in the intermediate copy. The two A stems are disjoint
+from their corresponding circuits and the B and intermediate poles.
+For each of the 550 unordered endpoint / ordinary-turn combinations, at
+least one direction permits a constructed dumbbell with dyadic charge.
+Of the 1000 directed types five fail on one orientation only. The lemma
+therefore excludes every pair at quotient distance <=4 using shortest paths
+between consecutive active poles. See nilpotent_dumbbells.py in both
+work/parity and work/reviewer for different exact implementations.
+
+A triangle through an active H7A and two ordinary H7A poles supplies a
+theta: for each of 27 twist/port choices the two inner arms have different
+transports, the outer arm has a consecutive physical length range, and
+there is a dyadic sum of all three lengths. All outer choices have the same
+transport. If all transports differ, the theta lemma itself supplies a dyadic.
+If two agree, the corresponding two-arm cycle has a dyadic option, also
+checked for each of the 27 cases. Triangles involving an ordinary H15
+already have a nonnegative turn score. The remainder is precisely the
+radius-two packing and expected integral cycle-score proof of AllMixedNetworks.txt.
+The final ring uses a single sheet permutation and independent equal-transport
+routes; it has no requirement that other local groups commute.
+
+Commands from the workspace root:
+ python work/parity/nilpotent_local.py A7 H15
+ python work/structural/2026-11-29_nilpotent_dyadic_check.py
+ python work/parity/nilpotent_dumbbells.py
+ python work/reviewer/nilpotent_dumbbells.py
+Local and group-level proofs in this note are written mathematics with
+independent literal finite certificates. Earlier class-two local phase
+and circuit checks also have a pinned Lean audit. This proof does not
+identify arbitrary cubic graphs as such covers. Burkhart's existing
+nilpotent-Cayley theorem (https://arxiv.org/abs/2611.05060, Corollary 1.4)
+has a different graph hypothesis; these various substituted networks need
+not be vertex-transitive or Cayley. Extending to nonnilpotent local monodromy
+is a current obstruction: two noncommuting generators of an odd group can
+have cyclic abelianization generated by each of them.

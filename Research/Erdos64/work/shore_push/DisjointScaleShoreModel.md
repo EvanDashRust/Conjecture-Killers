@@ -1,0 +1,24 @@
+# Two genuine cubic crossing end blocks with no physical dyadic across their seam
+
+There is a finite simple 2-connected cubic graph with a global maximum cut and a physical two-edge cut, one edge crossing and the other monochromatic, for which neither seam edge lies on any physical dyadic cycle. Both crossing shores are 2-connected. Their unrestricted terminal path menus each contain a length of the form 2^j−i for *every* i=0,1,2,3,4. Contracting one or both seam edges produces the required smaller-graph winding length 32. Thus these local path-length requirements, the near-power windings, the strict optimal terminal parities, and all physical third incidences can hold simultaneously without a dyadic crossing the seam. Dyadics elsewhere in this example are confined to the completion modules. It is not an example of a globally least counterexample.
+
+**Small underlying shores.** The literal series-parallel graphs are given by `make_left` and `make_right` in `verify_disjoint_scales.py`. With their respective pairs of terminal sites they have orders 46 and 132 and the exact unrestricted path menus
+
+```
+A = {6,12,13,15,16}
+B = {16,28,29,30,31,32}.
+```
+
+They are simple, subcubic and 2-connected, and neither graph has a dyadic. Their minimum internal defect counts conditional on equal and opposite ports are respectively (1,2) and (2,1). The independent checks traverse all simple routes in these explicit cores and calculate the conditional cut minima by assigning colors to the ports and branch sites. Once those colors are assigned, each intervening degree-two chain costs exactly zero or one as prescribed by its length parity.
+
+Use two independent joins between corresponding port pairs. For these cores the possible lengths of cycles crossing the seam are precisely
+
+```
+{24,30,31,33,34,36,37,38,39,40,42,43,44,45,46,47,48,49,50}.
+```
+
+These are all pair sums a+b+2. The necessary witnesses under a contraction of one or two seam edges are already present, since 15+16+1=32 and 16+16=32. The roots' predyadic exponents differ (15 and 31), while the smaller shore has the dyadic 16 and the two-below-power length 6. Each core contains two distinct terminal parities. Reversing one shore lets us achieve its independent minimum and the other shore's independent minimum with exactly one crossing join and one monochromatic join. No cut of cost two exists, because it would minimize each side and cross both joins, inconsistent with their opposite preferred terminal parities. The selected cost-three coloring is a genuine global optimum; being dyadic-free in the underlying physical graph it is crossing-hard.
+
+**Restoring every degree.** After joining the cores, the left shore has 38 unfilled degree-two sites and the right shore has 120. The displayed optimum has one monochromatic core edge in each shore. In both cases we choose it on the middle of a private path, with its two ends among the unfilled degree-two vertices. On each side pair these two ends. Pair the remaining sites arbitrarily within the same shore. Apply the strictly separated A/B chain construction in `work/terminal_spectra/AbsoluteChainIsolation.md` to these 79 pairs. The cut extends to a global maximum cut, the graph becomes cubic, and no dyadic traverses an added chain and its exterior. Since there was no dyadic in either old core or across their seam, every dyadic now lies entirely in a single added module. All old path witnesses and the near-power windings survive. In particular the predyadic exponent sets on the *full cubic shores* remain disjoint, although each set remains nonempty.
+
+**Why these are crossing end blocks.** The two ends of the old monochromatic edge are joined by a full crossing route through their paired chain. All of the other old shore edges are crossing, so replacing that single missing edge with this route gives a subdivision of the original 2-connected shore. Each chain is a series of 2-connected crossing module graphs (C6 for A and the inherited T40 for B), with distinct entry and exit sites. Deleting any one chain vertex leaves every remaining chain portion attached to an original end. Deleting one original shore site leaves the rest attached at the other end. These facts show that the restored crossing shore is 2-connected also at sites of the modules outside the initially chosen route; each remaining private chain can now be attached in the same way. The single crossing seam edge is therefore the unique bridge in the displayed crossing graph. The underlying physical graph is 2-connected since the physical seam has two independent edges. Each completed shore still strictly prefers its original terminal parity: the internal lower bound is its old conditional optimum plus the sum of separate module optima, and the preferred old state attains equality with every added join crossing.

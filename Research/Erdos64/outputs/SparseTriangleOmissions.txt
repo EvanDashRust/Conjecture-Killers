@@ -1,0 +1,99 @@
+Dyadic cycles with a positive fraction of arbitrary triangle omissions
+
+Theorem. Let H be a finite simple cubic graph on n vertices. Suppose
+its circumference h is at least 9n/10. Replace all but t of its vertices
+by disjoint triangles, distributing the three incident edges at a replaced
+vertex to different triangle vertices. If n >= 3000(t+5), the resulting
+graph has a simple cycle of length a power of two. The omitted vertices
+can be anywhere. The constant is deliberately coarse. This gives an
+infinite family with a positive proportion of unexpanded vertices, and
+allows non-Hamiltonian quotients. The hypothesis concerns a quotient
+already present in the graph. It supplies no such quotient in general.
+
+Proof. An s-cycle with e omissions admits all integer lengths in
+[2s-e,3s-2e]. At each of its s-e triangles choose a path of one or two
+edges independently. Distinct base vertices have disjoint replacements,
+and each is visited once, so all these cycles are simple. In particular
+every s-cycle admits every integer in [2s,3s-2t] when this interval is
+nonempty. Assume no such lift has dyadic length. A cycle of dyadic
+length h immediately lifts to 2h, since 2t<=h. Otherwise let P be the
+largest power of two below h. Then h/2<P<h, P>=1300(t+5), and
+3h-2t<4P (otherwise lift the longest cycle to 4P). Thus
+
+    n <= 10h/9 < (40P+20t)/27.
+
+Take a shortest cycle C with length L>P, and put D=L-P. An active start
+on C has an ear of length c=1 or 2 with interior outside C and both
+intervening rim arcs strictly longer than c. A chord is a proper ear.
+Every triangle or square in H touches an omitted vertex, since full
+expansion of either gives an 8-cycle. Their vertices lie within distance
+two of the omissions, a set of size at most 10t by cubicity. Every
+inactive start outside this set needs an outside neighbor private to it:
+a duplicate neighbor gives a proper two-edge ear or a triangle/square.
+Thus at least 2L-n-10t starts are active. This is more than L/2 since
+P>580t implies 40P/27+(20/27+10)t<3P/2. Fix one ear per active start.
+
+With clockwise span s, the ear gives two simple shorter cycles with
+lengths a=s+c and b=L-s+c. Both are <=P by the choice of L, and therefore
+both are at most B=floor((2P+2t-1)/3): larger lengths lift to 2P.
+A daughter of length at most P/2 is likewise at most (P+2t-1)/3.
+
+First suppose D>=2t. The two bounds preclude a daughter <=P/2, since
+their sum would be at most P+(4t-2)/3 < L+2c. Thus all daughters lie
+in [A,B] with A=P/2+1. Put W=B-A and
+
+    x=ceil((L+B+1-2A)/2).
+
+Two active starts occur a clockwise distance x apart, by strict majority.
+Write s_i=L/2+d_i for their far-end displacements. The daughter interval
+gives |d_i|<=W/2. We have x>W and L/2-x>W/2: the first follows from
+x-W>=(L-B+1)/2 and the second from 3A-2B>2, since t<=P/9.
+The contacts are therefore 0,x,s_i,x+s_j in this increasing order.
+A shared interior vertex would give a two-edge ear across x. This ear
+is proper (x and L-x exceed 2 at this scale) and its displacement is
+outside the bound W/2. Hence the interiors are disjoint. The two ears
+and the two intervening rim segments give a simple cycle of length
+
+    2x-L+(L-s_i+c_i)+(s_j+c_j).
+
+It is at least B+1 and at most B+2+2W<=L-1. For the latter inequality
+use L>=3B-2A+3, which follows from D>=2t. Such a cycle either has length
+at most P and lifts to 2P, or has length above P but shorter than L.
+Both are impossible.
+
+It remains to handle 1<=D<2t. Classify a start by whether a<=P/2,
+b<=P/2, or both exceed P/2. The first two cases cannot coincide. The
+clockwise daughter length a varies by at most 2t+3 within each class.
+Indeed, if both exceed P/2, then P/2<a<=P/2+D+3 by a+b=L+2c. If a
+is low, then L+2c-B<=a<=(P+2t-1)/3. If b is low, then
+L+2c-(P+2t-1)/3<=a<=B. In each of the latter two classes, using
+c>=1, L>P and B<=(2P+2t-1)/3 bounds the interval width by 4t/3.
+Thus spans s=a-c in a single class vary by at most 2t+4. For all
+ears, s and L-s are greater than (P-2t)/3 by the upper bound B on
+each complementary daughter.
+
+One class contains more than L/6 starts. Let M be the least power of
+two at least t+4, so M<2(t+4). Take the six offsets
+
+    M times {0,13,26,114,202,215}.
+
+Some translate modulo L contains at least two of the chosen starts:
+otherwise the total number of incidences over all translates is at most
+L rather than six times the class size. Write x=dM for their positive
+separation in this translate. The distinct possible values of 2d are
+
+    26, 52, 176, 202, 228, 352, 378, 404, 430.
+
+For each entry, let q be the smallest power of two at least 2d. Direct
+integer comparison gives 2q/3+4 <= 2d <= q-4. Also
+2t+4 < x <= 215M < 430(t+4) < (P-2t)/3. These inequalities and the
+span bound show that the four contacts in order are 0,x,s_i,x+s_j.
+A common middle would give a proper 2-ear across x, violating the
+lower bound on the span of every proper short ear. Hence the two-ear
+cycle is simple, of length
+
+    l = 2x + (a_j-a_i) + 2c_i.
+
+Here |l-2x|<=2t+7. Since 4M>=4t+16, the displayed window implies
+l<=qM and 3l-2t>=2qM. The lift attains exactly the dyadic length
+2qM. This completes the contradiction.

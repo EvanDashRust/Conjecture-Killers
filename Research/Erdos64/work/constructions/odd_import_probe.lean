@@ -1,0 +1,10 @@
+import Mathlib.Algebra.Group.Basic
+#check eq_neg_of_add_eq_zero_left
+#check eq_neg_of_add_eq_zero_right
+#check neg_eq_iff_eq_neg
+#check neg_zsmul
+#check zsmul_neg
+#check add_eq_zero_iff_eq_neg
+#check neg_add_eq_zero
+#check neg_add_cancel_left
+#check Nat.dvd_of_mod_eq_zero

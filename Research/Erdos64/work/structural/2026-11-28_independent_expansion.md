@@ -1,0 +1,34 @@
+# Independent sets and small bipartite edge cuts in a least cubic counterexample
+
+Choose a finite simple cubic graph G of minimum order N among cubic graphs with no simple cycle of length a power of two, assuming one exists. A uniform dyadic subdivision of a graph H replaces each edge by its own path of 2^j edges, with interiors disjoint from all other paths and all branch vertices. Call H a descendant if one of its uniform dyadic subdivisions is a subgraph of G. Every simple cycle in a descendant lifts to a simple cycle in G of its length times 2^j. Descendants are thus dyadic-free. Further uniform subdivisions can be composed.
+
+No descendant can be cubic on fewer than N vertices. A descendant with exactly one degree-two vertex and all its other vertices cubic is impossible on t vertices with 2t<N: take two copies joined by a bridge between the degree-two vertices. The resulting simple cubic graph has no dyadic cycle, since every cycle lies on one side of the bridge. Neither argument needs connectivity.
+
+## Binary incidence reduction
+
+Take disjoint sets C and R in a descendant. Suppose that each member of C has three distinct chosen neighbors in R, and that each member of R is the chosen neighbor of at most three members of C. Write n=|C|, m=|R| and use a binary m-by-n incidence matrix A. Drop rows of weight zero when counting an ordinary neighborhood. Necessarily m≥n.
+
+A nonzero vector of zero syndrome (Ax=0) selects columns meeting each row zero or twice. Suppress each twice-hit row to an edge between its selected columns. Two edges with the same endpoints give a 4-cycle in the incidence graph, already impossible. Thus the new graph is simple, cubic, and a descendant of order at most n<N.
+
+A vector of unit syndrome hits every row zero or twice, except for one row, hit once or three times. At the exceptional row, leave one incidence unmatched and pair the other two if present. The suppressed graph has one degree-two vertex and is otherwise cubic. Its order t is the number of selected columns. If m>n then 2t≤2n<n+m≤N. If m=n, all rows have weight three, so the all-columns vector has all-ones syndrome. In this case m≥3 and no unit-syndrome vector is the all-columns vector. Again 2t<N. This yields a contradiction.
+
+If m≤n+1 and n≥1, there must be one of these two syndromes. Otherwise A is injective and its image has codimension at most one. A proper hyperplane missing all unit vectors has all-ones normal vector, so all its vectors have even weight, contradicting the weight-three columns.
+
+## The codimension-two case
+
+Suppose n≥2 and m=n+2. If neither syndrome reduction applies, take a basis for the two-dimensional orthogonal complement of the column space. Its pair of values at each row is nonzero, since a zero label would make that coordinate's unit vector belong to the column space. With labels 01,10,11, the three labels on each column sum to zero and therefore are distinct.
+
+Let color i have t_i rows and deficit d_i=3t_i−n. These three numbers are nonnegative, sum to 6, and are all congruent to −n modulo three. On choosing colors i and j, each column joins one row of each color. Suppress it to an edge between those two rows. This makes a simple bipartite descendant B_ij, since a parallel pair would give a 4-cycle. Every chosen row retains its incidence degree, so the sums of degree deficiencies (from degree three) on the two parts are d_i and d_j.
+
+* If n=0 modulo 3, the deficit triple is (0,0,6) or (0,3,3), up to permutation. In the first case, choosing the two zeros produces a cubic descendant of smaller order. In the second case, choose 0 and 3. The all-cubic part is nonempty and the opposite part has just one more vertex; the previous binary incidence reduction applies.
+* If n=2 modulo 3, the triple is (1,1,4). Choose the two ones. Each bipartition class then has (n+1)/3 vertices and one degree-two vertex. For n=2 both selected classes are singletons joined by two parallel edges, already impossible. For n≥5 omit the degree-two vertex from one class; this leaves a nonempty set of cubic columns with at most one more row than columns.
+* If n=1 modulo 3, all deficits are 2. The chosen two classes each have (n+2)/3≥2 vertices, with total deficiency two in each class.
+
+It remains to eliminate a balanced bipartite descendant B with s≥2 vertices per class and total degree deficiency two in each class. For s=2, B=K₂,₂. For s=3, it has seven edges, while a 4-cycle-free bipartite graph on classes of size three has at most six: the three left degrees would contribute at least 3+1+1 unordered neighbor pairs to only three right pairs. For larger s, select all cubic vertices in a class. Omitting its deficient vertices removes at most two vertices, leaving at least s−2≥2 columns. If the number of rows in their neighborhood is at most the number of columns plus one, apply the first reduction. Otherwise there are exactly s−2 columns and s rows. Apply the codimension-two argument to these. Its only pending case has classes of size s/3, strictly smaller than s. Induction on s finishes the proof. This reasoning does not depend on B being connected.
+
+## Consequences
+
+1. For each independent set I of at least two vertices in G, one has |N(I)|≥|I|+3. Take C=I and R=N(I). Independence ensures disjointness. A singleton cubic vertex has neighborhood size three, so the restriction on |I| is necessary.
+2. Any bipartite side B of an edge cut of size at most five in a least cubic counterexample is a singleton, an edge, or a three-vertex path, assuming an induced connected side. If the two part sizes are s_X,s_Y and their total deficiencies are D_X,D_Y, then 3(s_X−s_Y)=D_X−D_Y and the cut size is D_X+D_Y. For cut size one there is no numerical possibility. For size two the deficiencies are (1,1), giving equal classes and all but one vertex of either class cubic; if the selected set has size one, three distinct neighbors force the opposite side to have size at least three. For size three the deficiencies are (0,3), so use the all-cubic smaller color class. A singleton all-cubic class would require three distinct neighbors in a two-vertex larger class and is impossible. An empty smaller class gives the trivial single-vertex side. For size four the deficiencies are (2,2), handled above unless either class is a singleton, giving one edge. For size five the deficiencies are (1,4): omit the single degree-two vertex of the smaller class. With part sizes s and s+1, s≥3 gives at least two selected vertices and at most two extra rows, a contradiction. If s=2 then the bipartite graph has five edges on parts of size two and three and contains a 4-cycle. For s=1 the connected side is a three-vertex path.
+
+The result is a necessary condition on a least cubic counterexample; it leaves graphs satisfying the expansion condition open.

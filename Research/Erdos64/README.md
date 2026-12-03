@@ -13,3 +13,7 @@ Source: [Erdős Problems #64](https://www.erdosproblems.com/64).
 This directory is reserved for mathematical notes, reproducible experiments, obstruction certificates, Lean 4 formalizations, and verification records related to the problem.
 
 Partial results and counterexamples to auxiliary claims must be distinguished from a proof or counterexample to the original conjecture. No solution or priority claim is made by creating this workspace.
+
+## Research files
+
+[Open the research export](EXPORT.md) for the proof sources, experiments, verification records and checksummed archives.

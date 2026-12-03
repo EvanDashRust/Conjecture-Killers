@@ -1,0 +1,114 @@
+Feedback vertex sets and exact dyadic cycles, 2026-11-29
+
+Theorem. Let G be a finite simple undirected graph of minimum degree at least
+three. If G has a feedback vertex set of size at most six, it contains a
+simple cycle of length a power of two, at least four. More generally, writing
+k for its feedback vertex number, if G has no such cycle then
+ |V(G)| <= k + 3 ex(k,C4) + s(ex(k,C4)),
+where s(0)=0, s(1)=1, s(t)=max(2t-2,3t-6) for t>=2. In the least-order
+counterexample replace ex(k,C4) on the right by min(ex(k,C4),2k-3) for k>=2.
+
+Take a feedback set X with |X|=k, and forest F=G-X. Let L be the count of
+degree-at-most-one vertices of F and p the maximum number of vertex-disjoint
+three-vertex paths in F with both endpoints of degree at most two in F.
+A forest leaf has at least two distinct neighbors in X. Use two to obtain a
+length-two path. The L paths have disjoint interiors; a repeated unordered
+pair would make a physical C4. Every simple cycle of the resulting graph
+on X lifts to a simple cycle of exactly twice its length. Similarly choose
+one neighbor in X for either endpoint of each of p packed paths. This gives
+length-four routes. A coincident pair of endpoints gives a physical C4;
+repeated unordered pairs give C8, and a virtual C4 gives a physical C16.
+Thus L,p<=ex(k,C4). In a least-order counterexample the virtual graphs
+cannot contain any nonempty minimum-degree-three subgraph since they lift
+all dyadic cycles and use fewer than |G| vertices. Hence they are
+2-degenerate and have at most 2k-3 edges when k>=2. The forest packing
+bound |F|<=3p+s(L) has the short subtree transversal proof in
+work/constructions/apex_forest_packing_hand.txt.
+
+For k<=5, ex(5,C4)=6 gives |G|<=35. For k=6, ex(6,C4)=7, and only
+L=p=7 gives an upper bound above 40. The combination L=p=7 is impossible.
+There are four C4-free graphs with seven edges on six vertices up to
+isomorphism. Choose the graph of seven length-four paths. At any forest
+leaf used as an endpoint we may vary its high neighbor independently
+between the two previously chosen neighbors. Every combination must still
+give a simple C4-free graph; the pairs of options for different leaf
+endpoints must be distinct and C4-free in their own right. Exact enumeration
+forest_flexible.py shows the four maxima of independently variable endpoints
+are 1,2,2,2. At least five of the seven paths therefore avoid every leaf.
+Now fix E, the seven high pairs of the length-two leaf paths. No path
+avoiding all forest leaves can join a,b with a common neighbor in E: it
+would complete an eight-cycle with two leaf paths. The numbers of pairs
+with no common neighbor in E for the four E types, in their enumeration
+order, form the multiset {1,3,5,5}. One of the five-edge allowed graphs
+contains a C4. In the only remaining case the five allowed pairs are all
+used. The other two paths must each meet exactly one distinct leaf.
+For every choice of those two leaves and the opposite high endpoints,
+forest_paired_routes.py exhibits an obstruction among the four choices of
+leaf neighbors. Its cycle search tracks each leaf as a private resource:
+two routes using the same leaf are incompatible. Thus the reported
+obstruction is physically simple. There are 21*36=756 configurations
+in the last case. Consequently |F|<=33, |G|<=39. Theorem 5.1 of Ducoffe
+and Dumitru (https://arxiv.org/abs/2609.28594) covers all such orders.
+
+Independent union verification. Represent each selected forest leaf explicitly
+with its two unit-length apex spokes. A forest P3 yields a new compressed
+edge of length four, three, or two if zero, one, or two of its endpoints are
+selected leaves. Two such edges have private interiors and may not share an
+explicit leaf. Repeated edges between two high vertices immediately give a
+C8; two endpoints at the same high immediately give C4. In all remaining
+cases the physical union is a subdivision of the compressed multigraph, so
+simple weighted dyadic cycles expand faithfully. apex_paired_packing.js
+enumerates all choices of this union; zero at (k,L,p)=(6,7,7).
+
+Reproduction from the project directory:
+ python work/parity/forest_extrema.py
+ python work/parity/forest_flexible.py
+ python work/parity/forest_paired_routes.py
+ python work/parity/forest_packing.py 6 7
+All first three Python checks use only the standard library. The hand
+tree bound is independent of the dynamic program. The 40-vertex input is
+published computational coverage. No additional restrictions on degrees
+within X, adjacency within X, or connectivity of G are needed.
+
+Seven-apex extension, 06:03 UTC. The same theorem holds for every feedback
+set of size at most SEVEN. A C4-free graph on seven vertices has at most
+nine edges. If L+p<=13 the hand forest bound gives |G|<=40
+(for L<=3 substitute s directly and p<=9). Otherwise delete surplus
+leaf wedges or packed paths to inspect the boundary L+p=14. If a
+discarded leaf is used by a packed path it is represented simply as a
+private endpoint with one high spoke, so every smaller union remains valid.
+Complete enumeration by apex_paired_packing.js excludes (L,p)=(5,9),
+(7,7),(8,6),(9,5); the only remaining possibility, including by monotonicity,
+is (6,8). Among all 29 C4-free six-edge leaf graphs on seven vertices, two
+survive. Their 81 labelled patterns (in fixed representatives) all use
+exactly two leaf endpoints. Hence at most seven disjoint eligible paths
+can avoid all leaves. Expand the compressed graph explicitly and try adding
+an independent high spoke to each of its eight route centers. Every pattern
+allows spokes at most at six centers simultaneously, so at least two centers
+have forest degree >=3 in any eight-path packing (every degree-two center
+requires a spoke by the original minimum degree condition).
+
+Give every eligible packed path score 32 minus one if its center has
+forest degree >=3. The maximum total score is <=254. A second packing
+with only forest-degree-two endpoints has size <=7. Exact simultaneous
+forest optimization for these two scores, with at most six leaves,
+gives |F|<=33. Thus |G|<=40. The script
+work/constructions/apex_packing_paired_independent.py tracks three values
+per rooted-tree score: free optimum, optimum offering the root as an
+endpoint, optimum offering the root as a center already paired with a
+child endpoint. A new path through a root is either centered there
+and consumes two child endpoints, or ends there and completes a child's
+open center. Other children are unrestricted. Disconnected forests are
+included by additive convolution. The rooted-profile maxima by leaf budget
+are merged exactly because the recurrence depends only on these values.
+An independent direct catalogue, work/parity/forest7_joint.py, attains
+34 only before the leaf-free constraint, with 2,755 tree shapes at 34
+and zero forests of more than one component there. Every one of these
+trees has an eight-path packing with no leaf endpoints. The two checks
+use different encodings and agree.
+
+General improvement: a 2-degenerate C4-free graph on k>=6 vertices
+has at most 2(k-6)+7=2k-5 edges, by peeling to six vertices. Hence a
+least-order counterexample with feedback vertex number k would satisfy
+|G|<=13k-36 (k>=6). These bounds do not imply a universal upper bound
+on k. The main conjecture is unresolved in this investigation.

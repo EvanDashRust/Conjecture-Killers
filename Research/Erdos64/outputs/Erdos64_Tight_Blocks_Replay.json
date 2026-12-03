@@ -1,0 +1,237 @@
+{
+ "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+ "lean": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+ "runs": [
+  {
+   "entry": "heawood_patch.py",
+   "args": [],
+   "code": 0,
+   "seconds": 1.19,
+   "output": "[] () [13824673, 1919418, 0]\n[0] () [2454042, 602219, 108]\n[0, 7] () [626674, 197153, 488]\n[0, 1] () [443061, 168219, 7024]\n"
+  },
+  {
+   "entry": "heawood_matching.py",
+   "args": [],
+   "code": 0,
+   "seconds": 15.56,
+   "output": "[0] 5 representatives {False: 108}\n[0, 7] 65 representatives {False: 488}\n[0, 1] 1004 representatives {False: 6660, True: 364}\n"
+  },
+  {
+   "entry": "signed_ports.py",
+   "args": [],
+   "code": 0,
+   "seconds": 0.3,
+   "output": "56 representatives; {False: 300, True: 64}\n"
+  },
+  {
+   "entry": "fano_fringe.py",
+   "args": [],
+   "code": 0,
+   "seconds": 0.38,
+   "output": "992 144 {5: 2, 6: 2, 9: 2, 10: 2, 11: 2}\n1984 66 {5: 3, 6: 2, 9: 2, 10: 2, 11: 1}\n1986 576 {5: 2, 6: 2, 9: 1, 10: 1, 11: 1}\n2016 66 {5: 3, 6: 2, 9: 3, 10: 3, 11: 1}\n2016 74 {5: 3, 6: 2, 9: 1, 10: 1, 11: 1}\n2016 608 {5: 2, 6: 2, 9: 1, 10: 1, 11: 2}\n4032 1153 {5: 3, 6: 2, 9: 2, 10: 2, 11: 2}\n4064 612 {5: 2, 6: 1, 9: 2, 10: 2, 11: 2}\n4064 1153 {5: 3, 6: 2, 9: 2, 10: 3, 11: 3}\n4064 1161 {5: 3, 6: 2, 9: 2, 10: 2, 11: 2}\n"
+  },
+  {
+   "entry": "fano_transits.py",
+   "args": [],
+   "code": 0,
+   "seconds": 0.11,
+   "output": "menus 19 single slack 2 pair slack 0 distribution [(0, 3), (4, 7), (5, 7), (6, 13), (7, 8), (8, 10), (9, 8), (10, 13), (11, 13), (12, 19), (13, 15), (14, 12), (15, 8), (16, 14), (17, 10), (18, 9), (19, 4), (20, 7), (21, 3), (22, 2), (23, 1), (24, 2), (25, 1), (28, 1)]\n"
+  },
+  {
+   "entry": "fano_selection.py",
+   "args": [],
+   "code": 0,
+   "seconds": 0.16,
+   "output": "cap cases 11 selected counts [5, 5, 5, 4, 4, 5, 5, 4, 4, 4, 4] turn types 36 seed pairs 666\n"
+  },
+  {
+   "entry": "verify_heawood_weights.py",
+   "args": [],
+   "code": 0,
+   "seconds": 1.86,
+   "output": "n=14 group=168 color_orbits=132 circuits=213 after_322=13824673 after_structure=1919418 crossing_free=0\nn=13 group=24 color_orbits=276 circuits=57 after_322=2454042 after_structure=602219 crossing_free=108\nn=12 group=8 color_orbits=340 circuits=29 after_322=626674 after_structure=197153 crossing_free=488\nn=12 group=8 color_orbits=372 circuits=15 after_322=443061 after_structure=168219 crossing_free=7024\nn=14 group=168 color_orbits=132 circuits=213 after_322=13824673 after_structure=1943303 crossing_free=0\nOriginal counts and every stored sample agree.\n"
+  },
+  {
+   "entry": "verify_heawood_matching.py",
+   "args": [],
+   "code": 0,
+   "seconds": 0.65,
+   "output": "delete_0 5 orbits, 108 profiles, required-minus-maximum: [(5, 48), (7, 60)]\ndelete_0_7 65 orbits, 488 profiles, required-minus-maximum: [(1, 72), (3, 64), (4, 232), (5, 104), (6, 16)]\nProducer's individual compatibility pair counts also agree on every representative.\n"
+  },
+  {
+   "entry": "verify_signed_ports.py",
+   "args": [],
+   "code": 0,
+   "seconds": 3.85,
+   "output": "992 144 20 1048576 0 9\n1984 66 19 524288 0 8\n1986 576 20 1048576 0 15\n2016 66 18 262144 0 7\n2016 74 20 1048576 0 17\n2016 608 20 1048576 0 8\n4032 1153 19 524288 0 10\n4064 612 20 1048576 0 29\n4064 1153 18 262144 0 8\n4064 1161 20 1048576 0 23\nrepresentatives, labeled multiplicity, subsets: 10 64 7864320\n"
+  },
+  {
+   "entry": "verify_fano_fringe.py",
+   "args": [],
+   "code": 0,
+   "seconds": 3.98,
+   "output": "Base signed results {('limited', 'profiles'): 6660, ('limited', 'reps'): 948, ('signed_failure', 'profiles'): 300, ('signed_failure', 'reps'): 46, ('signed_pass', 'profiles'): 64, ('signed_pass', 'reps'): 10}\nSingle-stub caps 992 144 {'5': 2, '6': 2, '9': 2, '10': 2, '11': 2}\nSingle-stub caps 1984 66 {'5': 3, '6': 2, '9': 2, '10': 2, '11': 1}\nSingle-stub caps 1986 576 {'5': 2, '6': 2, '9': 1, '10': 1, '11': 1}\nSingle-stub caps 2016 66 {'5': 3, '6': 2, '9': 3, '10': 3, '11': 1}\nSingle-stub caps 2016 74 {'5': 3, '6': 2, '9': 1, '10': 1, '11': 1}\nSingle-stub caps 2016 608 {'5': 2, '6': 2, '9': 1, '10': 1, '11': 2}\nSingle-stub caps 4032 1153 {'5': 3, '6': 2, '9': 2, '10': 2, '11': 2}\nSingle-stub caps 4064 612 {'5': 2, '6': 1, '9': 2, '10': 2, '11': 2}\nSingle-stub caps 4064 1153 {'5': 3, '6': 2, '9': 2, '10': 3, '11': 3}\nSingle-stub caps 4064 1161 {'5': 3, '6': 2, '9': 2, '10': 2, '11': 2}\nJoint 4064/1153 {'need': 2, 'capacity': 2, 'rejected': 6, 'signed_tests': 3, 'witness': None}\n"
+  },
+  {
+   "entry": "verify_fano_assembly.py",
+   "args": [],
+   "code": 0,
+   "seconds": 0.15,
+   "output": "fano_selection.json 11 cap cases; 36 turn types; 666 seed pairs\nfano_hub_selection.json 10 cap cases; 14 turn types; 105 seed pairs\n"
+  },
+  {
+   "entry": "fano_cap_seed.py",
+   "args": [],
+   "code": 0,
+   "seconds": 0.65,
+   "output": "closures 6 counts [4699412, 2350950, 0] pairable 0\n"
+  },
+  {
+   "entry": "verify_fano_cap_seed.py",
+   "args": [],
+   "code": 0,
+   "seconds": 4.29,
+   "output": "((5, 6), (5, 9), (10, 11)) {'tested': 2916729, 'after_322': 774872, 'after_322_333_strict': 387984, 'free_through_4': 2190537, 'free_through_8': 242954, 'free_through_16': 10, 'free_through_16_no333': 0, 'free_through_16_strict': 0, 'free_through_16_no333_strict': 0, 'free_through_32': 6, 'free_322': 6, 'free_333': 0, 'free_strict': 0, 'free_322_333': 0, 'free_322_strict': 0, 'free_333_strict': 0, 'free_322_333_strict': 0, 'free_heavy_minus_unit_6': 2, 'free_heavy_minus_unit_8': 4}\n((5, 6), (5, 10), (9, 11)) {'tested': 2969217, 'after_322': 799962, 'after_322_333_strict': 399507, 'free_through_4': 2969217, 'free_through_8': 504235, 'free_through_16': 21, 'free_through_16_no333': 0, 'free_through_16_strict': 0, 'free_through_16_no333_strict': 0, 'free_through_32': 20, 'free_322': 20, 'free_333': 0, 'free_strict': 0, 'free_322_333': 0, 'free_322_strict': 0, 'free_333_strict': 0, 'free_322_333_strict': 0, 'free_heavy_minus_unit_6': 8, 'free_heavy_minus_unit_8': 12}\n((5, 6), (5, 11), (9, 10)) {'tested': 2916729, 'after_322': 774872, 'after_322_333_strict': 387984, 'free_through_4': 2190537, 'free_through_8': 242954, 'free_through_16': 10, 'free_through_16_no333': 0, 'free_through_16_strict': 0, 'free_through_16_no333_strict': 0, 'free_through_32': 6, 'free_322': 6, 'free_333': 0, 'free_strict': 0, 'free_322_333': 0, 'free_322_strict': 0, 'free_333_strict': 0, 'free_322_333_strict': 0, 'free_heavy_minus_unit_6': 2, 'free_heavy_minus_unit_8': 4}\n((5, 9), (5, 10), (6, 11)) {'tested': 2916729, 'after_322': 774872, 'after_322_333_strict': 387984, 'free_through_4': 2190537, 'free_through_8': 242954, 'free_through_16': 10, 'free_through_16_no333': 0, 'free_through_16_strict': 0, 'free_through_16_no333_strict': 0, 'free_through_32': 6, 'free_322': 6, 'free_333': 0, 'free_strict': 0, 'free_322_333': 0, 'free_322_strict': 0, 'free_333_strict': 0, 'free_322_333_strict': 0, 'free_heavy_minus_unit_6': 2, 'free_heavy_minus_unit_8': 4}\n((5, 9), (5, 11), (6, 10)) {'tested': 2969217, 'after_322': 799962, 'after_322_333_strict': 399507, 'free_through_4': 2969217, 'free_through_8': 504235, 'free_through_16': 21, 'free_through_16_no333': 0, 'free_through_16_strict': 0, 'free_through_16_no333_strict': 0, 'free_through_32': 20, 'free_322': 20, 'free_333': 0, 'free_strict': 0, 'free_322_333': 0, 'free_322_strict': 0, 'free_333_strict': 0, 'free_322_333_strict': 0, 'free_heavy_minus_unit_6': 8, 'free_heavy_minus_unit_8': 12}\n((5, 10), (5, 11), (6, 9)) {'tested': 2916729, 'after_322': 774872, 'after_322_333_strict': 387984, 'free_through_4': 2190537, 'free_through_8': 242954, 'free_through_16': 10, 'free_through_16_no333': 0, 'free_through_16_strict': 0, 'free_through_16_no333_strict': 0, 'free_through_32': 6, 'free_322': 6, 'free_333': 0, 'free_strict': 0, 'free_322_333': 0, 'free_322_strict': 0, 'free_333_strict': 0, 'free_322_333_strict': 0, 'free_heavy_minus_unit_6': 2, 'free_heavy_minus_unit_8': 4}\nTOTAL {'tested': 17605350, 'after_322': 4699412, 'after_322_333_strict': 2350950, 'free_through_4': 14700582, 'free_through_8': 1980286, 'free_through_16': 82, 'free_through_16_no333': 0, 'free_through_16_strict': 0, 'free_through_16_no333_strict': 0, 'free_through_32': 64, 'free_322': 64, 'free_333': 0, 'free_strict': 0, 'free_322_333': 0, 'free_322_strict': 0, 'free_333_strict': 0, 'free_322_333_strict': 0, 'free_heavy_minus_unit_6': 24, 'free_heavy_minus_unit_8': 40}\n"
+  },
+  {
+   "entry": "triangle_double_join.py",
+   "args": [],
+   "code": 0,
+   "seconds": 0.1,
+   "output": "222 222 {} residual []\n222 123 {} residual []\n123 123 {'colored': 48, (4, 0): 10, (8, 2): 16, (4, 2): 8, (8, 0): 14} residual []\n"
+  },
+  {
+   "entry": "hex_star.py",
+   "args": [],
+   "code": 0,
+   "seconds": 0.12,
+   "output": "{'[16]': 16, '[8, 16]': 12, '[8]': 2, '[]': 5} survivors 5\n"
+  },
+  {
+   "entry": "verify_hex_star.py",
+   "args": [],
+   "code": 0,
+   "seconds": 0.16,
+   "output": "Available two-mate dyadic lengths: {(): 5, (8,): 2, (8, 16): 12, (16,): 16}\nFive residual layouts exactly match hex_star.json.\n"
+  },
+  {
+   "entry": "mixed_stars.py",
+   "args": [],
+   "code": 0,
+   "seconds": 0.11,
+   "output": "theta True 210 0 bare fives Counter()\nhex True 173 5 bare fives Counter({2: 5})\ntheta False 46 0 bare fives Counter()\nhex False 35 0 bare fives Counter()\n"
+  },
+  {
+   "entry": "verify_mixed_stars.py",
+   "args": [],
+   "code": 0,
+   "seconds": 0.18,
+   "output": "hex ('theta', 'hex') 173 5\nhex ('theta',) 35 0\ntheta ('theta', 'hex') 210 0\ntheta ('theta',) 46 0\n"
+  },
+  {
+   "entry": "bare_square.py",
+   "args": [],
+   "code": 0,
+   "seconds": 0.46,
+   "output": "Counter({'layouts': 3936})\n"
+  },
+  {
+   "entry": "verify_bare_square.py",
+   "args": [],
+   "code": 0,
+   "seconds": 0.95,
+   "output": "Short turn position, available C16 mate counts, layouts\n(0, (2,)) 1312\n(1, (2,)) 1312\n(2, (2,)) 1312\nTotal 3936\n"
+  },
+  {
+   "entry": "check_heavy_ring.py",
+   "args": [],
+   "code": 0,
+   "seconds": 0.07,
+   "output": "pairs=2, ring=36, deficits=232, partial order=304, cubic completion order=141056\npairs=3, ring=48, deficits=342, partial order=450, cubic completion order=307800\npairs=7, ring=114, deficits=800, partial order=1052, cubic completion order=1683200\n"
+  },
+  {
+   "entry": "prism_leaf.py",
+   "args": [],
+   "code": 0,
+   "seconds": 0.23,
+   "output": "Counter({'enumerated': 45, 'girth>=5': 5})\n"
+  },
+  {
+   "entry": "bridge_caps.py",
+   "args": [],
+   "code": 0,
+   "seconds": 2.86,
+   "output": "240 140 {2: 116, 1: 24} optimal 0\n"
+  },
+  {
+   "entry": "bridge_caps.py",
+   "args": [
+    "--all-cuts"
+   ],
+   "code": 0,
+   "seconds": 2.16,
+   "output": "{41: 60, 39: 42} 30158 found 0\n"
+  },
+  {
+   "entry": "bridge_ring.py",
+   "args": [],
+   "code": 0,
+   "seconds": 0.25,
+   "output": "vertices 2730 edges 4095 global minimum defects 650 designated pairs 2080 two-join lengths [140, 142, 144, 146, 148, 150, 152, 154, 156, 158, 160, 162, 164, 166, 168, 170, 172, 174, 176, 178, 180, 182, 184, 186, 188, 190, 192, 194, 196, 198, 200, 204, 208]\n"
+  },
+  {
+   "entry": "verify_bridge_ring_json.py",
+   "args": [],
+   "code": 0,
+   "seconds": 0.2,
+   "output": "simple connected cubic graph, girth >= 5; 2730 vertices, 4095 edges\nminimum cap defects by port parity [9, 10] ; minimum piece 10\nglobal optimum: 650 defects and 3445 crossing edges\nfull reference crossing spectrum [6, 10, 14, 18, 20, 22, 24, 26, 28, 30, 34, 38, 130]\nall 2080 designated pairs: exactly 33 lengths, from 140 to 208\nsimple C256 loses monochromatic edges [(1, 153), (3, 193), (5, 233), (7, 273)]\nnew monochromatic edges in alternative optimum [(0, 1), (2, 3), (4, 5), (6, 7)]\n"
+  },
+  {
+   "entry": "one_two.py",
+   "args": [
+    "16"
+   ],
+   "code": 0,
+   "seconds": 17.24,
+   "output": "4 1 {}\n6 2 {}\n8 5 {}\n10 19 {'raw': 1}\n12 85 {}\n14 509 {}\n16 4060 {}\n"
+  },
+  {
+   "entry": "check_profiles.py",
+   "args": [],
+   "code": 0,
+   "seconds": 1.75,
+   "output": "4 0 0 []\n6 0 0 []\n8 0 0 []\n10 1 0 [['IsXP?cI@W', 818]]\n12 0 0 []\n14 0 0 []\n16 0 0 []\n"
+  },
+  {
+   "entry": "TriangleTransfer.lean",
+   "args": [],
+   "code": 0,
+   "seconds": 1.63,
+   "output": "'Erdos64.TriangleTransfer.subset_interval' depends on axioms: [propext, Quot.sound]\n'Erdos64.TriangleTransfer.physical_interval' depends on axioms: [propext, Quot.sound]\n'Erdos64.TriangleTransfer.induced_edge_bound' depends on axioms: [propext, Quot.sound]\n"
+  },
+  {
+   "entry": "PortBudget.lean",
+   "args": [],
+   "code": 0,
+   "seconds": 1.94,
+   "output": "'Erdos64.PortBudget.close_interval' depends on axioms: [propext, Quot.sound]\n'Erdos64.PortBudget.dyadic_in_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos64.PortBudget.retained_edge_count' depends on axioms: [propext, Quot.sound]\n'Erdos64.PortBudget.packed_cap_budget' depends on axioms: [propext, Quot.sound]\n"
+  },
+  {
+   "entry": "verify_strip_eliminations.py",
+   "args": [],
+   "code": 0,
+   "seconds": 4.18,
+   "output": "strip_language.json: all 289 local implications passed. {1: Counter({'matchings': 441, 'bands': 238, 'dyadic_constraints': 94, 'dfs_nodes': 20, 'words': 15, 'matching': 15, 'meeting_budgets': 4}), 2: Counter({'matchings': 5290, 'dyadic_constraints': 1060, 'bands': 1051, 'meeting_budgets': 271, 'dfs_nodes': 205, 'words': 50, 'matching': 50}), 3: Counter({'matchings': 13747, 'dyadic_constraints': 3376, 'meeting_budgets': 1738, 'bands': 1652, 'dfs_nodes': 746, 'words': 144, 'matching': 144}), 4: Counter({'matchings': 7262, 'dyadic_constraints': 1888, 'meeting_budgets': 1240, 'bands': 812, 'dfs_nodes': 428, 'words': 80, 'matching': 80})}\nall_prism_language.json: all 795 local implications passed. {1: Counter({'matchings': 1567, 'bands': 1107, 'dyadic_constraints': 381, 'words': 244, 'rectangle': 180, 'dfs_nodes': 88, 'matching': 64, 'meeting_budgets': 20}), 2: Counter({'matchings': 12160, 'bands': 3340, 'dyadic_constraints': 2707, 'meeting_budgets': 708, 'dfs_nodes': 674, 'words': 245, 'matching': 183, 'rectangle': 62}), 3: Counter({'matchings': 23468, 'dyadic_constraints': 4895, 'bands': 2647, 'meeting_budgets': 2137, 'dfs_nodes': 1062, 'words': 226, 'matching': 202, 'rectangle': 24}), 4: Counter({'matchings': 7262, 'dyadic_constraints': 1888, 'meeting_budgets': 1240, 'bands': 812, 'dfs_nodes': 428, 'words': 80, 'matching': 80})}\nlong_strip_language.json: all 1107 local implications passed. {1: Counter({'matchings': 1567, 'bands': 1107, 'dyadic_constraints': 381, 'words': 244, 'rectangle': 180, 'dfs_nodes': 88, 'matching': 64, 'meeting_budgets': 20}), 2: Counter({'matchings': 12160, 'bands': 3340, 'dyadic_constraints': 2707, 'meeting_budgets': 708, 'dfs_nodes': 674, 'words': 245, 'matching': 183, 'rectangle': 62}), 3: Counter({'matchings': 23468, 'dyadic_constraints': 4895, 'bands': 2647, 'meeting_budgets': 2137, 'dfs_nodes': 1062, 'words': 226, 'matching': 202, 'rectangle': 24}), 4: Counter({'matchings': 7262, 'dyadic_constraints': 1888, 'meeting_budgets': 1240, 'bands': 812, 'dfs_nodes': 428, 'words': 80, 'matching': 80}), 5: Counter({'matchings': 43969, 'dyadic_constraints': 9195, 'meeting_budgets': 2882, 'bands': 1980, 'dfs_nodes': 879, 'words': 129, 'matching': 129}), 6: Counter({'matchings': 53512, 'dyadic_constraints': 12650, 'meeting_budgets': 7182, 'bands': 1808, 'dfs_nodes': 1302, 'words': 182, 'matching': 182}), 7: Counter({'matchings': 100, 'meeting_budgets': 70, 'dyadic_constraints': 42, 'dfs_nodes': 12, 'bands': 3, 'words': 1, 'matching': 1})}\nopen-word independent check {'reachable_states': 558, 'transitions': 2721, 'longest': 15, 'word_counts': {0: 1, 1: 27, 2: 125, 3: 429, 4: 1193, 5: 2623, 6: 5029, 7: 8427, 8: 12565, 9: 15560, 10: 14130, 11: 9504, 12: 4736, 13: 1666, 14: 256, 15: 12}}\n"
+  },
+  {
+   "entry": "verify_closures.py",
+   "args": [],
+   "code": 0,
+   "seconds": 0.66,
+   "output": "2 {'True,not_bipartite': 15, 'True,4': 9, 'True,8': 2}\n3 {'False,not_bipartite': 23, 'True,4': 18, 'False,4': 12, 'True,not_bipartite': 30, 'True,8': 5, 'False,8': 6}\n4 {'False,4': 12, 'True,not_bipartite': 18, 'False,not_bipartite': 16, 'True,8': 16, 'False,8': 8}\n5 {'False,not_bipartite': 30, 'True,8': 50, 'False,8': 20, 'True,not_bipartite': 10}\n6 {'False,8': 38, 'True,not_bipartite': 38, 'False,not_bipartite': 12, 'True,8': 12}\n7 {}\n"
+  }
+ ],
+ "json_tables_compared_after_replay": 32,
+ "json_differences": [],
+ "verified_commands": 32
+}

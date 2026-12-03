@@ -1,0 +1,11 @@
+# Four-terminal path lengths on the archived crossing graph
+
+The independent verifier reads the final physical graph in `../physical_dichotomy/completion_results.json`. Its connected crossing subgraph T has 40 vertices, 50 edges, and 20 degree-two sites. For each four-site set S, xor the spanning-tree paths from a fixed root to the four sites. This is one edge set whose odd boundary equals S. Adding each of the 2¹¹ binary cycle-space elements enumerates exactly all edge sets with this boundary.
+
+In each such edge set the four sites have degree one because they have degree two in T. Every other nonisolated site has degree two because T is subcubic. The verifier traces the two path components from their ends and discards the choice if any edge remains on a disjoint circuit. For a prescribed pair of exterior ears, either of the two internal pairings different from the ear pairing gives one simple cycle when glued to the two private ears. The counted lengths are the numbers of internal edges only.
+
+Of the 80 same-color pairs of marked sites with no common neighbor, there are 2,600 unordered pairs of disjoint candidate edges. All admit internal length 30, yielding a simple C32 when the two candidate edges are joined. Their exact dyadic spectra including the two joining edges are {4,8,16,32} in 13 cases, {8,16,32} in 517, {16,32} in 2,024 and {32} in 46.
+
+Across all 14,535 unordered four-terminal ear pairings, group by how many ears have unlike-colored endpoints. For zero such ears (3,285 cases), the common internal lengths are exactly 18,20,…,30. For one (7,200 cases) they are 19,21,…,29. For two (4,050 cases) they are 20,22,…,28. If all four terminals have the same color the intersection improves to the even lengths 18 through 34. These statements concern arbitrary private ears on four distinct sites. Only the 2,600 candidate-edge cases impose same-colored endpoints and the no-common-neighbor test on both proposed single-edge mates.
+
+Run `python verify_affine_pairs.py` in this directory. Its inputs are the physical edge lists; it checks the producer's candidate counts only after independently computing all spectra. The classified intersections appear in `verify_affine_pairs.json` and the captured output in `verify_affine_pairs.log`.

@@ -1,0 +1,13 @@
+# Marked physical length tests
+
+In the fixed 16-by-16 reciprocal type table, the 13 independent binary socket permutations in `socket_table_full.json` give 8192 labeled configurations. Direct binary rank is full for 992. Exactly 27 are also square-free. This enumerates the indicated table only. The six configurations of type (16,16,0), including word 835, have physical conformal two-mate 16-cycles even though the scalar matching-distance polynomial detects no dyadic coefficient. For the 272-vertex donor the independent cycle-and-complement-minor calculation finds two conformal 16-cycles and a zero scalar coefficient at that length. The original edge-variable detector in ConformalLinkages.md retains more information. Files: `socket_switch_ball.py --full-table`, `marked_dimer_polynomial.py`, `marked_dimer_polynomial.jsonl`.
+
+Of 54 directed projections of the 27 square-free invertible configurations, 38 yield simple 3-connected L. In 24 of these all four socket choices admit a marked dyadic in K. In the other 14 exactly one mixed choice fails. For example word zero, reverse orientation, sockets 8 and 14, has complete marked length set {6,7,9,10,11,12}. Both choices with homogeneous contact type succeed in all 38 orientations. The enumeration in `active_marked_census.py` tests every simple path closing at f and actually using e. These underlying configurations have other dyadics.
+
+The distinct check `marked_factor_routes.py` runs in the physical vertex set of the active projection, including both real mates. It deletes the Y mate, enumerates simple paths between its ends using the X mate, and restores the Y mate. A budget limits the number of visited midpoint rows from a specified color class. Half-traversing such a midpoint to a chosen contact costs one visit. Every saved dyadic certificate is checked against the original edges in original orientation. Reproduce the four-donor record with
+
+```
+python work/shore_push/marked_factor_routes.py mutual_realization.json second_palette_64461.json second_palette_64522.json mutual_girth10.json
+```
+
+With both passive sockets selected, at most one α midpoint suffices in all eight orientations. With zero α midpoints the only successes at that choice are a physical C16 in the reverse 32-vertex donor and a nondyadic C76 in the forward 272-vertex donor (the latter is a successful linkage only). In the forward 272-vertex donor the two passive sockets are on one 70-edge αβ ring. Even admitting two γ midpoint visits produces no dyadic at that contact choice in this αβ experiment. See `marked_factor_routes.jsonl`. The all-nine-sector counterexamples already preclude a universal argument using only a single ordinary two-by-two sector.

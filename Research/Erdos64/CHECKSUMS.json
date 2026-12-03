@@ -1,0 +1,236 @@
+[
+  {
+    "path": "Erdos64_Research_Checkpoint.zip",
+    "bytes": 175670255,
+    "sha256": "b242719cea12e8f667873063e6427631e6efdf6c5927ce2292c245a302bec4a7",
+    "parts": [
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part001",
+        "bytes": 4194304,
+        "sha256": "0257bee30493cc3b0401a034cf28fd921960427be00b999e73249376020120d3"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part002",
+        "bytes": 4194304,
+        "sha256": "a806e3605f150e9ee53dcf1b492471935d09fd70f84ef65a08f0564777152da6"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part003",
+        "bytes": 4194304,
+        "sha256": "ab4d9706adf5a649dce8286cca6e50acfd80f598c5691ad7448fd647c9cbe980"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part004",
+        "bytes": 4194304,
+        "sha256": "9719cf21707b0fbee1530fd7bd24b3b0fa4478a59218903677ea2ff6b1b467dc"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part005",
+        "bytes": 4194304,
+        "sha256": "84262a9eab4e5d0df10cefdc91947b71353da1aa08b16674f71b191e38fd1c1b"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part006",
+        "bytes": 4194304,
+        "sha256": "5d7997b654b672fab0c75d63eaf3fe572d0b17f8d997ee583fa86db41e6400b3"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part007",
+        "bytes": 4194304,
+        "sha256": "5e00df420c185e0bcef981a41487f7768af5a64b0a9bddb8836c255bf652d3ce"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part008",
+        "bytes": 4194304,
+        "sha256": "644e6562b5d1d7ddfff3c1589914f282c832b2d6bbede0f673715b39e054ae9f"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part009",
+        "bytes": 4194304,
+        "sha256": "10e7e90293566cef6531844b28621bb68c6fe1a0db33f63baef3c8d1a01c4a9c"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part010",
+        "bytes": 4194304,
+        "sha256": "494f1438bb8577c628279c4e1cbf1a0d555307cfe98d0372e5ef48503bda19e2"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part011",
+        "bytes": 4194304,
+        "sha256": "173c8edd1c45fa60caa7674b6c945ae4c6f1ffaf5a338ce509157cecd0fbee02"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part012",
+        "bytes": 4194304,
+        "sha256": "6e3091653178ae506bf7d3ba1d380336eefe813666df3adc5157fd03a6c4ff92"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part013",
+        "bytes": 4194304,
+        "sha256": "38b5db388071d545fa40cf28413d0a81c5807948a5812475d29af92b1b34851e"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part014",
+        "bytes": 4194304,
+        "sha256": "d207297ea79373f6e42f26c87da3c1963c3a9abc1a88d7ddf799fcb904661655"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part015",
+        "bytes": 4194304,
+        "sha256": "241eee1fc6d805c7af4fadc72d3719a209754e33c0f8daf8f88cc73ef59cc6ca"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part016",
+        "bytes": 4194304,
+        "sha256": "9386d8912073cc1861b573119f0e96f66e692c9bdcf0137049a3cc555d71a204"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part017",
+        "bytes": 4194304,
+        "sha256": "b22bbebd7af64422347608ba76fb2b9949b2746833889de54d11435058aad696"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part018",
+        "bytes": 4194304,
+        "sha256": "484ef8b3bf0df1fadc87c56cbc1c377edc19931f5ef6ca112ddb9bb06d4ec409"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part019",
+        "bytes": 4194304,
+        "sha256": "ae3eb020ea5a504adabf5098d76be6bf5c5aa5e9e2d451de9c8638790ee249d4"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part020",
+        "bytes": 4194304,
+        "sha256": "59a2811fc831926c9fa91f7de067c7eb98af42681a93d91f195696ff0159eee8"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part021",
+        "bytes": 4194304,
+        "sha256": "5526320c48eda887b6f72d3e849bc097e54c2c9f2791cd3ef1924411c2512aca"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part022",
+        "bytes": 4194304,
+        "sha256": "850a4d42f00703d7019eb0206d2fbd3a194ebb7d906426323042dbb57d33ca16"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part023",
+        "bytes": 4194304,
+        "sha256": "7bacb2e7d62954041e9eedfe2750f448ec88ec5e3ca9d8baf4dabe1c35ddb195"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part024",
+        "bytes": 4194304,
+        "sha256": "78f14f15c596aa92161dcb1cc825b95fb55a233e63cad4d88816e3a4cf5e3652"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part025",
+        "bytes": 4194304,
+        "sha256": "b09435facd5c90d0721b49df171a7548d9def2615e056f70a8b367d004ba03b0"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part026",
+        "bytes": 4194304,
+        "sha256": "e893d2a0d7b2f7867cb3276ea640a5d8f7cfa30e08ad76e7cb0586d5d2871663"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part027",
+        "bytes": 4194304,
+        "sha256": "c8d5240cf2c11f0e49632b9bfcfd7ea168b37f326ca60c46385cceb254872662"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part028",
+        "bytes": 4194304,
+        "sha256": "0019c5acc1d40edb778678964adcf1c3bfb7d62e31aa50b2d5deb9b4169d36d1"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part029",
+        "bytes": 4194304,
+        "sha256": "5ab1bcff10c3680396789157cbe8553ee5c503a2c37555c653f59611f383a217"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part030",
+        "bytes": 4194304,
+        "sha256": "80664e692da104f7f32665721a1ec79ba5c9e58e8aa3f32b12212e7c61c892e6"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part031",
+        "bytes": 4194304,
+        "sha256": "01cc52a804fe2f60d665432e56888de2432da171b459053bf2cf456c633311b5"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part032",
+        "bytes": 4194304,
+        "sha256": "696a2d28df328630782ab7bad0f5875b550291acdf6df0e8890a0a13688f4066"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part033",
+        "bytes": 4194304,
+        "sha256": "b7efcaf9791d0d75a90cda5b6dbf98feb13595a689f626f7dd38d36dc276d0fc"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part034",
+        "bytes": 4194304,
+        "sha256": "91ae139999b1047d4fe7e4224ab824ab33ab777f70da37b2cd3cafeb0a716338"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part035",
+        "bytes": 4194304,
+        "sha256": "7fd5b2c15f68d76725949777eb4ad6cd91ba5ef5f0fa9363e627c80b777d6f8c"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part036",
+        "bytes": 4194304,
+        "sha256": "0585069807c830b923305f8fe11bfa3e4416acab824a57b1e95d921e718b46e2"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part037",
+        "bytes": 4194304,
+        "sha256": "0f933c411eb28e039a7548e35dc789d192c9c8c441bb7c232be217ac36228969"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part038",
+        "bytes": 4194304,
+        "sha256": "9a10dc7bd6bcb1ff58fc9e983daa33826ae758e6e139f6c9feed4d2c536f7dab"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part039",
+        "bytes": 4194304,
+        "sha256": "d29f6b85cf3084c0f30598a5c862cbd391244b7256e92fb4af32d65d48f61bdf"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part040",
+        "bytes": 4194304,
+        "sha256": "6a153223cbc797f777cbe660e38d470dee9720e42f9c4230fbe5f1fd1d12f70c"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part041",
+        "bytes": 4194304,
+        "sha256": "f908ad65f8c8a49ed25163d20bc7e7a5c1aa1907b4f9deb30080eef8e07ff94a"
+      },
+      {
+        "path": "Erdos64_Research_Checkpoint.zip.part042",
+        "bytes": 3703791,
+        "sha256": "8ee0207627aa9d17e34a882b502b8fba76c40144ec6d347cb9aeea725c736f5c"
+      }
+    ]
+  },
+  {
+    "path": "Erdos64_Research_Updates.zip",
+    "bytes": 4703977,
+    "sha256": "f4a53940e49a4dae466c048c7cf19654e2975aa35569ca80ff6f791ceafc035c",
+    "parts": [
+      {
+        "path": "Erdos64_Research_Updates.zip.part001",
+        "bytes": 4194304,
+        "sha256": "e9bd2d075383f3b21f61eb1094bf80b5a4ce7b113f3a3e2fdc2c5714cb0cb3da"
+      },
+      {
+        "path": "Erdos64_Research_Updates.zip.part002",
+        "bytes": 509673,
+        "sha256": "812ef1c789f1a965bacd4c5b8b29037b3e23d601a17cd7bf91ffa65f085c22df"
+      }
+    ]
+  }
+]

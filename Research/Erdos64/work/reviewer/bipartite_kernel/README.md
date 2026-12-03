@@ -1,0 +1,7 @@
+# Bipartite descent for Erdős problem 64
+
+`BipartiteDescent.lean` is the standalone source. Its imports are all from Mathlib. The theorem `ParityDescent.smaller_minDegree_counterexample` takes a finite bipartite simple graph with minimum degree at least three and no dyadic simple cycle. It produces a strictly smaller finite simple graph with the same minimum-degree and cycle-avoidance properties. `ParityDescent.all_graphs_iff_nonbipartite` applies strong induction to identify the remaining nonbipartite case.
+
+`RoutedPairs.lean` connects the polynomial weights to the exact incident edge count. `GeneralDescent.lean` constructs and bounds the new graph. `GraphWrapper.lean` extracts three neighbors in the opposite part and states the result using Mathlib's `SimpleGraph.IsBipartite` and `SimpleGraph.minDegree`. `Reduction.lean` gives the induction. The sources inherit the two-edge lift and bridge-double lemmas from `work/parity/Combined.lean` and the polynomial existence theorem from `work/parity/PolynomialRouting.lean`.
+
+Run `python work/reviewer/bipartite_kernel/check.py` from the workspace. The script reads the toolchain selected by `work/mathlib4/lean-toolchain` and checks each module and the standalone source. The mixed degree-factor existence statement is also a specialization of Alon–Friedland–Kalai (1984), Appendix Theorem A.4. [Author's copy](https://web.math.princeton.edu/~nalon/PDFS/Publications/Regular%20subgraphs%20of%20almost%20regular%20graphs.pdf)

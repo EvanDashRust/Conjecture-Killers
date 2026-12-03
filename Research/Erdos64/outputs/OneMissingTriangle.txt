@@ -1,0 +1,85 @@
+Erdős #64 for a Hamiltonian cubic triangle expansion with one missing triangle
+Research checkpoint, 2026-11-28
+
+Theorem. In the triangle expansion of any finite simple cubic Hamiltonian
+graph H, leave an arbitrary one of its vertices w unexpanded. The resulting
+finite simple cubic graph has a simple cycle of length 2^k for k>=2.
+
+This includes graphs with an induced claw at w. The proof uses the fact
+that w is the only omitted triangle, and makes no assumption on its
+location in the Hamiltonian cycle.
+
+For a simple s-cycle of H, let e equal one if it contains w, zero otherwise.
+Its lifts realize every integer from 2s-e to 3s-2e: in each visited
+triangle independently take a one-edge or a two-edge path. In particular
+[2s,3s-2] is always attained. Suppose the expanded graph has no dyadic
+cycle. Then H has no square, and every triangle in H contains w, since
+a triangle avoiding w lifts to an 8-cycle. Distinct triangles through w
+in a cubic graph share an edge and give a square. Thus H has at most one
+triangle.
+
+Put n=|V(H)|, an even integer. Let P be the largest power of two strictly
+below n (if n is itself a power, its Hamiltonian cycle already lifts to
+2n). The absence of a lift of 4P on the Hamiltonian cycle implies
+3n-2<4P, or n<=floor((4P+1)/3). When P<=8, this gives n<=10 and the
+expanded cubic graph has at most 28 vertices. The independently published
+cubic verification through order 48 suffices in these finite cases:
+https://arxiv.org/abs/2609.28594.
+
+Take a shortest cycle C of H with length L>P. The Hamiltonian cycle
+ensures one exists. An active start is a vertex of C with an off-cycle
+ear of length c=1 or 2 strictly shorter than either of its two C-arcs.
+Every inactive start needs an external neighbor. If two inactive starts
+use the same external neighbor, their cyclic separation is one or two,
+since otherwise the two-edge path is a proper ear. Separation two
+creates a square. The one possible triangle therefore accounts for at
+most one duplicated choice: a triple duplication would require three
+pairwise consecutive vertices on C. Thus at least 2L-n-1 starts are
+active, strictly more than L/2 for P>=16.
+
+Write A=P/2+1, B=floor((2P+1)/3), and W=B-A. For a proper ear of
+clockwise span s, both daughter cycle lengths s+c and L-s+c are less
+than L and hence at most P. Any daughter at most P must be at most B:
+otherwise its guaranteed lift interval contains 2P. If one daughter
+were at most P/2, its upper bound would improve to (P+1)/3 by the same
+argument with target P. The two bounds would sum to at most P+2/3,
+contrary to the exact sum L+2c. Both daughters therefore lie in [A,B].
+
+Choose one ear for each active i, and write its far endpoint as
+i+L/2+d_i around C. We have |d_i|<=W/2. For any two active starts
+i and i+x, as long as x>W and L/2-x>W/2, their contacts alternate.
+A common middle would itself form a proper two-edge ear at displacement
+x (the shifts below are strictly between 2 and L-2), contrary to the
+same offset bound. Thus the resulting two-ear cycle is simple. Its
+length is
+
+    2x-L+u_i+v_(i+x),
+    u_i=L/2+c_i-d_i,   v_j=L/2+c_j+d_j,   A<=u_i,v_j<=B.
+
+Any such cycle between B+1 and L-1 contradicts the hypothesis: up
+through P it lifts to 2P, and above P it violates minimality of L.
+
+If P=2 modulo 3, take x=floor((P+L-2B)/2). Two active starts at the
+required separation exist by strict majority. The lower length bound
+P-2W-1 is at least B+1, and the upper bound is P. This follows by
+writing P=6q+2, A=3q+2 and B=4q+1.
+
+If P=6q+4, then A=3q+3, B=4q+3, W=q. If L is even, choose
+x=(P+L-2B)/2. The two-ear length lies in [P-2W,P]=[B+1,P].
+If L is odd and at least P+3, round this same half-integer up instead.
+The new length lies in [B+2,P+1] and is strictly less than L.
+
+Only L=P+1 and P=6q+4 remain. Let x=floor((P+L-2B)/2). For this
+shift the possible range is [B,P-1]; the only way to avoid the
+contradiction is u_i=v_(i+x)=A. For shift x+1 the range is [B+2,L];
+the only escape is u_i=v_(i+x+1)=B. All shifts used above obey
+x>W and L/2-x>W/2: even the larger of the two shifts has half-length
+margin W+1/2. In this last case n is even, so n<=(4P-4)/3. The
+number of active starts is at least 2L-n-1>2L/3. Consequently the
+three translates specifying active starts at i,i+x,i+x+1 have a common
+member (sum of complement sizes < L). Both demands would hold for
+the same u_i, although A<B for P>=16. This finishes the proof.
+
+The fixed-one-omission argument has received an independent hand audit.
+The new auxiliary calculation is distinct from the graph-level Lean
+formalization of the bipartite descent.

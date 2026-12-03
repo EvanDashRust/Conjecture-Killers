@@ -1,0 +1,25 @@
+# Weighted cycles constrain real terminal paths and both mate edges
+
+Let F be a finite simple 3-connected cubic graph. For two different specified edges and a vertex set U disjoint from their endpoints, a simple cycle through both edges visits at least the ceiling of |U|^(4/5) vertices of U if the edges meet, and at least the ceiling of c|U|^(4/5) otherwise, where c=1/(8^(4/5)−6^(4/5)). This is Theorem 1.1 with the indicator weight of U. Three-connectivity eliminates every two-edge cut. Vertices known independently to be on the cycle can be added to this count if they are outside U. [Liu, Yu and Zhang, Theorem 1.1](https://arxiv.org/pdf/1708.08865#page=2)
+
+In the exact cubic two-mate configuration of CyclablePorts.md, use its proved simple cubic 3-connected torso T, obtained by suppressing the two spare sites only. The two distinct mates are disjoint actual edges of T. Both are on a physical simple cycle with any three prescribed nonsuppressed ordinary vertices, since c times 3^(4/5) exceeds two. For any U of m such sites there is a two-mate physical cycle covering at least ceil(c m^(4/5)) of U. Expanding a suppressed edge restores its private interior, including its exact length. Deleting both mates from this one cycle gives the simultaneous disjoint crossing paths. Their total length is the physical cycle length minus two. The weight bound controls coverage, leaving its exact dyadic length open. Repeatedly weighting the uncovered sites covers m sites with at most ceil(5 m^(1/5)/c) such cycles. If x decreases by at least cx^(4/5), x^(1/5) decreases by at least c/5 by concavity.
+
+For a cubic-interior two-pole H with simple 3-connected cap F=H+st, adjacent prescribed edges st,su force s,t,u. Removing st from their common cycle gives a simple s–t path. If d=dist_H(s,t)≥4, the two H-neighbors of t are disjoint from s,t,u. Every such path visits at least one of those two as well. Weight the other n−5 vertices at one and these five at zero. The longest terminal length b satisfies
+
+    b ≥ 3 + ceil((n−5)^(4/5)).
+
+The estimate applies with either first incidence prescribed. For d≤3 use the simpler b≥2+ceil((n−3)^(4/5)). If b≤2d and d≤8, the first inequality gives n≤5+13^(5/4)<30 for 4≤d≤8 (13^5<25^4), and the second covers d≤3. The order of a cubic-interior two-defect pole is even, hence n≤28. The archived exhaustive physical search at those orders excludes all connected such poles without C4, C8 or C16. Consequently the strict-ratio cubic ring construction with a 3-connected cap needs terminal distance at least nine. The enumeration dependency is the saved two_port_check.log in ../physical_dichotomy/atom_replay, whose n=28 line reports 28,204,774 visits and zero completions.
+
+More generally put zero weight on any family of complete distance layers from s along with the forced sites s,t,u. For each selected nonempty layer strictly between the terminals, disjoint from the forced sites, every tested path contributes at least one additional distinct vertex outside its positive weight. Thus the full vertex distribution across layers can exclude narrowness even when n alone does not. The same argument with unit weight on four specified ordinary sites gives a simple s–t path with either specified first incidence containing all four, as 4^(4/5)>3.
+
+All these applications require the actual cubic torso or cap. Subdivision lengths in the mate application are restored only after a simple cycle has been found. The theorems in this note have written deductions from the cited result and no new formal graph-level proof.
+
+## Forced short-cycle packing along a geodesic
+
+Fix a geodesic of length d in H. At indices r+1, r+1+(2r+1), ... up to d−r−1 take radius-r balls. The balls are pairwise disjoint because all subintervals of a geodesic are shortest paths. They exclude the two terminals. There are J=max(0,1+floor((d−2r−2)/(2r+1))) balls. If one is acyclic it has exactly 3·2^r−2 sites by the cubic degree condition at distances below r. If it is cyclic, a nontree edge of a breadth-first tree gives a physical cycle of length at most 2r+1. Thus there are at least
+
+    J − floor(n/(3·2^r−2))
+
+vertex-disjoint such short cycles in the prescribed balls. For narrow b≤2d, n≤5+(2d−3)^(5/4). At r=ceil((1/4+ε)log₂ d) the error term is o(d/log d), so asymptotically a 1−o(1) fraction of these separated balls contains a cycle. In particular unlimited girth growth beyond (1/2+ε)log₂ d excludes narrowness for all sufficiently large d. This concerns physical cycles regardless of parity.
+
+Mark one vertex of each found rim. A single physical terminal path with either specified first incidence visits at least the ceiling of the number of marks to the power 4/5. At a visited rim a cubic internal path vertex shares at least one rim edge, hence the path has at least two contacts. If a known subfamily has odd length, its own set of marks can be used instead. The extreme-contact replacements and interlacement bounds in InterlacedRimMenus.md then apply with their stated contact counts. This argument does not force an odd rim in every ball or force the gains to occur next to a prescribed dyadic.

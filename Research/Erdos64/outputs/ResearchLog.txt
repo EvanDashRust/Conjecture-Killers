@@ -1,0 +1,712 @@
+Erdős Problem 64 | research log | resumed 2026-11-28
+
+Target and baseline
+
+The target is Erdos64.erdos_64 in FormalConjectures/ErdosProblems/64.lean
+at google-deepmind/formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53.
+For every finite simple undirected graph of minimum degree at least 3, it
+requires a simple cycle of length 2^k for k >= 2.
+
+The workspace root is
+C:/Users/taite/Documents/Codex/2026-11-28/read-https-lefttosolve-com-p-erdos64
+and has no Git metadata. Its dependency work/mathlib4 is a clean shallow
+Git checkout of https://github.com/leanprover-community/mathlib4.git on
+detached HEAD 0df444a360eaa60ab8c11dca51a86af692955474. There were no
+staged or unstaged changes there. The single available commit is
+"chore: bump toolchain to v4.33.1". There is no #64 research branch.
+No checkout or reset was used during recovery.
+
+The last prior work was the 18:43 local-time Mathlib cycle adapter and
+axiom replay, after the polygon classification. Source components, scripts,
+and both audit files remain under work/. The final combined deliverables
+were outputs/HeptagonCycles.lean and outputs/PolygonLifts.lean. Replays:
+
+  From the workspace root:
+  lean +leanprover/lean4:v4.33.1 outputs/PolygonLifts.lean
+  lean +leanprover/lean4:v4.33.1 work/PolygonLiftsAudit.lean
+  From work/mathlib4:
+  lake env lean ../../outputs/HeptagonCycles.lean
+  lake env lean ../HeptagonCyclesAudit.lean
+
+All four commands succeeded again this session. PolygonLifts.classification
+and HeptagonFan.cycle_eight_or_sixteen use propext, Classical.choice and
+Quot.sound. HeptagonFan.three_routes_can_fail uses propext and Quot.sound.
+The files contain no proof placeholders.
+
+Exact scope of the old reduction. Replace every vertex of an n-regular
+simple quotient by a disjoint n-gon, bijectively assigning incident edges
+to attachment vertices. The full expansion is cubic. On a fixed simple
+quotient cycle, an oriented port distance d gives arc contributions d+1
+or n-d+1 including the next external edge. Choices on different polygons
+are independent. The lifted cycle is simple because each polygon occurs
+once and each chosen arc is simple. The theorem PolygonLifts.classification
+checks that every choice of port positions admits some power-of-two total,
+for every dyadic quotient cycle, exactly for n=3 and n=5. It formalizes
+the length model. HeptagonFan.cycle_eight_or_sixteen is an actual Mathlib
+Walk.IsCycle theorem requiring six disjoint 7-cycles linked as K_{2,4}.
+Minimum degree three alone implies neither a polygon factor nor that fan.
+
+Published coverage used during this session: Ducoffe and Dumitru,
+https://arxiv.org/abs/2609.28594, Theorem 5.1: all graphs through order 40,
+cubic through 48, bipartite through 66. Their Theorem 3.8 excludes uniform
+dyadic subdivisions of minimum-degree-three graphs in a smallest general
+counterexample. That theorem does not produce the subdivision.
+
+Binary descent on cubic bipartite graphs (mathematical proof, first pass)
+
+Let G be cubic bipartite with m vertices on each side, B its incidence
+matrix, rows the right vertices. If B is singular over F_2, take nonzero x
+in its kernel. Otherwise solve Bx=e_r at any one right vertex. Let S be the
+support. Each ordinary row meets S in zero or two columns. Route its pair
+through that row. The exceptional row, if present, has one or three members;
+discard one incidence and pair the remaining two when there are three.
+Make a graph Q on S with one edge per routed pair. Parallel edges exhibit
+a simple C4 in G. There are no loops, and different edges use different
+middle vertices. Without parallel edges, Q is cubic except for at most
+one vertex of degree two. Each simple cycle of Q lifts to a simple cycle
+of twice its length: its selected columns and its middle rows belong to
+opposite parts. Counting incidences gives 3|S| <= 2m+1. If there is a
+degree-two vertex, join the deficient vertices in two disjoint copies of Q
+by one bridge. The resulting graph is cubic; every cycle lies in one copy.
+Hence a hypothetical cubic bipartite counterexample gives a cubic
+counterexample on at most 2|S| < 2m vertices (m>=3). It follows that a
+smallest cubic counterexample must be nonbipartite. The construction alone
+does not iterate on an arbitrary nonbipartite output.
+
+Immediate finite consequences of Theorem 5.1. In the singular case |S|
+is even and 3|S|<=2m, so every singular cubic bipartite graph on at most
+148 vertices is covered by the cubic bound 48. In the invertible case
+|S| is odd, and for 2m<=72 the double has at most 46 vertices.
+
+Next attack: test unrestricted cubic adjacency matrices over F_2 for a
+nonempty independent support with syndrome zero or one. Independence is
+essential to the direct path-lifting proof. If exact examples defeat that
+claim, classify internal cycles in the selected support and try another
+kind of reduction. A separate construction search uses vertex
+identification to introduce degree-four vertices.
+
+First adversarial test and change of scale
+
+work/parity/parity_search.py performs exact binary Gaussian elimination and
+enumerates every solution coset, with an explicit nullity limit recorded
+as a skip rather than a negative result. For Exoo's 78-vertex graph
+(exoo_g78_correct.g6 from https://doi.org/10.5281/zenodo.22180583),
+the adjacency kernel has dimension two. Of the 171 nonzero solutions
+with syndrome of weight zero or one, none has independent support.
+The minimum number of edges induced by a support is five. The graph6
+file's SHA256 is C105A5324D596C3EEEC01B5BE2C87FA8E11C57B88BF2ED665A96C1C97094F333.
+An independent reviewer obtained the same qualitative obstruction on
+six of the eighteen 58-vertex cubic girth-nine cages. In a general cubic
+graph, A is alternating over F_2. Thus if Ax=e_b, then x_b=x^TAx=0.
+The support induces isolated vertices and disjoint cycles. Using a
+selected vertex both as a branch and as the midpoint of another edge
+can make a projected walk repeat it. On a cycle of length 2^k+4, k>=4,
+put a triangle on each alternate edge, retaining the original edge.
+Complete by matching the new vertices. The original cycle is a kernel
+support; its step-two quotient is a prism with squares. Its used
+physical subgraph has only triangles and cycle lengths from 2^k+4
+through 3(2^k+4)/2, hence has no dyadic cycle. The remaining matching
+edges are outside that projection. This invalidates unrestricted lifting.
+
+The next test varied the subdivision length to t=4 and 8. The SAT
+encoding in work/parity/uniform_core.py assigns each used vertex a
+distance from 0 to t/2 from its nearest branch on its selected path.
+All branches have degree 3 with at most one degree-2 exception;
+positive noncentral levels must meet exactly one lower and one higher
+level, and midpoint vertices have two lower neighbors. Components
+are allowed. Loops and parallel paths in the quotient give cycles
+of length t or 2t themselves. Every SAT witness is separately checked
+as explicit disjoint paths in the input graph by verify(), independently
+of the role labels. The per-instance JSON, CNF, solver log and LRAT
+files are in work/parity/. A solver-only UNSAT report is distinguished
+from an independently replayed certificate.
+
+For G78 an explicit 4-subdivision has thirteen branch vertices and an
+8-subdivision has five. For the corrected 450-vertex graph, the solver
+reported UNSAT at t=4, but an 8-subdivision was found and its actual paths
+verified. The 272-vertex Hoare graph admitted a 4-subdivision. Each of
+the eighteen cubic girth-nine cages admitted a 4-subdivision and an
+8-subdivision (summary in work/parity/cage_checks/summary.json).
+Markström's 24-vertex graph actually contains a 4-subdivision of K4
+using branches 0,3,6,23 in Sage's labeling. These are tests of an
+inductive reduction, not searches for counterexamples among already
+settled orders. The open step is to prove that some suitable scale
+or another reduction must exist in a smallest counterexample.
+
+Reproduce these tests from the workspace root:
+  python work/parity/parity_search.py --g6 work/parity/exoo_g78_correct.g6
+  python work/parity/uniform_core.py work/parity/exoo_g78_correct.g6 4 --seconds 75 --cadical C:/Users/taite/.elan/toolchains/leanprover--lean4---v4.33.1/bin/cadical.exe --prefix work/parity/g78_l4
+  python work/parity/cage_cores.py --cadical C:/Users/taite/.elan/toolchains/leanprover--lean4---v4.33.1/bin/cadical.exe
+
+The parity support and at-most-one-deletion pairing in
+work/parity/ParityDescent.lean now compile with the pinned Mathlib. The
+separate general simple-cycle-doubling lemma in work/parity/DoubleCycle.lean
+also compiles. The full binary descent above is a written proof; the
+formal assembly of these ingredients is in progress.
+
+Verified continuation, 21:04 local.
+
+outputs/ParityDescent.lean now assembles the parity vector, retained pairs,
+square from a repeated pair, exact degrees of the surviving columns, the
+bound 3|S|<=2m+1, and a private-middle-vertex graph routing. Theorems
+ParityDescent.incidence_descent, Routing.cycle_lift and Routing.length_lift
+passed the pinned compiler and all three report only propext,
+Classical.choice, and Quot.sound. The restricted active vertex subtype and
+the one-bridge double are still written mathematical steps. Reproduce:
+  cd work/mathlib4
+  lake env lean ../../outputs/ParityDescent.lean
+  lake env lean ../parity/CheckedParity.lean
+
+The independently checked independent-set extension is in
+work/structural/2026-11-28_independent_expansion.md, with adversarial
+review in work/reviewer/independent_expansion_audit.md. An independent
+set I of at least two vertices of a least cubic counterexample must have
+at least |I|+3 distinct neighbors. The codimension-two argument colors
+the three neighbors of each column in the three nonzero colors of F2^2.
+Choosing two colors produces a smaller bipartite descendant; the only
+recursive deficit case strictly decreases the class size. In particular
+deleting three vertices cannot make a least cubic counterexample
+bipartite. A 6-cycle with a pendant edge at each of three alternating
+vertices demonstrates the limit of the count from these local data.
+
+Independent RUP replay checked the earlier G450 t=4 UNSAT output
+(357588 learned clauses) and G78 t=2 (965 clauses). The stronger simple
+core test in work/parity/simple_core.py requires at least four branches
+and rejects loops and parallel quotient edges. The concrete 44-vertex
+graph in work/parity/two_cut_simple/g33r0.g6 is cubic and remains
+connected after every single-vertex deletion; {20,21} disconnects it.
+It has no C4 or C8, and contains the simple C16 on vertices
+0,16,5,4,10,6,8,19,1,17,15,3,13,12,2,20 in that order. It has no
+simple cubic or singly degree-two cubic core uniformly subdivided by
+t=2 or 4, independently replayed by work/parity/replay_rup.py (754 and
+9896 clause additions). No t>=8 can fit: a simple cubic or one-deficit
+core has at least four vertices and six edges, using at least 6t-2
+vertices. Neither negative involved any lazily learned obstruction.
+Thus even 2-connectivity is insufficient for the universal simple
+subdivision reduction. The 46-vertex bridged example g22 also disproves
+it and all three scales were independently replayed. Scripts
+work/parity/bridge_tests.py and TwoCut.py recreate these families.
+
+Treewidth. work/constructions/verify_treewidth_three.py is a standalone
+exact certificate generator for all finite graphs of treewidth <=3.
+It closes the universe of four-boundary graphs whose forgotten vertices
+have degree at least 3 and which avoid C4,C8,C16. The main thread replay
+gave 82 nonempty types, 61567 joins, maximum order 19 including boundary
+placeholders, zero completed graphs of minimum degree three. A separate
+state representation reached the same conclusion. The genuine cubic
+38-vertex example tw3_avoid8.json (with checked width-three elimination
+order tw3_avoid8_order.json) has a C16 and no C4,C8. Filename paths are
+relative to work/constructions/. For pathwidth <=4, the independent
+direct verification uses verify_width4.py 4 16 all. The wider pathwidth
+5 result is currently for cubic graphs only and uses a single search.
+
+The triangle-ring obstruction for overlapping parity supports led to
+the positive all-orders argument in outputs/TriangleExpansionProof.txt.
+It includes the full disjointness argument and applies to every cubic
+Hamiltonian quotient, or any quotient with the stated order and
+circumference inequalities. This resolves the full physical triangle
+ring for every matching, while the subgraph used by the first parity
+construction can still be dyadic-free. The proof now being extended to
+longer ears does not assume every cubic counterexample is a triangle
+expansion. A general graph with no available triangle detours remains
+outside this argument. Independently tested current targets are
+codimension/sharp expansions, proper shortcut ears and separator regions.
+
+Continuation through 21:30 local
+
+The FULL bipartite-to-smaller-cubic implication is now in the pinned
+outputs/ParityDescent.lean. The public theorem
+ParityDescent.smaller_of_cubic_bipartite starts with Mathlib's
+G.IsBipartite and degree exactly 3 on an arbitrary nonempty finite
+vertex type. Its conclusion produces an actual nonempty smaller finite
+cubic graph without a dyadic simple cycle if the input lacks one. It
+includes the restriction to active vertices and an explicit bridge
+double. A fresh audit of this theorem, cubic_bipartite_descent and
+Routing.cycle_lift passed with precisely propext, Classical.choice and
+Quot.sound. Run lake env lean ../parity/CheckedParity.lean from
+work/mathlib4. The output file itself contains no sorry, admit or axiom.
+
+The sharp treewidth bound has risen to FOUR, for arbitrary degrees.
+Every finite graph of minimum degree at least three and treewidth at most
+four contains a 4-, 8-, 16- or 32-cycle. Both the native implementation
+and the independent standard-library outputs/VerifyTreewidthFour.py
+finished: 6742 states, 2333 factors, 15726753 state/factor joins,
+23206 oriented joins surviving local tests. Reproduce from the root:
+  python outputs/VerifyTreewidthFour.py 5 32 all
+work/constructions/tw4_avoid16.json and tw4_avoid16_order.json give
+a verified 106-vertex cubic witness requiring C32, with a width-four
+elimination order. For pathwidth <=5 an exact no-domination search
+has 111971 profiles, 449102 transitions, longest path 35 and no
+completed graph avoiding C4/C8/C16. Both results concern the original
+minimum-degree problem. The unrestricted treewidth-five case remains.
+
+work/parity/EarArithmetic.lean checks the key elementary ear inequalities,
+the exact cyclic order and the strict majority step. The full geometric
+argument is a written proof. outputs/OneMissingTriangle.txt proves the
+conjecture when an arbitrary one of the triangles of a Hamiltonian
+cubic triangle expansion is left unexpanded; a new two-shift obstruction
+handles the rounding boundary. Independent review confirmed the proof.
+The longer-ear and circumference/diameter refinements are in
+outputs/TriangleExpansionProof.txt. For a fully expanded cubic graph with
+circumference of its quotient >= half its order see
+work/structural/2026-11-28_half_circumference.md and the pinned Lean
+certificate 2026-11-28_EarContacts.lean. The remaining step would be to
+force a suitable cycle in an arbitrary graph, without triangle detours.
+
+The 3-connected case of the uniform-subdivision proposal was also tested.
+The second order-24 graph in the original Markström list, mirrored in
+work/parity/published_simple/order24_markstrom.g6, has no simple dyadic
+cubic/singly deficient core at either possible scale (2,4); RUP replay
+checked 222 and 1563 additions. It still has a complementary-length K4,
+with opposite path lengths (7,1),(1,7),(5,3). The exact witness is in
+work/parity/balanced24.jsonl and the verifier is balanced_k4.py.
+All 27 order-24 and order-26 source graphs passed that complementary
+K4 test, as did G78 (opposite sums 16). The conjectured generalization
+was then REFUTED on the independent 42-vertex 3-connected three-sum
+work/reviewer/balanced_three_connected_42_zero.g6. It has no C4/C8,
+288 distinct C16 and no pair of C16 whose edgewise symmetric difference
+is another C16. An equally weighted K4 at the remaining possible scale
+would require such a triple. Its actual C16s settle the original question
+on this example; it disproves only the auxiliary structural claim.
+Independent code, edge-deletion checks and other witnesses are catalogued
+in work/reviewer/balanced_obstructions.md. The 40-vertex example has a
+direct cut proof. work/reviewer/necklace_lengths.py gives a finite
+decision procedure on the traversal lengths of any fixed two-port block;
+a dyadic-free two-port block is still needed for a full counterexample.
+
+Testing contractions is distinct from the earlier nonadjacent vertex
+identifications. In a C4-free graph contracting a matching of triangle-free
+edges creates no parallel edges and preserves minimum degree >=3. The
+cycles in the quotient lift to compatible simple cycles in the input,
+with one saved vertex per matching edge on the perimeter. For G78,
+work/parity/contract_matching.py excluded every nonempty such matching
+even just for targeted lengths 4,8,16 (8 cutting-plane rounds, 468 source
+cycle records). This caps a graph-specific counterexample search; it is
+not a bound on all contractions in unrestricted graphs.
+
+The G78 contraction UNSAT proof replayed via the independent RUP checker
+(4,787 additions). Restricting the target to C4/C8 admits a six-edge
+matching and a 72-vertex quotient; work/parity/g78_contract_48.json
+includes its entire adjacency list. G450 timed out, giving no conclusion.
+
+The width-three layout statement now also has a full Lean kernel proof
+in work/constructions/width3_kernel_certificate.zip (self-contained
+sources and check.py; Lean 4.33.1). For arbitrary symmetric loopless
+ordered adjacency with cut layout width at most three and minimum degree
+three, it yields a nodup C4/C8. WidthFour's general tree-decomposition
+calculation remains an exact external enumeration. The elementary ear
+arithmetic is available in outputs/EarArithmetic.lean.
+
+Further structural work in work/reviewer/three_pole_networks.md uses a
+uniform random binary even subgraph and the three precise terminal-pair
+path ranges of small cubic poles. It proves an all-orders result for
+networks of the two seven-vertex and one fifteen-vertex poles. Independent
+enumeration of all H15 path-witness unions gives eleven nonsaturated
+port-labelled patterns with at most five spare sockets. They cannot be
+completed using only these three pole types. Every one can be completed
+avoiding any fixed finite list of powers, via a sufficiently large girth
+completion. Thus that stronger all-orders exclusion requires genuinely
+global control in the unrestricted problem. Witness data are in
+work/reviewer/H15_socket_certificates.json and H15_realizations.json.
+
+The kernel-checked group statement in work/structural/
+2026-11-28_ClassTwoGraph.lean, theorem cycle_sixteen_all_orders, gives a
+Mathlib simple C16 in the three-matching group construction when its
+central commutator has finite order greater than one. The separate
+abelian-normal matching-action paper proof is in that directory. Neither
+group restriction covers an arbitrary cubic graph.
+
+Two current auxiliary tests concern the main obstruction. For a cubic
+graph with binary adjacency A, Ax=0 or e_i implies the induced graph on
+supp(x) is a disjoint union of cycles and isolated vertices: x^t A x=0,
+so an exceptional row i never belongs to the support. Keeping the
+internal cycle edges and pairing external neighbors gives a subgraph
+with lengths one and two on its suppressed edges (one possible deficit).
+The case of a spanning two-factor of unit edges and a perfect matching
+of doubled edges has a dyadic cycle on every connected simple cubic
+kernel through order 18. work/parity/weighted_subdivision.py exhausts
+995,256 matching choices on 41,301 input graphs at order 18. The general
+even-subgraph weighted assertion already fails on K4 with a unit-edge
+triangle and three doubled spokes. A full solution needs control of the
+vertices outside a failed core.
+
+Separately, a fixed-point-free involution sends direct quotient cycles
+to cycles of the same or twice the length. A path between distinct rung
+fibers of length d gives a simple cycle of length 2d+2. Contracting a
+rung unconditionally does not preserve dyadic-freeness even locally:
+work/parity/rung_paths.py exhausts all 232 ways a length-eight simple
+path can meet its involutive image, and twelve unions have no dyadic
+cycle. The explicit graphs include degree-two vertices, so only the
+local lemma is disproved. See work/parity/InvolutionReduction.txt.
+
+Later mathematical checkpoint, November 28 around 22:20 local time
+
+outputs/SparseTriangleOmissions.txt gives the quantitative all-orders
+theorem for partially expanded cubic graphs. If the quotient has order
+n, circumference at least 9n/10, and t arbitrary vertices are left
+unexpanded, n>=3000(t+5) forces a dyadic simple cycle. Thus t may grow
+linearly. The previous proof with at most one omission remains useful at
+small orders. The small-gap obstruction is resolved by splitting clockwise
+daughter lengths into three narrow intervals and using six specific
+translation offsets. In the large-gap case a smaller shift preserves
+strict order of all four contacts. Seven public auxiliary theorems in
+outputs/MixedTriangleArithmetic.lean recompiled in pinned Lean 4.33.1,
+including density from circumference, integer interleaving, and the six
+offsets. The full graph proof is handwritten, with an independent audit.
+The separate mixed diameter theorem in work/structural/
+2026-11-28_mixed_diameter.md drops the circumference-to-order assumption:
+h>=262144 max(1,t,diameter) also suffices. Its discrete arithmetic is
+in 2026-11-28_MixedDiameter.lean. The unrestricted case, which can have
+no triangle detours at all, is still missing.
+
+An independent finite catalog of connected simple graphs of all degrees
+with minimum degree two, at most three degree-two vertices, and no
+dyadic cycle, is complete through 18 vertices. There are six graphs:
+a triangle, two on seven vertices, two on eight with degree-four
+vertices, and a fifteen-vertex graph. Extending the probes by compatible
+ears with at most six degree-two vertices at each stage closes on 60,217
+states (max order 34), including no one- or two-deficient graph. This is
+a restriction on intermediate states. A full one-deficient graph would
+give a genuine counterexample by wedging two copies at the root.
+work/reviewer/mixed_poles.md, live_pole_growth.py and live_boundary_library.py
+give exact construction rules and certificates. The eight-vertex block
+GCQbeW itself has eleven edges; k copies meeting at one vertex have
+7k+1 vertices, 11k edges and no dyadic cycle. Thus average degree above
+three alone fails (k>=4). This calculation agrees with the catalog in
+work/constructions and the two-block construction density_blocks.py.
+
+The degree-two count under global Whitney rearrangements is determined
+exactly by the series classes: sum max(r-b,0) over nonsingleton series
+classes, where r is class size and b the number of cyclic blocks after
+its deletion. Proof and independently audited algorithm in
+work/parity/WhitneyDefects.txt and whitney_defects.py. The uniform
+3-subdivisions of complete cores have no removable degree-two vertices
+under this rearrangement. A nonuniform family with K_t minors permits
+some savings but retains three defects per core edge; explicit examples
+and exact cycle checks are in work/structural/2026-11-28_whitney_family.py.
+
+For a length-three subdivision D of K_{a,b}, a,b>=4, in any simple graph
+of minimum degree at least three without C4/C8/C16, at least ab vertices
+lie outside D. Distinguish a private neighbor, a triangle over a middle
+edge, and a shared-neighbor forcing an unrepaired partner. The check is
+independent of host order. work/reviewer/grid_expansion.md and a second
+standalone verifier grid_expansion_audit.py include all local cases.
+The direct-edge case on K4,4 additionally has a full kernel-checked host
+theorem GridRepair.host_cycle in outputs/GridRepair.lean. It accepts an
+arbitrary ambient SimpleGraph and an injective embedding. The result
+is a Mathlib IsCycle of length 4, 8 or 16. All 1,369 concrete fresh
+ordered neighbor choices are verified; the underlying symmetry table has
+135 cases. The mixed single- and two-edge SAT screen on the 40 grid
+vertices replayed with 712 RUP additions. The grid can have arbitrary
+high treewidth; no such subdivision is guaranteed in a cubic graph.
+
+The ordinary split of a degree-four vertex into two adjacent cubic
+vertices fails as a cutoff-preserving reduction even on an identified
+3-connected input with all other degrees three. The explicit 81-vertex
+graph work/parity/degree_four_81.json has no C4/C8, a certified C16,
+and every one of the three possible splittings creates a C8. Generate
+and recheck using work/parity/degree_four_host.py. A theta with path
+lengths 1,6,6 enforces the split obstruction. More generally a bounded
+menu of connected cubic four-port replacements cannot universally
+preserve every finite list of power exclusions: the tree-and-chords
+construction in work/constructions builds an obstacle for every menu.
+This negative conclusion does not rule out a proof with host-dependent
+unbounded replacements or a theorem specialized to truly dyadic-free
+graphs. The site desk is running the event beginning 17:00 UTC Nov 28
+for 24 hours, redirecting leases; work stays on #64 locally. Nothing
+has been submitted as a solution.
+
+Checkpoint 2026-11-28, 22:53 EST. New work follows the earlier checkpoint.
+
+Arbitrary simple minimum degree at least three. A finite 2-group acting by
+automorphisms gives a sufficient condition involving its quotient on vertex
+orbits (no freeness assumption). If a connected component T of orbits of
+one size has no larger neighboring orbit and at most one independent cycle,
+the original graph has a dyadic simple cycle. This includes tree and
+unicyclic orbit quotients and allows unbounded degrees, sizes and stabilizers.
+See work/structural/2026-11-28_orbit_{tree,unicyclic,general_degree}.md.
+The tree-profile induction was independently audited, and the phase descent
+for a unicyclic plateau uses pinned 2026-11-28_OrbitRingPhase.lean.
+2026-11-28_OrbitCycle.lean checks the actual Mathlib twisted cycle lift.
+The full structure proof is presently a mathematical proof with formalized
+ingredients. For an asymmetric graph the sole action is trivial and this
+criterion does not settle #64. The unrestricted minimum counterexample
+also satisfies |E| <= 19|V|/10 by the case/packing argument in
+work/reviewer/least_density.md; the new multiplicative bound concerns an
+order-then-edge minimal counterexample. A separate 2-degeneracy prefix
+enumeration, both work/parity/deficit_density.py and the independent
+work/structural/2026-11-28_prefix.py, gives e<=2n-9 for dyadic-free
+2-degenerate graphs of order at least 16. Maximal orders for 2n-e<=
+5,6,7,8 are 8,10,13,15. The attempted larger bounds 9,10 timed out.
+For arbitrary two-neighbor growth from k independent seeds, exhaustive
+maximal orders for k=2,3,4,5 are 5,10,15,20 (native nauty and BLISS
+cross-checks in work/reviewer/). Higher seed counts have lower bounds only.
+
+Covers of cubic construction blocks. work/parity/AbelianH15.txt proves
+that ANY finite cover of an H15 network in which each H15 has abelian
+local monodromy contains a dyadic simple cycle. The full monodromy between
+blocks can be nonabelian. In particular all finite abelian covers of
+Garcia's corrected G450 are ruled out as counterexamples. At the local
+step, every grounded assignment in an arbitrary abelian group gives a
+C8/C16/C32 or is gauge equivalent to a twist on a single edge, among
+17 coedge classes. The finite certificate has 209 branch states (72
+distinct walks), 20 leaves, 660 checked collision branches. Replay
+python work/parity/verify_h15_certificate.py (standard library only).
+The pinned Lean theorem AbelianVoltage.H15.rigidity_single_edge includes
+the actual cover graph isomorphism, and its axioms are only propext,
+Classical.choice, Quot.sound. Portable archive and source at
+work/parity/h15_rigidity_kernel.zip and work/parity/h15_kernel/.
+All locally clean noncentral single-edge twists of order s>=2 are
+excluded by actual physical cycles in [6s+4,14s]. A central twist
+leaves both seven-vertex halves intact, so a direct traversal of a
+quotient cycle attains [3b+a,7b+a], b>=a, which hits an exact power.
+Independent S3 enumeration over all 279936 grounded threefold covers
+of H15 leaves only four assignments free of dyadic cycles, all disconnected.
+Data and independent replay are in work/constructions/s3_h15*,
+verify_s3_h15.py. These arguments use no presumed cubicization.
+
+Candidate counterexample construction through successive target powers.
+work/parity/quotient_network.py recovered Exoo's G78 as 9 seven-vertex
+poles and 1 fifteen-vertex pole on Petersen. In the full graph 39 literal
+C32 edge vectors span the even part of its 40-dimensional binary cycle
+space (work/parity/G78_network.json). For the corrected G450 the three
+rounds of disjoint triangle contractions have orders 210,90,30 with final
+blocks 30 copies of H15. For f(5), a reconstructed cubic graph on 370
+vertices in work/parity/f5_tc_20.json has no simple C4,C8,C16,C32.
+Independent actual-graph half-path enumeration:
+python work/parity/check_explicit_cubic.py work/parity/f5_tc_20.json 4 8 16 32
+The C32 check examined 262709 simple half-paths and 9119946 midpoint
+pairs. Reproduce the search with work/parity/mixed_cage.py on G450_network.
+For f(6), explicit feasible markings on girth-16 936-vertex and girth-15
+620-vertex bases give orders 14040 and 9300 respectively; details and
+checks under work/reviewer/f6_*. The 620-base predecessor marking works
+because every base C15 uses three or more matching chords, and each chord
+allows charging one turn with longer minimum internal path. The current
+experiments are looking for better mixed-module witnesses, not treating
+a graph excluding just these powers as a counterexample. Source for the
+previous 450 and 32640 upper bounds and the original modules:
+https://arxiv.org/abs/2609.04686 .
+
+Further obstruction/audit files. work/constructions/four_pole_barrier.md
+gives unbounded-girth hosts defeating every fixed finite collection of
+ordinary cubic replacements of a degree-four vertex at a finite cutoff.
+The source is dyadic-free up to that cutoff and may have longer powers.
+The boundary-shell refinement in work/reviewer/grid_expansion.md gives
+at least 2m-32n external vertices in a least counterexample containing a
+uniform three-subdivision of a simple kernel on n vertices with m edges.
+For dense bipartite kernels of side s the bound is 2s^2-O(s^(3/2)).
+Neither kernel is known to be unavoidable for a cubic graph.
+
+Checkpoint, 2026-11-29 04:45 UTC. Same workspace and pinned checkouts.
+The best finite constructions now have 370 vertices avoiding 4 through
+32 and 8892 vertices avoiding 4 through 64. The 8892 example and each
+of its larger dyadic cycles are explicitly stored in FiniteCycleBounds.zip.
+The number of forbidden lengths is finite in both cases.
+
+Several structural theorems, exact checkers and the required input data
+are in outputs/StructuralCheckpoint.zip, preserving relative paths.
+* Every G78 three-sheeted cover contains a C4,C8,C16 or C32, by the
+  cycle-space sign test and a girth obstruction in a Petersen cover.
+  Every 4- or 5-sheeted cover also has a dyadic cycle, by the full
+  small-degree H7A monodromy census and a ring of six poles.
+* ALL finite regular abelian covers of G78 have a simple dyadic cycle.
+  The unrestricted group proof in work/parity/AbelianG78.txt supersedes
+  the earlier prime-power-only route. The 13-state local H7A rigidity
+  certificate combined with a commuting pair of circuits excludes every
+  adjacent pair of nontrivial twists, in 729 port/coedge cases. All 58
+  independent sets on the nine-module subgraph admit a simple cycle
+  with a doubling interval. Run python work/parity/verify_g78_abelian.py.
+* For a finite 2-group action on ANY graph of minimum degree at least
+  three, one locally maximal equal-size layer component of orbit quotient
+  cycle rank at most TWO suffices for a simple dyadic cycle. Complete
+  double-checked finite descent proof in BicyclicOrbitQuotients.txt.
+  Reproduce with python work/parity/verify_rank_two.py. The pure-Python
+  theta, dumbbell, figure-eight checks used 44223,835805,363 search
+  nodes, respectively. Arbitrary higher-rank plateaus remain outside it.
+* All alternating bare/pentagon networks have a dyadic cycle by a
+  maximal compatible path; the one wrong turn supplies both nonzero
+  residues modulo three in the interval (3h,6h). Two-ended and
+  two-turn variants are in work/constructions/alternating_pentagons.md.
+  Pinned arithmetic in PentagonOneTurn.lean. Mixed quotients remain.
+* On any cubic graph without C4,C8,C16, contracting all the components
+  formed by edges on triangles/pentagons, then simplifying, leaves
+  minimum degree at least three. There are seven templates. The sole
+  possible two-neighbor template produces C16 in all 160 gluings.
+  Transfer of a dyadic from an arbitrary smaller quotient remains open.
+* For ANY finite simple graph of minimum degree at least three the gcd
+  of its even simple cycle lengths is 2 or 4 (values both sharp).
+  The handwritten high-degree torso, triangle, signed maximum-cut and
+  series-class proof and independent audit are in work/structural/
+  2026-11-28_even_cycle_gcd.md and work/reviewer/modular_audit.md.
+  Lean checks finite biclique and arithmetic parts only. This excludes
+  a common odd divisor, not a union of different odd prime divisors.
+  Two-prime obstructions and two-apex results are being investigated.
+
+Current next attacks: extend the independent-twist/commutator method
+from G78 to arbitrary H7A/H15 networks or nonregular monodromy; prove
+unrestricted-profile results on cactus orbit plateaus; obstruct covers
+of even cycle lengths by several odd primes. No full Lean theorem for
+Erdos64.erdos_64, verified counterexample, or submission currently exists.
+
+29 November, 05:10 UTC checkpoint
+
+Every finite regular abelian cover of EVERY network formed by replacing
+each vertex of any simple cubic Q by H7A, in any port order, contains a
+physical simple dyadic cycle. Arbitrary girth and bridges are allowed.
+See work/parity/AllH7Networks.txt. Nontrivial local monodromies compress
+to one twist. Reroutable barbell/three-arm theta arguments forbid short
+nonbacktracking paths between first twists, including closed returns.
+A 20-state inequality proves 8t<=n. End components of bridge cuts use
+an independent quarter-integral certificate and a finite cycle-space
+expectation argument. Boundary exceptions at orders 5 and 13 were
+exhausted twice; one checker uses only the Python standard library.
+This does not assume that arbitrary cubic graphs have such a partition.
+The global argument is handwritten. Pinned Lean checks local H7 rigidity,
+actual theta/barbell simple lifts and finite local configurations.
+
+Reproduce from root:
+  python work/parity/verify_g78_abelian.py
+  python work/parity/verify_twist_boundary.py
+  python work/reviewer/h7end_independent.py
+  python work/parity/h7_kernel/replay.py work/mathlib4
+From work/mathlib4:
+  lake env lean ../parity/TwistSpacing.lean
+Standalone proof packages outputs/H7RigidityLean.zip (SHA256 1d994e5ba26dbcd992ce58a272fd186d513f0de42b2273442c04f47783fd7c91)
+and outputs/H7LocalRingsLean.zip (c1ea66d13dad8574ce283530a01c8b3f15379f7801d97b016aed358afbe3f08e).
+outputs/StructuralCheckpoint.zip contains the global proof and inputs.
+An improved mixed network calculation treats either type of H15, even
+with central twist, as having balanced intervals [4,8],[4,8],[6,14].
+A radius-seven LP gives minimum total local score >=n/40 for
+bridgeless quotients of girth>=8, independent of module proportions.
+Current work is the integer verifier and short-ring tests when modules mix.
+
+Arbitrary graph line: the previously proved cubic bipartite parity routing
+and general even-cycle gcd theorem together imply that the gcd of all
+cycles with length divisible by four in every cubic bipartite graph is 4
+or 8. If routing gives parallel pairs there is a literal C4. Otherwise
+all doubled even cycles of the (possibly doubled one-deficiency) cubic
+kernel occur physically. The gcd in question is divisible by four and
+divides twice the kernel's even-cycle gcd. Further steps seek to cover
+arbitrary degree and force an exact power. The modular route now also
+proves that any fixed t odd primes can be avoided by an even cycle through
+almost any coprime spoke in a sufficiently large subdivided biclique;
+see work/structural/2026-11-29_many_prime_bicliques.md. A sparse general
+counterexample need not contain this biclique, and avoiding a bounded
+prime list is weaker than having no odd prime factors.
+
+Orbit action line: arbitrary-degree cactus plateaus now work with all ring
+lengths <=31 or with one arbitrarily long ring and others <=20. Their
+articulations may be shared. All terminal-ring trees with unrestricted
+cycle lengths also work. See work/reviewer/cactus_notes.md. Several bare
+sites at successive stem positions can invalidate the phase transfer.
+
+29 November, 05:38 UTC checkpoint
+
+The mixed H7A/H15 theorem now covers every finite simple cubic quotient
+and every mixture, including bridges and arbitrary finite regular abelian
+decks. In the odd-order quotient any two active modules are at distance
+at least five. The elementary winding certificate divides the 550 local
+geometry cases into 493 with (1,1), 56 with (1,2) or (2,2), one with
+(1,2) or (3,3); the sole remaining order-three case has a local C16.
+All connector choices may actually be identical in successive crossings.
+Disjoint radius-two balls and the expectation argument force the
+physical cycle. See work/parity/AllMixedNetworks.txt (gives the
+independent HNF version) and work/constructions/odd_winding_geometry.md
+(short proof). outputs/MixedCoverWindingLean.zip contains the short
+pinned Lean replay and independent checkers (SHA256
+22d7bf67a93eac97a84dab1a6d7b02183dac32682862b57ecc5a70276712f640).
+The radius-seven 4559-star mixed discharging proof checked independently
+but has been superseded. This is not a reduction of all cubic graphs
+to an H7A/H15 network.
+
+For EVERY finite simple bipartite graph of minimum degree three,
+the elementary polynomial construction now produces either a C4 or a
+strictly smaller finite simple graph of min degree >=3 every simple
+cycle of which has a physical simple cycle of double its length in the
+original. Thus a least counterexample in the unrestricted family is
+nonbipartite, irrespective of degree sequence. Hence the gcd of all
+cycle lengths divisible by 4 in any such bipartite graph is 4 or 8.
+Max-cut extends the modular corollary to general min degree >=5.
+The factor-selection step also follows from Alon-Friedland-Kalai
+(1984), Theorem A.4, doi:10.1016/0095-8956(84)90047-9. Complete written
+proof and flexible cut and one-apex criteria: BipartitePolynomialDescent.txt.
+Pinned work/parity/PolynomialRouting.lean proves the polynomial common
+zero and arbitrary-triple routing statements (standard three axioms).
+The Mathlib assembly of the graph theorem is in progress under
+work/reviewer/bipartite_kernel. The kernel can be nonbipartite. In
+G78 EVERY independent one-defect profile fails, and every one of 195
+overlap routings has a particular quotient 4-cycle whose entire polygon
+footprint has no physical dyadic cycle. Work/structural/2026-11-29_
+overlap_routing.py independently enumerates this obstruction. For one
+multiply used middle, simply trying all pairings of four incident
+terminal edges also fails locally: four_port_pairing.py gives a K4
+subdivision with lengths (2,2,4,2,4,4); all three pair sums +2 are 8
+while neither an existing dyadic cycle nor a suitable endpoint path
+exists. Internal degree-two vertices prevent this being a counterexample.
+
+Odd polygon selectors generalize the polynomial to equal-length routing
+choice families. Every odd circumference supplies two degrees of parity
+cancellation via its distance-two port pairs, even when polygon sizes
+vary. New Gallai-tree/representatives proof: if a hypothetical least
+counterexample is 4-chromatic and edge-minimal at its order, some cubic
+vertex has exactly two neighbors of degree >=4. See
+work/parity/OddPolygonSelectors.txt. The all-cubic nonbipartite case and
+mixed low-degree leaves are current targets. No unrestricted resolution.
+
+2026-11-29 06:04 UTC. Full bipartite descent graph theorem now checked
+by pinned Lean 4.33.1, Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+From work/mathlib4 run lake env lean ../../outputs/BipartiteDescent.lean.
+ParityDescent.smaller_minDegree_counterexample and all_graphs_iff_nonbipartite
+use only propext, Classical.choice, Quot.sound. The proof covers arbitrary
+finite simple bipartite graphs of minimum degree >=3; the smaller graph
+may be nonbipartite. SHA256 a3e623d3b4d6534c690dc9fe3f68deb3e6626b1de710432e73e34226b664938c.
+
+FeedbackVertexSets.txt and scripts: any counterexample has feedback vertex
+number at least 8. The packing certificate and tree DP bound all seven-apex
+candidates by 40 vertices, where Ducoffe-Dumitru's published theorem applies.
+The 7-apex last case was checked both by cataloguing 2,755 extremal trees
+and by a second absolute-state DP. More generally a least-order counterexample
+with feedback number k satisfies n<=13k-36 for k>=6.
+
+Balanced bipartite improvement. General rooted one-degree-two graph census
+through 23 and two-deficient cubic census through 24 imply the original
+dyadic assertion for all balanced bipartite graphs through 72 and hence
+all bipartite graphs through 73. Unbalanced bipartite graphs through 122
+and balanced through 114 when at most one branch vertex is noncubic are
+covered. See work/reviewer/balanced_parity_bounds.md. Order 24 rooted search
+still in progress as of this entry. Finite certificates use the published
+general n<=40 bound and independently checked rooted enumeration.
+
+Further critical-graph restrictions and their explicit obstructions in
+work/constructions/mixed_selector_two_exceptional.txt. Periodic matchings
+between two Hamiltonian rims include a proved large-circumference family;
+precise hypotheses in work/structural/2026-11-29_periodic_two_rims.md.
+An unrestricted cubic graph is not necessarily a two-rim graph.
+
+2026-11-29 06:34 UTC. The one-deficit rooted exact census now proves all
+balanced bipartite graphs through 80 and all bipartite graphs through 81.
+Standalone archive Bipartite81.zip has the full sources, logs and audit.
+In a least-order graph whose only noncubic vertex v is an odd-cycle apex,
+degree 8 is now excluded by the Schur-complement transfer and second
+bipartite routing in work/parity/OneApexTransfer.txt. This does not yet
+cover large odd-cycle apices or even degree 10 in full generality.
+
+All finite REGULAR NILPOTENT covers of all H7A/H15 substituted simple
+cubic networks are positive, with arbitrary nilpotence class. The main
+induction proves a stronger metric fact for two disjoint circuits of
+lengths a,b joined by a simple stem of length d and both nontrivial
+twists: a simple upstairs cycle has length 2^h*(a+b+2d). The embedded
+conjugate-copy dumbbell in a proper intermediate subgroup doubles this
+quantity exactly. Independent checkers verify 3 H7A and 43 H15 embedded
+dyadic-charge structures have full integral commutator wedge span, and
+all 550 short spacing configurations and 27 triangle cases. See
+NilpotentNetworks.txt and StructuralCheckpoint.zip; the earlier class-two
+special case has 62 Lean-checked literal C32/C64 local theta routes with
+a normalized embedding and exterior pairing. ClassTwoLocalLean.zip.
+The proof does not cover arbitrary graph covers or all cubic graphs.
+Burkhart arXiv:2611.05060 covers odd-order Cayley graphs (including a
+separate nilpotent Cayley corollary); his result alone does not cover
+these possibly asymmetric substitution networks. Testing the weighted
+extension on odd Frobenius groups finds unbounded first alternating
+word length even in primitive affine examples, and degree-three polygon
+quotients remain a reason to test nonregular arbitrary cubic structures.

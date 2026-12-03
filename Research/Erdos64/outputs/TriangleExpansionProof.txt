@@ -1,0 +1,143 @@
+Hamiltonian quotients and the Erdős–Gyárfás question
+Research checkpoint, 2026-11-28
+
+Theorem. Replace every vertex of a finite simple cubic Hamiltonian graph
+by a disjoint triangle. Assign its three incident edges bijectively to
+the triangle's three vertices and retain the edges between triangles.
+The resulting cubic graph contains a simple cycle of power-of-two length.
+
+The proof uses the following stronger statement about arbitrary simple
+graphs. Call an integer s >= 3 good if [2s,3s] contains a power of two.
+Let H have minimum degree at least three and finite order n. If P >= 8
+is a power of two, H has a cycle longer than P, and n <= 3P/2, then H
+contains a simple cycle of good length.
+
+Proof. Suppose H has no cycle of good length. Among the cycles strictly
+longer than P, take one C of minimum length L. Number its vertices
+cyclically 0,...,L-1. A chord is a one-edge ear. Also use two-edge ears
+whose internal vertex lies outside C. Any two-edge ear between distinct
+vertices of C has endpoints at least three edges apart in either cyclic
+direction: separation one or two gives a triangle or a square, and
+lengths three and four are good. For either kind of ear, replacing one
+of the arcs by the ear produces two simple cycles, both shorter than L.
+
+Write c in {1,2} for the ear length and s for the clockwise separation
+of its endpoints. The resulting lengths a=s+c and b=L-s+c are at most
+P by minimality. Every integer in [2P/3,P] is good (its expansion interval
+contains 2P), so both are strictly below 2P/3. If either were at most P/2,
+it would be strictly below P/3, since [P/3,P/2] is also good. This would
+give a+b<P, contrary to a+b=L+2c. Consequently both a and b belong to
+the integer interval [A,B], where A=P/2+1 and B=floor((2P-1)/3).
+
+Call a cycle vertex active if it starts at least one of these ears. Every
+inactive vertex must have an additional neighbor outside C. This neighbor
+cannot meet any other vertex of C. Choosing one for each inactive vertex
+therefore injects the inactive vertices into the n-L outside vertices.
+Since n<=3P/2<3L/2, strictly more than half of C is active.
+
+Choose an ear at each active i, with length c_i and clockwise separation
+s_i=L/2+d_i. Half-integers cause no problem. The two inequalities above
+give L/2+c_i+d_i and L/2+c_i-d_i in [A,B]. Set w=B-A; in particular
+w>=0 and |d_i|<=w/2. Choose the integer x=floor((P+L-2B)/2).
+There exist two active starts i and j=i+x modulo L, since each of the
+active set and its translate has size greater than L/2.
+
+Here x>w: indeed x >= (P+L-2B-1)/2 >= P-B, and P-B > B-A since
+2B < 4P/3 < P+A. Moreover L/2-x >= B-P/2=w+1. Relabel i as zero.
+The four contacts, in clockwise order, are
+
+  0, x, L/2+d_i, x+L/2+d_j.
+
+They are distinct: x>w ensures increasing order between the two far
+contacts; L/2-x>w/2 puts the far contacts beyond x and below L. The
+two chosen ears have disjoint interiors. If both used the same outside
+vertex, it would itself give a two-edge ear from 0 to x, whereas every
+ear must have |s-L/2|<=w/2, and L/2-x>=w+1.
+
+Traverse the arc from 0 to x, the ear at x, the opposite arc backwards
+to the far endpoint of the ear at 0, and that ear back to 0. The four
+contacts, interior disjointness, and cyclic order make this a simple
+cycle. Its length is 2x-L+a'+b', with
+  a'=L/2+c_i-d_i,   b'=L/2+c_j+d_j.
+Both belong to [A,B]. Hence its length is at most P and at least
+P-2(B-A)-1. Since B<2P/3 and A=P/2+1, that lower bound exceeds
+2P/3. This is a good cycle, the required contradiction.
+
+For a Hamiltonian graph of order n, its Hamiltonian cycle already works
+if n is good. Otherwise take P the largest power of two below n. Since
+all integers in [4P/3,2P] are good, P<n<4P/3. The smallest bad integer
+is five; the exceptional n=5 does not occur for a cubic graph by the
+handshake lemma. For n>=8 the previous statement applies. On a good
+s-cycle of the quotient, the lifted route can use one or two edges
+inside each of its s triangles. All integers from 2s through 3s are
+therefore attained, and the triangles are disjoint and each visited once.
+This gives a simple cycle of precisely the required power-of-two length.
+
+If the cubic Hamiltonian quotient has a parallel edge, its two endpoints
+use distinct attachment vertices in each triangle and yield a 4-cycle in
+the expansion immediately. In particular the argument resolves all
+triangle rings obtained by joining the tips of alternate-edge triangles
+on an even cycle by any perfect matching.
+
+The triangle expansion and the question about good quotient lengths
+appear in https://arxiv.org/abs/1109.5398. The argument here uses the
+shortest cycle longer than a specified power of two and the possible
+lengths of two simultaneous ears. It gives a structural obstruction
+even without the order hypothesis: if H has no good cycle, every
+minimum-length cycle longer than P has at least half its vertices
+without a chord or a two-edge ear. Thus H has at least 3L/2 vertices.
+This count alone leaves large non-Hamiltonian graphs.
+
+Extension to proper ears and diameter
+
+A proper ear is an off-cycle simple path with distinct endpoints on C
+whose length c is strictly shorter than either C-arc. Both resulting
+cycle lengths still belong to [A,B], for any c. Thus c<=B-L/2. The
+majority argument works with all proper ears: if two chosen ears have
+a common internal vertex, their two starts have an off-cycle path of
+length at most 2B-L-2<P/3<x. This would be a proper ear at displacement
+x, which its offset bound forbids. Hence at least half the cycle starts
+no proper ear of any length.
+
+Here is an independent consequence that does not require minimum degree.
+In a connected graph without good cycles, if the circumference h is
+large then h is at most a constant times the diameter. More precisely,
+if P is the power just below h and P>=1024 then the diameter is at least
+P/128. This applies separately to every connected subgraph, since the
+absence of good cycles is inherited on taking a subgraph.
+
+We have P<L<=h<4P/3. Put D=L-P, z=min(D,P/3-D), r=P/128, and call a
+start active if it has a proper ear of length at most r. For a proper
+ear of length c and endpoint shift L/2+e, both L/2+c±e lie in [A,B].
+Hence |e|<=min(D/2+c,P/6-D/2-c)<=z/2+c. For two active starts at
+forward separation x, choose their ears of lengths c_i,c_j<=r. The
+following entire interval of integer separations is forbidden:
+
+       2P/3+z+2r <= 2x <= L-1-z-4r.
+
+Indeed x>z+2r >= |e_i-e_j| and L/2-x>z/2+2r. Thus the four contacts
+alternate. A common interior vertex would give an off-cycle path from
+one start to the other of length at most 2r-2, strictly shorter than
+either C-arc, whose offset would have to be at most z/2+2r. This
+contradicts L/2-x>z/2+2r. The two disjoint ears and opposite arcs now
+form a simple cycle with length 2x+e_j-e_i+c_i+c_j in [2P/3,L-1].
+At most P it is good; above P it violates the definition of L.
+
+The real width of this interval for x is
+ (P/3+D-2z-6r-1)/2 >= P/12-3r-1/2.
+For P>=1024 this leaves a consecutive interval of more than 2r+1
+integers. Translating by one active start, or taking the whole cycle
+if no start is active, gives an arc of more than 2r+1 inactive vertices.
+Pick a vertex i in the interior, at circular distance at least r from
+the complement, and a cycle vertex outside the arc. No path of length
+less than r joins them. Indeed record the successive contacts of such
+a simple path with C up through its first contact outside the arc.
+At each step before exiting, a C-edge advances by one; any off-cycle
+segment starts at an inactive vertex and has length <=r, so its
+circular displacement is at most its length. The triangle inequality
+for circular distance contradicts a total of less than r.
+
+Independent geometric review and further local/girth consequences are
+in work/reviewer/triangle_audit.md. The stronger cubic circumference
+threshold h>=n/2 and its finite terminal-contact check are in
+work/structural/2026-11-28_half_circumference.md.

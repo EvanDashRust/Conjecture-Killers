@@ -1,0 +1,129 @@
+{
+ "archive": "Erdos64_Physical_Cycle_Review.zip",
+ "bytes": 297738,
+ "sha256": "4bb80fbb6d1103bb428ad2dab81ec8b0a31548f9c6431ae328cf3c7f53bcd52c",
+ "manifested_files": 152,
+ "zip_entries": 153,
+ "python": "3.14.7",
+ "replays": [
+  {
+   "script": "review/verify_completion.py",
+   "exit": 0,
+   "summary": [
+    "minimum-hit histogram {0: 1120, 2: 1} specified result [0, 10, 20, 23, 22, 11, 21, 38] [(20, 23), (21, 38)]"
+   ]
+  },
+  {
+   "script": "review/verify_strip_eliminations.py",
+   "exit": 0,
+   "summary": [
+    "open-word independent check {'reachable_states': 558, 'transitions': 2721, 'longest': 15, 'word_counts': {0: 1, 1: 27, 2: 125, 3: 429, 4: 1193, 5: 2623, 6: 5029, 7: 8427, 8: 12565, 9: 15560, 10: 14130, 11: 9504, 12: 4736, 13: 1666, 14: 256, 15: 12}}"
+   ]
+  },
+  {
+   "script": "review/verify_closures.py",
+   "exit": 0,
+   "summary": [
+    "7 {}"
+   ]
+  },
+  {
+   "script": "review/check_small_near_cubic.py",
+   "exit": 0,
+   "summary": [
+    "The single degree-two vertex, when present, has fixed label 0."
+   ]
+  },
+  {
+   "script": "review/check_atom_pole_inputs.py",
+   "exit": 0,
+   "summary": [
+    "pole order 15: 4060 cubic caps, 1 admissible vertex deletions, 1 types"
+   ]
+  },
+  {
+   "script": "review/check_mixed_atom.py",
+   "exit": 0,
+   "summary": [
+    "Cases with at most two unmatched sites: 0"
+   ]
+  },
+  {
+   "script": "review/verify_dihedral.py",
+   "exit": 0,
+   "summary": [
+    "Abelian: three literal walks close; every repeated physical vertex has the claimed nonzero difference."
+   ]
+  },
+  {
+   "script": "review/verify_chains.py",
+   "exit": 0,
+   "summary": [
+    "verified 45 matching pairs and 514 physical two-step changes"
+   ]
+  },
+  {
+   "script": "review/verify_jump_examples.py",
+   "exit": 0,
+   "summary": [
+    "independently checked 8 minimum-jump examples and induced physical spectra"
+   ]
+  },
+  {
+   "script": "review/verify_adversary.py",
+   "exit": 0,
+   "summary": [
+    "square-free completions {'(8, 16)': 2008, '()': 2080, '(16,)': 272} flip certificate size 1 after flips {'(8, 16)': 448, '(16,)': 128}"
+   ]
+  },
+  {
+   "script": "review/verify_anchor_spectra.py",
+   "exit": 0,
+   "summary": [
+    "disjoint pairs 2600 spectra {'4,8,16,32': 13, '8,16,32': 517, '16,32': 2024, '32': 46} without exact C32 0"
+   ]
+  },
+  {
+   "script": "review/verify_pentagon_tables.py",
+   "exit": 0,
+   "summary": [
+    "HH: 11 double-attachment orbits, surviving colors {((3, 3), (4, 6)): 23}, surviving triples 0"
+   ]
+  },
+  {
+   "script": "review/verify_pentagon_junctions.py",
+   "exit": 0,
+   "summary": [
+    "Total compatible, locally avoiding, and extendible: [285, 12, 8]"
+   ]
+  },
+  {
+   "script": "branch_syndromes.py",
+   "exit": 0,
+   "summary": [
+    "G78 [(0, 0, 0, 0), (0, 0, 0, 0)]"
+   ]
+  },
+  {
+   "script": "tied_moves.py",
+   "exit": 0,
+   "summary": [
+    "tied moves 6 shortest crossing lengths [8, 8, 32, 8, 8, 32]"
+   ]
+  },
+  {
+   "script": "odd_index_test.py",
+   "exit": 0,
+   "summary": [
+    "kernel dyadics {4: 0, 8: 0, 16: 567} shortest after four-subdivision 64"
+   ]
+  },
+  {
+   "script": "exceptions.py",
+   "exit": 0,
+   "summary": [
+    "10 6 125 {0: 125}"
+   ]
+  }
+ ]
+}

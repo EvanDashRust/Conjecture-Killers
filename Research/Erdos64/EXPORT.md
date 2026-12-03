@@ -1,0 +1,23 @@
+# Erdős #64 research export
+
+The question asks whether every finite nonempty simple undirected graph of minimum degree at least three contains a simple cycle of length (2^k) for some integer (k\ge 2). No complete proof or certified counterexample is claimed. [Canonical statement](https://www.erdosproblems.com/64)
+
+## Research
+
+- The December 2 handoff describes the earlier proof chain, the rooted census, exact graph constructions, negative experiments and remaining obligations. [Research handoff](RESEARCH_HANDOFF.md) · [Proof and experiment index](handoff-2026-12-02/PROOF_AND_EXPERIMENT_INDEX.md)
+- Later written arguments address high girth and expansion, weighted crossing kernels, physical cycle calibration on walls and the role of exterior connections. Each theorem states its graph and degree hypotheses. [High girth](work/shore_push/HighGirthPhysicalCalibration.md) · [Weighted crossing kernels](work/shore_push/HeavyLinkTerminalRigidity.md) · [Bounded-stretch walls](work/shore_push/BoundedStretchWall.md)
+- The modular one-apex example has no dyadic cycle, but its arm interiors have degree two. It tests an intermediate lifting claim. [Construction and certificate](work/shore_push/ApexModularWall.md)
+- Lean 4.33.1 checked the exact terminal-path closure and recurring-residue interval lemmas. Their printed axiom sets are `propext`, `Classical.choice` and `Quot.sound`. The full wall and expansion arguments have written proof reviews. [Lean source](work/shore_push/TerminalProgression.lean) · [Kernel output](work/shore_push/TerminalProgression.verification.log) · [Earlier verification record](handoff-2026-12-02/VERIFICATION.md)
+
+## Restore the evidence
+
+The source tree exposes the principal human-readable files. The two sets of numbered archive parts also include datasets, proof certificates, execution records and the earlier versions needed for independent replay. The first archive is the independently reviewed 175,670,255-byte checkpoint with SHA-256 `b242719cea12e8f667873063e6427631e6efdf6c5927ce2292c245a302bec4a7`. The second contains additional and updated files. [Archive and part hashes](CHECKSUMS.json)
+
+From this directory run the following with Python 3.11 or later. The script verifies every part, both reassembled archives and their CRCs before extracting into a new or empty directory. It applies the updates after the reviewed checkpoint. Paths in the older handoffs are relative to that restored directory. [Restore script](restore_checkpoint.py)
+
+```sh
+python restore_checkpoint.py ../erdos64-restored
+```
+
+The restored `FILE_MANIFEST.tsv` describes the original checkpoint. `UPDATE_MANIFEST.tsv` identifies which later files supersede it. Dependency versions are recorded in the handoff and pin files. Build caches, installed toolchains and unrelated desktop content are excluded from the export.
+

@@ -1,0 +1,38 @@
+[
+  {
+    "levels": 8,
+    "vertices_per_rail": 1024,
+    "operations_by_round": [
+      1,
+      8
+    ],
+    "top_vertices_added": 654,
+    "total_simple_path_edges": 1677,
+    "untouched_rung_cells_traversed_on_both_rails": 150
+  },
+  {
+    "levels": 12,
+    "vertices_per_rail": 16384,
+    "operations_by_round": [
+      1,
+      8,
+      64
+    ],
+    "top_vertices_added": 11790,
+    "total_simple_path_edges": 28173,
+    "untouched_rung_cells_traversed_on_both_rails": 2838
+  },
+  {
+    "levels": 16,
+    "vertices_per_rail": 262144,
+    "operations_by_round": [
+      1,
+      8,
+      64,
+      512
+    ],
+    "top_vertices_added": 199182,
+    "total_simple_path_edges": 461325,
+    "untouched_rung_cells_traversed_on_both_rails": 48918
+  }
+]

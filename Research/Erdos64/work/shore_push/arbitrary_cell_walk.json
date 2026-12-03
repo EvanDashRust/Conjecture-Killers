@@ -1,0 +1,74 @@
+{
+  "rail_sites": 28448,
+  "macro_blocks": 127,
+  "macro_multiplier": 47,
+  "macro_offset": 8,
+  "upper_anchors": [
+    0,
+    2700
+  ],
+  "lower_anchors": [
+    1798,
+    14549
+  ],
+  "baseline": 15453,
+  "outside_detour": {
+    "upper": [
+      3150,
+      5625
+    ],
+    "lower": [
+      6972,
+      8975
+    ],
+    "gain": 474
+  },
+  "singleton_cells_available": 37,
+  "odd_remainder": 457,
+  "local_corrections": [
+    [
+      28,
+      2,
+      5,
+      22
+    ],
+    [
+      30,
+      4,
+      67,
+      73
+    ],
+    [
+      36,
+      4,
+      67,
+      73
+    ],
+    [
+      38,
+      4,
+      67,
+      73
+    ],
+    [
+      39,
+      4,
+      67,
+      73
+    ],
+    [
+      41,
+      4,
+      67,
+      73
+    ],
+    [
+      44,
+      20,
+      80,
+      70
+    ]
+  ],
+  "cycle_length": 16384,
+  "walk_sha256": "9f382b3430f8e4a05a19847449d9a49078a23dcc1691a18e40462b42a780b271"
+}

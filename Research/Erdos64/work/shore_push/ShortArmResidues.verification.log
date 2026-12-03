@@ -1,0 +1,11 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'Erdos64.ShortArmResidues.weighted_exact' depends on axioms: [propext, Quot.sound]
+'Erdos64.ShortArmResidues.weighted_multiples_of_three' depends on axioms: [propext, Quot.sound]
+'Erdos64.ShortArmResidues.phase_exact' depends on axioms: [propext, Quot.sound]
+'Erdos64.ShortArmResidues.tail_exact' depends on axioms: [propext, Quot.sound]
+'Erdos64.ShortArmResidues.phase_exclusion' depends on axioms: [propext, Quot.sound]
+'Erdos64.ShortArmResidues.tail_exclusion' depends on axioms: [propext, Quot.sound]
+'Erdos64.ShortArmResidues.one_hub_profile' depends on axioms: [propext, Quot.sound]
+'Erdos64.ShortArmResidues.two_hubs_impossible' depends on axioms: [propext, Quot.sound]
+replaying ShortArmResidues
+Source elaboration and separate kernel replay passed.

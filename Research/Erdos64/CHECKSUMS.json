@@ -388,5 +388,17 @@
         "sha256": "5b7be421244f6af7cd32e658ff4856d2d1d698846c95c3fc620df8dc8977b0d6"
       }
     ]
+  },
+  {
+    "path": "Erdos64_Detour_Attachments.zip",
+    "bytes": 47010,
+    "sha256": "6e2acad1d4017ee29fff5fa15c2eda452a9b36618355f80e313ec56f88fb6af8",
+    "parts": [
+      {
+        "path": "Erdos64_Detour_Attachments.zip",
+        "bytes": 47010,
+        "sha256": "6e2acad1d4017ee29fff5fa15c2eda452a9b36618355f80e313ec56f88fb6af8"
+      }
+    ]
   }
 ]

@@ -1,0 +1,31 @@
+Recorded local outputs, Python 3, Dec 4 2026. The rim search was run with excess 4.
+extra 0 rim templates 3 search states 2 completions 0
+extra 1 rim templates 15 search states 55 completions 0
+extra 2 rim templates 47 search states 747 completions 0
+extra 3 rim templates 95 search states 12159 completions 0
+extra 4 rim templates 179 search states 185708 completions 0
+
+indexed_four_rung.py small
+direct DFS agrees on 872 permutations and 7616 four-rung cycles
+
+indexed_four_rung.py hosts
+lifted_shore_170 32 first indexed rungs (12, 14, 52784, 52782) stored cycle recovered [12, 14, 52782, 52784]
+reflected_shore_16 1024 first indexed rungs (0, 1, 6774, 6711) stored cycle recovered [0, 1, 7205, 7206]
+A separate pass using verify_spanning_shore_examples.read_graph checked all consecutive and closing edges of both returned cycles against the literal decoded host edge sets, all vertices distinct and four matching edges apiece.
+
+find_rung_avoider.py 14
+rail sites / first avoider / search nodes
+3 None 4
+4 None 11
+5 None 31
+6 None 67
+7 None 181
+8 None 482
+9 None 1440
+10 None 4436
+11 None 11036
+12 None 21888
+13 None 38391
+14 None 63264
+
+The prefix calculation adds one top site and its unused bottom partner at a time. It skips a matching of the two terminals or a duplicate far-end join. Forbidden two-rung cycles and four-rung cycles use only sites assigned so far and persist under extension. For top pairs (i,j),(k,l) in top order, put [a,b] and [c,d] for the respective sorted bottom coordinates. The only single-cycle pairing occurs when the intervals overlap. Its bottom cost is |a-c|+|b-d|. Each four-rung violation is tested on insertion of its last site. For two-rung absence alone, pi=(1,3,0,2) on four sites survives; all four rungs give its open-strip 8-cycle.

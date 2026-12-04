@@ -1,0 +1,47 @@
+Local run on 2026-12-04 UTC
+Upstream type matches exactly. Formal Conjectures file SHA-256 b2be1313a3485d8b807f5f0fa5917465290022a82d40bec4915d15b9cb118018
+Verified project ZIP SHA-256 f420d0b1179ea5431b379d1bef93e8cf2627f0d48571b4d2db7283d7c7025d27
+Lean (version 4.27.0, x86_64-w64-windows-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)
+
+Fresh compilation of all journal modules
+✔ [1073/1088] Built TerminalCycles (13s)
+✔ [1074/1088] Built CycleSurgery (14s)
+✔ [1075/1088] Built OddCycles (14s)
+✔ [1076/1088] Built Identification (13s)
+✔ [1077/1088] Built CompetitorDegrees (12s)
+✔ [1078/1088] Built CutVertex (12s)
+✔ [1079/1088] Built PairPaths (14s)
+✔ [1080/1088] Built VertexDeletion (14s)
+✔ [1081/1088] Built AdjacentTerminals (13s)
+✔ [1082/1088] Built OneSum (14s)
+✔ [1083/1088] Built WedgeDegrees (13s)
+✔ [1084/1088] Built TwoSideTests (13s)
+✔ [1085/1088] Built TwoCopy (13s)
+✔ [1086/1088] Built CutConsequences (18s)
+✔ [1087/1088] Built RingObstruction (19s)
+✔ [1088/1088] Built Detour (13s)
+Build completed successfully (1088 jobs).
+
+Final replay of the source audit and adapter (exit code 0)
+'TerminalCycles.erdos64_iff_two_defect_detour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.PathBlock.narrow_window_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.PathBlock.narrow_window_refutes_erdos64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.PathBlock.dyadic_gap_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.PathBlock.close_without_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.mixed_sum_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.cut_side_sum_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.cut_side_conclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.cut_disjoint_odd_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.zero_join_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.one_join_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.two_join_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.wedge_cycle_from_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.wedge_terminal_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.wedge_left_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetourReplay.target_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.erdos64_iff_two_defect_detour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DetourReplay.desk_iff_detour' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Separate finite check from the downloaded archive
+21904 labelled two-graph joins checked, including both placements of a single edge.
+125750 integer windows checked through shortest length 500.

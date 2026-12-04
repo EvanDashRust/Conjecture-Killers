@@ -352,5 +352,17 @@
         "sha256": "e53c7cb64f555996acacb655302f95a26d2da3aa7d14adc8f7b10775dcf8557c"
       }
     ]
+  },
+  {
+    "path": "Erdos64_Larger_Shore_Contact_Exclusion.zip",
+    "bytes": 11642,
+    "sha256": "659fb20f55a083885a070ab2cc3520eb86208aea957a89bc92f231df7021e218",
+    "parts": [
+      {
+        "path": "Erdos64_Larger_Shore_Contact_Exclusion.zip.part001",
+        "bytes": 11642,
+        "sha256": "659fb20f55a083885a070ab2cc3520eb86208aea957a89bc92f231df7021e218"
+      }
+    ]
   }
 ]

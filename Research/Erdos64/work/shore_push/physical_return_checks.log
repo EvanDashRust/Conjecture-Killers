@@ -1,0 +1,17 @@
+python work/shore_push/block_trace_calibration.py
+(3, 1) (12, 3, [6, 10], 5)
+(3, 3) (28, 11, [6, 22], 11)
+(5, 3) (46, 11, [10, 34], 17)
+(7, 5) (104, 37, [14, 74], 37)
+
+python work/shore_push/reflected_anchor_bank.py
+endpoint pairs [120, 32640]
+physical cycle (group, closing columns, excursion columns, length) (0, 0, 5, 0, 1, 32)
+
+python work/shore_push/unordered_return_extension_check.py
+closing pair, local pairs, switches, extensions, cycle length
+((4211, 4301), [(4053, 4143), (3920, 3980), (3707, 3797), (3507, 3627)], (1, 1, 2, 2), (705, 419), 32768)
+
+python work/shore_push/permuted_bank_phase_obstruction.py
+one-digit endpoint pairs=523776; minimum=2906; maximum=202556
+period=10; base=1024; all-order inequalities verified

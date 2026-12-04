@@ -364,5 +364,17 @@
         "sha256": "659fb20f55a083885a070ab2cc3520eb86208aea957a89bc92f231df7021e218"
       }
     ]
+  },
+  {
+    "path": "Erdos64_Physical_Return_Spectrum.zip",
+    "bytes": 89721,
+    "sha256": "661f959fbc77d8ce3c2029b822234877c9da3e1a72a3b480c678b1b31420f9af",
+    "parts": [
+      {
+        "path": "Erdos64_Physical_Return_Spectrum.zip",
+        "bytes": 89721,
+        "sha256": "661f959fbc77d8ce3c2029b822234877c9da3e1a72a3b480c678b1b31420f9af"
+      }
+    ]
   }
 ]

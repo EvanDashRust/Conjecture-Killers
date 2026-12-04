@@ -1,0 +1,21 @@
+Lean 4.33.1 (x86_64-w64-windows-gnu), commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+NestedPhysicalEars.lean SHA-256 146618e086430e267eda6f835159bf20a092c163bd60a230a26cac8c8300dae4
+PhysicalIntervalSeam.lean SHA-256 00ce01a99754834aae91d4620980f4c6b210eceff84f2d914bc1460d64bbfe14
+
+From work/mathlib4 with an existing fresh temporary directory <out>
+lake env lean -R ../shore_push -o <out>/NestedPhysicalEars.olean ../shore_push/NestedPhysicalEars.lean
+Obtain the pinned Lean path using lake env python -c "import os; print(os.environ['LEAN_PATH'])".
+Prepend <out> to that LEAN_PATH (semicolon separator on Windows). In the same pinned toolchain run
+lean -R ../shore_push -o <out>/PhysicalIntervalSeam.olean ../shore_push/PhysicalIntervalSeam.lean
+leanchecker --verbose NestedPhysicalEars PhysicalIntervalSeam
+
+'Erdos64.IntervalSeam.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.IntervalSeam.interval_and_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PhysicalIntervalSeam
+replaying NestedPhysicalEars
+Both builds and the checker exited 0; final compile and replay produced no warnings.
+NestedPhysicalEars.olean SHA-256 6fafc854841a661c8291605df454280d1c487623798e7560ea848000ebded971
+PhysicalIntervalSeam.olean SHA-256 3331a5082a0c0de6cd4f83a8720167701466b460115c8306a8dfcd5cd354b9c6
+
+The graph theorem takes two actual paths on disjoint predicate-defined shores and two given adjacency proofs. The interval theorem constructs a genuine vertex-simple dyadic cycle from a wide physical terminal spectrum and an opposite cap witness. Obtaining these hypotheses in a general graph remains outside the formalization.

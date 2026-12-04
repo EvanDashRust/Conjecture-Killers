@@ -4,6 +4,8 @@ The question asks whether every finite nonempty simple undirected graph of minim
 
 ## Research
 
+[Focused spanning-shore results and restart](work/shore_push/SpanningShoreRestart.md) give obstruction families for unconditional return-strip extraction and its single rail change, an almost-commuting-stride forcing theorem, and explicit four-, eight- and many-arm internal dyadics. In a fully checked 348,840-vertex cubic host the smallest dyadic cycle length is 32. The graph theorems are written arguments; the stored edge lists and cycle certificates have separate exact checks. [Download the verified addendum](archives/Erdos64_Spanning_Shore_Alternatives.zip).
+
 [Physical return spectra](work/shore_push/ReturnSpectrumReview.md) records a written theorem giving a full interval of physical cycle lengths in a three-rail strip with one bounded-variation order and one arbitrary order. It includes a fixed closing path, a kernel-checked conditional seam theorem, bounded-gap shore comparisons, and finite countermodels to a simpler endpoint rule. [Download the verified research ZIP](archives/Erdos64_Physical_Return_Spectrum.zip).
 
 [Larger-shore exclusion](work/shore_push/LargerShoreContactExclusion.md) shows a uniform strict loss below one third for the density of contacts of any single exterior component on the larger-span shore in a globally least unrestricted counterexample. The [three-rail proof](work/shore_push/ThreeRailMeanOverlap.md) and [arbitrary-turn savings](work/shore_push/DenseShoreContactSavings.md) supply physical paths and cycles. The results are written proofs with independent mathematical review; the physical switch checker is separate. Reassemble `Erdos64_Larger_Shore_Contact_Exclusion.zip` from the part listed in `CHECKSUMS.json`.

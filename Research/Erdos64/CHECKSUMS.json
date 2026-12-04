@@ -376,5 +376,17 @@
         "sha256": "661f959fbc77d8ce3c2029b822234877c9da3e1a72a3b480c678b1b31420f9af"
       }
     ]
+  },
+  {
+    "path": "Erdos64_Spanning_Shore_Alternatives.zip",
+    "bytes": 81292,
+    "sha256": "5b7be421244f6af7cd32e658ff4856d2d1d698846c95c3fc620df8dc8977b0d6",
+    "parts": [
+      {
+        "path": "Erdos64_Spanning_Shore_Alternatives.zip",
+        "bytes": 81292,
+        "sha256": "5b7be421244f6af7cd32e658ff4856d2d1d698846c95c3fc620df8dc8977b0d6"
+      }
+    ]
   }
 ]

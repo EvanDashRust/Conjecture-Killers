@@ -1,0 +1,26 @@
+# Focused cubic-shore pass and restart
+
+Based on EvanDashRust/Conjecture-Killers at 4c2b027521b2fc3f2f1c24a2ccdb226ee490e8e4. This is an additive continuation of the Physical Return Spectrum checkpoint. The unrestricted Erdős–Gyárfás conjecture is unresolved by this work.
+
+**Result.** On a spanning path plus a perfect matching, all third incidences are supplied. Even so they cannot force the proposed bounded-cost, positive-density return strip. Any such strip would have linearly many disjoint bounded cycles. A high-girth sequence of genuine cubic shores rules out even arbitrary physical rail changes with the same budgets. A second signed-difference family defeats both direct selection and the reviewed single rail change despite linearly many disjoint 16-cycles. It has an explicit four-arm dyadic of length comparable to its order and eight-arm short dyadics. The precise candidates, allowed changes, and different obstruction hypotheses are in [the initial test](SpanningShoreExtractionTest.md), [staircase construction](CubicShoreStaircases.md), and [signed-difference proof](SignedDifferenceShoreObstruction.md).
+
+**What is forced on unstructured inputs.** For each fixed p,q a large two-path matching either has a positive total density of fixed-stride commutation failures and physical defects or packs linearly many bounded-length dyadics, in the quantitative sum sense of [the theorem](CommutingStrideShore.md). This is a written proof by local limits, a free lattice orbit and a rank-one alternative. It uses the reviewed return theorem and the archived fixed-stride theorem with their actual physical hypotheses. It proves nothing about the original shore terminals' spectra. The remaining global obligation includes deriving sparse defects at an applicable scale, or constructing an alternative exactly when the failures are frequent. No reduction to cubic graphs has been proved. On nonspanning spines or at higher degree one must actually supply the private matched contacts and account for the missing physical unit gaps. No order estimate for exterior components was invoked.
+
+**Finite evidence.** Three fully stored cubic hosts have independently implemented verification of all ordinary edges, the seams, the spanning paths and the displayed cycles. In the 348,840-site host the first dyadic length is exactly 32. There are no two-arm dyadics at any possible internal length and no internal C4, C8 or C16 even with arbitrary numbers of arms. A seam cycle has length at least 48. Four-arm cycles of lengths 32 and 1,024 are both physically certified inside a shore. The fourth, Welch, example separately checks the signed-difference obstruction and disjoint cycles on its full stored edge set. The seed-specific searches are not exhaustive censuses. [Stored checker output](spanning_shore_verification.log)
+
+All new general graph results are written proofs; none received a new Lean kernel certification or independent external proof review. The previous pinned verification of PhysicalIntervalSeam concerns a conditional prescribed-terminal theorem. No claim here uses it to promote an internal strip cycle into a crossing cycle.
+
+**First next test.** Use a full half-to-half matching with nonadjacent ends. On its two open rails enumerate four distinct rungs at a target dyadic D, connecting consecutive selected endpoints in each rail's order; require the two pairings to be different. Allow all four rail lengths to vary independently with their sum D−4. The existing probe exhausts only the equal-width case on the two respective rails, including both signs. Its first controls should reproduce the independent 32-cycle and the reflected 1,024-cycle. Then seek a certified permutation failing every four-arm dyadic across its whole order while excluding two-arm dyadics. The CRT spacing conditions can reject many impossible signed lengths before searching; a rejection must always be checked by the exact open-path pairing test. Alternatively derive an implication from scarcity of these general four-arm patterns to a simple eight-arm conjugate-translation return. The signed-difference example shows why just increasing the two directed commuting strides will miss actual cycles. The lifted example shows why the unit-scale eight-arm word alone will also fail.
+
+**Recommendation.** Go for the signed multi-arm alternative and its first complete four-arm test. Stop treating universal extraction from third incidences alone as an affirmative research target. Global leastness might impose new restrictions, but none of the obstruction graphs satisfies it, and the unrestricted problem still includes graphs without such a shore.
+
+Run from the research root with standard Python 3:
+
+    python work/shore_push/choose_shore_sheets.py
+    python work/shore_push/spanning_shore_examples.py
+    python work/shore_push/physical_four_arm_probe.py lifted_shore_170 32 --save
+    python work/shore_push/physical_four_arm_probe.py reflected_shore_16 1024 --save
+    python work/shore_push/verify_spanning_shore_examples.py
+    python work/shore_push/welch_shore_test.py
+
+The .edges.gz files explicitly encode every edge by two successive endpoint differences. Companion JSON vertex lists use the same zero-based IDs. The Welch JSON instead stores literal endpoint pairs. Each of these examples is known to have simple dyadic cycles.

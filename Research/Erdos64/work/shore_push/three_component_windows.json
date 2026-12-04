@@ -1,0 +1,128 @@
+{
+  "surviving_bit_counts": [
+    2,
+    3,
+    5,
+    5,
+    0
+  ],
+  "seven_site_models": [
+    {
+      "bits": "0001",
+      "vertices": 11,
+      "path_lengths": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "cycle_lengths": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "longest_reference": false
+    },
+    {
+      "bits": "0101",
+      "vertices": 12,
+      "path_lengths": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycle_lengths": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "longest_reference": false
+    },
+    {
+      "bits": "1000",
+      "vertices": 11,
+      "path_lengths": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "cycle_lengths": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "longest_reference": false
+    },
+    {
+      "bits": "1001",
+      "vertices": 12,
+      "path_lengths": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "cycle_lengths": [
+        5,
+        6,
+        7,
+        9,
+        10,
+        12
+      ],
+      "longest_reference": false
+    },
+    {
+      "bits": "1010",
+      "vertices": 12,
+      "path_lengths": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cycle_lengths": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "longest_reference": false
+    }
+  ],
+  "eight_site_chain_models_with_checked_C8": 32
+}

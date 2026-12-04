@@ -340,5 +340,17 @@
         "sha256": "488e370229429c185b73bf7a5293ebc648c68a78542aa347df546b161ccbeb05"
       }
     ]
+  },
+  {
+    "path": "Erdos64_Growing_Shore_Spectra.zip",
+    "bytes": 20604,
+    "sha256": "e53c7cb64f555996acacb655302f95a26d2da3aa7d14adc8f7b10775dcf8557c",
+    "parts": [
+      {
+        "path": "Erdos64_Growing_Shore_Spectra.zip.part001",
+        "bytes": 20604,
+        "sha256": "e53c7cb64f555996acacb655302f95a26d2da3aa7d14adc8f7b10775dcf8557c"
+      }
+    ]
   }
 ]

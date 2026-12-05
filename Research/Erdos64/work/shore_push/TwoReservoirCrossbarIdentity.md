@@ -17,7 +17,7 @@ If all actual lengths in the cell are bounded by `W`, matching exact types loses
 
 ## A finite exterior component in a cubic host
 
-Let `H` be finite, simple, cubic and 3-edge-connected. Let `A` be a vertex set, and `K` a component of `H-A`. Then some three distinct boundary edges of `K` can be put in an order whose ends in `K` occur successively on one simple path of `K`, with the consecutive coincidences permitted above. If every participating end in `A` has at least two other incidences within `A`, these three ends in `A` are distinct by cubicity. For a freely chosen subset of boundary edges, further hypotheses are needed.
+Let `H` be finite, simple, cubic and 3-edge-connected. Let `A` be a nonempty proper vertex set, and `K` a component of `H-A`. Then some three distinct boundary edges of `K` can be put in an order whose ends in `K` occur successively on one simple path of `K`, with the consecutive coincidences permitted above. If every participating end in `A` has at least two other incidences within `A`, these three ends in `A` are distinct by cubicity. For a freely chosen subset of boundary edges, further hypotheses are needed.
 
 For `|K|=1` all three ends in `K` coincide. If `K` is 2-connected, its at least three boundary edges have distinct ends in `K` as each such vertex already has two internal neighbors. For any three selected sites `s',u',t'` there is a simple `s'--t'` path through `u'`: from `u'` off an `s'--t'` path take a two-fan to distinct points of it, and replace the interval between those points. If the chosen path already contains `u'`, it suffices verbatim.
 

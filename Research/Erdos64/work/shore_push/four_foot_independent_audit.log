@@ -1,0 +1,4 @@
+body search without grammar, interior size 1..3 [((0, 4), (1, 4), (2, 4), (3, 4)), ((0, 4), (1, 4), (2, 5), (3, 5), (4, 5)), ((0, 4), (1, 5), (2, 4), (3, 5), (4, 5)), ((0, 4), (1, 5), (2, 5), (3, 4), (4, 5))]
+distinct-head parents of retained children examined=640 retained=0
+3connected caps with unrestricted physical edges [(('all', 'dyadic'), 101), (('all', 'gcd1'), 4), (('rooted', 'dyadic'), 93), (('rooted', 'gcd1'), 0)]
+gcd1 example edges and marked spectrum ([(0, 1), (0, 4), (1, 4), (2, 3), (2, 4), (3, 4)], [4, 5])

@@ -1,0 +1,7 @@
+level 1 status [('degrees', 85), ('dyadic', 58), ('exchange', 14), ('interior', 7), ('retain', 4)] new interior orders [(1, 1), (2, 3)]
+level 2 status [('degrees', 60), ('dyadic', 574), ('exchange', 6)] new interior orders []
+total labelled bodies 4
+body [(0, 4), (1, 4), (2, 4), (3, 4)] three menus [[2], [2], [2]]
+body [(0, 4), (1, 4), (2, 5), (3, 5), (4, 5)] three menus [[2], [3], [3]]
+body [(0, 4), (1, 5), (2, 4), (3, 5), (4, 5)] three menus [[3], [3], [3]]
+body [(0, 4), (1, 5), (2, 5), (3, 4), (4, 5)] three menus [[3], [2], [2]]

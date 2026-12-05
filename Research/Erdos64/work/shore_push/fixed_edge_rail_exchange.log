@@ -1,0 +1,12 @@
+C4,C8-free through 10 inputs 150 admitted_graphs 23 caps 63 one_rail_and_global_gcd [((1, 1), 63)] first_exceptions {}
+C4,C8-free 11 inputs 171 admitted_graphs 7 caps 14 one_rail_and_global_gcd [((1, 1), 14)] first_exceptions {}
+C4,C8-free 12 inputs 370 admitted_graphs 10 caps 20 one_rail_and_global_gcd [((1, 1), 20)] first_exceptions {}
+C4,C8-free 13 inputs 721 admitted_graphs 23 caps 46 one_rail_and_global_gcd [((1, 1), 46)] first_exceptions {}
+C4,C8-free 14 inputs 1523 admitted_graphs 35 caps 68 one_rail_and_global_gcd [((1, 1), 68)] first_exceptions {}
+C4,C8-free 15 inputs 3361 admitted_graphs 56 caps 124 one_rail_and_global_gcd [((1, 1), 124)] first_exceptions {}
+C4-free 6 inputs 3 admitted_graphs 2 caps 3 one_rail_and_global_gcd [((1, 1), 3)] first_exceptions {}
+C4-free 7 inputs 10 admitted_graphs 3 caps 11 one_rail_and_global_gcd [((1, 1), 11)] first_exceptions {}
+C4-free 8 inputs 28 admitted_graphs 11 caps 55 one_rail_and_global_gcd [((1, 1), 55)] first_exceptions {}
+C4-free 9 inputs 112 admitted_graphs 36 caps 335 one_rail_and_global_gcd [((1, 1), 335)] first_exceptions {}
+C4-free 10 inputs 533 admitted_graphs 188 caps 3780 one_rail_and_global_gcd [((1, 1), 3780)] first_exceptions {}
+C4-free 11 inputs 3126 admitted_graphs 1076 caps 27259 one_rail_and_global_gcd [((1, 1), 27259)] first_exceptions {}

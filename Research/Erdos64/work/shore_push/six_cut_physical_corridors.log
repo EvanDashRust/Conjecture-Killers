@@ -1,0 +1,18 @@
+order 1 actual distinct six-shores 1 new {}
+order 2 actual distinct six-shores 3 new {}
+order 3 actual distinct six-shores 2 new {}
+order 4 actual distinct six-shores 2 new {}
+order 5 actual distinct six-shores 1 new {7: 2}
+order 6 actual distinct six-shores 2 new {8: 1}
+order 7 actual distinct six-shores 3 new {9: 5}
+order 8 actual distinct six-shores 4 new {10: 2}
+order 9 actual distinct six-shores 6 new {11: 1}
+order 10 actual distinct six-shores 6 new {12: 6}
+order 11 actual distinct six-shores 1 new {13: 1}
+order 12 actual distinct six-shores 9 new {14: 11}
+order 13 actual distinct six-shores 1 new {}
+order 14 actual distinct six-shores 12 new {16: 15, 15: 1}
+order 15 actual distinct six-shores 1 new {}
+order 16 actual distinct six-shores 16 new {18: 1}
+order 18 actual distinct six-shores 1 new {}
+remaining above window 0 total exact types 71

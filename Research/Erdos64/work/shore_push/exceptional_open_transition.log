@@ -1,0 +1,8 @@
+attachments {5: 116}
+boundary 0 types 0 orders {}
+boundary 1 types 0 orders {}
+boundary 2 types 0 orders {}
+boundary 3 types 0 orders {}
+boundary 4 types 0 orders {}
+boundary 5 types 4 orders {3: 1, 5: 1, 7: 1, 9: 1}
+new exact types 0 smallest []

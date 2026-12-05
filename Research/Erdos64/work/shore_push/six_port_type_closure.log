@@ -1,0 +1,11 @@
+new side-pairs through type 10; accepted assignments 185; passing pair tests 1213
+types 34 new [((6, 2), 3), ((6, 3), 2), ((6, 4), 2), ((6, 5), 1), ((6, 6), 2), ((6, 7), 1), ((6, 8), 3), ((6, 9), 1), ((6, 10), 4), ((6, 12), 3), ((6, 14), 1), ((6, 16), 1)]
+new side-pairs through type 34; accepted assignments 1533; passing pair tests 30606
+types 71 new [((6, 7), 2), ((6, 8), 1), ((6, 9), 5), ((6, 10), 2), ((6, 12), 6), ((6, 14), 6), ((6, 16), 13), ((6, 17), 2)]
+new side-pairs through type 71; accepted assignments 515; passing pair tests 106255
+types 89 new [((5, 15), 1), ((6, 11), 1), ((6, 13), 1), ((6, 14), 5), ((6, 15), 2), ((6, 16), 5), ((6, 17), 1), ((6, 18), 2)]
+new side-pairs through type 89; accepted assignments 31; passing pair tests 73815
+types 90 new [((6, 16), 1)]
+new side-pairs through type 90; accepted assignments 0; passing pair tests 4734
+types 90 new []
+fixed point; no closed graph Counter({6: 80, 5: 7, 4: 2, 3: 1})

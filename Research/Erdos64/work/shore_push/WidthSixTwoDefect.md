@@ -1,0 +1,20 @@
+# The physical two-defect obstruction at width six
+
+Let H be a finite connected simple graph with distinct s,t of degree exactly two and all other vertices of degree at least three. Suppose H has a carving of width at most six, and H-s is triangle-free. Then H-s contains a simple C4, C8 or C16. Thus a triangle-free dyadic-free block satisfying the hypotheses of the two-defect detour equivalence necessarily has carving width at least seven. No assumption on s--t distance, shortest paths or maximum terminal-path length enters this result. If all of H is triangle-free either terminal may be avoided. The conclusion at all widths, and the inequality longest(s,t)>2 dist(s,t) in the remaining class, are open in this work.
+
+**Induction.** Root the carving at the leaf s, leaving an open region with two outlets to s. In any rooted region off the unique tree path to t, every physical site has its ordinary full degree once the outgoing incidences are counted. In a clean region the [ordinary 90-type classification](SixPortClosureIndependent.md) applies. On the tree path to t, one child has t as its unique site of total degree two and the other child is ordinary. Enumerate precisely these gluings, starting from the t singleton with two free incidences. In each ordinary-edge join check true cycles of lengths 2,3,4,8,16 and reject if present. The original graph is simple and H-s is triangle-free, so only a C4/C8/C16 can account for a rejected join in the real body. The other degrees can be 3,4,5,6. Sites are not identified during gluing. Each actual partial graph is recorded up to graph isomorphism preserving socket multiplicities; t is identified by its unique degree when sockets are counted.
+
+The fixed library has 8,502 types, all of order at most 19. The counts for two, three, four, five and six sockets are 1,1,10,339,8151. There is no zero- or one-socket type. The unique two-socket type is the single site t with both sockets at t. It cannot be H-s: joining s to both sockets gives two copies of the same edge. This proves the claim for arbitrary orders. Joining two copies of the 8,502-type library is unnecessary; the root s has degree two. The search reached the fixed point before the root test. Its original final pair-pair scan was explicitly stopped and replaced by the two-socket test.
+
+**Replay.** In this directory build `SixPortPhysicalJoins.cs` using the Windows .NET Framework compiler as in [the ordinary audit](SixPortClosureIndependent.md). From PowerShell:
+
+```powershell
+$exe = Join-Path $env:TEMP 'erdos64_six_port_ordinary_joins.exe'
+& "$env:WINDIR/Microsoft.NET/Framework64/v4.0.30319/csc.exe" /nologo /optimize+ "/out:$exe" (Resolve-Path SixPortPhysicalJoins.cs).Path
+python six_port_terminal_route.py $exe six_port_type_closure.bank six_port_terminal_route.bank
+```
+
+Alternatively decompress the [exact combined bank](six_port_terminal_route.bank.gz) and run `python six_port_terminal_route.py --root six_port_type_closure.bank six_port_terminal_route.bank`. The uncompressed file begins with the 90 ordinary types. Its SHA-256 is `91034e6e729d082cdefb6e30cecf1b6a67d6b64601f0c17489deef0dd2a5549e`. The [closure receipt](six_port_terminal_route.log) and [root replay](six_port_terminal_root.log) cover different steps. This is a written graph induction supported by exhaustive finite physical enumeration. No graph-level Lean replay has been performed.
+
+**Beyond the boundary.** A width-seven query may put six active tips on either child, and may have a large child joining another large child on the marked path. To avoid an all-orders cutoff ladder, inspect a first seven-socket piece: ask which external matchings cannot concentrate all physical dyadics at one marked link, or what that piece implies about the distance and longest-path ratio at the real two terminals. The 17-vertex width-six marked-vertex countercontrol is not a two-defect block; it has six missing incidences after deletion. A bounded tree layout has not been derived from the original minimum-degree or leastness assumptions.
+

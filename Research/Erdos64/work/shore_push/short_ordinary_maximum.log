@@ -1,0 +1,9 @@
+{"longest": 2, "nodes": 1, "closed": 1, "live": []}
+{"longest": 3, "nodes": 2, "closed": 1, "live": []}
+{"longest": 4, "nodes": 5, "closed": 2, "live": []}
+{"longest": 5, "nodes": 11, "closed": 5, "live": []}
+{"longest": 6, "nodes": 19, "closed": 12, "live": []}
+{"longest": 7, "nodes": 52, "closed": 33, "live": []}
+{"longest": 8, "nodes": 144, "closed": 87, "live": []}
+{"longest": 9, "nodes": 508, "closed": 277, "live": []}
+{"longest": 10, "nodes": 1610, "closed": 858, "live": []}

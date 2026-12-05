@@ -1,0 +1,9 @@
+b=2  distinct labeled states=1  greatest ear depth=0  survivors=0
+b=3  distinct labeled states=2  greatest ear depth=1  survivors=0
+b=4  distinct labeled states=5  greatest ear depth=2  survivors=0
+b=5  distinct labeled states=11  greatest ear depth=3  survivors=0
+b=6  distinct labeled states=19  greatest ear depth=2  survivors=0
+b=7  distinct labeled states=52  greatest ear depth=4  survivors=0
+b=8  distinct labeled states=143  greatest ear depth=5  survivors=0
+b=9  distinct labeled states=497  greatest ear depth=7  survivors=0
+b=10  distinct labeled states=1527  greatest ear depth=7  survivors=0

@@ -4,6 +4,8 @@ The question asks whether every finite nonempty simple undirected graph of minim
 
 ## Research
 
+[Matched geodesic detours and minimum violating blocks](work/shore_push/GeodesicMatchingRestart.md) proves a strict detour for arbitrary private matching orders on two terminal geodesics and a linear bound on missing rungs. Additional restrictions apply to nonseparating terminals, nested two-foot modules and complete physical forks. The new graph statements have written proofs and finite checks.
+
 The [detour replay and unrestricted attachment theorem](work/shore_push/DetourRunRestart.md) compare the exact Lean target with the two-defect inequality. A narrow terminal path has exterior neighbors at linearly many distinct distance levels, leading to a disjoint-ear, common-foot or one-foot-component alternative. The new graph deductions are written proofs with a fixed finite search. [Reproducible addendum](archives/Erdos64_Detour_Attachments.zip)
 
 [Focused spanning-shore results and restart](work/shore_push/SpanningShoreRestart.md) give obstruction families for unconditional return-strip extraction and its single rail change, an almost-commuting-stride forcing theorem, and explicit four-, eight- and many-arm internal dyadics. In a fully checked 348,840-vertex cubic host the smallest dyadic cycle length is 32. The graph theorems are written arguments; the stored edge lists and cycle certificates have separate exact checks. [Download the verified addendum](archives/Erdos64_Spanning_Shore_Alternatives.zip).

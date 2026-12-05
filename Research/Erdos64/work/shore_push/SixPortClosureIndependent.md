@@ -1,82 +1,77 @@
-# A second physical check of the six-port closure
+# Independent physical verification at carving width six
 
-Let (G) be a finite triangle-free simple graph of minimum degree at least
-three, admitting a carving tree of width at most six. Each carving tree
-leaf represents a vertex. The width is the largest number of graph edges
-crossing the leaf partition of a tree edge. Internal tree nodes have
-degree three. Write (D=\{4,8,16\}).
+In every finite triangle-free simple graph of minimum degree at least three
+and carving width at most six, fix a vertex v and any two distinct incident
+edges. Some simple cycle of length 4, 8 or 16 either avoids v or uses exactly
+those two incidences at v. Thus one may delete every other incidence at v.
+If the graph has at least 19 vertices, a cycle of these lengths always avoids
+v. In a disconnected graph an entire component away from v already suffices.
 
-**Result.** For any vertex (v) and any two distinct physical edges incident
-with (v), there exists a simple cycle of length in (D) either avoiding
-(v) altogether or using exactly those two incidences of (v).
-If (G) has at least 19 vertices, it always has a cycle of length in (D)
-avoiding (v). In the order statement take (G) connected, or apply it
-to the component of (v). Other entire components also supply a cycle.
+The one-defect calculation below also gives vertex avoidance at a named
+degree-two site when another vertex has degree two and all others have
+degree at least three. Neither proof assumes cubicity or connectivity.
+These are written inductions with independently implemented finite
+certificates. No new Lean theorem was checked.
 
-This is a written induction with two independent finite calculations. No
-new Lean kernel replay was used for this theorem.
+## Physical gluing
 
-## Open physical pieces
+The leaves of a carving tree are the actual graph vertices, its internal
+vertices have degree three, and its width is the maximum number of graph
+edges crossing a displayed cut. For a planted side retain every physical
+vertex, every internal edge, and the number of external incidences at each
+site. A piece is clean if it contains no triangle or simple cycle of length
+4, 8 or 16. The ordinary leaves have 3, 4, 5 or 6 incidences.
 
-At a tree edge keep the vertices on its oriented inward side, all their
-internal graph edges, and the multiplicity of incidences leaving each site.
-Call such a piece clean if it has no triangle or simple cycle of length in
-(D). The induction starts with singleton pieces having three to six stubs.
-At a vertex of the carving tree choose two incoming pieces. Every gluing is
-specified by a subset of actual pairs of sites, one site in each child,
-with no repeated pair. Row and column degrees of this set are at most
-the respective stub supplies. Decreasing those supplies and inserting the
-edges gives the new physical piece. This includes zero insertions when the
-resulting boundary has size at most six.
+Every gluing of two children is specified by a subset of actual site
+pairs, using no pair twice, with the numbers used at each site bounded
+by its remaining external incidences. The children have disjoint vertex
+sets. All unconsumed incidences become the parent boundary. This includes
+zero joining edges if the output boundary permits it. Distinguishing
+different sockets at one site does not change the physical graph.
 
-In the independent check the vertices of a compatibility graph are all
-possible joining edges. Two joining edges cannot coexist if internal simple
-paths in the opposite children sum to 1, 2, 6 or 14 between their endpoints.
-Such paths are private to the two disjoint children and together with the
-two links form a forbidden triangle or cycle of length in (D). A repeated
-endpoint in one child contributes path length zero there. Repetition of
-both endpoints is prevented by using physical site pairs as elements. The
-program enumerates cliques exhaustively, enforcing residual degrees at
-each step. At every reached boundary of size at most six, a separate
-vertex-simple traversal of the entire actual graph tests all four lengths.
-If it has already found a cycle, every further gluing that extends the
-chosen links retains that cycle. Every surviving graph is written out
-including all of its edges.
+In SixPortCliqueAudit.cs the vertices of a compatibility graph are the
+possible joining edges. Two choices are incompatible if some pair of
+internal simple paths between their ends, one in each child, has total
+length 1, 2, 6 or 14. Those paths and the two edges form a physical
+forbidden cycle. A shared site on just one side contributes a path of length
+zero there. The program enumerates all remaining cliques respecting site
+capacities. At each reached boundary of size at most six, it independently
+searches the entire physical graph for simple cycles of all four lengths.
+If a cycle already exists, any extension retains it. Every clean model
+it accepts is exported with all actual adjacencies.
 
-The independent Python verifier then constructs an explicit bijection
-between each survivor and one of the bank models. It tests the entire edge
-relation and every physical stub count under that bijection. Color
-refinement only prunes the search. It also checks that none of the 90
-bank models are isomorphic to one another. Counts by output boundary size
-were as follows. There are 4,095 unordered choices of two input models.
+The two isomorphism checkers refine vertex colors to select possible
+bijections. Each accepts a mapping only after checking all edge incidences
+and all stub multiplicities at every site. Color or hash agreement alone
+never certifies an isomorphism. Models are independently tested for cycles,
+distinctness, degree conditions and reachability. Every nonsingleton output
+can be generated from smaller children, so induction supplies realizability.
 
-| Boundary | Examined by whole-graph traversal | Clean physical gluings |
+## Ordinary closure
+
+The 90 bank models comprise four singleton leaves and 86 other models.
+Among all 4,095 unordered side pairs, the independent whole-graph tests
+and clean physical outputs had these counts:
+
+| Output boundary | Whole graphs tested | Clean physical gluings |
 |---:|---:|---:|
 | 0–3 | 0 | 0 |
 | 4 | 405 | 1 |
 | 5 | 104 | 104 |
 | 6 | 2,159 | 2,159 |
 
-The 2,264 isomorphism witnesses cover every one of the 86 nonsingleton
-models. Each is obtainable recursively because each child has fewer
-vertices than the output. The four leaves and those 86 models therefore
-give exactly the clean pieces of width at most six that occur in the
-abstract construction. There is no closed clean host.
+All 2,264 outputs explicitly matched unique bank models. All 86
+nonsingleton models were reached. No closed clean graph exists.
 
-## Removing specified incidences
+Root the carving tree at v. Unless a qualifying cycle already avoids v,
+the body G−v must be clean. Its stubs occur at distinct pairwise nonadjacent
+sites since restoring v gives a simple triangle-free graph. Exactly nine
+models pass that test. Conversely each restores to an actual rooted graph
+by adding one vertex at those stubs. Below are the counts of its simple
+cycles, with one-based model numbers. The programs count each cycle by
+the simple path in the body between its smaller and larger neighbors of v.
 
-Root the given carving tree at the leaf for (v). If (G-v) already
-contains a cycle of length in (D), that cycle answers every pair query.
-Otherwise (G-v) is clean and must be in the bank. Its stubs terminate at
-distinct pairwise nonadjacent sites because the graph is simple and
-triangle-free. Exactly nine models satisfy this test. Conversely each
-restores to a realizable rooted graph by adjoining a vertex at its stubs
-and extending its carving tree. The following uses 1-based bank rows.
-Each cycle is counted once by following the path in (G-v) from the
-smaller incident endpoint to the larger. Counts include all such simple
-paths of lengths 2, 6, 14.
-
-| Bank row | Root degree | Host order | C4 | C8 | C16 |
+| Bank row | Root degree | Order | C4 | C8 | C16 |
 |---:|---:|---:|---:|---:|---:|
 | 34 | 6 | 17 | 4 | 28 | 42 |
 | 51 | 6 | 17 | 2 | 33 | 51 |
@@ -88,39 +83,75 @@ paths of lengths 2, 6, 14.
 | 85 | 6 | 17 | 5 | 33 | 43 |
 | 86 | 5 | 16 | 5 | 20 | 10 |
 
-For each model all unordered pairs of distinct root incidences occur on
-these cycles. Thus retaining any two suffices. Retaining only one can
-leave an acyclic root with a clean remainder. The three order-18 examples
-also show sharpness of the universal vertex-deletion threshold 19.
+Every unordered pair of distinct incidences at the restored vertex occurs
+on some cycle of one of these lengths. The order-18 models show that the
+threshold 19 is sharp. Retaining only one edge at the root in any of
+these examples leaves the cycle-free-at-these-lengths body unchanged.
 
-As a second test for the single-marked-edge corollary, the separate
-exceptional-cut program enumerated complete physical gluings with an
-edge designated among the cut links. Its results are below. A failure
-would leave an unhit dyadic behind when at least one admissible mark
-survives all path tests. Every graph edge crosses at least its endpoint
-singleton cuts.
+The independent crossing-edge test enumerated physical matchings of
+the two sides of a cut, tracking every possible mark on a joining edge.
+Only complete joins whose chosen mark meets all qualifying cycles can
+survive. The search found none, independently verifying the single-edge
+deletion consequence.
 
-| Cut size | Side pairs | Matching prefixes | Complete failures |
+| Cut size | Side pairs | Visited prefixes | Complete failures |
 |---:|---:|---:|---:|
 | 3 | 1 | 2 | 0 |
 | 4 | 3 | 8 | 0 |
 | 5 | 28 | 511 | 0 |
 | 6 | 3,240 | 106,969 | 0 |
 
+## One true bivalent site in a planted piece
+
+Use one exceptional leaf with exactly two incidences. Every ancestor
+on its route to the root now combines an ordinary side with one side
+containing exactly this degree-two vertex. With 90 ordinary sides and
+8,502 one-defect sides, the second replay checks all 765,180 ordered
+ordinary–defect pairs. It never needs to join two defect-containing sides.
+
+| Output boundary | Whole graphs tested | Clean physical gluings |
+|---:|---:|---:|
+| 0 or 1 | 0 | 0 |
+| 2 | 1 | 0 |
+| 3 | 352 | 1 |
+| 4 | 4,040 | 524 |
+| 5 | 10,178 | 10,178 |
+| 6 | 109,275 | 109,275 |
+
+All 119,978 outputs matched fixed models by explicit physical bijections.
+The 8,502 defect models were pairwise nonisomorphic and all 8,501
+nonsingleton models were reached. The only model with at most two outlets
+is the original degree-two singleton with two stubs at the same site.
+Restoring a distinct degree-two root there would require two parallel
+edges. Consequently, root the tree at either of two degree-two vertices
+in a simple triangle-free graph, all other degrees at least three. If
+the remainder lacked C4, C8 and C16, it would be exactly such a one-defect
+side on two external incidences, which cannot restore simply. This yields
+a physical dyadic avoiding either chosen root.
+
 ## Replay
 
-Run from this directory in PowerShell with Python 3.10 or newer and the
-Windows .NET Framework C# compiler. Bank SHA-256
-`acfda3bbadad328ac030d5d05d50f15633cc9d2b76c5779982437bf7c7032b0e`.
+Use this directory, Python 3.10 or newer and the Windows .NET Framework
+C# compiler. The SHA-256 hashes of the ordinary and combined banks are
+`acfda3bbadad328ac030d5d05d50f15633cc9d2b76c5779982437bf7c7032b0e`
+and `91034e6e729d082cdefb6e30cecf1b6a67d6b64601f0c17489deef0dd2a5549e`.
 
 ```powershell
 $cc = "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe"
-$exe = Join-Path ([IO.Path]::GetTempPath()) 'erdos64_sixport_clique.exe'
-$raw = Join-Path ([IO.Path]::GetTempPath()) 'erdos64_sixport_clique_output.txt'
-& $cc /nologo /optimize+ "/out:$exe" (Resolve-Path SixPortCliqueAudit.cs).Path
-& $exe (Resolve-Path six_port_type_closure.bank).Path $raw
-python six_port_closure_audit.py six_port_type_closure.bank $raw
-$exe = Join-Path ([IO.Path]::GetTempPath()) 'erdos64_exceptional_cut_mark.exe'
-& $cc /nologo /optimize+ "/out:$exe" (Resolve-Path ExceptionalCutMark.cs).Path
-& $exe (Resolve-Path six_port_type_closure.bank).Path widthsix
+$tmp = [IO.Path]::GetTempPath()
+$cliques = Join-Path $tmp 'erdos64_sixport_clique.exe'
+$marks = Join-Path $tmp 'erdos64_exceptional_cut_mark.exe'
+$maps = Join-Path $tmp 'erdos64_sixport_defect_bij.exe'
+$ordinary = (Resolve-Path six_port_type_closure.bank).Path
+$combined = (Resolve-Path six_port_terminal_route.bank).Path
+$raw = Join-Path $tmp 'erdos64_sixport_clique_output.txt'
+$defect = Join-Path $tmp 'erdos64_sixport_clique_defect.txt'
+& $cc /nologo /optimize+ "/out:$cliques" (Resolve-Path SixPortCliqueAudit.cs).Path
+& $cliques $ordinary $raw
+python six_port_closure_audit.py $ordinary $raw
+& $cc /nologo /optimize+ "/out:$marks" (Resolve-Path ExceptionalCutMark.cs).Path
+& $marks $ordinary widthsix
+& $cliques $combined $defect 90
+& $cc /nologo /optimize+ "/out:$maps" (Resolve-Path SixPortDefectBijections.cs).Path
+& $maps $combined $defect
 ```

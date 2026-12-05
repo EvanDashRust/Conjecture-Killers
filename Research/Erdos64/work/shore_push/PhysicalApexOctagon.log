@@ -1,0 +1,14 @@
+Pinned journal checkout for article 2612.00582
+C:\Users\taite\AppData\Local\Temp\erdos64-source-00582
+Lean (version 4.27.0, x86_64-w64-windows-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)
+Mathlib a3a10db0e9d66acbebf76c5e6a135066525ac900
+CycleSurgery.lean SHA256 C3B397A5240A248A3FCE8BE92E6FC8CE12BCB410682E6E1068EB9F7C694A7ED3
+PhysicalApexOctagon.lean SHA256 98E1279C7A6F4E498462A8ED0986100889E7E4590476BA96FA09294CEEB185F5
+Command: lake env lean C:/Users/taite/Documents/Codex/2026-11-28/read-https-lefttosolve-com-p-erdos64/work/shore_push/PhysicalApexOctagon.lean
+'TerminalCycles.PhysicalApex.close_with_two_first_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.PhysicalApex.hasPowerCycle_of_four_edge_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.PhysicalApex.first_sites_equal_of_no_power_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TerminalCycles.PhysicalApex.octagon_avoids_incident_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit 0

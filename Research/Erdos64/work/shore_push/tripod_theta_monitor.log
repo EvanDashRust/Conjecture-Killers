@@ -1,0 +1,4 @@
+6 [((False, True), 6), ((True, True), 6)] {}
+8 [((False, True), 36), ((True, True), 28)] {}
+10 [((False, True), 191), ((True, True), 229)] {}
+12 [((False, True), 1252), ((True, True), 1484)] {}

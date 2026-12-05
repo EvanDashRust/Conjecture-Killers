@@ -16,7 +16,7 @@ def dyadic(n):
     return n >= 4 and (n & (n-1)) == 0
 
 
-def accepts(menus, minima, cubic):
+def accepts(menus, minima, cubic, tetrahedra=False):
     if any(not s or min(s) != h or max(s) not in (2*h+1,2*h+2)
            for s,h in zip(menus,minima)):
         return False
@@ -45,6 +45,14 @@ def accepts(menus, minima, cubic):
                     if hits(5):
                         return False
                     offsets.append(6)
+                if r == 2 and tetrahedra:
+                    i,j = ids
+                    for p in range(3):
+                        for q in range(3):
+                            if not (any(dyadic(x+p+v) for x in menus[i] for v in (2,3))
+                                    or any(dyadic(x+q+v) for x in menus[j] for v in (2,3))
+                                    or hits(p+q+1) or hits(p+q+2)):
+                                return False
                 if r == 4:
                     if hits(8):
                         return False
@@ -59,5 +67,6 @@ if __name__ == '__main__':
     parser.add_argument('witness',type=Path)
     args = parser.parse_args()
     data = json.loads(args.witness.read_text(encoding='utf-8'))
-    assert accepts([set(s) for s in data['menus']],data['minima'],data['cubic'])
+    assert accepts([set(s) for s in data['menus']],data['minima'],data['cubic'],
+                   data.get('tetrahedra',False))
     print('Every listed necessary cap holds. Neither five-edge triangle nor the eight-edge outer sum hits a dyadic.')

@@ -5,24 +5,27 @@ path of b edges. The marked endpoints may have arbitrary degrees >=2. All
 other sites require degree >=3. Print every surviving branch when present.
 """
 import json
+import argparse
 from collections import Counter
 
 from sparse_menu_ears import add_ear, is_dyadic, path_lengths
 
 
-def check(b, depth_limit=7):
+def check(b, depth_limit=7, marked=True):
     graph = tuple(0 for _ in range(b + 1))
     for i in range(b):
         graph = add_ear(graph, i, i + 1, 1)
-    graph = add_ear(graph, 0, b, 1)
+    if marked:
+        graph = add_ear(graph, 0, b, 1)
     stats = Counter()
     live = []
 
     def visit(adj, history):
         stats["nodes"] += 1
         best = None
-        for u in range(1, len(adj)):
-            if u == b or adj[u].bit_count() >= 3:
+        for u in range(len(adj)):
+            minimum_degree = 2 if u in (0, b) else 3
+            if adj[u].bit_count() >= minimum_degree:
                 continue
             options = []
             for v in range(len(adj)):
@@ -49,7 +52,7 @@ def check(b, depth_limit=7):
             for ear in best:
                 visit(add_ear(adj, *ear), history + [ear])
 
-    if is_dyadic(b + 1):
+    if marked and is_dyadic(b + 1):
         stats["dyadic_start"] = 1
     else:
         visit(graph, [])
@@ -57,5 +60,10 @@ def check(b, depth_limit=7):
 
 
 if __name__ == "__main__":
-    for longest in range(2, 7):
-        print(json.dumps(check(longest)))
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--arbitrary-ports", action="store_true")
+    parser.add_argument("--max-longest", type=int, default=6)
+    args = parser.parse_args()
+    for longest in range(2, args.max_longest + 1):
+        print(json.dumps(check(longest, marked=not args.arbitrary_ports)),
+              flush=True)

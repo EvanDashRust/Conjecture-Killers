@@ -12,7 +12,7 @@ def powers(bound):
         p *= 2
 
 
-def probe(h, j, *, cubic=False):
+def probe(h, j, *, cubic=False, tetrahedra=False):
     # One variable per raw length, not per tuple of four chosen paths.
     mins = (h, h, j, j)
     sets = [{x: z3.Bool(f'p{i}_{x}') for x in range(a, 2*a+3)}
@@ -53,6 +53,15 @@ def probe(h, j, *, cubic=False):
                     solver.add(z3.Not(table[D-5]))
         for q in shifts:
             solver.add(z3.Or([table[D-q] for D in ds if D-q in table]))
+        if tetrahedra:
+            # Any two distinct children may replace incident edges of K4.
+            # At each interface either retain the unit join or fuse the port.
+            for p in range(3):
+                for q in range(3):
+                    parts = ((sets[i],p+2),(sets[i],p+3),(sets[k],q+2),
+                             (sets[k],q+3),(table,p+q+1),(table,p+q+2))
+                    solver.add(z3.Or([vals[D-r] for vals,r in parts
+                                      for D in powers(max(vals)+r) if D-r in vals]))
     left, right = sums[0,1], sums[2,3]
     for i,k,l in combinations(range(4), 3):
         ab, c = sums[i,k], sets[l]
@@ -79,5 +88,6 @@ if __name__ == '__main__':
     p.add_argument('h', type=int)
     p.add_argument('j', type=int)
     p.add_argument('--cubic', action='store_true')
+    p.add_argument('--tetrahedra', action='store_true')
     args = p.parse_args()
-    print(json.dumps(probe(args.h, args.j, cubic=args.cubic)))
+    print(json.dumps(probe(args.h, args.j, cubic=args.cubic, tetrahedra=args.tetrahedra)))

@@ -1,0 +1,5 @@
+All two- and four-arm physical cycles through the specified U are excluded
+All 252 nonempty multiplicity pairs through 21 donors pass every closing test
+16 copies with minimum 59 cover [980,2080]
+7 copies with minimum 1019 cover [7133,14350]
+At 22 or more donors, interval padding forces a dyadic at each shift from -2r to 15-r

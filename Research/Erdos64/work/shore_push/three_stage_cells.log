@@ -1,0 +1,8 @@
+charge 2 turns (2, 3)/(2, 3), simultaneous through totals (1, 2)
+charge 2 turns (2, 3, 4)/(3, 4), simultaneous through totals (3, 4)
+charge 4 turns (2, 3, 5, 6, 7)/(3, 4, 5, 6, 7), simultaneous through totals (4, 5, 6)
+charge 4 turns (3, 4, 5)/(3, 4, 5), simultaneous through totals (2, 3, 4)
+charge 6 turns (2, 4, 5, 6, 7)/(3, 4, 5, 6, 7), simultaneous through totals (3, 4, 5, 6)
+charge 6 turns (3, 4, 5, 6, 7)/(3, 4, 5, 6, 7), simultaneous through totals (3, 4, 5, 6)
+630 oriented profiles up to reversal; 630 refuted; 0 abstract controls
+225 distinct reverse-unit proofs replayed

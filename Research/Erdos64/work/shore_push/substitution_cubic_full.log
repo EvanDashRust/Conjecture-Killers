@@ -1,0 +1,6 @@
+4 full cubic atomic {'graphs': 1, 'tested': 1}
+6 full cubic atomic {'graphs': 1, 'tested': 1}
+8 full cubic atomic {'graphs': 2, 'tested': 2}
+10 full cubic atomic {'graphs': 5, 'tested': 5}
+12 full cubic atomic {'graphs': 18, 'tested': 18}
+14 full cubic atomic {'graphs': 84, 'tested': 84}

@@ -1,0 +1,6 @@
+Passed every order-1 donor subset and all 6 closing tests
+Passed every order-2 donor subset and all 10 closing tests
+Passed every order-3 donor subset and all 14 closing tests
+Passed every order-4 donor subset and all 18 closing tests
+No straight cycle on the small, large, or combined stages at any scale
+Each donor fails a calibration on three copies of itself

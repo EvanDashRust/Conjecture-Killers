@@ -1,0 +1,5 @@
+r=1: all 6 translated ring comparisons hit a dyadic
+r=2: all 10 translated ring comparisons hit a dyadic
+r=3: all 14 translated ring comparisons hit a dyadic
+r=4: all 18 translated ring comparisons hit a dyadic
+Two- and four-arm sums with one or two exterior turns all avoid dyadics

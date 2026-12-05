@@ -1,0 +1,6 @@
+4 ports cubic atomic {'graphs': 1, 'tested': 4, 'pass_cycle_filter': 28, 'type1': 4, 'type2': 12, 'type3': 12}
+6 ports cubic atomic {'graphs': 1, 'tested': 6, 'pass_cycle_filter': 24, 'type2': 12}
+8 ports cubic atomic {'graphs': 2, 'tested': 16}
+10 ports cubic atomic {'graphs': 5, 'tested': 50}
+12 ports cubic atomic {'graphs': 18, 'tested': 216}
+14 ports cubic atomic {'graphs': 84, 'tested': 1176}

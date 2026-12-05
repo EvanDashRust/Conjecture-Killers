@@ -1,0 +1,5 @@
+'TerminalCycles.PathBlock.series_misses_penultimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.PathBlock.chain_misses_penultimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.PathBlock.critical_upper_refutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.PathBlock.mixed_critical_upper_refutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.PathBlock.charged_15_and_127_refute' depends on axioms: [propext, Classical.choice, Quot.sound]

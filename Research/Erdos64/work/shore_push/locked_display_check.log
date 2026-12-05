@@ -1,0 +1,6 @@
+graph order, size 18 27
+baseline omissions (0, 2, 1, 1, 0, 2) physical circuit [0, 24, 5, 14, 11, 1, 21, 23, 4, 34, 33, 31, 2, 12, 3, 32]
+star-spanning circles 110
+root omission 0 histogram of changes at 5 child stars {0: 1, 2: 9, 3: 11, 4: 11, 5: 2}
+root omission 1 histogram of changes at 5 child stars {2: 8, 3: 14, 4: 13, 5: 6}
+root omission 2 histogram of changes at 5 child stars {2: 5, 3: 14, 4: 12, 5: 4}

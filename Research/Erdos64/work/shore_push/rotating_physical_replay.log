@@ -1,0 +1,13 @@
+physical open region height 2, depth 1, 2 stars, 9 states
+physical open region height 3, depth 2, 2 stars, 9 states
+physical open region height 3, depth 1, 4 stars, 10 states
+physical open region height 4, depth 3, 2 stars, 9 states
+physical open region height 4, depth 2, 4 stars, 10 states
+physical open region height 5, depth 4, 2 stars, 9 states
+physical open region height 5, depth 3, 4 stars, 10 states
+physical closed host height 2, 4 stars, 11 distinct active subsets
+physical closed host height 3, 8 stars, 247 distinct active subsets
+physical complementary region height 2, depth 1, 2 stars, 10 states
+physical complementary region height 2, depth 2, 3 stars, 4 states
+physical complementary region height 3, depth 1, 4 stars, 10 states
+physical complementary region height 3, depth 2, 6 stars, 10 states

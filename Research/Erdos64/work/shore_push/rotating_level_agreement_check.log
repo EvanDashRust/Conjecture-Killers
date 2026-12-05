@@ -1,0 +1,5 @@
+height=4, labels=16, representative tests=256, full common nontrivial splits=0, physical C8 verified
+height=5, labels=32, representative tests=768, full common nontrivial splits=0, physical C8 verified
+height=6, labels=64, representative tests=1024, full common nontrivial splits=0, physical C8 verified
+height=7, labels=128, representative tests=1024, full common nontrivial splits=0, physical C8 verified
+height=8, labels=256, representative tests=1024, full common nontrivial splits=0, physical C8 verified

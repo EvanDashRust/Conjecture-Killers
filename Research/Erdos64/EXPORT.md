@@ -77,3 +77,5 @@ The restored `FILE_MANIFEST.tsv` describes the original checkpoint. `UPDATE_MANI
 [Three-tree physical contours and nonaligned common cuts](work/shore_push/NonalignedThreeTreeDisplay.md) give written routing results, accompanying finite replays, and two explicit controls on the rooted-limit argument. [Current restart](work/shore_push/GeodesicMatchingRestart.md).
 
 [Nonaligned simultaneous tree routing](work/shore_push/TwoAgreeingTreeTours.md), [physical scope](work/shore_push/TwoCongruentTreeDyadics.md), and the [short diameter extraction](work/shore_push/ShortDiameterStarAgreement.md) extend the captured chart cases. The [common-split obstruction and turn receipt](work/shore_push/CommonSplitSpanBarrier.md) delimit the transfer.
+
+[Four true boundary edges in triple-tree displays](work/shore_push/FourGateDisplayTheorem.md), [independent finite closure and parity audit](work/shore_push/FourAdhesionIndependentAudit.md), [finite-mean physical tours](work/shore_push/FiniteMeanDisplayTours.md), and the [locked insertion obstruction](work/shore_push/LockedDisplayInsertion.md). See the linked source, receipts and [restart](work/shore_push/GeodesicMatchingRestart.md).

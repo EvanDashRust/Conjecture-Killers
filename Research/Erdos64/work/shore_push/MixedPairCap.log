@@ -1,0 +1,16 @@
+Lean (version 4.27.0, x86_64-w64-windows-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)
+journal 2612.00582, Detour.lean SHA-256 64de408225a5b18122b7439d78ab4bbebd3ac8bae3b9a2d13807b2fd645a11c5
+mathlib a3a10db0e9d66acbebf76c5e6a135066525ac900
+MixedPairCap.lean SHA-256 4fc9605111d6faa7f704f5ba06588bc1e15590e97305ff40cc4e31127d4a2b5e
+Run from the journal checkout: lake env lean /absolute/path/to/MixedPairCap.lean
+Exit 0
+
+'TerminalCycles.MixedPairCap.mixedPhysicalOptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.MixedPairCap.complementaryPairChoice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.MixedPairCap.oneDefectAt_of_detourBelow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.MixedPairCap.mixedMidpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.MixedPairCap.mixedCalibration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.MixedPairCap.oneDefectAt_of_erdos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.MixedPairCap.splitSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.MixedPairCap.triangleCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.MixedPairCap.mixedTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]

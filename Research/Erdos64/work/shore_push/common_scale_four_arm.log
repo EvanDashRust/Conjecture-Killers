@@ -1,0 +1,18 @@
+scale 32 flags (False, False) side counts [0, 0, 0, 0, 3, 0] [0, 0, 0, 0, 3, 0]
+  offsets       four arm menus when feasible
+feasible []
+scale 32 flags (False, True) side counts [0, 0, 0, 0, 3, 0] [0, 0, 0, 0, 0, 0]
+  offsets       four arm menus when feasible
+feasible []
+scale 32 flags (True, True) side counts [0, 0, 0, 0, 0, 0] [0, 0, 0, 0, 0, 0]
+  offsets       four arm menus when feasible
+feasible []
+scale 64 flags (False, False) side counts [0, 0, 0, 0, 3, 0] [0, 0, 0, 0, 3, 0]
+  offsets       four arm menus when feasible
+feasible []
+scale 64 flags (False, True) side counts [0, 0, 0, 0, 3, 0] [0, 0, 0, 0, 0, 0]
+  offsets       four arm menus when feasible
+feasible []
+scale 64 flags (True, True) side counts [0, 0, 0, 0, 0, 0] [0, 0, 0, 0, 0, 0]
+  offsets       four arm menus when feasible
+feasible []

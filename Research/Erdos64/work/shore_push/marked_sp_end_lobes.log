@@ -1,0 +1,22 @@
+minimum edges 2 new signatures 1
+minimum edges 3 new signatures 2
+minimum edges 4 new signatures 2
+minimum edges 5 new signatures 1
+minimum edges 6 new signatures 0
+minimum edges 7 new signatures 2
+minimum edges 8 new signatures 4
+minimum edges 9 new signatures 2
+minimum edges 10 new signatures 0
+minimum edges 11 new signatures 0
+minimum edges 12 new signatures 0
+minimum edges 13 new signatures 0
+minimum edges 14 new signatures 0
+minimum edges 15 new signatures 0
+minimum edges 16 new signatures 0
+minimum edges 17 new signatures 0
+minimum edges 18 new signatures 0
+SATURATED 15 signatures
+clean DAG depth 7
+maximum physical edge count of a clean state 9
+one-hole states 1848 unary DAG depth 14
+generalized one-hole states 2306 unary DAG depth 33

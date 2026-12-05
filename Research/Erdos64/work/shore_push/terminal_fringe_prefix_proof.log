@@ -1,0 +1,29 @@
+(1, 1, False, False) False {'base cycle': 1}
+(1, 2, False, False) False {'nodes': 1, 'physical cycle': 2}
+(1, 3, False, False) False {'nodes': 2, 'physical cycle': 3}
+(1, 4, False, False) False {'nodes': 3, 'physical cycle': 4}
+(1, 5, False, False) False {'base cycle': 1}
+(1, 6, False, False) False {'nodes': 1, 'physical cycle': 2}
+(1, 6, False, True) False {'nodes': 2, 'physical cycle': 4}
+(2, 2, False, False) False {'nodes': 2, 'physical cycle': 11}
+(2, 3, False, False) False {'nodes': 3, 'physical cycle': 16}
+(2, 4, False, False) False {'base cycle': 1}
+(2, 5, False, False) False {'nodes': 1, 'physical cycle': 6}
+(2, 6, False, False) False {'nodes': 2, 'physical cycle': 11}
+(2, 6, False, True) False {'nodes': 5, 'physical cycle': 22}
+(3, 3, False, False) False {'base cycle': 1}
+(3, 4, False, False) False {'nodes': 3, 'physical cycle': 14}
+(3, 5, False, False) False {'nodes': 4, 'physical cycle': 21}
+(3, 6, False, False) False {'nodes': 6, 'physical cycle': 36}
+(3, 6, False, True) False {'nodes': 23, 'physical cycle': 130}
+(4, 4, False, False) False {'nodes': 6, 'physical cycle': 29}
+(4, 5, False, False) False {'nodes': 12, 'physical cycle': 81}
+(4, 6, False, False) False {'nodes': 20, 'physical cycle': 135}
+(4, 6, False, True) False {'nodes': 78, 'physical cycle': 645}
+(5, 5, False, False) False {'nodes': 23, 'physical cycle': 170}
+(5, 6, False, False) False {'nodes': 39, 'physical cycle': 357}
+(5, 6, False, True) False {'nodes': 284, 'physical cycle': 3012}
+(6, 6, False, False) False {'nodes': 81, 'physical cycle': 796}
+(6, 6, False, True) False {'nodes': 882, 'physical cycle': 10491}
+(6, 6, True, True) False {'nodes': 1719, 'physical cycle': 21022}
+survivors [] totals {'base cycle': 4, 'nodes': 3202, 'physical cycle': 37020}

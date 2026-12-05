@@ -1,0 +1,23 @@
+# Cross-matching completion after missing aligned rungs
+
+Take two vertex-disjoint open physical unit rails with sites numbered `0,…,2n−1` on both. A specified scaffold consists of unit identity rungs at `2a` for every `a` outside a set `H⊂{0,…,n−1}`. A completion is a perfect unit matching from the upper sockets to the lower sockets, containing these prescribed rungs. Other host edges do not affect the argument.
+
+**Written forcing lemma.** For `n≥100` and `|H|≤n/600`, every such completion has a physically simple dyadic cycle. The constants are sufficient and unoptimized. The exact same statement applies to a partial matching as soon as there is a central good odd socket with an odd opposite partner as specified below.
+
+Call an index `p` bad if some integer interval `I` containing `p` has `|I∩H|>|I|/32`. The bad set has at most `96|H|` indices. Indeed select a disjoint collection of witnessing intervals in order of decreasing length, discarding those intersecting already selected ones. Each discarded interval is contained in the threefold expansion about an intersecting selected interval. The lengths of the selected intervals sum to at most `32|H|`. The middle range `2n/5≤p≤3n/5` has more than `97|H|` indices. At most `|H|` upper odd sockets can be matched to even lower holes, so choose a good `p` in this range with new rung from `x=2p+1` to a lower odd `y=2q+1`. Write `h=|p−q|`. If `h=0` or `1`, a common adjacent even rung gives a square; every index immediately beside `p` is intact by goodness.
+
+Suppose `h≥2`. There are `h` even columns strictly between `x,y` and at least `k≥h−(h+1)/32` provide intact switching rungs. Starting from the added rung, return longitudinally along this corridor, changing lanes at any odd number of these rungs to reach the other endpoint. These are simple cycles, realizing all lengths
+
+    2h+2+W,  W even,  0≤W≤2⌊(k−1)/2⌋.
+
+There is a second return. From `x`, go on its lane away from `y` to an intact even anchor `a` at physical distance `1+2j`, cross there, and proceed on the other lane back past the coordinate `x` and through the corridor to `y`. Change lanes at any even number of the `k` inner switches. The backward and forward portions outside the corridor use different vertices on separate lanes; the remainder moves strictly towards `y` and is disjoint from those portions. With the new odd rung this gives all lengths
+
+    2h+2+W,  W=2+4j+s,  s even, 0≤s≤2⌊k/2⌋.
+
+Take `D` the first power of two at least `2h+2` and `W=D−(2h+2)`. Then `0≤W≤2h`. If the first return does not attain it, `W≥k`. Put `J=⌊(W−2)/4⌋` so that the residual at `j=J` is zero or two. The admissible indices from the second formula include at least `(k−3)/4` candidates in `0≤j≤J≤h/2`: decreasing `j` from `J` one step at a time adds four to the residual, and both `J` and the permitted number of decrements from the residual bound are at least `⌊(k−3)/4⌋`. All these outward even columns physically exist by the middle range for `p`, since `h≤3n/5` and `n≥100`. Their indices lie in an interval containing `p` of length at most `h+2`, hence at most `(h+2)/32` of them are missing. For `h≥16` we have `(k−3)/4>(h+2)/32`, giving an intact candidate. For `2≤h<16` every relevant inner or outward interval containing `p` has length less than 32, so all these rungs are intact; `k=h≥2` and the single choice `j=J` works. Thus the target `D` is realized by one physical simple cycle.
+
+## Failure for one unstructured extra short rung
+
+Even a bounded-mesh aligned identity scaffold with only `O(log n)` missing regular rungs does not force a dyadic with *one* new central odd rung. Choose any central odd coordinate `x`. Add the unit identity rung at `x` and prescribe all even identity rungs except those at coordinates `a` with `|a−x|=2^j−1` for `j≥1`. In a pair of open rails with only aligned identity rungs, every simple cycle is the rectangle determined by two rungs: between consecutive vertical cuts strictly inside its span both longitudinal edges must be used, leaving no interior rung available to that cycle. Two even rungs give length two mod four, and a pair containing the odd rung has length `2+2|a−x|`, with all dyadic possibilities deleted. The missing even coordinates extend at most four consecutive even sites in a single run (the inner distances one and three on either side of `x`; the subsequent distances have gaps at least four). Hence the physical mesh remains bounded independently of `n`. This partial graph illustrates why a selected extra rung needs a local hypothesis or a genuine matching completion.
+
+Both claims are elementary written arguments. They concern open matched rails and do not assert extraction from all cubic graphs.

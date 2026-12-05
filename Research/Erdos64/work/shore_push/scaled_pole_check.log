@@ -1,0 +1,8 @@
+triangle ports [0, 1, 2] cycles [3] paths [[1, 2], [1, 2], [1, 2]]
+seven_a ports [0, 1, 2] cycles [3, 5, 6, 7] paths [[2, 3, 4, 5, 6], [2, 3, 4, 5, 6], [3, 4, 5, 6]]
+seven_b ports [0, 1, 2] cycles [3, 5, 6] paths [[2, 3, 4, 5, 6], [2, 3, 4, 5, 6], [2, 3, 4, 5, 6]]
+fifteen ports [0, 1, 2] cycles [3, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15] paths [[5, 6, 7, 8, 9, 10, 11, 12, 13, 14], [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]]
+triangle covers the doubled bare transits [1]
+seven_a covers the doubled triangle transits [3, 5]
+seven_b covers the doubled triangle transits [3, 5]
+fifteen covers the doubled seven_b transits [5, 7, 9, 11, 13]

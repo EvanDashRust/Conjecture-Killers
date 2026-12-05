@@ -1,0 +1,28 @@
+# Three physical crossing edges give an exact two-edge change
+
+This local identity and its exterior-path variant are written proofs. They concern the scarce-switch phase bank in the [expanding cap argument](ExpandingThreeConnectedCaps.md). No new Lean build is asserted.
+
+Let `S,U,T` be three distinct unit edges from one region `A` to its exterior. Their ends `s,u,t` in `A` are distinct. There is a simple path in `A` from `s` through `u` to `t`, of consecutive segment lengths `a,c`. In the exterior there is a simple path through the corresponding ends in the same order, of segment lengths `b,d`. The exterior path may have consecutive coincident marked ends, giving a zero segment. All three can coincide, in which case it is the one-vertex path. The two paths and the three unit edges form a cell. An external circuit enters at `s` and leaves at `t`, with private interiors outside the cell. Its four possible traversals have lengths
+
+| first region | second region | length | crossing edges used |
+|---|---|---:|---|
+| A | A | `a+c` | none |
+| exterior | exterior | `b+d+2` | `S,T` |
+| A | exterior | `a+d+2` | `U,T` |
+| exterior | A | `b+c+2` | `S,U` |
+
+Each uses a simple physical path. In the zero-segment cases the shared exterior site is visited just once. The sum of the mixed choices exceeds the sum of the first two choices by two. For two vertex-disjoint cells, use the first row at cell one and second row at cell two. Switch to the third and fourth rows respectively. The difference is `2+(d_1-c_1)-(d_2-c_2)`. Only equality of the one difference `d-c` is required for exact equality. Congruence of these differences modulo `2L` gives a change congruent to two modulo `2L`.
+
+If all actual lengths in the cell are bounded by `W`, matching exact types loses at most `2(2W+1)` cells in any interval of the ordered reservoir ladder, by pairing successive same-type occurrences. For matching modulo `2L`, a bank of `4L` cells contains `L-1` disjoint pairs. Switching any `0..L-1` selected pairs realizes every even class modulo `2L` with total change in absolute value at most `(2+2W)(L-1)`. A positive baseline margin must allow the sign and full magnitude of these changes. Within `A` this needs only two native directions at each cross-edge endpoint. In a second mixing region the same two native directions allow the exterior path to be routed. No additional arms are needed when the exterior path is supplied directly.
+
+## A finite exterior component in a cubic host
+
+Let `H` be finite, simple, cubic and 3-edge-connected. Let `A` be a vertex set, and `K` a component of `H-A`. Then some three distinct boundary edges of `K` can be put in an order whose ends in `K` occur successively on one simple path of `K`, with the consecutive coincidences permitted above. If every participating end in `A` has at least two other incidences within `A`, these three ends in `A` are distinct by cubicity. For a freely chosen subset of boundary edges, further hypotheses are needed.
+
+For `|K|=1` all three ends in `K` coincide. If `K` is 2-connected, its at least three boundary edges have distinct ends in `K` as each such vertex already has two internal neighbors. For any three selected sites `s',u',t'` there is a simple `s'--t'` path through `u'`: from `u'` off an `s'--t'` path take a two-fan to distinct points of it, and replace the interval between those points. If the chosen path already contains `u'`, it suffices verbatim.
+
+If `K` is a single edge, either end has two edges to `A`. Choose two at the first end, one at the second, and use the single edge. Otherwise, if some end block is a bridge, its leaf has two boundary edges. Use these first and use a path from that leaf to a different boundary site, which exists in another end block. In a nonbridge end block `Z` with cutsite `v`, the cutsite has exactly two neighbors inside `Z` and its remaining edge is the sole `K`-edge leaving `Z`. The `H` boundary of `Z` has size at least three, so at least two distinct sites of `Z-v` have edges to `A`. Choose their two edges. An interior simple path from one such site through the other to `v` exists by the two-fan argument. Extend it beyond `Z` to a site with a boundary edge to `A` in another end block. That supplies the third edge and the required physical order. In either type of end block the same count in another end block guarantees an available outside site.
+
+Consequently the second reservoir may be replaced in each special cell by one bounded, otherwise unused exterior component. It suffices to have the stipulated region-`A` physical path through its three ends, with two disjoint external continuations at the outer ends and globally private connections. The existence of the exterior path makes no assertion that the three chosen sites of `A` have simultaneous escaping stems. Closely clustered `A` ends can be separated from the rest of `A` by one gate.
+
+When a proper `K` is the side of a nontrivial matching three-edge cut in a cubic 3-connected host, it is even simpler. It has three distinct bivalent sockets and is 2-connected, as proved in [the tight-lobe argument](HiddenThreePoleDeficit.md). Between any selected two of these sockets there are paths differing by one or two in length by [Lyngsie–Merker, Theorem 4.3](https://backend.orbit.dtu.dk/ws/files/239992898/1904.05076v2.pdf#page=14). The two corresponding boundary edges then provide an adjustable `A`-to-`A` path without requiring a third `A` end. Two genuinely disjoint escaping continuations, one from each `A` end, still have to be justified in the graph being used for the long physical routes.

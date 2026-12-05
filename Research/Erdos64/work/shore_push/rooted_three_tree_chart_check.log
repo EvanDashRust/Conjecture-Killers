@@ -1,0 +1,4 @@
+slots=2, rooted_shapes=1, chart_tests=1, allowed_assignments=2, latest_first_witness=1
+slots=3, rooted_shapes=1, chart_tests=6, allowed_assignments=7, latest_first_witness=4
+slots=4, rooted_shapes=2, chart_tests=240, allowed_assignments=20, latest_first_witness=8
+slots=5, rooted_shapes=3, chart_tests=16695, allowed_assignments=61, latest_first_witness=26

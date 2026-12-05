@@ -29,3 +29,5 @@ Take a contrary sequence with no linear packing of bounded subdivisions: by diag
 
 These are written graph proofs and a reproducible finite check. The speculative optimization script [primitive_face_charge.py](primitive_face_charge.py) suggested coefficients; its search is unnecessary for verification. No unrestricted reduction to cubicity follows. There is no assertion that a turn in every K3,3 subdivision has two useful short lengths, nor that the subdivisions can be traversed simultaneously.
 
+
+The independent finite perimeter implication now also has a kernel proof: `Erdos64.HexPetal.hex_word` in [HexPetalCertificate.lean](HexPetalCertificate.lean), pinned Lean 4.27.0 commit db93fe1608548721853390a10cd40580fe7d22ae. Run `lean +leanprover/lean4:v4.27.0 work/shore_push/HexPetalCertificate.lean`. [Axiom receipt](hex_petal_lean.log) lists propext and Quot.sound. The surrounding curvature/topology theorem is a written proof.

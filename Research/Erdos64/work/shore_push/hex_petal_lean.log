@@ -1,0 +1,1 @@
+'Erdos64.HexPetal.hex_word' depends on axioms: [propext, Quot.sound]

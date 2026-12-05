@@ -1,0 +1,2 @@
+Seven-site offsets −100..100, counts by verified physical cycle length: {4: 3, 8: 1, 16: 191}
+All placements with 2..6 matching sites and 0..2 holes on each axis: {'total': 347154, 'no_good_inversion': 4343, 'no_short_cycle_or_good_inversion': 26}

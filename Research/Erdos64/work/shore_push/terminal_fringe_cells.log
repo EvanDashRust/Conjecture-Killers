@@ -1,0 +1,11 @@
+R (False, [1], [1], [0])
+U (False, [2, 3], [2, 3], [1, 2])
+L (False, [2, 3], [2, 3], [1, 2])
+RU (False, [2, 3, 4], [3, 4], [3, 4])
+UR (False, [3, 4], [2, 3, 4], [3, 4])
+RL (False, [3, 4], [2, 3, 4], [3, 4])
+LR (False, [2, 3, 4], [3, 4], [3, 4])
+prefix counts [(0, 1), (1, 3), (2, 2)]
+least obstructing dyadics [(4, 5), (8, 32)]
+longest surviving prefix R U
+complete dyadic-free two-poles []

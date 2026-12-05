@@ -1,0 +1,9 @@
+order 2 square-free permutations 0 all have a good switch
+order 3 square-free permutations 0 all have a good switch
+order 4 square-free permutations 2 all have a good switch
+order 5 square-free permutations 14 all have a good switch
+order 6 square-free permutations 90 all have a good switch
+order 7 square-free permutations 646 all have a good switch
+order 8 square-free permutations 5242 all have a good switch
+order 9 square-free permutations 47622 all have a good switch
+64 affine separations, each a literal C16; first: [(0, 0), (0, 1), (0, 2), (0, 3), (0, 4), (1, 10), (1, 11), (0, 11), (0, 10), (0, 9), (0, 8), (0, 7), (0, 6), (0, 5), (1, 5), (1, 6)]

@@ -1,0 +1,8 @@
+Journal toolchain
+leanprover/lean4:v4.27.0
+Command: lake env lean <workspace>/work/shore_push/ThreeConnectedEdgeExtraction.lean
+'TerminalCycles.ThreeConnectedEdgeExtraction.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.ThreeConnectedEdgeExtraction.erdos64_of_threeConnected_edgeDeletion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Exit 0

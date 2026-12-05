@@ -1,0 +1,16 @@
+1 2 18
+2 6 50
+3 14 146
+4 26 382
+5 36 814
+6 33 1414
+7 29 1964
+8 28 2454
+9 26 2918
+10 17 3338
+11 11 3616
+12 6 3806
+13 4 3906
+14 2 3970
+15 0 4006
+All comparisons passed. Entries count physical vertices, so a closed simple cycle has the same number of edges.

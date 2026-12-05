@@ -1,0 +1,3 @@
+physical glues 10344 surviving labelled-endpoint attachments 20
+exact unlabelled grammar [((0, 0, 3), 1), ((0, 1, 4), 1), ((0, 3, 5), 2), ((3, 5, 6), 2), ((3, 6, 7), 10), ((3, 7, 8), 4)]
+maximum number of actual vertices in a clean planted part 9

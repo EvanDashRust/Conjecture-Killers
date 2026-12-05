@@ -65,3 +65,7 @@ python restore_checkpoint.py ../erdos64-restored
 
 The restored `FILE_MANIFEST.tsv` describes the original checkpoint. `UPDATE_MANIFEST.tsv` identifies which later files supersede it. Dependency versions are recorded in the handoff and pin files. Build caches, installed toolchains and unrelated desktop content are excluded from the export.
 
+
+## Subsequent December 5 physical packing results
+
+[The line-packing alternative](work/shore_push/InvariantLinePackingAlternative.md) gives arbitrarily large physical simple dyadics in the specified invariantly amenable one-ended 3-connected bounded-degree host with a nonempty invariant packing of double rays. It implies vanishing relative coverage by long disjoint paths in growing bounded-degree marked obstructions. The proof uses [repeated physical contacts](work/shore_push/RepeatedDiffusePorts.md), [private rail changes](work/shore_push/PrivatePortsOnDiffuseLines.md) and [station costs](work/shore_push/BalancedStationCostAudit.md). The [cubic canopy control](work/shore_push/CubicCanopyNoLinePacking.md) rules out deducing an invariant line system merely by forbidding a fixed finite prefix of dyadic lengths. These are written proofs. The graph-level reduction and the apex verification have separate Lean receipts referenced in [the restart note](work/shore_push/GeodesicMatchingRestart.md).

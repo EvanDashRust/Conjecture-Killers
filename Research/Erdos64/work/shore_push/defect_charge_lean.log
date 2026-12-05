@@ -1,0 +1,6 @@
+Lean (version 4.27.0, x86_64-w64-windows-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)
+'Erdos64Shore.sum_mark_cost' depends on axioms: [propext, Quot.sound]
+'Erdos64Shore.parallel_mark_saving' depends on axioms: [propext, Quot.sound]
+'Erdos64Shore.round_marked_track' depends on axioms: [propext, Quot.sound]
+'Erdos64Shore.marked_cell_count' depends on axioms: [propext, Quot.sound]
+'Erdos64Shore.positive_mark_stage' depends on axioms: [propext, Quot.sound]

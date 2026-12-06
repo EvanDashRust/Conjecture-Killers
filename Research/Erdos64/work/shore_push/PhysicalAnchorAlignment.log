@@ -1,0 +1,5 @@
+Lean 4.33.1; mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Source SHA-256 9892c3aaa26cc4004ba2b89eff1740f3bf3be7ea642df47500876704e8c40f36
+From work/mathlib4: lake env lean --root=../shore_push ../shore_push/PhysicalAnchorAlignment.lean
+Exit code 0
+'Erdos64.PhysicalAnchorAlignment.same_phase_in_band' depends on axioms: [propext, Classical.choice, Quot.sound]

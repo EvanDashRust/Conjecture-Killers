@@ -20,13 +20,13 @@ def build(r,p,girth_bound=0,seed=64,circulant=False):
     n=len(word);sockets={color:[] for color in set(word)}
     for i,c in enumerate(word):sockets[c].append(i)
     distinguished=[x-1 for block in boundary for x in block[:2]]
+    rng=Random(seed)
     if circulant:
         for c,spots in list(sockets.items()):
             if c==0 or c>r:
                 step=pow(5,-1,len(spots))
                 sockets[c]=[spots[j*step%len(spots)] for j in range(len(spots))]
     elif girth_bound:
-        rng=Random(seed)
         for c,spots in sockets.items():
             if c:
                 rng.shuffle(spots)

@@ -1,0 +1,2 @@
+initial 3 fixed point 22 rounds 4 least single-pair menu size 4 failure count 0
+exact through-menu histogram [(((0, 1), (0, 3), (1, 2)), 4), (((0, 1), (0, 3), (1, 2), (2, 3)), 9), (((0, 1), (0, 3), (2, 3)), 2), (((0, 1), (1, 2), (2, 3)), 2), (((0, 1), (2, 3)), 1), (((0, 3), (1, 2), (2, 3)), 4)]

@@ -1,0 +1,8 @@
+1 1 minimums [1, 1, 1] maximum 1
+4 3 minimums [2, 2, 2] maximum 3
+10 7 minimums [4, 3, 3] maximum 7
+11 7 minimums [3, 3, 3] maximum 7
+18 8 minimums [4, 4, 3] maximum 8
+19 8 minimums [3, 3, 3] maximum 8
+75 15 minimums [4, 4, 6] maximum 15
+Every charged proxy transit has both physical costs 2c and 2c+1, in every port labeling.

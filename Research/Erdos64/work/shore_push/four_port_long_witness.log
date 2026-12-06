@@ -1,0 +1,5 @@
+sites 3 port distances [1, 1, 1]
+sites 7 port distances [2, 2, 3]
+sites 15 port distances [3, 3, 5]
+sites 45 port distances [7, 7, 7]
+order 180 edges 270 carving width at most 4; no C4,C8,C16; C32 [0, 1, 2, 14, 59, 57, 56, 58, 66, 64, 65, 69, 67, 73, 81, 75, 76, 77, 89, 164, 152, 150, 156, 148, 146, 147, 149, 44, 42, 41, 43, 6]

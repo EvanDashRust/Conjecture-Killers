@@ -1,0 +1,34 @@
+seed types 16 geodesic extensions by least strict gain {1: 196, 2: 126, 3: 6, 'live_failure': 6}
+increment spectrum (0, 1) multiplicity 4
+increment spectrum (0, 1, 2, 3) multiplicity 8
+increment spectrum (0, 1, 2, 3, 4) multiplicity 44
+increment spectrum (0, 1, 2, 3, 4, 5) multiplicity 56
+increment spectrum (0, 1, 2, 3, 4, 5, 6) multiplicity 6
+increment spectrum (0, 1, 2, 3, 4, 5, 6, 7) multiplicity 2
+increment spectrum (0, 1, 2, 3, 5) multiplicity 8
+increment spectrum (0, 1, 2, 3, 5, 6) multiplicity 4
+increment spectrum (0, 1, 2, 4, 5) multiplicity 6
+increment spectrum (0, 1, 2, 4, 5, 7) multiplicity 2
+increment spectrum (0, 1, 2, 5) multiplicity 2
+increment spectrum (0, 1, 2, 5, 6) multiplicity 4
+increment spectrum (0, 1, 3) multiplicity 8
+increment spectrum (0, 1, 3, 4) multiplicity 16
+increment spectrum (0, 1, 3, 4, 5) multiplicity 16
+increment spectrum (0, 1, 3, 4, 5, 6) multiplicity 2
+increment spectrum (0, 1, 3, 4, 6) multiplicity 2
+increment spectrum (0, 1, 3, 4, 7) multiplicity 4
+increment spectrum (0, 1, 4, 5, 6) multiplicity 2
+increment spectrum (0, 2, 3) multiplicity 4
+increment spectrum (0, 2, 3, 4) multiplicity 12
+increment spectrum (0, 2, 3, 4, 5) multiplicity 16
+increment spectrum (0, 2, 3, 4, 7) multiplicity 6
+increment spectrum (0, 2, 3, 5, 6) multiplicity 2
+increment spectrum (0, 2, 3, 5, 6, 7) multiplicity 4
+increment spectrum (0, 2, 4) multiplicity 36
+increment spectrum (0, 2, 4, 5, 7) multiplicity 4
+increment spectrum (0, 2, 4, 6) multiplicity 24
+increment spectrum (0, 2, 4, 8) multiplicity 12
+increment spectrum (0, 2, 6) multiplicity 6
+increment spectrum (0, 3, 4, 5) multiplicity 4
+increment spectrum (0, 3, 4, 5, 7) multiplicity 2
+first live countercontrol {"code": "JsHG_D@C?O_", "root": 0, "path": [12, 11, 2, 0, 3, 9, 13], "spectrum": [6, 9, 10, 11, 13], "edges": [[0, 1], [0, 2], [0, 3], [1, 8], [1, 5], [2, 4], [2, 11], [3, 9], [3, 6], [4, 10], [4, 5], [6, 7], [7, 8], [9, 10], [9, 13], [11, 12]]}

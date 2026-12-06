@@ -1,0 +1,7 @@
+seed records 22 geodesic extensions by least positive gain {1: 90, 2: 64, 3: 8, 'live_failure': 14, 4: 6}
+minimal increment spectra under containment [(0, 1), (0, 2), (0, 3), (0, 4)]
+spectrum (0, 1) multiplicity 8
+spectrum (0, 2) multiplicity 14
+spectrum (0, 3) multiplicity 4
+spectrum (0, 4) multiplicity 4
+first exception to a baseline +1/+2 {'code': 'Ghc_KC', 'root': 0, 'path': [9, 8, 1, 0, 7, 6, 10], 'spectrum': [6, 9], 'edges': [(0, 1), (0, 4), (0, 7), (1, 2), (1, 8), (2, 3), (2, 5), (3, 4), (5, 6), (6, 10), (6, 7), (8, 9)]}

@@ -1,0 +1,7 @@
+theta(2,3,3) short-arm middle to other ports: [2, 3, 5, 6]
+triangle with three subdivided spokes, every port pair: [2, 3, 4, 5, 6]
+X internal seam returns (2, 3) [5, 6, 8, 9]
+X internal seam returns (8, 9) [4, 5, 6, 8, 9]
+X nine-cycle through both seams: [1, 2, 3, 4, 7, 8, 9, 5, 0]
+H with three true pentagons: native sites saturated, cycle lengths [5, 6, 9, 12, 15]
+theta with three true pentagons: native sites saturated, cycle lengths [5, 6, 9, 12]

@@ -20,7 +20,8 @@ def cycles(g, sizes):
                 stack.extend(p+[v] for v in g[p[-1]] if v > s and v not in p)
 
 
-def hex_extensions(g, forbidden=frozenset({3, 4, 5, 8, 16}), required_vertex=None):
+def hex_extensions(g, forbidden=frozenset({3, 4, 5, 8, 16}), required_vertex=None,
+                   ring_length=6):
     """Every new ring shares an old edge. New vertices are named by encounter order."""
     n = len(g)
     old = {tuple(sorted(e)) for e in g.edges()}
@@ -32,7 +33,7 @@ def hex_extensions(g, forbidden=frozenset({3, 4, 5, 8, 16}), required_vertex=Non
         stack = [([s, t], n)]
         while stack:
             path, fresh = stack.pop()
-            if len(path) == 6:
+            if len(path) == ring_length:
                 new = frozenset(ring_edges(path) - old)
                 if not new or new in seen:
                     continue

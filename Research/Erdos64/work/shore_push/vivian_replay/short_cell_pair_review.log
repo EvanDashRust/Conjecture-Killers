@@ -1,0 +1,3 @@
+viable level sizes [3, 14, 34, 6, 0]
+ten completed types, unique port matchings except the two rotations of H; single-seam return certificates passed
+binary half-path disjointness vs original DFS on every multi-interface: {'0': 60, '8': 29688, '4': 11310, '16': 2142}

@@ -1,0 +1,6 @@
+ladder 3 2 exact_P [6, 8, 10] exact_C [6, 10, 14]
+ladder 6 2 exact_P [12, 14, 16, 18] exact_C [6, 10, 14, 18, 22, 26]
+ladder 8 4 exact_P [32, 34, 36, 38, 40] exact_C [10, 18, 26, 34, 42, 50, 58, 66]
+ladder 10 6 exact_P [60, 62, 64, 66, 68, 70] exact_C [14, 26, 38, 50, 62, 74, 86, 98, 110, 122]
+completed 15028 edges 22542 sheet_ports 16 ambient_distance 12 mixed_length_lower_bound 12
+canonical_ascii_sorted_edge_sha256 0edebdecedada62d6bee6e9ca19cce539b6061d800708839a2a1030288a48e52

@@ -1,0 +1,5 @@
+two-defect host order 37268 edges 55901 defects 0 6
+original base girth >= 8; bridgeless connected after shortcut
+distance 6 all actual terminal lengths <=16 [6, 8, 10]
+all sheet cycles 2 modulo 4; mixed cycle length >=14
+canonical_ascii_sorted_edge_sha256 eb8874cb04c464ac94264adc37faff1603a39111924f588f26e6761956314dca

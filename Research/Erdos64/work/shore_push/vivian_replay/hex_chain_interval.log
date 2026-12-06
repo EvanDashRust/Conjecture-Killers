@@ -1,0 +1,6 @@
+rings 6 reachable profiles before final cap 88 geometries 1296
+rings 18 reachable profiles before final cap 844 geometries 688747536
+rings 32 reachable profiles before final cap 2636 geometries 3294258113514384
+rings 64 reachable profiles before final cap 10412 geometries 6104326791631133306058398380944
+all cap/profile checks 914392
+direct physical path enumeration agrees in the 3,7,11-ring controls

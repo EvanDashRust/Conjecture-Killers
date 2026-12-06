@@ -5,4 +5,6 @@ rings 33 unbalanced turns 30 exact winding min/max 66 126
 rings 65 unbalanced turns 62 exact winding min/max 130 254
 theta runs through 20 checked with both external phases
 physical DFS on all theta-runs of 1..5 cells, both tip phases, with/without any single third-arm deletion: passed
-all labelled mixed words/orders 3..6: 5440 exact extrema; 3792 adjacent-balanced interval checks
+all labelled mixed words/orders 3..7: 21824 exact extrema; 21576 nonempty-straight full intervals; 2808 balanced one/two straight forced dyadics
+one straight, reversed chord: 34 sites, 44 edges, ranks 11; DFS and full binary cycle-space enumeration agree. Degree counts {2: 14, 3: 20} lengths [6, 7, 9, 10, 11, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 33, 34]
+one straight, reversed chord: k=17, 66 sites; all 524288 cycle-space elements checked for possible dyadic simple cycles; none

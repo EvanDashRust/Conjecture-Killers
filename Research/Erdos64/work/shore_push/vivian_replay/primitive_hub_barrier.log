@@ -1,0 +1,3 @@
+r 2 p 4 graph order 160 edge count 240 compulsory islands 10 guard visits 2 repair length 104 girth >= None switches 0 physical dyadic [81, 91, 101, 111]
+r 2 p 5 graph order 240 edge count 360 compulsory islands 12 guard visits 2 repair length 148 girth >= None switches 0 physical dyadic [0, 120, 122, 124, 4, 3, 2, 1]
+r 2 p 13 graph order 1456 edge count 2184 compulsory islands 28 guard visits 2 repair length 1004 girth >= 9 switches 0 physical dyadic [0, 728, 874, 146, 145, 144, 143, 142, 141, 869, 841, 813, 785, 757, 729, 1]

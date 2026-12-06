@@ -1,0 +1,11 @@
+Toolchain: Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+Source SHA-256: 06b4133855c4fbad14e022524b9e02a9688bd6f0d0b330d539c64efe656809d1
+Command (from work/mathlib4): lake env lean --root=../shore_push -o <temporary-output>.olean ../shore_push/AcyclicVertexBoundary.lean
+Exit code: 0
+'Erdos64.AcyclicVertexBoundary.separator_card_of_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.AcyclicVertexBoundary.separator_card_of_acyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.AcyclicVertexBoundary.four_le_separator_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.AcyclicVertexBoundary.physical_boundary_card_of_acyclic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

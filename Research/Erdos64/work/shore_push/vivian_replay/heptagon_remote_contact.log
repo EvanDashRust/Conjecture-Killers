@@ -1,0 +1,2 @@
+remote configurations 258 least forbidden length {3: 4, 4: 30, 5: 92, 6: 101, 8: 31}
+counts by face, old seam length, repair contact length {('A', 1, 1): 48, ('A', 1, 2): 24, ('A', 2, 1): 18, ('A', 2, 2): 8, ('B', 1, 1): 72, ('B', 1, 2): 36, ('B', 2, 1): 36, ('B', 2, 2): 16}

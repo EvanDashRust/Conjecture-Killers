@@ -1,0 +1,4 @@
+root ring all exact physical child sets validated at 1834 nodes
+nodes by root distance {0: 1, 1: 4, 2: 16, 3: 68, 4: 164, 5: 294, 6: 400, 7: 396, 8: 237, 9: 121, 10: 66, 11: 46, 12: 21} dead leaves 560
+max physical distance to chosen site / any old site from root 0 and root union: [7, 9, 5, 7]
+only forbidden new simple cycle lengths: 3,4,5,6,8,16,32

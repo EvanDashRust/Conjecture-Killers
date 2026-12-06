@@ -1,0 +1,2 @@
+root theta all exact physical child sets validated at 298 nodes
+nodes by root distance {0: 1, 1: 4, 2: 16, 3: 32, 4: 46, 5: 55, 6: 49, 7: 31, 8: 22, 9: 20, 10: 16, 11: 6} dead leaves 71

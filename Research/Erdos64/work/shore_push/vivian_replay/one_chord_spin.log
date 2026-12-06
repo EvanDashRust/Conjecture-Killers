@@ -1,0 +1,6 @@
+k 5 all even-baseline sign/chord cases up to rotation/reflection 16 missed dyadic cases 0 low holes (all f=1, c=0) 0
+k 6 all even-baseline sign/chord cases up to rotation/reflection 64 missed dyadic cases 0 low holes (all f=1, c=0) 2
+k 7 all even-baseline sign/chord cases up to rotation/reflection 128 missed dyadic cases 0 low holes (all f=1, c=0) 0
+k 8 all even-baseline sign/chord cases up to rotation/reflection 384 missed dyadic cases 0 low holes (all f=1, c=0) 3
+k 9 all even-baseline sign/chord cases up to rotation/reflection 768 missed dyadic cases 0 low holes (all f=1, c=0) 0
+k 10 all even-baseline sign/chord cases up to rotation/reflection 2048 missed dyadic cases 0 low holes (all f=1, c=0) 4

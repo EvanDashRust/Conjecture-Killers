@@ -1,0 +1,8 @@
+direct 36-vertex physical ring cycles [(6, 9), (10, 9), (14, 9), (18, 61), (20, 126), (22, 129), (24, 116), (26, 69), (28, 30), (30, 17), (34, 9)]
+rings 9 unbalanced turns 6 exact winding min/max 18 30
+rings 17 unbalanced turns 14 exact winding min/max 34 62
+rings 33 unbalanced turns 30 exact winding min/max 66 126
+rings 65 unbalanced turns 62 exact winding min/max 130 254
+theta runs through 20 checked with both external phases
+physical DFS on all theta-runs of 1..5 cells, both tip phases, with/without any single third-arm deletion: passed
+all labelled mixed words/orders 3..6: 5440 exact extrema; 3792 adjacent-balanced interval checks

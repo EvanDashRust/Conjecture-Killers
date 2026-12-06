@@ -12,11 +12,11 @@ def edge_key(g):
     return tuple(sorted((u,v) for u,ns in enumerate(g) for v in ns if u<v))
 
 
-def expected_children(g, site, largest_dyadic=32):
+def expected_children(g, site, largest_dyadic=32, frozen=(), pole=None):
     n=len(g)
     assert len(g[site])==2
     base=tuple(tuple((v,1) for v in nbr) for nbr in g)
-    ports=[u for u,row in enumerate(g) if len(row)==2]
+    ports=[u for u,row in enumerate(g) if (len(row)==2 or u==pole) and u not in frozen]
     bad={3,4,5,6}
     power=8
     while power<=min(n+5,largest_dyadic):
@@ -71,9 +71,11 @@ def expected_children(g, site, largest_dyadic=32):
             for v in g[u]:
                 if not visited>>v&1:
                     visit(v,visited|1<<v,occupied,used+1,ears)
-        if len(g[u])!=2 or occupied>>u&1:
+        if u!=pole and (len(g[u])!=2 or occupied>>u&1 or u in frozen):
             return
-        # Old sites have only one spare incidence, so all fresh ears have disjoint ends.
+        # Ordinary old sites have one spare incidence. At the pole a new ear may
+        # immediately follow another fresh ear. The visited mask still enforces
+        # a single visit to the pole on the physical seven-cycle.
         for v in ports:
             if visited>>v&1 or v==u or occupied>>v&1:
                 continue
@@ -92,11 +94,13 @@ def main():
     root=nodes[0]['g']
     if proof['root']=='theta':
         expect=[[2,3,7],[2,6,10],[0,1],[0,4],[3,5],[4,6],[5,1],[0,8],[7,9],[8,10],[9,1]]
-    elif proof['root'] in ('cycle','C7','heptagon','seven','ring'):
+    elif proof['root'] in ('cycle','C7','heptagon','seven','ring','ring-bivalent-0','pole-full'):
         expect=[[(u-1)%7,(u+1)%7] for u in range(7)]
     else:
         raise ValueError(f"unknown root {proof['root']}")
     assert edge_key(root)==edge_key(expect)
+    pole=0 if proof['root']=='pole-full' else None
+    largest_dyadic=64 if pole is not None else 32
     counts=Counter()
     radii=[0,0,0,0]
     seen=set()
@@ -106,7 +110,7 @@ def main():
         seen.add(i)
         node=nodes[i]
         g=node['g']
-        assert all(2<=len(a)<=3 and len(set(a))==len(a) and u not in a and
+        assert all(2<=len(a) and (len(a)<=3 or u==pole) and len(set(a))==len(a) and u not in a and
                    all(0<=v<len(g) and u in g[v] for v in a) for u,a in enumerate(g))
         old=set(edge_key(g))
         for index,origins in enumerate(([0],list(range(len(root))))):
@@ -128,14 +132,17 @@ def main():
             assert old<keys and len(nxt)>=len(g)
             got.append(tuple(sorted(keys-old)))
             queue.append((j,depth+1))
-        expected=expected_children(g,node['site'])
+        frozen=(0,) if proof['root']=='ring-bivalent-0' else ()
+        assert all(len(g[v])==2 for v in frozen) and node['site'] not in frozen
+        assert node['site']!=pole
+        expected=expected_children(g,node['site'],largest_dyadic=largest_dyadic,frozen=frozen,pole=pole)
         assert len(got)==len(set(got)) and set(got)==expected,(i,len(expected),len(got))
         counts[depth]+=1
     assert len(seen)==len(nodes)
     print('root',proof['root'],'all exact physical child sets validated at',len(nodes),'nodes')
     print('nodes by root distance',dict(sorted(counts.items())),'dead leaves',sum(not v['children'] for v in nodes))
     print('max physical distance to chosen site / any old site from root 0 and root union:',radii)
-    print('only forbidden new simple cycle lengths: 3,4,5,6,8,16,32')
+    print('only forbidden new simple cycle lengths: 3,4,5,6,8,16,32'+(',64' if largest_dyadic==64 else ''))
 
 
 if __name__=='__main__':

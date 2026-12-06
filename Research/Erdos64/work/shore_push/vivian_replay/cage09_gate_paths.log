@@ -1,0 +1,4 @@
+source work/reviewer/cage09.dr sha256 44db3fbfddef1600d39bc671735097816d9a626b71cd24da9da1e991b519674c
+order 58 girth 9 distinct cuts of sizes up to four 145 cyclic among them 0
+gate cases 10701 fixed-companion witnesses 10701 misses 0
+max of two physical totals histogram [(8, 20), (9, 131), (10, 408), (11, 1037), (12, 7482), (13, 6), (14, 35), (15, 195), (16, 1383), (19, 1), (20, 3)]

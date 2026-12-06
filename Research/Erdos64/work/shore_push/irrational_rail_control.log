@@ -1,0 +1,4 @@
+vertices 1417 edges 1428 degree-two 1395
+all physical circuits 456 distinct lengths 35 range 80 1208
+11*length mod 63 [58, 59, 60, 61, 62] dyadic residues [11, 22, 25, 37, 44, 50]
+each cell has charged excesses 0,40,126,166; gcd 2; bounded baseline 126

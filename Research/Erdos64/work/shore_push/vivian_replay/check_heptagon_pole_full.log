@@ -1,0 +1,4 @@
+root pole-full all exact physical child sets validated at 3791 nodes
+nodes by root distance {0: 1, 1: 4, 2: 17, 3: 69, 4: 175, 5: 372, 6: 622, 7: 700, 8: 592, 9: 466, 10: 364, 11: 245, 12: 130, 13: 29, 14: 5} dead leaves 1174
+max physical distance to chosen site / any old site from root 0 and root union: [12, 14, 10, 13]
+only forbidden new simple cycle lengths: 3,4,5,6,8,16,32,64

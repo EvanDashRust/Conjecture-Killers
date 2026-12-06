@@ -5,12 +5,13 @@ const forbidden = k => k < 7 || k===8 || k===16 || k===32;
 const clone = g => g.map(a => [...a]);
 function add(g,u,v) { g[u].push(v); g[v].push(u); }
 function undo(g,u,v) { g[u].pop(); g[v].pop(); }
-function forbiddenEdge(g,s,t,mark=null) {
+function forbiddenEdge(g,s,t,mark=null,allPowers=false) {
     if (!g[s].length || !g[t].length) return false;
     const seen = new Uint8Array(g.length);
     function walk(u,length,marked) {
-        if (u === t) return marked ? length+1<7 : forbidden(length+1);
-        if (length>=(marked?5:31)) return false;
+        if (u === t) return marked ? length+1<7 :
+            (forbidden(length+1) || (allPowers && !(length&(length+1))));
+        if (length>=(marked?5:(allPowers?g.length-1:31))) return false;
         seen[u]=1;
         for (const v of g[u]) if (!seen[v]) {
             const crosses=mark && ((u===mark[0] && v===mark[1]) || (u===mark[1] && v===mark[0]));
@@ -43,7 +44,7 @@ function unitIntersections(g) {
     })));
     return lists.every((r,i)=>lists.slice(0,i).every(s=>[...r].filter(e=>s.has(e)).length<=1));
 }
-function extensions(old,site,unit,limit=Infinity,mark=null) {
+function extensions(old,site,unit,limit=Infinity,mark=null,pole=null,allPowers=false) {
     if(old[site].length!==2) throw Error("expected a deficient site");
     const g=clone(old), out=[], keys=new Set();
     for(const s of old[site]) {
@@ -56,9 +57,10 @@ function extensions(old,site,unit,limit=Infinity,mark=null) {
                 if(!last && path.includes(v)) continue;
                 const existing=g[u].includes(v);
                 if(path.length===2 && existing) continue;
-                if(!existing && (g[u].length>=3 || (v<n && g[v].length>=3)))continue;
+                if(!existing && ((u!==pole && g[u].length>=3) ||
+                    (v<n && v!==pole && g[v].length>=3)))continue;
                 if(v===n)g.push([]);
-                if(!existing && forbiddenEdge(g,u,v,mark)){if(v===n)g.pop();continue;}
+                if(!existing && forbiddenEdge(g,u,v,mark,allPowers)){if(v===n)g.pop();continue;}
                 if(!existing){add(g,u,v);edges.push([Math.min(u,v),Math.max(u,v)]);}
                 if(last){
                     const key=edges.map(e=>e.join(".")).sort().join(",");
@@ -91,10 +93,10 @@ function admissible(g) {
     for(const n of [3,4,5,6,8,16,32]) if(n<=g.length && rings(g,n).length)return false;
     return true;
 }
-function choose(g,unit,mark=null) {
+function choose(g,unit,mark=null,pole=null,allPowers=false) {
     let best=null,site=null;
-    for(let v=0;v<g.length;v++)if(g[v].length===2) {
-        const xs=extensions(g,v,unit,best?best.length:Infinity,mark);
+    for(let v=0;v<g.length;v++)if(v!==pole && g[v].length===2) {
+        const xs=extensions(g,v,unit,best?best.length:Infinity,mark,pole,allPowers);
         if(!best || xs.length<best.length) { best=xs;site=v; }
         if(!xs.length)break;
     }

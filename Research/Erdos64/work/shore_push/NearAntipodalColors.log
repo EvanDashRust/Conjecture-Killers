@@ -1,0 +1,8 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Source SHA-256 7FA5CF9E3380AFE430FE1583B08CE5CDEBE2936D88BE1769D14E80C4BCD37A5B
+From work/mathlib4 run lake env lean --root=../shore_push ../shore_push/NearAntipodalColors.lean
+Exit code 0
+'Erdos64.NearAntipodalColors.odd_rim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.NearAntipodalColors.even_rim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.NearAntipodalColors.colored_contact' depends on axioms: [propext, Classical.choice, Quot.sound]

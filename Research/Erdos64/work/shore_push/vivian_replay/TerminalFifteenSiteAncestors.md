@@ -1,0 +1,22 @@
+# Exact one-defect ancestor closure through fifteen-site inward shores
+
+Let H be finite and simple, let s,t be distinct sites of degree two, and let every other site have degree at least three. Suppose H−s is triangle-free. Root a carving of width at most eight at s and suppose the inward side of every cut of size eight has at most fifteen sites. Then H−s contains a physical simple C4, C8 or C16. There is no bound on the total order, number or nesting of eight-edge cuts. This extends the corresponding written twelve-site result in [Vivian's checkpoint](../../../Vivian_Research_Checkpoint.md).
+
+In the same assertion the marked site s may have degree three instead of two. If H has at least 32 sites, s may have any positive degree allowed by the carving. Only t has to have degree exactly two among the sites of H−s; the other degrees in the hypotheses are measured in H.
+
+**Induction.** Preserve every edge at s and minimize the number of other edges while retaining the given degree conditions. No edge between two degree-at-least-four sites in H−s survives, and displayed cuts can only shrink. If a cut retains size eight, it already had eight edges. Assuming that the target cycle is absent from the body H−s, every part of its given binary carving excludes simple internal C3, C4, C8 and C16. Parts without t are in the [complete ordinary bank](OrdinaryFifteenSiteAncestors.md). A part containing t has a unique physical site of full degree two, which identifies the terminal through isomorphisms. In the graph6 representation each socket is an auxiliary degree-one leaf. The other physical sites all retain their proper full degrees after attaching these auxiliary leaves.
+
+Start with t alone and two sockets there. At each join combine one previous one-defect physical part and one ordinary part of the complementary smaller order. Use all legal socket host pairs, their capacities, high-degree restrictions and literal simple-cycle checks as in the ordinary induction. The result may have at most eight sockets through order 15 and at most seven otherwise. All sorts of ordinary siblings, including exceptional light and heavy siblings, are used. Every lower-order result is reused as an ancestor. There is no top-split normality assumption in the fixed-point calculation.
+
+The completed one-defect bank has **444,141 types**. Its exact counts for 2, 3, 4, 5, 6, 7 and 8 sockets are 1, 1, 10, 339, 8,629, 139,165 and 295,996. At orders 11 and 12 it reproduces the independent heavy counts 9,669 and 19,160. Orders 13–15 add 37,882, 69,816 and 151,505 heavy types. Across all orders the driver inspected 3,898,669,698 child pairs and emitted 39,016,173 admissible labeled outputs before the final isomorphism reduction at each order. A child pair can supply zero or many different outputs. No completed type has more than 30 sites. There is no output at orders 31 through 49. Since an ordinary sibling has at most 19 sites, a least hypothetical missing larger output could have at most 30+19 sites. This closes the induction.
+
+Independent inspection of every physical row verifies all degrees, simplicity, high-degree incidence restrictions and the boundary profile. The one two-socket body consists of t alone with both sockets on t. The one three-socket body has two sites and repeated socket hosts. Restoring s to either would create a duplicate edge. A larger simple host of order at least 32 cannot have its entire body on at most 30 sites. These give the three stated conclusions. The proof is a written graph induction with exhaustive finite computations, without a Lean replay.
+
+**Replay.** Use the compiled solver and nauty labelg from [the ordinary replay](OrdinaryFifteenSiteAncestors.md). From this directory, after constructing the ordinary bank, run
+
+```powershell
+python ordinary_closure.py $solver $labelg defect15 --cap 15 --threads 6 --ordinary ordinary15/bank.rows
+python check_roots.py defect15/bank.rows defect
+```
+
+The complete logs are `defect15.log` and `defect15_roots.log`. The full terminal bank is stored as `defect15.rows.gz` (4,685,143 bytes, SHA-256 `d738b68f400fabed2b0e05bcfae1aab697fb61b98ec1e9162a1eff471eab5d2d`). After decompression its canonical physical rows occupy 50,626,526 bytes with SHA-256 `5dcd309a5c09bc297b4cfaa745a264c0a1c0fe7d67a86c453985f7223837516e` using Windows CRLF line endings. The parent remains the same physical graph after each gluing. No contracted path or closed-walk surrogate enters the dyadic test.

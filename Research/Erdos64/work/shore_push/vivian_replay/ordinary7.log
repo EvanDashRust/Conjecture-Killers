@@ -1,0 +1,38 @@
+order=2 pairs=15 raw=8 exact={4: 1, 5: 1, 6: 3, 7: 3}
+order=3 pairs=40 raw=22 exact={5: 1, 6: 2, 7: 5}
+order=4 pairs=76 raw=44 exact={6: 2, 7: 4}
+order=5 pairs=94 raw=76 exact={5: 1, 6: 1, 7: 5}
+order=6 pairs=119 raw=173 exact={6: 2, 7: 5}
+order=7 pairs=139 raw=580 exact={5: 1, 6: 3, 7: 16}
+order=8 pairs=233 raw=1216 exact={6: 4, 7: 20}
+order=9 pairs=378 raw=2319 exact={5: 1, 6: 6, 7: 44}
+order=10 pairs=677 raw=3397 exact={6: 6, 7: 55}
+order=11 pairs=1074 raw=2993 exact={6: 1, 7: 44}
+order=12 pairs=1433 raw=4725 exact={6: 10, 7: 97}
+order=13 pairs=1997 raw=4088 exact={6: 1, 7: 70}
+order=14 pairs=2672 raw=4887 exact={6: 13, 7: 173}
+order=15 pairs=3888 raw=6465 exact={5: 1, 6: 4, 7: 177}
+order=16 pairs=5670 raw=7591 exact={6: 22, 7: 427}
+order=17 pairs=9123 raw=7318 exact={6: 3, 7: 268}
+order=18 pairs=12455 raw=1194 exact={6: 5, 7: 90}
+order=19 pairs=15457 raw=506 exact={7: 25}
+order=20 pairs=16497 raw=0 exact={}
+order=21 pairs=20629 raw=0 exact={}
+order=22 pairs=25097 raw=0 exact={}
+order=23 pairs=34692 raw=0 exact={}
+order=24 pairs=46637 raw=0 exact={}
+order=25 pairs=58547 raw=0 exact={}
+order=26 pairs=74638 raw=0 exact={}
+order=27 pairs=74861 raw=0 exact={}
+order=28 pairs=97621 raw=0 exact={}
+order=29 pairs=100528 raw=0 exact={}
+order=30 pairs=130698 raw=0 exact={}
+order=31 pairs=141544 raw=0 exact={}
+order=32 pairs=169792 raw=0 exact={}
+order=33 pairs=143619 raw=0 exact={}
+order=34 pairs=84061 raw=0 exact={}
+order=35 pairs=36970 raw=0 exact={}
+order=36 pairs=11335 raw=0 exact={}
+order=37 pairs=2375 raw=0 exact={}
+order=38 pairs=325 raw=0 exact={}
+FIXED POINT [(3, 1), (4, 2), (5, 7), (6, 89), (7, 1529)] max order 19

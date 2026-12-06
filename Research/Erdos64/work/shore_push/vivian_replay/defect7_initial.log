@@ -1,0 +1,17 @@
+order=2 pairs=5 raw=8 exact={3: 1, 4: 1, 5: 2, 6: 2, 7: 2}
+order=3 pairs=48 raw=58 exact={4: 2, 5: 3, 6: 7, 7: 9}
+order=4 pairs=177 raw=209 exact={5: 3, 6: 8, 7: 20}
+order=5 pairs=393 raw=591 exact={4: 1, 5: 2, 6: 12, 7: 31}
+order=6 pairs=701 raw=1793 exact={5: 4, 6: 16, 7: 61}
+order=7 pairs=1210 raw=5787 exact={4: 2, 5: 8, 6: 44, 7: 148}
+order=8 pairs=2435 raw=16402 exact={5: 12, 6: 76, 7: 356}
+order=9 pairs=5308 raw=36498 exact={4: 3, 5: 23, 6: 172, 7: 842}
+order=10 pairs=12056 raw=68509 exact={5: 26, 6: 259, 7: 1652}
+order=11 pairs=25251 raw=91877 exact={5: 6, 6: 228, 7: 2222}
+order=12 pairs=44009 raw=144752 exact={5: 39, 6: 510, 7: 4438}
+order=13 pairs=76894 raw=206192 exact={5: 3, 6: 407, 7: 5884}
+order=14 pairs=125117 raw=291895 exact={5: 52, 6: 958, 7: 11386}
+order=15 pairs=212864 raw=494690 exact={4: 1, 5: 14, 6: 1057, 7: 18445}
+order=16 pairs=363025 raw=729882 exact={5: 107, 6: 2510, 7: 36419}
+order=17 pairs=655594 raw=858401 exact={5: 12, 6: 1678, 7: 39935}
+ORDER BOUND, no fixed point 17

@@ -1,0 +1,6 @@
+GP 4 1 fixed groupings checked by layer count [(1, 6), (2, 12)]
+GP 5 1 fixed groupings checked by layer count [(1, 15), (2, 10), (3, 5)]
+GP 6 1 fixed groupings checked by layer count [(1, 30), (2, 12), (3, 6), (4, 6)]
+GP 8 1 fixed groupings checked by layer count [(1, 72), (2, 16), (3, 8), (4, 8), (5, 8), (6, 8)]
+two opened K3,3 (0, 1, 3, 4) fixed groupings checked by layer count [(1, 30), (2, 12), (3, 6), (4, 6)]
+two opened K3,3 (0, 3, 1, 4) fixed groupings checked by layer count [(1, 30), (2, 12), (3, 6), (4, 6)]

@@ -69,8 +69,18 @@ length lies in \([2r+2M^2,k/(32M)]\). Two choices of charges in
 deleted blocks match both scales, using a different return in each
 lift. The proof also gives constraints on gaps and residues.
 
-**Next attack.** Remove the need for an intermediate return by
-controlling the first large gap in the exterior, or find two
+The [sharp separation lemma](work/astra63/short_return_core.md)
+turns the first large gap into an induced union of short returns.
+Each exterior component yields an isometric cycle through each
+foot and a midpoint far from every other component's midpoint.
+[Pair comparisons](work/astra63/first_scale_pairs.md) force consecutive
+ear lengths or large disjoint paths. [Explicit controls](work/astra63/isometric_gaps.md)
+rule out bounding arbitrary path gaps by the largest isometric
+cycle length, even up to a constant, if bivalent sites are allowed.
+
+**Next attack.** Use the [forced terminal rows](work/astra63/interior_saturation.md)
+to align two routes of the same scale meeting only at their last
+site in the genuine defect case, or find two
 compatible length choices in a piece with three boundary vertices.
 In a 3-connected completion, track the
 same two tails of total length \(b\) into an even cycle of length
@@ -94,6 +104,7 @@ g++ -std=c++20 -O3 marked.cpp -o "$scratch/marked"
 python3 check_small.py "$scratch/marked"
 for d in 3 4 5 6; do "$scratch/marked" "$d" 11; done
 python3 check_witnesses.py
+python3 check_global_flips.py
 # Optional private check. Set P17_REPLAY to the extracted replay folder.
 if [ -n "${P17_REPLAY:-}" ]; then python3 check_residuals.py 17 "$P17_REPLAY"; fi
 ~~~

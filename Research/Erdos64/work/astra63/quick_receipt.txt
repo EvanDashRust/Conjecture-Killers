@@ -1,0 +1,24 @@
+d 3 rem 0..4 both versions closed, unsymmetrized counts match
+d 4 rem 0..4 both versions closed, unsymmetrized counts match
+d 5 rem 0..4 both versions closed, unsymmetrized counts match
+d 6 rem 0..4 both versions closed, unsymmetrized counts match
+CLOSED d=3 rem=11 cap=18 sym=1 nodes=100722 dead=44474 at_cap=17418 w_chosen=6881
+CLOSED d=4 rem=11 cap=21 sym=1 nodes=378486 dead=157934 at_cap=96776 w_chosen=26714
+CLOSED d=5 rem=11 cap=24 sym=1 nodes=896410 dead=373214 at_cap=253977 w_chosen=62405
+CLOSED d=6 rem=11 cap=27 sym=1 nodes=1286865 dead=541339 at_cap=386256 w_chosen=84035
+Both four-socket controls passed
+Sharp local blocks passed
+All 21 central cycles and both terminal menus passed
+parity 4 7 1 1 1 7 3 3 1 13
+parity 5 3 1 1 1 3 7 3 1 9
+parity 6 3 1 1 1 3 3 7 1 9
+parity 7 1 3 3 3 1 1 1 3 11
+parity 4 3 1 1 1 7 1 3 3 9
+parity 5 1 3 3 3 1 3 1 1 11
+parity 6 7 1 1 1 3 1 7 3 13
+parity 7 3 1 1 1 3 1 3 7 9
+5fe2d291f6c1e896a59fcb891bbddac9692106dba61a18d697e010d6ae1a7e88 saturated_p17_probe.log
+2c83ca92e2e5de2ad6f0fd7442edfb73a9519bb66c050f96d16eb9793a707526 saturated_p17_branches.log
+ffb90f684974d52d796a3291fcf164b19417df1c64764e0e63253ca4d2876149 saturated_p17_ports.log
+90d3372e31fd03699977c74b68e45df606b296eb0a7adb343fd276608ecbdad3 p17_audit_independent.log
+P17 matched 23655 masks, 14310 trees, 7338 closed residuals (7338 distinct).

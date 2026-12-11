@@ -1,0 +1,91 @@
+# Erdős 64 • ASTRA 6.3 • 11 December 2026
+
+**Open.** The target is one physical simple cycle of length \(2^k\),
+\(k\ge2\), in every finite nonempty simple undirected graph of minimum
+degree at least three. Neither a full proof nor a counterexample is
+known here. The [base revision](https://github.com/EvanDashRust/Conjecture-Killers/commit/becce34c9485c3251fa008afb5a635cc0b16041d)
+is on main. See [source reconciliation](work/astra63/sources.md).
+The private evidence index and original reports are outside Git.
+No new result below is Lean-certified.
+
+**What changed.** The December 11 P17 report supersedes P18. It left
+the universal marked bound at \(3d+7\). The P17 and P22 residual
+traces replayed, including all 7,338 P17 residuals and the four
+reported P17 hashes. The [new computer-assisted proof](work/astra63/marked.md)
+closes **all** triangle-free marked cases \(n-1\le3d+8\) with a
+square or octagon avoiding the specified incident edge. No assumption
+on the exterior path or components remains. [Incidence trees](work/astra63/incidence.md)
+leave \(3\le d\le6\). Two physical searches exclude those orders,
+including a run with symmetry disabled and a separate [multiplicity
+enumeration](work/astra63/independent/README.md) through \(d=7\).
+The proof is independent of the private induction, which was not
+fully replayed. [Quick run log](work/astra63/quick_receipt.txt).
+
+**Written local bounds.** If there is no square or octagon, the
+radius-four ball at a degree-\(d\) root contains at least \(4d\) other
+vertices [even with triangles](work/astra63/four_d.md), and at least
+\(5d\) when [triangle-free](work/astra63/five_m.md). For avoidance
+of a marked incident edge the corresponding bounds after deletion
+are \(4d-7\) and \(5d-6\). The arbitrary-triangle bounds are sharp
+for these two lengths. The sharp examples have 16-cycles. Excluding
+those too gives [an additional radius-five bound](work/astra63/sixteen.md)
+of \(4d+\max(0,(4t-7s)/10)\), where \(t\) incident edges are in
+triangles and \(s=d-t\). Large graphs of low maximum degree escape
+these counts. [The width-eight results](work/shore_push/vivian_replay/TerminalFifteenSiteAncestors.md)
+still need the rooted inward-side and triangle hypotheses.
+
+**Exact missing step.** Minimize order and then size among dyadic-free
+graphs with minimum degree two or more and at most one bivalent vertex,
+preferring a defect on ties. Gluing two copies at a sole defect recovers
+the original class. [Delete the defect or any vertex in the full cubic
+case](work/astra63/terminal_comparison.md). Force **some** terminal pair
+in the remaining two- or three-terminal graph \(B\) to have a simple path of
+length \(D-2\), \(D\in\{4,8,16,\ldots\}\). The forced \(D-1\) and
+\(D'\) for nonadjacent pairs can use different exponents.
+The [fixed-edge theorem](work/astra63/general_steps.md) now forces
+two paths differing by **exactly two** in a square-free graph with
+arbitrary terminal degrees, other degrees at least three, and a
+2-connected completion by the terminal edge. The
+[vertex theorem](work/astra63/vertex_steps.md) gives a fixed pair
+at a cubic vertex, except in \(K_4\). Together these cover **both**
+minimal cases, including triangles and high degrees. A dyadic
+upper length in such a pair would suffice. The argument gives
+no control of that upper length.
+The [public Lean equivalence](work/shore_push/detour_replay/README.md)
+to a strict detour does not prove the detour.
+
+**Scale alignment.** In the genuine defect case, if \(M\) is one
+plus the largest port-path length in any nonbridge block of \(B\),
+the [smaller-ring proof](work/astra63/serial_alignment.md) bounds
+their number by \(k<256\,2^{\lfloor M/2\rfloor}M^3\). It shifts
+the shortest and longest total lengths by exactly \(D-D'\) and
+\(2(D-D')\) and lifts either forced dyadic. It gives \(k<512M^3\)
+when the frequent critical charges have power-of-two gcd.
+
+**Next attack.** Treat a single large block. Look for a comparable
+length shift at nested two-vertex cuts, preserving both port choices
+and every shared vertex. In a 3-connected completion, track the
+same two tails of total length \(b\) into an even cycle of length
+\(2h\). Separation \(h-1\) gives lengths \(b+h-1,b+h+1\). Control
+of \(b+h+1\) is missing. The unbounded switching
+control in the [terminal argument](work/astra63/terminal_comparison.md)
+has short spectra \(7,16,17,31,64,65\) up to an arbitrarily large cutoff.
+The [12-site control](work/astra63/four-socket-controls.md) defeats
+shortening by a pairwise matching alone. The [bipartite reduction](work/astra63/bipartite_exterior.md)
+for excess one per side instead forces a smaller four-terminal graph
+with no \(D-1\) socket path. Its two disjoint pairing types have no
+proved compatible exponent.
+
+**Quick replay** from `Research/Erdos64/work/astra63` follows.
+The linked proof files give the longer independent replays.
+
+~~~sh
+set -e
+scratch=$(mktemp -d)
+g++ -std=c++20 -O3 marked.cpp -o "$scratch/marked"
+python3 check_small.py "$scratch/marked"
+for d in 3 4 5 6; do "$scratch/marked" "$d" 11; done
+python3 check_witnesses.py
+# Optional private check. Set P17_REPLAY to the extracted replay folder.
+if [ -n "${P17_REPLAY:-}" ]; then python3 check_residuals.py 17 "$P17_REPLAY"; fi
+~~~

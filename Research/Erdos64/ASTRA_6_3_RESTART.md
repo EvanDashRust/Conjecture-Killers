@@ -62,9 +62,17 @@ the shortest and longest total lengths by exactly \(D-D'\) and
 \(2(D-D')\) and lifts either forced dyadic. It gives \(k<512M^3\)
 when the frequent critical charges have power-of-two gcd.
 
-**Next attack.** Treat a single large block. Look for a comparable
-length shift at nested two-vertex cuts, preserving both port choices
-and every shared vertex. In a 3-connected completion, track the
+**Inside a single block.** [Chain and return theorem](work/astra63/chain_returns.md)
+allows an arbitrary exterior meeting the chain at two ports, with
+shortest return \(r\). For \(k\ge256(M^3+Mr)\) no exterior return
+length lies in \([2r+2M^2,k/(32M)]\). Two choices of charges in
+deleted blocks match both scales, using a different return in each
+lift. The proof also gives constraints on gaps and residues.
+
+**Next attack.** Remove the need for an intermediate return by
+controlling the first large gap in the exterior, or find two
+compatible length choices in a piece with three boundary vertices.
+In a 3-connected completion, track the
 same two tails of total length \(b\) into an even cycle of length
 \(2h\). Separation \(h-1\) gives lengths \(b+h-1,b+h+1\). Control
 of \(b+h+1\) is missing. The unbounded switching

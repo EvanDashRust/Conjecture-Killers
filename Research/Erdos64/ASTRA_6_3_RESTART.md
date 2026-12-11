@@ -78,6 +78,16 @@ ear lengths or large disjoint paths. [Explicit controls](work/astra63/isometric_
 rule out bounding arbitrary path gaps by the largest isometric
 cycle length, even up to a constant, if bivalent sites are allowed.
 
+**Relative gaps.** [Chord counting](work/astra63/chord_gap.md)
+forces a path with a linear gap below it to leave linearly many
+vertices unused, even at unbounded degrees. In a subcubic least
+graph the [longest terminal path theorem](work/astra63/longest_gap.md)
+now excludes this gap whenever the path has linear size.
+[Reversed rungs](work/astra63/reversed_rungs.md) would have
+to cost logarithmic mean length. These are asymptotic statements.
+No exact saving, arbitrary intermediate length or subcubic
+reduction follows.
+
 **Next attack.** Use the [forced terminal rows](work/astra63/interior_saturation.md)
 to align two routes of the same scale meeting only at their last
 site in the genuine defect case, or find two

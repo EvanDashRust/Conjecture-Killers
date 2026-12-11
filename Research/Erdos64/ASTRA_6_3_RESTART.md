@@ -85,20 +85,26 @@ excludes this gap for a path of linear size in a least graph of
 [any fixed maximum degree](work/astra63/bounded_degree_gap.md).
 [Reversed rungs](work/astra63/reversed_rungs.md) would have
 to cost logarithmic mean length. These are asymptotic statements.
-No exact saving, arbitrary intermediate length or subcubic
-reduction follows.
+At [unbounded degree](work/astra63/hub_gap.md) such a gap
+requires linearly many bounded components meeting at least three
+path bins. The argument uses a strengthened [modulo-four lemma](work/astra63/equal_ears.md).
+No exact saving, arbitrary intermediate length or subcubic reduction follows.
 
 **Other advances.** [Exact claw lifts](work/astra63/star_lifts.md)
 force a physical dyadic if disjoint claws have at least two
 leaf links per edge of a cubic graph. [One specified link](work/astra63/star_single.md)
-may be single. This does not ensure a suitable family of claws.
+may be single. A [cycle condition](work/astra63/star_mixed.md)
+allows sparse singles and bivalent sites and uniform dyadic subdivisions.
+Existence of a suitable family remains open.
 [Unequal binary forks](work/astra63/unequal_forks.md) with cubic
 3-connected capped leaves have maximum transit at least twice
 the minimum plus one at every depth. Two new replay programs
 replace missing catalog files. The [isometric detour count](work/astra63/isometric_detours.md)
 bounds volume when few short extensions are possible.
 
-**Next attack.** Use the [forced terminal rows](work/astra63/interior_saturation.md)
+**Next attack.** For the path gap, treat three-bin components with
+two varying feet and a shared hub. The obstacle is an excursion whose
+lengths all have the same residue modulo four. For exact lengths use the [forced terminal rows](work/astra63/interior_saturation.md)
 to align two routes of the same scale meeting only at their last
 site in the genuine defect case, or find two
 compatible length choices in a piece with three boundary vertices.

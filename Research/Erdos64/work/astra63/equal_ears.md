@@ -11,7 +11,7 @@ of \(W\) between them and at least one such vertex.
 
 Suppose within each group of two feet all passages have the same
 length, at least three. Then for **each** \(a\in A,b\in B\)
-there are at least two different passage lengths, with just one
+there are two passage lengths **incongruent modulo four**, with one
 possible exception to this rule. The exception has two feet on
 both sides, with \(W\) a single edge. Each end of that edge is
 adjacent to one foot from each side, using every foot once.
@@ -24,7 +24,7 @@ a 2-connected graph, directly by the condition on deletion and
 connectedness of \(W\). Apply the
 [arbitrary-terminal theorem](general_steps.md#arbitrary-terminal-degrees).
 
-Fix a pair \(a,b\) with constant passage length. By swapping
+Fix a pair \(a,b\) with constant passage length modulo four. By swapping
 groups assume \(A=\{a,a'\}\). Take a passage
 \[
         Q=(z_0=a,z_1,\ldots,z_k,z_{k+1}=a'),\qquad k\ge2 .
@@ -52,7 +52,7 @@ groups by replacement on \(Q\) and by inheritance for \(B\).
 
 Suppose \(U\) reaches \(b\). Every passage inside this smaller
 configuration from an internal contact \(z_i\) to \(b\) has
-constant length by prefixing \(Q[a,z_i]\). Induction forces
+constant length modulo four by prefixing \(Q[a,z_i]\). Induction forces
 the exceptional edge configuration. In particular \(U\) sees
 both \(b,b'\) of \(B\), all \(b,b'\)-passages must have
 length three, and its two contacts on \(Q\) have separation
@@ -64,9 +64,10 @@ different component with an exit to \(B\). Thus from one of
 passage of length at least \(1+1+2=4\), impossible.
 
 Hence \(b\) is joined only directly to internal sites of \(Q\).
-There is precisely one such neighbor \(z_i\), since two would
-give different passage lengths from \(a\). Every other internal
-site has a third edge, so there must be another foot \(b'\).
+There is at least one such neighbor \(z_i\). All their indices
+are congruent modulo four, using the prefixes from \(a\).
+Some internal site has no edge to \(b\) since \(k\ge2\).
+It needs a third edge, so there must be another foot \(b'\).
 If a remaining component \(U\) exists, its only contact in
 \(B\) is \(b'\). Choose an internal contact \(z_j\) on \(Q\),
 possibly \(z_i\) itself. Prefixing by \(b,z_i\) and the segment
@@ -74,9 +75,12 @@ to \(z_j\) shows that all \(z_j,b'\) passages via \(U\) have
 the same length. Induction rules this out since one group is a
 singleton.
 
-Thus all other internal sites are joined directly to \(b'\).
-The site \(z_i\) cannot also see \(b'\) as this would give a
-two-edge passage within \(B\). All indices \(j\ne i\) among
+Thus every internal site not seeing \(b\) sees \(b'\) directly.
+No site sees both, since that would give a two-edge passage
+within \(B\). Two successive neighbors of \(b\) on this list
+would be at least four apart and force three consecutive
+neighbors of \(b'\) between, giving a square. Hence \(z_i\)
+is the unique internal neighbor of \(b\). All indices \(j\ne i\) among
 the internal sites have the same \(|i-j|\) by the lengths
 between \(b,b'\). At least one is adjacent to \(i\), so there
 can be only one, since two would give a square through \(b'\).

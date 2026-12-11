@@ -73,3 +73,38 @@ proves
 So when \(N/b\to\infty\) the mean tends to infinity. The
 disjointness needed to count the cost against a host graph
 across different strips must be checked separately.
+
+## Allowing two-edge rungs
+
+**Qualitative extension.** Even if length two is allowed, a
+collection of \(o(N)\) full strips with \(N\) positions cannot
+have bounded mean rung length. Here it suffices to assume directly
+that for any two columns \(i<j\) in a strip,
+\[
+                         2(j-i)+p_i+p_j
+\]
+is never a power of two. This avoids asserting any physical
+contraction of the graph in the following argument.
+
+Suppose instead a sequence has total cost \(O(N)\). For fixed
+dyadic \(L\), the two placements above still have no collisions
+among rungs of length at most \(L\). Even with length two
+available, a same-side collision produces a power of at least
+four. Counting even integers as before and summing gives at least
+\(N/2-O(N/L)-o(N)\) units. Let \(L\) tend to infinity after
+taking limits in the sequence. No consecutive units are possible
+so the number is \(N/2+o(N)\). Splitting at consecutive nonunits
+therefore leaves only \(o(N)\) alternating runs, just as in the
+binary string calculation above, now with no blanks.
+
+In each run keep the nonunits in order and divide their lengths
+by two. This gives a new full list on consecutive indices. Every
+displayed sum in the new list is half a sum in the old one, as
+the original indices were two apart. Hence the same avoidance
+condition holds. The number of sites is \(N/2+o(N)\), the
+number of lists is \(o(N)\) and the mean stays bounded. Apply
+the argument again. For each fixed \(j\ge0\) the original
+number of rungs of length \(2^j\) must therefore be
+\(N/2^{j+1}+o(N)\). Each fixed level costs \(N/2+o(N)\)
+and the levels are disjoint. Summing over arbitrarily many
+fixed levels contradicts bounded mean.

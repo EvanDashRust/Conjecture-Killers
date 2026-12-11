@@ -80,13 +80,23 @@ cycle length, even up to a constant, if bivalent sites are allowed.
 
 **Relative gaps.** [Chord counting](work/astra63/chord_gap.md)
 forces a path with a linear gap below it to leave linearly many
-vertices unused, even at unbounded degrees. In a subcubic least
-graph the [longest terminal path theorem](work/astra63/longest_gap.md)
-now excludes this gap whenever the path has linear size.
+vertices unused, even at unbounded degrees. The [longest terminal path theorem](work/astra63/longest_gap.md)
+excludes this gap for a path of linear size in a least graph of
+[any fixed maximum degree](work/astra63/bounded_degree_gap.md).
 [Reversed rungs](work/astra63/reversed_rungs.md) would have
 to cost logarithmic mean length. These are asymptotic statements.
 No exact saving, arbitrary intermediate length or subcubic
 reduction follows.
+
+**Other advances.** [Exact claw lifts](work/astra63/star_lifts.md)
+force a physical dyadic if disjoint claws have at least two
+leaf links per edge of a cubic graph. [One specified link](work/astra63/star_single.md)
+may be single. This does not ensure a suitable family of claws.
+[Unequal binary forks](work/astra63/unequal_forks.md) with cubic
+3-connected capped leaves have maximum transit at least twice
+the minimum plus one at every depth. Two new replay programs
+replace missing catalog files. The [isometric detour count](work/astra63/isometric_detours.md)
+bounds volume when few short extensions are possible.
 
 **Next attack.** Use the [forced terminal rows](work/astra63/interior_saturation.md)
 to align two routes of the same scale meeting only at their last
@@ -115,6 +125,10 @@ python3 check_small.py "$scratch/marked"
 for d in 3 4 5 6; do "$scratch/marked" "$d" 11; done
 python3 check_witnesses.py
 python3 check_global_flips.py
+for test in fork_ears unequal_forks; do
+    g++ -std=c++17 -O3 "$test.cpp" -o "$scratch/$test"
+    "$scratch/$test"
+done
 # Optional private check. Set P17_REPLAY to the extracted replay folder.
 if [ -n "${P17_REPLAY:-}" ]; then python3 check_residuals.py 17 "$P17_REPLAY"; fi
 ~~~

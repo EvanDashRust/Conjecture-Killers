@@ -56,6 +56,16 @@ no control of that upper length.
 The [public Lean equivalence](work/shore_push/detour_replay/README.md)
 to a strict detour does not prove the detour.
 
+**Large girth.** [Explicit expansion](work/astra63/explicit_girth.md)
+and [switching](work/astra63/large_switches.md) give a hand
+argument. In a dyadic-free graph of order at most \(N\), any
+induced region of girth at least \(2^{48}\) has at most \(2^{2^{39}}\)
+sites per outside neighbor or internal site of ambient degree
+below three. Hence every graph attaining finite \(N\) has a
+linear packing of shorter cycles, possibly all nondyadic.
+The good cubic sites in the deletion calculation require the
+credit for trimming their resulting leaves.
+
 **Minimum graphs.** [Reassembly](work/astra63/serial_reassembly.md)
 shows that the case with no bivalent vertex is 3-connected cubic
 with the given tie-break. At a genuine defect, deleting it leaves
@@ -71,11 +81,14 @@ supersedes [serial alignment](work/astra63/serial_alignment.md).
 In any order-\(N\) obstruction a chain as there with an internally
 disjoint return of length \(r\) has \(k<\max(100M,10r)\), where
 \(M\) is the largest spread of port lengths in a single block.
-The [stronger condition](work/astra63/chain_jump.md) forces a sudden
-jump in width even if the maximum is unbounded after a long prefix
-of bounded widths. The comparison forces just one dyadic scale on
-a selected ring and lifts with all shortest or all longest remaining
-routes. Block widths and a single 3-connected block are uncontrolled.
+For \(e=r-1-f\le1\), [calibrated rings](work/astra63/calibrated_jump.md)
+show that any prefix of \(m\ge6M'\) blocks of maximum spread \(M'\)
+forces a later gap exceeding \((1-M'/m)\) times the preceding
+total spread. For \(e=0,1\) we now have \(k<9M/2\) and
+[scale restrictions](work/astra63/partition_phases.md).
+The corrected upper rounding may remove one rounded-up block
+and fix its minimum. Block widths and a single 3-connected
+block are uncontrolled.
 
 **Short turns and equality.** [Three-terminal classification](work/astra63/spare.md)
 with one extra bivalent and 2-connected completion gives five graphs
@@ -91,9 +104,7 @@ with a girth exception. Its replay gives an unbounded control with
 extra bivalents despite simultaneous endpoint saturation.
 
 **Next.** Study surgeries on the two or three terminals that preserve
-a common dyadic scale and give compatible ends. In a chain the
-shifted block surplus is now at least two, so revisit the calibrated
-ring comparisons. Check higher-degree terminals and order \(N+1\)
+a common dyadic scale and give compatible ends. Check higher-degree terminals and order \(N+1\)
 separately before applying the stronger margin to them.
 
 **Mail and marked shores.** The December 12 P14 and P15 reports supersede

@@ -126,7 +126,8 @@ short-path loss. Thus
  \sum_{p\in X_1}(F(p)-f(p))\le
  B_1-A_1+8-\sum_i e_i\le 8-2(k-1).
 \]
-Here \(X_1\) is the right pair of the first region. This controls
+Here \(X_1\) is the right pair of the first region. After dropping
+edges within the separator pairs, this controls
 all simple paths arriving for the first time at the two exits,
 including those using both neighbors of \(s\).
 

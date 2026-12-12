@@ -185,19 +185,23 @@ the minimum plus one at every depth. Two new replay programs
 replace missing catalog files. The [isometric detour count](work/astra63/isometric_detours.md)
 bounds volume when few short extensions are possible.
 
-**Terminal separators.** The [chart lemma](work/astra63/chart_ports.md)
-and [sharp excess bound](work/astra63/cell_two.md) require no upper
-degree bound. In a square-free network with bivalent terminals at
-distance at least three, 3-connected completion by the terminal edge,
-and longest transit at most twice distance, a maximal chain of
-separating pairs with disjoint consecutive pairs has [at most five
-pairs](work/astra63/separator_budget.md). The end regions have bounded
-spread on first arrival at their two exits. A [binary tree example](work/astra63/port_variation.md)
-with octagons prevents bounding the minimum proper length by square
-exclusion and spread alone. Treat long regions using the other
-forbidden cycles and track shared separator vertices explicitly.
-The [full detour equivalence](work/shore_push/detour_replay/README.md)
-also allows a triangle at a cutvertex.
+**Terminal separators.** New written [end proof](work/astra63/end_charge.md).
+In a square- and octagon-free graph with bivalent terminals at distance
+at least three, 3-connected completion by the terminal edge and some
+maximal chain of separating pairs with disjoint consecutive pairs, the
+longest simple terminal path **exceeds twice the distance**. No upper
+degree bound is needed. Both ends together supply more than the
+permitted [budget](work/astra63/separator_budget.md). See the
+[chart lemma](work/astra63/chart_ports.md), [sharp interior bound](work/astra63/cell_two.md)
+and [peripheral cycle proof](work/astra63/port_variation.md).
+Two independent reviews checked the end argument. A separate
+[all-pairs bound](work/astra63/all_crossings.md) controls proper
+distances under bounded variation using higher powers. The binary
+tree example there needs octagons. Next handle maximal chains with
+shared sites, keeping separate prefix maxima allowing and avoiding
+the other site. The [full detour equivalence](work/shore_push/detour_replay/README.md)
+does not guarantee 3-connected completion and allows a triangle
+at a cutvertex.
 
 **Other routes.** The [step-two criterion](work/astra63/modulus_step.md)
 gives all \(m+2j\) from a bounded offset through linear \(j\)

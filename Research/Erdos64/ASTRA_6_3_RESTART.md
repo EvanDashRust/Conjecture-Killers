@@ -132,25 +132,33 @@ any set of at least two marks including all bivalents in a
 2-connected graph by turns differing by one or two. On a cycle
 of length two modulo four it connects only within parity classes.
 
-**Packing at arbitrary fixed rank.** [Shared vertices](work/astra63/bounded_edges.md)
-are now allowed in the incidence argument. By [merging and physical
-parity](work/astra63/rank_packing.md), for any fixed \(r\), a sufficiently
-large graph attaining \(N\) contains linearly many edge-disjoint
-2-connected subgraphs of rank exactly \(r\) and bounded order.
-See the general alternative there, including a linear packing of
-failed two-contact tests. The constants depend on \(r\). Both use
-the written physical expander theorem.
+**Physical cycle packings.** The [edge proof](work/astra63/rank_packing.md)
+at `3093e2e` and [vertex proof](work/astra63/vertex_rank.md) at
+`1cd5d0b` now extend to [many scales](work/astra63/edge_scales.md).
+For any fixed \(m,L\ge3\), a sufficiently large graph attaining
+\(N\) has linearly many vertex-disjoint bounded regions each
+containing \(m\) cycles sharing one edge, successive lengths
+increasing by factors at least \(L\). Constants depend on both
+parameters. These written arguments use the archived physical
+expander proof and the computer-assisted comparison for a failed
+two-contact test. No prescribed length follows.
 
-The [vertex packing](work/astra63/vertex_rank.md) strengthens this
-to **vertex-disjoint**, with an additional explicit comparison
-in the general alternative. In a marked local limit with only finite
-blocks, a common apex is impossible under the stated local comparisons
-by [recurrence](work/astra63/apex_recurrence.md),
-[variable turns](work/astra63/variable_core.md) and
-[constant turns](work/astra63/exact_line.md).
+**Infinite blocks.** Under the [local comparison hypotheses](work/astra63/unique_block.md),
+a marked uniform-root limit off the high vertices has at most
+one infinite block. The proof uses [stationary turns](work/astra63/infinite_recurrence.md),
+[finite expansions](work/astra63/infinite_turn.md) and a
+[hyperfinite decomposition](work/astra63/integrable_ends.md).
+In the 3-connected one-ended unimodular case, [remote switches](work/astra63/remote_switch.md)
+give arbitrarily long progressions in steps of two through any two
+edges. An infinite class of edge-overlapping short cycles would
+give every sufficiently large even length. Thus the classes must
+all be finite at every fixed cutoff. The progression can miss the
+dyadics. An [unmarked example](work/astra63/infinite_block_gaps.md)
+with multiple infinite blocks shows why the limit hypotheses matter.
 
-**Next.** Remove the uniform rank restriction on the limit blocks
-and force many different cycle lengths through a common edge.
+**Next.** Align the progressions with a power by controlling the
+return through finite overlap classes. Also treat two-ended
+marked blocks and the missing reduction to 3-connectivity.
 For a single large block study [geodesic contractions](work/astra63/geodesic_signatures.md).
 With a genuine defect, \(r\) chosen nontriangle edges on a
 terminal geodesic and \(d-r\ge3\), one obtains at least \(r+3\)

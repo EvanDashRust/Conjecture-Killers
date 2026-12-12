@@ -203,9 +203,14 @@ a single run of arbitrary overlaps retaining the same vertex.
 handle consecutive pairs sharing one site with no interior if each
 maximal such string advances both tracks. The [all-pairs bound](work/astra63/all_crossings.md)
 controls proper distances under bounded variation using higher powers.
-Next handle changes of stationary vertex with large intervening
-regions and overlaps at the terminal ends. Track the two prefix
-maxima allowing and avoiding the other site separately.
+[Changing shared sites](work/astra63/turn_charge.md) is now allowed
+in one consecutive string of non-elementary overlaps anywhere, or
+in compatible strings. [Terminal triangles](work/astra63/triangle_exit.md)
+can have zero charges, but two such ends [force an octagon](work/astra63/zero_exits.md).
+This handles all elementary overlaps confined to the two ends.
+Next handle multiple incompatible strings and mixed transitions.
+Keep the two prefix maxima allowing and avoiding the other site
+separate.
 The [full detour equivalence](work/shore_push/detour_replay/README.md)
 does not guarantee 3-connected completion and allows a triangle
 at a cutvertex.

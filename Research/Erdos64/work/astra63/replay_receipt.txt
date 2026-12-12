@@ -8,3 +8,10 @@ fa50ec7da8bb9b3e55b3048751d96c12d3e32202dfe61079e81ed511559fb566 saturated_p22_p
 db54b40fffd332c140ca127aab764a6a0d6b2bae3ac5c4ab44ee10b901ddb59f saturated_p22_ports.log
 19aea6af40a8b065dc1bb78caa280154535a7b957c30f8ba5a0a6ad81b2f1fce p22_audit_independent.log
 P22 matched 12211 masks, 380 trees, 63 closed residuals (63 distinct).
+afe5235d23c915d7baf6b862f5d6c04d089c52c256bfd7f07a434a99f323439a saturated_p15_probe.log
+Initial P15 census Counter({'None': 8536, 'base C8 2 labels': 2834, 'base C8 1 labels': 460, 'w distance': 157, 'unequal forced labels': 31})
+f853d2f27610542f6978901711b1a1b90371daeda3bbde4fa3d7ea2bdd598afd saturated_p15_branches.log
+37f5c70ca20fcc84d50b21e117fe2f21621f7300d240058f0773696a56461e40 saturated_p15_ports.log
+b15dfc6a16c97ffcea58552db9f2445116cdc94c7b3df81a5db0af501ef6bd03 p15_audit_independent.log
+P15 degree leaves Counter({'contradiction': 149199, 'cycle': 101453, 'degree': 45165, 'open': 10561}) primary calls 50810 max per leaf 269
+P15 matched 12018 masks, 8536 trees, 10561 closed residuals (10561 distinct).

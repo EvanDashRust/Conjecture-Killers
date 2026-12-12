@@ -9,9 +9,11 @@ The private evidence index and original reports are outside Git.
 No new result below is Lean-certified.
 
 **What changed.** The December 12 P14 and P15 reports supersede
-P16 and P17. The P14–P16 probes were reproduced. Their universal marked bound is \(3d+7\). The P17 and P22 residual
-traces replayed, including all 7,338 P17 residuals and the four
-reported P17 hashes. The [new computer-assisted proof](work/astra63/marked.md)
+P16 and P17. The P14–P16 probes were reproduced. Their universal marked bound is \(3d+7\). P15, P17 and P22 were replayed at the residual level.
+All four reported P15 hashes matched and both exterior passes closed
+exactly 10,561 residuals. The 31 initial forced-label conflicts and
+157 distance conflicts were independently separated.
+[Receipts](work/astra63/replay_receipt.txt) include the extra trace walk. The [new computer-assisted proof](work/astra63/marked.md)
 closes **all** triangle-free marked cases \(n-1\le3d+8\) with a
 square or octagon avoiding the specified incident edge. No assumption
 on the exterior path or components remains. [Incidence trees](work/astra63/incidence.md)
@@ -115,6 +117,14 @@ identifications. The bound is ineffective, and the comparisons
 are not excluded. The [interior-weight lemma](work/astra63/interior_weights.md)
 and the explicit \(3000(d+1)\) strand estimate have hand proofs.
 
+**Width and decision.** [A proposed terminating algorithm](work/astra63/width_decision.md)
+for each fixed pathwidth either finds a counterexample with at
+most two bivalents or proves a uniform length bound in that class.
+A graph with exactly two bivalents need not refute #64. A second
+algorithm gives a true counterexample or bounds the orders of all
+dyadic-free pieces that become 3-connected with one extra edge.
+Neither assertion supplies a width-independent bound.
+
 **Short cycles in general graphs.** For dyadic-free graphs at the
 original minimum degree, the [weighted trace calculation](work/astra63/algebra.md)
 forces edge-disjoint pairs of cycles of total length at most \(2k\)
@@ -169,6 +179,7 @@ for test in fork_ears unequal_forks; do
     g++ -std=c++17 -O3 "$test.cpp" -o "$scratch/$test"
     "$scratch/$test"
 done
-# Optional private check. Set P17_REPLAY to the extracted replay folder.
+# Optional checks. Set the paths to the extracted private replay folders.
+if [ -n "${P15_REPLAY:-}" ]; then python3 check_residuals.py 15 "$P15_REPLAY"; fi
 if [ -n "${P17_REPLAY:-}" ]; then python3 check_residuals.py 17 "$P17_REPLAY"; fi
 ~~~

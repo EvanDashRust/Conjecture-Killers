@@ -47,8 +47,15 @@ At P15, 31 conflicts involve forced label equality at sites 0 and 14
 with both adjacent to the marked neighbor, giving a physical avoiding
 square. These are separate from 157 distance conflicts. The 460
 one-label and 2,834 two-label base octagons leave 8,536 masks.
-The P15 degree tree matched the reported hash. Both exterior passes
-are required for full P15 replay. P14 and P16 exterior closures have
+All four P15 hashes matched. The December 12 replay used 4/4/3/4
+workers for probe, degree search, primary exterior and independent audit
+respectively, with CPython 3.12.14 and assertions enabled. The original
+coverage check and [extra trace walk](check_residuals.py) passed,
+including the positive P16 exterior-chain control, negative isolated-port
+control and every multiplicity. All 10,561 residuals are distinct.
+Maximum primary calls per residual were 269 against the cap of 12,000.
+No exhausted or open leaf was counted as closed. The replacement private
+handoff was extracted and its manifest, coverage and traces rechecked. P14 and P16 exterior closures have
 not been independently reproduced here. Each branch presupposes the
 previous longer-path result and the earlier baseline below equality.
 The separate [marked proof](marked.md) bypasses this entire ladder.

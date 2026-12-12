@@ -156,6 +156,21 @@ give every sufficiently large even length. Thus the classes must
 all be finite at every fixed cutoff. The progression can miss the
 dyadics. An [unmarked example](work/astra63/infinite_block_gaps.md)
 with multiple infinite blocks shows why the limit hypotheses matter.
+[One region](work/astra63/universal_turns.md) now supplies long path
+intervals for every boundary pair, separately through any chosen edge,
+in one-ended 2-connected unimodular graphs of minimum degree three
+with three disjoint rays. [Density controls](work/astra63/path_density.md)
+prevent inferring density on paths from root density alone.
+
+**Two rails.** [Endpoint counting](work/astra63/power_columns.md)
+forces quadratic total cost for private even power crossings at
+all columns. In particular two unit copies of a rooted branching
+tree joined at corresponding leaves by full two-terminal pieces
+of maximum passage length \(B\) have height at most \(9(1+B/2)\)
+at order at most \(N\) under dyadic exclusion. For two disjoint
+marked edges the [finite search](work/astra63/two_marks_search.md)
+finds a change by one or two through order 23 under the stated
+physical square and octagon exclusions.
 
 **Next.** Align the progressions with a power by controlling the
 return through finite overlap classes. Treat the one-ended

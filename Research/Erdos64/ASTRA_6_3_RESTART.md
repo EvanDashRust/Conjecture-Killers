@@ -185,26 +185,29 @@ the minimum plus one at every depth. Two new replay programs
 replace missing catalog files. The [isometric detour count](work/astra63/isometric_detours.md)
 bounds volume when few short extensions are possible.
 
-**Terminal separators.** In a finite graph without squares or
-octagons with nonadjacent terminals and 3-connected completion
-by their edge, let \(b,d\) be the maximum and minimum simple
-terminal lengths. The [short replays](work/astra63/short_paths.md)
-force \(b\ge11\), and \(b\le2d\) requires \(b\ge19,d\ge10\).
-Take a maximal chain of separating pairs with terminal
-neighborhoods at the ends. The [arbitrary-degree end proof](work/astra63/many_exits.md)
-uses [port selection](work/astra63/overlap_inner.md) and gives
-strict detour for no interior pairs. With interior pairs and
-disjoint first and last steps, the [new transport](work/astra63/transition.md)
-gives **\(b-2d\ge1+m-e\)** for \(m\) overlaps with interior sites
-and \(e\) elementary overlaps. No alignment needed. It uses the
-[cut analysis](work/astra63/arbitrary_transition.md), [charts](work/astra63/chart_ports.md)
-and [turn argument](work/astra63/turn_charge.md). The single cut
-attachment is real, but the other matching suffices. The [old budget](work/astra63/separator_budget.md),
-[sharp cell estimate](work/astra63/cell_two.md), [bounded variation](work/astra63/all_crossings.md)
-and [individual transports](work/astra63/moving_charge.md) remain useful.
-For bivalent ends, [advancing ladders](work/astra63/overlap_ports.md#allowing-adjacent-disjoint-cells)
-and [zero charges](work/astra63/zero_exits.md) handle additional
-elementary cases. Next absorb losses at isolated elementary steps.
+**Terminal separators.** [New strict detour theorem](work/astra63/cap_detour.md).
+In any finite simple square- and octagon-free graph with distinct
+nonadjacent terminals and **3-connected completion by their edge**,
+the longest simple terminal path has length strictly greater than
+twice their distance. Arbitrary degrees and triangles are allowed.
+The [short replays](work/astra63/short_paths.md) give the only finite
+calculation. Run `python3 short_paths.py` and the commands in
+[the C++ receipt](work/astra63/short_independent.txt).
+New written [transport proof](work/astra63/full_transport.md)
+uses [port selection](work/astra63/overlap_inner.md),
+[arbitrary-degree ends](work/astra63/many_exits.md),
+[matching alternative](work/astra63/transition.md),
+[prescribed input](work/astra63/input_transition.md), [clean gain](work/astra63/clean_gain.md)
+and [rungs](work/astra63/mixed_overlap.md). A path through the
+other input must be excluded before applying rigidity.
+The [last zero case](work/astra63/weak_zero.md) and second cell
+exclude two terminal triangles. [Two-unit improvement](work/astra63/input_plus_two.md)
+is optional. [Binary-tree controls](work/astra63/one_sided_control.md)
+refute replacing this by a bound on one orientation alone.
+Next attack general 2-connected terminal graphs with private
+two-terminal components at separator pairs. An interior series
+of nonbridge blocks linked by single bridges can lose one unit
+of detour per bridge, including the two end bridges.
 The [full detour equivalence](work/shore_push/detour_replay/README.md)
 does not guarantee 3-connected completion and allows a triangle
 at a cutvertex.

@@ -144,8 +144,9 @@ expander proof and the computer-assisted comparison for a failed
 two-contact test. No prescribed length follows.
 
 **Infinite blocks.** Under the [local comparison hypotheses](work/astra63/unique_block.md),
-a marked uniform-root limit off the high vertices has at most
-one infinite block. The proof uses [stationary turns](work/astra63/infinite_recurrence.md),
+a component carrying marks off the high vertices has exactly
+one infinite block. It is one-ended by the [two-ended](work/astra63/two_ended_marks.md)
+and [many-ended](work/astra63/many_ends.md) exclusions. The proof uses [stationary turns](work/astra63/infinite_recurrence.md),
 [finite expansions](work/astra63/infinite_turn.md) and a
 [hyperfinite decomposition](work/astra63/integrable_ends.md).
 In the 3-connected one-ended unimodular case, [remote switches](work/astra63/remote_switch.md)
@@ -157,8 +158,10 @@ dyadics. An [unmarked example](work/astra63/infinite_block_gaps.md)
 with multiple infinite blocks shows why the limit hypotheses matter.
 
 **Next.** Align the progressions with a power by controlling the
-return through finite overlap classes. Also treat two-ended
-marked blocks and the missing reduction to 3-connectivity.
+return through finite overlap classes. Treat the one-ended
+marked block and the missing reduction to 3-connectivity.
+[Disjoint escapes](work/astra63/cycle_escapes.md) from long cycles
+give no control yet of the joining paths.
 For a single large block study [geodesic contractions](work/astra63/geodesic_signatures.md).
 With a genuine defect, \(r\) chosen nontriangle edges on a
 terminal geodesic and \(d-r\ge3\), one obtains at least \(r+3\)

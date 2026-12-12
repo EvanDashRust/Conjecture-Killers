@@ -20,7 +20,7 @@ hold almost surely by the family 3 test. The following
 dichotomy is for the component of the uniform root.
 
 * On the event of any mark anywhere in the component,
-  there is exactly **one** infinite 2-connected block.
+  there is exactly **one** infinite 2-connected block, and it is one-ended.
   At each of its vertices all other attached parts
   together are finite.
 * On the event of no marks, the component has at most
@@ -44,7 +44,10 @@ blocks, the [infinite transition kernel](infinite_recurrence.md)
 and [infinite turn argument](infinite_turn.md) forbid
 marks. In the unique-block case the nearest-block mass
 transport of the kernel proof gives the assertion on
-attached parts.
+attached parts. The [two-ended exclusion](two_ended_marks.md)
+and [many-ended exclusion](many_ends.md) then leave
+only the one-ended case. Decorating the block by the
+finite parts does not change the end count.
 
 It remains to consider the event \(E\) of no marks,
 if of positive probability. This is an invariant event.

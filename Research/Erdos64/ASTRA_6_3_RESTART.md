@@ -8,7 +8,7 @@ is on main. See [source reconciliation](work/astra63/sources.md).
 The private evidence index and original reports are outside Git.
 No new result below is Lean-certified.
 
-**Current reduction.** [Two-edge detour margin](work/astra63/detour_margin.md).
+**Current reduction.** At `9395a37` see [two-edge detour margin](work/astra63/detour_margin.md).
 Let \(N\) be the first order with no dyadic cycle, at most one
 bivalent vertex, all others of degree at least three. For connected
 dyadic-free graphs with distinct terminals of degree at least two,
@@ -73,21 +73,30 @@ no control of that upper length.
 The [public Lean equivalence](work/shore_push/detour_replay/README.md)
 to a strict detour does not prove the detour.
 
-**Scale alignment.** In the genuine defect case, if \(M\) is one
-plus the largest port-path length in any nonbridge block of \(B\),
-the [smaller-ring proof](work/astra63/serial_alignment.md) bounds
-their number by \(k<256\,2^{\lfloor M/2\rfloor}M^3\). It shifts
-the shortest and longest total lengths by exactly \(D-D'\) and
-\(2(D-D')\) and lifts either forced dyadic. It gives \(k<512M^3\)
-when the frequent critical charges have power-of-two gcd.
+**Minimum graphs.** [Reassembly](work/astra63/serial_reassembly.md)
+shows that the case with no bivalent vertex is 3-connected cubic
+with the given tie-break. At a genuine defect, deleting it leaves
+a chain with \(k\) nonbridge blocks and at most one identified
+interface. For two or more blocks every shift \(1,\ldots,k+1-f\)
+above some dyadic occurs through the defect, where \(f\) counts
+identifications. The dyadic can change. At a defect on a triangle,
+deleting that triangle leaves only bridge interfaces and a gap at
+least three in some port menu.
 
-**Inside a single block.** [Chain and return theorem](work/astra63/chain_returns.md)
-allows an arbitrary exterior meeting the chain at two ports, with
-shortest return \(r\). For \(k\ge256(M^3+Mr)\) no exterior return
-length lies in \([2r+2M^2,k/(32M)]\). Two choices of charges in
-deleted blocks match both scales, using a different return in each
-lift. The proof also gives constraints on gaps and residues.
+**Scale alignment.** The [linear bound](work/astra63/linear_chain.md)
+supersedes [serial alignment](work/astra63/serial_alignment.md).
+In any order-\(N\) obstruction a chain as there with an internally
+disjoint return of length \(r\) has \(k<\max(100M,10r)\), where
+\(M\) is the largest spread of port lengths in a single block.
+The [stronger condition](work/astra63/chain_jump.md) forces a sudden
+jump in width even if the maximum is unbounded after a long prefix
+of bounded widths. The comparison forces just one dyadic scale on
+a selected ring and lifts with all shortest or all longest remaining
+routes. Block widths and a single 3-connected block are uncontrolled.
 
+**Inside a single block.** The earlier [chain and return theorem](work/astra63/chain_returns.md)
+considered the same chain with arbitrary exterior. The new linear
+bound now excludes its whole large-\(k\) regime.
 The [sharp separation lemma](work/astra63/short_return_core.md)
 turns the first large gap into an induced union of short returns.
 Each exterior component yields an isometric cycle through each

@@ -287,15 +287,18 @@ This uses the [transport of missing lengths](work/astra63/gap_transport.md)
 at `39c4781`. The full physical insertion audits matched through
 13 edges for [three possible bivalents](work/astra63/spare.md)
 and through 16 for the [two-spare tests](work/astra63/repeat_gap.md).
-The surviving cases are [parallel branches](work/astra63/one_defect_fork.md#two-restrictions-in-the-other-cases)
-and disjoint marks with [an interior separating pair](work/astra63/arm_distance.md).
+The [parallel branch](work/astra63/parallel_closure.md#at-the-defect)
+is now excluded as well. This leaves disjoint marks with
+[an interior separating pair](work/astra63/arm_distance.md).
 The [two-predecessor theorem](work/astra63/two_predecessors.md)
 now forces length \(2d\) or \(2d+1\) whenever the maximum is
 \(2d+2\) for a connected dyadic-free graph with two bivalent
 ports, all other degrees at least three and order at most \(N\).
 It applies both after deleting a genuine defect and at a deleted
-edge of a cubic minimum. Next force a deficit of one or four
-to exclude the longer parallel branch, then try one alone.
+edge of a cubic minimum. The
+[second version](work/astra63/parallel_closure.md) forces
+a deficit of one or four. Next prove deficit one alone by
+bounding the three segments of a tight first interval.
 The [smallest surplus-two analysis](work/astra63/surplus_two_core.md)
 has an additional hypothesis on every proper terminal subgraph.
 All these restrictions leave the longer-than-double case open.

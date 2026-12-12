@@ -20,38 +20,21 @@ order and size the terminals form a triangle on a cutvertex.
 [Replacing one large arm](work/astra63/diamond_closure.md) eliminates
 the last 2-connected case, with no upper degree bound. This
 computer-assisted argument leaves the **existence of \(N\)** open.
-At finite \(N\) the longest cycle through the sole defect has
-length at least twice the shortest. In the absence of a defect
-the corresponding inequality at every edge is strict. The missing
-step is hitting a power inside these ranges.
 
-**Mail and marked shores.** The December 12 P14 and P15 reports supersede
-P16 and P17. The P14–P16 probes were reproduced. Their universal marked bound is \(3d+7\). P15, P17 and P22 were replayed at the residual level.
-All four reported P15 hashes matched and both exterior passes closed
-exactly 10,561 residuals. The 31 initial forced-label conflicts and
-157 distance conflicts were independently separated.
-[Receipts](work/astra63/replay_receipt.txt) include the extra trace walk. The [new computer-assisted proof](work/astra63/marked.md)
-closes **all** triangle-free marked cases \(n-1\le3d+8\) with a
-square or octagon avoiding the specified incident edge. No assumption
-on the exterior path or components remains. [Incidence trees](work/astra63/incidence.md)
-leave \(3\le d\le6\). Two physical searches exclude those orders,
-including a run with symmetry disabled and a separate [multiplicity
-enumeration](work/astra63/independent/README.md) through \(d=7\).
-The proof is independent of the private induction, which was not
-fully replayed. [Quick run log](work/astra63/quick_receipt.txt).
-
-**Written local bounds.** If there is no square or octagon, the
-radius-four ball at a degree-\(d\) root contains at least \(4d\) other
-vertices [even with triangles](work/astra63/four_d.md), and at least
-\(5d\) when [triangle-free](work/astra63/five_m.md). For avoidance
-of a marked incident edge the corresponding bounds after deletion
-are \(4d-7\) and \(5d-6\). The arbitrary-triangle bounds are sharp
-for these two lengths. The sharp examples have 16-cycles. Excluding
-those too gives [an additional radius-five bound](work/astra63/sixteen.md)
-of \(4d+\max(0,(4t-7s)/10)\), where \(t\) incident edges are in
-triangles and \(s=d-t\). Large graphs of low maximum degree escape
-these counts. [The width-eight results](work/shore_push/vivian_replay/TerminalFifteenSiteAncestors.md)
-still need the rooted inward-side and triangle hypotheses.
+**Three-edge margin.** For two **bivalent** terminals and order
+at most \(N\), the [new computer-assisted proof](work/astra63/third_margin.md)
+gives \(b\ge 2d+3\). A first violation, if finite, has order
+\(N+1\) or \(N+2\). At a least one-defect graph the longest
+cycle through the defect has length at least \(2g+1\), where
+\(g\) is the shortest there. For a cubic graph of order \(N\)
+the corresponding lower bound at every edge is \(2g+2\).
+These ranges need not be intervals. This uses [gap transport](work/astra63/gap_transport.md)
+at `39c4781`, [five deficits](work/astra63/fork_closure.md)
+at `db540c1`, [predecessor](work/astra63/predecessor.md)
+at `53d3cd2`, and [ordinary charts](work/astra63/two_moves_ordinary.md)
+at `44dac0c`. The [short prefixes](work/astra63/ordinary_short_prefix.md)
+use distance levels to check disjointness. The [shared interval](work/astra63/shared_interval.md)
+has 25 states, with all 773 ear queries checked by physical insertion.
 
 **Exact missing step.** Minimize order and then size among dyadic-free
 graphs with minimum degree two or more and at most one bivalent vertex,
@@ -94,17 +77,52 @@ of bounded widths. The comparison forces just one dyadic scale on
 a selected ring and lifts with all shortest or all longest remaining
 routes. Block widths and a single 3-connected block are uncontrolled.
 
-**Inside a single block.** The earlier [chain and return theorem](work/astra63/chain_returns.md)
-considered the same chain with arbitrary exterior. The new linear
-bound now excludes its whole large-\(k\) regime.
-The [sharp separation lemma](work/astra63/short_return_core.md)
-turns the first large gap into an induced union of short returns.
-Each exterior component yields an isometric cycle through each
-foot and a midpoint far from every other component's midpoint.
-[Pair comparisons](work/astra63/first_scale_pairs.md) force consecutive
-ear lengths or large disjoint paths. [Explicit controls](work/astra63/isometric_gaps.md)
-rule out bounding arbitrary path gaps by the largest isometric
-cycle length, even up to a constant, if bivalent sites are allowed.
+**Short turns and equality.** [Three-terminal classification](work/astra63/spare.md)
+with one extra bivalent and 2-connected completion gives five graphs
+when the maximum is at most 13. This includes two irregular order-eight
+graphs. Run `bash spare_replay.sh`. The optimized replay closed, with
+independent labeled enumeration to order eight and direct insertion
+checks on all ordinary rows and through ten with a spare. In the
+cubic minimum every turn therefore lies on a cycle of length at least
+17. [Three-cut comparisons](work/astra63/three_cut_switches.md)
+force a \(D+2\) cycle using each prescribed pair of cut edges.
+[Matched arrivals](work/astra63/fusion_rows.md) force large powers
+with a girth exception. Its replay gives an unbounded control with
+extra bivalents despite simultaneous endpoint saturation.
+
+**Next.** Study surgeries on the two or three terminals that preserve
+a common dyadic scale and give compatible ends. In a chain the
+shifted block surplus is now at least two, so revisit the calibrated
+ring comparisons. Check higher-degree terminals and order \(N+1\)
+separately before applying the stronger margin to them.
+
+**Mail and marked shores.** The December 12 P14 and P15 reports supersede
+P16 and P17. The P14–P16 probes were reproduced. Their universal marked bound is \(3d+7\). P15, P17 and P22 were replayed at the residual level.
+All four reported P15 hashes matched and both exterior passes closed
+exactly 10,561 residuals. The 31 initial forced-label conflicts and
+157 distance conflicts were independently separated.
+[Receipts](work/astra63/replay_receipt.txt) include the extra trace walk. The [new computer-assisted proof](work/astra63/marked.md)
+closes **all** triangle-free marked cases \(n-1\le3d+8\) with a
+square or octagon avoiding the specified incident edge. No assumption
+on the exterior path or components remains. [Incidence trees](work/astra63/incidence.md)
+leave \(3\le d\le6\). Two physical searches exclude those orders,
+including a run with symmetry disabled and a separate [multiplicity
+enumeration](work/astra63/independent/README.md) through \(d=7\).
+The proof is independent of the private induction, which was not
+fully replayed. [Quick run log](work/astra63/quick_receipt.txt).
+
+**Written local bounds.** If there is no square or octagon, the
+radius-four ball at a degree-\(d\) root contains at least \(4d\) other
+vertices [even with triangles](work/astra63/four_d.md), and at least
+\(5d\) when [triangle-free](work/astra63/five_m.md). For avoidance
+of a marked incident edge the corresponding bounds after deletion
+are \(4d-7\) and \(5d-6\). The arbitrary-triangle bounds are sharp
+for these two lengths. The sharp examples have 16-cycles. Excluding
+those too gives [an additional radius-five bound](work/astra63/sixteen.md)
+of \(4d+\max(0,(4t-7s)/10)\), where \(t\) incident edges are in
+triangles and \(s=d-t\). Large graphs of low maximum degree escape
+these counts. [The width-eight results](work/shore_push/vivian_replay/TerminalFifteenSiteAncestors.md)
+still need the rooted inward-side and triangle hypotheses.
 
 **Relative gaps, December 12.** The [longest terminal path comparison](work/astra63/unrestricted_gap.md)
 now covers **arbitrary degrees and triangles** in the least graph and
@@ -124,24 +142,6 @@ three-rail configuration of mean span \(K\ge1\), [finite counting](work/astra63/
 forces all but \(O((1+\log K)^2)\) powers up to the column count.
 The existence of the configuration in a general graph is open. A separate [modulo-four test](work/astra63/rigid_routes.md)
 forces two bivalent vertices with a common neighbor.
-
-**Bounded pathwidth.** The [exceptional vertex proof](work/astra63/pathwidth_hubs.md)
-gives linearly many bounded dyadic cycles disjoint outside one
-unrestricted vertex, in sufficiently large **3-connected** graphs of
-fixed pathwidth and bounded other degrees. More generally remove
-\(o(n)\) hubs leaving a 2-connected graph with uniformly vanishing
-degree tails. The proof uses a [hand strand bound](work/astra63/clean_strands.md)
-or its earlier computational version and the existing two-ended argument.
-For pieces hanging at one ordinary site, the [private arm proof](work/astra63/armed_slots.md)
-now handles complete terminal networks. It needs the bounded
-comparisons and the stated power-arm condition. The [bounded-loss count](work/astra63/armed_runs.md) and
-[assembly](work/astra63/active_corridor.md) now give a local
-alternative for **arbitrary degrees** at fixed pathwidth in
-3-connected graphs. Either there is a bounded dyadic or a bounded
-subgraph yields a one-defect counterexample by the indicated
-identifications. The bound is ineffective, and the comparisons
-are not excluded. The [interior-weight lemma](work/astra63/interior_weights.md)
-and the explicit \(3000(d+1)\) strand estimate have hand proofs.
 
 **Width and decision.** [Exact search](work/astra63/width_dp.md)
 gives sharp length bounds 8 and 16 at pathwidth 3 and 4 respectively,
@@ -192,135 +192,6 @@ a length-two or length-four separator path in all 679 tests. The
 exceptional vertex in all 120 permutations. Higher-width regions
 remain uncontrolled. The packing constants are not evaluated.
 
-**Short cycles in general graphs.** For dyadic-free graphs at the
-original minimum degree, the [weighted trace calculation](work/astra63/algebra.md)
-forces edge-disjoint pairs of cycles of total length at most \(2k\)
-in short configurations covering at least a ninth of the edges,
-for any power \(k\ge2\log_2(2n-2)\). The individual cycle lengths
-need not be powers.
-
-**Other advances.** [Exact claw lifts](work/astra63/star_lifts.md)
-force a physical dyadic if disjoint claws have at least two
-leaf links per edge of a cubic graph. [One specified link](work/astra63/star_single.md)
-may be single. A [cycle condition](work/astra63/star_mixed.md)
-allows sparse singles and bivalent sites and uniform dyadic subdivisions.
-Existence of a suitable family remains open.
-[Unequal binary forks](work/astra63/unequal_forks.md) with cubic
-3-connected capped leaves have maximum transit at least twice
-the minimum plus one at every depth. Two new replay programs
-replace missing catalog files. The [isometric detour count](work/astra63/isometric_detours.md)
-bounds volume when few short extensions are possible.
-
-**Terminal separators.** [New strict detour theorem](work/astra63/cap_detour.md).
-In any finite simple square- and octagon-free graph with distinct
-nonadjacent terminals and **3-connected completion by their edge**,
-the longest simple terminal path has length strictly greater than
-twice their distance. Arbitrary degrees and triangles are allowed.
-The [short replays](work/astra63/short_paths.md) give the only finite
-calculation. Run `python3 short_paths.py` and the commands in
-[the C++ receipt](work/astra63/short_independent.txt).
-New written [transport proof](work/astra63/full_transport.md)
-uses [port selection](work/astra63/overlap_inner.md),
-[arbitrary-degree ends](work/astra63/many_exits.md),
-[matching alternative](work/astra63/transition.md),
-[prescribed input](work/astra63/input_transition.md), [clean gain](work/astra63/clean_gain.md)
-and [rungs](work/astra63/mixed_overlap.md). A path through the
-other input must be excluded before applying rigidity.
-The [last zero case](work/astra63/weak_zero.md) and second cell
-exclude two terminal triangles. [Two-unit improvement](work/astra63/input_plus_two.md)
-is optional. [Binary-tree controls](work/astra63/one_sided_control.md)
-refute replacing this by a bound on one orientation alone.
-The [nested substitution](work/astra63/nested_spread.md) now gives
-two paths differing by at least nine by [five further rows](work/astra63/disjoint_core.md#a-strict-spread-threshold)
-with a merely 2-connected
-completion and minimum degree three off the terminals. The
-[protected ends](work/astra63/protected_ends.md) and
-[pair extension](work/astra63/pair_pockets.md) give strict detour
-for a 2-connected completion of minimum degree three provided
-both terminals are in no two-site cut of the completion and
-every such cut touching a chosen maximal separating chain in the
-physical graph belongs to that chain. Cuts into regions from one
-site of a pair, and cuts through a terminal, can escape this result.
-The [full detour equivalence](work/shore_push/detour_replay/README.md)
-does not guarantee 3-connected completion and allows a triangle
-at a cutvertex.
-
-**Arbitrary cuts.** [Pruning](work/astra63/core_detour.md) retains
-private arms and physical shared sites. The [chain budget](work/astra63/core_budget.md)
-uses [arbitrary overlaps](work/astra63/overlap_run.md), [active gain](work/astra63/strict_active.md)
-and [disjoint gain](work/astra63/narrow_interior.md). Run
-`bash spread_replay.sh`. [Critical extraction](work/astra63/critical_general.md)
-at `6c00f51` treats a least graph with \(b\le2d\). For
-\(b=2d+1\) the [smallest critical proof](work/astra63/smallest_critical.md)
-forces distance at least eight and connected terminal deletion.
-[The diamond theorem](work/astra63/critical_diamond.md) at `d743c49`
-links the reductions and replays, including the
-[width-three classification](work/astra63/apex_width_three.md),
-[matching equality](work/astra63/small_matching.md) and
-[last join](work/astra63/critical_join.md). [Physical insertion](work/astra63/audit_positive.py)
-at `5cf1080` matched all 803,276 ear queries. Each side of
-the diamond supplies twice its scale on each arm. The scales differ
-by a factor of at least four. Deleting one large arm gives a smaller
-graph in which any newly forced dyadic lifts to a simple cycle
-of twice its length.
-In a **different** minimum with at most two bivalents and
-no narrowness condition the [fusion argument](work/astra63/terminal_fusion.md)
-imposes terminal path and geodesic restrictions. It still gives
-no forced exponent for the longer detour.
-
-**Short turns and equality.** [Three-terminal classification](work/astra63/spare.md)
-with one extra bivalent and 2-connected completion gives five graphs
-when the maximum is at most 13. This includes two irregular order-eight
-graphs. Run `bash spare_replay.sh`. The optimized replay closed, with
-independent labeled enumeration to order eight and direct insertion
-checks on all ordinary rows and through ten with a spare. In the
-cubic minimum every turn therefore lies on a cycle of length at least
-17. [Three-cut comparisons](work/astra63/three_cut_switches.md)
-force a \(D+2\) cycle using each prescribed pair of cut edges.
-[Matched arrivals](work/astra63/fusion_rows.md) force large powers
-with a girth exception. Its replay gives an unbounded control with
-extra bivalents despite simultaneous endpoint saturation.
-
-For a genuine defect, if the longest cycle there is exactly twice
-the shortest, [the fork is excluded](work/astra63/fork_closure.md).
-This uses the [transport of missing lengths](work/astra63/gap_transport.md)
-at `39c4781`. The full physical insertion audits matched through
-13 edges for [three possible bivalents](work/astra63/spare.md)
-and through 16 for the [two-spare tests](work/astra63/repeat_gap.md).
-The [parallel branch](work/astra63/parallel_closure.md#at-the-defect)
-is now excluded as well. This leaves disjoint marks with
-[an interior separating pair](work/astra63/arm_distance.md).
-The [immediate predecessor](work/astra63/predecessor.md)
-strengthens the two earlier deficit theorems at `ee9f11b` and
-`25fd67a`. For a connected dyadic-free graph with two bivalent
-ports, all other degrees at least three and order at most \(N\),
-maximum \(2d+2\) forces the length \(2d+1\). Thus equality
-forces a cycle of length \(2g-1\) at a defect of shortest cycle
-length \(g\), or \(2g\) at an edge of a cubic minimum with
-longest through length \(2g+1\). In the [new calculation](work/astra63/tight_chart.md)
-both runs agree on 791,157 ear tests. Run
-`python3 -B check_tight_chart.py --audit` and compare with
-`tight_chart.txt`.
-
-**Ordinary first intervals.** Without a missing-length assumption,
-the [bare case](work/astra63/bare_ordinary_chart.md) gives \(O\ge2\)
-with two small equality masks. After a terminal triangle, one
-or two bare moves and a disjoint interval, the
-[one-move](work/astra63/one_move_chart.md) and
-[two-move](work/astra63/two_moves_ordinary.md) calculations give
-\(O\ge3\) except for the one-move hexagon at \(O=0\).
-
-~~~sh
-python3 -B check_one_move_chart.py --audit
-python3 -B check_two_moves_ordinary.py --audit
-~~~
-
-Next study mixed arms, active overlaps and possible joins of
-these prefixes in the budget of four at \(b=2d+2\).
-The [smallest surplus-two analysis](work/astra63/surplus_two_core.md)
-has an additional hypothesis on every proper terminal subgraph.
-All these restrictions leave the longer-than-double case open.
-
 **Other routes.** The [step-two criterion](work/astra63/modulus_step.md)
 gives all \(m+2j\) from a bounded offset through linear \(j\)
 if bounded pieces in one bin recur. Treat large exterior components
@@ -340,27 +211,14 @@ for excess one per side instead forces a smaller four-terminal graph
 with no \(D-1\) socket path. Its two disjoint pairing types have no
 proved compatible exponent.
 
-**Quick replay** from `Research/Erdos64/work/astra63` follows.
-The linked proof files give the longer independent replays.
+**Replay** from `Research/Erdos64/work/astra63` with assertions
+enabled, Python 3 and g++ with C++17 support. Follow the linked
+[dependency list](work/astra63/third_margin.md#replays) for the
+earlier calculations. Check the newest comparison with
 
 ~~~sh
-set -e
-scratch=$(mktemp -d)
-g++ -std=c++20 -O3 marked.cpp -o "$scratch/marked"
-python3 check_small.py "$scratch/marked"
-for d in 3 4 5 6; do "$scratch/marked" "$d" 11; done
-python3 -B check_fusion_rows.py
-python3 -B check_small_matching.py
-python3 check_witnesses.py
-python3 check_global_flips.py
-python3 check_parity_bins.py
-python3 -B triangle_treewidth.py
-python3 -B apex_triangle_treewidth.py
-for test in fork_ears unequal_forks; do
-    g++ -std=c++17 -O3 "$test.cpp" -o "$scratch/$test"
-    "$scratch/$test"
-done
-# Optional checks. Set the paths to the extracted private replay folders.
-if [ -n "${P15_REPLAY:-}" ]; then python3 check_residuals.py 15 "$P15_REPLAY"; fi
-if [ -n "${P17_REPLAY:-}" ]; then python3 check_residuals.py 17 "$P17_REPLAY"; fi
+set -eo pipefail
+python3 -B check_shared_interval.py
+python3 -B check_one_move_chart.py --audit | diff -u one_move_chart.txt -
+python3 -B check_two_moves_ordinary.py --audit | diff -u two_moves_ordinary.txt -
 ~~~

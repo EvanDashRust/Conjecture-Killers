@@ -169,3 +169,7 @@ its exact length, or use the established crossing equality.
 Auxiliary constructions that give a dyadic cycle never require
 a parity hypothesis on the path from which the bins were taken.
 This proves the claim.
+
+The [small geometric control](check_parity_bins.py) explains why
+the second two-axis refinement is needed even inside an original
+bin. Its forced tails do not satisfy the degree hypothesis.

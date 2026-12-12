@@ -87,7 +87,14 @@ and [shared-endpoint counts](work/astra63/hub_gap.md) remove the
 degree bound. [Reversed rungs](work/astra63/reversed_rungs.md)
 would require diverging mean length. The [parity refinement](work/astra63/parity_gap.md) applies
 even to the longest path of a specified parity and preserves it.
-No exact saving or arbitrary intermediate length follows. A separate [modulo-four test](work/astra63/rigid_routes.md)
+The [fixed-residue argument](work/astra63/modulus_gap.md) now works at
+**any** linear path. For fixed modulus and any fixed number of desired
+distinct lengths, either that many nearby shorter lengths in the same
+class occur, or a bounded-step progression from the path extends
+linearly **upwards**. No exact saving follows. In a unit-spoke
+three-rail configuration of mean span \(K\ge1\), [finite counting](work/astra63/discrete_scales.md)
+forces all but \(O((1+\log K)^2)\) powers up to the column count.
+The existence of the configuration in a general graph is open. A separate [modulo-four test](work/astra63/rigid_routes.md)
 forces two bivalent vertices with a common neighbor.
 
 **Other advances.** [Exact claw lifts](work/astra63/star_lifts.md)
@@ -102,8 +109,8 @@ the minimum plus one at every depth. Two new replay programs
 replace missing catalog files. The [isometric detour count](work/astra63/isometric_detours.md)
 bounds volume when few short extensions are possible.
 
-**Next attack.** Control gaps below intermediate lengths or extract many
-independent changes with bounded cost. For exact lengths use the [forced terminal rows](work/astra63/interior_saturation.md)
+**Next attack.** Control the step of the upward progression and combine it
+with a compatible shortcut. For exact lengths use the [forced terminal rows](work/astra63/interior_saturation.md)
 to align two routes of the same scale meeting only at their last
 site in the genuine defect case, or find two
 compatible length choices in a piece with three boundary vertices.
@@ -130,6 +137,7 @@ python3 check_small.py "$scratch/marked"
 for d in 3 4 5 6; do "$scratch/marked" "$d" 11; done
 python3 check_witnesses.py
 python3 check_global_flips.py
+python3 check_parity_bins.py
 for test in fork_ears unequal_forks; do
     g++ -std=c++17 -O3 "$test.cpp" -o "$scratch/$test"
     "$scratch/$test"

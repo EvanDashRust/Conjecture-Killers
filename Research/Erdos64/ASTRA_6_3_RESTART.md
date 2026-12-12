@@ -133,6 +133,19 @@ algorithm gives a true counterexample or bounds the orders of all
 dyadic-free pieces that become 3-connected with one extra edge.
 Neither assertion supplies a width-independent bound.
 
+**Uniform criterion.** At each fixed pathwidth, [the opposite-end
+test](work/astra63/opposite_criterion.md) is equivalent to bounded-length
+forcing whenever the fraction of vertices below degree three is
+small. This criterion is decidable. At width five [the exact transfer](work/astra63/end_search.md)
+excludes all such opposite-end obstructions through length **32**
+(10,697,077 uncompressed states). The earlier length-16 trial ran
+out of states. The [strip proof](work/astra63/strip_power.md) therefore
+gives linear bounded-length packing with a small linear number of
+edge deletions to pathwidth five. [At pathwidth three](work/astra63/run_bound.md),
+every 34 consecutive full-degree forgets force a 4-, 8- or 16-cycle.
+A failure at some higher width with two deficient ends would still
+require a bridge to #64.
+
 **Expansion beyond bounded width.** [The measured treewidth-four
 replay and packing argument](work/astra63/width_structure.md) force
 a linear number of edge-disjoint bounded dyadics in sufficiently
@@ -146,8 +159,8 @@ raises the induced width to four for triangle-free regions, allowing
 triangles elsewhere. The [packing proof](work/astra63/region_packing.md)
 gives edge-disjoint dyadics covering linearly many edges, each of
 length at most \(C\log^8(h+2)\), when a small enough fraction of
-the vertices, \(h\) in number, can be deleted to reach either class.
-The [five-width calculation](work/astra63/triangle_treewidth.md) gives
+the vertices, \(h\) in number, can be deleted to reach either class or pathwidth four with triangles.
+The [width-five calculation](work/astra63/triangle_treewidth.md) gives
 a length-two or length-four separator path in all 679 tests. The
 [apex calculation](work/astra63/apex_triangle_treewidth.md) fixes one
 exceptional vertex in all 120 permutations. Higher-width regions

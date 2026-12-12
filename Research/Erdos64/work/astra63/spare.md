@@ -127,6 +127,7 @@ The ordinary rows and the new rows through ten include
 a second check of every queried pair using physical insertion
 and independent path and cycle traversals for every length.
 To extend this check to all rows use `bash spare_replay.sh 13`.
+This full comparison also matched the log on December 12.
 The [separate labeled search](check_spare.py) fixes the
 possible bivalents at 0, 1 and 2 and tries every set of
 later neighbors at each vertex through order eight, subject

@@ -205,7 +205,8 @@ exclude two terminal triangles. [Two-unit improvement](work/astra63/input_plus_t
 is optional. [Binary-tree controls](work/astra63/one_sided_control.md)
 refute replacing this by a bound on one orientation alone.
 The [nested substitution](work/astra63/nested_spread.md) now gives
-two paths differing by at least six with a merely 2-connected
+two paths differing by at least nine by [five further rows](work/astra63/disjoint_core.md#a-strict-spread-threshold)
+with a merely 2-connected
 completion and minimum degree three off the terminals. The
 [protected ends](work/astra63/protected_ends.md) and
 [pair extension](work/astra63/pair_pockets.md) give strict detour
@@ -229,9 +230,19 @@ has both end edges compulsory and the older diamond phase
 theorem applies. [Fixed chart selection](work/astra63/fixed_chart.md),
 [weighted comparison](work/astra63/weighted_chart.md) and
 [shared mark exclusion](work/astra63/core_common.md) are the key
-steps. Next use the two charts from the first mark set to
-the first interior separator to quantify the detour lost when
-only one separator site can be used. Control of surplus-one
+steps. [Disjoint chains](work/astra63/disjoint_core.md)
+have at most six intervals, four with two marks at both ends.
+Every interval between two pairs then has 3-connected completion
+and two-mark end arms have zero surplus. Run
+`bash spread_replay.sh`. For general chains see
+[weighted first intervals](work/astra63/weighted_first.md),
+[shared ends](work/astra63/weighted_shared_end.md), [private
+rail runs](work/astra63/paid_rails.md), and [one prescribed
+entry](work/astra63/unprotected_input.md). To transport across
+arbitrary cuts, prove the matching alternative with only a
+2-connected cap and the three-port comparisons for overlaps.
+Zero end charges really can occur in the numerical model.
+Control of surplus-one
 children at distance two below a dyadic would attack the diamond.
 In a **different** minimum with at most two bivalents and
 no narrowness condition the [fusion argument](work/astra63/terminal_fusion.md)

@@ -1,0 +1,8 @@
+$ bash spread_replay.sh
+d1cb847d56f970750751442019fbcf6d61ccff01f386799e304081f9ba24340c  short_independent.cpp
+min_length b nodes leaves chords tripods max_depth max_order result
+3 11 624 472 243 380 5 18 CLOSED
+4 12 1578 1168 597 980 7 25 CLOSED
+5 13 2343 1695 873 1469 7 30 CLOSED
+6 14 3910 2827 1431 2478 6 33 CLOSED
+7 15 6626 4724 2532 4093 6 36 CLOSED

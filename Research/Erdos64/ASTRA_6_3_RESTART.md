@@ -290,15 +290,18 @@ and through 16 for the [two-spare tests](work/astra63/repeat_gap.md).
 The [parallel branch](work/astra63/parallel_closure.md#at-the-defect)
 is now excluded as well. This leaves disjoint marks with
 [an interior separating pair](work/astra63/arm_distance.md).
-The [two-predecessor theorem](work/astra63/two_predecessors.md)
-now forces length \(2d\) or \(2d+1\) whenever the maximum is
-\(2d+2\) for a connected dyadic-free graph with two bivalent
-ports, all other degrees at least three and order at most \(N\).
-It applies both after deleting a genuine defect and at a deleted
-edge of a cubic minimum. The
-[second version](work/astra63/parallel_closure.md) forces
-a deficit of one or four. Next prove deficit one alone by
-bounding the three segments of a tight first interval.
+The [immediate predecessor](work/astra63/predecessor.md)
+strengthens the two earlier deficit theorems at `ee9f11b` and
+`25fd67a`. For a connected dyadic-free graph with two bivalent
+ports, all other degrees at least three and order at most \(N\),
+maximum \(2d+2\) forces the length \(2d+1\). Thus equality
+forces a cycle of length \(2g-1\) at a defect of shortest cycle
+length \(g\), or \(2g\) at an edge of a cubic minimum with
+longest through length \(2g+1\). In the [new calculation](work/astra63/tight_chart.md)
+both runs agree on 791,157 ear tests. Run
+`python3 -B check_tight_chart.py --audit` and compare with
+`tight_chart.txt`. Next remove the missing-deficit assumption
+in the first intervals and classify how the short prefixes join.
 The [smallest surplus-two analysis](work/astra63/surplus_two_core.md)
 has an additional hypothesis on every proper terminal subgraph.
 All these restrictions leave the longer-than-double case open.

@@ -131,3 +131,15 @@ the argument again with this trial end. The only case
 requiring another change was a cross of length two with
 trial gcd divisible by four, now impossible. This completes
 the refinement.
+
+## One forbidden target
+
+If there are at least two bivalents available including \(s\)
+after forbidding a further bivalent as target, the conclusion
+**dividing four** still holds in a square-free graph. Run
+just the first proof with a permitted \(t\). In the long
+strand case there are two choices for \(w\), exchanging
+\(a,b\) while preserving \(|a-b|\), so at least one is
+permitted. Parallel length-two strands cannot occur here.
+In a cycle the two near-antipodal choices work in the same
+way. This variant needs no exclusions on internal visits.

@@ -110,13 +110,29 @@ force a \(D+2\) cycle using each prescribed pair of cut edges.
 with a girth exception. Its replay gives an unbounded control with
 extra bivalents despite simultaneous endpoint saturation.
 
-**Next.** Force compatible lengths at a common dyadic scale.
-When using [sites with several path choices](work/astra63/hub_links.md)
-or [disjoint pentagons](work/astra63/pentagon_unbounded.md), high
-quotient degree is now allowed. High quotient girth remains an
-obstruction. The [movable-end gcd](work/astra63/movable_gcd.md)
-test gives gcd dividing two for some second bivalent in any
-2-connected graph with a fixed first bivalent and at least one other.
+**Beyond girth.** At `4d67fc7` [variable turns](work/astra63/hub_links.md)
+and [disjoint pentagons](work/astra63/pentagon_unbounded.md)
+allow unbounded quotient degree. Now for every fixed \(b<N\),
+any partition into connected sites of size at most \(b\)
+with at most one link per pair forces a dyadic at sufficiently
+high quotient girth and physical minimum degree three.
+[Degree reduction](work/astra63/bounded_sites.md) is written,
+[the two-link extension](work/astra63/two_link_sites.md)
+uses the computer-assisted detour bound. Both use the
+archived physical expander argument. There is no known such
+partition in an arbitrary minimum graph. The new elementary
+[small-step theorem](work/astra63/movable_marks.md) connects
+any set of at least two marks including all bivalents in a
+2-connected graph by turns differing by one or two. On a cycle
+of length two modulo four it connects only within parity classes.
+
+**Next.** Allow bounded edge pieces meeting at shared vertices.
+For a single large block study [geodesic contractions](work/astra63/geodesic_signatures.md).
+With a genuine defect, \(r\) chosen nontriangle edges on a
+terminal geodesic and \(d-r\ge3\), one obtains at least \(r+3\)
+labelled signatures, with more under the shift hypotheses.
+Internal cycles can still supply the extra witnesses. Force a
+terminal witness at the needed offset or bound these internal hits.
 
 **Mail and marked shores.** The December 12 P14 and P15 reports supersede
 P16 and P17. The P14–P16 probes were reproduced. Their universal marked bound is \(3d+7\). P15, P17 and P22 were replayed at the residual level.

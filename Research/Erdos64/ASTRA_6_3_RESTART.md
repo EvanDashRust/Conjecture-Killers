@@ -106,8 +106,13 @@ degree tails. The proof uses a [hand strand bound](work/astra63/clean_strands.md
 or its earlier computational version and the existing two-ended argument.
 For pieces hanging at one ordinary site, the [private arm proof](work/astra63/armed_slots.md)
 now handles complete terminal networks. It needs the bounded
-comparisons and the stated power-arm condition. Boundary losses
-and assembly remain to be proved. The [interior-weight lemma](work/astra63/interior_weights.md)
+comparisons and the stated power-arm condition. The [bounded-loss count](work/astra63/armed_runs.md) and
+[assembly](work/astra63/active_corridor.md) now give a local
+alternative for **arbitrary degrees** at fixed pathwidth in
+3-connected graphs. Either there is a bounded dyadic or a bounded
+subgraph yields a one-defect counterexample by the indicated
+identifications. The bound is ineffective, and the comparisons
+are not excluded. The [interior-weight lemma](work/astra63/interior_weights.md)
 and the explicit \(3000(d+1)\) strand estimate have hand proofs.
 
 **Short cycles in general graphs.** For dyadic-free graphs at the

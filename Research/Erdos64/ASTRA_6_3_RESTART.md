@@ -257,10 +257,20 @@ extends the earlier cubic reduction. Key steps include
 [one bare move](work/astra63/unprotected_triangle.md) and
 [two](work/astra63/two_bare_moves.md). The proof includes
 the case of a larger end sharing both marks with its nearest
-pair. Next choose a smallest such critical piece and control
-its separators. Its distance would be at least eight and
-a donation at distance two below a dyadic is necessary in
-the diamond. The cutvertex case still needs a separate argument.
+pair. [Minimizing inside this graph](work/astra63/smallest_critical.md)
+forces distance at least eight, connected terminal deletion,
+[no single common mark](work/astra63/critical_common.md) and an
+[interior separator](work/astra63/critical_chart.md). The four-arm
+diamond has scales differing by at least fourfold. Otherwise
+[the two-sided estimate](work/astra63/critical_interior.md)
+and [the complementary case](work/astra63/critical_no_omission.md)
+forbid an interval between disjoint pairs when both incoming
+\(I\) values are positive. [Consequently](work/astra63/critical_chain.md)
+there are at most four disjoint steps even among arbitrary overlaps,
+two if one end has more than two marks, zero if both do. Next
+classify equality at an active overlap and at a disjoint step
+after the six-cycle prefix with one further bare edge.
+The cutvertex case still needs a separate argument.
 In a **different** minimum with at most two bivalents and
 no narrowness condition the [fusion argument](work/astra63/terminal_fusion.md)
 imposes terminal path and geodesic restrictions. It still gives

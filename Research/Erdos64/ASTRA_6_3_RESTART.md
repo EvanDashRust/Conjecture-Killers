@@ -117,7 +117,15 @@ identifications. The bound is ineffective, and the comparisons
 are not excluded. The [interior-weight lemma](work/astra63/interior_weights.md)
 and the explicit \(3000(d+1)\) strand estimate have hand proofs.
 
-**Width and decision.** [A proposed terminating algorithm](work/astra63/width_decision.md)
+**Width and decision.** [Exact search](work/astra63/width_dp.md)
+gives sharp length bounds 8 and 16 at pathwidth 3 and 4 respectively,
+including any two bivalents at minimum degree two. It confirms the
+older pathwidth-five result at minimum degree three. A list of
+vertices of degree at least three with at most five external neighbors
+of each prefix has at most 30 sites if its incident edges avoid
+4, 8 and 16. Run `bash width_check.sh`. The [hand induction](work/astra63/tree_attack.md)
+handles treewidth three when the added terminal edge preserves the width.
+[A proposed terminating algorithm](work/astra63/width_decision.md)
 for each fixed pathwidth either finds a counterexample with at
 most two bivalents or proves a uniform length bound in that class.
 A graph with exactly two bivalents need not refute #64. A second

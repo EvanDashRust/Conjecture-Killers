@@ -1,0 +1,31 @@
+p=3 D=8 defects=2 rank=1 rows=7
+Cyclic state graph
+CLOSED states=2349 transitions=8246
+p=4 D=16 defects=1 rank=2 rows=28
+DAG longest=30
+used=0 support=3 max=8
+used=0 support=4 max=15
+used=1 support=2 max=15
+used=1 support=3 max=23
+used=1 support=4 max=30
+CLOSED states=45959 transitions=136418
+p=5 D=16 defects=0 rank=2 rows=111
+DAG longest=30
+used=0 support=3 max=15
+used=0 support=4 max=23
+used=0 support=5 max=30
+CLOSED states=70798 transitions=235018
+prefix=45959 cuts=143030
+right canonical=535 labelled=8338
+CLOSED cuts=143030
+physical transitions=352000 valid=103905 relabels=105576 insertions=9059 joins=30000 cycle-free=918 admissible=0
+CLOSED states 2401 transitions 11549
+BFS layer sizes [1, 1, 2, 4, 6, 21, 49, 117, 259, 378, 329, 181, 109, 67, 72, 99, 128, 147, 128, 111, 68, 41, 17, 15, 10, 14, 17, 9, 1]
+WITNESS order 8 steps [(0, 1), (0, 2), (1, 3), (3, 1), (5, 2), (2, 1), (3, 1), (7, 0)]
+edges [(0, 2), (0, 3), (1, 3), (1, 4), (1, 5), (2, 6), (2, 7), (3, 4), (4, 7), (5, 6), (6, 7)]
+degrees [2, 3, 3, 3, 3, 2, 3, 3]
+cycle counts [(3, 2), (5, 2), (6, 5), (7, 4), (8, 1)]
+WITNESS order 19 steps [(0, 1), (0, 2), (0, 3), (1, 4), (3, 4), (11, 4), (2, 1), (10, 3), (6, 1), (4, 2), (12, 2), (0, 3), (9, 3), (9, 3), (4, 2), (10, 3), (13, 2), (1, 2), (7, 0)]
+edges [(0, 3), (0, 5), (0, 6), (1, 4), (1, 5), (1, 7), (2, 4), (2, 15), (2, 16), (3, 5), (3, 8), (3, 10), (6, 7), (6, 9), (7, 8), (8, 10), (9, 17), (9, 18), (10, 12), (11, 12), (11, 13), (11, 14), (12, 13), (13, 15), (14, 16), (14, 18), (15, 16), (17, 18)]
+degrees [3, 3, 3, 4, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 3]
+cycle counts [(3, 5), (5, 4), (6, 7), (7, 3), (9, 5), (10, 19), (11, 34), (12, 48), (13, 65), (14, 70), (15, 58), (16, 46), (17, 32), (18, 13), (19, 2)]

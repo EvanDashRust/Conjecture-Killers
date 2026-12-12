@@ -8,7 +8,24 @@ is on main. See [source reconciliation](work/astra63/sources.md).
 The private evidence index and original reports are outside Git.
 No new result below is Lean-certified.
 
-**What changed.** The December 12 P14 and P15 reports supersede
+**Current reduction.** [Two-edge detour margin](work/astra63/detour_margin.md).
+Let \(N\) be the first order with no dyadic cycle, at most one
+bivalent vertex, all others of degree at least three. For connected
+dyadic-free graphs with distinct terminals of degree at least two,
+all others at least three, the first order at which the maximum
+simple terminal length \(b\) can be at most \(2d+1\) for distance
+\(d\) is **exactly \(N+2\)**, allowing infinity. Thus #64 is
+equivalent to \(b\ge2d+2\) universally. In a least violation by
+order and size the terminals form a triangle on a cutvertex.
+[Replacing one large arm](work/astra63/diamond_closure.md) eliminates
+the last 2-connected case, with no upper degree bound. This
+computer-assisted argument leaves the **existence of \(N\)** open.
+At finite \(N\) the longest cycle through the sole defect has
+length at least twice the shortest. In the absence of a defect
+the corresponding inequality at every edge is strict. The missing
+step is hitting a power inside these ranges.
+
+**Mail and marked shores.** The December 12 P14 and P15 reports supersede
 P16 and P17. The P14–P16 probes were reproduced. Their universal marked bound is \(3d+7\). P15, P17 and P22 were replayed at the residual level.
 All four reported P15 hashes matched and both exterior passes closed
 exactly 10,561 residuals. The 31 initial forced-label conflicts and
@@ -219,73 +236,24 @@ The [full detour equivalence](work/shore_push/detour_replay/README.md)
 does not guarantee 3-connected completion and allows a triangle
 at a cutvertex.
 
-**New cut reduction.** In the 2-connected branch of a least
-narrow graph by order and then size, [prune private terminal
-arms](work/astra63/core_detour.md). There must be a two-site
-separator different from both terminal neighborhoods. The core
-either is 2-connected with disjoint mark sets, no alternating
-four marks on any cycle, and an interior separating pair, or
-is one edge with four expanded arms. In the latter each arm
-has both end edges compulsory and the older diamond phase
-theorem applies. [Fixed chart selection](work/astra63/fixed_chart.md),
-[weighted comparison](work/astra63/weighted_chart.md) and
-[shared mark exclusion](work/astra63/core_common.md) are the key
-steps. [Disjoint chains](work/astra63/disjoint_core.md)
-have at most six intervals, four with two marks at both ends.
-Every interval between two pairs then has 3-connected completion
-and two-mark end arms have zero surplus. Run
-`bash spread_replay.sh`. For general chains see
-[weighted first intervals](work/astra63/weighted_first.md),
-[shared ends](work/astra63/weighted_shared_end.md), [arbitrary
-overlaps](work/astra63/overlap_run.md) via the [three-port
-sums](work/astra63/three_port_sums.md) and [through-route
-gain](work/astra63/active_overlap.md), the [four-port
-matching comparison](work/astra63/unprotected_matching.md)
-and [two-unit estimate](work/astra63/unprotected_plus_two.md).
-The [new chain budget](work/astra63/core_budget.md) works across
-**all** steps. In a least narrow graph the maximum is either
-\(2d-1\) or \(2d\). The former requires two marks at each
-end carrying a unit rung and zero arm surpluses in the disjoint
-core. [Active overlaps](work/astra63/strict_active.md) give
-three units over the sum of clean maxima. The [critical subgraph
-theorem](work/astra63/critical_general.md) now forces a smaller
-2-connected subgraph of maximum exactly twice its minimum plus
-one, minimum degree three except at its two ports of degree at
-least two, in **every 2-connected least narrow graph**. This
-extends the earlier cubic reduction. Key steps include
-[strict weighted ends](work/astra63/weighted_strict.md),
-[one bare move](work/astra63/unprotected_triangle.md) and
-[two](work/astra63/two_bare_moves.md). The proof includes
-the case of a larger end sharing both marks with its nearest
-pair. [Minimizing inside this graph](work/astra63/smallest_critical.md)
-forces distance at least eight, connected terminal deletion,
-[no single common mark](work/astra63/critical_common.md) and an
-[interior separator](work/astra63/critical_chart.md). The four-arm
-diamond has scales differing by at least fourfold. Otherwise
-[the two-sided estimate](work/astra63/critical_interior.md)
-and [the complementary case](work/astra63/critical_no_omission.md)
-forbid an interval between disjoint pairs when both incoming
-\(I\) values are positive. [Classifying equality](work/astra63/input_equality.md)
-in the prescribed-input bound leaves two six-site graphs.
-In the original least narrow graph the [strict interval
-estimate](work/astra63/narrow_interior.md) gains one unit
-on every disjoint step without any assumption of positive
-arm surplus. [The terminal restriction](work/astra63/narrow_first.md)
-there now holds even with zero-surplus nonbare pieces. The [critical diamond theorem](work/astra63/critical_diamond.md)
-now excludes the disjoint-mark alternative entirely. Its proof
-links the reductions and replay logs, including the
+**Arbitrary cuts.** [Pruning](work/astra63/core_detour.md) retains
+private arms and physical shared sites. The [chain budget](work/astra63/core_budget.md)
+uses [arbitrary overlaps](work/astra63/overlap_run.md), [active gain](work/astra63/strict_active.md)
+and [disjoint gain](work/astra63/narrow_interior.md). Run
+`bash spread_replay.sh`. [Critical extraction](work/astra63/critical_general.md)
+at `6c00f51` treats a least graph with \(b\le2d\). For
+\(b=2d+1\) the [smallest critical proof](work/astra63/smallest_critical.md)
+forces distance at least eight and connected terminal deletion.
+[The diamond theorem](work/astra63/critical_diamond.md) at `d743c49`
+links the reductions and replays, including the
 [width-three classification](work/astra63/apex_width_three.md),
 [matching equality](work/astra63/small_matching.md) and
-[last join](work/astra63/critical_join.md). At `d743c49` both final
-replays closed. [Physical insertion](work/astra63/audit_positive.py)
-subsequently matched all 803,276 ear queries. Thus in a
-2-connected globally least narrow graph a smallest critical
-subgraph must be a four-arm diamond, **without cubicity**.
-Each trimmed arm has minimum \(h=P-2\) or \(P-1\), for a dyadic
-\(P\), maximum \(2h+2\), and no path of length \(2h+1\).
-Next force this missing length, or classify a smallest
-surplus-two subgraph inside any of those four arms.
-The cutvertex case still needs a separate argument.
+[last join](work/astra63/critical_join.md). [Physical insertion](work/astra63/audit_positive.py)
+at `5cf1080` matched all 803,276 ear queries. Each side of
+the diamond supplies twice its scale on each arm. The scales differ
+by a factor of at least four. Deleting one large arm gives a smaller
+graph in which any newly forced dyadic lifts to a simple cycle
+of twice its length.
 In a **different** minimum with at most two bivalents and
 no narrowness condition the [fusion argument](work/astra63/terminal_fusion.md)
 imposes terminal path and geodesic restrictions. It still gives

@@ -100,11 +100,6 @@ on overflow. The driver compares every accepted and rejected
 length. This independently checks the jump optimization, while
 sharing the extension strategy and mathematical reduction.
 
-The four interior graphs remain an obligation. Each sits
-in a proper part of \(Y\), so no connected subgraph
-inside it meeting the degree conditions can have maximum at
-most twice distance plus one. The [cubic shortening proof](../shore_push/MissingTopThreeDonor.md)
-uses cubic structure and a different surplus hypothesis.
-The [cutvertex alternative](../shore_push/LeastDetourBlock.md)
-for \(H\) also remains, so this theorem alone gives no
-solution of Erdős 64.
+The [large arm replacement](diamond_closure.md) now excludes
+the diamond. See [the order theorem](detour_margin.md) for a
+direct minimization and the remaining cutvertex case.

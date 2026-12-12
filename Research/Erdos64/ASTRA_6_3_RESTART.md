@@ -8,7 +8,7 @@ is on main. See [source reconciliation](work/astra63/sources.md).
 The private evidence index and original reports are outside Git.
 No new result below is Lean-certified.
 
-**Current reduction.** At `9395a37` see [two-edge detour margin](work/astra63/detour_margin.md).
+**Prior reduction.** At `9395a37` see [two-edge detour margin](work/astra63/detour_margin.md).
 Let \(N\) be the first order with no dyadic cycle, at most one
 bivalent vertex, all others of degree at least three. For connected
 dyadic-free graphs with distinct terminals of degree at least two,
@@ -21,20 +21,23 @@ order and size the terminals form a triangle on a cutvertex.
 the last 2-connected case, with no upper degree bound. This
 computer-assisted argument leaves the **existence of \(N\)** open.
 
-**Three-edge margin.** For two **bivalent** terminals and order
-at most \(N\), the [new computer-assisted proof](work/astra63/third_margin.md)
-gives \(b\ge 2d+3\). A first violation, if finite, has order
-\(N+1\) or \(N+2\). At a least one-defect graph the longest
-cycle through the defect has length at least \(2g+1\), where
-\(g\) is the shortest there. For a cubic graph of order \(N\)
-the corresponding lower bound at every edge is \(2g+2\).
-These ranges need not be intervals. This uses [gap transport](work/astra63/gap_transport.md)
-at `39c4781`, [five deficits](work/astra63/fork_closure.md)
-at `db540c1`, [predecessor](work/astra63/predecessor.md)
-at `53d3cd2`, and [ordinary charts](work/astra63/two_moves_ordinary.md)
-at `44dac0c`. The [short prefixes](work/astra63/ordinary_short_prefix.md)
-use distance levels to check disjointness. The [shared interval](work/astra63/shared_interval.md)
-has 25 states, with all 773 ear queries checked by physical insertion.
+**Current result.** The [three-edge margin](work/astra63/full_third.md)
+now holds up to order \(N+1\) with **arbitrary terminal degrees**
+at least two. Thus the first failure of \(b\ge2d+3\) has order
+exactly \(N+2\), allowing infinity. This strengthens the
+[bivalent result](work/astra63/third_margin.md) at `18c20fb`.
+The order improvement uses the [alternative fork](work/astra63/alternate_fork.md).
+The degree improvement uses [pole reversal](work/astra63/high_terminal.md),
+[large disjoint](work/astra63/high_large_end.md) and
+[shared ends](work/astra63/high_shared_end.md) and the
+[terminal triangle](work/astra63/high_disjoint_triangle.md).
+The two further physical insertion checks passed through lengths
+10 and 16. At a least one-defect graph the longest cycle through
+the defect has length at least \(2g+1\), where \(g\) is the shortest
+there. For any graph of order \(N\) with minimum degree three the
+corresponding lower bound at every edge is \(2g+2\), by deleting
+that edge. It cannot be a bridge by minimal order. The bounds do
+not establish any particular intermediate length.
 
 **Exact missing step.** Minimize order and then size among dyadic-free
 graphs with minimum degree two or more and at most one bivalent vertex,
@@ -56,7 +59,7 @@ no control of that upper length.
 The [public Lean equivalence](work/shore_push/detour_replay/README.md)
 to a strict detour does not prove the detour.
 
-**Large girth.** [Explicit expansion](work/astra63/explicit_girth.md)
+**Large girth.** At `442dacf`, [Explicit expansion](work/astra63/explicit_girth.md)
 and [switching](work/astra63/large_switches.md) give a hand
 argument. In a dyadic-free graph of order at most \(N\), any
 induced region of girth at least \(2^{48}\) has at most \(2^{2^{39}}\)
@@ -104,8 +107,10 @@ with a girth exception. Its replay gives an unbounded control with
 extra bivalents despite simultaneous endpoint saturation.
 
 **Next.** Study surgeries on the two or three terminals that preserve
-a common dyadic scale and give compatible ends. Check higher-degree terminals and order \(N+1\)
-separately before applying the stronger margin to them.
+a common dyadic scale and give compatible ends. Use the longer paths
+on small two-terminal pieces to vary physical lengths in a
+quotient. Test when the port distance, attainable increments
+and compatibility can all be controlled at once.
 
 **Mail and marked shores.** The December 12 P14 and P15 reports supersede
 P16 and P17. The P14–P16 probes were reproduced. Their universal marked bound is \(3d+7\). P15, P17 and P22 were replayed at the residual level.
@@ -229,6 +234,8 @@ earlier calculations. Check the newest comparison with
 
 ~~~sh
 set -eo pipefail
+bash high_spine_replay.sh 10 | diff -u high_spine.txt -
+bash alternate_gap_replay.sh 16 | diff -u alternate_gap_replay.txt -
 python3 -B check_shared_interval.py
 python3 -B check_one_move_chart.py --audit | diff -u one_move_chart.txt -
 python3 -B check_two_moves_ordinary.py --audit | diff -u two_moves_ordinary.txt -

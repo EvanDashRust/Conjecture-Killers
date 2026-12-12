@@ -1,0 +1,4 @@
+b adjacent nodes dead designations ears chords tripods max_order result
+14 0 22581 20661 862 20580 941 197 44 CLOSED
+15 0 79704 76226 1231 76120 1736 616 48 CLOSED
+16 0 168240 162981 1995 161816 2385 2043 52 CLOSED

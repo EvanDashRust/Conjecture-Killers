@@ -1,0 +1,37 @@
+$ g++ --version | head -1
+g++ (Debian 14.2.0-19) 14.2.0
+$ sha256sum short_independent.cpp
+d1cb847d56f970750751442019fbcf6d61ccff01f386799e304081f9ba24340c  short_independent.cpp
+$ g++ -std=c++20 -O3 -Wall -Wextra -pedantic short_independent.cpp -o /tmp/astra63-si
+$ /tmp/astra63-si --audit-small
+min_length b nodes leaves chords tripods max_depth max_order result
+2 2 1 1 0 0 0 3 CLOSED
+2 3 2 1 1 0 1 4 CLOSED
+2 4 2 1 1 0 1 5 CLOSED
+2 5 4 2 3 0 2 6 CLOSED
+2 6 8 4 7 0 3 7 CLOSED
+2 7 22 10 19 2 4 11 CLOSED
+2 8 56 30 41 14 4 12 CLOSED
+2 9 96 65 51 44 4 14 CLOSED
+2 10 247 178 106 140 4 16 CLOSED
+Direct ear comparison passed for b=2..10
+$ /tmp/astra63-si
+min_length b nodes leaves chords tripods max_depth max_order result
+2 2 1 1 0 0 0 3 CLOSED
+2 3 2 1 1 0 1 4 CLOSED
+2 4 2 1 1 0 1 5 CLOSED
+2 5 4 2 3 0 2 6 CLOSED
+2 6 8 4 7 0 3 7 CLOSED
+2 7 22 10 19 2 4 11 CLOSED
+2 8 56 30 41 14 4 12 CLOSED
+2 9 96 65 51 44 4 14 CLOSED
+2 10 247 178 106 140 4 16 CLOSED
+6 11 296 232 86 209 5 18 CLOSED
+6 12 759 552 248 510 6 25 CLOSED
+7 13 893 653 284 608 4 29 CLOSED
+7 14 2181 1578 781 1399 5 33 CLOSED
+8 15 3496 2478 1290 2205 6 36 CLOSED
+8 16 10810 7627 4315 6494 6 39 CLOSED
+9 17 17018 12003 6816 10201 7 42 CLOSED
+9 18 57540 41083 21456 36083 8 53 CLOSED
+All 17 rows closed

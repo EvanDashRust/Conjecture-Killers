@@ -185,39 +185,26 @@ the minimum plus one at every depth. Two new replay programs
 replace missing catalog files. The [isometric detour count](work/astra63/isometric_detours.md)
 bounds volume when few short extensions are possible.
 
-**Terminal separators.** The [arbitrary-degree theorem](work/astra63/many_exits.md#consequence-for-a-terminal-graph)
-now removes the degree restriction at both terminals for disjoint
-successive boundaries and several overlapping cases. It uses
-[port selection](work/astra63/overlap_inner.md) and a
-[nine-edge lower bound](work/astra63/short_paths.md) for any nonadjacent
-terminals with 3-connected completion and no squares or octagons.
-Run `python3 short_paths.py`. Earlier [end proof](work/astra63/end_charge.md)
-follows.
-In a square- and octagon-free graph with bivalent terminals at distance
-at least three, 3-connected completion by the terminal edge and some
-maximal chain of separating pairs with disjoint consecutive pairs, the
-longest simple terminal path **exceeds twice the distance**. No upper
-degree bound is needed. Both ends together supply more than the
-permitted [budget](work/astra63/separator_budget.md). See the
-[chart lemma](work/astra63/chart_ports.md), [sharp interior bound](work/astra63/cell_two.md)
-and [peripheral cycle proof](work/astra63/port_variation.md).
-The [width-one classification](work/astra63/apex_width_one.md)
-after deleting one site now gives a [strict estimate at each exit](work/astra63/exit_charge.md).
-With disjoint first and last regions the same conclusion follows
-for [compatible moving sites](work/astra63/moving_charge.md), including
-a single run of arbitrary overlaps retaining the same vertex.
-[Advancing ladders](work/astra63/overlap_ports.md#allowing-adjacent-disjoint-cells)
-handle consecutive pairs sharing one site with no interior if each
-maximal such string advances both tracks. The [all-pairs bound](work/astra63/all_crossings.md)
-controls proper distances under bounded variation using higher powers.
-[Changing shared sites](work/astra63/turn_charge.md) is now allowed
-in one consecutive string of non-elementary overlaps anywhere, or
-in compatible strings. [Terminal triangles](work/astra63/triangle_exit.md)
-can have zero charges, but two such ends [force an octagon](work/astra63/zero_exits.md).
-This handles all elementary overlaps confined to the two ends.
-Next handle multiple incompatible strings and mixed transitions.
-Keep the two prefix maxima allowing and avoiding the other site
-separate.
+**Terminal separators.** In a finite graph without squares or
+octagons with nonadjacent terminals and 3-connected completion
+by their edge, let \(b,d\) be the maximum and minimum simple
+terminal lengths. The [short replays](work/astra63/short_paths.md)
+force \(b\ge11\), and \(b\le2d\) requires \(b\ge19,d\ge10\).
+Take a maximal chain of separating pairs with terminal
+neighborhoods at the ends. The [arbitrary-degree end proof](work/astra63/many_exits.md)
+uses [port selection](work/astra63/overlap_inner.md) and gives
+strict detour for no interior pairs. With interior pairs and
+disjoint first and last steps, the [new transport](work/astra63/transition.md)
+gives **\(b-2d\ge1+m-e\)** for \(m\) overlaps with interior sites
+and \(e\) elementary overlaps. No alignment needed. It uses the
+[cut analysis](work/astra63/arbitrary_transition.md), [charts](work/astra63/chart_ports.md)
+and [turn argument](work/astra63/turn_charge.md). The single cut
+attachment is real, but the other matching suffices. The [old budget](work/astra63/separator_budget.md),
+[sharp cell estimate](work/astra63/cell_two.md), [bounded variation](work/astra63/all_crossings.md)
+and [individual transports](work/astra63/moving_charge.md) remain useful.
+For bivalent ends, [advancing ladders](work/astra63/overlap_ports.md#allowing-adjacent-disjoint-cells)
+and [zero charges](work/astra63/zero_exits.md) handle additional
+elementary cases. Next absorb losses at isolated elementary steps.
 The [full detour equivalence](work/shore_push/detour_replay/README.md)
 does not guarantee 3-connected completion and allows a triangle
 at a cutvertex.

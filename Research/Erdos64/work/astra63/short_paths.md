@@ -76,3 +76,28 @@ the initial path at depth zero, are
  7      40    1 11 24 4
  8     141    1 22 71 43 4
 ~~~
+
+## Independent check and stronger conclusion
+
+[The C++20 implementation](short_independent.cpp) tried each
+pair of old feet against all possible ear lengths. It then
+combined admissible lengths for the three pairs on a tripod
+and chose a deficient site with the fewest possible continuations.
+It does not cap the number of children of that site. A new
+simple cycle or simple terminal path using any arm uses exactly
+two arms, because the center may occur only once and all
+intermediate sites are bivalent. Thus all three pair tests are
+sufficient. The list of old paths using a jump between feet is
+computed by forcing the jump the first time either foot is reached
+and then forbidding revisits. For a new cycle only the old paths
+of length through seven need checking.
+
+The [receipt](short_independent.txt) gives commands and the exact
+counts. For \(2\le b\le10\) direct physical insertion and
+path/cycle enumeration also checked each queried mask. The main
+run excluded these lengths and each \(11\le b\le18\) under
+\(d\ge\lceil b/2\rceil\). Recompiling with
+`-O2 -fsanitize=undefined -fno-sanitize-recover=all` in place
+of `-O3` reproduced both outputs. The storage guard was not hit.
+Thus under the same assumptions **\(b\ge11\)**, and if
+\(b\le2d\) then **\(b\ge19\) and \(d\ge10\)**.

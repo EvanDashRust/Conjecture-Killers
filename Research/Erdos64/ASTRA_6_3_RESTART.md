@@ -185,7 +185,21 @@ the minimum plus one at every depth. Two new replay programs
 replace missing catalog files. The [isometric detour count](work/astra63/isometric_detours.md)
 bounds volume when few short extensions are possible.
 
-**Next attack.** The [step-two criterion](work/astra63/modulus_step.md)
+**Terminal separators.** The [chart lemma](work/astra63/chart_ports.md)
+and [sharp excess bound](work/astra63/cell_two.md) require no upper
+degree bound. In a square-free network with bivalent terminals at
+distance at least three, 3-connected completion by the terminal edge,
+and longest transit at most twice distance, a maximal chain of
+separating pairs with disjoint consecutive pairs has [at most five
+pairs](work/astra63/separator_budget.md). The end regions have bounded
+spread on first arrival at their two exits. A [binary tree example](work/astra63/port_variation.md)
+with octagons prevents bounding the minimum proper length by square
+exclusion and spread alone. Treat long regions using the other
+forbidden cycles and track shared separator vertices explicitly.
+The [full detour equivalence](work/shore_push/detour_replay/README.md)
+also allows a triangle at a cutvertex.
+
+**Other routes.** The [step-two criterion](work/astra63/modulus_step.md)
 gives all \(m+2j\) from a bounded offset through linear \(j\)
 if bounded pieces in one bin recur. Treat large exterior components
 or bounded pieces with three or more feet across bins next. For exact lengths use the [forced terminal rows](work/astra63/interior_saturation.md)

@@ -141,8 +141,17 @@ deletions of treewidth four. This yields a terminating two-defect
 test there, still unexecuted. [External vertices](work/astra63/external_vertices.md)
 shows every set inducing treewidth at most three in a hypothetical
 counterexample has linearly many distinct outside neighbors, even
-at unrestricted degrees and connectivity. Higher-width sets remain
-uncontrolled. These qualitative constants come from written arguments.
+at unrestricted degrees and connectivity. The [triangle-free extension](work/astra63/triangle_expansion.md)
+raises the induced width to four for triangle-free regions, allowing
+triangles elsewhere. The [packing proof](work/astra63/region_packing.md)
+gives edge-disjoint dyadics covering linearly many edges, each of
+length at most \(C\log^8(h+2)\), when a small enough fraction of
+the vertices, \(h\) in number, can be deleted to reach either class.
+The [five-width calculation](work/astra63/triangle_treewidth.md) gives
+a length-two or length-four separator path in all 679 tests. The
+[apex calculation](work/astra63/apex_triangle_treewidth.md) fixes one
+exceptional vertex in all 120 permutations. Higher-width regions
+remain uncontrolled. The packing constants are not evaluated.
 
 **Short cycles in general graphs.** For dyadic-free graphs at the
 original minimum degree, the [weighted trace calculation](work/astra63/algebra.md)
@@ -194,6 +203,8 @@ for d in 3 4 5 6; do "$scratch/marked" "$d" 11; done
 python3 check_witnesses.py
 python3 check_global_flips.py
 python3 check_parity_bins.py
+python3 -B triangle_treewidth.py
+python3 -B apex_triangle_treewidth.py
 for test in fork_ears unequal_forks; do
     g++ -std=c++17 -O3 "$test.cpp" -o "$scratch/$test"
     "$scratch/$test"

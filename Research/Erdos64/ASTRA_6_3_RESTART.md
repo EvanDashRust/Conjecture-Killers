@@ -300,8 +300,23 @@ length \(g\), or \(2g\) at an edge of a cubic minimum with
 longest through length \(2g+1\). In the [new calculation](work/astra63/tight_chart.md)
 both runs agree on 791,157 ear tests. Run
 `python3 -B check_tight_chart.py --audit` and compare with
-`tight_chart.txt`. Next remove the missing-deficit assumption
-in the first intervals and classify how the short prefixes join.
+`tight_chart.txt`.
+
+**Ordinary first intervals.** Without a missing-length assumption,
+the [bare case](work/astra63/bare_ordinary_chart.md) gives \(O\ge2\)
+with two small equality masks. After a terminal triangle, one
+or two bare moves and a disjoint interval, the
+[one-move](work/astra63/one_move_chart.md) and
+[two-move](work/astra63/two_moves_ordinary.md) calculations give
+\(O\ge3\) except for the one-move hexagon at \(O=0\).
+
+~~~sh
+python3 -B check_one_move_chart.py --audit
+python3 -B check_two_moves_ordinary.py --audit
+~~~
+
+Next study mixed arms, active overlaps and possible joins of
+these prefixes in the budget of four at \(b=2d+2\).
 The [smallest surplus-two analysis](work/astra63/surplus_two_core.md)
 has an additional hypothesis on every proper terminal subgraph.
 All these restrictions leave the longer-than-double case open.

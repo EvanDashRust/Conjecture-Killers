@@ -1,4 +1,4 @@
-# Erdős 64 • ASTRA 6.3 • 11 December 2026
+# Erdős 64 • ASTRA 6.3 • 12 December 2026
 
 **Open.** The target is one physical simple cycle of length \(2^k\),
 \(k\ge2\), in every finite nonempty simple undirected graph of minimum
@@ -8,8 +8,8 @@ is on main. See [source reconciliation](work/astra63/sources.md).
 The private evidence index and original reports are outside Git.
 No new result below is Lean-certified.
 
-**What changed.** The December 11 P17 report supersedes P18. It left
-the universal marked bound at \(3d+7\). The P17 and P22 residual
+**What changed.** The December 12 P14 and P15 reports supersede
+P16 and P17. Their universal marked bound is \(3d+7\). The P17 and P22 residual
 traces replayed, including all 7,338 P17 residuals and the four
 reported P17 hashes. The [new computer-assisted proof](work/astra63/marked.md)
 closes **all** triangle-free marked cases \(n-1\le3d+8\) with a
@@ -78,17 +78,17 @@ ear lengths or large disjoint paths. [Explicit controls](work/astra63/isometric_
 rule out bounding arbitrary path gaps by the largest isometric
 cycle length, even up to a constant, if bivalent sites are allowed.
 
-**Relative gaps.** [Chord counting](work/astra63/chord_gap.md)
-forces a path with a linear gap below it to leave linearly many
-vertices unused, even at unbounded degrees. The [longest terminal path theorem](work/astra63/longest_gap.md)
-excludes this gap for a path of linear size in a least graph of
-[any fixed maximum degree](work/astra63/bounded_degree_gap.md).
-[Reversed rungs](work/astra63/reversed_rungs.md) would have
-to cost logarithmic mean length. These are asymptotic statements.
-At [unbounded degree](work/astra63/hub_gap.md) such a gap
-requires linearly many bounded components meeting at least three
-path bins. The argument uses a strengthened [modulo-four lemma](work/astra63/equal_ears.md).
-No exact saving, arbitrary intermediate length or subcubic reduction follows.
+**Relative gaps, December 12.** The [longest terminal path comparison](work/astra63/unrestricted_gap.md)
+now covers **arbitrary degrees and triangles** in the least graph and
+its terminal deletion. A longest path between specified ends of
+linear size has a shorter alternative within any fixed relative
+error for sufficiently large order. [Two moving groups](work/astra63/moving_feet.md)
+and [shared-endpoint counts](work/astra63/hub_gap.md) remove the
+degree bound. [Reversed rungs](work/astra63/reversed_rungs.md)
+would require diverging mean length. The [parity refinement](work/astra63/parity_gap.md) applies
+even to the longest path of a specified parity and preserves it.
+No exact saving or arbitrary intermediate length follows. A separate [modulo-four test](work/astra63/rigid_routes.md)
+forces two bivalent vertices with a common neighbor.
 
 **Other advances.** [Exact claw lifts](work/astra63/star_lifts.md)
 force a physical dyadic if disjoint claws have at least two
@@ -102,9 +102,8 @@ the minimum plus one at every depth. Two new replay programs
 replace missing catalog files. The [isometric detour count](work/astra63/isometric_detours.md)
 bounds volume when few short extensions are possible.
 
-**Next attack.** For the path gap, treat three-bin components with
-two varying feet and a shared hub. The obstacle is an excursion whose
-lengths all have the same residue modulo four. For exact lengths use the [forced terminal rows](work/astra63/interior_saturation.md)
+**Next attack.** Control gaps below intermediate lengths or extract many
+independent changes with bounded cost. For exact lengths use the [forced terminal rows](work/astra63/interior_saturation.md)
 to align two routes of the same scale meeting only at their last
 site in the genuine defect case, or find two
 compatible length choices in a piece with three boundary vertices.

@@ -26,6 +26,17 @@ corresponding lower bound at every edge is \(2g+2\), by deleting
 that edge. It cannot be a bridge by minimal order. The bounds do
 not establish any particular intermediate length.
 
+**Additional bivalents.** In a connected dyadic-free graph
+of order below \(N\) with two specified terminals, minimum degree
+at least two and at most one further bivalent, we now have
+[\(b\ge2d\) and gcd one](work/astra63/spare_detour.md).
+[The cubic equality cases](work/astra63/cubic_three_margin.md)
+for 2-connected three-poles are a triangle and the distance-three
+pair of mask 439472. In a 2-connected graph with \(k\ge2\)
+additional bivalents, [the general bound](work/astra63/two_spare_detour.md)
+is \(b\ge2d-1-\lfloor3k/4\rfloor\), sharp already at four
+bivalents. These results use the earlier computer-assisted comparisons.
+
 **Exact missing step.** Minimize order and then size among dyadic-free
 graphs with minimum degree two or more and at most one bivalent vertex,
 preferring a defect on ties. Gluing two copies at a sole defect recovers
@@ -53,7 +64,7 @@ induced region of girth at least \(2^{48}\) has at most \(2^{2^{39}}\)
 sites per outside neighbor or internal site of ambient degree
 below three. Hence every graph attaining finite \(N\) has a
 linear packing of shorter cycles, possibly all nondyadic.
-The [windmill argument](work/astra63/windmill_girth.md) now forces
+At `e155a5d` the [windmill argument](work/astra63/windmill_girth.md) now forces
 a packing covering at least \(N/(44C+1)\) vertices by disjoint
 cycles of length **five** through \(3\cdot2^{160}-1\), with
 \(C=2^{2^{147}}\). It handles arbitrary degrees and triangles
@@ -99,10 +110,13 @@ force a \(D+2\) cycle using each prescribed pair of cut edges.
 with a girth exception. Its replay gives an unbounded control with
 extra bivalents despite simultaneous endpoint saturation.
 
-**Next.** Extend the detour comparison to three terminals.
-For high-girth quotients remove the maximum degree bound by
-packing adjustable paths between hubs. A general minimum graph
-need not admit any such quotient.
+**Next.** Force compatible lengths at a common dyadic scale.
+When using [sites with several path choices](work/astra63/hub_links.md)
+or [disjoint pentagons](work/astra63/pentagon_unbounded.md), high
+quotient degree is now allowed. High quotient girth remains an
+obstruction. The [movable-end gcd](work/astra63/movable_gcd.md)
+test gives gcd dividing two for some second bivalent in any
+2-connected graph with a fixed first bivalent and at least one other.
 
 **Mail and marked shores.** The December 12 P14 and P15 reports supersede
 P16 and P17. The P14–P16 probes were reproduced. Their universal marked bound is \(3d+7\). P15, P17 and P22 were replayed at the residual level.

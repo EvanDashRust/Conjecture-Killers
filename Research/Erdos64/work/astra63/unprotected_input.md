@@ -5,10 +5,10 @@ Use a physical disjoint interval \(X\), with input pair
 absent, \(X\) has no square, \(J=X+ab+cd\) is
 2-connected and the only separators of size at most two
 meeting all crossings are the two interfaces. For the
-branch comparison below, require that each component off
+branch comparison below, require that each connected set avoiding
 all ports with just two external contacts in \(J\) supplies
 a transit of maximum length at least twice its minimum minus
-one. In a [least narrow graph](core_detour.md) this holds
+one and strictly larger than its minimum. In a [least narrow graph](core_detour.md) this holds
 whenever the internal vertices retain degree at least three.
 Keep the component with the edges from it to its contacts.
 Completion by the contact edge is 2-connected by the

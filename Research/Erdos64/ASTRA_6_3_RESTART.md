@@ -236,11 +236,13 @@ Every interval between two pairs then has 3-connected completion
 and two-mark end arms have zero surplus. Run
 `bash spread_replay.sh`. For general chains see
 [weighted first intervals](work/astra63/weighted_first.md),
-[shared ends](work/astra63/weighted_shared_end.md), [private
-rail runs](work/astra63/paid_rails.md), and [one prescribed
-entry](work/astra63/unprotected_input.md). To transport across
-arbitrary cuts, prove the matching alternative with only a
-2-connected cap and the three-port comparisons for overlaps.
+[shared ends](work/astra63/weighted_shared_end.md), [arbitrary
+overlaps](work/astra63/overlap_run.md) via the [three-port
+sums](work/astra63/three_port_sums.md) and [through-route
+gain](work/astra63/active_overlap.md), and [one prescribed
+entry](work/astra63/unprotected_input.md). For arbitrary
+chains prove the matching alternative with only a 2-connected
+cap and handle initial private rails with unit rungs.
 Zero end charges really can occur in the numerical model.
 Control of surplus-one
 children at distance two below a dyadic would attack the diamond.

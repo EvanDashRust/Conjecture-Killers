@@ -162,6 +162,15 @@ in one-ended 2-connected unimodular graphs of minimum degree three
 with three disjoint rays. [Density controls](work/astra63/path_density.md)
 prevent inferring density on paths from root density alone.
 
+**Separators.** [A single escape](work/astra63/one_end_marks.md)
+gives an invariant exhaustion by sets with finite components
+even in the remaining marked case. Thus [fragmentation](work/astra63/hyperfinite.md)
+now has only a **one-defect** alternative. For any \(\eta>0\)
+a sufficiently large graph of least one-defect order can be split
+into bounded components by deleting at most \(\eta N\) vertices.
+This permits arbitrary degrees. The bound on component order
+depends on \(\eta\).
+
 **Two rails.** [Endpoint counting](work/astra63/power_columns.md)
 forces quadratic total cost for private even power crossings at
 all columns. In particular two unit copies of a rooted branching
@@ -170,11 +179,15 @@ of maximum passage length \(B\) have height at most \(9(1+B/2)\)
 at order at most \(N\) under dyadic exclusion. For two disjoint
 marked edges the [finite search](work/astra63/two_marks_search.md)
 finds a change by one or two through order 23 under the stated
-physical square and octagon exclusions.
+physical square and octagon exclusions. Any least failure
+under 3-connectivity has [no physical triangle](work/astra63/two_mark_boundaries.md)
+after mark deletion, and [both rails need two contacts](work/astra63/two_mark_contacts.md)
+from each component outside a shortest linkage.
 
 **Next.** Align the progressions with a power by controlling the
-return through finite overlap classes. Treat the one-ended
-marked block and the missing reduction to 3-connectivity.
+return through finite overlap classes. Control the lengths
+across the small separators. The one-ended marked block and the
+missing reduction to 3-connectivity remain obstacles.
 [Disjoint escapes](work/astra63/cycle_escapes.md) from long cycles
 give no control yet of the joining paths.
 For a single large block study [geodesic contractions](work/astra63/geodesic_signatures.md).

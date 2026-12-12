@@ -4,6 +4,13 @@ All paths and cycles below are simple and lengths count actual
 edges. Write power for a power of two including 1 and 2, and
 dyadic for a power at least 4.
 
+The equal-sign injection and the separated two-image count
+at shift four times a cost bound come from the archived
+[dyadic arm packing](../shore_push/DyadicArmPacking.md).
+That argument already gives a quadratic cost for full
+paths. Below we count at the touching threshold, sum
+over scales and apply a one-sided bound to paired trees.
+
 ## Counting with both ends of a distance interval
 
 Let \(I\subseteq\{0,\ldots,n-1\}\), \(n\ge1\).

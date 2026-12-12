@@ -104,7 +104,18 @@ fixed pathwidth and bounded other degrees. More generally remove
 \(o(n)\) hubs leaving a 2-connected graph with uniformly vanishing
 degree tails. The proof uses a [hand strand bound](work/astra63/clean_strands.md)
 or its earlier computational version and the existing two-ended argument.
-Pieces hanging at one ordinary site after hub removal remain a gap.
+For pieces hanging at one ordinary site, the [private arm proof](work/astra63/armed_slots.md)
+now handles complete terminal networks. It needs the bounded
+comparisons and the stated power-arm condition. Boundary losses
+and assembly remain to be proved. The [interior-weight lemma](work/astra63/interior_weights.md)
+and the explicit \(3000(d+1)\) strand estimate have hand proofs.
+
+**Short cycles in general graphs.** For dyadic-free graphs at the
+original minimum degree, the [weighted trace calculation](work/astra63/algebra.md)
+forces edge-disjoint pairs of cycles of total length at most \(2k\)
+in short configurations covering at least a ninth of the edges,
+for any power \(k\ge2\log_2(2n-2)\). The individual cycle lengths
+need not be powers.
 
 **Other advances.** [Exact claw lifts](work/astra63/star_lifts.md)
 force a physical dyadic if disjoint claws have at least two

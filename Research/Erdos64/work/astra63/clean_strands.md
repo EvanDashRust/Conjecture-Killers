@@ -10,9 +10,9 @@ may be joined by a simple path of length two or six.
 If all simple \(x\)-to-\(y\) lengths agree modulo some \(g>2\),
 then
 \[
-                 |V(F)|+|E(F)|=O(d+1)
+                 |V(F)|+|E(F)|\le 3000(d+1)
 \]
-with an absolute constant. For \(d=0\) only a path of at most three
+with a deliberately loose constant. For \(d=0\) only a path of at most three
 edges is possible. In particular for sufficiently large order relative
 to \(d+1\), the gcd of the differences of terminal path lengths is
 one or two. A constant spectrum would satisfy the congruence for
@@ -20,10 +20,10 @@ every \(g\). No degree bound is imposed.
 
 This replaces the finite searches in
 [RobustApexMarkedStrands](../shore_push/RobustApexMarkedStrands.md).
-We use the written [SPQR and three-cut band lemma](../shore_push/UnboundedDegreeRigidPoles.md)
-and recall below the precise properties used. All lengths of actual
-paths count physical edges. We never use the artificial cap in a
-forbidden cycle or in a path between clean vertices.
+We use the [SPQR conventions and band decomposition](../shore_push/UnboundedDegreeRigidPoles.md)
+with an [elementary proof of the interior-weight assertion](interior_weights.md).
+All lengths of actual paths count physical edges. We never use the
+artificial cap in a forbidden cycle or in a path between clean vertices.
 
 ## Decomposition and clean pieces
 
@@ -41,8 +41,9 @@ One may assign any representative length of a child to its link.
 
 Here are the band properties used for an R node. In the capped
 skeleton the proper three-edge cuts containing the parent edge
-split the nonterminal vertices into an ordered list of bands. Each
-band has at least two vertices inducing a connected graph. Contracting
+split the nonterminal vertices into an ordered list of bands. A cut
+is proper when each shore has at least two vertices. Each band
+has at least two vertices inducing a connected graph. Contracting
 the preceding and following shores gives a simple 3-connected graph
 with two local terminals. At an end the corresponding original
 terminal remains. A contracted terminal has exactly two incident
@@ -53,9 +54,40 @@ satisfies
 \[
                             2w=0\pmod g .
 \]
-This last assertion is the integral two-monitor conclusion of the
-linked lemma, applied after the shore contractions. It is used only
-for links internal to a band.
+Here are details. Orient each proper cut by its shore containing
+the first terminal. These shores are nested. For two incomparable
+shores the boundaries of their two nonempty differences have total
+size at most four, since the parent edge is counted in both cuts
+and neither difference boundary. This violates 3-edge-connectivity.
+Two different cuts share just the parent edge, since a second
+shared edge would leave at most two edges leaving the intervening
+nonempty band.
+
+Both shores of any proper three-edge cut are connected, as the cut
+is minimum. Each has at least three vertices by simplicity and
+minimum degree three. The three edge ends in each shore are distinct,
+since otherwise their deletion would separate a remaining vertex.
+Contracting either shore and deleting loops preserves simplicity and
+3-connectivity. When the new vertex survives the deletions, compress
+paths. If it and at most one further vertex are deleted and several
+components remain, each must have at least two edges into the
+contracted shore in the original graph. With just one, deleting its
+other endpoint and the further vertex separates this component.
+Three edges cannot suffice. Thus the two shore contractions around a
+middle band can be done successively. After the first contraction
+the second cut is still proper, with at least the new vertex and one
+band vertex on the retained side. The resulting graph has at least
+four vertices and deleting its two local terminals leaves the
+connected interior of the band.
+
+Any proper three-cut through the local parent edge would lift to a
+further cut between consecutive ones. For each link incident to a
+contracted terminal, include in its weight a fixed route through
+that shore from its original terminal to the link. Thus every local
+terminal path avoiding the parent edge expands to a simple path of
+the same weight. The two shores are disjoint. The
+[interior-link lemma](interior_weights.md) now gives the displayed
+congruence inside each band.
 
 A path of clean bivalent interiors has length at most three, since
 three consecutive interior sites give a forbidden two-edge path.
@@ -267,9 +299,25 @@ S nodes, has at most eleven nodes. No optimized bound is needed.
 ## Total size
 
 For \(d>0\) each retained leaf introduces an exceptional vertex.
-There are at most \(d\) leaves, fewer branching nodes, and at
-most \(d\) unary nodes with positive local charge. Every maximal
-remaining unary run ends immediately above a distinct one of these
-nodes. Hence the retained tree has \(O(d)\) nodes, and the sum
-of their child counts is one less than the node count. Summing
-the local bounds gives the claimed result.
+Leaves and unary nodes with positive local charge together number
+at most \(d\), and there are fewer branching nodes than leaves.
+Every maximal remaining unary run ends immediately above a distinct
+one of these nodes. Hence the retained tree has \(T\le24d\) nodes.
+
+For explicit accounting, an R node has at most \(b=6k+2\) bands
+since at most \(2k\) are marked and each intervening run has
+length at most two. The total number \(h\) of interior vertices
+is at most \(2(k+b)\le14k+4\). There are at most
+\(k+h/2+2(b-1)+2h\le48k+12\) nonroot links, counting internal
+links, seams and terminal links. Expanding the matching of stretches
+adds at most \(h+2\) new vertices and the same number of extra
+edges. Counting the \(h\) skeleton vertices outside the poles too
+gives a total at most \(90k+28\).
+
+An S node's flanks have at most \(d_i+2(d_i+k+1)\) internal sites
+altogether, hence at most \(3d_i+3k+3\) physical edges. Allow
+\(2k\) further sites for hole ends. A P node contributes at most
+five from its possible extra link. Thus \(90k+28+6d_i\) covers
+every type. Since \(\sum k=T-1\), including the two original
+poles gives at most \(2+118T+6d\le3000d\). The clean case
+already gives the stated bound for \(d=0\).

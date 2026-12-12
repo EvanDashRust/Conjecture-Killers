@@ -273,19 +273,18 @@ ports and would also be the unique middle for the other two
 types. Thus the four middle sites are distinct. The four paths
 together form a physical octagon.
 
-For \(d=3\) use Theorem 1.3 and Corollary 1.8 of
-[Choi, Chu, Kim and Park](https://arxiv.org/pdf/2605.02731v1).
-The first gives a cycle of length divisible by four in \(H\),
-so the order is at least twelve. The graph \(H-s\) has at most
-three bivalent vertices and minimum degree at least two, so the
-second gives a cycle of length at least twelve there. If this
-cycle misses \(t\), link \(s,t\) to distinct sites by disjoint
-paths in \(H\), which is 2-connected since deleting a vertex
-of the 3-connected cap leaves a 2-connected graph before removal
-of \(st\). The longer arc and links have total length at least
-eight. If the cycle includes \(t\), link \(s\) to a first site
-different from \(t\) in \(H-t\) and use the longer arc to \(t\).
-This gives at least seven edges. Either way \(b>2d\).
+For \(d=3\), narrowness bounds every unrestricted cross route
+in the region by four after removing the two terminal steps.
+Hence \(G\le8\) in the [cell notation](cell_two.md), giving
+\(A=2\) since \(G\ge3A\). Two unit edges form one perfect
+matching. A third unit edge would give a square via one of the
+terminals. The other matching therefore costs at least four,
+and the chart inequality \(G\ge p+2q\) forces \(p=4,q=2\).
+The two length-two passages of the more expensive matching have
+distinct middle sites, or there is a square via \(s\).
+Together with the two unit edges they form a six-cycle. Its
+complementary arc to a unit edge gives an unrestricted cross
+route of length five, impossible.
 
 Consequently any narrow graph with the stated connectivity,
 terminal and cycle hypotheses must have an overlap in **every**

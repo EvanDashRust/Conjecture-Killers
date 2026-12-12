@@ -194,12 +194,19 @@ degree bound is needed. Both ends together supply more than the
 permitted [budget](work/astra63/separator_budget.md). See the
 [chart lemma](work/astra63/chart_ports.md), [sharp interior bound](work/astra63/cell_two.md)
 and [peripheral cycle proof](work/astra63/port_variation.md).
-Two independent reviews checked the end argument. A separate
-[all-pairs bound](work/astra63/all_crossings.md) controls proper
-distances under bounded variation using higher powers. The binary
-tree example there needs octagons. Next handle maximal chains with
-shared sites, keeping separate prefix maxima allowing and avoiding
-the other site. The [full detour equivalence](work/shore_push/detour_replay/README.md)
+The [width-one classification](work/astra63/apex_width_one.md)
+after deleting one site now gives a [strict estimate at each exit](work/astra63/exit_charge.md).
+With disjoint first and last regions the same conclusion follows
+for [compatible moving sites](work/astra63/moving_charge.md), including
+a single run of arbitrary overlaps retaining the same vertex.
+[Advancing ladders](work/astra63/overlap_ports.md#allowing-adjacent-disjoint-cells)
+handle consecutive pairs sharing one site with no interior if each
+maximal such string advances both tracks. The [all-pairs bound](work/astra63/all_crossings.md)
+controls proper distances under bounded variation using higher powers.
+Next handle changes of stationary vertex with large intervening
+regions and overlaps at the terminal ends. Track the two prefix
+maxima allowing and avoiding the other site separately.
+The [full detour equivalence](work/shore_push/detour_replay/README.md)
 does not guarantee 3-connected completion and allows a triangle
 at a cutvertex.
 

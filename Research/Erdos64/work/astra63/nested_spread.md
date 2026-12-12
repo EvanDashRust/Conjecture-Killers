@@ -7,7 +7,8 @@ degree at least three off the ends. Suppose \(N+ab\) is
 the edge \(ab\) may already be present.
 
 **Theorem.** There are two simple \(a,b\) paths in \(N-ab\)
-whose lengths differ by at least six. They agree outside a
+whose lengths differ by at least six, the longer having at
+least eleven edges. They agree outside a
 single two-terminal subgraph whose own local maximum exceeds
 twice its minimum.
 

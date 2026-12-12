@@ -218,6 +218,26 @@ The [full detour equivalence](work/shore_push/detour_replay/README.md)
 does not guarantee 3-connected completion and allows a triangle
 at a cutvertex.
 
+**New cut reduction.** In the 2-connected branch of a least
+narrow graph by order and then size, [prune private terminal
+arms](work/astra63/core_detour.md). There must be a two-site
+separator different from both terminal neighborhoods. The core
+either is 2-connected with disjoint mark sets, no alternating
+four marks on any cycle, and an interior separating pair, or
+is one edge with four expanded arms. In the latter each arm
+has both end edges compulsory and the older diamond phase
+theorem applies. [Fixed chart selection](work/astra63/fixed_chart.md),
+[weighted comparison](work/astra63/weighted_chart.md) and
+[shared mark exclusion](work/astra63/core_common.md) are the key
+steps. Next use the two charts from the first mark set to
+the first interior separator to quantify the detour lost when
+only one separator site can be used. Control of surplus-one
+children at distance two below a dyadic would attack the diamond.
+In a **different** minimum with at most two bivalents and
+no narrowness condition the [fusion argument](work/astra63/terminal_fusion.md)
+imposes terminal path and geodesic restrictions. It still gives
+no forced exponent for the longer detour.
+
 **Other routes.** The [step-two criterion](work/astra63/modulus_step.md)
 gives all \(m+2j\) from a bounded offset through linear \(j\)
 if bounded pieces in one bin recur. Treat large exterior components

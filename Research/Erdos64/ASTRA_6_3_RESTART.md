@@ -171,12 +171,31 @@ into bounded components by deleting at most \(\eta N\) vertices.
 This permits arbitrary degrees. The bound on component order
 depends on \(\eta\).
 
+**Terminal intervals.** At fixed maximum degree a sufficiently
+large connected dyadic-free graph below \(N\) with two
+specified terminals of degree at least two, all others at
+least three, has [arbitrarily prescribed finite runs](work/astra63/terminal_progressions.md)
+of step two in both parities. This yields long even runs through
+the defect, or each prescribed edge in the cubic branch,
+at sufficiently large minimum order. Key ingredients are
+[a cycle through many marked edges](work/astra63/many_marked_edges.md)
+in arbitrary 3-connected graphs with uniformly integrable
+degrees and positive mark density, a parity-preserving
+rerouting for sparse expansions, and the
+[bounded skeleton argument](work/astra63/canopy.md).
+[Two hubs](work/astra63/marked_hubs_counterexample.md) refute
+a naive extension of the marking argument. Neither the start
+nor the relative width of the runs is controlled.
+
 **Two rails.** [Endpoint counting](work/astra63/power_columns.md)
 forces quadratic total cost for private even power crossings at
 all columns. In particular two unit copies of a rooted branching
 tree joined at corresponding leaves by full two-terminal pieces
 of maximum passage length \(B\) have height at most \(9(1+B/2)\)
-at order at most \(N\) under dyadic exclusion. For two disjoint
+at order at most \(N\) under dyadic exclusion.
+[Two even comparisons](work/astra63/power_extras.md) now allow
+arbitrary unary levels with bare rungs at the cost of a
+logarithmic factor of exponent 3/2. For two disjoint
 marked edges the [finite search](work/astra63/two_marks_search.md)
 finds a change by one or two through order 23 under the stated
 physical square and octagon exclusions. Any least failure

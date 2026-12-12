@@ -18,6 +18,10 @@ cycles exists at any fixed bounded scale as defined
 large even length** occurs. In particular a dyadic-free
 law of this kind must have finite classes at every scale.
 
+The unprescribed overlap conclusion was previously proved in
+[Short cycle overlap descent](../shore_push/ShortCycleOverlapDescent.md).
+The proof here also gives edge prescriptions as detailed below.
+
 The progression alone need not cross a power of two.
 The hypotheses are on the infinite graph, including
 3-connectivity, which is stronger than the

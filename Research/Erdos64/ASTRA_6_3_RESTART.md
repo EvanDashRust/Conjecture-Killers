@@ -270,18 +270,24 @@ in the prescribed-input bound leaves two six-site graphs.
 In the original least narrow graph the [strict interval
 estimate](work/astra63/narrow_interior.md) gains one unit
 on every disjoint step without any assumption of positive
-arm surplus. In the smaller critical graph [disjoint steps
+arm surplus. [The terminal restriction](work/astra63/narrow_first.md)
+there now holds even with zero-surplus nonbare pieces. In the smaller critical graph [disjoint steps
 are terminal](work/astra63/critical_chain.md).
 Combining the [active equality reduction](work/astra63/critical_active.md),
 [first-exit inequalities](work/astra63/critical_first_bias.md)
 and [stationary-site proof](work/astra63/critical_center.md)
-leaves **at most two regions** in any maximal chain there.
-This counts every end with three or more marks, every
-disjoint step between pairs and every active overlap.
-Private rails, rungs and the interiors of the regions
-still need control. Next analyze the two positive ends
-joined at one pair and test the diamond phases against
-the critical-child restrictions.
+leaves at most two regions per maximal chain there. The
+[rung argument](work/astra63/critical_rungs.md) excludes zero.
+The single-region proofs cover [active overlaps](work/astra63/critical_one_active.md),
+[disjoint intervals](work/astra63/critical_one_disjoint.md) and
+[ends with at least three marks](work/astra63/critical_large_end.md).
+Hence **exactly two regions** are required in the disjoint-mark
+case. The new [four-port classification](work/astra63/small_matching.md)
+uses a finite replay with a direct insertion audit and a separate
+labeled edge-subset check through order seven. Next exclude two
+regions meeting with equality in the joining bound, including
+an exceptional triangle prefix with zero gain. The diamond is
+a separate possibility even for the smallest critical graph.
 The cutvertex case still needs a separate argument.
 In a **different** minimum with at most two bivalents and
 no narrowness condition the [fusion argument](work/astra63/terminal_fusion.md)
@@ -316,6 +322,7 @@ scratch=$(mktemp -d)
 g++ -std=c++20 -O3 marked.cpp -o "$scratch/marked"
 python3 check_small.py "$scratch/marked"
 for d in 3 4 5 6; do "$scratch/marked" "$d" 11; done
+python3 -B check_small_matching.py
 python3 check_witnesses.py
 python3 check_global_flips.py
 python3 check_parity_bins.py

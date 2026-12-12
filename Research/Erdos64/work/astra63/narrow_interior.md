@@ -19,6 +19,12 @@ No arm, rail or two-contact component needs positive surplus.
 The proof uses the [nine-edge spread](disjoint_core.md#a-strict-spread-threshold)
 and hence its finite computations.
 
+The one-unit gain is sharp for the local hypotheses. In the
+[terminal-triangle example](unprotected_triangle.md) the incoming
+data are \(Z=3,\ F=(2,2),\ U=(3,2)\), so \(I=-1\),
+and \(O'=0\). No realization in a global least narrow graph
+is asserted.
+
 The interval has the hypotheses used in the
 [step estimate](core_budget.md#the-cost-of-one-step). Its cap
 is 2-connected and only the whole sides meet all crossings
@@ -192,3 +198,31 @@ a contradiction. For \(u=1\) the same first inequality
 forces \(\ell=1\). The
 [final two components](critical_no_omission.md#the-edge-between-two-mixed-components)
 give the same forbidden octagon, finishing the proof.
+
+## Counting the gains
+
+Let \(n\) count the disjoint intervals between pairs along
+the chain, and \(\Lambda\) sum the private rail surpluses
+between listed steps as in the [budget](core_budget.md#adding-the-estimates).
+Use the end costs \(e_L,e_R\) there, except that at a
+two-mark end without a rung use the following adjusted cost
+for total arm surplus \(\Sigma\).
+
+* For a disjoint first step use \(\Sigma-1\), since the
+  step itself is counted in \(n\).
+* For an active first step use \(\Sigma+1\), by the
+  [strict active bound](strict_active.md) with \(H_0=\Sigma-2\).
+
+Writing \(e_L^*,e_R^*\) for these costs, the same addition
+of estimates for terminal maximum \(b\) and distance \(d\)
+gives
+\[
+              0\ge2(b-2d)\ge e_L^*+e_R^*+\Lambda+n .
+\]
+Indeed the extreme steps from the two ends are distinct,
+and every intervening disjoint step adds at least one
+independently of the incoming data. In particular \(n>0\)
+forces \(b=2d\), and \(n=2\) forces all four arm surpluses
+and all private rail surpluses to vanish. The
+[first-region argument](narrow_first.md) also controls where
+these steps can occur.

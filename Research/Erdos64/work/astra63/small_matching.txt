@@ -1,0 +1,9 @@
+Counter({'feet': 1708, 'states': 112, 'roots': 54, 'largest': 8, 'hits': 7, 'joint rejection': 2})
+distinct labelled 6
+((2, 3), (4, 5), (0, 4), (0, 5), (1, 2, 5), (1, 3, 4))
+((2, 4), (3, 4), (0, 4), (1, 4), (0, 1, 2, 3))
+4 vertices 16 edge sets
+5 vertices 256 edge sets
+6 vertices 8192 edge sets
+7 vertices 524288 edge sets
+agree on all 10 labelled solutions

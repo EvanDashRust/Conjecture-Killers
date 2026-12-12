@@ -150,7 +150,8 @@ to the replay is the largest row receiving those additional
 checks. Above fourteen the direct tests need space for up
 to 54 existing sites plus fifteen inserted sites. The script
 then uses GNU C++20 with 128-bit masks. Every row of the
-ordinary search closes.
+ordinary search closes. The full direct check through
+sixteen also matched the recorded counts on December 12.
 
 ## Applying the gap test
 

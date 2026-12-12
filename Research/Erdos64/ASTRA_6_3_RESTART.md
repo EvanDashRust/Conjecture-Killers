@@ -282,22 +282,16 @@ with a girth exception. Its replay gives an unbounded control with
 extra bivalents despite simultaneous endpoint saturation.
 
 For a genuine defect, if the longest cycle there is exactly twice
-the shortest, the [equality analysis](work/astra63/one_defect_fork.md)
-leaves parallel branches, a single fork or disjoint marks with
-[an interior separating pair](work/astra63/arm_distance.md).
-In the fork one stripped arm, at distance \(m-2\), has maximum
-\(2m\) and lacks deficits \(1,2,3,5,6\) below maximum, for dyadic
-\(m\). Its [single-block](work/astra63/repeat_gap.md) or
-[serial](work/astra63/fork_blocks.md) case requires an interior
-pair in a 2-connected core. [Transport of the missing lengths](work/astra63/gap_transport.md)
-charges half the forced gap at either end. A first
-[active overlap](work/astra63/fork_active.md) contributes at
-least five against total budgets eight or four. The
-[disjoint first interval](work/astra63/gap_disjoint.md) analysis
-leaves a short list of clean lengths for two bare arms.
-Next check those lists, exclude the serial case before using it
-inside the single block, then treat extreme rungs.
-Replay with `bash repeat_gap_replay.sh | diff -u repeat_gap_replay.txt -`.
+the shortest, [the fork is excluded](work/astra63/fork_closure.md).
+This uses the [transport of missing lengths](work/astra63/gap_transport.md)
+at `39c4781`. The full physical insertion audits matched through
+13 edges for [three possible bivalents](work/astra63/spare.md)
+and through 16 for the [two-spare tests](work/astra63/repeat_gap.md).
+The surviving cases are [parallel branches](work/astra63/one_defect_fork.md#two-restrictions-in-the-other-cases)
+and disjoint marks with [an interior separating pair](work/astra63/arm_distance.md).
+Next weaken the five missing lengths at maximum \(2d+2\) to
+missing just the two immediate predecessors, and test the longer
+parallel branch with deficits one and four absent.
 The [smallest surplus-two analysis](work/astra63/surplus_two_core.md)
 has an additional hypothesis on every proper terminal subgraph.
 All these restrictions leave the longer-than-double case open.

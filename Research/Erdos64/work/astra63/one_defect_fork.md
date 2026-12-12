@@ -359,8 +359,8 @@ still has no dyadic cycle and only \(z\) bivalent.
 Minimality of \(N\) forces the interior of this arm
 to have at least as many sites as the other interior.
 If neither arm offers \(2m-1\), the two orders agree.
-The equal-maximum case with the stated missing lengths
-remains open here, as do other configurations of \(G-z\).
+The [subsequent gap proof](fork_closure.md) excludes this
+equal-maximum case with the stated missing lengths.
 
 ## Two restrictions in the other cases
 

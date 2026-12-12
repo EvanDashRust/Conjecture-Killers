@@ -8,12 +8,10 @@ overlap, or a disjoint interval between successive pairs.
 Only the last kind counts as a disjoint step here. The other
 steps are rungs. Gaps carry private rails.
 
-**Bound.** In this chain there are at most **four** disjoint
-steps, including those among arbitrarily many overlaps. If
-one end has more than two marks there are at most two. If
-both do there are none. Each end that accounts for two
-of the disjoint steps must have a specific physical prefix,
-described below.
+**Bound.** Each disjoint step is the first region from a
+two-mark end. Thus there are at most **two** even among
+arbitrarily many overlaps, at most one if either end has
+more than two marks, and none if both do.
 
 ## Obtaining a positive estimate
 
@@ -95,14 +93,48 @@ of its first edge. Thus if \(D\) was the distance in
 new maximum at most \(2D+1-4\). This contradicts the
 choice of \(Y\).
 
-## Counting
+## Only terminal disjoint steps
 
-For every disjoint step it is impossible to have reached
-positivity from both ends strictly before that step by
-the [two-sided proof](critical_interior.md). Assign the
-step to one end which has not reached it, breaking ties
-arbitrarily. No step can be assigned to a larger end.
-A two-mark end can be assigned only its first region
-or, after the exceptional prefix, a second one reached
-by just one bare move. This proves the bounds. No count
-of active overlaps follows from the assignment alone.
+Suppose a disjoint step has already passed at least one
+region on each side. By the [two-sided proof](critical_interior.md)
+one incoming \(I\) is at most zero. Thus this side uses
+the exceptional prefix and then one bare move, as above.
+It has \(H_0\ge-1\), and the input pair distance within
+the interval is at least six.
+
+Write \(A,G\) for the smaller proper minimum matching sum
+and larger unrestricted maximum matching sum in the step.
+Each of the two complementary chart traversals contains a
+path between these inputs and at least one additional edge.
+Therefore
+\[
+                   G\ge\max(14,3A),\qquad G-2A\ge5 .
+\]
+Use the [classification at a prescribed input](input_equality.md)
+in reverse, prescribing the output minimizing the outgoing
+clean maximum. Neither equality graph can occur since
+each has only six vertices. Consequently the
+[step estimate](core_budget.md#the-cost-of-one-step)
+improves here to
+\[
+      \Phi'\ge H_0+3\ge2,\qquad
+      \Psi'\ge H_0+G-2A\ge4,\qquad O'\ge2 .
+\]
+Joining at the output forces \(I\le0\) from the other
+side. Thus it too has an exceptional prefix followed by
+one bare move, and \(H_0\ge-1\). Use both incoming
+clean maxima with a longest unrestricted matching in the
+step. These are two physical terminal paths taken separately.
+Their total exceeds twice the sum of the two incoming
+short sums plus \(2A\) by at least
+\[
+                        -1-1+G-2A\ge3 .
+\]
+But the two short sums plus \(A\) total at least twice
+the terminal distance by the short matching. This contradicts
+criticality, which allows only two extra edges.
+
+Thus each disjoint step is the first region seen from
+at least one end. Such an end necessarily has two marks.
+This proves the bounds. No count of active overlaps follows
+from the assignment alone.

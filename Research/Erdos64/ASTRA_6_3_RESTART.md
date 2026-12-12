@@ -265,11 +265,23 @@ diamond has scales differing by at least fourfold. Otherwise
 [the two-sided estimate](work/astra63/critical_interior.md)
 and [the complementary case](work/astra63/critical_no_omission.md)
 forbid an interval between disjoint pairs when both incoming
-\(I\) values are positive. [Consequently](work/astra63/critical_chain.md)
-there are at most four disjoint steps even among arbitrary overlaps,
-two if one end has more than two marks, zero if both do. Next
-classify equality at an active overlap and at a disjoint step
-after the six-cycle prefix with one further bare edge.
+\(I\) values are positive. [Classifying equality](work/astra63/input_equality.md)
+in the prescribed-input bound leaves two six-site graphs.
+In the original least narrow graph the [strict interval
+estimate](work/astra63/narrow_interior.md) gains one unit
+on every disjoint step without any assumption of positive
+arm surplus. In the smaller critical graph [disjoint steps
+are terminal](work/astra63/critical_chain.md).
+Combining the [active equality reduction](work/astra63/critical_active.md),
+[first-exit inequalities](work/astra63/critical_first_bias.md)
+and [stationary-site proof](work/astra63/critical_center.md)
+leaves **at most two regions** in any maximal chain there.
+This counts every end with three or more marks, every
+disjoint step between pairs and every active overlap.
+Private rails, rungs and the interiors of the regions
+still need control. Next analyze the two positive ends
+joined at one pair and test the diamond phases against
+the critical-child restrictions.
 The cutvertex case still needs a separate argument.
 In a **different** minimum with at most two bivalents and
 no narrowness condition the [fusion argument](work/astra63/terminal_fusion.md)

@@ -133,6 +133,17 @@ algorithm gives a true counterexample or bounds the orders of all
 dyadic-free pieces that become 3-connected with one extra edge.
 Neither assertion supplies a width-independent bound.
 
+**Expansion beyond bounded width.** [The measured treewidth-four
+replay and packing argument](work/astra63/width_structure.md) force
+a linear number of edge-disjoint bounded dyadics in sufficiently
+large 3-connected graphs within a small linear number of edge
+deletions of treewidth four. This yields a terminating two-defect
+test there, still unexecuted. [External vertices](work/astra63/external_vertices.md)
+shows every set inducing treewidth at most three in a hypothetical
+counterexample has linearly many distinct outside neighbors, even
+at unrestricted degrees and connectivity. Higher-width sets remain
+uncontrolled. These qualitative constants come from written arguments.
+
 **Short cycles in general graphs.** For dyadic-free graphs at the
 original minimum degree, the [weighted trace calculation](work/astra63/algebra.md)
 forces edge-disjoint pairs of cycles of total length at most \(2k\)

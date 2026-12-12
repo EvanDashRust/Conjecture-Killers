@@ -1,4 +1,4 @@
-# Evidence and reconciliation, 11 December 2026
+# Evidence and reconciliation, 12 December 2026
 
 The starting revision of EvanDashRust/Conjecture-Killers was
 [becce34](https://github.com/EvanDashRust/Conjecture-Killers/commit/becce34c9485c3251fa008afb5a635cc0b16041d)
@@ -10,22 +10,48 @@ predate the relevant main history. No applicable AGENTS.md was found.
 
 The private evidence index records the dates and provenance of the
 handoffs. The originals and message links remain outside Git. The
-last check at 22:39 UTC found 37 reports and one delivery notification.
+December 12 recovery found 40 reports and one delivery notification.
 The earlier ZIP and text-only resend of the one-extra result were
 both accessible. No claim relies on a delivery notification.
 
-All 43 attachments were retained and hashed. The script
+All 46 attachments were retained and hashed. The script
 `recover.py` in that folder verifies the saved lengths and SHA-256s,
 unpacks nested ZIPs and decodes embedded sources. Checksums supplied
-inside the payloads are checked where available. The 195 individually
+inside the payloads are checked where available. The 216 individually
 extracted files have a separate manifest. Earlier archival replays
 are under `archive/`, the later runnable sources under `replay/` per
 message. The following SHA-256s identify the private inventories.
 
 ```text
-f74739ad20b481b5d32cd33c615693ea30b38d0f4dda84b845fac599d77bb122  provenance.json
-9435f5cd78dad614944c9a3cab8b8474fa979b647d04b4cc4bfbfbd83699369a  embedded.json
+41b420f306e4153f3ccacc99d0d259e1ff033e75a6c5609eec0dccc1fe90b46c  provenance.json
+83d7bac24152f338328ac35d925ff93ca368adc577ab579af5aaf2072ee0bbb7  embedded.json
 ```
+
+## December 12 recovery
+
+The named P15 checkpoint archive, including its original CHECKPOINT.txt
+and package.py, was unavailable. Three newer full handoffs were
+recovered from the private source, including their seven replay files
+each. All dates and times below are UTC.
+
+| Branch | Report | Masks | Degree trees | Reported residuals |
+|---|---|---:|---:|---:|
+| P14 | Dec 12 12:03:08 | 7,334 | 5,439 | 7,872 |
+| P15 | Dec 12 08:00:24 | 12,018 | 8,536 | 10,561 |
+| P16 | Dec 11 23:55:48 | 17,733 | 12,014 | 10,263 |
+
+All three probe logs matched their reported SHA-256 values. A separate
+projection checker enumerated every binary mask without the four-site
+clause and checked the projected incidences, conflicts and base cycles.
+At P15, 31 conflicts involve forced label equality at sites 0 and 14
+with both adjacent to the marked neighbor, giving a physical avoiding
+square. These are separate from 157 distance conflicts. The 460
+one-label and 2,834 two-label base octagons leave 8,536 masks.
+The P15 degree tree matched the reported hash. Both exterior passes
+are required for full P15 replay. P14 and P16 exterior closures have
+not been independently reproduced here. Each branch presupposes the
+previous longer-path result and the earlier baseline below equality.
+The separate [marked proof](marked.md) bypasses this entire ladder.
 
 ## What had reached the repository
 
@@ -118,7 +144,7 @@ to \(w\), so two forced sites cannot share a label or have an
   path. The paths need not be induced. A longer path rules out a
   branch only conditional on the previous rung. The December 11
   P18 attachment (15:56) reports 28,300 masks and 4,655 residuals.
-  P17 (19:57:35), the newest report, leaves equality without a P17
+  P17 (19:57:35), then the newest report, left equality without a P17
   in the inherited scheme and retains \(3d+7\) universally.
 * For a path projection, deleting not-yet-introduced sites cannot
   increase the forced local cost. New sites can attach to multiple
@@ -132,7 +158,7 @@ to \(w\), so two forced sites cannot share a label or have an
   limit is an open state.
 * **Fresh trace checks.** P22 needed an extra check because counting
   printed states alone does not certify the absence of open leaves.
-  P17 was checked as the newest and largest residual set. We ran
+  P17 was checked as the then newest and largest residual set. We ran
   both implementations for both rungs. P17 used two mask workers for
   the probe and branch trees. The independent traversal overlapped
   the tree generation, with a read-only cache of the path model.

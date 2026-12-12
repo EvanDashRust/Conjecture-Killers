@@ -9,7 +9,7 @@ The private evidence index and original reports are outside Git.
 No new result below is Lean-certified.
 
 **What changed.** The December 12 P14 and P15 reports supersede
-P16 and P17. Their universal marked bound is \(3d+7\). The P17 and P22 residual
+P16 and P17. The P14–P16 probes were reproduced. Their universal marked bound is \(3d+7\). The P17 and P22 residual
 traces replayed, including all 7,338 P17 residuals and the four
 reported P17 hashes. The [new computer-assisted proof](work/astra63/marked.md)
 closes **all** triangle-free marked cases \(n-1\le3d+8\) with a
@@ -97,6 +97,15 @@ forces all but \(O((1+\log K)^2)\) powers up to the column count.
 The existence of the configuration in a general graph is open. A separate [modulo-four test](work/astra63/rigid_routes.md)
 forces two bivalent vertices with a common neighbor.
 
+**Bounded pathwidth.** The [exceptional vertex proof](work/astra63/pathwidth_hubs.md)
+gives linearly many bounded dyadic cycles disjoint outside one
+unrestricted vertex, in sufficiently large **3-connected** graphs of
+fixed pathwidth and bounded other degrees. More generally remove
+\(o(n)\) hubs leaving a 2-connected graph with uniformly vanishing
+degree tails. The proof uses a [hand strand bound](work/astra63/clean_strands.md)
+or its earlier computational version and the existing two-ended argument.
+Pieces hanging at one ordinary site after hub removal remain a gap.
+
 **Other advances.** [Exact claw lifts](work/astra63/star_lifts.md)
 force a physical dyadic if disjoint claws have at least two
 leaf links per edge of a cubic graph. [One specified link](work/astra63/star_single.md)
@@ -109,8 +118,10 @@ the minimum plus one at every depth. Two new replay programs
 replace missing catalog files. The [isometric detour count](work/astra63/isometric_detours.md)
 bounds volume when few short extensions are possible.
 
-**Next attack.** Control the step of the upward progression and combine it
-with a compatible shortcut. For exact lengths use the [forced terminal rows](work/astra63/interior_saturation.md)
+**Next attack.** The [step-two criterion](work/astra63/modulus_step.md)
+gives all \(m+2j\) from a bounded offset through linear \(j\)
+if bounded pieces in one bin recur. Treat large exterior components
+or bounded pieces with three or more feet across bins next. For exact lengths use the [forced terminal rows](work/astra63/interior_saturation.md)
 to align two routes of the same scale meeting only at their last
 site in the genuine defect case, or find two
 compatible length choices in a piece with three boundary vertices.

@@ -171,7 +171,7 @@ into bounded components by deleting at most \(\eta N\) vertices.
 This permits arbitrary degrees. The bound on component order
 depends on \(\eta\).
 
-**Terminal intervals.** At fixed maximum degree a sufficiently
+**Terminal intervals.** At `dd40451`, for fixed maximum degree a sufficiently
 large connected dyadic-free graph below \(N\) with two
 specified terminals of degree at least two, all others at
 least three, has [arbitrarily prescribed finite runs](work/astra63/terminal_progressions.md)
@@ -195,13 +195,20 @@ of maximum passage length \(B\) have height at most \(9(1+B/2)\)
 at order at most \(N\) under dyadic exclusion.
 [Two even comparisons](work/astra63/power_extras.md) now allow
 arbitrary unary levels with bare rungs at the cost of a
-logarithmic factor of exponent 3/2. For two disjoint
-marked edges the [finite search](work/astra63/two_marks_search.md)
-finds a change by one or two through order 23 under the stated
-physical square and octagon exclusions. Any least failure
-under 3-connectivity has [no physical triangle](work/astra63/two_mark_boundaries.md)
-after mark deletion, and [both rails need two contacts](work/astra63/two_mark_contacts.md)
-from each component outside a shortest linkage.
+logarithmic factor of exponent 3/2. For two disjoint marked edges in a finite simple
+3-connected graph, deleting them leaves a physical square
+or octagon or [two cycles using both differ by one or two](work/astra63/two_mark_step.md).
+This written argument supersedes the search through order 23.
+[A unit alone fails](work/astra63/two_mark_parity.md), even
+at high girth in cubic graphs.
+
+**Unit changes.** [The peripheral argument](work/astra63/unit_passage.md)
+gives consecutive terminal lengths in the comparison class,
+and arbitrarily long consecutive intervals for growing rigid
+skeletons with uniformly integrable degrees and at least one
+expanded link. An [arithmetic obstruction](work/astra63/absolute_intervals.md)
+satisfies every smaller ring test yet omits exactly the powers
+from the full sum. It has no asserted physical realization.
 
 **Next.** Align the progressions with a power by controlling the
 return through finite overlap classes. Control the lengths

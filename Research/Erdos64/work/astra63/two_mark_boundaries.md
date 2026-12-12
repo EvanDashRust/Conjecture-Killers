@@ -241,8 +241,9 @@ triangle sites by 3-connectivity. A component missing all
 ports would be a singleton by the preceding result,
 giving a square using two of those three incidences
 and the two-edge route on \(D\). Thus each component
-contains a port. Each of the two marks has all its ends
-outside \(D\) in one component, so there are exactly two
+contains a port. For each mark, at least one end lies outside \(D\), and
+all ends of that mark outside \(D\) lie in one component.
+Hence there are exactly two
 components \(A,B\), carrying respectively \(e,f\).
 
 Choose a triangle edge \(yz\) avoiding \(e\) and including

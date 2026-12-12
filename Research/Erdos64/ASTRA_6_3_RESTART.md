@@ -141,9 +141,16 @@ See the general alternative there, including a linear packing of
 failed two-contact tests. The constants depend on \(r\). Both use
 the written physical expander theorem.
 
-**Next.** Strengthen this to vertex-disjoint packing by treating
-a small set meeting all witnesses as external hubs. Control appearances
-of a single hub in multiple short extensions.
+The [vertex packing](work/astra63/vertex_rank.md) strengthens this
+to **vertex-disjoint**, with an additional explicit comparison
+in the general alternative. In a marked local limit with only finite
+blocks, a common apex is impossible under the stated local comparisons
+by [recurrence](work/astra63/apex_recurrence.md),
+[variable turns](work/astra63/variable_core.md) and
+[constant turns](work/astra63/exact_line.md).
+
+**Next.** Remove the uniform rank restriction on the limit blocks
+and force many different cycle lengths through a common edge.
 For a single large block study [geodesic contractions](work/astra63/geodesic_signatures.md).
 With a genuine defect, \(r\) chosen nontriangle edges on a
 terminal geodesic and \(d-r\ge3\), one obtains at least \(r+3\)

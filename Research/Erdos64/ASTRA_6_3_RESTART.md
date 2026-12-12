@@ -185,7 +185,14 @@ the minimum plus one at every depth. Two new replay programs
 replace missing catalog files. The [isometric detour count](work/astra63/isometric_detours.md)
 bounds volume when few short extensions are possible.
 
-**Terminal separators.** New written [end proof](work/astra63/end_charge.md).
+**Terminal separators.** The [arbitrary-degree theorem](work/astra63/many_exits.md#consequence-for-a-terminal-graph)
+now removes the degree restriction at both terminals for disjoint
+successive boundaries and several overlapping cases. It uses
+[port selection](work/astra63/overlap_inner.md) and a
+[nine-edge lower bound](work/astra63/short_paths.md) for any nonadjacent
+terminals with 3-connected completion and no squares or octagons.
+Run `python3 short_paths.py`. Earlier [end proof](work/astra63/end_charge.md)
+follows.
 In a square- and octagon-free graph with bivalent terminals at distance
 at least three, 3-connected completion by the terminal edge and some
 maximal chain of separating pairs with disjoint consecutive pairs, the

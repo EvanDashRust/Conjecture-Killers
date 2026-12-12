@@ -239,11 +239,18 @@ and two-mark end arms have zero surplus. Run
 [shared ends](work/astra63/weighted_shared_end.md), [arbitrary
 overlaps](work/astra63/overlap_run.md) via the [three-port
 sums](work/astra63/three_port_sums.md) and [through-route
-gain](work/astra63/active_overlap.md), and [one prescribed
-entry](work/astra63/unprotected_input.md). For arbitrary
-chains prove the matching alternative with only a 2-connected
-cap and handle initial private rails with unit rungs.
-Zero end charges really can occur in the numerical model.
+gain](work/astra63/active_overlap.md), the [four-port
+matching comparison](work/astra63/unprotected_matching.md)
+and [two-unit estimate](work/astra63/unprotected_plus_two.md).
+The [new chain budget](work/astra63/core_budget.md) works across
+**all** steps. In a least narrow graph the maximum is either
+\(2d-1\) or \(2d\). The former requires two marks at each
+end carrying a unit rung and zero arm surpluses in the disjoint
+core. [Active overlaps](work/astra63/strict_active.md) give
+three units over the sum of clean maxima. Next force a smaller
+2-connected piece with maximum exactly twice its minimum plus
+one, by excluding the remaining equality patterns when every
+nontrivial private arm has positive surplus.
 Control of surplus-one
 children at distance two below a dyadic would attack the diamond.
 In a **different** minimum with at most two bivalents and

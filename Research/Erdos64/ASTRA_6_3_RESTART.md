@@ -247,12 +247,20 @@ The [new chain budget](work/astra63/core_budget.md) works across
 \(2d-1\) or \(2d\). The former requires two marks at each
 end carrying a unit rung and zero arm surpluses in the disjoint
 core. [Active overlaps](work/astra63/strict_active.md) give
-three units over the sum of clean maxima. Next force a smaller
-2-connected piece with maximum exactly twice its minimum plus
-one, by excluding the remaining equality patterns when every
-nontrivial private arm has positive surplus.
-Control of surplus-one
-children at distance two below a dyadic would attack the diamond.
+three units over the sum of clean maxima. The [critical subgraph
+theorem](work/astra63/critical_general.md) now forces a smaller
+2-connected subgraph of maximum exactly twice its minimum plus
+one, minimum degree three except at its two ports of degree at
+least two, in **every 2-connected least narrow graph**. This
+extends the earlier cubic reduction. Key steps include
+[strict weighted ends](work/astra63/weighted_strict.md),
+[one bare move](work/astra63/unprotected_triangle.md) and
+[two](work/astra63/two_bare_moves.md). The proof includes
+the case of a larger end sharing both marks with its nearest
+pair. Next choose a smallest such critical piece and control
+its separators. Its distance would be at least eight and
+a donation at distance two below a dyadic is necessary in
+the diamond. The cutvertex case still needs a separate argument.
 In a **different** minimum with at most two bivalents and
 no narrowness condition the [fusion argument](work/astra63/terminal_fusion.md)
 imposes terminal path and geodesic restrictions. It still gives

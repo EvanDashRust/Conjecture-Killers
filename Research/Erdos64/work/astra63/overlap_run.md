@@ -95,6 +95,33 @@ the far component sees both exits. A single blocker other than
 with \(a\), give an earlier pair. Hence the [shared end
 proof](weighted_shared_end.md) gives \(O\ge1\).
 
+This last argument is for \(a\in L,\ w\notin L\).
+If both exits are left marks, let \(m_a,m_w\) be
+their arm minima and \(\sigma_a,\sigma_w\) their
+surpluses. A component of \(K-\{a,w\}\) containing
+a further left mark gives a path between the exits of
+length \(h\ge2\). For \(i,j\) the two distinct exits
+we have
+\[
+ f_i\le m_i,\quad F_i\ge2m_i-1+\sigma_i,\qquad
+ U_i\ge2m_j-1+\sigma_j+h .
+\]
+Thus \(\Psi\ge2\), and \(\Phi\ge1\) if
+\(h+\sigma_a+\sigma_w\ge3\), or either shortest
+length improves on its arm minimum.
+
+In the remaining case \(h=2\), both surpluses are zero
+and the minima differ by the [sibling exclusion](core_detour.md#two-arms-on-the-same-side).
+Say \(m_a<m_w\). Both marks have degree two in \(K\)
+by edge and order minimality as in the shared-end proof.
+Both have an exterior incidence and an edge to the common
+middle site \(i\). After deletion of \(i\) no additional
+site on this side could reach the exits, so by 2-connectivity
+\(i\) itself is the further left mark. As \(f_w=m_w\)
+its arm minimum is at least \(m_w-1\ge m_a\).
+Hence \(F_a\ge2m_a\), \(F_w\ge2m_w-1\), and
+\(U_a\ge2m_w+1\), giving strictness again.
+
 At a two-mark end followed by an active overlap, use just
 the two arms initially, so \(F_i=U_i=2f_i-1+\sigma_i\).
 Writing \(\Sigma=\sum_i\sigma_i\), we get

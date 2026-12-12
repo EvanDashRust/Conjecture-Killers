@@ -36,6 +36,12 @@ pair of mask 439472. In a 2-connected graph with \(k\ge2\)
 additional bivalents, [the general bound](work/astra63/two_spare_detour.md)
 is \(b\ge2d-1-\lfloor3k/4\rfloor\), sharp already at four
 bivalents. These results use the earlier computer-assisted comparisons.
+[Charging deficits](work/astra63/site_deficit.md) now allows leaves.
+In any square-free 2-connected graph with at most two bivalents off
+a prescribed pair, [a hand proof](work/astra63/fixed_two_spare_step.md)
+gives a difference of one or two. For the least cubic branch after
+deleting both ends of a nontriangle edge, [all six socket pairs](work/astra63/clean_cubic_turns.md)
+have \(b\ge2d-1\) and gcd of differences one.
 
 **Exact missing step.** Minimize order and then size among dyadic-free
 graphs with minimum degree two or more and at most one bivalent vertex,
@@ -126,7 +132,18 @@ any set of at least two marks including all bivalents in a
 2-connected graph by turns differing by one or two. On a cycle
 of length two modulo four it connects only within parity classes.
 
-**Next.** Allow bounded edge pieces meeting at shared vertices.
+**Packing at arbitrary fixed rank.** [Shared vertices](work/astra63/bounded_edges.md)
+are now allowed in the incidence argument. By [merging and physical
+parity](work/astra63/rank_packing.md), for any fixed \(r\), a sufficiently
+large graph attaining \(N\) contains linearly many edge-disjoint
+2-connected subgraphs of rank exactly \(r\) and bounded order.
+See the general alternative there, including a linear packing of
+failed two-contact tests. The constants depend on \(r\). Both use
+the written physical expander theorem.
+
+**Next.** Strengthen this to vertex-disjoint packing by treating
+a small set meeting all witnesses as external hubs. Control appearances
+of a single hub in multiple short extensions.
 For a single large block study [geodesic contractions](work/astra63/geodesic_signatures.md).
 With a genuine defect, \(r\) chosen nontriangle edges on a
 terminal geodesic and \(d-r\ge3\), one obtains at least \(r+3\)

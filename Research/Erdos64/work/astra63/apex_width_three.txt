@@ -1,0 +1,8 @@
+T menu [1, 2] forced and maximal links [2]
+A menu [2, 3, 4] forced and maximal links [3, 5]
+B menu [2, 3, 4, 5] forced and maximal links [3, 4]
+C menu [3, 4, 5] forced and maximal links [4, 6]
+D menu [3, 4, 5, 6] forced and maximal links [4]
+pieces 54 covers by size {1: 54, 2: 127, 3: 39}
+extensions visited including covers 557
+solutions by type {'A': 1, 'B': 2, 'C': 2, 'D': 1, 'T': 1}

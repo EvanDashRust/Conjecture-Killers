@@ -1,0 +1,4 @@
+p 7 Counter({'queries': 13424, 'states': 197, 'starts': 30, 'order': 23, 'two-contact options': 15}) outputs 0
+p 8 Counter({'queries': 27358, 'states': 277, 'two-contact options': 207, 'starts': 30, 'order': 27}) outputs 0
+p 9 Counter({'queries': 52567, 'two-contact options': 897, 'states': 383, 'order': 31, 'starts': 30}) outputs 0
+p 10 Counter({'queries': 89635, 'two-contact options': 2260, 'states': 467, 'order': 35, 'starts': 30}) outputs 0

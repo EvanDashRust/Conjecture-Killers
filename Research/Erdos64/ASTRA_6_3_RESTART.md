@@ -271,23 +271,18 @@ In the original least narrow graph the [strict interval
 estimate](work/astra63/narrow_interior.md) gains one unit
 on every disjoint step without any assumption of positive
 arm surplus. [The terminal restriction](work/astra63/narrow_first.md)
-there now holds even with zero-surplus nonbare pieces. In the smaller critical graph [disjoint steps
-are terminal](work/astra63/critical_chain.md).
-Combining the [active equality reduction](work/astra63/critical_active.md),
-[first-exit inequalities](work/astra63/critical_first_bias.md)
-and [stationary-site proof](work/astra63/critical_center.md)
-leaves at most two regions per maximal chain there. The
-[rung argument](work/astra63/critical_rungs.md) excludes zero.
-The single-region proofs cover [active overlaps](work/astra63/critical_one_active.md),
-[disjoint intervals](work/astra63/critical_one_disjoint.md) and
-[ends with at least three marks](work/astra63/critical_large_end.md).
-Hence **exactly two regions** are required in the disjoint-mark
-case. The new [four-port classification](work/astra63/small_matching.md)
-uses a finite replay with a direct insertion audit and a separate
-labeled edge-subset check through order seven. Next exclude two
-regions meeting with equality in the joining bound, including
-an exceptional triangle prefix with zero gain. The diamond is
-a separate possibility even for the smallest critical graph.
+there now holds even with zero-surplus nonbare pieces. The [critical diamond theorem](work/astra63/critical_diamond.md)
+now excludes the disjoint-mark alternative entirely. Its proof
+links the reductions and replay logs, including the
+[width-three classification](work/astra63/apex_width_three.md),
+[matching equality](work/astra63/small_matching.md) and
+[last join](work/astra63/critical_join.md). Thus in a
+2-connected globally least narrow graph a smallest critical
+subgraph must be a four-arm diamond, **without cubicity**.
+Each trimmed arm has minimum \(h=P-2\) or \(P-1\), for a dyadic
+\(P\), maximum \(2h+2\), and no path of length \(2h+1\).
+Next force this missing length, or classify a smallest
+surplus-two subgraph inside any of those four arms.
 The cutvertex case still needs a separate argument.
 In a **different** minimum with at most two bivalents and
 no narrowness condition the [fusion argument](work/astra63/terminal_fusion.md)

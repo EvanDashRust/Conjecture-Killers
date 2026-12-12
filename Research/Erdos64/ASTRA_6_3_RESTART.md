@@ -8,29 +8,16 @@ is on main. See [source reconciliation](work/astra63/sources.md).
 The private evidence index and original reports are outside Git.
 No new result below is Lean-certified.
 
-**Prior reduction.** At `9395a37` see [two-edge detour margin](work/astra63/detour_margin.md).
-Let \(N\) be the first order with no dyadic cycle, at most one
-bivalent vertex, all others of degree at least three. For connected
-dyadic-free graphs with distinct terminals of degree at least two,
-all others at least three, the first order at which the maximum
-simple terminal length \(b\) can be at most \(2d+1\) for distance
-\(d\) is **exactly \(N+2\)**, allowing infinity. Thus #64 is
-equivalent to \(b\ge2d+2\) universally. In a least violation by
-order and size the terminals form a triangle on a cutvertex.
-[Replacing one large arm](work/astra63/diamond_closure.md) eliminates
-the last 2-connected case, with no upper degree bound. This
-computer-assisted argument leaves the **existence of \(N\)** open.
-
-**Current result.** The [three-edge margin](work/astra63/full_third.md)
-now holds up to order \(N+1\) with **arbitrary terminal degrees**
-at least two. Thus the first failure of \(b\ge2d+3\) has order
-exactly \(N+2\), allowing infinity. This strengthens the
-[bivalent result](work/astra63/third_margin.md) at `18c20fb`.
-The order improvement uses the [alternative fork](work/astra63/alternate_fork.md).
-The degree improvement uses [pole reversal](work/astra63/high_terminal.md),
-[large disjoint](work/astra63/high_large_end.md) and
-[shared ends](work/astra63/high_shared_end.md) and the
-[terminal triangle](work/astra63/high_disjoint_triangle.md).
+**Current result.** Write \(N\) for the least order of a dyadic-free
+graph with at most one bivalent vertex, all others of degree at least
+three. At `e5b90fb` the [three-edge margin](work/astra63/full_third.md)
+gives another equivalent of #64. Among connected dyadic-free
+graphs with distinct terminals of degree at least two, all others
+at least three, the first failure of \(b\ge2d+3\) has order
+exactly \(N+2\), allowing infinity. Here \(d,b\) are the shortest
+and longest simple terminal lengths. This extends the
+[bivalent result](work/astra63/third_margin.md) at `18c20fb`
+and [two-edge result](work/astra63/detour_margin.md) at `9395a37`.
 The two further physical insertion checks passed through lengths
 10 and 16. At a least one-defect graph the longest cycle through
 the defect has length at least \(2g+1\), where \(g\) is the shortest
@@ -66,8 +53,14 @@ induced region of girth at least \(2^{48}\) has at most \(2^{2^{39}}\)
 sites per outside neighbor or internal site of ambient degree
 below three. Hence every graph attaining finite \(N\) has a
 linear packing of shorter cycles, possibly all nondyadic.
-The good cubic sites in the deletion calculation require the
-credit for trimming their resulting leaves.
+The [windmill argument](work/astra63/windmill_girth.md) now forces
+a packing covering at least \(N/(44C+1)\) vertices by disjoint
+cycles of length **five** through \(3\cdot2^{160}-1\), with
+\(C=2^{2^{147}}\). It handles arbitrary degrees and triangles
+sharing vertices. [Physical switching](work/astra63/menu_switches.md)
+also treats sites with bounded path choices of gcd-one differences
+and longest at least twice shortest, at sufficiently high quotient
+girth with the stated degree and deficit bounds.
 
 **Minimum graphs.** [Reassembly](work/astra63/serial_reassembly.md)
 shows that the case with no bivalent vertex is 3-connected cubic
@@ -106,11 +99,10 @@ force a \(D+2\) cycle using each prescribed pair of cut edges.
 with a girth exception. Its replay gives an unbounded control with
 extra bivalents despite simultaneous endpoint saturation.
 
-**Next.** Study surgeries on the two or three terminals that preserve
-a common dyadic scale and give compatible ends. Use the longer paths
-on small two-terminal pieces to vary physical lengths in a
-quotient. Test when the port distance, attainable increments
-and compatibility can all be controlled at once.
+**Next.** Extend the detour comparison to three terminals.
+For high-girth quotients remove the maximum degree bound by
+packing adjustable paths between hubs. A general minimum graph
+need not admit any such quotient.
 
 **Mail and marked shores.** The December 12 P14 and P15 reports supersede
 P16 and P17. The P14–P16 probes were reproduced. Their universal marked bound is \(3d+7\). P15, P17 and P22 were replayed at the residual level.
@@ -159,54 +151,17 @@ forces all but \(O((1+\log K)^2)\) powers up to the column count.
 The existence of the configuration in a general graph is open. A separate [modulo-four test](work/astra63/rigid_routes.md)
 forces two bivalent vertices with a common neighbor.
 
-**Width and decision.** [Exact search](work/astra63/width_dp.md)
-gives sharp length bounds 8 and 16 at pathwidth 3 and 4 respectively,
-including any two bivalents at minimum degree two. It confirms the
-older pathwidth-five result at minimum degree three. A list of
-vertices of degree at least three with at most five external neighbors
-of each prefix has at most 30 sites if its incident edges avoid
-4, 8 and 16. Run `bash width_check.sh`. The [hand induction](work/astra63/tree_attack.md)
-handles treewidth three when the added terminal edge preserves the width.
-[A proposed terminating algorithm](work/astra63/width_decision.md)
-for each fixed pathwidth either finds a counterexample with at
-most two bivalents or proves a uniform length bound in that class.
-A graph with exactly two bivalents need not refute #64. A second
-algorithm gives a true counterexample or bounds the orders of all
-dyadic-free pieces that become 3-connected with one extra edge.
-Neither assertion supplies a width-independent bound.
-
-**Uniform criterion.** At each fixed pathwidth, [the opposite-end
-test](work/astra63/opposite_criterion.md) is equivalent to bounded-length
-forcing whenever the fraction of vertices below degree three is
-small. This criterion is decidable. At width five [the exact transfer](work/astra63/end_search.md)
-excludes all such opposite-end obstructions through length **32**
-(10,697,077 uncompressed states). The earlier length-16 trial ran
-out of states. The [strip proof](work/astra63/strip_power.md) therefore
-gives linear bounded-length packing with a small linear number of
-edge deletions to pathwidth five. [At pathwidth three](work/astra63/run_bound.md),
-every 34 consecutive full-degree forgets force a 4-, 8- or 16-cycle.
-A failure at some higher width with two deficient ends would still
-require a bridge to #64.
-
-**Expansion beyond bounded width.** [The measured treewidth-four
-replay and packing argument](work/astra63/width_structure.md) force
-a linear number of edge-disjoint bounded dyadics in sufficiently
-large 3-connected graphs within a small linear number of edge
-deletions of treewidth four. This yields a terminating two-defect
-test there, still unexecuted. [External vertices](work/astra63/external_vertices.md)
-shows every set inducing treewidth at most three in a hypothetical
-counterexample has linearly many distinct outside neighbors, even
-at unrestricted degrees and connectivity. The [triangle-free extension](work/astra63/triangle_expansion.md)
-raises the induced width to four for triangle-free regions, allowing
-triangles elsewhere. The [packing proof](work/astra63/region_packing.md)
-gives edge-disjoint dyadics covering linearly many edges, each of
-length at most \(C\log^8(h+2)\), when a small enough fraction of
-the vertices, \(h\) in number, can be deleted to reach either class or pathwidth four with triangles.
-The [width-five calculation](work/astra63/triangle_treewidth.md) gives
-a length-two or length-four separator path in all 679 tests. The
-[apex calculation](work/astra63/apex_triangle_treewidth.md) fixes one
-exceptional vertex in all 120 permutations. Higher-width regions
-remain uncontrolled. The packing constants are not evaluated.
+**Width.** The [pathwidth calculation](work/astra63/width_dp.md)
+gives sharp lengths 8 and 16 at widths 3 and 4 with two defects.
+The [opposite-end criterion](work/astra63/opposite_criterion.md)
+is decidable at each fixed width. At width five [exact transfer](work/astra63/end_search.md)
+closes through 32 with 10,697,077 states and gives [linear
+packing](work/astra63/strip_power.md). [Distinct-neighbor
+expansion](work/astra63/external_vertices.md) holds at treewidth
+three, and at [treewidth four without triangles](work/astra63/triangle_expansion.md).
+See [packing with deletions](work/astra63/region_packing.md)
+and [the apex test](work/astra63/apex_triangle_treewidth.md).
+No width-independent bound follows.
 
 **Other routes.** The [step-two criterion](work/astra63/modulus_step.md)
 gives all \(m+2j\) from a bounded offset through linear \(j\)

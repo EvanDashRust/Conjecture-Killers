@@ -85,8 +85,8 @@ inner pairs has at most five moving edges by the
 impossible. Take the second cell from the left, distinct
 from the one used at the right end.
 
-Consider the elementary steps before that second cell. If one
-rail moves, there is no rung just after its first move since
+Consider the elementary steps before that second cell. Immediately
+after the first elementary step there is no rung since
 that would give a second two-edge path across the starting
 pair. The next move, if present, therefore has to be on
 the other rail. At that point both unrestricted prefixes

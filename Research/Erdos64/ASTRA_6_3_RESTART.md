@@ -204,10 +204,16 @@ The [last zero case](work/astra63/weak_zero.md) and second cell
 exclude two terminal triangles. [Two-unit improvement](work/astra63/input_plus_two.md)
 is optional. [Binary-tree controls](work/astra63/one_sided_control.md)
 refute replacing this by a bound on one orientation alone.
-Next attack general 2-connected terminal graphs with private
-two-terminal components at separator pairs. An interior series
-of nonbridge blocks linked by single bridges can lose one unit
-of detour per bridge, including the two end bridges.
+The [nested substitution](work/astra63/nested_spread.md) now gives
+two paths differing by at least six with a merely 2-connected
+completion and minimum degree three off the terminals. The
+[protected ends](work/astra63/protected_ends.md) and
+[pair extension](work/astra63/pair_pockets.md) give strict detour
+for a 2-connected completion of minimum degree three provided
+both terminals are in no two-site cut of the completion and
+every such cut touching a chosen maximal separating chain in the
+physical graph belongs to that chain. Cuts into regions from one
+site of a pair, and cuts through a terminal, can escape this result.
 The [full detour equivalence](work/shore_push/detour_replay/README.md)
 does not guarantee 3-connected completion and allows a triangle
 at a cutvertex.

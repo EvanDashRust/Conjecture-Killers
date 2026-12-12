@@ -83,7 +83,7 @@ identifications. The dyadic can change. At a defect on a triangle,
 deleting that triangle leaves only bridge interfaces and a gap at
 least three in some port menu.
 
-**Scale alignment.** The [linear bound](work/astra63/linear_chain.md)
+**Scale alignment.** At `863399a` the [linear bound](work/astra63/linear_chain.md)
 supersedes [serial alignment](work/astra63/serial_alignment.md).
 In any order-\(N\) obstruction a chain as there with an internally
 disjoint return of length \(r\) has \(k<\max(100M,10r)\), where
@@ -268,6 +268,29 @@ no narrowness condition the [fusion argument](work/astra63/terminal_fusion.md)
 imposes terminal path and geodesic restrictions. It still gives
 no forced exponent for the longer detour.
 
+**Short turns and equality.** [Three-terminal classification](work/astra63/spare.md)
+with one extra bivalent and 2-connected completion gives five graphs
+when the maximum is at most 13. This includes two irregular order-eight
+graphs. Run `bash spare_replay.sh`. The optimized replay closed, with
+independent labeled enumeration to order eight and direct insertion
+checks on all ordinary rows and through ten with a spare. In the
+cubic minimum every turn therefore lies on a cycle of length at least
+17. [Three-cut comparisons](work/astra63/three_cut_switches.md)
+force a \(D+2\) cycle using each prescribed pair of cut edges.
+[Matched arrivals](work/astra63/fusion_rows.md) force large powers
+with a girth exception. Its replay gives an unbounded control with
+extra bivalents despite simultaneous endpoint saturation.
+
+For a genuine defect, if the longest cycle there is exactly twice
+the shortest, the [equality analysis](work/astra63/one_defect_fork.md)
+leaves parallel branches, a single fork or disjoint marks with
+[an interior separating pair](work/astra63/arm_distance.md).
+In the fork one stripped arm, at distance \(m-2\), has maximum
+\(2m\) and lacks deficits \(1,2,3,5,6\) below maximum, for dyadic
+\(m\). The [smallest surplus-two analysis](work/astra63/surplus_two_core.md)
+has an additional hypothesis on every proper terminal subgraph.
+All these restrictions leave the longer-than-double case open.
+
 **Other routes.** The [step-two criterion](work/astra63/modulus_step.md)
 gives all \(m+2j\) from a bounded offset through linear \(j\)
 if bounded pieces in one bin recur. Treat large exterior components
@@ -296,6 +319,7 @@ scratch=$(mktemp -d)
 g++ -std=c++20 -O3 marked.cpp -o "$scratch/marked"
 python3 check_small.py "$scratch/marked"
 for d in 3 4 5 6; do "$scratch/marked" "$d" 11; done
+python3 -B check_fusion_rows.py
 python3 -B check_small_matching.py
 python3 check_witnesses.py
 python3 check_global_flips.py

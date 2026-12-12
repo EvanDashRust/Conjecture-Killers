@@ -95,7 +95,10 @@ def search(fc, fd, u, p, counts, outputs, audit, visits=False):
                            for z in forbidden)
                 ans = [t for t in range(lo, hi + 1) if t not in bad]
             if audit:
-                exact = list(direct(graph, i, j))
+                if callable(audit):
+                    exact = audit(graph, i, j, fc, fd, u, p, visits)
+                else:
+                    exact = list(direct(graph, i, j))
                 assert exact == ans, (graph, i, j, ans, exact)
             return ans
 

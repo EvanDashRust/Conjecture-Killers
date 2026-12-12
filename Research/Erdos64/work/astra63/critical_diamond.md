@@ -87,6 +87,19 @@ python3 -B check_critical_join.py > /tmp/join64.log
 diff -u critical_join.txt /tmp/join64.log
 ~~~
 
+An independent path insertion check for the last two searches
+also passed on all 803,276 queried pairs of feet. Run
+`python3 -B audit_positive.py` with g++ and C++17. Its output
+agrees with `cat disjoint_positive.txt critical_join.txt`.
+For each candidate length the [second implementation](physical_ears.cpp)
+checks the cycle obstruction, physically inserts the path and
+checks both terminal floors, the required maxima bound and
+the forbidden lengths between inputs by ordinary path search.
+Its array and mask bounds are assertions which stop the audit
+on overflow. The driver compares every accepted and rejected
+length. This independently checks the jump optimization, while
+sharing the extension strategy and mathematical reduction.
+
 The four interior graphs remain an obligation. Each sits
 in a proper part of \(Y\), so no connected subgraph
 inside it meeting the degree conditions can have maximum at

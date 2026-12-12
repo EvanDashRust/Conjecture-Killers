@@ -276,7 +276,9 @@ now excludes the disjoint-mark alternative entirely. Its proof
 links the reductions and replay logs, including the
 [width-three classification](work/astra63/apex_width_three.md),
 [matching equality](work/astra63/small_matching.md) and
-[last join](work/astra63/critical_join.md). Thus in a
+[last join](work/astra63/critical_join.md). At `d743c49` both final
+replays closed. [Physical insertion](work/astra63/audit_positive.py)
+subsequently matched all 803,276 ear queries. Thus in a
 2-connected globally least narrow graph a smallest critical
 subgraph must be a four-arm diamond, **without cubicity**.
 Each trimmed arm has minimum \(h=P-2\) or \(P-1\), for a dyadic

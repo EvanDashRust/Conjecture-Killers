@@ -4,7 +4,7 @@ Formal mathematics, auditable Lean 4 proofs, reproducible experiments, and caref
 
 ## Active research
 
-- [Erdős Problem 64 — Power-of-two cycles](Research/Erdos64/README.md) — research in progress; no complete resolution claimed.
+- [Erdős Problem 64 — Power-of-two cycles](Research/Erdos64/RESUME.md) — suspended research checkpoint, problem open.
 
 ## Case 027 · Araki’s outerplanar spanning-tree conjecture
 

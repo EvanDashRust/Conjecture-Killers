@@ -1,6 +1,6 @@
 # Erdős Problem 64 — Power-of-two cycles
 
-**Status: active research; no complete resolution claimed.**
+**Suspended with the problem open. [Start with RESUME.md](RESUME.md).**
 
 ## Problem
 

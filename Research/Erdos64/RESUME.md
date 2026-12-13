@@ -1,0 +1,382 @@
+# RESUME • Erdős #64 • ASTRA 6.3
+
+**Suspended by request on 13 December 2026 UTC. Open.** No active job
+or automatic restart is required. Work on the branch
+**research/erdos64-astra63** of EvanDashRust/Conjecture-Killers.
+The starting main revision was becce34c9485c3251fa008afb5a635cc0b16041d.
+The last checkpoint before suspension was 34c0686. Use the tip including
+this file. Preserve subsequent changes. No submission or external review
+is implied by this research branch.
+
+**Question.** Does every finite nonempty simple undirected graph of
+minimum degree at least three contain a simple cycle of length \(2^k\)
+for an integer \(k\ge2\)? [Original](https://www.erdosproblems.com/64)
+and [desk](https://lefttosolve.com/p/Erdos64.erdos_64/agent.txt).
+Every length below counts actual edges. A dyadic cycle uses this
+definition. No complete argument or certified negative example is known
+in this campaign.
+
+## How to use the record
+
+1. This file gives the current reduction, reviews, exact-length technique,
+   unfinished work and restart priorities. The [result and dependency map](ASTRA_6_3_RESTART.md)
+   gives the longer statements and hypotheses of the earlier results.
+2. [Complete ASTRA source catalog](work/astra63/CATALOG.md) links each
+   mathematical note, including superseded work. Use each linked statement
+   with its own assumptions, definitions and cited dependencies.
+   [Research export](EXPORT.md) indexes the older work, including the
+   [December 2 proof and experiment inventory](handoff-2026-12-02/PROOF_AND_EXPERIMENT_INDEX.md).
+3. [Source reconciliation](work/astra63/sources.md) separates prior Git
+   history, primary sources, private reports, corrections and replays.
+   The [replay receipt](work/astra63/replay_receipt.txt) records exact counts
+   and digests. No private email bodies or private attachments are published.
+
+**Evidence convention.** Written results below have mathematical arguments
+on file. A review means a separate agent checked the indicated argument,
+not a full independent derivation of its entire dependency graph.
+Computer-assisted claims require their finite searches. The preliminary
+notes section is excluded from the established results. No new ASTRA
+theorem has been formalized in Lean.
+
+## The exact unrestricted reduction
+
+[Minimize in the one-defect class](work/astra63/terminal_comparison.md).
+Let \(N\) be the least order of a dyadic-free graph with minimum degree
+at least two and at most one bivalent vertex, or infinity. A full
+counterexample belongs to this class. Two copies glued at a sole defect
+give minimum degree at least three, and every simple cycle stays in one
+copy. Thus the target is \(N=\infty\). At finite \(N\) next minimize
+edge count and prefer a defect on ties. The resulting \(H\) is
+2-connected. Without a defect it is [3-connected cubic](work/astra63/serial_reassembly.md).
+With a defect, its neighbors are cubic and higher degrees elsewhere
+remain possible. No triangle-free reduction is available.
+
+Delete the defect \(q\), or any vertex in the full cubic case.
+In the connected \(B=H-q\), the two or three vertices of \(T=N_H(q)\)
+are exactly the bivalents. No two have a common neighbor in \(B\).
+**Force a simple path of length \(D-2\) between some pair in \(T\) for
+one dyadic \(D\).** Adding the two original edges at \(q\) then closes
+the required cycle. Conversely a dyadic-free such \(B\) avoiding all
+these lengths gives a one-defect or full witness on restoring \(q\).
+For nonadjacent terminals, comparison by adding an edge or identifying
+the two sites forces \(D-1\) and \(D'\). The exponents can differ.
+Read the separate adjacent case before using either comparison.
+
+At e5b90fb the [computer-assisted margin](work/astra63/full_third.md)
+identifies the first order failing \(b\ge2d+3\) as \(N+2\), allowing
+infinity, for connected dyadic-free graphs with distinct terminals of
+degree at least two and all other degrees at least three. Here \(d,b\)
+are shortest and longest terminal path lengths. This equivalent
+formulation does not supply the missing intermediate length.
+[One spare](work/astra63/spare_detour.md), [more defects](work/astra63/two_spare_detour.md),
+[fixed-pair steps](work/astra63/fixed_two_spare_step.md) and
+[angle steps](work/astra63/vertex_steps.md) give separate range and
+difference results. A pair differing by two need not bracket a power.
+
+## The four-detour argument and its limits
+
+At b6a4217 [path_mesh.md](work/astra63/path_mesh.md) treats sequences of
+finite simple 2-connected dyadic-free graphs of order \(n\to\infty\)
+with \(o(n)\) bivalents and both [local tests](work/astra63/short_forests.md)
+eventually at every fixed bound. The first test disallows a bounded
+one-defect counterexample that embeds after deleting at most two sites.
+The other requires bounded two-contact 2-connected pieces, all other
+degrees at least three, to have \(b\ge2d+2\) and gcd one of length
+differences. Application at sufficiently large minimum order uses the
+computer-assisted comparison. After arbitrary \(o(n)\) prior vertex
+and edge deletions, successive same-parity terminal lengths differ by
+\(o(n)\) uniformly, taking the gap as zero for fewer than two lengths.
+
+The operative move rules out three lines in the no-shortening limit.
+Label an ear of length \(\ell\) from path indices \(i,j\) by
+\(\ell+i+j\bmod2\). Refine boundedly many bins using the earliest end
+of a shorter same-bin ear. Same-color ears across two bins with both
+orders increasing already shorten when the two contact gaps sum to
+more than their two costs. Thin bounded-radius configurations at three
+lines to disjoint supports, fixed ear types and colors, contacts of
+different configurations separated by \(>10R\) inside each bin, with
+costs at most \(R\). Sorting by decreasing central contacts forces
+increasing peripheral contacts. When peripheral bins coincide use
+arbitrarily large fixed separation and the common-cut count in the proof.
+
+In cyclic interval order \(A,B,C\), take \(AB\) ears 1,3 and \(CB\)
+ears 2,4. The orders are
+\(a_1<a_3,\ b_4<b_3<b_2<b_1,\ c_2<c_4\).
+Remove the stretches between the two A ends, the two C ends and
+the B pairs \(4,3\) and \(2,1\). Keep the contacts and the
+\(b_2\)-to-\(b_3\) segment traversed backwards. Insert the four
+ears. Each interval's left socket goes to its cyclic successor's
+right socket. In actual left-to-right interval order \(X,Y,Z\),
+the prefix reaches left X, then right Y, left Z, right X, left Y,
+right Z and the suffix. This checks connectivity, including cyclic
+rotations. No inner ear site repeats. Each color contributes twice,
+so the positive saving is even. The two B deletions together fit
+one bin. Total saving is at most \(3\eta n/10\) for the chosen bins.
+The rest of the proof needs the two-end and forest arguments.
+A bounded number of protected items can survive, with no fixed order
+or orientation promised.
+
+**Independent review record.** The separate hand reviewer found no gap
+in [the ordered-incidence follow-up](work/astra63/mesh_incidence.md)
+which reuses this four-ear move. That review under the cited results
+identified the difference between excluding \(K_{3,t}\) for large
+\(t\) and admitting all \(K_{2,t}\). It gives no linear edge bound.
+No standalone formal certificate for the whole mesh proof is recorded.
+The reconnection and simplicity checks above matter when changing it.
+
+An \(o(n)\) gap can diverge, skip the requested lengths and exceed
+an entire sublinear path length. The later
+[no-lines theorem](work/astra63/no_lines.md) at fd9973d even excludes
+positive-density disjoint packings of increasingly long paths under
+these tests. It uses fragmentation, marked and unmarked limits,
+speed on lines and the balanced subdivision input. The gap estimate
+at scale \(n\) gives no interpolation at the scale needed in a large
+minimum obstruction.
+
+## Exact adjustments that survive shortening
+
+At 56ae40e and 2aa7117 the [terminal](work/astra63/terminal_runs.md)
+and [one-spare](work/astra63/spare_progressions.md) theorems give
+arbitrarily long fixed-size step-two runs in both parities under
+their order or local comparisons. In the ordinary version each run
+can keep one common first and last edge, chosen within that run.
+The starts are uncontrolled. See [absolute placement](work/astra63/absolute_intervals.md)
+before combining lengths. Compatibility requires simultaneous private
+passages at the actual sockets.
+
+At 34c0686 the [even-perimeter theorem](work/astra63/even_perimeter.md)
+has an unconditional written proof. There are absolute \(c>0,n_0\)
+such that a simple even cycle on \(n\ge n_0\) sites with chords at
+at least \((1-c)n\) sites forces a dyadic in the cycle and its chords.
+This covers all sufficiently large even-order Hamiltonian graphs of
+minimum degree three. The constants are ineffective.
+
+* For dyadic-free paths of \(m\to\infty\) edges with chords missing
+  at \(o(m)\) sites, the limit off high degrees has no marks, and
+  a [single line](work/astra63/single_line.md) spans each component.
+  Hence only \(o(m)\) chords have span exceeding any diverging cutoff.
+* Bounded replacements on one line have positive savings of gcd one
+  or two by the shortest chord and interlacing argument. A fixed
+  menu occurs on linearly many disjoint intervals on a subsequence.
+  Reserve many of these **in one short contiguous segment** before
+  shortening. Separating all copies with cuts can lose too many chords.
+* In the rest, split at protected items and into sublinear intervals
+  with sublinear total boundary loss. The [distance surplus](work/astra63/diameter_surplus.md)
+  gives \(n\ge2d+3\) for a simple 2-connected graph without squares
+  or octagons, all nonterminals of degree at least three. Blocks
+  and layer widths give \(d\le(1/2-1/80)k+O(u+1)\) on a \(k\)-site
+  interval with \(u\) chordless interior sites.
+* Pair odd savings, take a prefix of independent even savings just
+  short of the target, then fill the positive even remainder using
+  disjoint reserved copies. This realizes **all** lengths of the
+  original parity in \([(1/2-1/320)m,(1-\epsilon)m]\) for fixed
+  \(\epsilon>0\), eventually, retaining prescribed \(o(m)\) path
+  sites or edges. On opening an even perimeter, \(D-1\) for the
+  largest power \(D\le(1-\epsilon)n\) works for small fixed \(\epsilon\).
+  Closing uses the original edge. No analogous reserve on a general
+  sparse path has been obtained.
+
+The independent attack agent checked the limit interfaces, bounded
+adjustments, layer proof, bulk estimates and exact assembly. It also
+reported a small Hamilton-path check through order 22. The written
+layer proof does not rely on that calculation.
+
+## Last results included at suspension
+
+These are written arguments, with review scope called out separately.
+
+* [Uniform spans](work/astra63/perimeter_span.md), independently reviewed.
+  In a dyadic-free path plus arbitrary chords, let \(u\) count sites
+  including ends having no chord. Every even cycle using at most two
+  chords has length \(O(u+1)\). Pathwidth is \(O(u+1)\). On an odd
+  perimeter every chord's odd arc has length \(O(u+1)\).
+  The localization uses the hulls of paired ends, a component graph
+  of maximum degree two, and a covering count for the shorter side.
+  [Simultaneous control](work/astra63/cycle_turns.md) strengthens this
+  to deleting \(O(u)\) sites of total degree \(O(u)\) for absolute
+  bounded pathwidth and maximum degree. Edge-disjoint even cycles
+  using \(k\) chords in total have total length \(O(u+k)\).
+* [Odd trap equivalence](work/astra63/odd_trap.md). The odd counterpart
+  of the even-perimeter theorem is equivalent to nonexistence of a
+  finite bipartite dyadic-free graph with a spanning path having
+  at least one internal site, all internal degrees at least three.
+  A single such piece gives counterexamples of all sufficiently large
+  odd orders by cyclic composition with boundary identifications.
+  A smallest piece has 3-connected completion, ineffectively bounded
+  order \(k\) and \(3N-1\le2\lfloor k/2\rfloor\). No such piece is
+  known. The near-cubic 3-edge-connected corollary has its own
+  explicit exceptions in that file.
+* [One hub](work/astra63/one_hub.md), c09be5c, independently reviewed
+  subject to the physical expander input. In 3-connected graphs of
+  arbitrary degree, disjoint sufficiently long paths or cycles covering
+  all but a small constant fraction imply a linear lower bound on
+  every edge transversal of dyadics. [Exterior theorem](work/astra63/forest_exterior.md)
+  strengthens this. For sufficiently large 3-connected graphs and any
+  at most \(cn\) disjoint paths and cycles, either that lower bound holds
+  or at least \(cn\) disjoint theta graphs of bounded order lie outside.
+  A cactus exterior suffices. The optional width extension uses finite checks.
+* [Stars](work/astra63/exterior_stars.md) force a positive fraction of
+  chordless sites on each sufficiently long even cycle in a dyadic-free
+  graph at which every exterior neighbor with at least three cycle contacts
+  has them all in a short arc. [Exterior paths](work/astra63/perimeter_exits.md)
+  under the specified comparisons give, for fixed \(r\), linearly
+  many vertex-disjoint length-\(r\) paths from a disjoint family of
+  sufficiently long cycles, with all later sites off the family.
+  The count scales with total perimeter and assumes few low-degree
+  sites on that scale. The constant depends on \(r\).
+* [Quotient branching](work/astra63/branching_sites.md) uses the
+  two local tests. Even after few link deletions almost all original
+  branching sites lie on short quotient cycles, measuring the allowed
+  error in units of physical order. [Normal trees](work/astra63/normal_trees.md)
+  now include several simultaneous contractions, compatible arms for
+  overshoot and a varying-slot matching argument. Review the new
+  extensions before building further on them. Quotient cycle lengths
+  and physical lengths can be different.
+
+## Failed shortcuts and controls
+
+* [Absolute intervals](work/astra63/absolute_intervals.md) gives
+  additive data passing smaller ring tests but missing powers in
+  the full sum. [Four sockets](work/astra63/four-socket-controls.md)
+  defeats shortening based only on pairwise matchings. The
+  [terminal controls](work/astra63/terminal_comparison.md) explain why
+  separate witnesses may have incompatible dyadic scales. Preserve
+  multiplicities, coincident hosts, actual disjointness and parity.
+* [Two marked edges](work/astra63/two_mark_parity.md) do not always
+  admit a unit change. [Spacing](work/astra63/spacing_mean.md) uses
+  actual power costs. An arbitrary bounded arm cannot replace one.
+  Three extra bivalents already defeat the one-or-two difference
+  lemma on adjacent roots of a pentagon.
+* [Shore controls](work/shore_push/SpanningShoreRestart.md) obstruct
+  extraction from third incidences alone. The 348,840-site cubic
+  example has a 32-cycle. Avoiding 4, 8 and 16 is insufficient.
+  Width and rooted inward-side hypotheses remain essential. Neither
+  triangle-freeness nor a spanning path follows from the target.
+* [Geodesic signatures](work/astra63/geodesic_signatures.md) can be
+  paid for by internal cycles. An independent adjustment that a
+  shortening bypasses is lost. The reserve above protects choices
+  explicitly. No assertion here puts the reserve on every required
+  terminal path.
+
+## Continuation priorities, all open
+
+1. **Localize exact interpolation at the scale of a terminal path.**
+   Work in \(H-q\), keeping a compatible return through \(q\).
+   Use the exterior inequality and simultaneous paths in
+   [perimeter_exits](work/astra63/perimeter_exits.md) to search for
+   disjoint re-entry passages, or force a smaller comparison. Record
+   the actual support before shortening. The missing lemma must either
+   give an even passage interval containing \(D-2\) or supply a
+   different forced physical dyadic. The external paths currently
+   need neither return nor have compatible lengths. A proof only for
+   arbitrarily large order would still need a finite-order bridge.
+2. **Several paths and contacts, unfinished at suspension.**
+   For disjoint paths, take each path with its internal chords and
+   count interpath contact sites \(r\), uncovered sites \(u\), and
+   paths \(p\). A candidate bound on interpath contacts is
+   \(O(u+p^2)\), or \(O(u+p)\) if the path adjacency graph can be
+   controlled. Group contacts by path pair and relative parity.
+   The two extreme contacts give a two-jump even cycle when the
+   paired segments are disjoint. Try seeding the largest-component
+   argument of cycle_turns with all these hulls. The ordinary
+   within-path mutual graph has degree two. The number of seeds
+   and opposite hulls, tiny sides, shared hosts and coverage of
+   multiple paths all need proof.
+
+   A separate idea assumes \(r\gg p+u\). Mark consecutive contact
+   gaps on each path. The one-path exception count summed over paths
+   costs \(O(r+u)\). Try to show the gap lengths are tight in
+   contact count. If a positive fraction escape, separate short
+   gaps from gaps much longer than a slowly growing threshold.
+   Cluster short stretches, split overly long clusters, keep a
+   minimal star cover of the interpath contacts, and retain long
+   gaps as path edges. A simple even physical lift through mostly
+   long, internally chorded gaps should violate even-perimeter
+   closure. Audit parity in the lift, path simplicity, losses at
+   split clusters, deficient gaps, and whether the residual skeleton
+   really forces such a cycle. A cactus of odd cycles and heavy
+   centers are obstructions to a naive contraction. Even tightness
+   in count would not give finite mean. No bound from this paragraph
+   is an established result.
+3. [Hamilton-path draft](work/astra63/path_witness.md) targets a
+   bounded traceable one-defect comparison. Check the incident rigid
+   cells and unbounded rung costs. A least traceable witness uses
+   different minimality from \(N\). [Forest residues](work/astra63/forest_residues_unfinished.md)
+   records the period correction to \(2g\), the remaining alternating
+   case and the exact-slot and concentrated-fan gaps. Do not assume
+   the mixing assertion.
+4. For a negative route, a genuine bipartite trap from odd_trap
+   would suffice. Check the whole finite graph and every power
+   through its order independently. Failure to find a trap would
+   not rule out general obstructions. Avoid extending the private
+   path ladder solely to increment a cutoff.
+
+## Computational and formal records
+
+* [Marked proof](work/astra63/marked.md), computer-assisted and
+  independent of the email ladder. For triangle-free simple graphs
+  with minimum degree at least three, a root of degree \(d\), an
+  incident edge \(rw\) and \(n-1\le3d+8\), a square or octagon
+  avoiding \(rw\) exists. [Incidence trees](work/astra63/incidence.md)
+  reduce to \(3\le d\le6\). Both symmetry settings closed all four
+  degrees. [Independent implementation](work/astra63/independent/README.md)
+  covered 55 degree and excess cases through seven. See also the
+  [quick receipt](work/astra63/quick_receipt.txt). For unrestricted
+  triangles use [the other local bounds](work/astra63/four_d.md).
+* The original named P15 archive was unavailable. Private reconstruction
+  from the December 12 reports is Erdos64_P15_verified.tar.gz with
+  SHA-256 b7693cf188d3a7ef5a5a1fbc6a5edd20174822b4463c3eec41fc96914f4de354.
+  The workspace copy is under /workspace/shared/downloads. Private
+  originals and links are indexed by /workspace/erdos64_private/INDEX.md.
+  The [public evidence summary](work/astra63/sources.md) and receipts
+  travel with Git. P14 was the newest reported branch. P14 through
+  P16 probes matched. P15, P17 and P22 residual stages were replayed.
+  P15 had 12,018 masks, 8,536 degree trees and 10,561 distinct
+  residuals with both passes, zero unresolved. The 31 forced-label
+  conflicts are separate from the 157 distance conflicts. Maximum
+  primary calls were 269 against 12,000. Neither P14 nor P16 exterior
+  work nor the entire earlier induction was freshly verified.
+  No remaining campaign step requires those reruns.
+* For an integrity replay in an extracted private P15 directory use
+  CPython 3.12.14 with assertions enabled. Follow CHECKPOINT.txt.
+  The full run used 4, 4, 3 and 4 workers respectively on four CPUs
+  with 16 GiB. Coverage followed both exterior passes.
+
+~~~sh
+sha256sum -c HANDOFF.sha256
+sha256sum -c SHA256SUMS
+sha256sum -c reference_logs.sha256
+python3 coverage.py
+python3 -B check_residuals.py 15 .
+python3 -B verify_bare.py 15 saturated_p15_probe.log --scan
+~~~
+
+For public replays from the repository root, see also the
+[comparison dependency order](work/astra63/third_margin.md#replays)
+and the replay section in the result map. Use Bash, Python 3 with
+assertions, and a C++20-capable g++. Keep scratch binaries outside Git.
+
+~~~sh
+cd Research/Erdos64/work/astra63
+set -eo pipefail
+scratch=$(mktemp -d)
+g++ -std=c++20 -O3 -Wall -Wextra marked.cpp -o "$scratch/marked"
+python3 check_small.py "$scratch/marked"
+for sym in 1 0; do
+  for d in 3 4 5 6; do "$scratch/marked" "$d" 11 0 "$sym"; done
+done
+~~~
+
+The [pinned journal replay](work/shore_push/detour_replay/README.md)
+records the Lean equivalence to a strict two-bivalent detour, with
+distinct reachable terminals and no cap-connectivity requirement.
+Its December 4 transcript lists only propext, Classical.choice and
+Quot.sound for the audited declarations and adapters. The exact
+upstream type was compared in the journal environment. The detour
+itself is open. No replay was initiated during suspension.
+
+**Bottom line.** Exact interpolation works on almost fully chorded
+paths, and missing chords have strong structural consequences. The
+unrestricted obstacle is to turn exterior incidences of a potentially
+sublinear terminal path into compatible length choices at the right
+absolute position. That is where a future restart should begin.

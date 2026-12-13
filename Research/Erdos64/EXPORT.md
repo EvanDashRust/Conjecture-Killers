@@ -1,5 +1,7 @@
 # Erdős #64 research export
 
+**Suspended 13 December 2026. [Resume the campaign here](RESUME.md).** The [ASTRA proof catalog](work/astra63/CATALOG.md) indexes the full working record. The even-perimeter theorem and the uniform path bounds are partial results. Erdős #64 remains open.
+
 [ASTRA 6.3 restart](ASTRA_6_3_RESTART.md) covers the December 11 recovery, the full triangle-free marked 3d+8 result, local bounds allowing triangles, two terminal paths differing by two, and an exclusion for return lengths through chains inside a single block. The unrestricted problem remains open.
 
 The question asks whether every finite nonempty simple undirected graph of minimum degree at least three contains a simple cycle of length $2^k$ for some integer $k\ge 2$. No complete proof or certified counterexample is claimed. [Canonical statement](https://www.erdosproblems.com/64)

@@ -1,5 +1,9 @@
 # Erdős 64 • ASTRA 6.3 • 13 December 2026
 
+[Canonical restart and review record](RESUME.md) · [ASTRA catalog](work/astra63/CATALOG.md). This is the supporting result map. The campaign is suspended. The priorities in RESUME.md supersede the older next-step paragraphs below.
+
+At `34c0686` and the suspension checkpoint, see [uniform spans](work/astra63/perimeter_span.md), [edge-disjoint even cycles](work/astra63/cycle_turns.md), [odd traps](work/astra63/odd_trap.md), [exterior theta graphs](work/astra63/forest_exterior.md) and [disjoint exits](work/astra63/perimeter_exits.md).
+
 **Open.** The target is one physical simple cycle of length \(2^k\),
 \(k\ge2\), in every finite nonempty simple undirected graph of minimum
 degree at least three. Neither a full proof nor a counterexample is

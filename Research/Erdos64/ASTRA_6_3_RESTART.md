@@ -8,7 +8,19 @@ is on main. See [source reconciliation](work/astra63/sources.md).
 The private evidence index and original reports are outside Git.
 No new result below is Lean-certified.
 
-**Unconditional large-order case.** In a finite simple
+**Even perimeters.** At arbitrary degrees, every sufficiently
+long simple **even** cycle with chords at all but a sufficiently
+small constant fraction of its sites [forces a dyadic](work/astra63/even_perimeter.md).
+This includes all sufficiently large Hamiltonian graphs of even
+order and minimum degree three. In a dyadic-free path with chords
+at all but sublinearly many sites, spans are tight and all
+same-parity terminal lengths from \((1/2-1/320)m\) through
+\((1-\epsilon)m\) occur for fixed \(\epsilon>0\), eventually.
+Here \(m\) counts path edges. Uses [one surviving line](work/astra63/single_line.md)
+and [distance surplus](work/astra63/diameter_surplus.md).
+The latter needs only exclusion of squares and octagons.
+
+**Unconditional large-order case.** At `c09be5c`, in a finite simple
 3-connected graph, a packing of sufficiently long paths and
 cycles covering all but a sufficiently small fraction of sites
 forces [a linear lower bound](work/astra63/one_hub.md#almost-spanning-paths-remove-every-degree-restriction)

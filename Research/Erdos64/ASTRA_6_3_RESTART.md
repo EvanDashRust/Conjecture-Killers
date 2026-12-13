@@ -171,21 +171,15 @@ into bounded components by deleting at most \(\eta N\) vertices.
 This permits arbitrary degrees. The bound on component order
 depends on \(\eta\).
 
-**Terminal intervals.** At `dd40451`, for fixed maximum degree a sufficiently
-large connected dyadic-free graph below \(N\) with two
-specified terminals of degree at least two, all others at
-least three, has [arbitrarily prescribed finite runs](work/astra63/terminal_progressions.md)
-of step two in both parities. This yields long even runs through
-the defect, or each prescribed edge in the cubic branch,
-at sufficiently large minimum order. Key ingredients are
-[a cycle through many marked edges](work/astra63/many_marked_edges.md)
-in arbitrary 3-connected graphs with uniformly integrable
-degrees and positive mark density, a parity-preserving
-rerouting for sparse expansions, and the
-[bounded skeleton argument](work/astra63/canopy.md).
-[Two hubs](work/astra63/marked_hubs_counterexample.md) refute
-a naive extension of the marking argument. Neither the start
-nor the relative width of the runs is controlled.
+**Terminal intervals.** [Both parities at arbitrary degree](work/astra63/terminal_runs.md)
+supersedes the [bounded-degree argument](work/astra63/terminal_progressions.md)
+at `dd40451`. For every fixed \(m\), in sufficiently large connected
+dyadic-free graphs of order below \(N\) with two specified terminals
+of degree at least two, all others at least three, the terminal
+lengths have \(m+1\) terms in steps of two of **each** parity.
+Each run can keep the same first and last edges. The two starts
+and the threshold are uncontrolled. There is also a local
+two-site formulation independent of \(N\).
 
 **Two rails.** [Endpoint counting](work/astra63/power_columns.md)
 forces quadratic total cost for private even power crossings at
@@ -214,21 +208,23 @@ from the full sum. It has no asserted physical realization.
 for the unit difference below \(N\). In particular every angle
 in the least cubic branch has consecutive cycle lengths.
 
-**Unbounded degrees.** For the terminal runs in both parities
-use [minimal failure descent](work/astra63/marked_skeleton_limit.md#why-a-lowest-dense-node-has-bounded-substitutions).
-Sparse exceptions admit [short paths of each attainable parity](work/astra63/hub_progressions.md)
-and [bounded substitutions](work/astra63/dense_hub_progressions.md)
-allow dense exceptions. Three-track descent bounds the sizes of
-groups off the remaining bare one-ended infinite block.
-[Small connected subgraphs containing the hubs](work/astra63/compact_spine.md)
-now handle changes on double rays of gcd one or two even with
-only two disjoint rays. These arguments use all bounded one-defect
-comparisons including after restoring the common apex.
+**Key proof.** At `21bd123` the [sparse](work/astra63/hub_progressions.md)
+and [bounded substitution](work/astra63/dense_hub_progressions.md)
+reductions and [one escape](work/astra63/compact_spine.md)
+handle gcd one or two. Now a larger modulus in the bounded-group
+limit forces [large pieces](work/astra63/large_congruent.md),
+[unbounded independent changes](work/astra63/zigzag_choices.md)
+and [positive density](work/astra63/ratio_route.md) on a single
+path. The [residue and spacing tests](work/astra63/nonbare_path.md)
+force a dyadic with two private arms, excluding that limit.
+The [rigid result](work/astra63/spare_rigid.md) allows sublinearly
+many exceptional links. Marked limits require the indicated
+finite comparisons even after restoring the common apex.
 
 **Next.** Align the progressions with a power by controlling the
 return through finite overlap classes. Control the lengths
-across the small separators. The one-ended marked block and the
-missing reduction to 3-connectivity remain obstacles.
+across the small separators. Use fixed incidences in large finite groups to close
+physical cycles at the actual hubs.
 [Disjoint escapes](work/astra63/cycle_escapes.md) from long cycles
 give no control yet of the joining paths.
 For a single large block study [geodesic contractions](work/astra63/geodesic_signatures.md).

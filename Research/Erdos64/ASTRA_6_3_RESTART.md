@@ -234,10 +234,27 @@ occur in linearly many bounded edge-disjoint supports at
 sufficiently large minimum order. Two sites per support can
 be shared. The proof uses fixed incidences at actual hubs.
 
-**Next.** Control the absolute location of runs. Eliminate
-the double ray of finite blocks in a stationary distance
-strip by closing many whole blocks against an exterior
-connecting forest and counting outside edges.
+**Distance and gaps.** The [connecting forest](work/astra63/short_forests.md)
+has sublinear total order for arbitrary sublinear terminal sets,
+even after sublinear vertex deletions. [Short routes](work/astra63/short_routes.md)
+handle edge deletions, further bounded faults and unsigned linkages.
+[Signed routes](work/astra63/short_signed_routes.md) give a sublinear
+cycle through two prescribed edges of **each** attainable parity.
+The [path theorem](work/astra63/path_mesh.md) shortens **every**
+linear simple path by a positive even amount with sublinear edge
+symmetric difference, keeping any fixed number of protected
+items, possibly reversed. Hence gaps between successive lengths
+of fixed parity are sublinear. These asymptotic results assume
+2-connectivity, dyadic exclusion, sublinear bivalents and the two
+local tests in the forest statement. They apply at sufficiently
+large minimum order, with no effective threshold here. In the
+unmarked unimodular limit [one edge](work/astra63/edge_anchor.md)
+can be fixed arbitrarily for the cycle runs in an infinite block.
+
+**Next.** Place a dyadic in the sublinear gaps. Seek dense bounded
+changes of gcd one or two on a near-target path. A change must
+avoid every other visit of that path to the same region. Also
+handle orders with only sublinear circumference.
 For a single large block study [geodesic contractions](work/astra63/geodesic_signatures.md).
 With a genuine defect, \(r\) chosen nontriangle edges on a
 terminal geodesic and \(d-r\ge3\), one obtains at least \(r+3\)
@@ -273,20 +290,11 @@ triangles and \(s=d-t\). Large graphs of low maximum degree escape
 these counts. [The width-eight results](work/shore_push/vivian_replay/TerminalFifteenSiteAncestors.md)
 still need the rooted inward-side and triangle hypotheses.
 
-**Relative gaps, December 12.** The [longest terminal path comparison](work/astra63/unrestricted_gap.md)
-now covers **arbitrary degrees and triangles** in the least graph and
-its terminal deletion. A longest path between specified ends of
-linear size has a shorter alternative within any fixed relative
-error for sufficiently large order. [Two moving groups](work/astra63/moving_feet.md)
-and [shared-endpoint counts](work/astra63/hub_gap.md) remove the
-degree bound. [Reversed rungs](work/astra63/reversed_rungs.md)
-would require diverging mean length. The [parity refinement](work/astra63/parity_gap.md) applies
-even to the longest path of a specified parity and preserves it.
-The [fixed-residue argument](work/astra63/modulus_gap.md) now works at
-**any** linear path. For fixed modulus and any fixed number of desired
-distinct lengths, either that many nearby shorter lengths in the same
-class occur, or a bounded-step progression from the path extends
-linearly **upwards**. No exact saving follows. In a unit-spoke
+**Residues.** The earlier [fixed-residue argument](work/astra63/modulus_gap.md)
+works at any linear path at minimum order. For fixed modulus
+and fixed count, either that many nearby shorter lengths in the
+same class occur, or a bounded-step progression from the path
+extends linearly upwards. No exact saving follows. In a unit-spoke
 three-rail configuration of mean span \(K\ge1\), [finite counting](work/astra63/discrete_scales.md)
 forces all but \(O((1+\log K)^2)\) powers up to the column count.
 The existence of the configuration in a general graph is open. A separate [modulo-four test](work/astra63/rigid_routes.md)

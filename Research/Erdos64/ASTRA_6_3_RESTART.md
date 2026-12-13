@@ -8,6 +8,20 @@ is on main. See [source reconciliation](work/astra63/sources.md).
 The private evidence index and original reports are outside Git.
 No new result below is Lean-certified.
 
+**Unconditional large-order case.** In a finite simple
+3-connected graph, a packing of sufficiently long paths and
+cycles covering all but a sufficiently small fraction of sites
+forces [a linear lower bound](work/astra63/one_hub.md#almost-spanning-paths-remove-every-degree-restriction)
+on the size of **every** edge set meeting all dyadic cycles.
+In particular this covers all sufficiently large 3-connected
+graphs with a Hamilton path at arbitrary degrees. Any fixed
+positive covered fraction suffices if degrees are bounded
+except at one site. The constants are ineffective. With
+2-connectivity the [transfer](work/astra63/packing_transfer.md)
+instead uses explicit local tests or the small-counterexample
+alternative. There is no reduction of general #64 to this
+packing hypothesis.
+
 **Current result.** Write \(N\) for the least order of a dyadic-free
 graph with at most one bivalent vertex, all others of degree at least
 three. At `e5b90fb` the [three-edge margin](work/astra63/full_third.md)
@@ -234,7 +248,7 @@ occur in linearly many bounded edge-disjoint supports at
 sufficiently large minimum order. Two sites per support can
 be shared. The proof uses fixed incidences at actual hubs.
 
-**Path packing, 13 December.** At sufficiently large one-defect
+**Path packing, 13 December.** At `fd9973d`, for sufficiently large one-defect
 minimum order, [every disjoint packing of long paths](work/astra63/no_lines.md)
 covers less than any prescribed fraction of the vertices.
 The length threshold and the required minimum order depend on
@@ -255,6 +269,12 @@ The [separate recurrence proof](work/astra63/recurrent_speed.md)
 does not require fragmentation. In an unmarked infinite block
 [one edge](work/astra63/edge_anchor.md) can be fixed arbitrarily
 for the separated cycle runs.
+
+**Consequences.** [Large separations](work/astra63/large_three_cuts.md)
+of bounded size use only a sublinear set of sites and edges
+in total. [Normal spanning trees](work/astra63/normal_trees.md)
+give a common ordered ancestor path for all exits of each
+residual component and simultaneous restrictions on power ears.
 
 **Next.** Handle path lengths sublinear in the ambient order.
 A simple path packed near a uniform root cannot be assumed.

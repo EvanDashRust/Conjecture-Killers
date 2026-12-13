@@ -171,7 +171,7 @@ into bounded components by deleting at most \(\eta N\) vertices.
 This permits arbitrary degrees. The bound on component order
 depends on \(\eta\).
 
-**Terminal intervals.** [Both parities at arbitrary degree](work/astra63/terminal_runs.md)
+**Terminal intervals.** At `56ae40e` [Both parities at arbitrary degree](work/astra63/terminal_runs.md)
 supersedes the [bounded-degree argument](work/astra63/terminal_progressions.md)
 at `dd40451`. For every fixed \(m\), in sufficiently large connected
 dyadic-free graphs of order below \(N\) with two specified terminals
@@ -221,12 +221,23 @@ The [rigid result](work/astra63/spare_rigid.md) allows sublinearly
 many exceptional links. Marked limits require the indicated
 finite comparisons even after restoring the common apex.
 
-**Next.** Align the progressions with a power by controlling the
-return through finite overlap classes. Control the lengths
-across the small separators. Use fixed incidences in large finite groups to close
-physical cycles at the actual hubs.
-[Disjoint escapes](work/astra63/cycle_escapes.md) from long cycles
-give no control yet of the joining paths.
+**Physical runs.** [One spare](work/astra63/spare_progressions.md)
+now gives both parity runs on growing path unions. In the
+cubic minimum this covers each angle, and crossing any
+nontrivial three-edge cut on two given edges even gives
+long intervals of consecutive integers. At arbitrary degrees
+[unbounded costs](work/astra63/spacing_mean.md) exclude
+two-ended unmarked infinite blocks under the two-site test.
+[Multiple separated runs](work/astra63/run_packing.md) of
+consecutive even cycle lengths through the same edge now
+occur in linearly many bounded edge-disjoint supports at
+sufficiently large minimum order. Two sites per support can
+be shared. The proof uses fixed incidences at actual hubs.
+
+**Next.** Control the absolute location of runs. Eliminate
+the double ray of finite blocks in a stationary distance
+strip by closing many whole blocks against an exterior
+connecting forest and counting outside edges.
 For a single large block study [geodesic contractions](work/astra63/geodesic_signatures.md).
 With a genuine defect, \(r\) chosen nontriangle edges on a
 terminal geodesic and \(d-r\ge3\), one obtains at least \(r+3\)

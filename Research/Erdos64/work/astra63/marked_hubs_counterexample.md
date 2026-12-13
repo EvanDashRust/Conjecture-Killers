@@ -101,3 +101,75 @@ a single piece. This proves the bound of twelve.
 In particular restricting the marked degree at each
 vertex does not address this obstruction. The high
 degrees in this example are entirely on unmarked edges.
+
+## Cost of trying to realize the marks by physical terminal pieces
+
+In fact this obstruction cannot use bounded genuine
+substitutions under the hypotheses of
+[the dense expansion argument](marked_skeleton_limit.md#bounded-terminal-pieces).
+Write \(b_i\) for the total number of new interior vertices
+on the three links in piece \(i\), including its attaching
+link. After replacing each marked edge by such a link,
+retain the bare graph except for \(e\). Suppose the result
+is dyadic-free and has order below the
+[one-defect minimum](terminal_comparison.md). Then
+\[
+                         \sum_i b_i\ \ge\ n^2/18-6n.
+\]
+
+For a given index delete \(x_i\) and both hubs, keeping
+only the remainder of its piece and its attaching link.
+This is connected, by connectivity after removing one
+pole of a link. Restore the two edges to the hubs with
+a **common** new end \(z\), and restore \(x_i\) with its
+incidences into the attaching link. All sites except
+\(x_i,z\) now have degree at least three. A dyadic in
+this graph must pass through \(z\), giving a passage
+from \(A\) to \(B\) of dyadic length. Call this an exceptional index.
+
+Choose an index with no such dyadic in the restored
+graph. Then there is an arm of power length from \(x_i\)
+to one of \(A,B\) with interior private to this index.
+Indeed, if there is no common neighbor of \(x_i,z\)
+identify them. The merger has degree at least three
+and a forced dyadic opens to the required arm. A common
+neighbor already gives an arm of length two. An arm
+costs at most \(b_i+6\). In fact it may be directed
+to \(A\) at the **same** cost. Reflect the five sites
+by \(p_j\mapsto p_{6-j}\). This fixes the attaching
+site and exchanges the two hub incidences. The marked
+chords \(p_1p_5,p_2p_4\) each map to themselves with
+ends exchanged. Reverse the traversal inside any used
+chord, retaining its length. The private interiors
+ensure that this gives a simple path even if the
+substituted networks have no automorphisms.
+
+For indices at which the restored graph does have a
+dyadic, the resulting \(A,B\) passages have distinct
+lengths, since equal powers give a physical dyadic
+cycle through the two private interiors. Therefore
+if there are \(k\) such indices then their total cost
+is at least \(4(2^k-1)\). Every such cost is at most \(b_i+6\). If \(k>n/8\),
+this already proves the bound. It suffices to consider
+\(n>108\), and \(4(2^{n/8}-1)>n^2/18\) there by
+monotonicity of \(2^{n/8}/n^2\).
+
+Otherwise discard index one since \(e=x_1x_2\) is
+absent. Take all \(r\ge n-k-1\) remaining nonexceptional
+columns and the arms just obtained to \(A\), of costs \(c_i\).
+They are private off the unit path \(x_2,\ldots,x_n\).
+Apply the [power-column count](power_columns.md#counting-with-both-ends-of-a-distance-interval)
+with these holes. For each power \(K\), counting the
+costs by their comparison with \(K\), inequality (1)
+there gives
+\[
+               2p_{>K}+p_K\ge 2r-(n-1)-2K+2.
+\]
+Put \(s=2r-(n-1)\), multiply by \(K\) and sum over powers
+up to the largest one at most \(s/2\). The same proof
+of (2) there gives \(\sum c_i\ge s^2/9\). Indeed the
+left side summed is at most
+\(3\sum c_i-2r\), and \(r\ge s\) only improves
+the estimate for \(s\) full columns. Since \(s\ge3n/4-1\)
+and \(n>108\), this gives at least \(n^2/18\). In both cases
+\(\sum_i (b_i+6)\ge n^2/18\), as required.

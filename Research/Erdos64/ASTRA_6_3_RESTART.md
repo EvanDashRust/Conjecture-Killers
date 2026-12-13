@@ -1,4 +1,4 @@
-# Erdős 64 • ASTRA 6.3 • 12 December 2026
+# Erdős 64 • ASTRA 6.3 • 13 December 2026
 
 **Open.** The target is one physical simple cycle of length \(2^k\),
 \(k\ge2\), in every finite nonempty simple undirected graph of minimum
@@ -202,13 +202,28 @@ This written argument supersedes the search through order 23.
 [A unit alone fails](work/astra63/two_mark_parity.md), even
 at high girth in cubic graphs.
 
-**Unit changes.** [The peripheral argument](work/astra63/unit_passage.md)
+**Unit changes.** At `0ce774f` [the peripheral argument](work/astra63/unit_passage.md)
 gives consecutive terminal lengths in the comparison class,
 and arbitrarily long consecutive intervals for growing rigid
 skeletons with uniformly integrable degrees and at least one
 expanded link. An [arithmetic obstruction](work/astra63/absolute_intervals.md)
 satisfies every smaller ring test yet omits exactly the powers
 from the full sum. It has no asserted physical realization.
+
+[One spare bivalent](work/astra63/spare_unit.md) is now allowed
+for the unit difference below \(N\). In particular every angle
+in the least cubic branch has consecutive cycle lengths.
+
+**Unbounded degrees.** For the terminal runs in both parities
+use [minimal failure descent](work/astra63/marked_skeleton_limit.md#why-a-lowest-dense-node-has-bounded-substitutions).
+Sparse exceptions admit [short paths of each attainable parity](work/astra63/hub_progressions.md)
+and [bounded substitutions](work/astra63/dense_hub_progressions.md)
+allow dense exceptions. Three-track descent bounds the sizes of
+groups off the remaining bare one-ended infinite block.
+[Small connected subgraphs containing the hubs](work/astra63/compact_spine.md)
+now handle changes on double rays of gcd one or two even with
+only two disjoint rays. These arguments use all bounded one-defect
+comparisons including after restoring the common apex.
 
 **Next.** Align the progressions with a power by controlling the
 return through finite overlap classes. Control the lengths

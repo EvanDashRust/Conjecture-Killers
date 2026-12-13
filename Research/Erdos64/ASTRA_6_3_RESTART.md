@@ -234,27 +234,30 @@ occur in linearly many bounded edge-disjoint supports at
 sufficiently large minimum order. Two sites per support can
 be shared. The proof uses fixed incidences at actual hubs.
 
-**Distance and gaps.** The [connecting forest](work/astra63/short_forests.md)
-has sublinear total order for arbitrary sublinear terminal sets,
-even after sublinear vertex deletions. [Short routes](work/astra63/short_routes.md)
-handle edge deletions, further bounded faults and unsigned linkages.
-[Signed routes](work/astra63/short_signed_routes.md) give a sublinear
-cycle through two prescribed edges of **each** attainable parity.
-The [path theorem](work/astra63/path_mesh.md) shortens **every**
-linear simple path by a positive even amount with sublinear edge
-symmetric difference, keeping any fixed number of protected
-items, possibly reversed. Hence gaps between successive lengths
-of fixed parity are sublinear. These asymptotic results assume
-2-connectivity, dyadic exclusion, sublinear bivalents and the two
-local tests in the forest statement. They apply at sufficiently
-large minimum order, with no effective threshold here. In the
-unmarked unimodular limit [one edge](work/astra63/edge_anchor.md)
-can be fixed arbitrarily for the cycle runs in an infinite block.
+**Path packing, 13 December.** At sufficiently large one-defect
+minimum order, [every disjoint packing of long paths](work/astra63/no_lines.md)
+covers less than any prescribed fraction of the vertices.
+The length threshold and the required minimum order depend on
+the fraction. This includes cycles and permits arbitrary degrees.
+The precise asymptotic statement assumes 2-connectivity, dyadic
+exclusion, sublinear bivalents and two bounded local tests.
+No effective size bound follows. The earlier sublinear gaps
+in [linear paths](work/astra63/path_mesh.md) at `b6a4217` are
+therefore superseded. The [connecting forest](work/astra63/short_forests.md)
+excludes [double chains](work/astra63/no_chains.md).
+[Marked components](work/astra63/local_reservoir.md#the-line-event-cannot-have-marks)
+cannot carry a stationary system of disjoint double rays.
+On the remaining one-ended event [metric speed](work/astra63/line_speed.md)
+is positive and [private switches](work/astra63/diffuse_unbounded.md)
+force a physical dyadic via a balanced clique subdivision.
+This uses [fragmentation](work/astra63/hyperfinite.md).
+The [separate recurrence proof](work/astra63/recurrent_speed.md)
+does not require fragmentation. In an unmarked infinite block
+[one edge](work/astra63/edge_anchor.md) can be fixed arbitrarily
+for the separated cycle runs.
 
-**Next.** Place a dyadic in the sublinear gaps. Seek dense bounded
-changes of gcd one or two on a near-target path. A change must
-avoid every other visit of that path to the same region. Also
-handle orders with only sublinear circumference.
+**Next.** Handle path lengths sublinear in the ambient order.
+A simple path packed near a uniform root cannot be assumed.
 For a single large block study [geodesic contractions](work/astra63/geodesic_signatures.md).
 With a genuine defect, \(r\) chosen nontriangle edges on a
 terminal geodesic and \(d-r\ge3\), one obtains at least \(r+3\)

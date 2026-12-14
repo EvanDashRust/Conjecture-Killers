@@ -1,7 +1,13 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
-**Suspended by request on 13 December 2026 UTC. Open.** No active job
-or automatic restart is required. Work on the branch
+**Resumed 14 December 2026 UTC. Open.** [Interpath contacts](work/astra63/interpath_contacts.md)
+proves the absolute O(u+p) contact bound in continuation item 2 below, including
+unbounded adjacency and multiplicity. [Terminal exterior path cost](work/astra63/terminal_exterior_path_cost.md)
+gives exact interpolation at the scale of one prescribed path when the exterior
+path-cover cost is sublinear in that length. [Dense port controls](work/astra63/dense_port_controls.md)
+show why bounded disjoint connector prices alone can fail. These are written
+results with the inherited dependencies, without a new Lean replay.
+The December 13 suspension record follows. Work on the branch
 **research/erdos64-astra63** of EvanDashRust/Conjecture-Killers.
 The starting main revision was becce34c9485c3251fa008afb5a635cc0b16041d.
 The last checkpoint before suspension was 34c0686. Use the tip including

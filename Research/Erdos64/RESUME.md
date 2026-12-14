@@ -7,6 +7,20 @@ gives exact interpolation at the scale of one prescribed path when the exterior
 path-cover cost is sublinear in that length. [Dense port controls](work/astra63/dense_port_controls.md)
 show why bounded disjoint connector prices alone can fail. These are written
 results with the inherited dependencies, without a new Lean replay.
+
+A [geodesic separator alternative](work/astra63/geodesic_separator_alternative.md)
+now supplies a return guarantee in H−q, in arbitrary degree. If the longest
+terminal path is at most (3−η) times the distance d, there are order
+d/log(2d) physical returns to a geodesic with mutually disjoint interiors
+(with boundedly many low-degree vertices and growing d). Tips can repeat
+across returns. The proof assigns private arms or power-length passages to
+the pieces behind an exterior transversal and bounds the latter by price.
+The [component rank calculation](work/astra63/geodesic_exterior_rank.md)
+shows that under the stated cubic hypotheses each geodesic exterior
+component has at least two independent cycles. Two separate finite checks
+handle the last unicyclic case. The outstanding step is to align the
+physical lengths and contact order, or to use a near-triple detour to
+obtain an exact target length. No complete resolution follows.
 The December 13 suspension record follows. Work on the branch
 **research/erdos64-astra63** of EvanDashRust/Conjecture-Killers.
 The starting main revision was becce34c9485c3251fa008afb5a635cc0b16041d.

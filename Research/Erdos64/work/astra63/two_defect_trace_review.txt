@@ -1,0 +1,3 @@
+all physical itinerary families match: 41
+lower control degree counts {2: 2, 3: 104} width-three elimination checked, terminal distance 16 C4/C8/C16 absent by paired half-paths; C32 checked
+physical marked transfers and seeds: 224 61

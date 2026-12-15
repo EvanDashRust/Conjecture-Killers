@@ -1,0 +1,6 @@
+core 4 remaining rooted tile words [((5, (1, 0), 1), 3), ((6, (0, 1), 0), 3), ((6, (2, 0), 0), 1)]
+core 8 remaining rooted tile words [((10, (2, 0), 2), 3), ((13, (1, 2), 1), 5)]
+core 16 remaining rooted tile words []
+core 32 remaining rooted tile words [((64, (0, 16), 0), 1)]
+eight-cycle core, actual forced-chord witnesses {'C8': 3, 'path6': 5}
+106-site control: every vertex deletion connected, red distance 16, no C4/C8/C16, physical C32 and red path 30

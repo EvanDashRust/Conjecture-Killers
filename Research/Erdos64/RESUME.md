@@ -1,5 +1,8 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+[The sharp two-defect width-three theorem](work/astra63/two_defect_width_three.md) excludes an entire detour witness class, with a 106-site sharpness graph and independent fixed-point replay. [The area bound](work/astra63/partial3_density.md) controls any partial 3-tree by its number of deficient sites. [Unrestricted tetrahedron packing](work/astra63/unrestricted_tetrahedron_packing.md) applies it to arbitrary degrees; the unresolved step is simultaneous physical routing through the packed models. [Minimum-model exchanges](work/astra63/least_width_model_ears.md) and the [bivalent-neighbor criterion](work/astra63/bivalent_full_coverage.md) isolate further restrictions.
+
+
 [Local expansion below width four](work/astra63/width_three_local_expansion.md) forces Omega(n/log n) disjoint physical width-four models in a cyclically 4-edge-connected cubic graph without C4,C8,C16. The arbitrary-degree four-vertex-connected form gives a strong vertex boundary for every induced partial 3-tree. [Eleven-atom two-ended closure](work/astra63/small_torso_sharp_corridor.md) routes a dyadic while avoiding both uncontrolled ends; an explicit clean ten-atom tube is sharp. [Four-contact end classification](work/astra63/cyclic_four_width_end.md) gives edge-avoiding C4 or C8 for cyclically 4-edge-connected cubic partial 4-trees. [Four-cut minor caps](work/astra63/cyclic_four_cut_caps.md) retain port geometry in actual irreducible cubic minors. The 15-site rooted partial-3-tree bound now holds without any surrounding host connectivity, by the 208-case check at the end of partial3_general.md. The mathematical gap is controlling physical lengths across the larger cores.
 
 

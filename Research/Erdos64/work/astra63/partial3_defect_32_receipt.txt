@@ -1,0 +1,12 @@
+transfer templates 224 seeds 61
+round 0 effective types 54
+round 1 effective types 253
+round 2 effective types 320
+round 3 effective types 382
+round 4 effective types 413
+round 5 effective types 423
+round 6 effective types 424
+round 7 effective types 425
+round 8 effective types 426
+round 9 effective types 427
+closed; no degree-feasible clean root

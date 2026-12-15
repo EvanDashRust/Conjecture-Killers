@@ -1,0 +1,12 @@
+round 0 orbit representatives 54
+round 1 orbit representatives 253
+round 2 orbit representatives 320
+round 3 orbit representatives 382
+round 4 orbit representatives 413
+round 5 orbit representatives 423
+round 6 orbit representatives 424
+round 7 orbit representatives 425
+round 8 orbit representatives 426
+round 9 orbit representatives 427
+all 5256 degree-feasible oriented final edge closures hit
+all 684 different non-killed final transition images covered

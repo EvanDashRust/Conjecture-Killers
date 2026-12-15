@@ -1,0 +1,25 @@
+# Two-ended replay for unrestricted degrees in a width-three graph
+
+The [two-ended arm calculation](Partial3StripReach.cs) implies an absolute linear area bound for a finite simple graph H of treewidth at most three without C4/C8/C16/C32, in terms of d, its number of sites of degree below three. No connectivity or maximum-degree assumption on H is needed.
+
+For n>=4 use a smooth 3-tree completion on the same sites and root its decomposition tree. Normalize consecutive coincident faces, mark the root and the home (highest) bag of every deficient vertex. Take the minimal subtree containing these marks. Off this core all introduced sites have their full degrees. At each core bag, group all offshoots on the same face by parallel joining; the ordinary unrestricted three-site rank bound gives at most 15 introduced sites in each such group. Exterior face edges are excluded when applying this rank test. In particular arbitrarily many branches attached along one face cannot evade the bound.
+
+On a run of unmarked unary bags take a central face and build the two arms **toward** it, reversing the original rooting on one half. A bag with distinct incoming and outgoing faces gives a star production with the old face designated. Any pure offshoot on its incoming face can be joined in parallel before that production, and one on its outgoing face after it. On the other two faces include their ordinary groups in the star itself. All operations belong to the same [224 marked-transfer matrices](two_defect_independent_review.md), now with minimum-degree-three forgets and one unchecked incoming state. Each bag supplies at least one operation. For an arm with more than 22 operations, only keep its last 22 towards the center; the discarded material becomes the unchecked far piece. Its three sites receive initial capped degree credits (3,3,3) and **no** paths. This handles parallel joins without identifying operation count with bag count.
+
+To check the virtual degree charging, each site's bags form a connected subtree. An actual deficient vertex present in a central or reversed-arm bag has its marked home outside the unmarked run. If such a vertex is forgotten while moving inward, it entered across the corresponding far face: if instead its home is on the central side, its bag subtree must reach the outgoing face and it cannot be forgotten at that step. When the deficient vertex survives to the center, its home is on at least one far side and it is carried from that far face to the center. A site of large true degree with missing incidents across a discarded far region is also in that far face if it still occurs in the retained arm. Cutting the operation sequence during a parallel join has the same boundary-credit property. At all affected forgets or final degree tests the credit alone reaches three. It contributes no price to a path or cycle. The central mask contains only the actual edges between the three central sites; neither half has included these edges. Apart from those central sites, the two constructed arms are disjoint. Rooting in the opposite direction reallocates true edges to the productions at their forgets but never creates another copy of a central edge.
+
+The [independent central checker](StripCentreReview.cs) uses the separate reach functions from `TwoDefectClosure.cs` and independently regenerated matrices from `two_defect_trace_review.py`. It constructs the central trace table physically: choose at most one passage in each arm, using private two- or four-edge probes for the avoiding/visiting-spare alternatives, and a subset of the real center edges. Require that the union be connected and degree two at each used physical site. A retained skeleton then contributes the actual pair prices and the actual number of selected center edges. Empty and double-visited center choices do not yield cycles. The 22nd frontier has 1,361 minimal arm states. Every one of the 926,841 unordered state pairs was tested under all six identifications; among pairs not already forcing a zero-added-edge cycle, every one of the 28,804 feasible center edge selections forced one. [Output](strip_centre_review.txt).
+
+Consequently a run has at most 43 bags. With k<=d+1 marks, contracting runs leaves at most 2k-1 marked or branching core bags. Restoring runs gives at most 44(2k-1) core bags; four ordinary face groups contribute at most sixty vertices per such bag. The smooth completion accounts for three more sites than bags, giving for instance
+
+    |V(H)| <= 3 + 61 * 44 * (2d+1).
+
+The constant has slack. The bounded small-order cases are automatic. Neither independent reach calculation nor these graph-level deductions constitute an end-to-end Lean check.
+
+Replay in PowerShell from this directory:
+
+```powershell
+python two_defect_trace_review.py --operators $env:TEMP/erdos64_two_defect_operators.txt
+& C:/Windows/Microsoft.NET/Framework64/v4.0.30319/csc.exe /nologo /optimize+ /main:StripCentreReview /out:$env:TEMP/StripCentreReview.exe TwoDefectClosure.cs StripCentreReview.cs
+& $env:TEMP/StripCentreReview.exe $env:TEMP/erdos64_two_defect_operators.txt
+```

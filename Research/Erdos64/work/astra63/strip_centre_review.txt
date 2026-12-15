@@ -1,0 +1,24 @@
+arm 1 raw 110 minimal 24
+arm 2 raw 1057 minimal 41
+arm 3 raw 2009 minimal 105
+arm 4 raw 2994 minimal 268
+arm 5 raw 4665 minimal 543
+arm 6 raw 6423 minimal 972
+arm 7 raw 8297 minimal 1472
+arm 8 raw 10154 minimal 2007
+arm 9 raw 12411 minimal 2397
+arm 10 raw 12971 minimal 2737
+arm 11 raw 12777 minimal 2969
+arm 12 raw 12489 minimal 3074
+arm 13 raw 11534 minimal 3166
+arm 14 raw 10844 minimal 3311
+arm 15 raw 10471 minimal 3419
+arm 16 raw 9684 minimal 3360
+arm 17 raw 8542 minimal 3143
+arm 18 raw 7187 minimal 2697
+arm 19 raw 5722 minimal 2285
+arm 20 raw 4675 minimal 1957
+arm 21 raw 3878 minimal 1654
+arm 22 raw 3080 minimal 1361
+all 926841 unordered pairs and 5561046 relative orientations screened
+surviving degree-feasible centre edge selections checked: 28804

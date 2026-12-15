@@ -21,6 +21,16 @@ component has at least two independent cycles. Two separate finite checks
 handle the last unicyclic case. The outstanding step is to align the
 physical lengths and contact order, or to use a near-triple detour to
 obtain an exact target length. No complete resolution follows.
+
+[Longest-path power placements](work/astra63/longest_path_power_placements.md)
+applies also to a longest path of prescribed parity: more than half its
+sites with exterior neighbors force many disjoint return interiors.
+[Finite groups at a typical tip](work/astra63/longest_path_private_groups.md)
+and [the coordinate limit](work/astra63/longest_path_coordinate_limit.md)
+exclude a bounded exterior transversal at positive exterior density if
+the shortest chord serving sites without exterior neighbors is tight.
+The [alternating-position control](work/astra63/alternating_fan_exclusion.md)
+checks the extremal half-density arrangement separately.
 The December 13 suspension record follows. Work on the branch
 **research/erdos64-astra63** of EvanDashRust/Conjecture-Killers.
 The starting main revision was becce34c9485c3251fa008afb5a635cc0b16041d.

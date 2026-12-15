@@ -1,5 +1,8 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+[Maximum terminal trees and D−2](work/astra63/terminal_steiner_budget.md). For a maximum tree joining all attachment sites of a component off the physical terminal cycle, any omitted component straddling a tree segment of length ≤L has *all* simple paths of length ≤4L². When the trees have linear total order, every such component can be restored at bounded cost on the terminal scale. A physical D−2 transit follows if only sublinear deficiency remains on long segments. This arbitrary-degree localization still needs a mechanism for the long segments or excessive forest order. [Matching-debt controls](work/astra63/matching_debt_controls.md) exclude using agreement of contracted exponents alone. Written graph arguments and finite checks, no new Lean replay.
+
+
 [Anchored tripod synchronization](work/astra63/anchored_tripod_synchronization.md) gives a way to shorten an actual dyadic terminal path by exactly two. For one unit-middle seed its two signed single-arm gains must be canceled by disjoint choices elsewhere. In particular abundant bounded cells with both signs force the physical dyadic through q, regardless of vertex degrees. [Independent traversal](work/astra63/anchored_tripod_check.py) shows that all alternate choices can instead lengthen the anchor even in a simple 2-connected four-port piece with every ordinary site cubic. The genuine degrees or minimum-order comparisons still have to force compatible compensation. The same test applies to a gap-two cycle forced by a contracted two-edge cut.
 
 

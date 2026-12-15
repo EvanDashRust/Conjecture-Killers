@@ -1,0 +1,7 @@
+t=2: all 7 simple matching completions; explicit witness and independent hub-cycle DFS passed
+t=4: all 4923 simple matching completions; explicit witness and independent hub-cycle DFS passed
+t=6, omissions=0: 128 seeded completions passed
+t=11, omissions=1: 128 seeded completions passed
+t=20, omissions=2: 128 seeded completions passed
+t=21, omissions=1: 128 seeded completions passed
+t=42, omissions=2: 128 seeded completions passed

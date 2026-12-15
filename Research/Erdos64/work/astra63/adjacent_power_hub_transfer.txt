@@ -1,0 +1,5 @@
+columns, formal states, allowed edges: 20 160000 249600
+rotation-invariant components (size, period, twist): [(4, 4, 1), (4, 4, 3)]
+two-leaf control: base 8 period 64 served 32 max physical price 1570
+two-leaf control: base 16 period 128 served 64 max physical price 3138
+two-leaf control: base 32 period 256 served 128 max physical price 6274

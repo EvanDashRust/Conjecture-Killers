@@ -1,0 +1,4 @@
+ordinary tree shapes: 28
+even assignments: 3018
+odd assignments: 2894
+available tripod centers: 5719

@@ -1,0 +1,3 @@
+cubic 3-connected host order 62 two far Petersen shores 18
+physical tube order 44 edges 63
+all simple cycle lengths of the physical tube [3, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20]

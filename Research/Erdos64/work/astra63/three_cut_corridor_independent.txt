@@ -1,0 +1,23 @@
+depth 1, canonical nonstandard outputs 751, minimal 80
+depth 2, canonical nonstandard outputs 1247, minimal 293
+depth 3, canonical nonstandard outputs 2127, minimal 757
+depth 4, canonical nonstandard outputs 2003, minimal 826
+depth 5, canonical nonstandard outputs 1173, minimal 512
+depth 6, canonical nonstandard outputs 494, minimal 244
+depth 7, canonical nonstandard outputs 158, minimal 93
+depth 8, canonical nonstandard outputs 46, minimal 29
+depth 9, canonical nonstandard outputs 14, minimal 8
+depth 10, canonical nonstandard outputs 3, minimal 1
+depth 11, canonical nonstandard outputs 0, minimal 0
+first sufficient central split: 11 = 3 + 8
+incompatible unresolved 5+5 selectors: 0,2,1
+  0 0 24
+  0 0 98
+  0 0 7384
+  0 0 29538
+  0 0 2030812
+  0 0 24
+  0 0 98
+  0 0 7384
+  0 0 29538
+  0 0 2030812

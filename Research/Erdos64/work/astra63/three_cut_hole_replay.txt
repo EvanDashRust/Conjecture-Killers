@@ -1,0 +1,12 @@
+distinct transfer operators 7906
+depth 1 nonstandard minimum profiles 80
+depth 2 nonstandard minimum profiles 293
+depth 3 nonstandard minimum profiles 757
+depth 4 nonstandard minimum profiles 826
+depth 5 nonstandard minimum profiles 512
+depth 6 nonstandard minimum profiles 244
+depth 7 nonstandard minimum profiles 93
+depth 8 nonstandard minimum profiles 29
+depth 9 nonstandard minimum profiles 8
+depth 10 nonstandard minimum profiles 1
+depth 11 nonstandard minimum profiles 0

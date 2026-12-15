@@ -1,0 +1,36 @@
+layers 1 orient-free lower states 19
+layers 2 orient-free lower states 22
+layers 3 orient-free lower states 28
+layers 4 orient-free lower states 37
+layers 5 orient-free lower states 52
+layers 6 orient-free lower states 65
+layers 7 orient-free lower states 80
+layers 8 orient-free lower states 89
+layers 9 orient-free lower states 84
+layers 10 orient-free lower states 73
+layers 11 orient-free lower states 60
+layers 12 orient-free lower states 46
+layers 13 orient-free lower states 35
+layers 14 orient-free lower states 25
+layers 15 orient-free lower states 19
+layers 16 orient-free lower states 14
+layers 17 orient-free lower states 8
+layers 18 orient-free lower states 4
+layers 19 orient-free lower states 1
+layers 20 orient-free lower states 0
+bound 8 layers 1 lower profiles 1
+bound 8 layers 2 lower profiles 4
+bound 8 layers 3 lower profiles 14
+bound 8 layers 4 lower profiles 27
+bound 8 layers 5 lower profiles 23
+bound 8 layers 6 lower profiles 9
+bound 8 layers 7 lower profiles 0
+4 4 0
+6 9 0
+8 18 0
+10 81 0
+12 514 0
+14 2849 0
+round 1 shapes 2 max interior 2 {'assembled': 135, 'eligible labelled completions': 6}
+round 2 shapes 2 max interior 2 {'assembled': 1503, 'eligible labelled completions': 6}
+weak-contact productions all force a dyadic 208

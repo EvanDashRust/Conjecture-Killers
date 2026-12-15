@@ -1,0 +1,2 @@
+order 10 completions of the fixed breadth-two tree 4 minimum eight-cycles avoiding any specified physical edge 7
+order 12 completions of the fixed breadth-two tree 136 minimum eight-cycles avoiding any specified physical edge 5

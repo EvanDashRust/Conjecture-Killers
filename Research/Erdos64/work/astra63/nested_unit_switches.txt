@@ -1,0 +1,7 @@
+Switch order, sockets, path and cycle lengths: 18, [4, 8], [2, 9, 11, 12, 14], [9, 11, 12, 14]
+Dyadic residue count, left and right sizes, sumset size: 11, 13, 945, 2047
+Selected stem extrema, one- and two-sided cost footprint sizes: 10, 2033, 65, 1381
+All transfer residue checks passed.
+Geodesic chunk d=42987, b=45047; 25 chunks; external cycle length range [1074701,1126201] inside a dyadic gap.
+Geodesic chunk d=42987, b=45047; 781 chunks; external cycle length range [33573629,35182489] inside a dyadic gap.
+Geodesic chunk d=42987, b=45047; 24978 chunks; external cycle length range [1073754265,1125208945] inside a dyadic gap.

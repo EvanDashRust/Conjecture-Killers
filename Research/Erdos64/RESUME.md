@@ -53,6 +53,15 @@ through distinct bounded K₄ subdivisions. Each offers a bounded nonzero
 change in physical length between its actual entry and exit. Their stems
 may be long and their feet nested. The [branch-hub detour](work/astra63/branched_geodesic_hulls.md)
 treats a different special configuration without a physical cost bound.
+[Maximal perimeter switches](work/astra63/maximal_perimeter_switches.md)
+proves a two-sided access theorem for disjoint long cycles in bounded
+degree. Every switch can provide a prescribed finite step-two run. In a
+packing maximizing the number of sites on cycles of length ≥L, a positive
+fraction of the switches have **total physical length at most L** including
+the stems. Alternating socket pairing compares actual disjoint cycles and
+has a finite unit-edge replay. The [modular nested control](work/astra63/nested_unit_switches.md)
+shows that bounded switches at almost every site, even with a unit change,
+still permit dyadic-free subcubic examples with internal degree deficits.
 
 The December 13 suspension record follows. Work on the branch
 **research/erdos64-astra63** of EvanDashRust/Conjecture-Killers.

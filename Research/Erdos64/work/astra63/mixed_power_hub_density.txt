@@ -1,0 +1,8 @@
+rotations: 52496
+unique tips: 5008
+clean baseline: 5008
+all two-leaf by residue: 0
+all one-leaf by residue: 24
+all no-leaf by residue: 0
+variable types by residue: 295
+variable types and exact small tests: 0

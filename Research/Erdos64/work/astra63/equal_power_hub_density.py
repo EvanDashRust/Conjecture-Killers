@@ -48,6 +48,33 @@ def main():
     print("p=8 scaffold: 16/32 positions served with real menus "
           "8, 8+c, 9+c; all arm cycles and two-arm dyadic residues excluded")
 
+    right = {0, 1, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 23, 26, 27, 30}
+    mixed = {
+        0: (8, 65), 1: (8, 9), 3: (4, 33), 4: (8, 33),
+        5: (8, 9), 6: (4, 17), 7: (4, 33), 10: (4, 17),
+        19: (4, 17), 22: (4, 33), 23: (4, 17), 24: (8, 9),
+        25: (8, 65), 26: (4, 65), 28: (8, 9), 29: (8, 33),
+    }
+    mixed_menus = {}
+    for i, (a, b) in mixed.items():
+        assert a in {4, 8} and (b-1) & (b-2) == 0
+        def valid(c):
+            return (i+c) % 32 in right and (i-c) % 32 not in right
+        c = next(c for c in range(384, 416) if valid(c) and valid(c+1))
+        mixed_menus[i] = (a, b, c, c+1)
+        assert all(valid(k) for k in mixed_menus[i])
+        internal = {a+b-4, a+c-4, a+c-3, b+c-8, b+c-7, 2*c-11}
+        assert all(k >= 3 and k & (k-1) for k in internal)
+    for i, left_menu in mixed_menus.items():
+        for j, right_menu in mixed_menus.items():
+            distance = (j-i) % 32 or 32
+            for a in left_menu:
+                for b in right_menu:
+                    cost = a+b+distance
+                    assert cost % 32 and (cost >= 32 or cost & (cost-1))
+    print("Mixed powers 4 and 8: 16/32 positions, two-leaf physical arms, "
+          "each has a q+1 price and consecutive prices; all cycles excluded")
+
 
 if __name__ == "__main__":
     main()

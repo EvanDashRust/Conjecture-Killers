@@ -5,3 +5,4 @@ p=2: no half-set permits all the q>=p comparison choices
 p=4: no half-set permits all the q>=p comparison choices
 p=8: no half-set permits all the q>=p comparison choices
 p=8 scaffold: 16/32 positions served with real menus 8, 8+c, 9+c; all arm cycles and two-arm dyadic residues excluded
+Mixed powers 4 and 8: 16/32 positions, two-leaf physical arms, each has a q+1 price and consecutive prices; all cycles excluded

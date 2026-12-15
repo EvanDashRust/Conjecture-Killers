@@ -8,10 +8,11 @@ from itertools import combinations
 from math import gcd
 
 
-def profiles(adj):
+def profiles(adj, marked=None):
     n=len(adj)
     edges=[(i,j) for i in range(n) for j in sorted(adj[i]) if i<j]
-    ports=tuple(i for i in range(n) if len(adj[i])==2)
+    ports=tuple(i for i in range(n) if len(adj[i])==2) if marked is None else tuple(sorted(marked))
+    assert all(len(adj[v])==2 for v in ports)
     assert all(len(a) in (2,3) for a in adj)
     mask_index={e:1 << k for k,e in enumerate(edges)}
     root=ports[0]

@@ -42,12 +42,18 @@ def run():
     least=None
     tight=0
     genuine_holes=0
+    zero_geometric_debit=0
     worst_hole=None
     penalties=0
     def loss(adj, inside):
         _, full, _, sets=score(adj,require_clean=False)
         crossed=[vals for mat,vals in sets.items() if vals and inside not in mat]
         return full-max(max(s)-2*min(s)-2 for vals in crossed for s in [{i+j for i,j in vals}])
+    def geometric_debit(adj, inside, A):
+        _, _, _, states=score(adj,require_clean=False)
+        straight=[sum(v) for mat,vs in states.items() if inside in mat for v in vs]
+        cross=[sum(v) for mat,vs in states.items() if inside not in mat for v in vs]
+        return max(0,max(straight)-max(cross)-2*A) if straight else 0
     for i,(a,pa,sa) in enumerate(reps):
         for b,pb,sb in reps[:i+1]:
             for u,v in combinations(pa,2):
@@ -58,7 +64,13 @@ def run():
                         cut[k].add(j)
                     tested+=1
                     r=score(cut,require_clean=False)
-                    debit=loss(a,tuple(sorted((u,v))))+loss(b,tuple(sorted((x,y))))
+                    pi,pj=tuple(sorted((u,v))),tuple(sorted((x,y)))
+                    A=score(a)[2][pi][0]+score(b)[2][pj][0]+2
+                    old_losses=[loss(g,p) for g,p in [(a,pi),(b,pj)]]
+                    geometric=[geometric_debit(g,p,A) for g,p in [(a,pi),(b,pj)]]
+                    debit=sum(old_losses)
+                    zero_geometric_debit+=sum(geometric)==0
+                    assert r[0]+r[1]>=sa+sb-sum(map(min,zip(old_losses,geometric)))
                     assert r[0]+r[1]>=sa+sb-debit
                     tight+=r[0]+r[1]==sa+sb-debit
                     penalties+=debit>0
@@ -75,7 +87,7 @@ def run():
                     out=r[0]+r[1]
                     if least is None or out<least[0]:
                         least=(out,sa,sb,sorted((i,j) for i in range(len(cut)) for j in cut[i] if i<j))
-    print("profiles",len(reps),"labelled choices",tested,"dyadic-free outputs",avoiding,"positive prescribed debits",penalties,"bound equalities",tight,"clean positive hole and debit",genuine_holes,worst_hole,"least clean numerator",least)
+    print("profiles",len(reps),"labelled choices",tested,"dyadic-free outputs",avoiding,"zero geometric debits",zero_geometric_debit,"positive prescribed debits",penalties,"bound equalities",tight,"clean positive hole and debit",genuine_holes,worst_hole,"least clean numerator",least)
 
 
 if __name__=="__main__":

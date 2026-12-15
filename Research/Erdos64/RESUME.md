@@ -1,5 +1,8 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+[Bounded straight advantage under a failed parity test](work/astra63/separated_linkage_gcd.md). In a dyadic-free cubic four-socket piece below the two-defect minimum, if the longest straight linkage beats both crossed matchings by an unbounded amount, the gcd of actual straight totals' differences must divide two. A fixed thirteen-rung permutation exposes a long interval twice, with at most sixteen chords escaping it if parity fails. [Physical tripod and gate proof](work/astra63/middle_fan_or_crossings.md), [guard identities](work/astra63/straight_rung_differences.md), [independent edge traces](work/astra63/disposable_interval_check.py). This controls a losing two-seam side; the required dyadic may still lie in a hole. The remaining task is to synchronize the physical changes on one route. Written argument and finite local checks, no new Lean verification.
+
+
 [Exact D−2 on routed strands](work/astra63/joint_terminal_interpolation.md) gives a common test for the localization and merge routes: disjoint portions of an actual even neighbor-to-neighbor path can each certify shortening using overlapping physical support graphs, with only their aggregate deficiency/path-cover cost required to be sublinear in total marked length. A small linear fraction of fixed connector cost is allowed; all reconstructed paths remain on their original disjoint vertex sets. Deriving such a certificate from third incidences at the separated double linkage is open. [A stronger relaxed-degree kill-test](work/astra63/four_port_loss_control.py) shows a genuine decrease of 14/8 on a 360-vertex merge even when every joint projection has gcd-one differences; 328 unmarked bivalents remain.
 
 

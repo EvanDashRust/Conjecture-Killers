@@ -1,5 +1,8 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+[Sharp average detour at three physical ports](work/astra63/sharp_three_port_gain.md) gives sum(b−2d)≥4 in every nontriangle simple 2-connected three-pole avoiding C4,C8, with arbitrary remaining degrees. The seven-site example gives equality. [Cycle-space averaging](work/astra63/averaged_physical_turns.md) spends this surplus on actual joins. With bounded nonbipartite menus it forces a dyadic at large logical girth or many disjoint short logical circuits. The next issue is the turn and linkage budget when the regions produced by merging short circuits have many ports.
+
+
 [The sharp two-defect width-three theorem](work/astra63/two_defect_width_three.md) excludes an entire detour witness class, with a 106-site sharpness graph and independent fixed-point replay. [The area bound](work/astra63/partial3_density.md) controls any partial 3-tree by its number of deficient sites. [Unrestricted tetrahedron packing](work/astra63/unrestricted_tetrahedron_packing.md) applies it to arbitrary degrees; the unresolved step is simultaneous physical routing through the packed models. [Minimum-model exchanges](work/astra63/least_width_model_ears.md) and the [bivalent-neighbor criterion](work/astra63/bivalent_full_coverage.md) isolate further restrictions.
 
 

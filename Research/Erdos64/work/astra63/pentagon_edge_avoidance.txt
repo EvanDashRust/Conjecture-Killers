@@ -1,0 +1,5 @@
+30 physical layouts, sets of dyadic cycle lengths: [((), 2), ((4,), 5), ((4, 8), 10), ((4, 8, 16), 2), ((4, 16), 1), ((8,), 7), ((8, 16), 3)]
+survivors: (left, right, W separation, start socket, W sockets): [((0, 2), (1, 4), 2, 3, [6, 8, 9]), ((0, 3), (2, 4), 2, 1, [6, 8, 9])]
+all survivor port pairs admit 12,13; every start-to-W menu is exactly [5,14]
+admissible marked-path double types: 10
+dyadic-free double families by cardinality; every one leaves a free interior site: [(0, 1), (1, 10), (2, 5)]

@@ -1,0 +1,4 @@
+lean +leanprover/lean4:v4.33.1 PhysicalThetaPrices.lean
+'PhysicalThetaPrices.pinned' depends on axioms: [propext, Quot.sound]
+'PhysicalThetaPrices.unique_shortest' depends on axioms: [propext, Quot.sound]
+'PhysicalThetaPrices.theta_interval_hit' depends on axioms: [propext, Classical.choice, Quot.sound]

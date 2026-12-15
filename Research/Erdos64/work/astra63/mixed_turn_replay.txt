@@ -1,0 +1,5 @@
+python mixed_compact_polygons.py
+h 2 {'single bad permitted-path suffix': 4}
+h 3 {'fully consecutive pure triple': 1}
+h 4 {'single bad permitted-path suffix': 8}
+h 5 {}

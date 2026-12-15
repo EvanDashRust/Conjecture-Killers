@@ -1,0 +1,6 @@
+threshold 64 base order 2004 base edges 3006
+base simple cubic, added generators 988
+base edge-label SHA256 edd76c031adc27412adcad78e46b8d3d36ef4ee31cf06391a87749b653bfcbbf
+even-ring dimer starts by forced phase: (0, 144) (289, 433)
+explicit larger dyadic retained through a marked triangle: 256
+identity-edge simple cycle lengths through threshold: [3, 7, 12, 13, 14, 15, 17, 18, 19, 20]

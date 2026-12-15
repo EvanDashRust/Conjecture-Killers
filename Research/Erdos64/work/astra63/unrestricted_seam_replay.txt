@@ -1,0 +1,8 @@
+P menus ((1, 4),) mixed menus ((2, 3, 4, 5, 6),) possible dyadics [8]
+P menus ((1, 4),) mixed menus ((3, 4, 6, 7),) possible dyadics [8]
+P menus ((2, 3, 5, 6, 7),) mixed menus ((2, 3, 4, 5, 6),) possible dyadics [8, 16]
+P menus ((2, 3, 5, 6, 7),) mixed menus ((3, 4, 6, 7),) possible dyadics [8, 16]
+P menus ((1, 4), (1, 4)) mixed menus () possible dyadics [8]
+P menus ((1, 4), (2, 3, 5, 6, 7)) mixed menus () possible dyadics [8, 16]
+P menus ((2, 3, 5, 6, 7), (2, 3, 5, 6, 7)) mixed menus () possible dyadics [16]
+7 small menu systems verified

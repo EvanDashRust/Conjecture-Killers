@@ -1,0 +1,2 @@
+seed 6404, fixed pentagon and 2000 shuffles of a decagon {'simple donors': 133, 'simple lifts': 29260, 'dyadic donor circuits': 665}
+48-vertex cubic two-hub control, selected 4-circuit lengths [10, 11, 12, 13, 14]

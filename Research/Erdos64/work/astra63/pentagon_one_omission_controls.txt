@@ -1,0 +1,12 @@
+one repeated label in each pentagon order 90 connected under every two-site deletion: 4005
+cycle 4 None
+cycle 8 None
+cycle 16 (0, 45, 47, 46, 2, 3, 72, 74, 29, 28, 27, 26, 25, 61, 60, 1)
+cycle 32 (0, 45, 47, 46, 2, 3, 4, 87, 89, 43, 44, 83, 82, 34, 30, 31, 56, 54, 15, 19, 85, 84, 6, 7, 8, 78, 79, 28, 27, 62, 60, 1)
+unmatched sockets over every nonempty triangle-label subset: [(2, 46), (3, 335), (4, 1120), (5, 2550), (6, 4392), (7, 5812), (8, 6113), (9, 5316), (10, 3750), (11, 2047), (12, 886), (13, 318), (14, 76), (15, 6)]
+five distinct labels in each pentagon order 90 connected under every two-site deletion: 4005
+cycle 4 None
+cycle 8 None
+cycle 16 (0, 4, 3, 54, 55, 6, 7, 60, 62, 29, 28, 27, 26, 68, 67, 66)
+cycle 32 (0, 4, 3, 54, 55, 6, 7, 60, 62, 29, 28, 27, 26, 68, 66, 67, 18, 19, 15, 16, 17, 45, 47, 36, 37, 85, 86, 42, 43, 74, 72, 1)
+unmatched sockets over every nonempty triangle-label subset: [(2, 281), (3, 790), (4, 1523), (5, 3413), (6, 5453), (7, 6049), (8, 5854), (9, 4816), (10, 2846), (11, 1214), (12, 410), (13, 99), (14, 16), (15, 3)]

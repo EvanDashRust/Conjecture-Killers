@@ -1,5 +1,8 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+[Anchored tripod synchronization](work/astra63/anchored_tripod_synchronization.md) gives a way to shorten an actual dyadic terminal path by exactly two. For one unit-middle seed its two signed single-arm gains must be canceled by disjoint choices elsewhere. In particular abundant bounded cells with both signs force the physical dyadic through q, regardless of vertex degrees. [Independent traversal](work/astra63/anchored_tripod_check.py) shows that all alternate choices can instead lengthen the anchor even in a simple 2-connected four-port piece with every ordinary site cubic. The genuine degrees or minimum-order comparisons still have to force compatible compensation. The same test applies to a gap-two cycle forced by a contracted two-edge cut.
+
+
 [Bounded straight advantage under a failed parity test](work/astra63/separated_linkage_gcd.md). In a dyadic-free cubic four-socket piece below the two-defect minimum, if the longest straight linkage beats both crossed matchings by an unbounded amount, the gcd of actual straight totals' differences must divide two. A fixed thirteen-rung permutation exposes a long interval twice, with at most sixteen chords escaping it if parity fails. [Physical tripod and gate proof](work/astra63/middle_fan_or_crossings.md), [guard identities](work/astra63/straight_rung_differences.md), [independent edge traces](work/astra63/disposable_interval_check.py). This controls a losing two-seam side; the required dyadic may still lie in a hole. The remaining task is to synchronize the physical changes on one route. Written argument and finite local checks, no new Lean verification.
 
 

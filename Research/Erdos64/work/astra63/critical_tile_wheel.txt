@@ -1,0 +1,2 @@
+wheel assignments: 16
+independently lifted simple dyadic cycles: 172

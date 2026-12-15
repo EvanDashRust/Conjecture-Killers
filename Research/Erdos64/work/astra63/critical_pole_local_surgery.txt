@@ -1,0 +1,5 @@
+six-site ports 2,3: [2, 3, 4, 5]
+six-site ports 2,5: [2, 3, 4, 5]
+six-site ports 3,5: [2, 3, 4]
+through order 6 long pairs [(1, 2)] {'degree and square tests': 18}
+through order 7 long pairs [(0, 1), (0, 2)] {'degree and square tests': 474}

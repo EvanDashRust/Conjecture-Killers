@@ -1,0 +1,1 @@
+{'parity_menu_systems': 600, 'signed_physical_chord_splits': 355, 'weighted_signed_hosts': 48}

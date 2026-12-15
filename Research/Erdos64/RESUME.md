@@ -44,6 +44,15 @@ constructs an entire terminal interval extending beyond twice the distance,
 and a dyadic on restoring the short physical return. The packing theorem
 alone does not provide these full pieces or their bounded cost. The finite
 unit-edge routing replay is separate from the written limiting arguments.
+The [terminal physical budget](work/astra63/terminal_budget_and_escape.md)
+extends this obstruction to each short artificial return offset and gives
+a boundary-size estimate for bounded-depth exterior components. For fixed
+maximum degree, [two-sided access](work/astra63/terminal_switch_access.md)
+forces linearly many **vertex-disjoint returns** from distinct spine tips
+through distinct bounded K₄ subdivisions. Each offers a bounded nonzero
+change in physical length between its actual entry and exit. Their stems
+may be long and their feet nested. The [branch-hub detour](work/astra63/branched_geodesic_hulls.md)
+treats a different special configuration without a physical cost bound.
 
 The December 13 suspension record follows. Work on the branch
 **research/erdos64-astra63** of EvanDashRust/Conjecture-Killers.

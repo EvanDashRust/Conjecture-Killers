@@ -102,7 +102,7 @@ Its minimum is at least \(d\), and the [three-edge margin](full_third.md)
 on its ordinary interior graph gives its maximum at least twice its
 minimum plus one after restoring the two compulsory joins. This
 already violates \(b\le2d\). More generally, in a completely served
-noncrossing matching of inaccessible ordinary two-foot components on
+noncrossing matching of private ordinary two-foot components on
 a cubic geodesic, the maximal matched intervals are disjoint and
 cover all sites. Each can gain at least its span plus one by a longest
 private passage under the same comparison hypotheses. With \(r\)
@@ -120,7 +120,7 @@ enumerates every simple cycle by its smallest physical vertex. It
 compares the resulting multisets to the formulas. A separate
 constraint propagation applies only the two-rung formula to available
 power prices through \(p=256\), then checks the central residual prices
-against every dyadic. Run \`python nested_power_rungs.py\` in this
+against every dyadic. Run `python nested_power_rungs.py` in this
 directory. [Recorded output](nested_power_rungs.txt)
 
 The all-orders arguments are written; the replay is a finite check.

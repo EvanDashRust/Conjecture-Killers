@@ -1,5 +1,7 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+[Quarter turns](work/astra63/quarter_turn_circuits.md) give an exact dyadic criterion on a single circuit of distinct extremal perimeters. It uses the total short-arc cost, parity, and the largest perimeter. Connected even quotients of maximum degree four admit a simple physical cycle using all their returns. [Physical price bounds](work/astra63/perimeter_price_area.md) control the costs of scrambled attachments to a pair of perimeters and on a single perimeter. Both are written proofs. The missing step is to force enough compatible turns, or use the true degrees inside returns that cluster at a small number of perimeters.
+
 **Resumed 14 December 2026 UTC. Open.** [Interpath contacts](work/astra63/interpath_contacts.md)
 proves the absolute O(u+p) contact bound in continuation item 2 below, including
 unbounded adjacency and multiplicity. [Terminal exterior path cost](work/astra63/terminal_exterior_path_cost.md)

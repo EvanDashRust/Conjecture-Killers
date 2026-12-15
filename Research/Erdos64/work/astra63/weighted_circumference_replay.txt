@@ -1,0 +1,5 @@
+different_ear_prices_checked 9964
+graphs_weighted 1912
+monotone_rail_profiles 108
+nonconstant_two_foot_bridges 1
+simple_cycles 97354

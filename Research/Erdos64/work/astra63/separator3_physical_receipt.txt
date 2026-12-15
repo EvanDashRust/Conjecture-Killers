@@ -1,0 +1,8 @@
+physical realization round 1 1
+physical realization round 2 4
+physical realization round 3 14
+physical realization round 4 27
+physical realization round 5 42
+physical realization round 6 57
+physical realization round 7 60
+physical certificate {'direct DFS dyadic': 1844, 'physical parent represented': 49, 'edge-deleted root hits': 88}

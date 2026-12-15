@@ -1,0 +1,9 @@
+depth 1 in oriented 0 frontier 1 placements 1 seconds 0.0
+depth 2 in oriented 1 frontier 2 placements 25 seconds 0.01
+depth 3 in oriented 4 frontier 5 placements 673 seconds 0.0
+depth 4 in oriented 14 frontier 9 placements 23633 seconds 0.1
+depth 5 in oriented 27 frontier 13 placements 163513 seconds 0.65
+depth 6 in oriented 42 frontier 17 placements 607153 seconds 2.38
+depth 7 in oriented 57 frontier 18 placements 1507993 seconds 6.88
+depth 8 in oriented 60 frontier 18 placements 1757281 seconds 7.59
+root degree-feasible tests 88 escaping 0

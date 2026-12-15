@@ -1,0 +1,7 @@
+order 22 edges 33 3-connectivity and width-three order checked
+all C4/C8 counts before deletion [0, 3]
+all C4/C8/C16 counts after deleting [1, 4] [0, 0, 70]
+one C16: [0, 1, 5, 12, 8, 18, 17, 21, 4, 20, 16, 2, 6, 3, 11, 10]
+42-site double, 3-connectivity and width-three order checked
+all C4/C8/C16 counts: [0, 0, 259]
+minimum C16 count surviving a single edge deletion: 135

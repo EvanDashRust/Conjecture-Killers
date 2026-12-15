@@ -1,0 +1,9 @@
+K4 critical expanded obstructions all exceed width three
+K4 inside {'state 1': 1, 'cycle': 162, 'state 2': 3, 'state 3': 3}
+K4 root {'each closing pair': 8, 'cycle': 504}
+K33 critical expanded obstructions all exceed width three
+K33 inside {'cycle': 62, 'state 2': 2}
+K33 root {'cycle': 573, 'each closing pair': 2}
+Q3 critical expanded obstructions all exceed width three
+Q3 inside {'cycle': 512}
+Q3 root {'cycle': 4607}

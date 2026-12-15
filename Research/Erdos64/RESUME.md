@@ -31,6 +31,20 @@ exclude a bounded exterior transversal at positive exterior density if
 the shortest chord serving sites without exterior neighbors is tight.
 The [alternating-position control](work/astra63/alternating_fan_exclusion.md)
 checks the extremal half-density arrangement separately.
+The [bare-graph version](work/astra63/longest_path_return_multiplicity.md)
+now drops the shortest-chord tightness assumption. In the growing even
+path obstruction there must be unboundedly many exterior returns with
+disjoint interiors even when the path is sublinear in ambient order.
+The [nested power rungs](work/astra63/nested_power_rungs.md) show how
+linear equal-price packing can fail if its interiors lack third incidences.
+[Interval cover routing](work/astra63/geodesic_interval_cover.md) handles
+arbitrary crossing orders for private full two-foot pieces. On a geodesic
+with almost all sites served by bounded pieces as specified there, it
+constructs an entire terminal interval extending beyond twice the distance,
+and a dyadic on restoring the short physical return. The packing theorem
+alone does not provide these full pieces or their bounded cost. The finite
+unit-edge routing replay is separate from the written limiting arguments.
+
 The December 13 suspension record follows. Work on the branch
 **research/erdos64-astra63** of EvanDashRust/Conjecture-Killers.
 The starting main revision was becce34c9485c3251fa008afb5a635cc0b16041d.

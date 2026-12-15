@@ -1,0 +1,7 @@
+p=1: all 4 anti-periodic half-sets tested; none permits an odd symmetric displacement at every served site
+p=2: all 16 anti-periodic half-sets tested; none permits an odd symmetric displacement at every served site
+p=4: all 256 anti-periodic half-sets tested; none permits an odd symmetric displacement at every served site
+p=2: no half-set permits all the q>=p comparison choices
+p=4: no half-set permits all the q>=p comparison choices
+p=8: no half-set permits all the q>=p comparison choices
+p=8 scaffold: 16/32 positions served with real menus 8, 8+c, 9+c; all arm cycles and two-arm dyadic residues excluded

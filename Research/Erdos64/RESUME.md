@@ -1,5 +1,7 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+[Localizing self-returns](work/astra63/localizing_self_returns.md) proves a uniform tail bound on their circular spans by splitting a rim with two or four actual returns. For fixed threshold L a positive density of such returns then gives independent bounded local switches. A [different optimizer](work/astra63/perimeter_scale_dispersion.md) excludes positive-density connections between comparable rims and still controls total return cost. Synchronizing the two alternatives and hitting an even dyadic remain open. [True hub arms](work/astra63/hub_leaf_adjustment.md) and the [four-step hub test](work/astra63/four_step_hub_matching.md) track genuine third incidences, including the alternatives of a physical eight-cycle or many distinct exterior contacts.
+
 [Quarter turns](work/astra63/quarter_turn_circuits.md) give an exact dyadic criterion on a single circuit of distinct extremal perimeters. It uses the total short-arc cost, parity, and the largest perimeter. Connected even quotients of maximum degree four admit a simple physical cycle using all their returns. [Physical price bounds](work/astra63/perimeter_price_area.md) control the costs of scrambled attachments to a pair of perimeters and on a single perimeter. Both are written proofs. The missing step is to force enough compatible turns, or use the true degrees inside returns that cluster at a small number of perimeters.
 
 **Resumed 14 December 2026 UTC. Open.** [Interpath contacts](work/astra63/interpath_contacts.md)

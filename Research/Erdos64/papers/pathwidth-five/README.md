@@ -1,8 +1,10 @@
 # A sharp bound for power-of-two cycles in graphs of pathwidth at most five
 
-Conjecture Killers project · Research draft · 20 December 2026
+Conjecture Killers project · Research draft · 20 December 2026 · Revised 21 December 2026
 
 The main theorem applies to nonempty finite simple graphs of minimum degree at least three. The local theorem concerns any ordered list of vertices of degree at least three whose prefixes each have at most five external neighbors. The proof of the upper bound uses the explicit-graph certificate. No GitHub access or third-party modules are needed to check it.
+
+Devine's [treewidth-five preprint](https://doi.org/10.5281/zenodo.25435344) gives a bound of 32 for a broader class. For pathwidth at most five we obtain the sharp bound 16 and a local forcing threshold of 31. The revision adds this comparison. The proof and certificate are unchanged.
 
 ## Downloads
 
@@ -13,7 +15,7 @@ The ZIP includes the binary proof certificate and the same source files. Extract
 
 ## Check the proof
 
-From this directory use Python 3.10 or newer. A nonzero exit or an interrupted run is a failed verification. All proof checks remain active under python3 -O.
+Extract the ZIP first. From the extracted directory use Python 3.10 or newer. A nonzero exit or an interrupted run is a failed verification. All proof checks remain active under python3 -O.
 
 ```sh
 python3 verify.py > replay.txt

@@ -10,7 +10,7 @@
 \fancyhead[L]{\sffamily\small\color{ink}Power-of-two cycles at pathwidth five}
 \fancyhead[R]{\sffamily\small\color{accent}Erd\H{o}s--Gy\'arf\'as conjecture}
 \fancyfoot[R]{\sffamily\small\thepage}
-\fancyfoot[L]{\sffamily\footnotesize\color{ink}Conjecture Killers project \quad / \quad Research draft \quad / \quad 20 December 2026}
+\fancyfoot[L]{\sffamily\footnotesize\color{ink}Conjecture Killers project \quad / \quad Research draft \quad / \quad 21 December 2026}
 \renewcommand{\headrulewidth}{.35pt}
 \fancypagestyle{first}{\fancyhead{}\renewcommand{\headrulewidth}{0pt}}
 \newtheoremstyle{note}{7pt}{7pt}{\itshape}{}{\color{accent}\bfseries}{.}{.5em}{}
@@ -47,7 +47,7 @@ Every nonempty finite simple graph of minimum degree at least three and pathwidt
 If $G$ is nonempty, $\delta(G)\ge 3$ and $\pw(G)\le 5$, then $G$ contains a member of $\F$. The bound $16$ is sharp even for connected cubic graphs.
 \end{theorem}
 
-MathLab~\cite[Thm.~3.1]{lab} obtained a $4$- or $8$-cycle under the stronger restriction $\pw(G)\le 3$. A recent preprint~\cite{tree} reports sharp upper bounds of $16$ and $32$ for treewidth at most three and four, respectively. A path decomposition arranges its bags on a line. This restriction lets us process one vertex at a time, even when the bags have six vertices. The pathwidth-five and treewidth-four hypotheses are incomparable.
+MathLab~\cite[Thm.~3.1]{lab} obtained a $4$- or $8$-cycle for $\pw(G)\le 3$. For treewidth at most three and four, respectively, \cite{tree} reports sharp bounds of $16$ and $32$. Devine~\cite{devine} reports a bound of $32$ for treewidth at most five. Every path decomposition is a tree decomposition, so his result covers our class. We use the linear order of the bags to exclude the need for $32$ and show that $16$ is optimal.
 
 The order of $G$ plays no role in Theorem~\ref{th:main}. An exhaustive search by Ducoffe and Dumitru~\cite{ducoffe} covers all graphs of order at most $40$ and all cubic graphs of order at most $48$. In particular, our sharpness example lies inside their cubic range. Its purpose here is to show that the first two candidate lengths can both fail at small pathwidth.
 
@@ -174,6 +174,7 @@ The first command reads \texttt{proof.bin}. The other two check explicit example
 \begingroup\small
 \begin{thebibliography}{9}
 \setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}
+\bibitem{devine} M. Devine, The Erd\H{o}s--Gy\'arf\'as conjecture for graphs of treewidth at most five. Zenodo preprint (19 December 2026). \href{https://doi.org/10.5281/zenodo.25435344}{doi:10.5281/zenodo.25435344}.
 \bibitem{ducoffe} G. Ducoffe and B. Dumitru, Towards a more structured search for Erd\H{o}s--Gy\'arf\'as counter-examples. \href{https://arxiv.org/abs/2609.28594}{arXiv:2609.28594} (2026).
 \bibitem{erdos} P. Erd\H{o}s, Some old and new problems in various branches of combinatorics. \emph{Discrete Math.} \textbf{165--166} (1997), 227--231. See also \href{https://www.erdosproblems.com/64}{Erd\H{o}s Problems, no.~64}.
 \bibitem{tree} RA fangtang (contributor), Sharp power-of-two cycle bounds for the Erd\H{o}s--Gy\'arf\'as conjecture at treewidth at most four, abelian lifts, and triangle-replaced expanders. \href{https://hexagonmath.org/2612.04340v1}{Hexagon 2612.04340v1} (19 December 2026).

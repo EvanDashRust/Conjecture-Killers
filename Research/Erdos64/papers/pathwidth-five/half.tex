@@ -1,0 +1,16 @@
+% One of the two halves. Every line segment is one edge.
+\begin{tikzpicture}[x=1.12cm,y=.92cm,
+ vertex/.style={circle,draw=ink,line width=.52pt,fill=white,minimum size=15.6pt,inner sep=0pt,font=\sffamily\footnotesize},
+ port/.style={vertex,draw=accent,fill=accent,text=white},
+ link/.style={line width=.72pt,draw=ink}]
+\foreach \v/\x/\y in {0/1/3.55,9/.4/2.52,10/1.60/2.52,3/2.52/2.52,5/1.92/1.48,6/3.12/1.48,2/.45/1.08,1/4/4.15,4/7/3.55,11/7.6/2.52,12/6.4/2.52,14/5.48/2.52,13/6.08/1.48,8/4.88/1.48,7/7.55/1.08,15/2.05/.03,18/3.44/.03,17/4.56/.03,16/4/-.97,19/2.05/-1.35,20/3.2/-1.85}
+\coordinate (v\v) at (\x,\y);
+\foreach \u/\v/\w in {0/9/10,3/5/6,4/11/12,8/13/14,16/17/18}
+\filldraw[link,fill=accent!12] (v\u)--(v\v)--(v\w)--cycle;
+\foreach \a/\b in {0/1,1/4,2/5,2/9,2/15,3/10,6/8,7/11,7/13,7/17,12/14,15/18,15/19,16/20,19/20}
+\draw[link] (v\a)--(v\b);
+\foreach \n in {0,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18} \node[vertex] at (v\n) {\n};
+\foreach \n in {1,19,20} \node[port] at (v\n) {\n};
+\foreach \s/\x/\y in {A/1.68/3.28,B/6.32/3.28,C/4.73/-.89}
+\node[text=accent,font=\sffamily\bfseries\small] at (\x,\y) {\s};
+\end{tikzpicture}

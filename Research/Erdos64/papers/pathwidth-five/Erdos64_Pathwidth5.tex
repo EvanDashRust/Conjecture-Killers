@@ -1,0 +1,184 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1.08in,top=1.03in,bottom=1.03in,headheight=15pt,headsep=16pt,footskip=30pt]{geometry}
+\usepackage{tikz,fancyhdr}
+\definecolor{ink}{HTML}{162B42}
+\definecolor{accent}{HTML}{006962}
+\usepackage[colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent,pdfauthor={Conjecture Killers project},pdftitle={A sharp bound for power-of-two cycles in graphs of pathwidth at most five}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{ink}Power-of-two cycles at pathwidth five}
+\fancyhead[R]{\sffamily\small\color{accent}Erd\H{o}s--Gy\'arf\'as conjecture}
+\fancyfoot[R]{\sffamily\small\thepage}
+\fancyfoot[L]{\sffamily\footnotesize\color{ink}Conjecture Killers project \quad / \quad Research draft \quad / \quad 20 December 2026}
+\renewcommand{\headrulewidth}{.35pt}
+\fancypagestyle{first}{\fancyhead{}\renewcommand{\headrulewidth}{0pt}}
+\newtheoremstyle{note}{7pt}{7pt}{\itshape}{}{\color{accent}\bfseries}{.}{.5em}{}
+\theoremstyle{note}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newcommand{\pw}{\operatorname{pw}}
+\newcommand{\bd}{\partial}
+\newcommand{\F}{\mathcal F}
+\newcommand{\subhead}[1]{\par\medskip\noindent{\color{ink}\bfseries #1.}\enspace}
+\newcommand{\heading}[1]{\par\noindent{\Large\bfseries\color{ink}#1\par}\medskip}
+\setlength{\parindent}{1.2em}
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\begin{document}
+\thispagestyle{first}
+\noindent{\sffamily\small\color{accent}\bfseries GRAPH THEORY \quad / \quad COMPUTER-ASSISTED PROOF}\par
+\vspace{12pt}
+\noindent{\LARGE\bfseries\color{ink}A sharp bound for power-of-two cycles\\[3pt]
+in graphs of pathwidth at most five\par}
+\vspace{10pt}
+\noindent{\large Conjecture Killers project}\par
+\vspace{15pt}
+\begin{quotation}\small\noindent
+\textbf{Abstract.}
+Every nonempty finite simple graph of minimum degree at least three and pathwidth at most five contains a cycle of length $4$, $8$ or $16$. A cubic graph on $42$ vertices shows that $16$ is best possible. We prove a local result. If each prefix of a list of vertices of degree at least three has at most five outside neighbors, then the edges incident with the list force one of these cycles by the thirty-first vertex. The threshold is sharp. The upper bound uses an exhaustive search on actual graphs. A separate verifier checks the exclusions using explicit cycles and reconstructs the surviving graphs from permutations.
+\end{quotation}
+\medskip
+\heading{1\quad The result}
+\noindent Erd\H{o}s and Gy\'arf\'as asked whether every nonempty finite simple graph of minimum degree at least three has a cycle of power-of-two length~\cite{erdos}. All graphs here are finite, simple and undirected. All cycles are simple. Chords are allowed. Put $\F=\{C_4,C_8,C_{16}\}$, and call a graph $\F$-free if it contains none of these as a subgraph.
+
+\begin{theorem}\label{th:main}
+If $G$ is nonempty, $\delta(G)\ge 3$ and $\pw(G)\le 5$, then $G$ contains a member of $\F$. The bound $16$ is sharp even for connected cubic graphs.
+\end{theorem}
+
+MathLab~\cite[Thm.~3.1]{lab} obtained a $4$- or $8$-cycle under the stronger restriction $\pw(G)\le 3$. A recent preprint~\cite{tree} reports sharp upper bounds of $16$ and $32$ for treewidth at most three and four, respectively. A path decomposition arranges its bags on a line. This restriction lets us process one vertex at a time, even when the bags have six vertices. The pathwidth-five and treewidth-four hypotheses are incomparable.
+
+The order of $G$ plays no role in Theorem~\ref{th:main}. An exhaustive search by Ducoffe and Dumitru~\cite{ducoffe} covers all graphs of order at most $40$ and all cubic graphs of order at most $48$. In particular, our sharpness example lies inside their cubic range. Its purpose here is to show that the first two candidate lengths can both fail at small pathwidth.
+
+\subhead{Why a local search suffices}The key is to stop as soon as the processed vertices have forced a cycle. The only vertices outside that prefix which matter are its at most five neighbors. Consequently a graph of arbitrary order in Theorem~\ref{th:main} has a witness on at most $36$ vertices, consisting of the edges incident with its first $\min\{31,|V(G)|\}$ vertices in a suitable order. We can keep the entire partial graph at each step. The certificate therefore requires only two types of evidence, a cycle that rules out an extension or a relabelling that preserves it.
+
+\subhead{Proof outline}Section~2 reduces the theorem to a bound on prefixes. Section~3 gives the finite computation and its certificate. Sections~4 and~5 prove sharpness and explain how to reproduce the checks.
+\newpage
+\heading{2\quad A local bound on prefixes}
+\noindent For $S\subseteq V(G)$ write $\bd S=N_G(S)\setminus S$. Given distinct vertices $v_1,\ldots,v_t$, let $S_i=\{v_1,\ldots,v_i\}$ and $B_i=\bd S_i$. Define $H_i$ on $S_i\cup B_i$ by retaining exactly the edges of $G$ with at least one endpoint in $S_i$. Thus $B_i$ is independent in $H_i$, and vertices of $S_i$ retain their full degrees. We start with $S_0=B_0=\varnothing$.
+
+\begin{theorem}[Prefix bound]\label{th:prefix}
+Suppose $t\ge1$, every $v_i$ has degree at least three in $G$, and $|B_i|\le5$ for every $i\le t$. If $H_t$ is $\F$-free, then
+\[
+\begin{array}{c|ccc}
+ |B_t|&3&4&5\\ \hline
+ \text{maximum possible }t&15&23&30
+\end{array}
+\]
+for the indicated boundary sizes, and no other final boundary size is possible. All three maxima are attained.
+\end{theorem}
+
+\noindent We first explain the reduction to this statement. A path decomposition is a sequence of bags covering the vertices, with both ends of each edge together in some bag and the bags of each vertex forming an interval. Its width is the largest bag size minus one. Pathwidth is the minimum width.
+
+\begin{lemma}[Vertex separation, cf.~\cite{kin}]\label{lem:order}
+A graph has pathwidth at most $p$ if and only if it has a vertex order with $|B_i|\le p$ for every prefix.
+\end{lemma}
+\begin{proof}
+Order the vertices by nondecreasing last bag, breaking ties arbitrarily. At the last bag of $v_i$, each vertex in $B_i$ has already appeared with a neighbor in $S_i$ and has not yet disappeared. These vertices occupy the bag along with $v_i$. Conversely, use the bags $\{v_i\}\cup B_i$. A vertex first appears at the earliest of its own index and the indices of its neighbors, and remains until its own index. Each edge is covered at its earlier end.
+\end{proof}
+
+\begin{proof}[Proof of the upper bound in Theorem~\ref{th:main}]
+Apply Lemma~\ref{lem:order} and take the whole order as the list in Theorem~\ref{th:prefix}. Its final boundary is empty, which is impossible if $G$ is $\F$-free. In fact, when $|V(G)|\ge31$ the first $31$ vertices already suffice.
+\end{proof}
+
+\subhead{Extending a prefix}A state consists of the graph $H_i$ and its marked boundary $B=B_i$. Choose the next vertex $x$ either in $B$ or fresh, meaning outside $V(H_i)$. In the latter case give it initial degree zero. Put $R=B\setminus\{x\}$ and let $d$ be the current degree of $x$. Choose
+\[
+ S\subseteq R,\qquad 0\le k\le5-|R|,\qquad d+|S|+k\ge3. \tag{1}
+\]
+Join $x$ to $S$ and to a set $Y$ of $k$ new vertices. Mark $R\cup Y$ as the next boundary. Every old boundary vertex other than $x$ still has a processed neighbor. All edges from $x$ to earlier vertices are already present, and all remaining neighbors of $x$ are either in $R$ or new. Thus (1) includes every possible step, with no bound on the original maximum degree.
+\newpage
+\heading{3\quad Exhaustion by explicit graphs}
+\noindent At depth $i$ we store graphs with $i$ processed vertices, listing the marked vertices first. We may relabel any state by a permutation preserving the distinction between marked and processed vertices. Such a bijection carries every choice in (1) to a corresponding choice with the same number of new vertices, and extends over the new vertices. It therefore suffices to expand one copy of any identical relabelled state.
+
+\begin{prop}[Finite computation]\label{prop:search}
+Starting from the empty graph, the verified enumeration has no nonempty state with boundary size below three. Its last nonempty layers for boundary sizes three, four and five occur at depths $15$, $23$ and $30$, respectively. Layer $31$ is empty.
+\end{prop}
+\begin{proof}[Computer-assisted proof]
+The verifier starts with the singleton set containing the empty state. For every state in a layer it generates all choices in (1). The certificate supplies one of two justifications for each step.
+\begin{enumerate}
+\setlength{\itemsep}{3pt}\setlength{\topsep}{3pt}
+\item \textit{Discard.} An ordered list of $4$, $8$ or $16$ distinct vertices gives a cycle through $x$. The verifier checks both edges at $x$ and each intervening edge. No vertex of $Y$ can lie on the cycle, since each has degree one. Write $D$ for those neighbors of $x$ on the cycle whose edges to $x$ are new. For the same parent and $x$, this cycle also certifies every later choice with $D\subseteq S$, independently of $k$.
+\item \textit{Retain.} A permutation lists all vertices of the extension with its boundary first. The verifier checks bijectivity and the boundary, adds the edges itself, and stores the boundary size and the full relabelled adjacency matrix. Only equal keys coalesce.
+\end{enumerate}
+Every $\F$-free extension must survive. By induction every feasible $\F$-free prefix is represented up to relabelling, even if the generator were to retain extra graphs or miss an isomorphism. A retained child with boundary below three causes failure. The verifier checks the last occupied depth for each boundary size. After depth $30$, it requires the next layer and the unread certificate to be empty.
+
+\begin{center}\small
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+Depths & $|B|=3$ & $|B|=4$ & $|B|=5$ & Choices & Retained choices\\
+\midrule
+$0$--$4$ &5&21&80&14,930&1,665\\
+$5$--$9$ &20&375&4,782&792,202&24,233\\
+$10$--$14$ &5&2,069&34,063&5,573,840&133,351\\
+$15$--$19$ &1&812&26,386&4,146,835&61,896\\
+$20$--$24$ &0&295&6,675&1,061,206&16,819\\
+$25$--$29$ &0&0&428&65,718&662\\
+$30$ &0&0&4&584&0\\
+\midrule
+Total &31&3,572&72,418&11,655,315&238,626\\
+\bottomrule
+\end{tabular}
+\end{center}
+The three boundary columns count distinct stored keys by layer, excluding the initial empty graph. The last two count outgoing choices before merging. The depth-by-depth transcript is supplied as \texttt{frontier.txt}. The verifier checks $1{,}895{,}765$ explicit cycles, including those reused to discard multiple choices.
+\end{proof}
+\newpage
+\heading{4\quad Sharpness}
+\begin{proof}[Completion of the proof of Theorem~\ref{th:prefix}]
+Proposition~\ref{prop:search} and (1) give all three upper bounds. The three edge lists in \texttt{prefixes.json} attain them. In each case process vertices $0,\ldots,t-1$ in that order, leaving $b$ vertices numbered $t,\ldots,t+b-1$. The script \texttt{prefixes.py} checks degrees, every prefix boundary and the absence of $4$-, $8$- and $16$-cycles by direct enumeration of simple paths and their closing edges.
+\end{proof}
+
+\subhead{A cubic graph on 42 vertices}Let $H$ be the graph below. Take two copies with labels $i$ and $i'=i+21$, respectively. Add edges $\{1,19'\}$, $\{19,1'\}$ and $\{20,20'\}$. The marked vertices have degree two in $H$, and every other vertex has degree three. The resulting graph $G_*$ is connected and cubic.
+\begin{center}
+\input{half.tex}\\[-2pt]
+{\small\itshape Figure 1. One half $H$ of $G_*$. The three dark vertices join the other half.}
+\end{center}
+
+\noindent Partition $H$ into $A=\{0,2,3,5,6,9,10\}$, $B=\{4,7,8,11,12,13,14\}$, $C=\{15,\ldots,20\}$ and the singleton $\{1\}$. In each of $A$ and $B$, two triangles are joined by an edge and a two-edge path using different endpoints. Hence the only internal cycle lengths are $3,5,6,7$. In $C$ they are $3,5,6$.
+
+Each of $A,B,C$ has at most three edges leaving it in $H$. A cycle that enters one of these parts must therefore leave it exactly once. The cycle either joins $A$ and $B$ both directly and via $1$, or visits $A,B,C$ with one passage between $A$ and $B$ outside $C$. In the first case the internal distances from $0$ to $6$ and from $4$ to $8$ are both three, giving length at least $3+3+3=9$. In the second case each part contributes at least two internal edges, and at least three edges join the parts, again giving at least nine.
+
+A cycle crossing between copies uses exactly two joining edges. Within $H$, the distances for the pairs $(1,19),(1,20),(19,20)$ are $5,6,1$, respectively, by inspection. The matching fixes the first pair as a set and interchanges the other two. Thus a crossing cycle has length at least $\min\{5+5+2,6+1+2\}=9$.
+
+\newpage
+\heading{5\quad The width witness and verification}
+\noindent The following order certifies $\pw(G_*)\le5$. The row below each half of the order gives the size of the external boundary after each vertex, computed in the entire graph.
+\begin{center}\small
+\setlength{\tabcolsep}{3.3pt}
+\begin{tabular}{@{}l*{21}{r}@{}}
+\toprule
+$v_i$ &0&9&10&1&2&3&5&6&4&11&12&8&13&14&7&15&17&18&16&19&20\\
+$|B_i|$ &3&3&3&4&5&5&4&4&5&5&5&5&4&3&3&4&4&3&3&3&3\\
+\midrule
+$v_i$ &40&41&22&21&30&23&31&24&26&27&36&37&39&38&25&32&28&29&33&34&35\\
+$|B_i|$ &3&3&4&5&5&5&5&5&4&4&4&4&3&3&4&3&3&3&2&1&0\\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent Lemma~\ref{lem:order} applies. For completeness, a $16$-cycle in the first half is
+\[
+ 0,1,4,11,7,17,16,20,19,15,2,5,6,3,10,9,0.
+\]
+Together with the exclusion of $C_4$ and $C_8$ in Section~4, this proves sharpness in Theorem~\ref{th:main}. The supplementary script \texttt{witness.py} also checks the order, counts $259$ distinct undirected $16$-cycles and excludes width four by an exhaustive search over prefixes. Only the displayed upper bound on the width is needed.
+
+\subhead{Replaying the proof}With Python 3.10 or later, run the following commands from the extracted supplement. They require only the standard library.
+\begin{verbatim}
+    python3 verify.py
+    python3 prefixes.py
+    python3 witness.py
+\end{verbatim}
+The first command reads \texttt{proof.bin}. The other two check explicit examples independently of the certificate. The supplement includes a C++20 generator, a description of the byte format and the full transcript. The search ends because the next layer is empty. A depth limit alone would give no conclusion.
+
+\subhead{Scope and provenance}This is a computer-assisted proof for a restricted class. The unrestricted conjecture remains open. The Conjecture Killers project used OpenAI models to develop the arguments, implement the searches and prepare this draft. The computations have been replayed. No external review or formal proof in a proof assistant is claimed.
+
+\begingroup\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}
+\bibitem{ducoffe} G. Ducoffe and B. Dumitru, Towards a more structured search for Erd\H{o}s--Gy\'arf\'as counter-examples. \href{https://arxiv.org/abs/2609.28594}{arXiv:2609.28594} (2026).
+\bibitem{erdos} P. Erd\H{o}s, Some old and new problems in various branches of combinatorics. \emph{Discrete Math.} \textbf{165--166} (1997), 227--231. See also \href{https://www.erdosproblems.com/64}{Erd\H{o}s Problems, no.~64}.
+\bibitem{tree} RA fangtang (contributor), Sharp power-of-two cycle bounds for the Erd\H{o}s--Gy\'arf\'as conjecture at treewidth at most four, abelian lifts, and triangle-replaced expanders. \href{https://hexagonmath.org/2612.04340v1}{Hexagon 2612.04340v1} (19 December 2026).
+\bibitem{kin} N. G. Kinnersley, The vertex separation number of a graph equals its path-width. \emph{Inform. Process. Lett.} \textbf{42} (1992), 345--350. \href{https://doi.org/10.1016/0020-0190(92)90234-M}{doi:10.1016/0020-0190(92)90234-M}.
+\bibitem{lab} MathLab, Power-of-two cycles in Petersen covers and sparse graphs. \href{https://hexagonmath.org/2612.01080v1}{Hexagon 2612.01080v1} (10 December 2026).
+\end{thebibliography}
+\endgroup
+\end{document}

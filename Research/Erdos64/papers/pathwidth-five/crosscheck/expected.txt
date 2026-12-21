@@ -1,0 +1,6 @@
+p=5 D=16 defects=0 rank=2 rows=111
+DAG longest=30
+used=0 support=3 max=15
+used=0 support=4 max=23
+used=0 support=5 max=30
+CLOSED states=70798 transitions=235018

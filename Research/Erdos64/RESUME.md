@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### Exact interior lengths and the equality case
+
+[Interpolation](work/astra63/tight_interpolation.md) adds the site deficit comparison to the localization hypotheses. For an arbitrary path of m edges it fills same-parity lengths between l and u up to sublinear losses at either end, with l≤m≤u and u≥2l−o(m), retaining any prescribed o(m) path items. If a return offset r=o(m) of matching parity misses **all** dyadics, [equality is forced](work/astra63/critical_speeds.md). Every path-root limit is one-ended, 2-connected and has passage speeds v and 2v, 1/2≤v≤1. At a power-length anchor the line is locally shortest or locally longest. Independent proof review conditional on the linked inputs including the computer-assisted detour estimates. No endpoint claim and no Lean verification.
+
+
 ### Localization on a small set of paths
 
 [Path-root localization](work/astra63/tight_exteriors.md) works at bounded degree under the finite two-site test, o(m) deficient sites and o(m) disjoint paths and cycles covering m sites. If the fraction of sites touching an exterior component of order >K vanishes as K increases, almost all contacts stay on a single path in bounded windows in the same two-limit sense. Total exterior order need not be O(m). The [one-ended](work/astra63/line_root_one_end.md) and [two-ended](work/astra63/line_root_two_ends.md) arguments have had separate proof readings conditional on the earlier finite results. The finite fragmentation and transfer are written arguments. Neither tightness for arbitrary exteriors nor exclusion of a unique one-ended line is established. No new Lean theorem.

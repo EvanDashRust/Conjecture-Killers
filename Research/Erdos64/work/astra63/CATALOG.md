@@ -6,6 +6,8 @@ Snapshot of the working sources on suspension, 13 December 2026. This list recor
 
 ## December 22 additions
 
+- [Tight interpolation](tight_interpolation.md) and [critical speeds](critical_speeds.md)
+
 - [Localization](tight_exteriors.md) with [one-ended](line_root_one_end.md) and [two-ended](line_root_two_ends.md) limits
 
 - [Mixed aligned ordinary columns](mixed_aligned.md) and [image-count checks](mixed_aligned_check.py)

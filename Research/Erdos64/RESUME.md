@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### A finite obstruction to two narrow clusters
+
+[Two-band theorem](work/astra63/two_band.md). If every connected subgraph passes the site deficit estimate, the maximum terminal length is m and z vertices have degree below three, the possible savings from m cannot all lie in [0,h] ∪ [q−h,q+h] unless m<4000(1+z+h). No degree or volume cap. Applied inside H minus the chosen root this uses the computer-assisted detour bound. The argument passed a separate proof review, including repeated contact hosts. It neither determines parity nor fills all gaps.
+
+
 ### Exact interior lengths and the equality case
 
 [Interpolation](work/astra63/tight_interpolation.md) adds the site deficit comparison to the localization hypotheses. For an arbitrary path of m edges it fills same-parity lengths between l and u up to sublinear losses at either end, with l≤m≤u and u≥2l−o(m), retaining any prescribed o(m) path items. If a return offset r=o(m) of matching parity misses **all** dyadics, [equality is forced](work/astra63/critical_speeds.md). Every path-root limit is one-ended, 2-connected and has passage speeds v and 2v, 1/2≤v≤1. At a power-length anchor the line is locally shortest or locally longest. Independent proof review conditional on the linked inputs including the computer-assisted detour estimates. No endpoint claim and no Lean verification.

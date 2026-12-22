@@ -6,6 +6,8 @@ Snapshot of the working sources on suspension, 13 December 2026. This list recor
 
 ## December 22 additions
 
+- [Two-band exclusion and the contact estimate](two_band.md)
+
 - [Tight interpolation](tight_interpolation.md) and [critical speeds](critical_speeds.md)
 
 - [Localization](tight_exteriors.md) with [one-ended](line_root_one_end.md) and [two-ended](line_root_two_ends.md) limits

@@ -1,6 +1,6 @@
 # Erdős 64 • ASTRA 6.3 • 13 December 2026
 
-[Canonical restart and review record](RESUME.md) · [ASTRA catalog](work/astra63/CATALOG.md). This is the supporting result map. The campaign is suspended. The priorities in RESUME.md supersede the older next-step paragraphs below.
+[Canonical restart and review record](RESUME.md) · [ASTRA catalog](work/astra63/CATALOG.md). This is the supporting result map. The [December 22 update](work/astra63/restart_sources_22.md) and [all-ratio packing estimate](work/astra63/all_scale_perimeter_links.md) postdate this map. The priorities in RESUME.md supersede the older next-step paragraphs below.
 
 At `34c0686` and the suspension checkpoint, see [uniform spans](work/astra63/perimeter_span.md), [edge-disjoint even cycles](work/astra63/cycle_turns.md), [odd traps](work/astra63/odd_trap.md), [exterior theta graphs](work/astra63/forest_exterior.md) and [disjoint exits](work/astra63/perimeter_exits.md).
 

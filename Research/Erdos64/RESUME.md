@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 22 December • links between cycles at all length ratios
+
+**Erdős 64 remains open here.** The exact [one-defect reduction](work/astra63/terminal_comparison.md) still needs a physical path of length D−2 between two neighbors of the removed site, for some power D ≥ 4. The [literature and handoff update](work/astra63/restart_sources_22.md) starts from c777f06.
+
+The [new packing proof](work/astra63/all_scale_perimeter_links.md) eliminates the incomparable-size exception for a modified objective. In every finite simple graph, a disjoint cycle packing maximizing the sum of max(0, x−L^(1/3)x^(2/3)) admits only O(m L^(−1/4)) vertex-disjoint links between different retained cycles (length ≥ L, total order m). [One set of that size](work/astra63/rim_blocker.md) hits all such paths. The packing estimate has had a second proof reading and [5,904 routing tests](work/astra63/all_scale_exchange_check.py). No Lean replay. At bounded degree under the previous large-minimum hypotheses, linearly many private bounded-price adjustable returns must go back to their own cycles. Their positions and the large exterior order remain uncontrolled. The split-favoring optimizer is different.
+
+
 [Maximum terminal trees and D−2](work/astra63/terminal_steiner_budget.md). For a maximum tree joining all attachment sites of a component off the physical terminal cycle, any omitted component straddling a tree segment of length ≤L has *all* simple paths of length ≤4L². When the trees have linear total order, every such component can be restored at bounded cost on the terminal scale. A physical D−2 transit follows if only sublinear deficiency remains on long segments. This arbitrary-degree localization still needs a mechanism for the long segments or excessive forest order. [Matching-debt controls](work/astra63/matching_debt_controls.md) exclude using agreement of contracted exponents alone. Written graph arguments and finite checks, no new Lean replay.
 
 

@@ -4,6 +4,12 @@
 
 Snapshot of the working sources on suspension, 13 December 2026. This list records provenance and file roles. Inclusion does not assert correctness. Each proof uses the assumptions in its own statement. The restart note distinguishes reviewed proofs, calculations and open work. Earlier drafts may contain superseded claims.
 
+## December 22 additions
+
+- [Source update](restart_sources_22.md)
+- [Inter-rim links across all scales](all_scale_perimeter_links.md) and [physical exchange checks](all_scale_exchange_check.py)
+- [Common blocker and single-rim components](rim_blocker.md)
+
 ## Explicitly unfinished
 
 - [Suspended notes on exact matchings](forest_residues_unfinished.md) · `forest_residues_unfinished.md`

@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### Localization on a small set of paths
+
+[Path-root localization](work/astra63/tight_exteriors.md) works at bounded degree under the finite two-site test, o(m) deficient sites and o(m) disjoint paths and cycles covering m sites. If the fraction of sites touching an exterior component of order >K vanishes as K increases, almost all contacts stay on a single path in bounded windows in the same two-limit sense. Total exterior order need not be O(m). The [one-ended](work/astra63/line_root_one_end.md) and [two-ended](work/astra63/line_root_two_ends.md) arguments have had separate proof readings conditional on the earlier finite results. The finite fragmentation and transfer are written arguments. Neither tightness for arbitrary exteriors nor exclusion of a unique one-ended line is established. No new Lean theorem.
+
+
 ### Aligned ordinary columns
 
 [Mixed aligned strips](work/astra63/mixed_aligned.md) now allow direct rung edges alongside genuine full-interior pieces, even with shared inward neighbors. In a dyadic-free strip with almost every position served, Ω(n) of n columns must offer some passage of length Ω(n). There is no fully served stationary version even with infinite mean price. This uses a new charge for the companion odd passage when price two is the only available power. [Checked samples](work/astra63/mixed_aligned_check.py) and independent proof reading, no Lean. Arbitrary returns need not be aligned and need not have full interior degrees.

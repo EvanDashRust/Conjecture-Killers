@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### Aligned ordinary columns
+
+[Mixed aligned strips](work/astra63/mixed_aligned.md) now allow direct rung edges alongside genuine full-interior pieces, even with shared inward neighbors. In a dyadic-free strip with almost every position served, Ω(n) of n columns must offer some passage of length Ω(n). There is no fully served stationary version even with infinite mean price. This uses a new charge for the companion odd passage when price two is the only available power. [Checked samples](work/astra63/mixed_aligned_check.py) and independent proof reading, no Lean. Arbitrary returns need not be aligned and need not have full interior degrees.
+
+
 ## 22 December • links between cycles at all length ratios
 
 **Erdős 64 remains open here.** The exact [one-defect reduction](work/astra63/terminal_comparison.md) still needs a physical path of length D−2 between two neighbors of the removed site, for some power D ≥ 4. The [literature and handoff update](work/astra63/restart_sources_22.md) starts from c777f06.

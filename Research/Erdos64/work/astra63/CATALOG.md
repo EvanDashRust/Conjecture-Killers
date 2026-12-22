@@ -6,6 +6,8 @@ Snapshot of the working sources on suspension, 13 December 2026. This list recor
 
 ## December 22 additions
 
+- [Mixed aligned ordinary columns](mixed_aligned.md) and [image-count checks](mixed_aligned_check.py)
+
 - [Source update](restart_sources_22.md)
 - [Inter-rim links across all scales](all_scale_perimeter_links.md) and [physical exchange checks](all_scale_exchange_check.py)
 - [Common blocker and single-rim components](rim_blocker.md)

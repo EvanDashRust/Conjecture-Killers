@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### Terminal differences have positive measure in the limit
+
+[Proof](work/astra63/terminal_difference_measure.md) reviewed separately. For longest s–t length m→∞ in dyadic-free graphs below the one-defect minimum with boundedly many low-degree sites, any Hausdorff limit A of savings divided by m has |A−A|>0 in Lebesgue measure. No Δ or volume bound. Uses the hereditary site comparison, an interlacing identity and a power passage between two clusters of feet. Differences are between alternative paths. Exact and simultaneously usable lengths remain open.
+
+
 ### Which spans and which parities
 
 [Critical attachments](work/astra63/critical_attachments.md) applies the two-band theorem to a large exterior component of a critical line. For feet a macroscopic distance S apart, vS is within o(S) of a power of two. Only near the extremes or the midpoint can feet occur for large hulls enclosing the root. Distinct components cannot interlace with macroscopic overlap. Arbitrarily nested returns are still possible by these tests.

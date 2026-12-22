@@ -6,6 +6,8 @@ Snapshot of the working sources on suspension, 13 December 2026. This list recor
 
 ## December 22 additions
 
+- [Positive measure of limiting terminal differences](terminal_difference_measure.md) at arbitrary degree and order, bounded number of deficient sites.
+
 - [Critical exterior contacts](critical_attachments.md), [terminal length count](terminal_length_count.md), [one parity at a time](parity_length_count.md)
 
 - [Two-band exclusion and the contact estimate](two_band.md)

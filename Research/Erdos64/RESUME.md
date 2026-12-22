@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### Which spans and which parities
+
+[Critical attachments](work/astra63/critical_attachments.md) applies the two-band theorem to a large exterior component of a critical line. For feet a macroscopic distance S apart, vS is within o(S) of a power of two. Only near the extremes or the midpoint can feet occur for large hulls enclosing the root. Distinct components cannot interlace with macroscopic overlap. Arbitrarily nested returns are still possible by these tests.
+
+[Prescribed terminal counts](work/astra63/terminal_length_count.md) now give Ω((m/log(2m))^(1/4)) different lengths for boundedly many deficient sites below the one-defect minimum, m the longest length, without any degree cap. [Prescribed parity](work/astra63/parity_length_count.md) gives Ω_Δ(m^(1/10)) different lengths in either attainable parity, m now longest in that parity and degrees bounded by Δ on that path only. The base arguments had separate proof readings. The exponent includes a subsequent counting simplification via two sector cuts. The parity and limiting proofs use earlier computer-assisted inputs. None asserts a particular target length.
+
+
 ### A finite obstruction to two narrow clusters
 
 [Two-band theorem](work/astra63/two_band.md). If every connected subgraph passes the site deficit estimate, the maximum terminal length is m and z vertices have degree below three, the possible savings from m cannot all lie in [0,h] ∪ [q−h,q+h] unless m<4000(1+z+h). No degree or volume cap. Applied inside H minus the chosen root this uses the computer-assisted detour bound. The argument passed a separate proof review, including repeated contact hosts. It neither determines parity nor fills all gaps.

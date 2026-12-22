@@ -6,6 +6,8 @@ Snapshot of the working sources on suspension, 13 December 2026. This list recor
 
 ## December 22 additions
 
+- [Critical exterior contacts](critical_attachments.md), [terminal length count](terminal_length_count.md), [one parity at a time](parity_length_count.md)
+
 - [Two-band exclusion and the contact estimate](two_band.md)
 
 - [Tight interpolation](tight_interpolation.md) and [critical speeds](critical_speeds.md)

@@ -6,6 +6,8 @@ Snapshot of the working sources on suspension, 13 December 2026. This list recor
 
 ## December 22 additions
 
+- [Re-pairing over omitted pieces](surviving_ears.md) and [positive measure of the terminal lengths](positive_terminal_measure.md)
+
 - [Separating a path when an interval is missing](gap_below_band.md), [spread and gaps for a prescribed parity](parity_band.md)
 
 - [Short ordinary ear comparison](short_ordinary_ears.md), [degree-independent even shortening at the two-defect scale](two_defect_even_gap.md).

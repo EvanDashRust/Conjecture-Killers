@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### Retaining short connections through a shortening
+
+[Physical re-pairing lemma](work/astra63/surviving_ears.md) · [positive measure for the length set](work/astra63/positive_terminal_measure.md). If dyadic-free graphs below N have a bounded number of deficient sites and bounded degrees along an ordinary longest terminal path, every limit of normalized terminal lengths has positive measure. This improves the difference-set conclusion under these bounds. Both arguments had separate review, with no computational input to the re-pairing lemma. The measure proof uses the inherited site comparison. No conclusion on a specified integer or parity here.
+
+
 ## 23 December • shortening beyond an entire band
 
 [New separator and ordinary gap](work/astra63/gap_below_band.md) · [Prescribed parity](work/astra63/parity_band.md). Below N, for a longest terminal path of a prescribed parity with m edges, z sites of degree below three in the whole graph and degrees ≤Δ along P only, a gap in even savings (a,g] implies g=O_Δ(z+√((a+1)(m+1))). With z=o(m), if degrees on every o(m) path sites sum to o(m), every initial band a=o(m) can still be exceeded by an o(m) even saving. Both proofs had independent readings. The parity spread argument charges nonexact feet through the detour bound, then uses the no-linear-packing theorem. Computer-assisted dependencies, ineffective constants, no Lean. Still missing a physical D−2 path, including when an available dyadic is not a maximum.

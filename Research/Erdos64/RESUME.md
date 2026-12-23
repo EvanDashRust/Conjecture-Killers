@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### Reducing the finite routing question
+
+[Mandatory edges](work/astra63/mandatory_edges.md) gives a determinant and zero-forcing obstruction. A failed ordered incidence test must have two edges extreme at both ends in every restriction of minimum degree three. Thus for an average degree bound only two forms of a global edge order need be considered. Also an independent parity lemma for two choices per segment end. Reviewed, small direct cross-checks included. The density bound and the transfer to arbitrary graphs remain open.
+
+
 ### Intervals near the maximum in a 3-connected host
 
 [New theorem](work/astra63/parity_interior.md) for any finite simple 3-connected hosts of bounded maximum degree and dyadic-free subgraphs with o(m) sites losing incidences. For a prescribed parity and terminals, as the maximum m in that parity grows, every normalized savings limit contains an interval in **each** (0,ε). No comparison with a minimum order, no computer-assisted factor-two estimate, no relative order assumption. The proof combines [interlacing](work/astra63/interlacing_interval.md), [nested separators](work/astra63/separated_windows.md), an elementary [two-rail spread estimate](work/astra63/rail_spread.md), and the earlier ineffective packing theorem. Separate proof readings passed. The result covers a bounded-degree minimum two-pole after 3-connected completion. Integer resolution, positioning near the next power and the unrestricted graph reduction remain open.

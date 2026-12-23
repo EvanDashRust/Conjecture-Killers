@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### 23 December · Unbounded-degree consequence and expander audit
+
+[Degree tails](work/astra63/degree_tails.md). In a dyadic-free G inside a 3-connected host, take any packing of long paths and cycles on m sites in total, with o(m) sites of G losing host incidences. The high-degree tail normalized by m cannot be uniformly integrable. This requires no parity or maximality. With just one unbounded hub and otherwise degree ≤D in a large intact host, a counterexample would require a linear-degree hub, a geometric upper tail for distance from it and only sublinear coverage by long paths. [Expander review](work/astra63/expander_review.md) includes a direct replacement for the peripheral cycle citation and a one-unit radius repair now applied in the original proof. The finite and unrestricted questions remain open.
+
+
 ### 23 December · Linear lower bound on the size of a dyadic transversal
 
 [Linear loss theorem](work/astra63/linear_loss.md) · [Independent review](work/astra63/linear_review.md) · [Arbitrary connectivity](work/astra63/small_regions.md). Any dyadic-free subgraph G of a finite simple 3-connected graph H satisfies |G| ≤ C(Δ)(1+z), with maximum degree Δ in G and z sites missing an incidence of H. Use a maximum-total-order packing of long even cycles to spread the losses. If H itself has bounded degree, any set meeting every dyadic has linear size. For arbitrary dyadic-free bounded-degree graphs this forces many small regions with at most two outside neighbors. With minimum degree three each supplies a graph with at most two bivalents and minimum degree two. Written proof, with the packing transfer separately reviewed. No effective constants or Lean theorem. Outstanding problems include unbounded degrees and the actual finite two-contact pieces. #64 remains unresolved.

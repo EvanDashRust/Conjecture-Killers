@@ -4,7 +4,9 @@
 
 Snapshot of the working sources on suspension, 13 December 2026. This list records provenance and file roles. Inclusion does not assert correctness. Each proof uses the assumptions in its own statement. The restart note distinguishes reviewed proofs, calculations and open work. Earlier drafts may contain superseded claims.
 
-## December 22 additions
+## December 22–23 additions
+
+- [Degree tails](degree_tails.md) · [expander and uniform-root audit](expander_review.md) and radius fix in [physical expansion](../shore_push/PeripheralExpanderAdjustment.md).
 
 - [Linear loss theorem](linear_loss.md) · [fan bound for many rims](fan_packing.md) · [transfer review](linear_review.md) · [small regions without connectivity](small_regions.md).
 

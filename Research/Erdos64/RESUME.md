@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### Exact integer lengths above the distance
+
+[Theorem and proof](work/astra63/geodesic_integers.md). In any connected subgraph G of a 3-connected host, take terminals at distance d, longest path between them ≤Cd, maximum degree of G ≤Δ, and ≤C d^(4/5) retained sites missing host incidences. For fixed C,Δ, **all** lengths of parity d from d+K to (17/16)d−K d^(6/7) occur. With dyadic exclusion and order ≤N, replace 17/16 by **2** using the computer-assisted site estimate. New [distant-rail separator](work/astra63/distant_rails.md) and [recursive packing](work/astra63/geodesic_partition.md), each independently read, as was the integer argument. No Lean verification. A bounded return of matching parity outside G now pins d close to a power. That alignment, parity, degree, detour ratio and the host condition still matter.
+
+
 ### Reducing the finite routing question
 
 [Mandatory edges](work/astra63/mandatory_edges.md) gives a determinant and zero-forcing obstruction. A failed ordered incidence test must have two edges extreme at both ends in every restriction of minimum degree three. Thus for an average degree bound only two forms of a global edge order need be considered. Also an independent parity lemma for two choices per segment end. Reviewed, small direct cross-checks included. The density bound and the transfer to arbitrary graphs remain open.

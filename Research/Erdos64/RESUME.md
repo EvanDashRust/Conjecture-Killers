@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### Start here · 23 December · Three-connected graphs excluding a fixed minor
+
+[Main argument](work/astra63/minor_escape.md) · [Detour estimate](work/astra63/marked_detour.md) · [Tripods](work/astra63/minor_tripods.md) · [Review](work/astra63/minor_escape_review.md). For fixed Δ,h, every sufficiently large finite simple **3-connected** graph of maximum degree ≤Δ excluding a K_h minor has a dyadic cycle. The previous escape theorem no longer needs either local comparison test. The key detour estimate b≥2d−7−6z counts actual lost sites z in a square-free connected subgraph of a 3-connected host. No one-defect threshold or numerical replay in the new reduction. Written proofs, separate reviews of ends, transport and final implications, no formal certification. Thresholds are ineffective. #64 remains open here.
+
+In growing bounded-degree 3-connected candidates, open a longest even cycle at an edge. The remaining obstruction supplies a dense simple graph on intervals of R sites along the path with disjoint ears of price ≥R, for R tending to infinity. Target a lengthening that leaves **one** connected physical path, or exploit the actual return lengths. A projection cycle alone can leave extra disconnected cycles. Low connectivity, high degree, and finite exceptions remain separate obstacles.
+
+
 ### Start here · 23 December · Disjoint excursions to large distance
 
 [Latest proof](work/astra63/escape_paths.md) · [Ambient shortest paths](work/astra63/ambient_tiles.md) · [Stationary speed](work/astra63/sparse_ends.md) · [Cluster separator](work/astra63/cluster_separator.md). At a longest path P in its chosen parity of length m→∞ in a dyadic-free bounded-degree subgraph of a 3-connected host with o(m) lost sites and the local comparisons in the proof, exact interpolation through more than a factor of two follows if p_R/m tends to zero in the two-limit sense. Here p_R counts **simultaneously vertex-disjoint** P-ears reaching graph distance ≥R from P. This suffices for D−r for every positive r=o(m) of matching parity, preserving o(m) path items. Infinite exterior components in the limit are allowed. The graph argument, transfers and three linked deductions have had separate readings. Computer-assisted inputs, ineffective constants, no Lean.

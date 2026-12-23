@@ -6,6 +6,8 @@ Snapshot of the working sources on suspension, 13 December 2026. This list recor
 
 ## December 22 additions
 
+- [Three-connected graphs excluding a fixed minor](minor_escape.md) · [Independent review and shorter minor-specific proofs](minor_escape_review.md) · [Deep ears and interval minors](minor_tripods.md) · [Three exterior neighbors](marked_detour.md) · [Transport review](marked_transport_review.md).
+
 - [Escape obstruction](escape_paths.md) via [ambient tiles](ambient_tiles.md), [line speed](sparse_ends.md) and [cluster separation](cluster_separator.md). [Diagonal improvements on the vine](vine_diagonals.md).
 
 - [Larger loss tolerance and many feet](many_feet.md) · [Two scales for a triple](scaled_triples.md).

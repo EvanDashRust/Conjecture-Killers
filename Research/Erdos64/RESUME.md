@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## Strategic pause · 23 December 2026
+
+**Read the [consolidated continuation document](work/astra63/continuation_23.md) first.** It gives the exact reduction, full proof references, parity and degree restrictions, the remaining shared-vertex obstruction, status of audits and computations, and the prioritized restart. #64 remains unresolved. No calculation or agent is running. The next question is whether many distinct path tips can access large three-contact pieces at the same two on-path labels while avoiding every physical dyadic. Neither near-linear cardinality nor consecutive lengths at an unspecified location settle this.
+
+Two incoming arguments on [disjoint windows](work/astra63/rank_linear.md) and [coupled transfers](work/astra63/spare_consecutive.md) are saved as **unreviewed drafts**. They are independent of the main results. The current workspace has the December 22 private mail recovery. The earlier P15 package location in the historical timeline did not carry over.
+
+
 ### 23 December · Consecutive integer lengths through every edge
 
 * [Linear threshold](work/astra63/consecutive_linear.md) · [ordinary proof](work/astra63/consecutive.md) · [audit](work/astra63/consecutive_review.md). For each fixed r in any simple dyadic-free graph of order at most N with z low sites, if the union of all simple s,t paths has more than \(C_r(1+z)\) vertices, there are r consecutive lengths with common chosen first and last edges. Thus after discarding a other edges we get such runs of cycles through a prescribed edge whenever their union dominates \(1+z+a\) by the required factor. Written, with prior computer-assisted dependencies. The last linear extension is a separate deduction.

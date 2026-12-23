@@ -6,6 +6,8 @@ Working sources through 23 December 2026. The original snapshot was taken on 13 
 
 ## December 22–23 additions
 
+- [Consolidated continuation and open problems](continuation_23.md) · Unreviewed shutdown drafts on [disjoint reversals](rank_linear.md) and [two-path transfers](spare_consecutive.md).
+
 - [Runs at linear threshold](consecutive_linear.md) · [proof](consecutive.md) · [review](consecutive_review.md) · [repeat of both labels](parallel_labels.md) · [passages](parallel_passage.md) · [review and common ears](parallel_review.md).
 
 - [Repeated-pair controls](blue_pairs.md) · [Replay](blue_replay.py) · [Log](blue_replay.txt) · [Layered projections](cap_dynamic.md) · [Replay](cap_controls.py) · [Log](cap_controls.txt)

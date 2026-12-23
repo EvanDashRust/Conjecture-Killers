@@ -27,30 +27,37 @@ Take ε small enough in terms of the constant μ in
 bins by choosing a single pair of feet per used W in different
 bins, with no repeated bin pair.
 
-**Claim.** Its average degree is o(√B), uniformly for these
+**Claim.** Its average degree is o(B^(7/18)), uniformly for these
 inputs. P need not be a longest path.
 
 Give an edge the bit x+y+d modulo two, using the P indices of
 its feet x,y and the shortest passage d in its F. Give each
 bin an independent fair bit and retain edges whose bit equals
 the sum of their bins' bits, keeping at least half the edges
-for some assignment. If the original average degree is ≥ρ√B
-for some ρ>0, prune the retained graph to minimum degree at
-least ρ√B/4. Indeed peeling vertices below this threshold
-cannot consume all retained edges. The end of a longest path
-in the remainder has all its neighbors on that path, hence
-a simple cycle of q≥ρ√B/4 edges exists for B large.
+for some assignment. Use fixed shortest choices in the
+retained representatives for now. Form the physical union of
+the paths inside the bins and all these fixed ears.
 
-At each visited bin take the interval of P between the two
-specified tips. A common tip means length zero. Each W is used
-once, each bin is used once, and the intervals and ear interiors
-are disjoint. Every combination gives one physical simple cycle,
-including at a shared tip, by direct concatenation in the cycle
-order. The sum T of these interval lengths is at most εqS≤εΣb_i.
-The minimum choices give even total length because the sum of
-edge bits around the cycle vanishes and the parity of a turn
-is its two indices' sum. With ε≤μ/2, the widening theorem
-forces a dyadic. This proves the claim.
+Fix any ρ>0. A simple physical cycle using q≥ρ√B whole ears
+is impossible for sufficiently large B. Indeed each ear is
+used once or missed since all its internal vertices have degree
+two in this union. Each used W has only this one ear present.
+The cycle joins tips by turns along bins, with a common tip
+giving a zero-length turn. These turns are disjoint even at
+repeated visits to a bin, since the cycle is simple. Substituting
+any other terminal paths in the same pieces preserves simplicity.
+The graphs F omit P sites for large B, since at least three
+bins occur (the bin-pair graph is simple), so the hereditary
+comparison covers the entire passage graph in each use.
+
+The sum T of the turn lengths is at most εqS≤εΣb_i.
+The minimum choices give even total length because each bin
+has even incidence count with multiplicity and each turn
+has parity its two indices' sum. With ε≤μ/2, the widening
+theorem forces a dyadic, proving the impossibility. By the
+[physical projection lemma](projection_cycles.md) with
+L=⌈ρ√B⌉ the original average degree is at most O_Δ(L^(7/9)),
+including the loss of a factor two. Send ρ to zero for the claim.
 
 ## Counting triples even with repeated bin pairs
 
@@ -59,7 +66,7 @@ ends. Give each W three feet in three different bins, meeting
 the price and mark requirements above on all three pairs.
 Write v for the number of bins. Then
 
-    number of W = o(v√B).                                        (1)
+    number of W = o(v B^(7/18)).                                        (1)
 
 The prices are individual maxima. No simultaneous access
 inside one W is assumed.
@@ -109,7 +116,7 @@ incidences at its vertices retained in G. Suppose m≥2.
 Write f_W for its number of distinct feet and B_W for the
 greatest of its b_W values. Put
 
-    α=(√5−1)/2,            λ=α−1/2.
+    α=(√5−1)/2,            λ=α−7/18.
 
 Take all full W with
 
@@ -148,7 +155,7 @@ feet are in different bins. There are O(m/S) bins. For every
 chosen pair the graph F loses incidences only at the two
 tips or at neighbors of omitted feet, at most 2+Δ f_W sites.
 This is O(b_W(x,y)^(1/2−δ)) for some fixed δ>0 by κ<α/2.
-Thus (1) proves (3), since α>1/2. If q was unnecessary the
+Thus (1) proves (3), with the stated λ. If q was unnecessary the
 whole path plays the role of a single side.
 
 In particular for κ<λ the number of path sites touching

@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### Square-root gap at a parity maximum
+
+[Written proof](work/astra63/square_root_gap.md) with separate adversarial review and a corrected contact argument. In a dyadic-free graph below the one-defect minimum, m the longest s–t length of either selected parity, Δ the maximum degree along that path and z the total number of sites of degree below three, the gap below m in that parity is O(z+√(Δ(m+1))). No volume bound, no restriction on degrees off the path and no detour computation. This gives a sublinear gap in the cubic minimum branch and when Δ=o(m), z=o(m). It does not let us iterate from a path which is no longer maximal, or prescribe a saving of two.
+
+
 ### Terminal differences have positive measure in the limit
 
 [Proof](work/astra63/terminal_difference_measure.md) reviewed separately. For longest s–t length m→∞ in dyadic-free graphs below the one-defect minimum with boundedly many low-degree sites, any Hausdorff limit A of savings divided by m has |A−A|>0 in Lebesgue measure. No Δ or volume bound. Uses the hereditary site comparison, an interlacing identity and a power passage between two clusters of feet. Differences are between alternative paths. Exact and simultaneously usable lengths remain open.

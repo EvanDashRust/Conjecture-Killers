@@ -6,6 +6,8 @@ Snapshot of the working sources on suspension, 13 December 2026. This list recor
 
 ## December 22 additions
 
+- [Intervals near a parity maximum](parity_interior.md), [interlacing families](interlacing_interval.md), [separated windows](separated_windows.md) and [elementary marked spread](rail_spread.md).
+
 - [Positive measure in each attainable parity](positive_parity_measure.md) under the path degree condition and o(m) deficiencies.
 
 - [Re-pairing over omitted pieces](surviving_ears.md) and [positive measure of the terminal lengths](positive_terminal_measure.md)

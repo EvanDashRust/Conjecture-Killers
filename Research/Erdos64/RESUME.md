@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### Intervals near the maximum in a 3-connected host
+
+[New theorem](work/astra63/parity_interior.md) for any finite simple 3-connected hosts of bounded maximum degree and dyadic-free subgraphs with o(m) sites losing incidences. For a prescribed parity and terminals, as the maximum m in that parity grows, every normalized savings limit contains an interval in **each** (0,ε). No comparison with a minimum order, no computer-assisted factor-two estimate, no relative order assumption. The proof combines [interlacing](work/astra63/interlacing_interval.md), [nested separators](work/astra63/separated_windows.md), an elementary [two-rail spread estimate](work/astra63/rail_spread.md), and the earlier ineffective packing theorem. Separate proof readings passed. The result covers a bounded-degree minimum two-pole after 3-connected completion. Integer resolution, positioning near the next power and the unrestricted graph reduction remain open.
+
+
 ### Positive measure in one prescribed parity
 
 [Proof](work/astra63/positive_parity_measure.md) reviewed independently. Below N with z=o(m) low-degree vertices and with sum of degrees on every o(m) path sites o(m), m the longest length of a chosen parity, every Hausdorff limit of savings **of that parity** divided by m has positive measure. No cap on exterior order. Bipartite re-pairing, three-foot price tests and the no-linear-packing theorem, with inherited computer-assisted dependencies. This is a restriction on scales of attainable lengths. It cannot rule out holes at all the individual powers.

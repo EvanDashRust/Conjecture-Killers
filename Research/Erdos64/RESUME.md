@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### Exact shifts on either of two paths and a polynomial detour allowance in prescribed parity
+
+[Two-rail runs](work/astra63/two_rail_runs.md) · [Separator](work/astra63/paired_ordered.md) · [Exact powers](work/astra63/parity_superlinear.md). For one or two disjoint paths of total length a→∞ in dyadic-free bounded-degree F in 3-connected H with o(a) sites missing H incidences, a single interval of one path admits any fixed number of two-edge steps off both paths. With one path the original parity is possible. No price control. With the stronger site and mark hypotheses below, m the minimum of **either chosen attainable parity**, the exact D−r hit now holds for b≤C m^(1+β), β<3/17 and r=o(m) positive of matching parity. The full chosen-parity interval from m+o(m) beyond 2m holds for β<3/20. Separate readings of the two new inputs. Large detour ratios, bounded m, host and degree remain obstacles. No Lean claim.
+
+
 ### The shortest representative in either parity
 
 [Prescribed distance theorem](work/astra63/prescribed_distance.md). In a bounded-degree subgraph G of a 3-connected host, let m be the minimum length of a simple s–t path of a chosen attainable parity, b the ordinary maximum. If b≤Cm and O(m^(1−δ)) sites miss host incidences, the same site and dyadic tests give **all lengths of the chosen parity** from m+K beyond 2m by a positive fraction. In particular take the shortest even path for D−2, even if the ordinary distance is odd or small. Uses the [common cut](work/astra63/shortest_parity_cut.md), [two-rail separator](work/astra63/paired_rails.md) and strict margin. Separate readings, no Lean. For this interval, tests up to one ineffective bounded order suffice. Superlinear b relative to this parity minimum, bounded minimum and general host hypotheses remain open.

@@ -6,6 +6,8 @@ Snapshot of the working sources on suspension, 13 December 2026. This list recor
 
 ## December 22 additions
 
+- [Exact shifts on one of two rails](two_rail_runs.md) · [Sharper separators](paired_ordered.md) · [Superlinear detours in prescribed parity](parity_superlinear.md)
+
 - [Prescribed parity](prescribed_distance.md) via [common shortcut cut](shortest_parity_cut.md) and [simultaneous two-rail cost](paired_rails.md).
 
 - [Many traversed rungs](permutation_rungs.md), [physical tests](permutation_rungs_check.py), and [sharper separator with the median refinement](ordered_separator.md). Matching-parity dyadic hit for β<3/17.

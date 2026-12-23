@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### The shortest representative in either parity
+
+[Prescribed distance theorem](work/astra63/prescribed_distance.md). In a bounded-degree subgraph G of a 3-connected host, let m be the minimum length of a simple s–t path of a chosen attainable parity, b the ordinary maximum. If b≤Cm and O(m^(1−δ)) sites miss host incidences, the same site and dyadic tests give **all lengths of the chosen parity** from m+K beyond 2m by a positive fraction. In particular take the shortest even path for D−2, even if the ordinary distance is odd or small. Uses the [common cut](work/astra63/shortest_parity_cut.md), [two-rail separator](work/astra63/paired_rails.md) and strict margin. Separate readings, no Lean. For this interval, tests up to one ineffective bounded order suffice. Superlinear b relative to this parity minimum, bounded minimum and general host hypotheses remain open.
+
+
 ### Larger detour allowance for an exact hit
 
 [Improved separator and median argument](work/astra63/ordered_separator.md) · [Permutation routing](work/astra63/permutation_rungs.md). Under the strict margin hypotheses below, the exact D−r result for r=o(d) of matching parity now applies if **b≤C d^(1+β), β<3/17**. For β<3/20 there is a complete parity interval from d+o(d) beyond 2d. Likewise for isometric cycles with circumference in place of b. The two ranges use different bounds for the cost of the exact adjustments. Written arguments with separate readings, plus `python3 permutation_rungs_check.py` for the local switches. No claim of an unrestricted bound on b.

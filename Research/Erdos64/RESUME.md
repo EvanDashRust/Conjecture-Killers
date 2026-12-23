@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### 23 December · Large 3-connected graphs at bounded maximum degree
+
+[Main theorem and proof map](work/astra63/bounded_degree_three_connected.md). For every fixed Δ all sufficiently large finite simple 3-connected graphs with maximum degree ≤Δ have a simple power-of-two cycle. No minor restriction, local comparisons, or minimality assumption. The path theorem permits any o(m) sites missing host incidences. Simultaneous three-fans to bounded adjustable regions and a count covering arbitrarily unequal arm lengths prove the required escape estimate. Separate written reviews cover the projection and escape arguments. This is a long written proof, with no explicit order threshold or formal certification. #64 remains open here, including finite exceptions and graphs without either bound. Next test the argument on optimal packings of long even cycles with sparse incidence losses. Earlier entries below are historical.
+
+
 ### Start here · 23 December · Three-connected graphs excluding a fixed minor
 
 [Main argument](work/astra63/minor_escape.md) · [Detour estimate](work/astra63/marked_detour.md) · [Tripods](work/astra63/minor_tripods.md) · [Review](work/astra63/minor_escape_review.md). For fixed Δ,h, every sufficiently large finite simple **3-connected** graph of maximum degree ≤Δ excluding a K_h minor has a dyadic cycle. The previous escape theorem no longer needs either local comparison test. The key detour estimate b≥2d−7−6z counts actual lost sites z in a square-free connected subgraph of a 3-connected host. No one-defect threshold or numerical replay in the new reduction. Written proofs, separate reviews of ends, transport and final implications, no formal certification. Thresholds are ineffective. #64 remains open here.

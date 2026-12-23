@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### 23 December · One unrestricted vertex degree and a fixed number of hubs
+
+[Theorem and proof](work/astra63/fixed_hubs.md) · [Separator review](work/astra63/fixed_review.md) · [Common-hub audit](work/astra63/one_hub_audit.md) · [Marked limit review](work/astra63/marked_hier_review.md). For fixed k,Δ every sufficiently large finite simple 3-connected H with a set Y of ≤k vertices such that H−Y is 2-connected of maximum degree ≤Δ contains a dyadic. This includes one arbitrarily large degree. Two rounds of cuts distinguish two-exit regions from three independent excursions. The two-exit estimate uses a globally longest path and an actual hub, with controlled access length. Separate failures of both weaker hypotheses are recorded. This is a written theorem with no effective threshold or Lean check. Open issues include growing numbers of hubs, small cuts and finite exceptions. #64 remains open.
+
+
 ### 23 December · Unbounded-degree consequence and expander audit
 
 [Degree tails](work/astra63/degree_tails.md). In a dyadic-free G inside a 3-connected host, take any packing of long paths and cycles on m sites in total, with o(m) sites of G losing host incidences. The high-degree tail normalized by m cannot be uniformly integrable. This requires no parity or maximality. With just one unbounded hub and otherwise degree ≤D in a large intact host, a counterexample would require a linear-degree hub, a geometric upper tail for distance from it and only sublinear coverage by long paths. [Expander review](work/astra63/expander_review.md) includes a direct replacement for the peripheral cycle citation and a one-unit radius repair now applied in the original proof. The finite and unrestricted questions remain open.

@@ -6,6 +6,8 @@ Working sources through 23 December 2026. The original snapshot was taken on 13 
 
 ## December 22–23 additions
 
+- [Proper exits to many labels](weighted_exit.md) · [independent composition review](weighted_exit_review.md).
+
 - [Restricted witness theorem](missing_terminal.md), [three-defect physical regions](physical_three.md), [finite menus for rank cuts](patch_menus.md) and [scope review](physical_review.md).
 - [Conditional one-defect transfer](fragment_n.md), [private groups](decorated_line_root.md), [intensity](line_intensity.md), [marks in many ends](marked_localized.md), [review](transfer_review.md).
 

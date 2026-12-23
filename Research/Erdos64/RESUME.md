@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### 23 December · Weighted exits to repeated labels
+
+[Proper exit theorem](work/astra63/weighted_exit.md) · [Composition review](work/astra63/weighted_exit_review.md). In a connected physical W with root s, exterior sites Y and dyadic-free incidences, |W|+1<N, let z sites other than s have degree below three counting those edges. If proper passages between distinct exterior sites have length ≤L, then for some fixed final incidence, the longest proper exit from s has length at least twice its minimum minus O(1+z+|Y|+log log(2L)). No degree cap. Weighted induction and projection are written deductions using the computer-assisted detour results. Composition was independently checked. This gives an exit for each mesh tail at sparse distinct labels, with the risk that two choose the same label. Resolving that collision or forcing the prescribed exit is open.
+
+
 ### 23 December · Bounded physical three-defect regions and one-defect transfer
 
 [Main statement](work/astra63/missing_terminal.md) · [Scope](work/astra63/physical_three.md) · [Patch proof](work/astra63/patch_menus.md) · [Independent review](work/astra63/physical_review.md). In any dyadic-free X, order is at most C times the number of sites below degree three plus C times the maximum number of disjoint bounded supports of two kinds. One kind gives a genuine one-defect counterexample after adding at most one site. The other is a **physical** 2-connected W with exactly three bivalents u,v,w, 3-connected on adding a common neighbor, with no v,w path of length D−2 for any dyadic D. Such W can be required nonbipartite and with no two-defect subgraph. K,C are unevaluated. Thus if the one-defect minimum exceeds K it has linearly many disjoint bounded odd cycles. This sharper restriction follows by limiting the missing site of a two-defect witness to a bivalent. The second case remains open.

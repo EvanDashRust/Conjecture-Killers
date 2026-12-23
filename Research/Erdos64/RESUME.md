@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### 23 December · Linear lower bound on the size of a dyadic transversal
+
+[Linear loss theorem](work/astra63/linear_loss.md) · [Independent review](work/astra63/linear_review.md) · [Arbitrary connectivity](work/astra63/small_regions.md). Any dyadic-free subgraph G of a finite simple 3-connected graph H satisfies |G| ≤ C(Δ)(1+z), with maximum degree Δ in G and z sites missing an incidence of H. Use a maximum-total-order packing of long even cycles to spread the losses. If H itself has bounded degree, any set meeting every dyadic has linear size. For arbitrary dyadic-free bounded-degree graphs this forces many small regions with at most two outside neighbors. With minimum degree three each supplies a graph with at most two bivalents and minimum degree two. Written proof, with the packing transfer separately reviewed. No effective constants or Lean theorem. Outstanding problems include unbounded degrees and the actual finite two-contact pieces. #64 remains unresolved.
+
+
 ### 23 December · Large 3-connected graphs at bounded maximum degree
 
 [Main theorem and proof map](work/astra63/bounded_degree_three_connected.md). For every fixed Δ all sufficiently large finite simple 3-connected graphs with maximum degree ≤Δ have a simple power-of-two cycle. No minor restriction, local comparisons, or minimality assumption. The path theorem permits any o(m) sites missing host incidences. Simultaneous three-fans to bounded adjustable regions and a count covering arbitrarily unequal arm lengths prove the required escape estimate. Separate written reviews cover the projection and escape arguments. This is a long written proof, with no explicit order threshold or formal certification. #64 remains open here, including finite exceptions and graphs without either bound. Next test the argument on optimal packings of long even cycles with sparse incidence losses. Earlier entries below are historical.

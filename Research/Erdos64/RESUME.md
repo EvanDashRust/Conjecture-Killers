@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### Removing the size bound for components with few feet
+
+[Three long passages](work/astra63/vine_triples.md) · [Widening short runs](work/astra63/widening_runs.md) · [Counting between bins](work/astra63/detour_bins.md). On a longest path P of the chosen parity, under the bounded degree, 3-connected host, o(m) loss and hereditary comparisons in the proofs, **tightness of the number of distinct feet at path sites** implies the tight exterior size condition (T), hence an exact D−r for positive r=o(m) of matching parity, retaining o(m) items. Unbounded component order and detour ratios are allowed. Written arguments, computer-assisted inputs, no Lean. The new component count omits at most Δ+1 exceptions across all scales. The main open case is concentration of many contacts in shared components. The counting argument cannot spend one component several times on a cycle. See also the global reductions below. #64 remains open here.
+
+
 ### Exact shifts on either of two paths and a polynomial detour allowance in prescribed parity
 
 [Two-rail runs](work/astra63/two_rail_runs.md) · [Separator](work/astra63/paired_ordered.md) · [Exact powers](work/astra63/parity_superlinear.md). For one or two disjoint paths of total length a→∞ in dyadic-free bounded-degree F in 3-connected H with o(a) sites missing H incidences, a single interval of one path admits any fixed number of two-edge steps off both paths. With one path the original parity is possible. No price control. With the stronger site and mark hypotheses below, m the minimum of **either chosen attainable parity**, the exact D−r hit now holds for b≤C m^(1+β), β<3/17 and r=o(m) positive of matching parity. The full chosen-parity interval from m+o(m) beyond 2m holds for β<3/20. Separate readings of the two new inputs. Large detour ratios, bounded m, host and degree remain obstacles. No Lean claim.

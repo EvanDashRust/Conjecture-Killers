@@ -6,6 +6,8 @@ Working sources through 23 December 2026. The original snapshot was taken on 13 
 
 ## December 22–23 additions
 
+- [Logarithmic contact loss](terminal_losses.md), [two-sided crossings](weighted_crossing.md), [ordered cuts and recursion review](weighted_recursion.md), [fan mesh](some_exit.md), [degree-free geodesic alternative](geodesic_dichotomy.md).
+
 - [Proper exits to many labels](weighted_exit.md) · [independent composition review](weighted_exit_review.md).
 
 - [Restricted witness theorem](missing_terminal.md), [three-defect physical regions](physical_three.md), [finite menus for rank cuts](patch_menus.md) and [scope review](physical_review.md).

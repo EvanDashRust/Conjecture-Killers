@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### 23 December · Long exits and a degree-free obstruction on shortest paths
+
+[Terminal losses](work/astra63/terminal_losses.md) · [Two-sided theorem](work/astra63/weighted_crossing.md) · [Ordered cuts and recursion review](work/astra63/weighted_recursion.md) · [Fan proof](work/astra63/some_exit.md) · [Dichotomy](work/astra63/geodesic_dichotomy.md). The repeated-label issue in the previous entry is resolved for the mesh application. There is only logarithmic loss in the number of exterior labels. In a dyadic-free subgraph of order ≤N in a 3-connected host with O(d^(1−δ)) damaged vertices, d the distance between prescribed terminals, b their longest path length, and b=O(d), either disjoint substitutions exceed twice their spans by Ω(d) in total or there are disjoint ears of total span Ω(d) with specified missing even extensions to powers. No degree bound. Written proof with computer-assisted detour inputs. Neither alternative alone contradicts b=2d+o(d). Seek isolation and menus on the unaffected stretches at unbounded degree. Ordered separators give simultaneous doubled segments along a possibly different near-geodesic, with no alignment proved. #64 remains open.
+
+
 ### 23 December · Weighted exits to repeated labels
 
 [Proper exit theorem](work/astra63/weighted_exit.md) · [Composition review](work/astra63/weighted_exit_review.md). In a connected physical W with root s, exterior sites Y and dyadic-free incidences, |W|+1<N, let z sites other than s have degree below three counting those edges. If proper passages between distinct exterior sites have length ≤L, then for some fixed final incidence, the longest proper exit from s has length at least twice its minimum minus O(1+z+|Y|+log log(2L)). No degree cap. Weighted induction and projection are written deductions using the computer-assisted detour results. Composition was independently checked. This gives an exit for each mesh tail at sparse distinct labels, with the risk that two choose the same label. Resolving that collision or forcing the prescribed exit is open.

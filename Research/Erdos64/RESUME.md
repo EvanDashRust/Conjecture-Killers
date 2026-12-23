@@ -1,5 +1,11 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### 23 December · Exact shortening under path-scale localization
+
+[Exact interval](work/astra63/local_exact_chain.md) · [Line argument](work/astra63/chain_density.md) · [Review and shorter density proof](work/astra63/line_chain_review.md) · [Finite cycle bound](work/astra63/chain_circulation.md).
+In dyadic-free X of order ≤N with o(m) low sites, a locally longest system of o(m) disjoint paths of total length m→∞ satisfying (L) realizes every integer total from (1/2−γ)m to m−C. Here γ is absolute, C may depend on the sequence. Fixed endpoints, o(m) prescriptions, arbitrary degree, no host. Also for a near-maximum of prescribed input parities. This forces D−2 for a single such path, leaving localization and finite exceptions. Written proof with separately checked line reduction and earlier computer-assisted inputs. The positive-density 2-connected case already follows from [no lines](work/astra63/no_lines.md). No unrestricted resolution.
+
+
 ### 23 December · Multiplicative margin for ordinary two-terminal graphs
 
 [Main proof](work/astra63/ordinary_margin.md) · [Four ports](work/astra63/geodesic_poles.md) · [Transfer](work/astra63/pole_transport.md) · [Bounded excess](work/astra63/bounded_slack.md) · [Connector factorization](work/astra63/gauge_turn.md) · [Exact cancellation](work/astra63/binary_stationary.md) · [Final audit](work/astra63/ordinary_review.md).

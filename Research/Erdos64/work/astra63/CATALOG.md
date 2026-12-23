@@ -6,6 +6,8 @@ Working sources through 23 December 2026. The original snapshot was taken on 13 
 
 ## December 22–23 additions
 
+- [Path-scale exact intervals](local_exact_chain.md) · [Density and chains](chain_density.md) · [Law review](line_chain_review.md) · [Cycle-space inequality](chain_circulation.md)
+
 - [Ordinary detour margin](ordinary_margin.md) · [Audit](ordinary_review.md) · [Stationary cancellation](binary_stationary.md) · [Turn factorization](gauge_turn.md) · [Two-turn estimate](turn_balance.md)
 - [Four-port gain](geodesic_poles.md) · [Independent review and stronger formulation](fourport_review.md) · [Active and private transfers](pole_transport.md) · [Review of (A),(B)](active_gap_review.md)
 - [Exclusion of bounded additive excess](bounded_slack.md) · [Review](bounded_slack_review.md)

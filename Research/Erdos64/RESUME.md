@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### Positive measure in one prescribed parity
+
+[Proof](work/astra63/positive_parity_measure.md) reviewed independently. Below N with z=o(m) low-degree vertices and with sum of degrees on every o(m) path sites o(m), m the longest length of a chosen parity, every Hausdorff limit of savings **of that parity** divided by m has positive measure. No cap on exterior order. Bipartite re-pairing, three-foot price tests and the no-linear-packing theorem, with inherited computer-assisted dependencies. This is a restriction on scales of attainable lengths. It cannot rule out holes at all the individual powers.
+
+
 ### Retaining short connections through a shortening
 
 [Physical re-pairing lemma](work/astra63/surviving_ears.md) · [positive measure for the length set](work/astra63/positive_terminal_measure.md). If dyadic-free graphs below N have a bounded number of deficient sites and bounded degrees along an ordinary longest terminal path, every limit of normalized terminal lengths has positive measure. This improves the difference-set conclusion under these bounds. Both arguments had separate review, with no computational input to the re-pairing lemma. The measure proof uses the inherited site comparison. No conclusion on a specified integer or parity here.

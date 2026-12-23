@@ -6,6 +6,8 @@ Snapshot of the working sources on suspension, 13 December 2026. This list recor
 
 ## December 22 additions
 
+- [Beyond doubling](beyond_tight.md) using [a bound on label gaps](exterior_mesh.md). Exact D−r on arbitrary paths with (T), bounded degree and o(m) lost sites in a 3-connected host under the local comparisons.
+
 - [Isometric cycles](isometric_integers.md) with bounded circumference ratio, exact grid retaining a specified edge.
 
 - [Geodesic isolation](geodesic_isolation.md) · charging missing ends under line sampling and retaining exact adjustments on a new route.

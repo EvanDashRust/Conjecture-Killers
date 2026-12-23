@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### Strictly beyond doubling for tight exteriors
+
+[Proof and scope](work/astra63/beyond_tight.md) · [Finite gap bound](work/astra63/exterior_mesh.md). For arbitrary paths of length m→∞, bounded degree, o(m) sites losing incidences of a 3-connected host, the local tests below N and (T), the tight interpolation endpoints satisfy **u≥2l+γm** for some γ>0. This forces an actual D−r of matching parity for every positive r=o(m), preserving o(m) prescribed path items. The mesh and critical-case argument had separate review. Computer-assisted dependencies, no Lean. Condition (T) requires the proportion of path sites touching components of the exterior of order >K to vanish in the two-limit sense. Removing (T) and justifying the host and degree conditions at the one-defect minimum remain open.
+
+
 ### A cycle analogue with a prescribed edge
 
 [Isometric cycle intervals](work/astra63/isometric_integers.md). With the same host, degree and mark bounds as the exact geodesic interval below, assume a cycle of length m realizes all its circular distances in G and the circumference is O(m). All lengths of its parity from m+K to Rm−K m^(6/7) are realized keeping one chosen edge. Elementary for R=17/16, computer-assisted site comparison for R=2 with dyadic exclusion and order ≤N. Separately reviewed. Neither existence of a large even isometric cycle nor the circumference control has been deduced in general.

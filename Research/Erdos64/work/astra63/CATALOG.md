@@ -2,9 +2,11 @@
 
 [Canonical restart](../../RESUME.md) · [Statements and dependencies](../../ASTRA_6_3_RESTART.md) · [Older index](../../EXPORT.md)
 
-Snapshot of the working sources on suspension, 13 December 2026. This list records provenance and file roles. Inclusion does not assert correctness. Each proof uses the assumptions in its own statement. The restart note distinguishes reviewed proofs, calculations and open work. Earlier drafts may contain superseded claims.
+Working sources through 23 December 2026. The original snapshot was taken on 13 December. This list records provenance and file roles. Inclusion does not assert correctness. Each proof uses the assumptions in its own statement. The restart note distinguishes reviewed proofs, calculations and open work. Earlier drafts may contain superseded claims.
 
 ## December 22–23 additions
+
+- [Long oriented returns](oriented_returns.md), [independent review and exact-threshold lemma](long_ab.md), [cut theorem](long_return_cut.md), [layer estimate](return_layers.md), [layer review](layers_review.md), [decorated-line argument](decorated_lines.md).
 
 - [Linear packing at the deleted root](linear_returns.md) and [review](linear_returns_review.md), using [private pieces](private_arms.md), [piece audit](private_arms_review.md), [private arm estimate](ui_scales.md), and [audit and on-path obstruction](ui_review.md).
 

@@ -1,6 +1,6 @@
 # Erdős #64 research export
 
-**Suspended 13 December 2026. [Resume the campaign here](RESUME.md).** The [ASTRA proof catalog](work/astra63/CATALOG.md) indexes the full working record. The even-perimeter theorem and the uniform path bounds are partial results. Erdős #64 remains open.
+**Updated 23 December 2026. [Resume the campaign here](RESUME.md).** See the [ASTRA proof catalog](work/astra63/CATALOG.md) and [detailed progress record](ASTRA_PROGRESS_23.md). New results cover large bounded-degree 3-connected graphs, sparse high-degree sets under a connectivity condition, and long returns in the one-defect reduction. No unrestricted resolution.
 
 [ASTRA 6.3 restart](ASTRA_6_3_RESTART.md) covers the December 11 recovery, the full triangle-free marked 3d+8 result, local bounds allowing triangles, two terminal paths differing by two, and an exclusion for return lengths through chains inside a single block. The unrestricted problem remains open.
 

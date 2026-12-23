@@ -139,3 +139,38 @@ The first hypothesis matters. A long two-terminal piece behind
 two contacts need not supply three different accessible labels.
 The estimate does not infer a third outlet merely from minimum
 degree at interior sites.
+
+## A version with lost incidences
+
+Keep (1), (2), dropping the first hypothesis entirely. Call a
+site of W live if it has a fan to three distinct labels, with
+arms in W up to the last edge and meeting only at their common
+start. Take the graph induced by the live sites, with the tests
+for liveness performed **before** this restriction.
+
+**Partial mesh lemma.** The feet of any one surviving connected
+component cannot straddle a gap greater than 120h between
+consecutive labels of the **original** W.
+
+Use an ear through the surviving component straddling such a
+gap. Its own feet need not be consecutive. Choose w at the
+midpoint as before. In the original W take a fan at w. If its
+three directions are different components of W−w or single
+label edges, use (3) for two on the same side. Each of these
+two can be lengthened independently while fixing the respective
+component and label. This is impossible as before.
+
+Otherwise two arms start in the same component of W−w. Their
+first edges lie on a common cycle through w, hence in a common
+nonbridge block B. These arms exit B at distinct ports to
+their different labels. The third arm either exits through
+another port or uses w itself as a third port. This gives a
+matching of size three, precisely what the three-port argument
+needed. Here use only ports with at least one accessible label.
+If w is not such a port, the surviving ear necessarily traverses
+B through w between ports admitting different labels. An ear
+edge at w outside B would itself lead to a label avoiding the
+rest of B. Thus w either is a port admitting a label or is
+within 35h/2 of one. The three-port bounds apply in the original
+W and give exactly the same contradiction. In particular the
+fan need not be retained after deletion.

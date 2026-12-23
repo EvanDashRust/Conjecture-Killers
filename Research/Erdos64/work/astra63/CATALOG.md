@@ -6,6 +6,8 @@ Snapshot of the working sources on suspension, 13 December 2026. This list recor
 
 ## December 22 additions
 
+- [Strict multiplicative detour](geodesic_margin.md) via local tests and repeated deletion using the [partial mesh lemma](exterior_mesh.md#a-version-with-lost-incidences). [Exact grid with superlinear detour allowance](superlinear_grid.md), including the parity-adjusting pair and isometric cycle variant.
+
 - [Beyond doubling](beyond_tight.md) using [a bound on label gaps](exterior_mesh.md). Exact D−r on arbitrary paths with (T), bounded degree and o(m) lost sites in a 3-connected host under the local comparisons.
 
 - [Isometric cycles](isometric_integers.md) with bounded circumference ratio, exact grid retaining a specified edge.

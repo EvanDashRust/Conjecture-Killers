@@ -6,6 +6,8 @@ Snapshot of the working sources on suspension, 13 December 2026. This list recor
 
 ## December 22 additions
 
+- [Many traversed rungs](permutation_rungs.md), [physical tests](permutation_rungs_check.py), and [sharper separator with the median refinement](ordered_separator.md). Matching-parity dyadic hit for β<3/17.
+
 - [Strict multiplicative detour](geodesic_margin.md) via local tests and repeated deletion using the [partial mesh lemma](exterior_mesh.md#a-version-with-lost-incidences). [Exact grid with superlinear detour allowance](superlinear_grid.md), including the parity-adjusting pair and isometric cycle variant.
 
 - [Beyond doubling](beyond_tight.md) using [a bound on label gaps](exterior_mesh.md). Exact D−r on arbitrary paths with (T), bounded degree and o(m) lost sites in a 3-connected host under the local comparisons.

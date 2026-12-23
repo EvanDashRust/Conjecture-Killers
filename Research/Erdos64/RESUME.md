@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### Larger detour allowance for an exact hit
+
+[Improved separator and median argument](work/astra63/ordered_separator.md) · [Permutation routing](work/astra63/permutation_rungs.md). Under the strict margin hypotheses below, the exact D−r result for r=o(d) of matching parity now applies if **b≤C d^(1+β), β<3/17**. For β<3/20 there is a complete parity interval from d+o(d) beyond 2d. Likewise for isometric cycles with circumference in place of b. The two ranges use different bounds for the cost of the exact adjustments. Written arguments with separate readings, plus `python3 permutation_rungs_check.py` for the local switches. No claim of an unrestricted bound on b.
+
+
 ### Strict detour and exact target with a polynomial detour allowance
 
 [Strict margin](work/astra63/geodesic_margin.md) · [Exact lengths](work/astra63/superlinear_grid.md). Assume G is dyadic-free with bounded degree, in a 3-connected host H, z≤C d^(1−δ) retained sites losing incidences of H, and the site estimate on all connected subgraphs omitting a vertex (licensed at order ≤N). For all large terminal distances d, the terminal maximum b is **at least (2+γ)d**, with no exterior hypothesis. If b≤C d^(1+β), 0≤β<1/10, every length of parity d from d+o(d) to (2+γ′)d occurs. This forces D−r for any positive r=o(d) of matching parity, including r=2 when d is even. The cycle version excludes large even isometric cycles with this circumference bound. Both proofs received separate readings. Constants ineffective, inherited computer-assisted dependencies, no Lean. Unrestricted degree, host, parity, very long detours and finite exceptions still separate this from #64.

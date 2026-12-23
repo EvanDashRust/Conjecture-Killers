@@ -82,3 +82,16 @@ reports +546 as the actual restricted optimum. The reported 320,975
 trees are a bounded check. Arbitrary attachment trees need not provide
 the core mark, ordering or final fillings. None of these conditional
 mail claims is required for the all-ratio packing estimate.
+
+## December 23 follow-up
+
+The problem tracker still showed open and the brief returned identical
+bytes at 09:29 UTC. The problem page and forum again returned 403.
+The math.CO preprint check did not surface a resolution.
+[The December 23 data record for Iglesias García v0.7](https://doi.org/10.5281/zenodo.25546578)
+reports a reduction of a particular triangular-bridge subtype at
+order 69 to the excluded 29-vertex residual. Its separate order-68
+transfer is explicitly left as a contract and the order-34 census
+remains 191 of 201. This is an abstract-level update from DataCite.
+Zenodo direct access returned 403. It is not a premise of the
+geodesic or stationary-line arguments.

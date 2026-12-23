@@ -1,5 +1,11 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### 23 December · The first localized longest-path law is impossible
+
+[Main theorem](work/astra63/line_first.md) · [Phase proof](work/astra63/foot_phases.md) · [Middle window](work/astra63/mixed_window.md) · [Phase and window review](work/astra63/foot_phases_review.md) · [Comparison review](work/astra63/line_first_review.md).
+For dyadic-free X with the three-neighbor condition off Z, the bounded one-defect tests through all fixed orders eventually and |Z|=o(m), a locally longest system of o(m) disjoint paths on m→∞ sites cannot satisfy (L). No second localized path law or control of the three-contact pieces is required. In particular any o(|X|) disjoint paths cover only o(|X|) sites when |Z|=o(|X|). The key contradiction uses a weighted cut and a forced two-price spectrum at isolated foot positions. Written results with targeted independent reviews, no Lean. Long paths of vanishing density remain possible under this test alone. The [literature check](work/astra63/restart_sources_22.md#december-23-follow-up) includes the latest Iglesias García report. #64 remains unresolved.
+
+
 ### 23 December · Strict detour margin without the three-contact exception
 
 [Proof](work/astra63/geodesic_weak.md#removing-the-weak-packing-hypothesis) · [Independent review](work/astra63/geodesic_weak_review.md) · [Order check](work/astra63/geodesic_chain_replay.py). Let G be connected, dyadic-free, of order ≤N, a subgraph of a finite simple 3-connected H. If d is the distance between two terminals and at most C d^(1−δ) sites of G lose an incidence of H (fixed C,δ>0), the longest simple path between the terminals is ≥(2+γ)d for all sufficiently large d, for some γ>0. No degree cap or q condition. Uses a moving threshold, simultaneous excursions and relative localization. Written proof with independent targeted review, 93,366 finite endpoint orders checked and prior computer-assisted dependencies. The proof does not give localization at arbitrary bounded ratio or exact interpolation. A path long enough may miss the required integer. Next examine paths through an exterior component against a stationary locally longest line using weighted exits and the two endpoints of its price range. #64 remains open.

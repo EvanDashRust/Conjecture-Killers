@@ -6,6 +6,8 @@ Snapshot of the working sources on suspension, 13 December 2026. This list recor
 
 ## December 22 additions
 
+- [Geodesic isolation](geodesic_isolation.md) · charging missing ends under line sampling and retaining exact adjustments on a new route.
+
 - [Exact geodesic lengths](geodesic_integers.md) · [distant rails](distant_rails.md) · [recursive partition](geodesic_partition.md). All same-parity integers from d+O(1) through 2d−O(d^(6/7)) with order and detour hypotheses, elementary shorter range.
 
 - [Mandatory edges](mandatory_edges.md) · determinant obstructions, global orders, two-choice parity and [small checks](mandatory_edges_check.py).

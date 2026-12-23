@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### Simultaneous exact adjustments on a rerouted path
+
+[Geodesic isolation](work/astra63/geodesic_isolation.md) in a dyadic-free subgraph of a 3-connected host with bounded degree, terminal maximum O(distance d) and O(d^(1−δ)) marked vertices. A disjoint forest of o(d) paths, total order O(d), can have only o(d) vertex-disjoint connections to the geodesic. The limit argument received a separate reading. Consequently a rerouting with o(d) excursions retaining h=Ω(d) geodesic edges in total can still gain every even amount from a constant to h−εd at order ≤N, using the site estimate. No bound on the number of excursions for general required routes has been established.
+
+
 ### Exact integer lengths above the distance
 
 [Theorem and proof](work/astra63/geodesic_integers.md). In any connected subgraph G of a 3-connected host, take terminals at distance d, longest path between them ≤Cd, maximum degree of G ≤Δ, and ≤C d^(4/5) retained sites missing host incidences. For fixed C,Δ, **all** lengths of parity d from d+K to (17/16)d−K d^(6/7) occur. With dyadic exclusion and order ≤N, replace 17/16 by **2** using the computer-assisted site estimate. New [distant-rail separator](work/astra63/distant_rails.md) and [recursive packing](work/astra63/geodesic_partition.md), each independently read, as was the integer argument. No Lean verification. A bounded return of matching parity outside G now pins d close to a power. That alignment, parity, degree, detour ratio and the host condition still matter.

@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### 23 December · Size of limiting path spectra
+
+[Proof](work/astra63/hub_measure.md) · [Audit and threshold extension](work/astra63/hub_measure_review.md). In any dyadic-free graph of order below N, take distinct connected terminals and longest path length m tending to infinity. A Hausdorff limit of normalized terminal lengths has positive Lebesgue measure whenever the liminf of the number of low sites divided by m is below 1 along that subsequence. No upper degree or relative order bound. The bounded-low-site proof has independent written review, the extension is a further argument in the review. The path alone witnesses sharpness at 1. The conclusion concerns a continuum limit and does not require integer density.
+
+
 ### 23 December · Two- and three-contact alternatives
 
 [Density and nested configurations](work/astra63/low_density.md) · [Review](work/astra63/low_density_review.md). In any finite dyadic-free graph of order n≤N with z sites marked including every low site, n=O(1+z+P+R). P counts disjoint long interiors behind pairs of vertices, R disjoint long three-contact pieces with a dyadic-free fold and repeated labels. The length and repetition thresholds can be prescribed, with repetitions even polynomial in path scale. At low marked density and large order this forces arbitrarily prescribed finite branching and height of bounded, nested, monochromatic pieces with isomorphic siblings. Any one chosen branch admits additive passage lifts. The parent turn can restrict which child turn lifts. No simultaneous passage through siblings follows. Written and reviewed, conditional on cited structural and finite inputs.

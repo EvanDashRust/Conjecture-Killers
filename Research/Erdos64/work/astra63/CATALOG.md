@@ -6,6 +6,10 @@ Working sources through 23 December 2026. The original snapshot was taken on 13 
 
 ## December 22–23 additions
 
+- [Prescribed parity and every edge](parity_global.md) · [Assembly audit](parity_global_review.md) · [Rank proof](length_rank.md) · [Independent menu amplification](menu_amplification.md)
+- [Large odd ear](large_odd_ear.md) · [Parity growth](parity_growth.md) · [Hulls](parity_hulls.md) · [Singleton correction](parity_singleton.md) · [Audit](parity_hulls_review.md)
+- [Middle matching](parity_middle.md) · [Free-label reduction](parity_reduce.md) · [Exact pairs](parity_exact.md) · [Two directions](parity_virtual.md) · [Review](parity_virtual_review.md)
+
 - [Nearly linear cardinality](length_growth.md) · [Audit](length_growth_review.md) · [Next length band](second_band.md) · [Audit](second_band_review.md)
 
 - [Interior at arbitrary degrees](hub_interior.md) · [Review and example](hub_interior_review.md)

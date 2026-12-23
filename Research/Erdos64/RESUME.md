@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### 23 December · Many lengths of each parity through every edge
+
+* [Prescribed parity](work/astra63/parity_global.md) · [Assembly audit](work/astra63/parity_global_review.md) · [Rank proof](work/astra63/length_rank.md). In a simple dyadic-free G of order at most N, take distinct terminals and an attainable parity. For the maximum m and number K of distinct terminal lengths **in that parity**, and z sites of degree below three, \(K+z\ge m/F(m)\), with \(F(t)=\exp(C\sqrt{\log(2t)\log\log(4t)})\). In a least one-defect H of circumference c this gives at least \(c/F(c)\) different cycle lengths **of each parity through every edge**, after enlarging C. Written, separately reviewed, using earlier computer-assisted results. The [singleton correction](work/astra63/parity_singleton.md) handles repeated contacts at several gates.
+* [Exact addition](work/astra63/menu_amplification.md). For independent full poles below N on a serial route of maximum m, maximum individual path length B, all integer totals occur except for possible endpoint losses of at most \(O(B F(B)\log(2B))\) in sum. This forces a dyadic with \(o(m)\) extra shift when that loss is \(o(m)\) and there are at most one fixed connector edge per pole plus \(o(m)\) further edges. This deduction uses the ordinary margin.
+* The count alone allows all powers to be omitted. Next address a dominant piece and the compatibility of passages with repeated exterior contacts.
+
+
 ### 23 December · Actual lengths and the next band
 
 * [Almost linear count](work/astra63/length_growth.md) · [Independent audit of the six-section argument](work/astra63/length_growth_review.md). In every dyadic-free graph of order at most N, for distinct terminals with longest path length m, the number k of actual terminal lengths plus the number z of low sites is at least \(m\exp[-O((\log m)^{2/3}(\log\log(4m))^{1/3})]\). Written, elementary. The final order extension and every-edge consequence are additional deductions. In a hypothetical least H **each edge** lies on cycles of \(c_e^{1-o(1)}\) different lengths, with \(c_e\) its maximum cycle length. The count can miss every dyadic.

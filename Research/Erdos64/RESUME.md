@@ -1,5 +1,11 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### 23 December · Two-terminal pieces and exact powers
+
+[Gap geometry](work/astra63/live_gap.md) · [Half speed](work/astra63/half_slots.md) · [Bounded binary splits](work/astra63/binary_poles.md) · [Phase comparisons](work/astra63/pole_phases.md) · [Variable bounds](work/astra63/binary_offsets.md) · [Scale selection](work/astra63/scale_selection.md).
+At half speed in the one-ended line argument, with the stated physical comparisons, every limiting exterior component spanning the extreme feet spends all but a vanishing fraction of a longest crossing in one or two ordinary pieces with b=2d+o(d). For such growing poles below N, a full binary hierarchy of bounded connector lengths is impossible. With bounds depending on the node, an infinite all-singleton ray is still impossible. Under an additional average width condition arbitrarily long finite runs would be necessary, forcing large side pieces and alternating dyadic prices. The selection lemma separates bounded additive excess from another case in which every growing comparable subpole with bounded adjusted excess has asymptotically the entire scale. Written proofs, separate audits of the gap and bounded split, no Lean. Next force or bypass these decompositions and exclude the remaining finite-run pattern. These are conditional structural results. #64 remains open.
+
+
 ### 23 December · The first localized longest-path law is impossible
 
 [Main theorem](work/astra63/line_first.md) · [Phase proof](work/astra63/foot_phases.md) · [Middle window](work/astra63/mixed_window.md) · [Phase and window review](work/astra63/foot_phases_review.md) · [Comparison review](work/astra63/line_first_review.md).

@@ -6,6 +6,9 @@ Working sources through 23 December 2026. The original snapshot was taken on 13 
 
 ## December 22–23 additions
 
+- [Locations of live sites](live_gap.md) · [Review](live_gap_review.md) · [Half-speed pieces](half_slots.md) · [Additional weighted recursion draft](first_bypass.md), which is not needed by the reviewed proof
+- [Bounded binary hierarchies](binary_poles.md) · [Review and auxiliary tests](binary_review.md) · [Mixed powers and two paired transits](pole_phases.md) · [Offset constraints](binary_offsets.md) · [Selecting the scale](scale_selection.md)
+
 - [Exclusion at the first line law](line_first.md) · [Foot phases](foot_phases.md) · [Middle window](mixed_window.md) · [Phase audit](foot_phases_review.md) · [T3 audit](line_first_review.md) · [Alternate cut, unused](isolated_exit.md)
 
 - [Geodesic margin](geodesic_weak.md), [review](geodesic_weak_review.md), [local order replay](geodesic_chain_replay.py). Removes the q condition for the strict asymptotic margin.

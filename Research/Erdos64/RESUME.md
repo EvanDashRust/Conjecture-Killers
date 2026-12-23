@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 23 December • shortening beyond an entire band
+
+[New separator and ordinary gap](work/astra63/gap_below_band.md) · [Prescribed parity](work/astra63/parity_band.md). Below N, for a longest terminal path of a prescribed parity with m edges, z sites of degree below three in the whole graph and degrees ≤Δ along P only, a gap in even savings (a,g] implies g=O_Δ(z+√((a+1)(m+1))). With z=o(m), if degrees on every o(m) path sites sum to o(m), every initial band a=o(m) can still be exceeded by an o(m) even saving. Both proofs had independent readings. The parity spread argument charges nonexact feet through the detour bound, then uses the no-linear-packing theorem. Computer-assisted dependencies, ineffective constants, no Lean. Still missing a physical D−2 path, including when an available dyadic is not a maximum.
+
+
 ### Even gap with no degree restriction at the two-defect scale
 
 [Short ordinary ears](work/astra63/short_ordinary_ears.md) bounds the size of a full interior when its ordinary passage lengths respect an absolute maximum and every matching-parity passage is exact, allowing one additional contact. This local proof had separate review. [Global application](work/astra63/two_defect_even_gap.md) gives a positive even saving of size O(z+√(m+1) log²(2m)) when that bound is sublinear, for an **ordinary longest** terminal path, at order ≤M. It uses the inherited no-linear-packing theorem, hence the constant is ineffective. It neither controls a maximum only in its own parity nor gives an exact power, and M may be smaller than the one-defect minimum.

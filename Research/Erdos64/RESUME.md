@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### 23 December · Two- and three-contact alternatives
+
+[Density and nested configurations](work/astra63/low_density.md) · [Review](work/astra63/low_density_review.md). In any finite dyadic-free graph of order n≤N with z sites marked including every low site, n=O(1+z+P+R). P counts disjoint long interiors behind pairs of vertices, R disjoint long three-contact pieces with a dyadic-free fold and repeated labels. The length and repetition thresholds can be prescribed, with repetitions even polynomial in path scale. At low marked density and large order this forces arbitrarily prescribed finite branching and height of bounded, nested, monochromatic pieces with isomorphic siblings. Any one chosen branch admits additive passage lifts. The parent turn can restrict which child turn lifts. No simultaneous passage through siblings follows. Written and reviewed, conditional on cited structural and finite inputs.
+
+
 ### 23 December · Weighted strict detours
 
 [Physical theorem](work/astra63/weighted_damage.md) · [Intrinsic formulation](work/astra63/weighted_bouquets.md) · [Review](work/astra63/bouquet_review.md). For actual proper passages through a connected region W between disjoint nonempty exterior label sets X,Y with all incidences dyadic-free and |W|+2<N, some absolute λ>2 gives max(|P|+λw)≥λ min(|P|+w)−O(1+z+log(1+|X|+|Y|)+log log(2L)). The weights are nonnegative integer incidence costs, z counts low W sites, L bounds all proper passages between distinct labels. At one end a **single** selected incidence has this ordinary stretch. The extension to artificial terminals uses the number of disjoint equal-length spokes. Written and reviewed deductions. No assertion on gaps or prescribed exits.

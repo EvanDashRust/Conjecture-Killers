@@ -6,6 +6,8 @@ Working sources through 23 December 2026. The original snapshot was taken on 13 
 
 ## December 22–23 additions
 
+- [Two- and three-contact density](low_density.md) and [independent review](low_density_review.md) give nested physical configurations without connectivity assumptions.
+
 - [Weighted physical margin](weighted_damage.md) · [Artificial ends with equal-length spokes](weighted_bouquets.md) · [Independent review](bouquet_review.md)
 
 - [Detour margin with missing degree](damaged_margin.md) · [Ends](damaged_ends.md) · [Interior](damaged_fourport.md) · [Audit and sharper coefficient](damaged_review.md)

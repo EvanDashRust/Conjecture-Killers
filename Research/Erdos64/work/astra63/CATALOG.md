@@ -6,6 +6,8 @@ Working sources through 23 December 2026. The original snapshot was taken on 13 
 
 ## December 22–23 additions
 
+- [Interior at arbitrary degrees](hub_interior.md) · [Review and example](hub_interior_review.md)
+
 - [Limiting terminal lengths at arbitrary degrees](hub_measure.md) · [Review and stronger low-site tolerance](hub_measure_review.md)
 
 - [Two- and three-contact density](low_density.md) and [independent review](low_density_review.md) give nested physical configurations without connectivity assumptions.

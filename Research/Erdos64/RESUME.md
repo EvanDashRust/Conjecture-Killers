@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### 23 December · Interior of the limiting spectrum
+
+[New interval proof](work/astra63/hub_interior.md) · [Audit and sharpness example](work/astra63/hub_interior_review.md). In dyadic-free graphs of order **below N**, take any ordinary longest path between specified terminals of length m→∞. If o(m) vertices have degree below three, every Hausdorff limit of their normalized terminal length sets contains a nondegenerate interval. No limit on degree, placement of low sites or ratio of order to m. A known interval in the limit ensures increasingly fine relative approximation on that interval. It does not ensure integer density, a specified parity or an interval crossing a power. Independent written review, invoking the earlier computer-assisted inputs. The next question is whether such intervals must occur arbitrarily near the maximum.
+
+
 ### 23 December · Size of limiting path spectra
 
 [Proof](work/astra63/hub_measure.md) · [Audit and threshold extension](work/astra63/hub_measure_review.md). In any dyadic-free graph of order below N, take distinct connected terminals and longest path length m tending to infinity. A Hausdorff limit of normalized terminal lengths has positive Lebesgue measure whenever the liminf of the number of low sites divided by m is below 1 along that subsequence. No upper degree or relative order bound. The bounded-low-site proof has independent written review, the extension is a further argument in the review. The path alone witnesses sharpness at 1. The conclusion concerns a continuum limit and does not require integer density.

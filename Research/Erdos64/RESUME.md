@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### 23 December · Linear return packing at the one-defect reduction
+
+[Proof](work/astra63/linear_returns.md) · [Review](work/astra63/linear_returns_review.md) · [Private pieces](work/astra63/private_arms.md) · [Arm count](work/astra63/ui_scales.md). In B=H−q from the original least one-defect comparison, let P be a longest **even** path between two neighbors of q with m vertices. For sufficiently large m, Ω(m) exterior returns have disjoint interiors and distinct starting tips, with no start used as an arrival. Arrival tips may repeat. This has no degree or ambient order ratio restriction. It does not yet force D−2. The general theorem uses a bounded one-defect comparison, with one auxiliary vertex permitted, and a 2-connected host. Written proofs and separate reviews. [Explicit examples](work/astra63/ui_review.md) bar using the arm count at a hub on the path, or at bounded prices in general. Next force the packed returns to be long. #64 remains unresolved.
+
+
 ### 23 December · Linear cost for many hubs
 
 [Main theorem](work/astra63/many_hubs.md) · [Packing estimate](work/astra63/many_hub_fans.md) · [Counting review](work/astra63/many_hub_review.md) · [Small regions](work/astra63/hub_donors.md) · [Deduction review and degree-free partial results](work/astra63/hub_donors_review.md). In any dyadic-free J let F=J−Y have maximum degree ≤Δ. If every nonempty U in F avoiding damage Z has at least two outside neighbors in F, and at least three when U sees no Y, then |F|≤C(Δ)(1+|Y|+|Z|). This allows growing Y and arbitrarily high degrees on Y. In a large 3-connected host with 2-connected H−Y of maximum degree Δ and few enough hubs, any edge transversal of all dyadics has linear size. Without the residual connectivity, sparse losses and few hubs force many small two-defect comparisons. Written proofs and targeted separate reviews, no effective thresholds or Lean. Neither finite exceptions nor unrestricted #64 are resolved. Next remove the fixed degree bound without paying for all neighborhoods of the damaged sites.

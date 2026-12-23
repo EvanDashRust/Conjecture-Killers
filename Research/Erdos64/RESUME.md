@@ -1,5 +1,11 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### 23 December · Consecutive integer lengths through every edge
+
+* [Linear threshold](work/astra63/consecutive_linear.md) · [ordinary proof](work/astra63/consecutive.md) · [audit](work/astra63/consecutive_review.md). For each fixed r in any simple dyadic-free graph of order at most N with z low sites, if the union of all simple s,t paths has more than \(C_r(1+z)\) vertices, there are r consecutive lengths with common chosen first and last edges. Thus after discarding a other edges we get such runs of cycles through a prescribed edge whenever their union dominates \(1+z+a\) by the required factor. Written, with prior computer-assisted dependencies. The last linear extension is a separate deduction.
+* [Pairs of labels](work/astra63/parallel_labels.md) · [simultaneous passage](work/astra63/parallel_passage.md) · [audit and common ear](work/astra63/parallel_review.md). Polynomial repeat of **the same two exterior labels** in the density alternatives. With no long two-contact interiors and sublinear damage, a single 2-connected subgraph can carry linearly many private adjustable passages. The guard argument is additional written work. No one path is guaranteed to use a positive fraction, and the intervals have no specified location. Next try to control the costs between activations or force a prescribed offset at a repeated pair.
+
+
 ### 23 December · Finite controls for three contacts and scaled projections
 
 * [Two copies at a shared pair](work/astra63/blue_pairs.md). For a connected dyadic-free B of order \(|B|+1<N\), distinct p,q of degree at least two, all others of degree at least three except possibly one bivalent, let S be its p,q path lengths. If \(S+S+4\) avoids all dyadics then \(\max S\ge20\). An ordinary two-contact link with nonempty interior below N has maximum at least 19. Computer-assisted, [replay](work/astra63/blue_replay.py) · [log](work/astra63/blue_replay.txt). Small masks checked by direct insertion through ten. The large-girth construction only obstructs bounded-length tests.

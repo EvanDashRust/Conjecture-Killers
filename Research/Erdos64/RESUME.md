@@ -1,5 +1,11 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### 23 December · Multiplicative margin for ordinary two-terminal graphs
+
+[Main proof](work/astra63/ordinary_margin.md) · [Four ports](work/astra63/geodesic_poles.md) · [Transfer](work/astra63/pole_transport.md) · [Bounded excess](work/astra63/bounded_slack.md) · [Connector factorization](work/astra63/gauge_turn.md) · [Exact cancellation](work/astra63/binary_stationary.md) · [Final audit](work/astra63/ordinary_review.md).
+Some absolute ε>0 gives b≥(2+ε)d for every connected dyadic-free graph of order **below N** with two different terminals of degree at least two, all other degrees at least three. No maximum degree or host requirement. Written proof with separate mathematical reviews of the major steps and earlier computer-assisted inputs, no Lean. The comparison uses N itself. If N is finite, ε=3/N already works by the old additive theorem. This excludes near-doubling sequences if the one-defect tests hold at all orders and rules out the half-speed alternative in the preceding work under those tests. Next use the surviving cutvertices of a two-ended limit to obtain exact adjustments in many disjoint physical passages. #64 remains open.
+
+
 ### 23 December · Two-terminal pieces and exact powers
 
 [Gap geometry](work/astra63/live_gap.md) · [Half speed](work/astra63/half_slots.md) · [Bounded binary splits](work/astra63/binary_poles.md) · [Phase comparisons](work/astra63/pole_phases.md) · [Variable bounds](work/astra63/binary_offsets.md) · [Scale selection](work/astra63/scale_selection.md).

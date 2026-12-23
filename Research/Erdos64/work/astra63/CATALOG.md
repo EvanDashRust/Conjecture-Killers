@@ -6,6 +6,10 @@ Working sources through 23 December 2026. The original snapshot was taken on 13 
 
 ## December 22–23 additions
 
+- [Ordinary detour margin](ordinary_margin.md) · [Audit](ordinary_review.md) · [Stationary cancellation](binary_stationary.md) · [Turn factorization](gauge_turn.md) · [Two-turn estimate](turn_balance.md)
+- [Four-port gain](geodesic_poles.md) · [Independent review and stronger formulation](fourport_review.md) · [Active and private transfers](pole_transport.md) · [Review of (A),(B)](active_gap_review.md)
+- [Exclusion of bounded additive excess](bounded_slack.md) · [Review](bounded_slack_review.md)
+
 - [Locations of live sites](live_gap.md) · [Review](live_gap_review.md) · [Half-speed pieces](half_slots.md) · [Additional weighted recursion draft](first_bypass.md), which is not needed by the reviewed proof
 - [Bounded binary hierarchies](binary_poles.md) · [Review and auxiliary tests](binary_review.md) · [Mixed powers and two paired transits](pole_phases.md) · [Offset constraints](binary_offsets.md) · [Selecting the scale](scale_selection.md)
 

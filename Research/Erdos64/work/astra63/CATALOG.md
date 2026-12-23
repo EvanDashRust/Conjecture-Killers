@@ -6,6 +6,8 @@ Working sources through 23 December 2026. The original snapshot was taken on 13 
 
 ## December 22–23 additions
 
+- [T3 density](t3_density.md), [localization](t3_localization.md), [patches](patch_t3.md), [review](t3_review.md). One-defect comparison forces many disjoint three-contact exceptions with repeated labels in low-damage large graphs.
+
 - [Three-contact margin](geodesic_three_cuts.md), [degree-free split](geodesic_slots.md), [grid from localization](geodesic_scales.md), [split review](geodesic_slots_review.md), [dichotomy review](geodesic_dichotomy_review.md).
 
 - [Logarithmic contact loss](terminal_losses.md), [two-sided crossings](weighted_crossing.md), [ordered cuts and recursion review](weighted_recursion.md), [fan mesh](some_exit.md), [degree-free geodesic alternative](geodesic_dichotomy.md).

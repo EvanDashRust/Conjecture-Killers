@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### 23 December · Three-contact pieces with repeated labels
+
+[Density theorem](work/astra63/t3_density.md) · [Localization](work/astra63/t3_localization.md) · [Patches](work/astra63/patch_t3.md) · [Independent review](work/astra63/t3_review.md). For dyadic-free X passing the one-defect test below its order and three-neighbor test off Z, |X| ≤ C(w,D)(1+|Z|+r). Here r counts disjoint supports of three-contact pieces containing paths longer than w, allowing a dyadic-free fold of the two exterior single incidences. Their labels avoid all supports and every used label must recur ≥D times. Applies to X of order ≤N in a 3-connected host with all incidence losses marked. In particular all bounded-degree cases here have an order bound linear in the damage. No geodesic or path-ratio hypothesis. Written argument with targeted independent review, invoking prior results including computer-assisted ones. Constants ineffective. Next try to exclude such systems by exploiting the pair of labels and the three physical passage choices. #64 remains unresolved.
+
+
 ### 23 December · Geodesic margin and the remaining three-contact pieces
 
 [Theorem and construction](work/astra63/geodesic_three_cuts.md) · [Split](work/astra63/geodesic_slots.md) · [Grid from localization](work/astra63/geodesic_scales.md) · [Split review](work/astra63/geodesic_slots_review.md) · [Dichotomy review](work/astra63/geodesic_dichotomy_review.md). Let G be dyadic-free of order ≤N inside a finite simple 3-connected H. For an s,t geodesic P of length d, z damaged sites and fixed w,δ>0, the maximum s,t length is ≥(2+γ)d for large d if z+q_w=O(d^{1−δ}). Here q_w counts disjoint large off-P pieces at three contacts with a dyadic-free fold of two single incidences. Exact definition in theorem. No degree cap. This applies in particular when H is 4-connected or has uniformly bounded smaller shores at all three-vertex separations. Written deduction with targeted reviews and computer-assisted detour inputs. Unbounded repeated folded pieces still block the general argument. Neither strict stretch alone nor the unknown finite cutoff resolves #64.

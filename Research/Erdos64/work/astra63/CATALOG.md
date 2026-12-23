@@ -6,6 +6,8 @@ Working sources through 23 December 2026. The original snapshot was taken on 13 
 
 ## December 22–23 additions
 
+- [Weighted physical margin](weighted_damage.md) · [Artificial ends with equal-length spokes](weighted_bouquets.md) · [Independent review](bouquet_review.md)
+
 - [Detour margin with missing degree](damaged_margin.md) · [Ends](damaged_ends.md) · [Interior](damaged_fourport.md) · [Audit and sharper coefficient](damaged_review.md)
 
 - [Path-scale exact intervals](local_exact_chain.md) · [Density and chains](chain_density.md) · [Law review](line_chain_review.md) · [Cycle-space inequality](chain_circulation.md)

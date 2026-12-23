@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### 23 December · Weighted strict detours
+
+[Physical theorem](work/astra63/weighted_damage.md) · [Intrinsic formulation](work/astra63/weighted_bouquets.md) · [Review](work/astra63/bouquet_review.md). For actual proper passages through a connected region W between disjoint nonempty exterior label sets X,Y with all incidences dyadic-free and |W|+2<N, some absolute λ>2 gives max(|P|+λw)≥λ min(|P|+w)−O(1+z+log(1+|X|+|Y|)+log log(2L)). The weights are nonnegative integer incidence costs, z counts low W sites, L bounds all proper passages between distinct labels. At one end a **single** selected incidence has this ordinary stretch. The extension to artificial terminals uses the number of disjoint equal-length spokes. Written and reviewed deductions. No assertion on gaps or prescribed exits.
+
+
 ### 23 December · Allowing degree deficits
 
 [Proof](work/astra63/damaged_margin.md) · [Four ports](work/astra63/damaged_fourport.md) · [Larger ends](work/astra63/damaged_ends.md) · [Audit and interpolation](work/astra63/damaged_review.md).

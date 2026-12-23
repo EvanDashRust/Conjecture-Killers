@@ -1,41 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
-### 23 December · Interior of the limiting spectrum
+### 23 December · Actual lengths and the next band
 
-[New interval proof](work/astra63/hub_interior.md) · [Audit and sharpness example](work/astra63/hub_interior_review.md). In dyadic-free graphs of order **below N**, take any ordinary longest path between specified terminals of length m→∞. If o(m) vertices have degree below three, every Hausdorff limit of their normalized terminal length sets contains a nondegenerate interval. No limit on degree, placement of low sites or ratio of order to m. A known interval in the limit ensures increasingly fine relative approximation on that interval. It does not ensure integer density, a specified parity or an interval crossing a power. Independent written review, invoking the earlier computer-assisted inputs. The next question is whether such intervals must occur arbitrarily near the maximum.
-
-
-### 23 December · Size of limiting path spectra
-
-[Proof](work/astra63/hub_measure.md) · [Audit and threshold extension](work/astra63/hub_measure_review.md). In any dyadic-free graph of order below N, take distinct connected terminals and longest path length m tending to infinity. A Hausdorff limit of normalized terminal lengths has positive Lebesgue measure whenever the liminf of the number of low sites divided by m is below 1 along that subsequence. No upper degree or relative order bound. The bounded-low-site proof has independent written review, the extension is a further argument in the review. The path alone witnesses sharpness at 1. The conclusion concerns a continuum limit and does not require integer density.
-
-
-### 23 December · Two- and three-contact alternatives
-
-[Density and nested configurations](work/astra63/low_density.md) · [Review](work/astra63/low_density_review.md). In any finite dyadic-free graph of order n≤N with z sites marked including every low site, n=O(1+z+P+R). P counts disjoint long interiors behind pairs of vertices, R disjoint long three-contact pieces with a dyadic-free fold and repeated labels. The length and repetition thresholds can be prescribed, with repetitions even polynomial in path scale. At low marked density and large order this forces arbitrarily prescribed finite branching and height of bounded, nested, monochromatic pieces with isomorphic siblings. Any one chosen branch admits additive passage lifts. The parent turn can restrict which child turn lifts. No simultaneous passage through siblings follows. Written and reviewed, conditional on cited structural and finite inputs.
-
-
-### 23 December · Weighted strict detours
-
-[Physical theorem](work/astra63/weighted_damage.md) · [Intrinsic formulation](work/astra63/weighted_bouquets.md) · [Review](work/astra63/bouquet_review.md). For actual proper passages through a connected region W between disjoint nonempty exterior label sets X,Y with all incidences dyadic-free and |W|+2<N, some absolute λ>2 gives max(|P|+λw)≥λ min(|P|+w)−O(1+z+log(1+|X|+|Y|)+log log(2L)). The weights are nonnegative integer incidence costs, z counts low W sites, L bounds all proper passages between distinct labels. At one end a **single** selected incidence has this ordinary stretch. The extension to artificial terminals uses the number of disjoint equal-length spokes. Written and reviewed deductions. No assertion on gaps or prescribed exits.
-
-
-### 23 December · Allowing degree deficits
-
-[Proof](work/astra63/damaged_margin.md) · [Four ports](work/astra63/damaged_fourport.md) · [Larger ends](work/astra63/damaged_ends.md) · [Audit and interpolation](work/astra63/damaged_review.md).
-For every ε>0 some η>0 gives b≥(2+η)d−(1+ε)z for minimum and maximum s,t path lengths d,b in **any 2-connected dyadic-free graph below N** with z bivalents off s,t. For all connected graphs below N use b≥(2+η)d−Kk with k the [total deficit](work/astra63/site_deficit.md). Written proof checked independently conditional on the previous strict transfer and computer-assisted comparisons. This removes the host and degree assumptions on detour estimates. It does not fill the gaps in the length set. Next pass to choices among many incidences with repeated labels.
-
-
-### 23 December · Exact shortening under path-scale localization
-
-[Exact interval](work/astra63/local_exact_chain.md) · [Line argument](work/astra63/chain_density.md) · [Review and shorter density proof](work/astra63/line_chain_review.md) · [Finite cycle bound](work/astra63/chain_circulation.md).
-In dyadic-free X of order ≤N with o(m) low sites, a locally longest system of o(m) disjoint paths of total length m→∞ satisfying (L) realizes every integer total from (1/2−γ)m to m−C. Here γ is absolute, C may depend on the sequence. Fixed endpoints, o(m) prescriptions, arbitrary degree, no host. Also for a near-maximum of prescribed input parities. This forces D−2 for a single such path, leaving localization and finite exceptions. Written proof with separately checked line reduction and earlier computer-assisted inputs. The positive-density 2-connected case already follows from [no lines](work/astra63/no_lines.md). No unrestricted resolution.
-
-
-### 23 December · Multiplicative margin for ordinary two-terminal graphs
-
-[Main proof](work/astra63/ordinary_margin.md) · [Four ports](work/astra63/geodesic_poles.md) · [Transfer](work/astra63/pole_transport.md) · [Bounded excess](work/astra63/bounded_slack.md) · [Connector factorization](work/astra63/gauge_turn.md) · [Exact cancellation](work/astra63/binary_stationary.md) · [Final audit](work/astra63/ordinary_review.md).
-Some absolute ε>0 gives b≥(2+ε)d for every connected dyadic-free graph of order **below N** with two different terminals of degree at least two, all other degrees at least three. No maximum degree or host requirement. Written proof with separate mathematical reviews of the major steps and earlier computer-assisted inputs, no Lean. The comparison uses N itself. If N is finite, ε=3/N already works by the old additive theorem. This excludes near-doubling sequences if the one-defect tests hold at all orders and rules out the half-speed alternative in the preceding work under those tests. The exact-interval deduction above uses this margin. #64 remains open.
+* [Almost linear count](work/astra63/length_growth.md) · [Independent audit of the six-section argument](work/astra63/length_growth_review.md). In every dyadic-free graph of order at most N, for distinct terminals with longest path length m, the number k of actual terminal lengths plus the number z of low sites is at least \(m\exp[-O((\log m)^{2/3}(\log\log(4m))^{1/3})]\). Written, elementary. The final order extension and every-edge consequence are additional deductions. In a hypothetical least H **each edge** lies on cycles of \(c_e^{1-o(1)}\) different lengths, with \(c_e\) its maximum cycle length. The count can miss every dyadic.
+* [Second band](work/astra63/second_band.md) · [Review](work/astra63/second_band_review.md). For connected dyadic-free graphs of order below N, let d,b be terminal extrema and D the first length above d+h, with h a nonnegative integer. Then \(b\ge d+\lambda(D-d)-O(1+z+h+\sqrt D)\) for some absolute λ>2. For z+h=o(D), \(b\ge\lambda D-o(D)\) follows if the union of short paths has subquadratic order in D. Written and reviewed with prior computer-assisted dependencies. The unrestricted stronger estimate is open.
+* [Updated interval review](work/astra63/hub_interior_review.md) adds the sharp chord-only bound and further measure estimates. The main [interval](work/astra63/hub_interior.md) has no specified location. Next address parity and exact requested offsets.
 
 
 ## Target and exact reduction
@@ -65,7 +34,7 @@ forced to contain a simple cycle with \(D=4,8,16,\ldots\) edges?
 
 ## Map and evidence
 
-* [Full timeline through the first localized line theorem](ASTRA_PROGRESS_23.md) with
+* [Full timeline through the interval theorem](ASTRA_PROGRESS_23.md) with
   [four-detour argument and limits](ASTRA_PROGRESS_23.md#the-four-detour-argument-and-its-limits),
   [surviving adjustments](ASTRA_PROGRESS_23.md#exact-adjustments-that-survive-shortening),
   [failed shortcuts](ASTRA_PROGRESS_23.md#failed-shortcuts-and-controls)

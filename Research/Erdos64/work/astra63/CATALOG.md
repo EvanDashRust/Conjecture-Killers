@@ -6,6 +6,8 @@ Working sources through 23 December 2026. The original snapshot was taken on 13 
 
 ## December 22–23 additions
 
+- [Nearly linear cardinality](length_growth.md) · [Audit](length_growth_review.md) · [Next length band](second_band.md) · [Audit](second_band_review.md)
+
 - [Interior at arbitrary degrees](hub_interior.md) · [Review and example](hub_interior_review.md)
 
 - [Limiting terminal lengths at arbitrary degrees](hub_measure.md) · [Review and stronger low-site tolerance](hub_measure_review.md)

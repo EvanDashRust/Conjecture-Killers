@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### Even gap with no degree restriction at the two-defect scale
+
+[Short ordinary ears](work/astra63/short_ordinary_ears.md) bounds the size of a full interior when its ordinary passage lengths respect an absolute maximum and every matching-parity passage is exact, allowing one additional contact. This local proof had separate review. [Global application](work/astra63/two_defect_even_gap.md) gives a positive even saving of size O(z+√(m+1) log²(2m)) when that bound is sublinear, for an **ordinary longest** terminal path, at order ≤M. It uses the inherited no-linear-packing theorem, hence the constant is ineffective. It neither controls a maximum only in its own parity nor gives an exact power, and M may be smaller than the one-defect minimum.
+
+
 ### Shared hubs at the two-defect minimum
 
 [Two-stage hub comparison](work/astra63/two_defect_hubs.md) gives an absolute longest-path gap O(z+√(m+1) log(2m)) **without a degree or volume ratio restriction** at orders ≤M, the least order allowing up to **two** bivalents. Independent review passed. This is an ordinary maximum and M may be below N. The earlier result below N and this result are complementary. A finite M on its own would not refute #64.

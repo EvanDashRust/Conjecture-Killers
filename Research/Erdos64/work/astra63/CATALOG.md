@@ -6,6 +6,8 @@ Snapshot of the working sources on suspension, 13 December 2026. This list recor
 
 ## December 22 additions
 
+- [Larger loss tolerance and many feet](many_feet.md) · [Two scales for a triple](scaled_triples.md).
+
 - [Three feet with long passages](vine_triples.md) · [Independent passage sums](widening_runs.md) · [Sparse bin pairs and tight numbers of feet](detour_bins.md) via [cycles revisiting bins](projection_cycles.md).
 
 - [Exact shifts on one of two rails](two_rail_runs.md) · [Sharper separators](paired_ordered.md) · [Superlinear detours in prescribed parity](parity_superlinear.md)

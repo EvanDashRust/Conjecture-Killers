@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### Several feet of one component, with a single use per cycle
+
+[Incidence count](work/astra63/many_feet.md) · [Two price scales](work/astra63/scaled_triples.md). With the bounded-degree and host conditions in the proofs, the polynomial threshold in the preceding result is now κ<9(√5−1)/32≈0.348. If all pair maxima in a component are at least c times B_W^σ with 1/2<σ≤1, one can take any κ<σ. The incidence proof has been separately read. These statements use the same exclusions and comparisons as the proof below. They do not force sparsity in general.
+
+
 ### Removing the size bound for components with few feet
 
 [Three long passages](work/astra63/vine_triples.md) · [Widening short runs](work/astra63/widening_runs.md) · [Counting between bins](work/astra63/detour_bins.md). On a longest path P of the chosen parity, under the bounded degree, 3-connected host, o(m) loss and hereditary comparisons in the proofs, **tightness of the number of distinct feet at path sites** implies the tight exterior size condition (T), hence an exact D−r for positive r=o(m) of matching parity, retaining o(m) items. Unbounded component order and detour ratios are allowed. Written arguments, computer-assisted inputs, no Lean. The [projection lemma](work/astra63/projection_cycles.md) improves the admissible polynomial contact exponent to any κ< (√5−1)/2−7/18. The independent-passage argument, projection and counting proof have had separate readings. The new component count omits at most Δ+1 exceptions across all scales. The main open case is concentration of many contacts in shared components. The counting argument cannot spend one component several times on a cycle. See also the global reductions below. #64 remains open here.

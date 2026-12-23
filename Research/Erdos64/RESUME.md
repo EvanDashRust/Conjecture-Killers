@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### 23 December · Linear cost for many hubs
+
+[Main theorem](work/astra63/many_hubs.md) · [Packing estimate](work/astra63/many_hub_fans.md) · [Counting review](work/astra63/many_hub_review.md) · [Small regions](work/astra63/hub_donors.md) · [Deduction review and degree-free partial results](work/astra63/hub_donors_review.md). In any dyadic-free J let F=J−Y have maximum degree ≤Δ. If every nonempty U in F avoiding damage Z has at least two outside neighbors in F, and at least three when U sees no Y, then |F|≤C(Δ)(1+|Y|+|Z|). This allows growing Y and arbitrarily high degrees on Y. In a large 3-connected host with 2-connected H−Y of maximum degree Δ and few enough hubs, any edge transversal of all dyadics has linear size. Without the residual connectivity, sparse losses and few hubs force many small two-defect comparisons. Written proofs and targeted separate reviews, no effective thresholds or Lean. Neither finite exceptions nor unrestricted #64 are resolved. Next remove the fixed degree bound without paying for all neighborhoods of the damaged sites.
+
+
 ### 23 December · One unrestricted vertex degree and a fixed number of hubs
 
 [Theorem and proof](work/astra63/fixed_hubs.md) · [Separator review](work/astra63/fixed_review.md) · [Common-hub audit](work/astra63/one_hub_audit.md) · [Marked limit review](work/astra63/marked_hier_review.md). For fixed k,Δ every sufficiently large finite simple 3-connected H with a set Y of ≤k vertices such that H−Y is 2-connected of maximum degree ≤Δ contains a dyadic. This includes one arbitrarily large degree. Two rounds of cuts distinguish two-exit regions from three independent excursions. The two-exit estimate uses a globally longest path and an actual hub, with controlled access length. Separate failures of both weaker hypotheses are recorded. This is a written theorem with no effective threshold or Lean check. Open issues include growing numbers of hubs, small cuts and finite exceptions. #64 remains open.

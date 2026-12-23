@@ -6,6 +6,8 @@ Snapshot of the working sources on suspension, 13 December 2026. This list recor
 
 ## December 22–23 additions
 
+- [Linear cost of many hubs](many_hubs.md) via [packing estimate](many_hub_fans.md) and [review](many_hub_review.md). [Small two-defect comparisons](hub_donors.md) with [deduction review and degree-free preliminary estimates](hub_donors_review.md).
+
 - [Fixed hubs](fixed_hubs.md) · [common-hub counting and obstruction](one_hub_fans.md) · [marked expansion, patch and line arguments](marked_hier.md) · [deduction audit](fixed_review.md) · [arithmetic and fixed-endpoint audit](one_hub_audit.md) · [limit audit](marked_hier_review.md).
 
 - [Degree tails](degree_tails.md) · [expander and uniform-root audit](expander_review.md) and radius fix in [physical expansion](../shore_push/PeripheralExpanderAdjustment.md).

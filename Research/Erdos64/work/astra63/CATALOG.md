@@ -6,6 +6,8 @@ Working sources through 23 December 2026. The original snapshot was taken on 13 
 
 ## December 22–23 additions
 
+- [Repeated-pair controls](blue_pairs.md) · [Replay](blue_replay.py) · [Log](blue_replay.txt) · [Layered projections](cap_dynamic.md) · [Replay](cap_controls.py) · [Log](cap_controls.txt)
+
 - [Prescribed parity and every edge](parity_global.md) · [Assembly audit](parity_global_review.md) · [Rank proof](length_rank.md) · [Independent menu amplification](menu_amplification.md)
 - [Large odd ear](large_odd_ear.md) · [Parity growth](parity_growth.md) · [Hulls](parity_hulls.md) · [Singleton correction](parity_singleton.md) · [Audit](parity_hulls_review.md)
 - [Middle matching](parity_middle.md) · [Free-label reduction](parity_reduce.md) · [Exact pairs](parity_exact.md) · [Two directions](parity_virtual.md) · [Review](parity_virtual_review.md)

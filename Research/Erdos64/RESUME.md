@@ -1,5 +1,11 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### 23 December · Finite controls for three contacts and scaled projections
+
+* [Two copies at a shared pair](work/astra63/blue_pairs.md). For a connected dyadic-free B of order \(|B|+1<N\), distinct p,q of degree at least two, all others of degree at least three except possibly one bivalent, let S be its p,q path lengths. If \(S+S+4\) avoids all dyadics then \(\max S\ge20\). An ordinary two-contact link with nonempty interior below N has maximum at least 19. Computer-assisted, [replay](work/astra63/blue_replay.py) · [log](work/astra63/blue_replay.txt). Small masks checked by direct insertion through ten. The large-girth construction only obstructs bounded-length tests.
+* [Variable roles and projections](work/astra63/cap_dynamic.md) · [controls](work/astra63/cap_controls.py) · [log](work/astra63/cap_controls.txt). A matching test for a prescribed layering at any dyadic scale, and a 44-vertex control where scale four succeeds despite all scale-two private projections failing. Triangle expansions obstruct both private scales but allow cycle-dependent turns. No existence theorem for a successful layering.
+
+
 ### 23 December · Many lengths of each parity through every edge
 
 * [Prescribed parity](work/astra63/parity_global.md) · [Assembly audit](work/astra63/parity_global_review.md) · [Rank proof](work/astra63/length_rank.md). In a simple dyadic-free G of order at most N, take distinct terminals and an attainable parity. For the maximum m and number K of distinct terminal lengths **in that parity**, and z sites of degree below three, \(K+z\ge m/F(m)\), with \(F(t)=\exp(C\sqrt{\log(2t)\log\log(4t)})\). In a least one-defect H of circumference c this gives at least \(c/F(c)\) different cycle lengths **of each parity through every edge**, after enlarging C. Written, separately reviewed, using earlier computer-assisted results. The [singleton correction](work/astra63/parity_singleton.md) handles repeated contacts at several gates.

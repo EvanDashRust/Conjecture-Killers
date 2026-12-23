@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### 23 December · Bounded physical three-defect regions and one-defect transfer
+
+[Main statement](work/astra63/missing_terminal.md) · [Scope](work/astra63/physical_three.md) · [Patch proof](work/astra63/patch_menus.md) · [Independent review](work/astra63/physical_review.md). In any dyadic-free X, order is at most C times the number of sites below degree three plus C times the maximum number of disjoint bounded supports of two kinds. One kind gives a genuine one-defect counterexample after adding at most one site. The other is a **physical** 2-connected W with exactly three bivalents u,v,w, 3-connected on adding a common neighbor, with no v,w path of length D−2 for any dyadic D. Such W can be required nonbipartite and with no two-defect subgraph. K,C are unevaluated. Thus if the one-defect minimum exceeds K it has linearly many disjoint bounded odd cycles. This sharper restriction follows by limiting the missing site of a two-defect witness to a bivalent. The second case remains open.
+
+[Conditional transfer](work/astra63/fragment_n.md) · [Mark exclusion](work/astra63/marked_localized.md) · [Intensity](work/astra63/line_intensity.md) · [Private groups](work/astra63/decorated_line_root.md) · [Review](work/astra63/transfer_review.md). Given localization, the one-defect tests suffice to get an unmarked law at path sites with at most two ends. The new packing theorem then forces a bounded odd cycle there. General one-defect localization is **not proved**. Determine how to control large two-terminal pieces and private groups reaching back to repeated vertices of the path. The full problem and the unknown finite exceptions remain open.
+
+
 ### 23 December · A finite family of two-defect witnesses
 
 [Theorem](work/astra63/bounded_witness.md) · [Proof of line exclusion](work/astra63/line_closure.md) · [Scope review](work/astra63/scope_review.md) · [Shorter finish](work/astra63/weights_review.md).

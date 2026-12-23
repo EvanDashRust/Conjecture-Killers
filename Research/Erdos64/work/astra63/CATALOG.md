@@ -6,6 +6,9 @@ Working sources through 23 December 2026. The original snapshot was taken on 13 
 
 ## December 22–23 additions
 
+- [Restricted witness theorem](missing_terminal.md), [three-defect physical regions](physical_three.md), [finite menus for rank cuts](patch_menus.md) and [scope review](physical_review.md).
+- [Conditional one-defect transfer](fragment_n.md), [private groups](decorated_line_root.md), [intensity](line_intensity.md), [marks in many ends](marked_localized.md), [review](transfer_review.md).
+
 - [Bounded witnesses](bounded_witness.md) and [scope audit](scope_review.md). Linear order versus low degree and disjoint one-vertex deletions of bounded two-defect graphs.
 - [Line closure](line_closure.md), [unmarked law](line_unmarked.md), [tripod review](tripod_line_review.md), [weighted exterior localization](external_path.md), [weights review and three-arm finish](weights_review.md), [finite and end review](line_closure_review.md), [mesh review](mesh_end_review.md).
 

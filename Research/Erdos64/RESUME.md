@@ -1,5 +1,11 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### 23 December · Localization and an unrestricted degree limit at M
+
+[Main theorem](work/astra63/path_localization.md) · [Patches](work/astra63/thick_patches.md) · [Rank cuts](work/astra63/r2.md) · [Review](work/astra63/r2_review.md) · [Fragmentation](work/astra63/fragment_m.md) · [Line-root transfer](work/astra63/line_tight.md).
+At the **two-defect** comparison, take an optimal h-path packing of total order m or a single longest path between fixed ends without parity restriction. For every fixed α>0, some U has order at most B(α)m and the number of omitted path sites plus the number of outside neighbor vertices is at most αm. No degree bound. B may grow arbitrarily with the tolerance. For h=o(m) the resulting limit at path sites has at most two ends. Written results with targeted separate reviews. The fixed-end transfer and combined conclusion need further adversarial checks. Next isolate the one-ended case with a unique line and exact dyadic closure. A separate [bounded-radius estimate](work/astra63/radius_N.md) works at N. Neither bound excludes an unknown finite minimum.
+
+
 ### 23 December · Long returns at the one-defect minimum
 
 [Theorem](work/astra63/oriented_returns.md) · [Cut review and exact-threshold variant](work/astra63/long_ab.md) · [Layer proof](work/astra63/return_layers.md) · [Review](work/astra63/layers_review.md) · [Physical reconstruction](work/astra63/long_return_cut.md) · [Decorated lines](work/astra63/decorated_lines.md).

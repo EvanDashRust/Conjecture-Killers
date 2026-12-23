@@ -6,6 +6,8 @@ Working sources through 23 December 2026. The original snapshot was taken on 13 
 
 ## December 22–23 additions
 
+- [Degree-free localization](path_localization.md) via [prescribed visits](distance_returns.md), [thick patches](thick_patches.md), [joint estimate](r1.md), [switch review](r1_switch_review.md), [extension review](r1_extension_review.md), [turn projection](turn_projection.md), [rank reductions](r2.md) and [review with alternative](r2_review.md). [Fragmentation](fragment_m.md), [review](fragment_m_review.md) and [tightness and ends](line_tight.md). Separately [bounded radius at N](radius_N.md).
+
 - [Long oriented returns](oriented_returns.md), [independent review and exact-threshold lemma](long_ab.md), [cut theorem](long_return_cut.md), [layer estimate](return_layers.md), [layer review](layers_review.md), [decorated-line argument](decorated_lines.md).
 
 - [Linear packing at the deleted root](linear_returns.md) and [review](linear_returns_review.md), using [private pieces](private_arms.md), [piece audit](private_arms_review.md), [private arm estimate](ui_scales.md), and [audit and on-path obstruction](ui_review.md).

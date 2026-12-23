@@ -6,6 +6,9 @@ Working sources through 23 December 2026. The original snapshot was taken on 13 
 
 ## December 22–23 additions
 
+- [Bounded witnesses](bounded_witness.md) and [scope audit](scope_review.md). Linear order versus low degree and disjoint one-vertex deletions of bounded two-defect graphs.
+- [Line closure](line_closure.md), [unmarked law](line_unmarked.md), [tripod review](tripod_line_review.md), [weighted exterior localization](external_path.md), [weights review and three-arm finish](weights_review.md), [finite and end review](line_closure_review.md), [mesh review](mesh_end_review.md).
+
 - [Degree-free localization](path_localization.md) via [prescribed visits](distance_returns.md), [thick patches](thick_patches.md), [joint estimate](r1.md), [switch review](r1_switch_review.md), [extension review](r1_extension_review.md), [turn projection](turn_projection.md), [rank reductions](r2.md) and [review with alternative](r2_review.md). [Fragmentation](fragment_m.md), [review](fragment_m_review.md) and [tightness and ends](line_tight.md). Separately [bounded radius at N](radius_N.md).
 
 - [Long oriented returns](oriented_returns.md), [independent review and exact-threshold lemma](long_ab.md), [cut theorem](long_return_cut.md), [layer estimate](return_layers.md), [layer review](layers_review.md), [decorated-line argument](decorated_lines.md).

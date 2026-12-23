@@ -1,9 +1,16 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### 23 December · A finite family of two-defect witnesses
+
+[Theorem](work/astra63/bounded_witness.md) · [Proof of line exclusion](work/astra63/line_closure.md) · [Scope review](work/astra63/scope_review.md) · [Shorter finish](work/astra63/weights_review.md).
+There are absolute K and C such that a dyadic-free graph X has order at most C times the sum of its count of vertices below degree three and the maximum number of disjoint supports in X of witnesses of order ≤K. A witness J has minimum degree at least two, two bivalents, no dyadic and a 3-connected completion by the edge between its bivalents. Its support is J with at most **one vertex deleted**, embedded as a subgraph. Constants unevaluated. The argument uses the path localization at b3c9e39, finite exterior components, a second limit on whole proper passages and a three-arm contradiction at speed 1/2. Written proof with targeted separate reviews. No Lean.
+This narrows the structural problem but does not settle #64. A witness may need an added apex, and even a physical two-defect graph need not give a counterexample. Next attack the remaining finite witnesses and the cost of their missing vertex at the one-defect reduction.
+
+
 ### 23 December · Localization and an unrestricted degree limit at M
 
 [Main theorem](work/astra63/path_localization.md) · [Patches](work/astra63/thick_patches.md) · [Rank cuts](work/astra63/r2.md) · [Review](work/astra63/r2_review.md) · [Fragmentation](work/astra63/fragment_m.md) · [Line-root transfer](work/astra63/line_tight.md).
-At the **two-defect** comparison, take an optimal h-path packing of total order m or a single longest path between fixed ends without parity restriction. For every fixed α>0, some U has order at most B(α)m and the number of omitted path sites plus the number of outside neighbor vertices is at most αm. No degree bound. B may grow arbitrarily with the tolerance. For h=o(m) the resulting limit at path sites has at most two ends. Written results with targeted separate reviews. The fixed-end transfer and combined conclusion need further adversarial checks. Next isolate the one-ended case with a unique line and exact dyadic closure. A separate [bounded-radius estimate](work/astra63/radius_N.md) works at N. Neither bound excludes an unknown finite minimum.
+At the **two-defect** comparison, take an optimal h-path packing of total order m or a single longest path between fixed ends without parity restriction. For every fixed α>0, some U has order at most B(α)m and the number of omitted path sites plus the number of outside neighbor vertices is at most αm. No degree bound. B may grow arbitrarily with the tolerance. For h=o(m) the resulting limit at path sites has at most two ends. Written results with targeted separate reviews. The next entry above treats the one-ended case and the combined conclusion. A separate [bounded-radius estimate](work/astra63/radius_N.md) works at N. Neither bound excludes an unknown finite minimum.
 
 
 ### 23 December · Long returns at the one-defect minimum

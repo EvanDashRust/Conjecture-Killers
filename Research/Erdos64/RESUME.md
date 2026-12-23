@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### Start here · 23 December · Disjoint excursions to large distance
+
+[Latest proof](work/astra63/escape_paths.md) · [Ambient shortest paths](work/astra63/ambient_tiles.md) · [Stationary speed](work/astra63/sparse_ends.md) · [Cluster separator](work/astra63/cluster_separator.md). At a longest path P in its chosen parity of length m→∞ in a dyadic-free bounded-degree subgraph of a 3-connected host with o(m) lost sites and the local comparisons in the proof, exact interpolation through more than a factor of two follows if p_R/m tends to zero in the two-limit sense. Here p_R counts **simultaneously vertex-disjoint** P-ears reaching graph distance ≥R from P. This suffices for D−r for every positive r=o(m) of matching parity, preserving o(m) path items. Infinite exterior components in the limit are allowed. The graph argument, transfers and three linked deductions have had separate readings. Computer-assisted inputs, ineffective constants, no Lean.
+
+The immediate obstruction is ρm disjoint P-ears reaching distance R_m→∞. Count *these* instead of whole components. The finite [diagonal argument](work/astra63/vine_diagonals.md) now gives three prices ≥B^(1−o(1)) and [two scales](work/astra63/scaled_triples.md) thus allows κ<9/16, superseding the smaller exponents below. The global one-defect minimum, the need for an actual D−2 between deleted-root neighbors, the host, degree and finite-scale issues remain in force. No solution to #64 is claimed.
+
+
 ### Several feet of one component, with a single use per cycle
 
 [Incidence count](work/astra63/many_feet.md) · [Two price scales](work/astra63/scaled_triples.md). With the bounded-degree and host conditions in the proofs, the polynomial threshold in the preceding result is now κ<9(√5−1)/32≈0.348. If all pair maxima in a component are at least c times B_W^σ with 1/2<σ≤1, one can take any κ<σ. The incidence proof has been separately read. These statements use the same exclusions and comparisons as the proof below. They do not force sparsity in general.

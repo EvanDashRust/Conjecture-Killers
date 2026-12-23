@@ -8,7 +8,7 @@ every pair of feet on the same side has maximum price at most its
 distance on P. For ordinary longest P use a single side, with no
 exclusion.
 
-Put α=(√5−1)/2. Fix C and 0≤κ<α. For B→∞ count the remaining
+Fix 1/2<α<1. Fix C and 0≤κ<α. For B→∞ count the remaining
 full components W satisfying
 
     B/2 < B_W ≤ B,     f_W ≤ C B^κ,
@@ -20,9 +20,9 @@ pair maximum. The number of components is
 
 In particular, for any fixed
 
-    κ < 9α/16 = 0.347644…,
+    κ < 9/16,
 
-components with f_W≤C B_W^κ and B_W>K touch o(m) sites of P
+choose α>16κ/9. Components with f_W≤C B_W^κ and B_W>K touch o(m) sites of P
 as K tends to infinity, uniformly in the family. No condition
 on the minimum price among all pairs of W is imposed.
 
@@ -55,8 +55,8 @@ The physical projection lemma at L=⌈ρ max(√D,Z)⌉, followed by
 
 ## Three feet, two scales
 
-Choose the triple guaranteed by [the vine theorem](vine_triples.md)
-for each W. Its three prices are at least c_Δ(B/2)^α.
+Choose the triple guaranteed by [the improved vine theorem](vine_diagonals.md)
+for each W. Its three prices are at least c_(Δ,α)(B/2)^α.
 They obey the triangle inequalities. To see this, approach a
 longest ear between two of the feet from the third foot through W,
 stopping at first contact with the ear interior. The two tails

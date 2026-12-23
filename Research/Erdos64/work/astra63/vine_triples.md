@@ -1,5 +1,7 @@
 # Three different feet with long pairwise passages
 
+See also the [diagonal improvement](vine_diagonals.md) to every fixed exponent below one.
+
 **Written theorem.** Take a finite simple graph with vertex set
 the disjoint union of a nonempty connected part W and a set Z of
 labels. Ignore edges inside Z. Degrees are at most Δ. Assume

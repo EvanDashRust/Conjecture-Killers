@@ -6,6 +6,8 @@ Snapshot of the working sources on suspension, 13 December 2026. This list recor
 
 ## December 22 additions
 
+- [Escape obstruction](escape_paths.md) via [ambient tiles](ambient_tiles.md), [line speed](sparse_ends.md) and [cluster separation](cluster_separator.md). [Diagonal improvements on the vine](vine_diagonals.md).
+
 - [Larger loss tolerance and many feet](many_feet.md) · [Two scales for a triple](scaled_triples.md).
 
 - [Three feet with long passages](vine_triples.md) · [Independent passage sums](widening_runs.md) · [Sparse bin pairs and tight numbers of feet](detour_bins.md) via [cycles revisiting bins](projection_cycles.md).

@@ -230,6 +230,9 @@ Since the sections are disjoint, only o(d) more are dropped by
 the theorem. On the remaining sections inside the intervals use
 the gcd test in the integer proof. The attainable maximal increments
 sum to at least (R−1)h−O(ηd)−o(d), by the spread or site estimate.
+Each bounded proper section must miss some incidence since H is
+connected, so the number of sections is at most ηd. This absorbs
+the additive one per section in the elementary bound.
 Sum their bounded menus as in the initial interval argument there.
 Adjustments consume only these sections. The rest of the prescribed
 intervals stays unchanged, yielding the conclusion.

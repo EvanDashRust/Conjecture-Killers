@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### A cycle analogue with a prescribed edge
+
+[Isometric cycle intervals](work/astra63/isometric_integers.md). With the same host, degree and mark bounds as the exact geodesic interval below, assume a cycle of length m realizes all its circular distances in G and the circumference is O(m). All lengths of its parity from m+K to Rm−K m^(6/7) are realized keeping one chosen edge. Elementary for R=17/16, computer-assisted site comparison for R=2 with dyadic exclusion and order ≤N. Separately reviewed. Neither existence of a large even isometric cycle nor the circumference control has been deduced in general.
+
+
 ### Simultaneous exact adjustments on a rerouted path
 
 [Geodesic isolation](work/astra63/geodesic_isolation.md) in a dyadic-free subgraph of a 3-connected host with bounded degree, terminal maximum O(distance d) and O(d^(1−δ)) marked vertices. A disjoint forest of o(d) paths, total order O(d), can have only o(d) vertex-disjoint connections to the geodesic. The limit argument received a separate reading. Consequently a rerouting with o(d) excursions retaining h=Ω(d) geodesic edges in total can still gain every even amount from a constant to h−εd at order ≤N, using the site estimate. No bound on the number of excursions for general required routes has been established.

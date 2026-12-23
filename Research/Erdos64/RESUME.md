@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+### Shared hubs at the two-defect minimum
+
+[Two-stage hub comparison](work/astra63/two_defect_hubs.md) gives an absolute longest-path gap O(z+√(m+1) log(2m)) **without a degree or volume ratio restriction** at orders ≤M, the least order allowing up to **two** bivalents. Independent review passed. This is an ordinary maximum and M may be below N. The earlier result below N and this result are complementary. A finite M on its own would not refute #64.
+
+
 ### Square-root gap at a parity maximum
 
 [Written proof](work/astra63/square_root_gap.md) with separate adversarial review and a corrected contact argument. In a dyadic-free graph below the one-defect minimum, m the longest s–t length of either selected parity, Δ the maximum degree along that path and z the total number of sites of degree below three, the gap below m in that parity is O(z+√(Δ(m+1))). No volume bound, no restriction on degrees off the path and no detour computation. This gives a sublinear gap in the cubic minimum branch and when Δ=o(m), z=o(m). It does not let us iterate from a path which is no longer maximal, or prescribe a saving of two.

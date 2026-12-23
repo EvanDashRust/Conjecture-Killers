@@ -6,6 +6,8 @@ Snapshot of the working sources on suspension, 13 December 2026. This list recor
 
 ## December 22 additions
 
+- [Two-defect minimum and shared hubs](two_defect_hubs.md). Reclassifying a cover of repeated tips as additional hubs gives the degree-free estimate.
+
 - [Square-root gap at a fixed-parity maximum](square_root_gap.md). Four-ear noninterlacing, short components and residual two-sector classification.
 
 - [Positive measure of limiting terminal differences](terminal_difference_measure.md) at arbitrary degree and order, bounded number of deficient sites.

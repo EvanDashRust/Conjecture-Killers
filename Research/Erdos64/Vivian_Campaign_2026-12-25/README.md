@@ -79,6 +79,7 @@ Pass 148 establishes the triangle-free arbitrary-degree pathwidth-six C4/C8/C16 
 - [Weak residual exact replay](Weak14ResidualReplay.js), [data](Weak14ResidualData.json), [contact and absorption replay](Weak14ContactReplay.js), [contact data](Weak14ContactData.json)
 - [Direct projection scan](Weak14DirectProjectionScan.js), [negative turns](Weak14NegativeTurns.js), and [singleton-square physical witness](Weak14SingletonSquareWitness.json)
 - [Pass 148: triangle-free pathwidth-six exact closure and independent physical audit](Pass-148.md)
+- [Pass 148 companion: full-mask direct-cycle seed refinement](Pass-148-Direct-Seed-Companion.md)
 - [Profile replay](PathwidthSixProfiles.js), [literal audit](PathwidthSixLiteralAudit.js), [cubic/defect control](PathwidthSixCubicProfiles.js), and [results](PathwidthSixResults.json)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)

@@ -19,7 +19,7 @@ Pass 143 strengthens the exact high-cycle inequality with a six-high antichain s
 
 Pass 144 computes the complete first-new-square single-turn frontier, with exact 66-vertex maximum for one generation but further safe local compositions. It archives a concrete dyadic-free 92-vertex 22-port square, and an infinite high-only ring family using new six-port modules. These are boundary-deficit controls, not minimum-degree-three counterexamples, and show the old high-forest argument must not be extended unchanged to the enlarged grammar. The N6 completion addendum proves that no such ring can be completed solely by adding edges at its existing exterior ports.
 
-Pass 145 extends the N6 completion obstruction to mixtures of direct edges and independent ordinary three-port connectors, using exact short-cycle exclusions and a block argument. It still does not cover arbitrary additional connector components.
+Pass 145 extends the N6 completion obstruction to mixtures of direct edges and independent ordinary three-port connectors, using exact short-cycle exclusions and a block argument. Its addendum excludes mixed old connector degrees without four-port connectors outright, and proves a dyadic-scale transfer obstruction for all old degree-four-and-higher connectors in a true minimum host. It still does not cover arbitrary additional connector components or degree-four connectors mixed with ordinary/direct connectors.
 
 ## Chronological working archive
 
@@ -59,6 +59,8 @@ Pass 145 extends the N6 completion obstruction to mixtures of direct edges and i
 - [Pass 144 addendum: impossibility of edge-only N6 ring completion](Pass-144-N6-Completion-Addendum.md)
 - [N6 residual-turn verification](N6CompletionObstruction.js)
 - [Pass 145: independent ordinary connector completion obstruction](Pass-145.md)
+- [Pass 145 addendum: high connector and dyadic-scale transfer](Pass-145-High-Connector-Addendum.md)
+- [High connector exact scan](N6HighConnectorScan.js), [special Q4 profile replay](N6SpecialQ4Replay.js), and [data](N6HighConnectorData.json)
 - [Ordinary connector exact arithmetic replay](OrdinaryConnectorObstruction.js)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)

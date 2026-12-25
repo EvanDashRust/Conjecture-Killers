@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 25 December · Exact closure on physical chains at unbounded cost
+
+[Two endpoint residues](work/astra63/two_endpoint_residues.md) works at **every** nonconstant switch modulus, including powers of two. It uses two different slots for the two spokes. [Two-edge rows](work/astra63/two_edge_rows.md) supplies the additional real price missing from the ruler-function countermodel. [The chain proof](work/astra63/mean_folded_chain.md) gives \(\log(2r)\le C(1+\log(M/r))^2\) for r labeled slots of total mass M at a simultaneous dyadic-free fold, with each slot admitting a nonunit passage. The proof synchronizes both signed endpoint offsets and builds a simple cycle at a recurrent power residue. Separate readings checked these written arguments. No new Lean verification.
+
+[Actual labels](work/astra63/actual_chain_labels.md) pays for failed folds on disjoint chains with a bound independent of the log of the host size. Consecutive physical links including bridges can be paired if the joint stars are complete. Neither large unaccounted contacts nor unbounded mass per marked slot disappear. Next test the comparison in a sparse-cut return core, especially whether missing third incidences can be charged to real turns or controlled labels.
+
+
 ## 25 December · Polynomial separators for a one-defect minimum
 
 [Expander path deletion](work/astra63/expander_path_deletion.md) turns the simultaneous folded chain test into a physical graph implication. Either the reservoirs force an exact simple dyadic, or in some fresh frame one can disable at most one skeleton link per damaged interior and a much smaller set of anchors so that **every remaining skeleton path is short**. A surviving long chain bounds H independently of the expansion size. A repeated numerical passage record with the same actual final label replaces isomorphism of whole pieces.

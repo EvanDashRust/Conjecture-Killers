@@ -1,0 +1,11 @@
+M    sites   distances    loss_bound   required_loss
+  1       5           0             0               3
+  2      11           0             0               5
+  4      23           2             2               9
+  8      47           6             9              17
+ 16      95          12            22              33
+ 32     191          20            46              65
+ 64     383          30            91             129
+128     767          42           180             257
+256    1535          56           359             513
+Two recurrences agree at every prefix. Small matching cross-check passed.

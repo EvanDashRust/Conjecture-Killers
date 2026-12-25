@@ -1,5 +1,14 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 25 December · Routing and the new spoke calculation
+
+[Core routing](work/astra63/core_routing.md) assembles a genuine simple dyadic from the first alternatives in each fresh skeleton. Under the fixed small tests this leaves the genuine two-lead exception in a growing incidence core.
+
+[Nested power spokes](work/astra63/nested_power_spokes.md) extends Vivian's raw strip argument to branch points. In a bounded folded piece with through prices congruent modulo H and divisible by H/gcd(H,2), H with an odd factor, it obtains a dyadic spoke long enough for an exact correction at the two-adic part of H. Use the *unused* parallel arm for a branch endpoint. Possible failures of the interval injection form a noncrossing matching, with even separations in an explicit set. Run `python -B nested_spoke_check.py` for the [small range](work/astra63/nested_spoke_check.txt). Both arguments have had a separate reading. The finite calculation was replayed. No new Lean verification.
+
+Connect this to repeated actual labeled types from a skeleton by two distinct roots. Use a fresh frame, one additional target hub per alternative and a conflict graph to leave it available once. A growing core is a separate assumption from growing host order.
+
+
 ## 25 December · Incidence cores and the exact two-edge exception
 
 [Incidence core](work/astra63/incidence_core.md) adapts Fangtang's minimality and Vivian's skeleton extraction to count **sites losing actual incidences** even at high degrees. [Folded stars](work/astra63/core_folded_stars.md) gives a local alternative for the skeleton. It needs only the stated fixed small one-defect tests. One obtains a physical unit link, or a bounded expansion with change gcd 1 or 2, unless there are linearly many disjoint bounded sides with one true edge to a pivot and one to a polylogarithmic removed set. It is important to allow two opposite leaf leads in this last case. Their cost breaks the short three-arm comparison. Written drafts with a separate reading, no new kernel check.

@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 25 December · Incidence cores and the exact two-edge exception
+
+[Incidence core](work/astra63/incidence_core.md) adapts Fangtang's minimality and Vivian's skeleton extraction to count **sites losing actual incidences** even at high degrees. [Folded stars](work/astra63/core_folded_stars.md) gives a local alternative for the skeleton. It needs only the stated fixed small one-defect tests. One obtains a physical unit link, or a bounded expansion with change gcd 1 or 2, unless there are linearly many disjoint bounded sides with one true edge to a pivot and one to a polylogarithmic removed set. It is important to allow two opposite leaf leads in this last case. Their cost breaks the short three-arm comparison. Written drafts with a separate reading, no new kernel check.
+
+The argument so far concerns **growing minimal cores**. Existence of a large graph by itself does not supply one. Finish the simultaneous routing around the unit or variable link, then address the two-lead case and the possibility of a bounded qualifying core. A source of related work is Vivian's independent research notes through pass 137, especially 110, 114–115 and 133–134.
+
+
 ## 25 December · Comparing the exterior with a full chain
 
 [Exterior caps](work/astra63/exterior_caps.md) retains both actual labels and pays for a path between **spares**. If each of many independent paths can realize one whole chain spectrum, peeling the labels rules out more than twice as many connectors as labels. For a shared pair just one connector and an unused third module suffice. This is a finite graph comparison with an order test.

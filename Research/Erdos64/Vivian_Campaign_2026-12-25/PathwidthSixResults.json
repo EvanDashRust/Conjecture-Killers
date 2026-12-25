@@ -1,0 +1,127 @@
+{
+  "arbitraryDegree": {
+    "n": 7,
+    "width": 6,
+    "limit": 16,
+    "triangleFree": true,
+    "allDegrees": true,
+    "shapes": 1722,
+    "expanded": 1851,
+    "states": 1851,
+    "steps": 731630,
+    "accepted": 7249,
+    "complete": true,
+    "stopped": "",
+    "winner": null,
+    "depth": 18,
+    "byDepth": {
+      "0": 1,
+      "1": 4,
+      "2": 7,
+      "3": 8,
+      "4": 18,
+      "5": 40,
+      "6": 73,
+      "7": 101,
+      "8": 115,
+      "9": 126,
+      "10": 156,
+      "11": 202,
+      "12": 286,
+      "13": 314,
+      "14": 249,
+      "15": 112,
+      "16": 32,
+      "17": 6,
+      "18": 1
+    },
+    "elapsed": 10383,
+    "transitionGraph": {
+      "edges": 6170,
+      "acyclic": true,
+      "topological": 1851,
+      "maxSteps": 18,
+      "maxPhysicalOrder": 24
+    }
+  },
+  "cubic": {
+    "n": 7,
+    "width": 6,
+    "limit": 16,
+    "triangleFree": true,
+    "shapes": 1722,
+    "expanded": 1555,
+    "states": 1555,
+    "steps": 135172,
+    "accepted": 5976,
+    "complete": true,
+    "stopped": "",
+    "winner": null,
+    "depth": 18,
+    "byDepth": {
+      "0": 1,
+      "1": 1,
+      "2": 3,
+      "3": 4,
+      "4": 11,
+      "5": 22,
+      "6": 49,
+      "7": 77,
+      "8": 106,
+      "9": 128,
+      "10": 189,
+      "11": 287,
+      "12": 312,
+      "13": 201,
+      "14": 98,
+      "15": 40,
+      "16": 19,
+      "17": 6,
+      "18": 1
+    },
+    "elapsed": 4997,
+    "transitionGraph": {
+      "edges": 5220,
+      "acyclic": true,
+      "topological": 1555,
+      "maxSteps": 18,
+      "maxForgotten": 18,
+      "maxPhysicalOrder": 24
+    }
+  },
+  "independentFullClosure": {
+    "states": 1851,
+    "profiles": 259827,
+    "candidates": 731630,
+    "valid": 7249,
+    "indexBuckets": 1851
+  },
+  "independentSampleCubic": {
+    "checked": 67,
+    "maxOrder": 24,
+    "maxWidth": 6,
+    "totalMasks": 9608
+  },
+  "partial": [
+    {
+      "scope": "cubic including triangles width6, limit16",
+      "expanded": 69700,
+      "states": 92471,
+      "candidates": 5779224,
+      "accepted": 375826,
+      "complete": false,
+      "winner": null,
+      "reason": "time cap 180s"
+    },
+    {
+      "scope": "cubic triangle-free width6 with at most one degree2 defect, limit16",
+      "expanded": 24000,
+      "states": 41649,
+      "candidates": 1969366,
+      "accepted": 154829,
+      "complete": false,
+      "winner": null,
+      "reason": "time cap 90s"
+    }
+  ]
+}

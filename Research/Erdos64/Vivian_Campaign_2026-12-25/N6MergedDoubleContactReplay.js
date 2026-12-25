@@ -129,4 +129,13 @@ for(let r of rows){
 }
 const merged=[...D.values()].sort((a,b)=>a.n-b.n);
 if(base.Q.length!==36||rows.length!==16||merged.length!==2||merged[0].n!==22||merged[1].n!==24)throw Error("profile count");
-console.log(JSON.stringify({orientations:rows.length,merged,alignments},null,2));
+let variantCross=[];
+const Bp=[4,6,7,8,9,10,11,12];
+for(let Q of base.Q)for(let k=0;k<6;k++)if(["1,5,6","1,5,6,8,9"].includes(Q.m[k].join(","))){
+ let [u,v]=pair[k],[x,y]=[0,1,2,3].filter(z=>z!==u&&z!==v);
+ let m=[x,y].map(z=>uni(sum(sum(Bp,Q.m[pi(z,u)]),[1]),sum(sum(Bp,Q.m[pi(z,v)]),[1])));
+ let reference=merged.find(z=>z.n===14+Q.n).C;
+ if(m.some(a=>!reference.every(x=>a.includes(x))))throw Error("variant cross containment");
+ variantCross.push({n:14+Q.n,m});
+}
+console.log(JSON.stringify({orientations:rows.length,merged,alignments,variantCross},null,2));

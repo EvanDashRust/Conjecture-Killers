@@ -1,6 +1,6 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** This directory preserves the chronological working research from December 23–25, 2026, through Pass 142. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
+**Status: OPEN.** This directory preserves the chronological working research from December 23–25, 2026, through Pass 143. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
 
 ## Recent external result (December 24)
 
@@ -14,6 +14,8 @@ RA fangtang's [Power-of-Two Cycles and Even-Cycle Intervals in Graphs of Minimum
 - Licence: CC BY 4.0, credited to RA fangtang. This is external work, not an original result of this campaign. It is a major partial result; the unrestricted problem remains open.
 
 Our subsequent work studies the low-girth regime, transfers the expander/reservoir strategy to physically lifted torso paths, and develops exact finite contraction/port signatures. Passes 130–131 propose a conditional large-core closure; Pass 138 repairs specific protected-reservoir and short-linkage gaps. The bounded qualifying-core regime and independent proof audit remain unresolved. Passes 136–137 study finite triangle/parallel compression. The Pass 140 ordered-enumeration audit corrected the six-port count 116→118; Pass 141 completed the exact corrected downward-signature and triple-contact tests, restoring the conditional grammar bound of 64 vertices and 10 ports. Its first-generation square scan finds 23 compatible degree patterns, including an actual twelve-port candidate; repeated new-square contraction is not covered.
+
+Pass 143 strengthens the exact high-cycle inequality with a six-high antichain seed and proves simple, triangle-free high-tree compression, distinct low boundary contacts, a C4-free attachment incidence graph, and quantitative restrictions on low-only returns. The result still depends on the old catalogue and is not a compression theorem preserving unweighted dyadic cycles.
 
 ## Chronological working archive
 
@@ -43,6 +45,9 @@ Our subsequent work studies the low-girth regime, transfers the expander/reservo
 - [Pass 141 addendum: high-port interval surplus and forest constraint](Pass-141-Interval-Addendum.md)
 - [Pass 142: high-port forest and exact weighted density bounds](Pass-142.md)
 - [Pass 142 addendum: per-cycle high-port density restriction](Pass-142-Cycle-Density-Addendum.md)
+- [Pass 143: exact weighted high-cycle seeds and high-tree compression](Pass-143.md)
+- [High-cycle antichain replay](HighCycleAntichains.js) (`node HighCycleAntichains.js` from this directory)
+- [Exact high-cycle antichain tables](HighCycleAntichains.json)
 - [Port density replay source](PortDensityReplay.js) (standalone wrapper of executed routines)
 - [Exact density bounds and minimizing matrices](PortDensityBounds.json)
 - [High-port forest scan](HighPortForestScan.js) (`node HighPortForestScan.js CorrectedTurnMenus.json`)

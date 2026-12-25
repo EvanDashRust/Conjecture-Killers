@@ -17,7 +17,7 @@ Our subsequent work studies the low-girth regime, transfers the expander/reservo
 
 Pass 143 strengthens the exact high-cycle inequality with a six-high antichain seed and proves simple, triangle-free high-tree compression, distinct low boundary contacts, a C4-free attachment incidence graph, and quantitative restrictions on low-only returns. Its addendum proves the high/low incidence graph is a cactus of alternating hexagons, with unique actual high and low turns; the high fraction is at most 3/14 and the conditional mean order/ports improve to below 24.748/5.5061. The results still depend on the old catalogue and do not show that contraction preserves unweighted dyadic cycles.
 
-Pass 144 computes the complete first-new-square single-turn frontier, with exact 66-vertex maximum for one generation but further safe local compositions. It archives a concrete dyadic-free 92-vertex 22-port square, and an infinite high-only ring family using new six-port modules. These are boundary-deficit controls, not minimum-degree-three counterexamples, and show the old high-forest argument must not be extended unchanged to the enlarged grammar.
+Pass 144 computes the complete first-new-square single-turn frontier, with exact 66-vertex maximum for one generation but further safe local compositions. It archives a concrete dyadic-free 92-vertex 22-port square, and an infinite high-only ring family using new six-port modules. These are boundary-deficit controls, not minimum-degree-three counterexamples, and show the old high-forest argument must not be extended unchanged to the enlarged grammar. The N6 completion addendum proves that no such ring can be completed solely by adding edges at its existing exterior ports.
 
 ## Chronological working archive
 
@@ -54,6 +54,8 @@ Pass 144 computes the complete first-new-square single-turn frontier, with exact
 - [Short mixed-cycle data and affine certificate](ShortMixedCycleData.json)
 - [High/low incidence density verification](HighIncidenceDensityCheck.js)
 - [Pass 144: exact first-square frontier and physical 22-port obstruction](Pass-144.md)
+- [Pass 144 addendum: impossibility of edge-only N6 ring completion](Pass-144-N6-Completion-Addendum.md)
+- [N6 residual-turn verification](N6CompletionObstruction.js)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

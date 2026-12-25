@@ -1,5 +1,14 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 25 December · Long folded paths and ordered turns
+
+[Long folded paths](work/astra63/long_folded_path.md) bounds the switch modulus independently of individual slot size on a sufficiently long simultaneously folded chain. Choose distinct entrance and exit sites in every rigid band. The missed sites can be charged to laminar intervals in just three residues. A separate adversarial reading checked the passage rule and the count.
+
+[Zero-sum turns](work/astra63/turn_zero_sum.md) replaces the Ramsey extraction by a linear number of terminal trees even for arbitrary ordered triple costs in a finite abelian group. The deterministic argument had a separate reading. Neither written result is a new Lean check.
+
+To use the first lemma, seek a long honest folded chain in each fresh skeleton. A depth-first forest after removing a small family of failed folds should have a short preorder separator if all remaining paths are short. Test this against minimality of the core at smaller orders.
+
+
 ## 25 December · Large incidence cores and one-use corrections
 
 [Assembly](work/astra63/fresh_core_closure.md) removes the two-lead exception for **growing minimal incidence cores** under the stated fixed small one-defect test. It uses actual repeated labeled pieces, a two-fan chosen before the second copy, fresh skeletons for different corrections, and a Ramsey cycle using a single exceptional label exactly once. A separate adversarial reading of the written steps under their inputs raised no fatal gap. The small collision recurrence was replayed. No kernel certification, evaluation of the core bound or proof of the fixed finite test is claimed.

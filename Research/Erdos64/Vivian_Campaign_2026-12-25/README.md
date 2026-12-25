@@ -21,7 +21,7 @@ Pass 144 computes the complete first-new-square single-turn frontier, with exact
 
 Pass 145 extends the N6 completion obstruction to mixtures of direct edges and independent ordinary three-port connectors, using exact short-cycle exclusions and a block argument. Its addendum excludes mixed old connector degrees without four-port connectors outright, and proves a dyadic-scale transfer obstruction for all old degree-four-and-higher connectors in a true minimum host. The mixed-cycle addendum forces at least three singleton connectors on any nonlifting compressed dyadic incidence cycle of length at least eight. The remaining mixed case and arbitrary connector components are not closed.
 
-Pass 146 closes the mixed independent-old-connector completion case for the order-14 first-square N6 family with selected turn {5,6}, in a true minimum host. Absorbing all double contacts and suppressing independent singleton connectors preserves a smaller simple minimum-degree-three comparison graph; exact unit arithmetic then transfers every dyadic cycle. This includes both residual profiles of that narrow N6 family, not arbitrary new-square modules or connector networks.
+Pass 146 closes the mixed independent-old-connector completion case for the order-14 first-square N6 family with selected turn {5,6}, in a true minimum host. Absorbing all double contacts and suppressing independent singleton connectors preserves a smaller simple minimum-degree-three comparison graph; exact unit arithmetic then transfers every dyadic cycle. This includes both residual profiles of that narrow N6 family. Its addendum separately excludes the order-14 family with selected turn {5,6,7,9,10,11} under the same independent-connector hypothesis. Arbitrary mixtures of these families, new-square signatures and interconnected connector networks remain open.
 
 ## Chronological working archive
 
@@ -67,6 +67,7 @@ Pass 146 closes the mixed independent-old-connector completion case for the orde
 - [High connector exact scan](N6HighConnectorScan.js), [special Q4 profile replay](N6SpecialQ4Replay.js), and [data](N6HighConnectorData.json)
 - [Ordinary connector exact arithmetic replay](OrdinaryConnectorObstruction.js)
 - [Pass 146: full independent old connector obstruction for the narrow N6 family](Pass-146.md)
+- [Pass 146 addendum: second weak order-14 family](Pass-146-Second-Weak-Family-Addendum.md) and [exact replay](N6SecondWeakFamilyReplay.js)
 - [Narrow-family classification](N6NarrowFamilyReplay.js), [absorbed double-contact replay](N6MergedDoubleContactReplay.js), [merged/profile data](N6MergedDoubleContactData.json), and [scale transfer replay](N6FullConnectorScaleReplay.js)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)

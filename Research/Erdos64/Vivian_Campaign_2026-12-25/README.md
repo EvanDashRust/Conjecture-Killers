@@ -42,6 +42,7 @@ Our subsequent work studies the low-girth regime, transfers the expander/reservo
 - [Pass 141: corrected closure, exact square frontier and short-cycle packing](Pass-141.md)
 - [Pass 141 addendum: high-port interval surplus and forest constraint](Pass-141-Interval-Addendum.md)
 - [Pass 142: high-port forest and exact weighted density bounds](Pass-142.md)
+- [Pass 142 addendum: per-cycle high-port density restriction](Pass-142-Cycle-Density-Addendum.md)
 - [Port density replay source](PortDensityReplay.js) (standalone wrapper of executed routines)
 - [Exact density bounds and minimizing matrices](PortDensityBounds.json)
 - [High-port forest scan](HighPortForestScan.js) (`node HighPortForestScan.js CorrectedTurnMenus.json`)

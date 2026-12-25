@@ -1,5 +1,14 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 25 December · Comparing the exterior with a full chain
+
+[Exterior caps](work/astra63/exterior_caps.md) retains both actual labels and pays for a path between **spares**. If each of many independent paths can realize one whole chain spectrum, peeling the labels rules out more than twice as many connectors as labels. For a shared pair just one connector and an unused third module suffice. This is a finite graph comparison with an order test.
+
+[Ladder caps](work/astra63/ladder_caps.md) obtains the needed spectra on opposed adjustable ladders. This controls a third arm of **arbitrary** price when its spare is accessible at the stated cost. Includes separate adjacent sockets. Written proof with separate reading, no Lean replay. Run `python -B ladder_caps_check.py` in work/astra63 for the six-port systems and [finite receipt](work/astra63/ladder_caps_check.txt). The checks test local disjointness, not the asymptotic implication.
+
+Still needed are connections to repeated pairs whose spares have long rigid approaches, or an argument forcing adjustable rungs with private ends. The growing-order results cannot discard a single finite least graph.
+
+
 ## 25 December · Simultaneous access to repeated pieces
 
 The new [linked obstruction](work/astra63/linked_obstruction.md) requires a positive fraction of **the optimal packing's own sites** to have disjoint approaches to unbounded weak pieces. Both labels are on the packing in a single sparse set. The same pair can be required to recur many times at comparable scale. This is a necessary condition in the stated growing (T3) regime with order at most N, using earlier written and computer-assisted inputs. It is stronger than charging unrelated records elsewhere in X.

@@ -1,0 +1,2 @@
+exterior matchings 15 available counts [(1, 4), (2, 6), (3, 4), (4, 1)]
+rail placements checked 13860 disjoint local systems 55440

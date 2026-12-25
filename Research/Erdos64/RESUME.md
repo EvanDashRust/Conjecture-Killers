@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 25 December · Price counts with arbitrarily expensive links
+
+[Prescribed edge](work/astra63/rooted_weighted_count.md) and [positive weights](work/astra63/unbounded_rooted_count.md) bound **every** simple s,t path in a simple 3-connected graph opened at st by \(O(k^{37})\) vertices, with k the number of distinct simple s,t prices. Edge prices need only be positive reals. The [network extension](work/astra63/network_price_count.md) controls maximum price by \(O(L\max(1,k-1)^{38}\log(2n))\) using the longest constant piece L and edge count n. These written arguments received separate readings. No new Lean verification.
+
+Thus the thin-traversal exception needs very large mass or long constant pieces if the bare price dominates the fixed approaches. At good folds with full private attachments L is bounded in edge units. This does not supply the second parity, simultaneous good folds, or a bound on the fixed approaches. The first test for a parity repair is whether one can retain actual degrees at a cap when only every other price is available. The global comparison and finite one-defect questions remain.
+
+
 ## 25 December · Keeping whole attachments at the two-exit cut
 
 [Thin traversals](work/astra63/thin_traversals.md) eliminates a positive fraction of jointly linked two-exit slots with a fixed menu as specified there, both parities and at least \(\log^{200}(2B)\) bare traversal lengths at maximum B. An entire hanging component can serve as the module. A maximal matching and a split of the rail intervals pay for all its actual labels without bounding their number per component or assuming a successful fold. The rung shift alone fails on synchronized rails. The earlier large-menu ladder hypotheses are unnecessary for this new test.

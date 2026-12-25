@@ -1,5 +1,14 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 25 December · Polynomial separators for a one-defect minimum
+
+[Expander path deletion](work/astra63/expander_path_deletion.md) turns the simultaneous folded chain test into a physical graph implication. Either the reservoirs force an exact simple dyadic, or in some fresh frame one can disable at most one skeleton link per damaged interior and a much smaller set of anchors so that **every remaining skeleton path is short**. A surviving long chain bounds H independently of the expansion size. A repeated numerical passage record with the same actual final label replaces isomorphism of whole pieces.
+
+[Polynomial localization](work/astra63/polynomial_localization.md) gives order at most \(C\lambda^{6000}\) for the minimal incidence core with loss threshold divided by \(\lambda\) in any dyadic-free X of order at most N. [Polynomial separators](work/astra63/polynomial_separators.md) gives the unrestricted necessary condition at the one-defect minimum N. For **every** \(2\le s<N\), at most \(C N s^{-1/10000}\) deleted sites leave groups of order at most s. Even the sum of the groups' actual exterior neighbor counts has this bound. The proofs count losses at unbounded degrees. These are written implications with separate adversarial readings under their stated inputs, no new Lean certification or effective global cutoff.
+
+The obstacle is now the use of the many groups together. A sparse separator relative to N can still be large relative to a particular terminal path. Test a weighted or path-local version of the decomposition, or use the boundary incidences to extract exact synchronized physical returns. A single finite minimum is not a sequence of increasing minima.
+
+
 ## 25 December · Long folded paths and ordered turns
 
 [Long folded paths](work/astra63/long_folded_path.md) bounds the switch modulus independently of individual slot size on a sufficiently long simultaneously folded chain. Choose distinct entrance and exit sites in every rigid band. The missed sites can be charged to laminar intervals in just three residues. A separate adversarial reading checked the passage rule and the count.

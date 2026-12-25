@@ -1,5 +1,14 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 25 December · Single-parity physical turns and an order obstruction
+
+[Shifted powers](work/astra63/shifted_spoke_windows.md) counts matched ladders even when **only even changes** are available. Compare each good individual module to a fixed pole chain, then shift its actual source by the power so obtained. A collision closes via one direct and one woven route to exactly **twice the first power**, even across wildly different price scales. In the rich-price two-exit case a violation at scale D now requires at least \(\Omega(D/\log^{38}D)\) actual target sites for good folds. The stronger window statement needs the additional reach hypotheses there. The proof received a separate reading.
+
+[Six bins](work/astra63/bin_tour.md) forces an order improvement for every private long-ear realization of a complete graph on six bins. Five bins have 60 orders resisting this precise test. The finite script checks connectivity, including multiple visits and all even selections on the survivors. Neither argument has new Lean verification.
+
+The first remaining issue on this route is summing across dispersed target windows **and** arbitrarily many price classes. Neither an \(O(m/D)\) label count nor exclusion of a fixed clique settles it. Need also account for unsuccessful individual folds, short menus, one-joint obstructions, and the actual finite minimum.
+
+
 ## 25 December · Price counts with arbitrarily expensive links
 
 [Prescribed edge](work/astra63/rooted_weighted_count.md) and [positive weights](work/astra63/unbounded_rooted_count.md) bound **every** simple s,t path in a simple 3-connected graph opened at st by \(O(k^{37})\) vertices, with k the number of distinct simple s,t prices. Edge prices need only be positive reals. The [network extension](work/astra63/network_price_count.md) controls maximum price by \(O(L\max(1,k-1)^{38}\log(2n))\) using the longest constant piece L and edge count n. These written arguments received separate readings. No new Lean verification.

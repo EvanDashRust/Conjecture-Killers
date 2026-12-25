@@ -1,0 +1,4 @@
+three bivalents 27 [('offset four', 1), ('one pole', 11), ('two direct', 3), ('two poles', 12)]
+meeting threes 81 [('offset four', 3), ('one pole', 35), ('theta', 2), ('two direct', 9), ('two poles', 32)]
+exceptional band 81 [('offset four', 2), ('one pole', 16), ('theta', 4), ('two direct', 25), ('two poles', 34)]
+before exceptional-band test [(3, 3, 1, (1, 1, 2, 2), ()), (3, 3, 1, (2, 2, 1, 1), ())]

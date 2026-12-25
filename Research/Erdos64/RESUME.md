@@ -1,5 +1,14 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 25 December · Two folded poles and a new finite strand argument
+
+On top of 5827e73. Still unresolved. The [spacer comparison](work/astra63/folded_spacers.md) forces **each** of four total offsets under the full smaller-order tests, and gives a physical power opening from adjacent tips. The [joint count](work/astra63/short_exterior_connections.md) controls these short connections for repeated label pairs or suitably related scales. Neither all tips nor all scales are covered.
+
+[Unbounded group strands](work/astra63/unbounded_group_strands.md) removes the decoration order cap for the change gcd of a one-ended infinite block at a common dyadic-free apex, under full finite comparisons. The new argument excludes every nonpath congruent finite piece using a theta, short local incidence rules and the existing band theorem. These are written proofs, checked in a separate reading, without new Lean verification. From work/astra63 run `python -B strand_spacer_check.py` and compare to [this receipt](work/astra63/strand_spacer_check.txt). This tests the finite patterns only.
+
+Active gap. Use the new local rules when groups escape a rooted limit. The gcd alone does not yet give the uniform extra envelope across changing limit laws. For actual finite arms a common apex must be justified or a projected power path counted. Keep the [23 December handoff](work/astra63/continuation_23.md) for the target and downstream obligations.
+
+
 ## Strategic pause · 23 December 2026
 
 **Read the [consolidated continuation document](work/astra63/continuation_23.md) first.** It gives the exact reduction, full proof references, parity and degree restrictions, the remaining shared-vertex obstruction, status of audits and computations, and the prioritized restart. #64 remains unresolved. No calculation or agent is running. The next question is whether many distinct path tips can access large three-contact pieces at the same two on-path labels while avoiding every physical dyadic. Neither near-linear cardinality nor consecutive lengths at an unspecified location settle this.

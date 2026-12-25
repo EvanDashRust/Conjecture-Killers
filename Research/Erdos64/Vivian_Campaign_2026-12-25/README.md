@@ -1,6 +1,6 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** This directory preserves the chronological working research from December 23–25, 2026, through Pass 143. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
+**Status: OPEN.** This directory preserves the chronological working research from December 23–25, 2026, through Pass 144. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
 
 ## Recent external result (December 24)
 
@@ -16,6 +16,8 @@ RA fangtang's [Power-of-Two Cycles and Even-Cycle Intervals in Graphs of Minimum
 Our subsequent work studies the low-girth regime, transfers the expander/reservoir strategy to physically lifted torso paths, and develops exact finite contraction/port signatures. Passes 130–131 propose a conditional large-core closure; Pass 138 repairs specific protected-reservoir and short-linkage gaps. The bounded qualifying-core regime and independent proof audit remain unresolved. Passes 136–137 study finite triangle/parallel compression. The Pass 140 ordered-enumeration audit corrected the six-port count 116→118; Pass 141 completed the exact corrected downward-signature and triple-contact tests, restoring the conditional grammar bound of 64 vertices and 10 ports. Its first-generation square scan finds 23 compatible degree patterns, including an actual twelve-port candidate; repeated new-square contraction is not covered.
 
 Pass 143 strengthens the exact high-cycle inequality with a six-high antichain seed and proves simple, triangle-free high-tree compression, distinct low boundary contacts, a C4-free attachment incidence graph, and quantitative restrictions on low-only returns. Its addendum proves the high/low incidence graph is a cactus of alternating hexagons, with unique actual high and low turns; the high fraction is at most 3/14 and the conditional mean order/ports improve to below 24.748/5.5061. The results still depend on the old catalogue and do not show that contraction preserves unweighted dyadic cycles.
+
+Pass 144 computes the complete first-new-square single-turn frontier, with exact 66-vertex maximum for one generation but further safe local compositions. It archives a concrete dyadic-free 92-vertex 22-port square, and an infinite high-only ring family using new six-port modules. These are boundary-deficit controls, not minimum-degree-three counterexamples, and show the old high-forest argument must not be extended unchanged to the enlarged grammar.
 
 ## Chronological working archive
 
@@ -51,6 +53,12 @@ Pass 143 strengthens the exact high-cycle inequality with a six-high antichain s
 - [Ordered narrow-turn profile replay](NarrowTurnsReplay.js)
 - [Short mixed-cycle data and affine certificate](ShortMixedCycleData.json)
 - [High/low incidence density verification](HighIncidenceDensityCheck.js)
+- [Pass 144: exact first-square frontier and physical 22-port obstruction](Pass-144.md)
+- [Square local profile replay](SquareTurnProfileReplay.js)
+- [First-square frontier and interaction replay](SquareFrontierReplay.js)
+- [Exact square summary and interaction witnesses](SquareFrontierSummary.json)
+- [Complete new-square exact masks](NewSquareMenus-5.json) (one file per port count 5–12)
+- [Physical 22-port witness](Square22PoleWitness.json) and [exact replay](Square22WitnessReplay.js)
 - [High-cycle antichain replay](HighCycleAntichains.js) (`node HighCycleAntichains.js` from this directory)
 - [Exact high-cycle antichain tables](HighCycleAntichains.json)
 - [Port density replay source](PortDensityReplay.js) (standalone wrapper of executed routines)

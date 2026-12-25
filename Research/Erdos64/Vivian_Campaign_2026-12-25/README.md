@@ -33,5 +33,6 @@ Our subsequent work studies the low-girth regime, transfers the expander/reservo
 - [Volume-IV-01.md](Volume-IV-01.md)
 - [Volume-IV-02.md](Volume-IV-02.md)
 - [Pass 138: protected reservoirs and short linkage](Pass-138.md)
+- [Pass 139: quantitative finite balance and variable-size packet audit](Pass-139.md)
 
 For reproducibility and caution, see the numbered sections in the logs. Computational controls are described with their exact scope, including incomplete enumerations and corrections. Administrative details and private working-note links have been omitted; mathematical statements are retained.

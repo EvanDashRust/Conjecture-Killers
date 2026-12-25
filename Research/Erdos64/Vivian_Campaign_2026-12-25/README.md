@@ -1,6 +1,6 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** This directory preserves the chronological working research from December 23–25, 2026, through Pass 138. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
+**Status: OPEN.** This directory preserves the chronological working research from December 23–25, 2026, through Pass 140 and its ordered-enumeration audit. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
 
 ## Recent external result (December 24)
 
@@ -8,10 +8,12 @@ RA fangtang's [Power-of-Two Cycles and Even-Cycle Intervals in Graphs of Minimum
 
 - [Paper PDF](https://hexagonmath.org/pdf/2612.07229v1)
 - [Author's source and Lean archive](https://github.com/Ra-fangtang/Maths/tree/eg-large-girth-v1.0)
+- [Pinned upstream Lean theorem declarations](https://github.com/Ra-fangtang/Maths/blob/96e26f1f10ba1de172888af933c39a299ab52c5a/problems/graph-theory/erdos-gyarfas/large-girth/lean4/Main.lean#L118-L146)
+- [Campaign's short-cycle packing consequence, §§326–327](https://github.com/EvanDashRust/Conjecture-Killers/blob/01d0c56be79348eab0234fb2318e63718c8a79eb/Research/Erdos64/Vivian_Campaign_2026-12-25/Volume-II-02.md#L46-L47)
 - [Zenodo verification archive](https://doi.org/10.5281/zenodo.25596411)
 - Licence: CC BY 4.0, credited to RA fangtang. This is external work, not an original result of this campaign. It is a major partial result; the unrestricted problem remains open.
 
-Our subsequent work studies the low-girth regime, transfers the expander/reservoir strategy to physically lifted torso paths, and develops exact finite contraction/port signatures. Passes 130–131 propose a conditional large-core closure; Pass 138 repairs specific protected-reservoir and short-linkage gaps. The bounded qualifying-core regime and independent proof audit remain unresolved. Passes 136–137 establish a finite triangle/parallel contraction grammar under the stated cubic one-defect hypotheses (modules at most 64 vertices and 10 boundary ports); newly formed four-cycles are not covered.
+Our subsequent work studies the low-girth regime, transfers the expander/reservoir strategy to physically lifted torso paths, and develops exact finite contraction/port signatures. Passes 130–131 propose a conditional large-core closure; Pass 138 repairs specific protected-reservoir and short-linkage gaps. The bounded qualifying-core regime and independent proof audit remain unresolved. Pass 136 establishes a restricted four-port closure. Pass 137 proposes a larger triangle/parallel grammar (modules at most 64 vertices and 10 ports), but the Pass 140 ordered-enumeration audit corrects the six-port count 116→118; the single-turn compatibility scan reproduces the previous interaction counts, and complete corrected downward-signature/triple-contact checks are pending. Newly formed four-cycles are not covered.
 
 ## Chronological working archive
 
@@ -36,5 +38,6 @@ Our subsequent work studies the low-girth regime, transfers the expander/reservo
 - [Pass 139: quantitative finite balance and variable-size packet audit](Pass-139.md)
 - [Pass 139 addendum: generalized small-set pruning](Pass-139-SmallSet-Addendum.md)
 - [Pass 140: exact physical switch and shared-master assembly audit](Pass-140.md)
+- [Pass 140 addendum: ordered triangle catalogue correction](Pass-140-Compression-Audit.md)
 
 For reproducibility and caution, see the numbered sections in the logs. Computational controls are described with their exact scope, including incomplete enumerations and corrections. Administrative details and private working-note links have been omitted; mathematical statements are retained.

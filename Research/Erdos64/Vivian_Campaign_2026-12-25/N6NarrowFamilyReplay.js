@@ -37,4 +37,11 @@ function run(Q){
  if(safe!==88||designated!==4||profiles.size!==2)throw Error("family counts");
  return{safe,designated,profiles:[...profiles.values()]};
 }
-console.log(JSON.stringify(run(P.Q),null,2));
+const result=run(P.Q);
+const Bp=result.profiles.find(q=>q.type==="Bp").cross, A=[2,3,4,10,11,12];
+const B=result.profiles.find(q=>q.type==="B").cross, pow=x=>x>=4&&!(x&(x-1));
+let exceptions=[];
+for(let d in raw)for(let [t,L] of [["A",A],["B",B],["Bp",Bp]])for(let M of raw[d])
+ if(!L.some(x=>M.some(y=>pow(x+y+2))))exceptions.push({d:Number(d),t,M});
+if(exceptions.length!==2||exceptions.some(q=>q.d!==4||q.t!=="A"||!["1,5,6","1,5,6,8,9"].includes(q.M.join(","))))throw Error("variant repeated contact exception");
+console.log(JSON.stringify({...result,exceptions},null,2));

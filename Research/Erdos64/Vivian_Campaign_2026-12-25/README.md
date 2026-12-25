@@ -1,6 +1,6 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** This directory preserves the chronological working research from December 23–25, 2026, through Pass 146. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
+**Status: OPEN.** This directory preserves the chronological working research from December 23–25, 2026, through Pass 147. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
 
 ## Recent external result (December 24)
 
@@ -22,6 +22,8 @@ Pass 144 computes the complete first-new-square single-turn frontier, with exact
 Pass 145 extends the N6 completion obstruction to mixtures of direct edges and independent ordinary three-port connectors, using exact short-cycle exclusions and a block argument. Its addendum excludes mixed old connector degrees without four-port connectors outright, and proves a dyadic-scale transfer obstruction for all old degree-four-and-higher connectors in a true minimum host. The mixed-cycle addendum forces at least three singleton connectors on any nonlifting compressed dyadic incidence cycle of length at least eight. The remaining mixed case and arbitrary connector components are not closed.
 
 Pass 146 closes the mixed independent-old-connector completion case for the order-14 first-square N6 family with selected turn {5,6}, in a true minimum host. Absorbing all double contacts and suppressing independent singleton connectors preserves a smaller simple minimum-degree-three comparison graph; exact unit arithmetic then transfers every dyadic cycle. This includes both residual profiles of that narrow N6 family. Its addendum separately excludes the order-14 family with selected turn {5,6,7,9,10,11} under the same independent-connector hypothesis. A second addendum also closes arbitrary mixtures of these two families under the same independent-connector and true-minimum hypothesis. Other new-square signatures and interconnected connector networks remain open.
+
+Pass 147 classifies all weak-turn order-14 first-square modules into 17 residual signatures and proves repeated contacts form a matching. Exact absorption gives 48 active signatures and a smaller simple minimum-degree-three graph; direct-edge constraints and an explicit singleton-square countercontrol narrow but do not close the remaining physical cycle-lifting obligation.
 
 ## Chronological working archive
 
@@ -70,6 +72,10 @@ Pass 146 closes the mixed independent-old-connector completion case for the orde
 - [Pass 146 second addendum: mixed weak families](Pass-146-Mixed-Weak-Family-Addendum.md) and [replay](N6MixedWeakReplay.js)
 - [Pass 146 addendum: second weak order-14 family](Pass-146-Second-Weak-Family-Addendum.md) and [exact replay](N6SecondWeakFamilyReplay.js)
 - [Narrow-family classification](N6NarrowFamilyReplay.js), [absorbed double-contact replay](N6MergedDoubleContactReplay.js), [merged/profile data](N6MergedDoubleContactData.json), and [scale transfer replay](N6FullConnectorScaleReplay.js)
+- [Pass 147: complete weak order-14 contact reduction](Pass-147.md)
+- [Pass 147 addendum: direct block constraint](Pass-147-Direct-Block-Addendum.md)
+- [Weak residual exact replay](Weak14ResidualReplay.js), [data](Weak14ResidualData.json), [contact and absorption replay](Weak14ContactReplay.js), [contact data](Weak14ContactData.json)
+- [Direct projection scan](Weak14DirectProjectionScan.js), [negative turns](Weak14NegativeTurns.js), and [singleton-square physical witness](Weak14SingletonSquareWitness.json)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

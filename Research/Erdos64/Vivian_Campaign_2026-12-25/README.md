@@ -15,7 +15,7 @@ RA fangtang's [Power-of-Two Cycles and Even-Cycle Intervals in Graphs of Minimum
 
 Our subsequent work studies the low-girth regime, transfers the expander/reservoir strategy to physically lifted torso paths, and develops exact finite contraction/port signatures. Passes 130–131 propose a conditional large-core closure; Pass 138 repairs specific protected-reservoir and short-linkage gaps. The bounded qualifying-core regime and independent proof audit remain unresolved. Passes 136–137 study finite triangle/parallel compression. The Pass 140 ordered-enumeration audit corrected the six-port count 116→118; Pass 141 completed the exact corrected downward-signature and triple-contact tests, restoring the conditional grammar bound of 64 vertices and 10 ports. Its first-generation square scan finds 23 compatible degree patterns, including an actual twelve-port candidate; repeated new-square contraction is not covered.
 
-Pass 143 strengthens the exact high-cycle inequality with a six-high antichain seed and proves simple, triangle-free high-tree compression, distinct low boundary contacts, a C4-free attachment incidence graph, and quantitative restrictions on low-only returns. The result still depends on the old catalogue and is not a compression theorem preserving unweighted dyadic cycles.
+Pass 143 strengthens the exact high-cycle inequality with a six-high antichain seed and proves simple, triangle-free high-tree compression, distinct low boundary contacts, a C4-free attachment incidence graph, and quantitative restrictions on low-only returns. Its addendum proves the high/low incidence graph is a cactus of alternating hexagons, with unique actual high and low turns; the high fraction is at most 3/14 and the conditional mean order/ports improve to below 24.748/5.5061. The results still depend on the old catalogue and do not show that contraction preserves unweighted dyadic cycles.
 
 ## Chronological working archive
 
@@ -46,6 +46,11 @@ Pass 143 strengthens the exact high-cycle inequality with a six-high antichain s
 - [Pass 142: high-port forest and exact weighted density bounds](Pass-142.md)
 - [Pass 142 addendum: per-cycle high-port density restriction](Pass-142-Cycle-Density-Addendum.md)
 - [Pass 143: exact weighted high-cycle seeds and high-tree compression](Pass-143.md)
+- [Pass 143 addendum: cactus high/low interface and improved density](Pass-143-Cactus-Addendum.md)
+- [Exact short mixed-cycle scan](ShortMixedCycleScan.js)
+- [Ordered narrow-turn profile replay](NarrowTurnsReplay.js)
+- [Short mixed-cycle data and affine certificate](ShortMixedCycleData.json)
+- [High/low incidence density verification](HighIncidenceDensityCheck.js)
 - [High-cycle antichain replay](HighCycleAntichains.js) (`node HighCycleAntichains.js` from this directory)
 - [Exact high-cycle antichain tables](HighCycleAntichains.json)
 - [Port density replay source](PortDensityReplay.js) (standalone wrapper of executed routines)

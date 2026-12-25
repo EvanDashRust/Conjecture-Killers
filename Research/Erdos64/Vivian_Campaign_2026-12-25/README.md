@@ -1,6 +1,6 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** This directory preserves the chronological working research from December 23–25, 2026, through Pass 145. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
+**Status: OPEN.** This directory preserves the chronological working research from December 23–25, 2026, through Pass 146. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
 
 ## Recent external result (December 24)
 
@@ -20,6 +20,8 @@ Pass 143 strengthens the exact high-cycle inequality with a six-high antichain s
 Pass 144 computes the complete first-new-square single-turn frontier, with exact 66-vertex maximum for one generation but further safe local compositions. It archives a concrete dyadic-free 92-vertex 22-port square, and an infinite high-only ring family using new six-port modules. These are boundary-deficit controls, not minimum-degree-three counterexamples, and show the old high-forest argument must not be extended unchanged to the enlarged grammar. The N6 completion addendum proves that no such ring can be completed solely by adding edges at its existing exterior ports.
 
 Pass 145 extends the N6 completion obstruction to mixtures of direct edges and independent ordinary three-port connectors, using exact short-cycle exclusions and a block argument. Its addendum excludes mixed old connector degrees without four-port connectors outright, and proves a dyadic-scale transfer obstruction for all old degree-four-and-higher connectors in a true minimum host. The mixed-cycle addendum forces at least three singleton connectors on any nonlifting compressed dyadic incidence cycle of length at least eight. The remaining mixed case and arbitrary connector components are not closed.
+
+Pass 146 closes the mixed independent-old-connector completion case for the order-14 first-square N6 family with selected turn {5,6}, in a true minimum host. Absorbing all double contacts and suppressing independent singleton connectors preserves a smaller simple minimum-degree-three comparison graph; exact unit arithmetic then transfers every dyadic cycle. This includes both residual profiles of that narrow N6 family, not arbitrary new-square modules or connector networks.
 
 ## Chronological working archive
 
@@ -64,6 +66,8 @@ Pass 145 extends the N6 completion obstruction to mixtures of direct edges and i
 - [Mixed unit exact scan](N6MixedDyadicCycleScan.js)
 - [High connector exact scan](N6HighConnectorScan.js), [special Q4 profile replay](N6SpecialQ4Replay.js), and [data](N6HighConnectorData.json)
 - [Ordinary connector exact arithmetic replay](OrdinaryConnectorObstruction.js)
+- [Pass 146: full independent old connector obstruction for the narrow N6 family](Pass-146.md)
+- [Narrow-family classification](N6NarrowFamilyReplay.js), [absorbed double-contact replay](N6MergedDoubleContactReplay.js), [merged/profile data](N6MergedDoubleContactData.json), and [scale transfer replay](N6FullConnectorScaleReplay.js)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

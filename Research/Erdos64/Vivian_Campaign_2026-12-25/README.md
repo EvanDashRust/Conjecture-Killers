@@ -1,6 +1,6 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** This directory preserves the chronological working research from December 23–25, 2026, through Pass 147. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
+**Status: OPEN.** This directory preserves the chronological working research from December 23–25, 2026, through Pass 148. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
 
 ## Recent external result (December 24)
 
@@ -24,6 +24,8 @@ Pass 145 extends the N6 completion obstruction to mixtures of direct edges and i
 Pass 146 closes the mixed independent-old-connector completion case for the order-14 first-square N6 family with selected turn {5,6}, in a true minimum host. Absorbing all double contacts and suppressing independent singleton connectors preserves a smaller simple minimum-degree-three comparison graph; exact unit arithmetic then transfers every dyadic cycle. This includes both residual profiles of that narrow N6 family. Its addendum separately excludes the order-14 family with selected turn {5,6,7,9,10,11} under the same independent-connector hypothesis. A second addendum also closes arbitrary mixtures of these two families under the same independent-connector and true-minimum hypothesis. Other new-square signatures and interconnected connector networks remain open.
 
 Pass 147 classifies all weak-turn order-14 first-square modules into 17 residual signatures and proves repeated contacts form a matching. Exact absorption gives 48 active signatures and a smaller simple minimum-degree-three graph; direct-edge constraints and an explicit singleton-square countercontrol narrow but do not close the remaining physical cycle-lifting obligation.
+
+Pass 148 establishes the triangle-free arbitrary-degree pathwidth-six C4/C8/C16 theorem by an exact 1,851-state closure and a separate complete physical audit of all 731,630 candidate stars and 7,249 survivors. It also gives a rooted partial-order bound; it does not establish a global pathwidth bound or unrestricted theorem.
 
 ## Chronological working archive
 
@@ -76,6 +78,8 @@ Pass 147 classifies all weak-turn order-14 first-square modules into 17 residual
 - [Pass 147 addendum: direct block constraint](Pass-147-Direct-Block-Addendum.md)
 - [Weak residual exact replay](Weak14ResidualReplay.js), [data](Weak14ResidualData.json), [contact and absorption replay](Weak14ContactReplay.js), [contact data](Weak14ContactData.json)
 - [Direct projection scan](Weak14DirectProjectionScan.js), [negative turns](Weak14NegativeTurns.js), and [singleton-square physical witness](Weak14SingletonSquareWitness.json)
+- [Pass 148: triangle-free pathwidth-six exact closure and independent physical audit](Pass-148.md)
+- [Profile replay](PathwidthSixProfiles.js), [literal audit](PathwidthSixLiteralAudit.js), [cubic/defect control](PathwidthSixCubicProfiles.js), and [results](PathwidthSixResults.json)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

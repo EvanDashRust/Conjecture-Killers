@@ -35,5 +35,6 @@ Our subsequent work studies the low-girth regime, transfers the expander/reservo
 - [Pass 138: protected reservoirs and short linkage](Pass-138.md)
 - [Pass 139: quantitative finite balance and variable-size packet audit](Pass-139.md)
 - [Pass 139 addendum: generalized small-set pruning](Pass-139-SmallSet-Addendum.md)
+- [Pass 140: exact physical switch and shared-master assembly audit](Pass-140.md)
 
 For reproducibility and caution, see the numbered sections in the logs. Computational controls are described with their exact scope, including incomplete enumerations and corrections. Administrative details and private working-note links have been omitted; mathematical statements are retained.

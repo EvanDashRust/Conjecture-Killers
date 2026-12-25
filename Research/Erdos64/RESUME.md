@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 25 December · Simultaneous access to repeated pieces
+
+The new [linked obstruction](work/astra63/linked_obstruction.md) requires a positive fraction of **the optimal packing's own sites** to have disjoint approaches to unbounded weak pieces. Both labels are on the packing in a single sparse set. The same pair can be required to recur many times at comparable scale. This is a necessary condition in the stated growing (T3) regime with order at most N, using earlier written and computer-assisted inputs. It is stronger than charging unrelated records elsewhere in X.
+
+[Carrier rank](work/astra63/carrier_rank.md) takes simultaneous starts anywhere in entire qualifying blocks. It removes the need for a uniform small patch that persists in later limits. The new deductions had a separate written audit, no Lean replay. Next isolate how long the private approaches can be, and how to close a physical cycle when the two labels are on the path. The finite comparison and arbitrary two-contact issues remain.
+
+
 ## 25 December · Two folded poles and a new finite strand argument
 
 On top of 5827e73. Still unresolved. The [spacer comparison](work/astra63/folded_spacers.md) forces **each** of four total offsets under the full smaller-order tests, and gives a physical power opening from adjacent tips. The [joint count](work/astra63/short_exterior_connections.md) controls these short connections for repeated label pairs or suitably related scales. Neither all tips nor all scales are covered.

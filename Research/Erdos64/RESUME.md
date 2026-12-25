@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 25 December · Large incidence cores and one-use corrections
+
+[Assembly](work/astra63/fresh_core_closure.md) removes the two-lead exception for **growing minimal incidence cores** under the stated fixed small one-defect test. It uses actual repeated labeled pieces, a two-fan chosen before the second copy, fresh skeletons for different corrections, and a Ramsey cycle using a single exceptional label exactly once. A separate adversarial reading of the written steps under their inputs raised no fatal gap. The small collision recurrence was replayed. No kernel certification, evaluation of the core bound or proof of the fixed finite test is claimed.
+
+For a sufficiently large one-defect minimum, a qualifying subset exists and the small test would hold by minimality. This argument would force the subset of least order to be bounded. The host itself might be arbitrarily larger. The new live question is whether the argument can be applied after scaling the vertex masses or excluding small low-boundary pieces without introducing an uncontrolled dependence on their size. Keep the actual finite minimum problem separate.
+
+
 ## 25 December · Routing and the new spoke calculation
 
 [Core routing](work/astra63/core_routing.md) assembles a genuine simple dyadic from the first alternatives in each fresh skeleton. Under the fixed small tests this leaves the genuine two-lead exception in a growing incidence core.

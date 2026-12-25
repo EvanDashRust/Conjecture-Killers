@@ -1,6 +1,6 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** This directory preserves the chronological working research from December 23–25, 2026, through Pass 141. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
+**Status: OPEN.** This directory preserves the chronological working research from December 23–25, 2026, through Pass 142. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
 
 ## Recent external result (December 24)
 
@@ -41,6 +41,10 @@ Our subsequent work studies the low-girth regime, transfers the expander/reservo
 - [Pass 140 addendum: ordered triangle catalogue correction](Pass-140-Compression-Audit.md)
 - [Pass 141: corrected closure, exact square frontier and short-cycle packing](Pass-141.md)
 - [Pass 141 addendum: high-port interval surplus and forest constraint](Pass-141-Interval-Addendum.md)
+- [Pass 142: high-port forest and exact weighted density bounds](Pass-142.md)
+- [Port density replay source](PortDensityReplay.js) (standalone wrapper of executed routines)
+- [Exact density bounds and minimizing matrices](PortDensityBounds.json)
+- [High-port forest scan](HighPortForestScan.js) (`node HighPortForestScan.js CorrectedTurnMenus.json`)
 - [Corrected catalogue replay source](CorrectedCatalogueReplay.js) (standalone wrapper of the executed mathematical routines; wrapper syntax checked, not an additional independent replay)
 - [Corrected exact turn menus](CorrectedTurnMenus.json)
 - [Square compatibility scan source](SquareTurnScan.js) (`node SquareTurnScan.js CorrectedTurnMenus.json` from this directory; same finite method as the executed scan)

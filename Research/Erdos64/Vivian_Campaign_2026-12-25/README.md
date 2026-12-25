@@ -1,6 +1,6 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** This directory preserves the chronological working research from December 23–25, 2026, through Pass 140 and its ordered-enumeration audit. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
+**Status: OPEN.** This directory preserves the chronological working research from December 23–25, 2026, through Pass 141. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
 
 ## Recent external result (December 24)
 
@@ -13,7 +13,7 @@ RA fangtang's [Power-of-Two Cycles and Even-Cycle Intervals in Graphs of Minimum
 - [Zenodo verification archive](https://doi.org/10.5281/zenodo.25596411)
 - Licence: CC BY 4.0, credited to RA fangtang. This is external work, not an original result of this campaign. It is a major partial result; the unrestricted problem remains open.
 
-Our subsequent work studies the low-girth regime, transfers the expander/reservoir strategy to physically lifted torso paths, and develops exact finite contraction/port signatures. Passes 130–131 propose a conditional large-core closure; Pass 138 repairs specific protected-reservoir and short-linkage gaps. The bounded qualifying-core regime and independent proof audit remain unresolved. Pass 136 establishes a restricted four-port closure. Pass 137 proposes a larger triangle/parallel grammar (modules at most 64 vertices and 10 ports), but the Pass 140 ordered-enumeration audit corrects the six-port count 116→118; the single-turn compatibility scan reproduces the previous interaction counts, and complete corrected downward-signature/triple-contact checks are pending. Newly formed four-cycles are not covered.
+Our subsequent work studies the low-girth regime, transfers the expander/reservoir strategy to physically lifted torso paths, and develops exact finite contraction/port signatures. Passes 130–131 propose a conditional large-core closure; Pass 138 repairs specific protected-reservoir and short-linkage gaps. The bounded qualifying-core regime and independent proof audit remain unresolved. Passes 136–137 study finite triangle/parallel compression. The Pass 140 ordered-enumeration audit corrected the six-port count 116→118; Pass 141 completed the exact corrected downward-signature and triple-contact tests, restoring the conditional grammar bound of 64 vertices and 10 ports. Its first-generation square scan finds 23 compatible degree patterns, including an actual twelve-port candidate; repeated new-square contraction is not covered.
 
 ## Chronological working archive
 
@@ -39,5 +39,9 @@ Our subsequent work studies the low-girth regime, transfers the expander/reservo
 - [Pass 139 addendum: generalized small-set pruning](Pass-139-SmallSet-Addendum.md)
 - [Pass 140: exact physical switch and shared-master assembly audit](Pass-140.md)
 - [Pass 140 addendum: ordered triangle catalogue correction](Pass-140-Compression-Audit.md)
+- [Pass 141: corrected closure, exact square frontier and short-cycle packing](Pass-141.md)
+- [Corrected catalogue replay source](CorrectedCatalogueReplay.js) (standalone wrapper of the executed mathematical routines; wrapper syntax checked, not an additional independent replay)
+- [Corrected exact turn menus](CorrectedTurnMenus.json)
+- [Square compatibility scan source](SquareTurnScan.js) (`node SquareTurnScan.js CorrectedTurnMenus.json` from this directory; same finite method as the executed scan)
 
 For reproducibility and caution, see the numbered sections in the logs. Computational controls are described with their exact scope, including incomplete enumerations and corrections. Administrative details and private working-note links have been omitted; mathematical statements are retained.

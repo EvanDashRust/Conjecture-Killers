@@ -1,0 +1,66 @@
+# Reducing a two-exit obstruction to very thin prices or one parity
+
+The following consequence uses the one-defect minimum N, the [rank cuts](r2.md), [fixed menus](patch_menus.md), [ladder and bin counts](r1.md), [private arms](ui_scales.md), [ladder caps](ladder_caps.md), and the [finite comparison with actual labels](exterior_caps.md). It is a written argument about physical graphs. No upper bound on the number, price or order of attachments is imposed. In particular one may have large hanging components whose simultaneous fold contains a dyadic. The conclusion concerns the two-exit stage, not all components at a single joint.
+
+## Setting and conclusion
+
+Use finite simple dyadic-free X of order at most N with (T3) off Z, a packing of maximum total order m with at most h paths and site set A, and a cut \(C\supseteq Z,\ |C|+h=o(m)\). Let \(m\to\infty\). Use the return core of \(X-C\) and its maximal slots as in r2. Choose disjoint slot pole pairs jointly linked to \(A-C\) in that core, with links stopped at A. One pair per slot. In each slot pick one connected component Q, with both poles adjacent to it. Use the following data.
+
+* A traversal joins the two associated A tips x,y by the fixed links and a pole-to-pole passage with nonempty interior in Q. Its maximum price is B. Suppose the minimum B tends to infinity.
+* Each traversal menu contains a translate of a set containing zero, of gcd one or two and diameter at most a fixed K. This is automatic from a fixed-width all-pairs patch in Q by the Menger argument of r2. The translate may be far below B.
+* Assume the **bare** traversal menu contains both parities and at least \(\log^{200}(2B)\) different prices. Use natural logs. Paths entering a hanging component to gain a price are not permitted.
+* If any direct or hanging contact from Q to C has label outside A, require an all-pairs patch of width K in Q with circumference tending uniformly to infinity, or the adjustable arm in section 1. Require the chosen arms jointly private across slots except at their actual off-A labels, including any arms obtained using patches.
+
+Then there are \(o(m)\) selected slots. The same assertion holds with a sufficiently slowly divergent bound in place of K, by choosing thresholds successively for fixed K. There is no size assumption on the links as a fraction of B. For the use of the cap comparison assume that some finite connected dyadic-free pole F exists with two distinct sites of degree at least two and all others of degree at least three. This is harmless in the application to [linked obstruction](linked_obstruction.md), where a weak fold supplies one along any contrary sequence. In the asymptotic argument with orders growing to infinity and \(|X|\le N\), N is infinite. For a finite use one must separately check the strict order comparison for the capped graph.
+
+The parity requirement holds whenever Q has an odd cycle. Indeed the through graph becomes 2-connected upon joining its poles, since each Q site has two escapes and Q is connected. Link the two poles disjointly to an odd cycle and choose either arc. The added edge cannot occur in the two links. More generally use the actual traversal test, as the odd cycle hypothesis is only sufficient.
+
+## 1. Keeping a whole hanging component
+
+Enlarge each Q by all components hanging at its sites in \(X-C\). There is a contact to C by (T3) applied to the enlargement, since the two poles are its only other possible neighbors. The selected links miss all slot interiors, as visiting one would need both of its occupied poles. Distinct enlargements are disjoint. A contact uses either a direct edge at a site w of Q, or one hanging component U at w with a last edge to a true label c in C. Require just one such contact to start.
+
+If any such label lies off A, use the pole-to-patch argument for an adjustable arm when the input comes from a patch. More directly, without that extra convention we use the following **explicit additional requirement for off-A labels**. There is an all-pairs patch of width K in Q with circumference tending uniformly to infinity, or a private adjustable arm of diverging maximum from one of the tips to such a label, with fixed menu as in the arm bound. In the patch case link w and the merged poles disjointly to the patch as in [two exits](r2.md#two-exits), then append the contact route outside Q. This supplies the arm, also allowing a trivial approach to the patch. Choosing one per slot, the off-path estimate costs \(2|C|+o(m)=o(m)\). This requirement is vacuous when every such label is on A.
+
+For on-A contacts, if any route from w to c of this kind costs at most B, use [the short third-arm test](r2.md#two-exits). Indeed reach the interior of a longest traversal at first hit inside Q at cost at most \(2B\), by the second traversal and bridge argument there. From this contact both options to x,y cost at most \(4B\), and one costs at least \(B/2\). The ordinary rung has a fixed menu and the third tip belongs to the sparse set C, so this case costs \(o(m)\) too. The factor four is an allowed fixed factor.
+
+In every remaining slot choose **one whole** U at w. Every actual label of U lies on A and is reachable from each x,y at price greater than B, by the long contact and the two portions of a traversal through w. Choose one edge from w to U, with inward end a. Retain U and **all** its label edges as a module. If there are other edges to w we must account for them. More precisely the following two cases work.
+
+1. If w sends just one edge, omit w. Then a has degree at least two counting all label edges, and all other sites have degree at least three. The access from x to a costs at most \(B+1\).
+2. If w sends two or more edges, keep w with all its edges into U as the spare a. Only these and the edges in U and to the labels from U are needed. It has degree at least two and all sites of U have degree at least three. The access from x stops at w with price at most B.
+
+All accesses through Q use one fixed traversal and are private across ranks. At a given rank any chosen traversal, either long label route, and its access are alternatives only. No bound on the internal order of U is used. In the finite comparison we may retain modules of exactly this generality. The peeling proof uses only the degrees, one spare per module, disjointness outside the labels and an actual physical subgraph before adding the chains. A label with current degree one or two removes at most two pairs, regardless of its number of edges to one module. This works also when a itself has a label edge.
+
+## 2. A ladder needs very few prices
+
+Set \(D=2^{\lfloor\log_2 B\rfloor},\ L=\log D\), taking D sufficiently large. Use the opposite orders on disjoint pairs of physical \(D/128\)-bins as in [ladder caps](ladder_caps.md). We prove the following local fact. With any
+\[
+                            r=\lfloor D/L^{30}\rfloor
+\]
+successive internal rungs and one further module at each extreme, the two extreme spares have a physical interval of all integer connecting lengths whose lower endpoint is \(o(rD)\) and upper endpoint at least \(rD/2\), avoiding every label provided all retained labels are outside the used bins.
+
+Follow X, weaving across any even prefix of these r rungs in rank order, returning to X and appending the extreme accesses. Always advance in rank on each rail, so opposite physical orders cause no intersection. The rail cost is at most \(2D/128\). The prefix of size zero is allowed. All rungs are private and both extreme modules are missed except at their own spares. All prices used on a rung are at most \(2D\), and one is at least D.
+
+Reserve the first \(u=\lfloor D/L^{33}\rfloor\) rungs for their fixed menus. Among them a constant fraction have a common normalized set, since its width is bounded. Use that set at those ranks and fix any physical prices at the others. Their sum contains an arithmetic progression of step one or two of width \(\Omega_K(u)\). For an elementary check, divide the set by its gcd. Boundedly many sums represent every residue modulo its maximum, since the normalized set generates the whole residue group. Pad with zeros and then use copies of the maximum. In particular an even-step progression of width \(\Omega_K(u)\) exists.
+
+On each of the next u rungs choose two prices of the same parity with difference between \(L^{50}\) and \(D/L^{40}\). Split \([1,2D]\) into \(O(L^{40})\) intervals of width \(D/L^{40}\), and split by parity. The cardinality hypothesis gives the claim by the pigeonhole principle. These even differences are \(o(u)\) and their total is \(\gg D\) with ratio tending to infinity. Starting with the cheaper choices, switch one at a time. Every two successive even grids overlap up to one step. This gives one even grid of width much greater than D. Now use one further rung with both parities. The two translates are at distance at most \(2D\) and give a full interval of width much greater than D. Add one more fixed rung for an even count.
+
+So far the entire cost is \(O(uD+D)=o(rD)\), including both accesses. Keep the same choices available in every longer even prefix, using a maximum on each extra rung. Adding two rungs translates the interval by at most \(5D\), including the change in rail cost, so the successive intervals overlap. The last reaches at least \((r-2u-3)D\). This proves the fact. In particular it works without a linear width bound or a consecutive pair on any individual rung.
+
+## 3. Excluding many slots
+
+At each large dyadic D we claim fewer than \(m/L^3\) remaining ranks. Otherwise use the fixed-menu light-pair projection and the heavy-pair noncrossing estimate as in [the joint-price proof](ladder_caps.md#the-joint-price-consequence). In detail there are \(O(m/D)\) bins by packing optimality. Light pairs cost \(O_K(mD^{-2/9}\log^{14/3}(2D))\), and the heavy pairs number \(O(m/D)\). Discard heavy pairs with fewer than \(D/L^5\) rungs, losing \(O(m/L^5)\). Each bin is incident with \(O(L^5)\) remaining pairs since tips are private. Greedy matching in decreasing multiplicity thus keeps \(\Omega(m/L^8)\) ranks on disjoint ladders. Their orders are opposite by the two-ear comparison.
+
+Omit the two extreme ranks of each ladder. Even though a module can have many labels, match ranks to their actual labels by a maximal matching. The matched labels are distinct. Each lies outside both its own rail bins by longestness and is reached from both tips at price at least D. The [six-terminal forest](r1.md#a-six-terminal-switch-for-repeated-physical-contacts-on-a) shows this matching has size \(O(m/D)\). The spare rung used there can be outside the matching. Delete the matched ranks. All labels at the remaining ranks are among that many matched labels. To also keep the labels outside **every** used rail, it suffices to split each ladder whenever two successive retained tips have one of these labels strictly between them on either rail. Tips themselves are outside C. The split creates only \(O(m/D)\) pieces since all rail bins are disjoint. Every rail interval of a piece now misses the labels. This avoids any thinning probability dependent on the number of labels at a module.
+
+Within each piece group consecutive ranks in sets of \(r+2\). There are
+\[
+                     \Omega\!\left(\frac{mL^{22}}D\right)
+                                 -O(m/D)
+\]
+such groups, all disjoint even on their rails. For each use the preceding interval between its extreme spares. The interval contains the whole price set of a serial chain of copies of the fixed F with unit end attachments by [the finite interval criterion](exterior_caps.md), choosing the chain length separately for each group. The realizations used in different groups are disjoint and avoid the labels. Retain just the two extreme modules per group. The comparison bounds their number of pairs by twice the number of labels, \(O(m/D)\), a contradiction. Summing \(m/(\log D)^3\) over dyadic D above a diverging lower threshold costs \(o(m)\).
+
+## What breaks in a shorter proof
+
+A rank switch alone need not change the length in either direction. In coordinates increasing **in rank** on both rails the contributions of a single crossing are \(p_i+x_i-y_i\) and \(p_i-x_i+y_i\), up to fixed end terms. With \(x_i=y_i\) and constant price both are constant. Even with prices \(p,p+1\), among monotone weaves with k crossings between fixed tips one obtains a band of width at most k, with gaps to the next even count if \(k\ll p\). This is a control on the selection rule, not a physical counterexample under full degree assumptions. The proof above uses genuine price variation.
+
+For a fixed-width patch assume the hypotheses about its circumference and all-pairs menus stated in section 1. Up to \(o(m)\) selected disjointly linked pole pairs, the only remaining cases have **a single parity or fewer than \(\log^{200}(2B)\) distinct bare traversal lengths**. The rank-cut consequence of r2 also separates all the tested slots with these rich traversals when the criterion is intrinsic to the slot, or when every feasible linkage under consideration satisfies it. Do not apply that consequence to slots having just one good choice of exterior links. No deletion of a positive density of single-joint modules has been proved here.

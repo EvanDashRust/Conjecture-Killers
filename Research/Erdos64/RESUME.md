@@ -1,5 +1,14 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 25 December · Keeping whole attachments at the two-exit cut
+
+[Thin traversals](work/astra63/thin_traversals.md) eliminates a positive fraction of jointly linked two-exit slots with a fixed menu as specified there, both parities and at least \(\log^{200}(2B)\) bare traversal lengths at maximum B. An entire hanging component can serve as the module. A maximal matching and a split of the rail intervals pay for all its actual labels without bounding their number per component or assuming a successful fold. The rung shift alone fails on synchronized rails. The earlier large-menu ladder hypotheses are unnecessary for this new test.
+
+[Moving a lead](work/astra63/lead_capacity.md) gives a hereditary local comparison at a good common fold, a forest on singly served sites and \(3|W|+|D|\le |G|\) in the bivalent setting. Failed disjoint comparisons project to physical power paths between the true labels. Both main written arguments had a separate reading. No new Lean verification.
+
+The missing parts are traversal menus with one parity or few lengths, and the single-joint case even if all two-exit losses are controlled. The cap requires an actual interval or another device for parity. The projection across unbounded price scales still needs a charge. The original finite one-defect minimum and arbitrary two-contact obligations remain.
+
+
 ## 25 December · Exact closure on physical chains at unbounded cost
 
 [Two endpoint residues](work/astra63/two_endpoint_residues.md) works at **every** nonconstant switch modulus, including powers of two. It uses two different slots for the two spokes. [Two-edge rows](work/astra63/two_edge_rows.md) supplies the additional real price missing from the ruler-function countermodel. [The chain proof](work/astra63/mean_folded_chain.md) gives \(\log(2r)\le C(1+\log(M/r))^2\) for r labeled slots of total mass M at a simultaneous dyadic-free fold, with each slot admitting a nonunit passage. The proof synchronizes both signed endpoint offsets and builds a simple cycle at a recurrent power residue. Separate readings checked these written arguments. No new Lean verification.

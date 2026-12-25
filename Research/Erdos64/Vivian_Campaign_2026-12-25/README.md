@@ -40,6 +40,7 @@ Our subsequent work studies the low-girth regime, transfers the expander/reservo
 - [Pass 140: exact physical switch and shared-master assembly audit](Pass-140.md)
 - [Pass 140 addendum: ordered triangle catalogue correction](Pass-140-Compression-Audit.md)
 - [Pass 141: corrected closure, exact square frontier and short-cycle packing](Pass-141.md)
+- [Pass 141 addendum: high-port interval surplus and forest constraint](Pass-141-Interval-Addendum.md)
 - [Corrected catalogue replay source](CorrectedCatalogueReplay.js) (standalone wrapper of the executed mathematical routines; wrapper syntax checked, not an additional independent replay)
 - [Corrected exact turn menus](CorrectedTurnMenus.json)
 - [Square compatibility scan source](SquareTurnScan.js) (`node SquareTurnScan.js CorrectedTurnMenus.json` from this directory; same finite method as the executed scan)

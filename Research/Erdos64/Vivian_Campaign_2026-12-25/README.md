@@ -1,6 +1,6 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** This directory preserves the chronological working research from December 23–25, 2026, through Pass 144. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
+**Status: OPEN.** This directory preserves the chronological working research from December 23–25, 2026, through Pass 145. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
 
 ## Recent external result (December 24)
 
@@ -18,6 +18,8 @@ Our subsequent work studies the low-girth regime, transfers the expander/reservo
 Pass 143 strengthens the exact high-cycle inequality with a six-high antichain seed and proves simple, triangle-free high-tree compression, distinct low boundary contacts, a C4-free attachment incidence graph, and quantitative restrictions on low-only returns. Its addendum proves the high/low incidence graph is a cactus of alternating hexagons, with unique actual high and low turns; the high fraction is at most 3/14 and the conditional mean order/ports improve to below 24.748/5.5061. The results still depend on the old catalogue and do not show that contraction preserves unweighted dyadic cycles.
 
 Pass 144 computes the complete first-new-square single-turn frontier, with exact 66-vertex maximum for one generation but further safe local compositions. It archives a concrete dyadic-free 92-vertex 22-port square, and an infinite high-only ring family using new six-port modules. These are boundary-deficit controls, not minimum-degree-three counterexamples, and show the old high-forest argument must not be extended unchanged to the enlarged grammar. The N6 completion addendum proves that no such ring can be completed solely by adding edges at its existing exterior ports.
+
+Pass 145 extends the N6 completion obstruction to mixtures of direct edges and independent ordinary three-port connectors, using exact short-cycle exclusions and a block argument. It still does not cover arbitrary additional connector components.
 
 ## Chronological working archive
 
@@ -56,6 +58,8 @@ Pass 144 computes the complete first-new-square single-turn frontier, with exact
 - [Pass 144: exact first-square frontier and physical 22-port obstruction](Pass-144.md)
 - [Pass 144 addendum: impossibility of edge-only N6 ring completion](Pass-144-N6-Completion-Addendum.md)
 - [N6 residual-turn verification](N6CompletionObstruction.js)
+- [Pass 145: independent ordinary connector completion obstruction](Pass-145.md)
+- [Ordinary connector exact arithmetic replay](OrdinaryConnectorObstruction.js)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

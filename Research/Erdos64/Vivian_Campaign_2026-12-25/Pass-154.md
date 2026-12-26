@@ -2,7 +2,7 @@
 
 **Theorem A.** Every nonempty finite simple triangle-free graph of treewidth at most six and minimum degree at least three contains a simple cycle of length 4, 8 or 16. There is no upper degree restriction.
 
-**Theorem B.** Every triangle-free finite simple graph with no C4/C8/C16 admitting a width-six tree decomposition in which all vertices of degree less than three lie in one bag has order at most 25. Equivalently a rooted ordinary partial of width six with all nonboundary degrees at least three has at most 18 interior sites. If all vertices are nonisolated, the order bound improves to 24.
+**Theorem B.** Every triangle-free finite simple graph with no C4/C8/C16 admitting a width-six tree decomposition in which all vertices of degree less than three lie in one bag has order at most 25. Equivalently a rooted ordinary partial of width six with all nonboundary degrees at least three has at most 18 interior sites. For the delayed-edge ordinary partial itself, the number of nonisolated vertices is at most 24; final internal bag edges may activate a previously isolated slot.
 
 These are finite-state computational theorems beyond the previous triangle-free treewidth-five and pathwidth-six results. They do not imply the unrestricted conjecture, which remains open.
 
@@ -27,7 +27,7 @@ The empty state is join identity and does not yield an extra state; every other 
 
 Record 9,924 distinct accepted star state transitions and all 4,934 accepted join orbit productions. A star/forget increases interior count by one; a join sums the interior counts since only the boundary is shared. Relative join orbits share the same canonical successor, so one representative of each exact orbit is sufficient for this recurrence.
 
-Start d(empty)=0, other states −∞, relax d(B)≥d(A)+1 for every star and d(C)≥d(A)+d(B) for every join. The exact vector converged after 16 rounds with maxima 1,2,4,7,10,12,14,15,16,17,18,18,18,18,18,18. This fixed vector inductively bounds every finite decomposition derivation, even those using repeated joins. Hence every rooted ordinary partial has at most 18 interior sites plus seven boundary sites, proving ≤25. Maximizing d(state) plus the number of positive-degree boundary slots gives 24, so the nonisolated case is ≤24. Physical representative state 6076 has 18 interior sites and six degree-one boundary sites (order 24), so the nonisolated order bound is attained; an additional isolated root slot gives order 25 in the unrestricted-deficit rooted class.
+Start d(empty)=0, other states −∞, relax d(B)≥d(A)+1 for every star and d(C)≥d(A)+d(B) for every join. The exact vector converged after 16 rounds with maxima 1,2,4,7,10,12,14,15,16,17,18,18,18,18,18,18. This fixed vector inductively bounds every finite decomposition derivation, even those using repeated joins. Hence every rooted ordinary partial has at most 18 interior sites plus seven boundary sites, proving ≤25. Maximizing d(state) plus the number of positive-degree boundary slots gives 24, so the nonisolated portion of the delayed-edge partial is ≤24. Physical representative state 6076 has 18 interior sites and six degree-one boundary sites (order 24), attaining that auxiliary bound. Add one unused root slot and connect it by a single leaf edge to an existing root; the extra edge creates no cycle, the root bag still has only seven sites, and all deficient sites remain there. Thus order 25 is attainable even with all vertices nonisolated when final bag edges are allowed.
 
 ## 3. Reproducibility
 

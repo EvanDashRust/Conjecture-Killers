@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · a gap forces dense simultaneous short connections to the outside tails
+
+[Gap leaf](work/astra63/gap_leaf.md) uses the shortest simple terminal path above a gap. One reversal and a four-ear route give a noncrossing graph of richly connected bins. An interior bin yields a geodesic interval with a small set of exterior labels on the two tails. [Short approaches](work/astra63/short_gap_approaches.md) proves that if the gap is a fixed fraction of the terminal maximum b, every macroscopic part of that interval has \(b^{1-o(1)}\) disjoint approaches except at their final labels. All but \(O(b^{1-\mu})\) of **any prescribed family** can be realized simultaneously with the same ends at prices \(\le b^{1-10^{-10}}\). Long disjoint ears with third leads into a common outside tail are sparse by weaving. The marked-path cut then allows a one-defect test and polynomial interpolation at the specified target. Both notes separately read, with the charge for restored separator sites included. No new Lean replay.
+
+This exposes real high-degree obstructions to a large gap. It does not eliminate a star with many contacts at one label. Attack order and attainable length changes on the isolated geodesic, allowing lost incidences to sparse exterior labels. A bound on gaps alone need not hit an exact dyadic.
+
+
 ## 26 December · long approaches at adjustable sites
 
 [Source reserves](work/astra63/source_reserves.md) uses the adjacent packing segment to supply the menu even for a rigid main arm and permits third prices up to \(O(B^{3/2})\). [Deepest price](work/astra63/deepest_price.md) selects a branch by first-hit maximum relative to access and raises the allowed access exponent in the offset lemma to \(4/5\). [Long access cut](work/astra63/long_access_cut.md) removes all access restrictions for simultaneously linked large hanging components in the return core at **any** sparse cut, when the sources have disjoint bounded changes nearby. Pair marked paths at their first foreign rail or use a small transversal to shorten access. A hit at a blue terminal ends the path there. Written under the earlier cited inputs, separately read, no new Lean check.

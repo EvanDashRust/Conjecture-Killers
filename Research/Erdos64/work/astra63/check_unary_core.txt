@@ -1,0 +1,8 @@
+Python 3.14.7
+modulus 3 initial, (tested, retained) 4 (46, 22) (246, 1) (11, 0)
+modulus 4 initial, (tested, retained) 6 (78, 7) (89, 0) (0, 0)
+modulus 5 initial, (tested, retained) 4 (27, 9) (48, 0) (0, 0)
+modulus 6 initial, (tested, retained) 4 (14, 0) (0, 0) (0, 0)
+modulus 7 initial, (tested, retained) 4 (6, 0) (0, 0) (0, 0)
+modulus 8 initial, (tested, retained) 4 (2, 0) (0, 0) (0, 0)
+PASS. No direct-free four-entry word under the stated reduction.

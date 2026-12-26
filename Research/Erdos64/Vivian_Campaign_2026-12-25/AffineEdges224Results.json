@@ -1,0 +1,68 @@
+{
+  "subspaces": 374,
+  "cosets": 2451,
+  "allEdgeMaxRank": 2,
+  "edgePlanes": 45,
+  "halfDenseRank4": 31,
+  "badFalseHull": 0,
+  "uniquePlanes": 45,
+  "kernelCounts": [
+    {
+      "d": 3,
+      "count": 15,
+      "compatibleBeforeIntersectionTest": 1
+    },
+    {
+      "d": 4,
+      "count": 15,
+      "compatibleBeforeIntersectionTest": 0
+    },
+    {
+      "d": 5,
+      "count": 15,
+      "compatibleBeforeIntersectionTest": 0
+    },
+    {
+      "d": 6,
+      "count": 15,
+      "compatibleBeforeIntersectionTest": 0
+    },
+    {
+      "d": 7,
+      "count": 15,
+      "compatibleBeforeIntersectionTest": 0
+    },
+    {
+      "d": 8,
+      "count": 15,
+      "compatibleBeforeIntersectionTest": 0
+    },
+    {
+      "d": 9,
+      "count": 15,
+      "compatibleBeforeIntersectionTest": 0
+    },
+    {
+      "d": 10,
+      "count": 15,
+      "compatibleBeforeIntersectionTest": 0
+    }
+  ],
+  "anticodes": [
+    {
+      "d": 6,
+      "candidates": 7,
+      "afterKernelIntersection": 0
+    },
+    {
+      "d": 7,
+      "candidates": 1,
+      "afterKernelIntersection": 0
+    },
+    {
+      "d": 8,
+      "candidates": 0,
+      "afterKernelIntersection": 0
+    }
+  ]
+}

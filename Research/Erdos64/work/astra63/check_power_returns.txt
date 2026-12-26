@@ -1,0 +1,7 @@
+Python 3.14.7
+variable-price signatures 238124 prefix minima 124754
+two-ear connector choices 19680
+small-menu grids with paired odd jumps 9000
+price/window exponent triples 115351
+third-branch scale checks 30000
+PASS. Local controls only.

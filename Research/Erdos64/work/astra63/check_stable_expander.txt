@@ -1,0 +1,7 @@
+Python 3.14.7
+K4 slot systems 4496 physical paths 185280 lifted cycle totals 213504
+nested skeleton tests 20000 strict increases 236
+three-connected labelled graphs 1795 edge pairs 99180 independent pairs robust 42378 one-site failures 1650
+literal two-spoke cycles and target residues 2790
+signed selections 30000 max copies used 143
+PASS. Finite controls only.

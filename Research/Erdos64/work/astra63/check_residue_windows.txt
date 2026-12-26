@@ -1,0 +1,7 @@
+Python 3.14.7
+small families and moduli 95760 lower endpoints 839895 advances 369068
+translated families including reflections 8000 lower endpoints 1060804 advances 92904
+coprime sharp widths 218 shorter-family controls 15
+full residue corrections 3700
+independent exact dyadic sum controls 63
+PASS. Finite arithmetic controls only.

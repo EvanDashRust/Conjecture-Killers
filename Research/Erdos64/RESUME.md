@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · Operation Vise
+
+**[Current restart and dependency map](work/astra63/ViseHandoff.md)**. The growing embedded hypotheses force [many high sites linked at once](work/astra63/bare_high_linkage.md) and [disjoint returns of diverging length at positive limiting density](work/astra63/long_private_returns.md). The [finite bridge audit](work/astra63/ViseHandoff.md#two-logical-tasks) is essential. The unrestricted conjecture remains open. Numerical extensions are suspended pending a specific proof dependency.
+
 ## 26 December · Bare return cores and odd residues
 
 **[Restart at the bare-core handoff](work/astra63/BareHandoff.md)**. It records the [independent audit](work/astra63/bridge_audit.md), the [corrected pricing](work/astra63/side_projection.md#prescribing-the-price), [odd slots with exceptions](work/astra63/odd_core_order.md), [the expansion cost](work/astra63/bare_expansion.md) and [reduction to bare localization](work/astra63/bare_localization.md). Read the [finite handoff](work/astra63/FiniteHandoff.md) separately. The graph deductions have explicit hypotheses and several finite computations. No unrestricted proof or certified counterexample.

@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 233: independent two-vertex odd transversals, cubic/high contact constraints, robust two-center split trails and smaller exceptional-row bounds. Unrestricted #64 open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 234: explicit finite ceiling from a low-rank exterior; any least witness has feedback vertex number at least four. Unrestricted #64 open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 234 written argument](Pass-234.md), [finite replay](FeedbackRank234.js), [receipts](FeedbackRank234Results.json).
 - [Pass 233 written argument](Pass-233.md), [contact profile replay](TransversalPair233.js), [threshold replay](FewerRows233.js), [finite receipts](Pass233Results.json).
 - [Pass 233 addendum: two-center split trails](Pass-233-Addendum.md).
 - [Pass 232 written argument](Pass-232.md), [reinsertion and bypass replay](ReinsertBypass232.js), [finite receipts](ReinsertBypass232Results.json).

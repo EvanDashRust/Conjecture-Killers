@@ -1,0 +1,362 @@
+{
+  "benchmark": {
+    "queries": 2400,
+    "oldBuild": 3685,
+    "newBuild": 6299,
+    "oldMs": 5530,
+    "newMs": 2453,
+    "mismatch": 0,
+    "bad": 0,
+    "positive": 8,
+    "oldStats": {
+      "queries": 2400,
+      "postings": 4552512,
+      "variantChecks": 44246,
+      "indexedVariants": 19940,
+      "indexedStates": 19940,
+      "histReject": 2282607,
+      "domainReject": 38366,
+      "searchNodes": 18687
+    },
+    "newStats": {
+      "queries": 2400,
+      "postings": 46664,
+      "variantChecks": 44264,
+      "indexedVariants": 19940,
+      "indexedStates": 19940,
+      "histReject": 0,
+      "domainReject": 38379,
+      "searchNodes": 18714,
+      "wordVisits": 695220,
+      "wordIntersections": 5756039,
+      "capacity": 65536
+    }
+  },
+  "retirement": {
+    "base": 21001,
+    "oldDead": 1061,
+    "newDead": 66,
+    "totalDead": 1127,
+    "edges": 66,
+    "verified": 66,
+    "newChains": 66,
+    "byCut": {
+      "3": 0,
+      "4": 0,
+      "5": 8,
+      "6": 58
+    },
+    "ms": 27397,
+    "index": {
+      "queries": 19940,
+      "postings": 401416,
+      "variantChecks": 381476,
+      "indexedVariants": 19940,
+      "indexedStates": 19940,
+      "histReject": 0,
+      "domainReject": 330563,
+      "searchNodes": 163353,
+      "wordVisits": 5833773,
+      "wordIntersections": 48234204,
+      "capacity": 65536
+    }
+  },
+  "frontier": {
+    "skippedRows": 0,
+    "skippedPairs": 228,
+    "dead": 1127,
+    "cspNodes": 195626,
+    "pairConflictPrunes": 125471,
+    "assignmentDuplicates": 1521,
+    "fourConflictPrunes": 464,
+    "k": 6,
+    "target": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "prefixStates": 21001,
+    "startExpanded": 285,
+    "expanded": 360,
+    "states": 29001,
+    "pairs": 24330,
+    "pairCuts": 84208,
+    "countRejected": 40140,
+    "allHallRejected": 33984,
+    "variantPairs": 43261,
+    "screenedVariantGroups": 0,
+    "duplicate": 0,
+    "cycle": 0,
+    "accepted": 43261,
+    "new": 8000,
+    "dominated": 35261,
+    "byCut": {
+      "3": 6,
+      "4": 151,
+      "5": 2910,
+      "6": 25934
+    },
+    "stopped": "state cap",
+    "complete": false,
+    "zero": null,
+    "hallHits": 1442022,
+    "hallMisses": 281695,
+    "index": {
+      "queries": 31344,
+      "postings": 898234,
+      "variantChecks": 898234,
+      "indexedVariants": 29001,
+      "indexedStates": 29001,
+      "histReject": 0,
+      "domainReject": 735022,
+      "searchNodes": 618677,
+      "wordVisits": 8196229,
+      "wordIntersections": 73040350,
+      "capacity": 65536
+    },
+    "internedSignatures": 2241
+  },
+  "verification": {
+    "restored": 29001,
+    "base": 16001,
+    "appended": 13000,
+    "allCoverMaps": 1140,
+    "verified": 1140,
+    "deadChainToLive": 1127,
+    "badChain": 0
+  },
+  "order": {
+    "hist": {
+      "<16": 14807,
+      "16–31": 14194
+    },
+    "max": "19",
+    "ix": [
+      {
+        "n": "19",
+        "id": 28532
+      },
+      {
+        "n": "19",
+        "id": 28533
+      },
+      {
+        "n": "19",
+        "id": 28534
+      },
+      {
+        "n": "19",
+        "id": 28535
+      },
+      {
+        "n": "19",
+        "id": 28536
+      },
+      {
+        "n": "19",
+        "id": 28537
+      },
+      {
+        "n": "19",
+        "id": 28538
+      },
+      {
+        "n": "19",
+        "id": 28539
+      },
+      {
+        "n": "19",
+        "id": 28540
+      },
+      {
+        "n": "19",
+        "id": 28541
+      }
+    ]
+  },
+  "edgeMinimalControl": {
+    "skippedRows": 0,
+    "skippedPairs": 0,
+    "dead": 0,
+    "cspNodes": 1294,
+    "pairConflictPrunes": 0,
+    "assignmentDuplicates": 0,
+    "fourConflictPrunes": 0,
+    "highPrunes": 22,
+    "k": 4,
+    "target": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "prefixStates": 0,
+    "startExpanded": 0,
+    "expanded": 151,
+    "states": 151,
+    "pairs": 11476,
+    "pairCuts": 33698,
+    "countRejected": 27663,
+    "allHallRejected": 5801,
+    "variantPairs": 508,
+    "screenedVariantGroups": 0,
+    "duplicate": 0,
+    "cycle": 0,
+    "accepted": 508,
+    "new": 149,
+    "dominated": 359,
+    "byCut": {
+      "3": 5,
+      "4": 146
+    },
+    "stopped": null,
+    "complete": true,
+    "zero": null,
+    "hallHits": 77027,
+    "hallMisses": 6158,
+    "index": {
+      "queries": 358,
+      "postings": 233,
+      "variantChecks": 233,
+      "indexedVariants": 151,
+      "indexedStates": 151,
+      "histReject": 0,
+      "domainReject": 18,
+      "searchNodes": 1066,
+      "wordVisits": 851,
+      "wordIntersections": 13174,
+      "capacity": 65536
+    },
+    "internedSignatures": 604
+  },
+  "edgeMinimalAudit": {
+    "states": 151,
+    "derivations": 149,
+    "leaves": 2,
+    "masks": 20312,
+    "tuples": 2050679,
+    "variants": 921688,
+    "duplicate": 467,
+    "cycle": 916662,
+    "high": 4051,
+    "accepted": 508,
+    "missing": 0,
+    "zero": 0,
+    "covered": 508
+  },
+  "edgeMinimal": {
+    "skippedRows": 0,
+    "skippedPairs": 0,
+    "dead": 0,
+    "cspNodes": 368209,
+    "pairConflictPrunes": 339049,
+    "assignmentDuplicates": 3568,
+    "fourConflictPrunes": 4386,
+    "highPrunes": 16446,
+    "k": 6,
+    "target": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "prefixStates": 0,
+    "startExpanded": 0,
+    "expanded": 155,
+    "states": 12001,
+    "pairs": 12201,
+    "pairCuts": 42308,
+    "countRejected": 16170,
+    "allHallRejected": 13992,
+    "variantPairs": 59709,
+    "screenedVariantGroups": 0,
+    "duplicate": 0,
+    "cycle": 0,
+    "accepted": 59709,
+    "new": 11997,
+    "dominated": 47712,
+    "byCut": {
+      "3": 6,
+      "4": 125,
+      "5": 928,
+      "6": 10942
+    },
+    "stopped": "state cap",
+    "complete": false,
+    "zero": null,
+    "hallHits": 595430,
+    "hallMisses": 120678,
+    "index": {
+      "queries": 41056,
+      "postings": 88146,
+      "variantChecks": 88146,
+      "indexedVariants": 12001,
+      "indexedStates": 12001,
+      "histReject": 0,
+      "domainReject": 49903,
+      "searchNodes": 242412,
+      "wordVisits": 3024705,
+      "wordIntersections": 20429158,
+      "capacity": 65536
+    },
+    "internedSignatures": 1055
+  },
+  "edgeMinimalRestored": 12001,
+  "unrestrictedFresh": {
+    "skippedRows": 0,
+    "skippedPairs": 0,
+    "dead": 0,
+    "cspNodes": 389970,
+    "pairConflictPrunes": 358311,
+    "assignmentDuplicates": 3600,
+    "fourConflictPrunes": 4551,
+    "k": 6,
+    "target": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "prefixStates": 0,
+    "startExpanded": 0,
+    "expanded": 156,
+    "states": 12001,
+    "pairs": 12383,
+    "pairCuts": 42971,
+    "countRejected": 16401,
+    "allHallRejected": 14252,
+    "variantPairs": 64670,
+    "screenedVariantGroups": 0,
+    "duplicate": 0,
+    "cycle": 0,
+    "accepted": 64670,
+    "new": 11997,
+    "dominated": 52673,
+    "byCut": {
+      "3": 6,
+      "4": 125,
+      "5": 923,
+      "6": 10947
+    },
+    "stopped": "state cap",
+    "complete": false,
+    "zero": null,
+    "hallHits": 607932,
+    "hallMisses": 121658,
+    "index": {
+      "queries": 44274,
+      "postings": 95986,
+      "variantChecks": 95986,
+      "indexedVariants": 12001,
+      "indexedStates": 12001,
+      "histReject": 0,
+      "domainReject": 53105,
+      "searchNodes": 271288,
+      "wordVisits": 3173925,
+      "wordIntersections": 22013812,
+      "capacity": 65536
+    },
+    "internedSignatures": 1060
+  }
+}

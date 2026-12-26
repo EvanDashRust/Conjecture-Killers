@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 212: order-146 cubic bipartite case excluded by two independent arguments (conditional lower bound 148); stronger typed fibre screens. Unrestricted #64 open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 213: exact short-cycle/branching constraints and narrow four-divisible short-triangle frontier in the original bare core. Unrestricted #64 open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 213 written argument](Pass-213.md), [decorated subdivision replay](DecoratedSubdivisions213.js), [finite receipts](DecoratedSubdivisions213Results.json).
 - [Pass 212 written argument](Pass-212.md), [parity/sign controls](InverseSupport212.js), [results](InverseSupport212Results.json), [typed N40 replay](TypedProjectionFibres212.js), [limits](TypedProjectionFibres212Results.json), [Hamiltonian search](HamiltonianOneDefect212.js), [pair audit](HamiltonianPairAudit212.json), [open checkpoint](Hamiltonian41Checkpoint212.json), [b26 order-28 checkpoint](TwoDefectOrder28b26Checkpoint212.json).
 - [Pass 211 written argument](Pass-211.md), [full tree replay](FullFailureTrees211.js), [catalogue and physical-distance audit](FullFailureTrees211Results.json), [b26 order-28 checkpoint](TwoDefectOrder28b26Checkpoint211.json).
 - [Pass 210 written argument](Pass-210.md), [frame replay](ProjectiveCubeFrame210.js), [controls](ProjectiveCubeFrame210Results.json), [order-28 b26](TwoDefectOrder28b26Checkpoint210.json).

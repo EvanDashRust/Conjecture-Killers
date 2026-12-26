@@ -1,0 +1,8 @@
+Python 3.14.7
+irregular connector fills 73388 both step bounds tight 827
+signed theta, all corrections at prices 1 through 11 3564
+span selection, seed 6420 420 short 150 long 270
+private-spoke triples 4480 nonconstant 4480
+ordered and reversed contact traces 2371
+power budgets 25
+PASS. Finite controls only.

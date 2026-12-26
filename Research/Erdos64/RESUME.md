@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · Operation Vise · finite double cover and simultaneous obstructions
+
+**[Restart map](work/astra63/ViseHandoff.md#finite-double-cover-rotations-and-scale-obstructions)**. [Cover theorem](work/astra63/double_cover.md) at both comparisons · [rotations](work/astra63/rotation_core.md) in the non-Hamiltonian cubic case · [finite audit](work/astra63/finite_cover_audit.md) · [multiple-scale obstruction](work/astra63/scale_support_barrier.md). The same examples can have robust [dyadics in the double cover](work/astra63/scale_cover_barrier.md) and no physical cycles of those large sizes. They do have a smaller physical power. The unrestricted conjecture remains open. Continue exact finite descent.
+
 ## 26 December · Operation Vise · unconditional finite step
 
 **[Dependency map](work/astra63/ViseHandoff.md#finite-parity-and-simple-circuits)**. A [finite parity argument](work/astra63/dyadic_support.md) forces a nonempty even edge set of power-of-two size, even with two bivalents. [Lean](work/astra63/DyadicSupport.lean) checks the algebraic existence step and two budget inequalities. This does **not** yet force one cycle. The [exact circuit tests](work/astra63/support_trace_product.md) exclude branching false positives at arbitrary maximum degree. The [local degree barrier](work/astra63/local_trace_barrier.md) prevents a direct total-degree shortcut in general. Keep the finite and growing statements separate.

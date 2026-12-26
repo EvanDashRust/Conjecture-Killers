@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · a polynomial detour alternative with a full interval
+
+[Polynomial interval](work/astra63/polynomial_interval.md) supplies a whole integer interval \([a,c]\) of physical terminal prices with \(c/a\to\infty\) when \(d\to\infty\), \(b\le d^{1+\epsilon}\), under the embedded order test and \(C d^{1-\delta}\) incidence losses. Here \(\epsilon=\min(10^{-8},\delta/100)\). In particular a dyadic-free two-edge return requires \(b>d^{1+\epsilon}\) eventually. Use extreme starts across all levels of each shared exterior hub, halve the maximum on descent, and sum the shortest physical prices before choosing the lengths. The argument received separate review under all cited inputs. No Lean replay or numerical finite cutoff.
+
+Study the resulting fast-detour obligation in the repeated-label configuration. A short exterior connection to another copy could close a selected interval. Separate through distances, ordered maximum prices and actual attachment costs. A long terminal maximum by itself still supplies no exact dyadic and no reduction of arbitrary finite counterexamples.
+
+
 ## 26 December · a distance test and a separate parity change
 
 [Congruent sections](work/astra63/congruent_section_distance.md) proves \(n=O((1+u+|Y|)\log^2(2L))\) for terminal **distance** in a physical split section with all terminal lengths congruent modulo some \(g>2\). Here u counts internal marks, Y the exterior labels, L bounds simple paths plus two, and the stated star and order conditions apply. Fold a shared marked pole too, charge projected openings, bound the ordinary rigid bands and bypass the sole exceptional link at unary nonseries nodes. [Section parity](work/astra63/section_parity.md) obtains a separate parity change in the extended spine neighborhood. These are written deductions. The shared-pole and middle-band checks and parity mechanisms received a separate reading. No Lean replay.

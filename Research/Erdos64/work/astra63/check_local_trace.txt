@@ -1,0 +1,13 @@
+binary codes by length [2, 5, 16, 67, 374]
+cofactor binary evaluations 13130
+paths (1, 2, 4) valuation 3 norm terms by degree {0: 1}
+paths (1, 2, 4, 5) valuation 4 norm terms by degree {0: 1}
+paths (1, 2, 4, 8) valuation 7 norm terms by degree {0: 1}
+paths (1, 3, 4, 5) valuation 3 norm terms by degree {0: 1, 4: 1, 8: 1}
+paths (2, 2, 2, 2) valuation 8 norm terms by degree {0: 1, 4: 6, 8: 1}
+cycle exterior nullities {0: 6, 1: 6}
+degree four, translated weight rank 12
+degree four, marked nonzero coefficients 2172 cycles supplied with an internal mark 12
+ten vertices, eligible unicycles 502 odd marks [] after setting t_01=0 ['04', '07', '34', '37']
+local q 4 by active degree {3: 33, 4: 9} sharp {3: 3}
+local q 8 by active degree {3: 11669, 4: 3997, 5: 756} sharp {3: 7}

@@ -1,0 +1,20 @@
+{
+  "stars": 86,
+  "joins": 1926,
+  "iterations": 10,
+  "settled": true,
+  "maxInterior": 11,
+  "maxWithBag": 17,
+  "hist": [
+    1,
+    2,
+    4,
+    6,
+    6,
+    7,
+    9,
+    10,
+    11,
+    11
+  ]
+}

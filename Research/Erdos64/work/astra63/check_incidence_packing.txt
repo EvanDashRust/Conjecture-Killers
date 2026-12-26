@@ -1,0 +1,6 @@
+Python 3.14.7
+row distances 401618
+small arrays 10247 including degree four 610 literal outputs 546301
+star outputs 1401
+subcubic cut inequalities 2296 two-free counts 1316
+PASS. Finite controls only.

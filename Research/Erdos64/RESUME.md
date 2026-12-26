@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · Fixed differences, repeated targets and the transition between price scales
+
+**[Restart here for the side-arm checkpoint](work/astra63/SideHandoff.md)**. [Arbitrary adjustable access](work/astra63/arbitrary_gate.md) · [physical windows](work/astra63/fixed_difference_windows.md) · [two disjoint reserves](work/astra63/side_projection.md) · [three-tip ladders](work/astra63/side_ladders.md) · [remaining fixed-difference obstruction](work/astra63/fixed_gate_restriction.md). The [finite handoff](work/astra63/FiniteHandoff.md) now includes the subcubic cap and incidence projections. The direct projection and the embedded applications have different hypotheses. The graph arguments are written and the new Lean checks are arithmetic. No complete proof or certified counterexample.
+
 ## 26 December · One-joint folds, two-exit passages and moving crossings
 
 **[Restart here for the new geometric checkpoint](work/astra63/FoldHandoff.md)**. [Original folds](work/astra63/failure_tree.md) handle bounded private access even with no initial change. [Linked two-exit passages](work/astra63/two_exits_full.md) now need neither both parities nor many individual prices. [Long-access consequence](work/astra63/one_exit_frontier.md). Written implications under the embedded hypotheses, with a [Lean check of the tree reduction table](work/astra63/FailureTree.lean). The separate [circumference exclusion](work/astra63/circumference_search.md) now reaches 38. The unrestricted problem remains unresolved.

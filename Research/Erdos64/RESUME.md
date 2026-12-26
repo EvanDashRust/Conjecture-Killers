@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · A whole-core bound and first-hit descent
+
+**[Restart here for terminal cores and the hanging descent](work/astra63/MenuHandoff.md)**. [Congruent cores](work/astra63/congruent_core_order.md) now bound total bare order, including repeated exterior labels. [Small menus](work/astra63/small_price_menus.md) and [variable projection](work/astra63/variable_projection.md) give [accessible weak pieces](work/astra63/large_hanging.md) in the fast first-hit case without an initial switch. Written under the cited inputs with a finite transition test. The remaining arbitrary access and finite minimum are separate from these deductions.
+
 ## 26 December · Physical adjustments using arbitrary bounded returns
 
 **[Restart here for the bounded returns checkpoint](work/astra63/BoundedReturnsHandoff.md)**. [Distant unit edges](work/astra63/remote_unit.md) · [nearby chords](work/astra63/nearby_chords.md) · [off-packing labels](work/astra63/off_packing_fold.md) · [arbitrary bounded prices](work/astra63/bounded_remote.md) · [bounded patterns](work/astra63/bounded_patterns.md). A common fold works on bounded physical neighborhoods of the packing under the stated decoration hypotheses, even at unrelated prices. The [Lean arithmetic file](work/astra63/TwoSpectrumParity.lean) now includes a rule for a run at an unknown position. The graph steps are written deductions, including substantial earlier dependencies. No unrestricted proof or certified counterexample.

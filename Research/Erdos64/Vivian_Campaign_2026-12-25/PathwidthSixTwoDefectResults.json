@@ -1,0 +1,166 @@
+{
+  "stats": {
+    "0": {
+      "pairs": 1,
+      "nodes": 8,
+      "basicBijections": 1,
+      "joinSurvivors": 1,
+      "rootWinners": 0,
+      "skippedSymmetry": 21
+    },
+    "1": {
+      "pairs": 4,
+      "nodes": 328,
+      "basicBijections": 4,
+      "joinSurvivors": 4,
+      "rootWinners": 0,
+      "skippedSymmetry": 824
+    },
+    "2": {
+      "pairs": 17,
+      "nodes": 1687,
+      "basicBijections": 61,
+      "joinSurvivors": 61,
+      "rootWinners": 0,
+      "skippedSymmetry": 2700
+    },
+    "3": {
+      "pairs": 36,
+      "nodes": 10057,
+      "basicBijections": 591,
+      "joinSurvivors": 591,
+      "rootWinners": 0,
+      "skippedSymmetry": 9075
+    },
+    "4": {
+      "pairs": 78,
+      "nodes": 62795,
+      "basicBijections": 6470,
+      "joinSurvivors": 3664,
+      "rootWinners": 0,
+      "skippedSymmetry": 33457
+    },
+    "5": {
+      "pairs": 168,
+      "nodes": 197905,
+      "basicBijections": 32801,
+      "joinSurvivors": 9701,
+      "rootWinners": 0,
+      "skippedSymmetry": 77483
+    },
+    "6": {
+      "pairs": 395,
+      "nodes": 502157,
+      "basicBijections": 89318,
+      "joinSurvivors": 9422,
+      "rootWinners": 0,
+      "skippedSymmetry": 166210
+    },
+    "7": {
+      "pairs": 817,
+      "nodes": 1002923,
+      "basicBijections": 185353,
+      "joinSurvivors": 4629,
+      "rootWinners": 0,
+      "skippedSymmetry": 277701
+    },
+    "8": {
+      "pairs": 1521,
+      "nodes": 1445535,
+      "basicBijections": 270468,
+      "joinSurvivors": 4137,
+      "rootWinners": 0,
+      "skippedSymmetry": 278549
+    },
+    "9": {
+      "pairs": 2597,
+      "nodes": 1581467,
+      "basicBijections": 265857,
+      "joinSurvivors": 4481,
+      "rootWinners": 0,
+      "skippedSymmetry": 236735
+    },
+    "10": {
+      "pairs": 4407,
+      "nodes": 1638682,
+      "basicBijections": 201777,
+      "joinSurvivors": 5806,
+      "rootWinners": 0,
+      "skippedSymmetry": 207572
+    },
+    "11": {
+      "pairs": 7366,
+      "nodes": 1720104,
+      "basicBijections": 105981,
+      "joinSurvivors": 6536,
+      "rootWinners": 0,
+      "skippedSymmetry": 213582
+    },
+    "12": {
+      "pairs": 12005,
+      "nodes": 2457038,
+      "basicBijections": 85693,
+      "joinSurvivors": 5372,
+      "rootWinners": 0,
+      "skippedSymmetry": 258727
+    },
+    "13": {
+      "pairs": 18361,
+      "nodes": 3716784,
+      "basicBijections": 96266,
+      "joinSurvivors": 3280,
+      "rootWinners": 0,
+      "skippedSymmetry": 362633
+    },
+    "14": {
+      "pairs": 26517,
+      "nodes": 5549195,
+      "basicBijections": 128080,
+      "joinSurvivors": 1087,
+      "rootWinners": 0,
+      "skippedSymmetry": 406560
+    },
+    "15": {
+      "pairs": 36283,
+      "nodes": 7032939,
+      "basicBijections": 125924,
+      "joinSurvivors": 225,
+      "rootWinners": 0,
+      "skippedSymmetry": 217449
+    },
+    "16": {
+      "pairs": 48747,
+      "nodes": 7570613,
+      "basicBijections": 68165,
+      "joinSurvivors": 59,
+      "rootWinners": 0,
+      "skippedSymmetry": 47165
+    },
+    "17": {
+      "pairs": 64994,
+      "nodes": 6939583,
+      "basicBijections": 19430,
+      "joinSurvivors": 6,
+      "rootWinners": 0,
+      "skippedSymmetry": 12293
+    },
+    "18": {
+      "pairs": 85408,
+      "nodes": 5755438,
+      "basicBijections": 1355,
+      "joinSurvivors": 1,
+      "rootWinners": 0,
+      "skippedSymmetry": 5227
+    }
+  },
+  "w": null,
+  "timed": false,
+  "completion": {
+    "joinProfiles": 59063,
+    "rootCases": 1205444,
+    "rootCalls": 1336017,
+    "rootEdgeAttempts": 130573
+  },
+  "elapsed": 112449,
+  "nonNeg": 148050
+}

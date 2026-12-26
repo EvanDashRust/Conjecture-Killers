@@ -1,0 +1,1201 @@
+{
+  "full": [
+    {
+      "e": 5,
+      "f": 5,
+      "stats": {
+        "types": [
+          {
+            "type": 0,
+            "p": 5,
+            "q": 5,
+            "lines": 225,
+            "tasks": 270,
+            "begin": 0,
+            "end": 270,
+            "nodes": 2200,
+            "cycleReject": 2380,
+            "supplyReject": 680,
+            "done": true
+          },
+          {
+            "type": 1,
+            "p": 5,
+            "q": 0,
+            "lines": 225,
+            "tasks": 270,
+            "begin": 0,
+            "end": 270,
+            "nodes": 2054,
+            "cycleReject": 2544,
+            "supplyReject": 264,
+            "done": true
+          },
+          {
+            "type": 2,
+            "p": 0,
+            "q": 0,
+            "lines": 225,
+            "tasks": 270,
+            "begin": 0,
+            "end": 270,
+            "nodes": 1286,
+            "cycleReject": 308,
+            "supplyReject": 520,
+            "done": true
+          }
+        ],
+        "nodes": 5540,
+        "cycleReject": 5232,
+        "supplyReject": 1464,
+        "compatibleReject": 0,
+        "degreeReject": 0,
+        "complete": 0,
+        "rootTasks": 810,
+        "closedTasks": 810
+      },
+      "done": true
+    },
+    {
+      "e": 5,
+      "f": 6,
+      "stats": {
+        "types": [
+          {
+            "type": 0,
+            "p": 5,
+            "q": 6,
+            "lines": 300,
+            "tasks": 399,
+            "begin": 0,
+            "end": 399,
+            "nodes": 4074,
+            "cycleReject": 4398,
+            "supplyReject": 1260,
+            "done": true
+          },
+          {
+            "type": 1,
+            "p": 5,
+            "q": 0,
+            "lines": 300,
+            "tasks": 399,
+            "begin": 0,
+            "end": 399,
+            "nodes": 2759,
+            "cycleReject": 3748,
+            "supplyReject": 540,
+            "done": true
+          },
+          {
+            "type": 2,
+            "p": 0,
+            "q": 6,
+            "lines": 300,
+            "tasks": 399,
+            "begin": 0,
+            "end": 399,
+            "nodes": 4074,
+            "cycleReject": 1954,
+            "supplyReject": 1440,
+            "done": true
+          },
+          {
+            "type": 3,
+            "p": 0,
+            "q": 0,
+            "lines": 300,
+            "tasks": 399,
+            "begin": 0,
+            "end": 399,
+            "nodes": 2355,
+            "cycleReject": 508,
+            "supplyReject": 976,
+            "done": true
+          }
+        ],
+        "nodes": 13262,
+        "cycleReject": 10608,
+        "supplyReject": 4216,
+        "compatibleReject": 0,
+        "degreeReject": 0,
+        "complete": 0,
+        "rootTasks": 1596,
+        "closedTasks": 1596
+      },
+      "done": true
+    },
+    {
+      "e": 5,
+      "f": 7,
+      "stats": {
+        "types": [
+          {
+            "type": 0,
+            "p": 5,
+            "q": 7,
+            "lines": 385,
+            "tasks": 553,
+            "begin": 0,
+            "end": 553,
+            "nodes": 6790,
+            "cycleReject": 7322,
+            "supplyReject": 2100,
+            "done": true
+          },
+          {
+            "type": 1,
+            "p": 5,
+            "q": 0,
+            "lines": 385,
+            "tasks": 553,
+            "begin": 0,
+            "end": 553,
+            "nodes": 4645,
+            "cycleReject": 6356,
+            "supplyReject": 972,
+            "done": true
+          },
+          {
+            "type": 2,
+            "p": 0,
+            "q": 7,
+            "lines": 385,
+            "tasks": 553,
+            "begin": 0,
+            "end": 553,
+            "nodes": 6790,
+            "cycleReject": 3206,
+            "supplyReject": 2352,
+            "done": true
+          },
+          {
+            "type": 3,
+            "p": 0,
+            "q": 0,
+            "lines": 385,
+            "tasks": 553,
+            "begin": 0,
+            "end": 553,
+            "nodes": 3913,
+            "cycleReject": 760,
+            "supplyReject": 1656,
+            "done": true
+          }
+        ],
+        "nodes": 22138,
+        "cycleReject": 17644,
+        "supplyReject": 7080,
+        "compatibleReject": 0,
+        "degreeReject": 0,
+        "complete": 0,
+        "rootTasks": 2212,
+        "closedTasks": 2212
+      },
+      "done": true
+    },
+    {
+      "e": 6,
+      "f": 6,
+      "stats": {
+        "types": [
+          {
+            "type": 0,
+            "p": 6,
+            "q": 6,
+            "lines": 396,
+            "tasks": 570,
+            "begin": 0,
+            "end": 570,
+            "nodes": 6210,
+            "cycleReject": 6615,
+            "supplyReject": 1950,
+            "done": true
+          },
+          {
+            "type": 1,
+            "p": 6,
+            "q": 0,
+            "lines": 396,
+            "tasks": 570,
+            "begin": 0,
+            "end": 570,
+            "nodes": 14970,
+            "cycleReject": 23185,
+            "supplyReject": 2100,
+            "done": true
+          },
+          {
+            "type": 2,
+            "p": 0,
+            "q": 0,
+            "lines": 396,
+            "tasks": 570,
+            "begin": 0,
+            "end": 570,
+            "nodes": 3630,
+            "cycleReject": 695,
+            "supplyReject": 1535,
+            "done": true
+          }
+        ],
+        "nodes": 24810,
+        "cycleReject": 30495,
+        "supplyReject": 5585,
+        "compatibleReject": 0,
+        "degreeReject": 0,
+        "complete": 0,
+        "rootTasks": 1710,
+        "closedTasks": 1710
+      },
+      "done": true
+    },
+    {
+      "e": 6,
+      "f": 7,
+      "stats": {
+        "types": [
+          {
+            "type": 0,
+            "p": 6,
+            "q": 7,
+            "lines": 504,
+            "tasks": 791,
+            "begin": 0,
+            "end": 791,
+            "nodes": 10367,
+            "cycleReject": 11032,
+            "supplyReject": 3255,
+            "done": true
+          },
+          {
+            "type": 1,
+            "p": 6,
+            "q": 0,
+            "lines": 504,
+            "tasks": 791,
+            "begin": 0,
+            "end": 791,
+            "nodes": 11291,
+            "cycleReject": 23695,
+            "supplyReject": 4020,
+            "done": true
+          },
+          {
+            "type": 2,
+            "p": 0,
+            "q": 7,
+            "lines": 504,
+            "tasks": 791,
+            "begin": 0,
+            "end": 791,
+            "nodes": 10367,
+            "cycleReject": 4627,
+            "supplyReject": 3675,
+            "done": true
+          },
+          {
+            "type": 3,
+            "p": 0,
+            "q": 0,
+            "lines": 504,
+            "tasks": 791,
+            "begin": 0,
+            "end": 791,
+            "nodes": 6046,
+            "cycleReject": 1050,
+            "supplyReject": 2600,
+            "done": true
+          }
+        ],
+        "nodes": 38071,
+        "cycleReject": 40404,
+        "supplyReject": 13550,
+        "compatibleReject": 0,
+        "degreeReject": 0,
+        "complete": 0,
+        "rootTasks": 3164,
+        "closedTasks": 3164
+      },
+      "done": true
+    },
+    {
+      "e": 6,
+      "f": 8,
+      "stats": {
+        "types": [
+          {
+            "type": 0,
+            "p": 6,
+            "q": 8,
+            "lines": 624,
+            "tasks": 1048,
+            "begin": 0,
+            "end": 1048,
+            "nodes": 16056,
+            "cycleReject": 17076,
+            "supplyReject": 5040,
+            "done": true
+          },
+          {
+            "type": 1,
+            "p": 6,
+            "q": 0,
+            "lines": 624,
+            "tasks": 1048,
+            "begin": 0,
+            "end": 1048,
+            "nodes": 17883,
+            "cycleReject": 35325,
+            "supplyReject": 6860,
+            "done": true
+          },
+          {
+            "type": 2,
+            "p": 0,
+            "q": 8,
+            "lines": 624,
+            "tasks": 1048,
+            "begin": 0,
+            "end": 1048,
+            "nodes": 16056,
+            "cycleReject": 7096,
+            "supplyReject": 5600,
+            "done": true
+          },
+          {
+            "type": 3,
+            "p": 0,
+            "q": 0,
+            "lines": 624,
+            "tasks": 1048,
+            "begin": 0,
+            "end": 1048,
+            "nodes": 9373,
+            "cycleReject": 1480,
+            "supplyReject": 4090,
+            "done": true
+          }
+        ],
+        "nodes": 59368,
+        "cycleReject": 60977,
+        "supplyReject": 21590,
+        "compatibleReject": 0,
+        "degreeReject": 0,
+        "complete": 0,
+        "rootTasks": 4192,
+        "closedTasks": 4192
+      },
+      "done": true
+    },
+    {
+      "e": 6,
+      "f": 9,
+      "stats": {
+        "types": [
+          {
+            "type": 0,
+            "p": 6,
+            "q": 9,
+            "lines": 756,
+            "tasks": 1341,
+            "begin": 0,
+            "end": 1341,
+            "nodes": 23517,
+            "cycleReject": 25002,
+            "supplyReject": 7380,
+            "done": true
+          },
+          {
+            "type": 1,
+            "p": 6,
+            "q": 0,
+            "lines": 756,
+            "tasks": 1341,
+            "begin": 0,
+            "end": 1341,
+            "nodes": 26661,
+            "cycleReject": 49990,
+            "supplyReject": 10800,
+            "done": true
+          },
+          {
+            "type": 2,
+            "p": 0,
+            "q": 9,
+            "lines": 756,
+            "tasks": 1341,
+            "begin": 0,
+            "end": 1341,
+            "nodes": 23517,
+            "cycleReject": 10317,
+            "supplyReject": 8100,
+            "done": true
+          },
+          {
+            "type": 3,
+            "p": 0,
+            "q": 0,
+            "lines": 756,
+            "tasks": 1341,
+            "begin": 0,
+            "end": 1341,
+            "nodes": 13761,
+            "cycleReject": 1985,
+            "supplyReject": 6080,
+            "done": true
+          }
+        ],
+        "nodes": 87456,
+        "cycleReject": 87294,
+        "supplyReject": 32360,
+        "compatibleReject": 0,
+        "degreeReject": 0,
+        "complete": 0,
+        "rootTasks": 5364,
+        "closedTasks": 5364
+      },
+      "done": true
+    },
+    {
+      "e": 5,
+      "f": 8,
+      "stats": {
+        "types": [
+          {
+            "type": 0,
+            "p": 5,
+            "q": 8,
+            "lines": 480,
+            "tasks": 732,
+            "begin": 0,
+            "end": 732,
+            "nodes": 10504,
+            "cycleReject": 11320,
+            "supplyReject": 3248,
+            "done": true
+          },
+          {
+            "type": 1,
+            "p": 5,
+            "q": 0,
+            "lines": 480,
+            "tasks": 732,
+            "begin": 0,
+            "end": 732,
+            "nodes": 7256,
+            "cycleReject": 9948,
+            "supplyReject": 1596,
+            "done": true
+          },
+          {
+            "type": 2,
+            "p": 0,
+            "q": 8,
+            "lines": 480,
+            "tasks": 732,
+            "begin": 0,
+            "end": 732,
+            "nodes": 10504,
+            "cycleReject": 4904,
+            "supplyReject": 3584,
+            "done": true
+          },
+          {
+            "type": 3,
+            "p": 0,
+            "q": 0,
+            "lines": 480,
+            "tasks": 732,
+            "begin": 0,
+            "end": 732,
+            "nodes": 6056,
+            "cycleReject": 1064,
+            "supplyReject": 2608,
+            "done": true
+          }
+        ],
+        "nodes": 34320,
+        "cycleReject": 27236,
+        "supplyReject": 11036,
+        "compatibleReject": 0,
+        "degreeReject": 0,
+        "complete": 0,
+        "rootTasks": 2928,
+        "closedTasks": 2928
+      },
+      "done": true
+    },
+    {
+      "e": 6,
+      "f": 10,
+      "stats": {
+        "types": [
+          {
+            "type": 0,
+            "p": 6,
+            "q": 10,
+            "lines": 900,
+            "tasks": 1670,
+            "begin": 0,
+            "end": 1670,
+            "nodes": 32990,
+            "cycleReject": 35065,
+            "supplyReject": 10350,
+            "done": true
+          },
+          {
+            "type": 1,
+            "p": 6,
+            "q": 0,
+            "lines": 900,
+            "tasks": 1670,
+            "begin": 0,
+            "end": 1670,
+            "nodes": 37940,
+            "cycleReject": 68005,
+            "supplyReject": 16020,
+            "done": true
+          },
+          {
+            "type": 2,
+            "p": 0,
+            "q": 10,
+            "lines": 900,
+            "tasks": 1670,
+            "begin": 0,
+            "end": 1670,
+            "nodes": 32990,
+            "cycleReject": 14390,
+            "supplyReject": 11250,
+            "done": true
+          },
+          {
+            "type": 3,
+            "p": 0,
+            "q": 0,
+            "lines": 900,
+            "tasks": 1670,
+            "begin": 0,
+            "end": 1670,
+            "nodes": 19360,
+            "cycleReject": 2565,
+            "supplyReject": 8645,
+            "done": true
+          }
+        ],
+        "nodes": 123280,
+        "cycleReject": 120025,
+        "supplyReject": 46265,
+        "compatibleReject": 0,
+        "degreeReject": 0,
+        "complete": 0,
+        "rootTasks": 6680,
+        "closedTasks": 6680
+      },
+      "done": true
+    }
+  ],
+  "nonzero": [
+    {
+      "e": 7,
+      "f": 7,
+      "stats": {
+        "types": [
+          {
+            "type": 0,
+            "p": 0,
+            "q": 0,
+            "lines": 637,
+            "tasks": 1071,
+            "begin": 0,
+            "end": 1071,
+            "nodes": 8643,
+            "cycleReject": 1380,
+            "supplyReject": 3756,
+            "done": true
+          }
+        ],
+        "nodes": 8643,
+        "cycleReject": 1380,
+        "supplyReject": 3756,
+        "compatibleReject": 0,
+        "degreeReject": 0,
+        "complete": 0,
+        "rootTasks": 1071,
+        "closedTasks": 1071
+      },
+      "done": true
+    },
+    {
+      "e": 7,
+      "f": 8,
+      "stats": {
+        "types": [
+          {
+            "type": 0,
+            "p": 0,
+            "q": 0,
+            "lines": 784,
+            "tasks": 1420,
+            "begin": 0,
+            "end": 1420,
+            "nodes": 13414,
+            "cycleReject": 1956,
+            "supplyReject": 5904,
+            "done": true
+          }
+        ],
+        "nodes": 13414,
+        "cycleReject": 1956,
+        "supplyReject": 5904,
+        "compatibleReject": 0,
+        "degreeReject": 0,
+        "complete": 0,
+        "rootTasks": 1420,
+        "closedTasks": 1420
+      },
+      "done": true
+    },
+    {
+      "e": 7,
+      "f": 9,
+      "stats": {
+        "types": [
+          {
+            "type": 0,
+            "p": 0,
+            "q": 0,
+            "lines": 945,
+            "tasks": 1818,
+            "begin": 0,
+            "end": 1818,
+            "nodes": 19710,
+            "cycleReject": 2634,
+            "supplyReject": 8772,
+            "done": true
+          }
+        ],
+        "nodes": 19710,
+        "cycleReject": 2634,
+        "supplyReject": 8772,
+        "compatibleReject": 0,
+        "degreeReject": 0,
+        "complete": 0,
+        "rootTasks": 1818,
+        "closedTasks": 1818
+      },
+      "done": true
+    },
+    {
+      "e": 7,
+      "f": 10,
+      "stats": {
+        "types": [
+          {
+            "type": 0,
+            "p": 0,
+            "q": 0,
+            "lines": 1120,
+            "tasks": 2265,
+            "begin": 0,
+            "end": 2265,
+            "nodes": 27747,
+            "cycleReject": 3414,
+            "supplyReject": 12468,
+            "done": true
+          }
+        ],
+        "nodes": 27747,
+        "cycleReject": 3414,
+        "supplyReject": 12468,
+        "compatibleReject": 0,
+        "degreeReject": 0,
+        "complete": 0,
+        "rootTasks": 2265,
+        "closedTasks": 2265
+      },
+      "done": true
+    },
+    {
+      "e": 7,
+      "f": 11,
+      "stats": {
+        "types": [
+          {
+            "type": 0,
+            "p": 0,
+            "q": 0,
+            "lines": 1309,
+            "tasks": 2761,
+            "begin": 0,
+            "end": 2761,
+            "nodes": 37741,
+            "cycleReject": 4296,
+            "supplyReject": 17100,
+            "done": true
+          }
+        ],
+        "nodes": 37741,
+        "cycleReject": 4296,
+        "supplyReject": 17100,
+        "compatibleReject": 0,
+        "degreeReject": 0,
+        "complete": 0,
+        "rootTasks": 2761,
+        "closedTasks": 2761
+      },
+      "done": true
+    },
+    {
+      "e": 8,
+      "f": 8,
+      "stats": {
+        "types": [
+          {
+            "type": 0,
+            "p": 0,
+            "q": 0,
+            "lines": 960,
+            "tasks": 1848,
+            "begin": 0,
+            "end": 1848,
+            "nodes": 18179,
+            "cycleReject": 2492,
+            "supplyReject": 8050,
+            "done": true
+          }
+        ],
+        "nodes": 18179,
+        "cycleReject": 2492,
+        "supplyReject": 8050,
+        "compatibleReject": 0,
+        "degreeReject": 0,
+        "complete": 0,
+        "rootTasks": 1848,
+        "closedTasks": 1848
+      },
+      "done": true
+    },
+    {
+      "e": 8,
+      "f": 9,
+      "stats": {
+        "types": [
+          {
+            "type": 0,
+            "p": 0,
+            "q": 0,
+            "lines": 1152,
+            "tasks": 2367,
+            "begin": 0,
+            "end": 2367,
+            "nodes": 26727,
+            "cycleReject": 3367,
+            "supplyReject": 11956,
+            "done": true
+          }
+        ],
+        "nodes": 26727,
+        "cycleReject": 3367,
+        "supplyReject": 11956,
+        "compatibleReject": 0,
+        "degreeReject": 0,
+        "complete": 0,
+        "rootTasks": 2367,
+        "closedTasks": 2367
+      },
+      "done": true
+    },
+    {
+      "e": 8,
+      "f": 10,
+      "stats": {
+        "types": [
+          {
+            "type": 0,
+            "p": 0,
+            "q": 0,
+            "lines": 1360,
+            "tasks": 2950,
+            "begin": 0,
+            "end": 2950,
+            "nodes": 37642,
+            "cycleReject": 4375,
+            "supplyReject": 16989,
+            "done": true
+          }
+        ],
+        "nodes": 37642,
+        "cycleReject": 4375,
+        "supplyReject": 16989,
+        "compatibleReject": 0,
+        "degreeReject": 0,
+        "complete": 0,
+        "rootTasks": 2950,
+        "closedTasks": 2950
+      },
+      "done": true
+    },
+    {
+      "e": 8,
+      "f": 11,
+      "stats": {
+        "types": [
+          {
+            "type": 0,
+            "p": 0,
+            "q": 0,
+            "lines": 1584,
+            "tasks": 3597,
+            "begin": 0,
+            "end": 3597,
+            "nodes": 51218,
+            "cycleReject": 5516,
+            "supplyReject": 23296,
+            "done": true
+          }
+        ],
+        "nodes": 51218,
+        "cycleReject": 5516,
+        "supplyReject": 23296,
+        "compatibleReject": 0,
+        "degreeReject": 0,
+        "complete": 0,
+        "rootTasks": 3597,
+        "closedTasks": 3597
+      },
+      "done": true
+    },
+    {
+      "e": 8,
+      "f": 12,
+      "stats": {
+        "types": [
+          {
+            "type": 0,
+            "p": 0,
+            "q": 0,
+            "lines": 1824,
+            "tasks": 4308,
+            "begin": 0,
+            "end": 4308,
+            "nodes": 67749,
+            "cycleReject": 6790,
+            "supplyReject": 31024,
+            "done": true
+          }
+        ],
+        "nodes": 67749,
+        "cycleReject": 6790,
+        "supplyReject": 31024,
+        "compatibleReject": 0,
+        "degreeReject": 0,
+        "complete": 0,
+        "rootTasks": 4308,
+        "closedTasks": 4308
+      },
+      "done": true
+    },
+    {
+      "e": 8,
+      "f": 13,
+      "stats": {
+        "types": [
+          {
+            "type": 0,
+            "p": 0,
+            "q": 0,
+            "lines": 2080,
+            "tasks": 5083,
+            "begin": 0,
+            "end": 5083,
+            "nodes": 87529,
+            "cycleReject": 8197,
+            "supplyReject": 40320,
+            "done": true
+          }
+        ],
+        "nodes": 87529,
+        "cycleReject": 8197,
+        "supplyReject": 40320,
+        "compatibleReject": 0,
+        "degreeReject": 0,
+        "complete": 0,
+        "rootTasks": 5083,
+        "closedTasks": 5083
+      },
+      "done": true
+    },
+    {
+      "e": 9,
+      "f": 9,
+      "stats": {
+        "types": [
+          {
+            "type": 0,
+            "p": 0,
+            "q": 0,
+            "lines": 1377,
+            "tasks": 2988,
+            "begin": 0,
+            "end": 2988,
+            "nodes": 34812,
+            "cycleReject": 4184,
+            "supplyReject": 15632,
+            "done": true
+          }
+        ],
+        "nodes": 34812,
+        "cycleReject": 4184,
+        "supplyReject": 15632,
+        "compatibleReject": 0,
+        "degreeReject": 0,
+        "complete": 0,
+        "rootTasks": 2988,
+        "closedTasks": 2988
+      },
+      "done": true
+    },
+    {
+      "e": 9,
+      "f": 10,
+      "stats": {
+        "types": [
+          {
+            "type": 0,
+            "p": 0,
+            "q": 0,
+            "lines": 1620,
+            "tasks": 3725,
+            "begin": 0,
+            "end": 3725,
+            "nodes": 49045,
+            "cycleReject": 5448,
+            "supplyReject": 22208,
+            "done": true
+          }
+        ],
+        "nodes": 49045,
+        "cycleReject": 5448,
+        "supplyReject": 22208,
+        "compatibleReject": 0,
+        "degreeReject": 0,
+        "complete": 0,
+        "rootTasks": 3725,
+        "closedTasks": 3725
+      },
+      "done": true
+    },
+    {
+      "e": 9,
+      "f": 11,
+      "stats": {
+        "types": [
+          {
+            "type": 0,
+            "p": 0,
+            "q": 0,
+            "lines": 1881,
+            "tasks": 4543,
+            "begin": 0,
+            "end": 4543,
+            "nodes": 66751,
+            "cycleReject": 6880,
+            "supplyReject": 30448,
+            "done": true
+          }
+        ],
+        "nodes": 66751,
+        "cycleReject": 6880,
+        "supplyReject": 30448,
+        "compatibleReject": 0,
+        "degreeReject": 0,
+        "complete": 0,
+        "rootTasks": 4543,
+        "closedTasks": 4543
+      },
+      "done": true
+    },
+    {
+      "e": 9,
+      "f": 12,
+      "stats": {
+        "types": [
+          {
+            "type": 0,
+            "p": 0,
+            "q": 0,
+            "lines": 2160,
+            "tasks": 5442,
+            "begin": 0,
+            "end": 5442,
+            "nodes": 88314,
+            "cycleReject": 8480,
+            "supplyReject": 40544,
+            "done": true
+          }
+        ],
+        "nodes": 88314,
+        "cycleReject": 8480,
+        "supplyReject": 40544,
+        "compatibleReject": 0,
+        "degreeReject": 0,
+        "complete": 0,
+        "rootTasks": 5442,
+        "closedTasks": 5442
+      },
+      "done": true
+    },
+    {
+      "e": 9,
+      "f": 13,
+      "stats": {
+        "types": [
+          {
+            "type": 0,
+            "p": 0,
+            "q": 0,
+            "lines": 2457,
+            "tasks": 6422,
+            "begin": 0,
+            "end": 6422,
+            "nodes": 114118,
+            "cycleReject": 10248,
+            "supplyReject": 52688,
+            "done": true
+          }
+        ],
+        "nodes": 114118,
+        "cycleReject": 10248,
+        "supplyReject": 52688,
+        "compatibleReject": 0,
+        "degreeReject": 0,
+        "complete": 0,
+        "rootTasks": 6422,
+        "closedTasks": 6422
+      },
+      "done": true
+    },
+    {
+      "e": 9,
+      "f": 14,
+      "stats": {
+        "types": [
+          {
+            "type": 0,
+            "p": 0,
+            "q": 0,
+            "lines": 2772,
+            "tasks": 7483,
+            "begin": 0,
+            "end": 7483,
+            "nodes": 144547,
+            "cycleReject": 12184,
+            "supplyReject": 67072,
+            "done": true
+          }
+        ],
+        "nodes": 144547,
+        "cycleReject": 12184,
+        "supplyReject": 67072,
+        "compatibleReject": 0,
+        "degreeReject": 0,
+        "complete": 0,
+        "rootTasks": 7483,
+        "closedTasks": 7483
+      },
+      "done": true
+    }
+  ],
+  "order27": [
+    {
+      "b": 26,
+      "stats": {
+        "b": 26,
+        "kind": "two",
+        "calls": 72954,
+        "leaves": 40371,
+        "chords": 72953,
+        "tripods": 0,
+        "depth": 10,
+        "order": 27,
+        "pairs": 9506183,
+        "literal": 0,
+        "degreeReject": 658,
+        "singletonRepair": 0,
+        "frozenReject": 77,
+        "orderRejectedMoves": 0,
+        "maskLimitedAudit": 74267
+      },
+      "pending": 0,
+      "done": true
+    },
+    {
+      "b": 25,
+      "stats": {
+        "b": 25,
+        "kind": "two",
+        "calls": 73920,
+        "leaves": 46731,
+        "chords": 57840,
+        "tripods": 16232,
+        "depth": 9,
+        "order": 27,
+        "pairs": 11241835,
+        "literal": 0,
+        "degreeReject": 367,
+        "singletonRepair": 0,
+        "frozenReject": 29,
+        "orderRejectedMoves": 0,
+        "maskLimitedAudit": 87826
+      },
+      "pending": 153,
+      "done": false
+    },
+    {
+      "b": 24,
+      "stats": {
+        "b": 24,
+        "kind": "two",
+        "calls": 86976,
+        "leaves": 60688,
+        "chords": 49689,
+        "tripods": 37669,
+        "depth": 10,
+        "order": 27,
+        "pairs": 10477026,
+        "literal": 0,
+        "degreeReject": 300,
+        "singletonRepair": 0,
+        "frozenReject": 25,
+        "orderRejectedMoves": 0,
+        "maskLimitedAudit": 81851
+      },
+      "pending": 383,
+      "done": false
+    },
+    {
+      "b": 23,
+      "stats": {
+        "b": 23,
+        "kind": "two",
+        "calls": 97280,
+        "leaves": 72208,
+        "chords": 44942,
+        "tripods": 53506,
+        "depth": 8,
+        "order": 27,
+        "pairs": 9741223,
+        "literal": 0,
+        "degreeReject": 288,
+        "singletonRepair": 0,
+        "frozenReject": 54,
+        "orderRejectedMoves": 81184,
+        "maskLimitedAudit": 76103
+      },
+      "pending": 1169,
+      "done": false
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+function run(){let out=[];for(let m=4;m<=14;m+=2){const even=[];for(let x=0;x<1<<m;x++){let k=0;for(let z=x;z;z&=z-1)k++;if(k%2===0)even.push(x)}let moments=[];for(let s=0;s<=m;s++){const mask=(1<<s)-1;const n=even.filter(x=>(x&mask)===mask).length;moments.push(n);if(s<m-1&&n%2)throw Error("low moment")}out.push({m,even:even.length,supportMomentCounts:moments})}return out}
+if(typeof module!=="undefined")module.exports=run;
+if(typeof require!=="undefined"&&require.main===module)console.log(JSON.stringify(run(),null,2));

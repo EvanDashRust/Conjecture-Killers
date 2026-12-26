@@ -1,0 +1,13 @@
+Python 3.14.7
+rungs=1 exhaustive terminal spectra=3
+rungs=2 exhaustive terminal spectra=6
+rungs=3 exhaustive terminal spectra=18
+rungs=4 exhaustive terminal spectra=72
+rungs=5 exhaustive terminal spectra=360
+rungs=6 exhaustive terminal spectra=2160
+rungs=7 exhaustive terminal spectra=15120
+total exhaustive hosts=17739
+48 rungs scheme=0 rectangles=4 different witnessed differences=5
+48 rungs scheme=1 rectangles=4 different witnessed differences=10
+48 rungs scheme=2 rectangles=4 different witnessed differences=9
+PASS. Longer control checks selected physical paths only.

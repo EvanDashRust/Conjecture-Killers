@@ -1,0 +1,75 @@
+{
+  "n": 7,
+  "limit": 16,
+  "expanded": 6174,
+  "states": 6174,
+  "format": "one [parent,state-FNV32] JSON array per line; concatenate parts in order",
+  "parts": [
+    {
+      "file": "TreewidthSixClosureParents-00.jsonl",
+      "lines": 617,
+      "chars": 44992,
+      "blob": "062fc61cd09abe02b550ce2659ca1a7f47f691da"
+    },
+    {
+      "file": "TreewidthSixClosureParents-01.jsonl",
+      "lines": 611,
+      "chars": 44946,
+      "blob": "7741fcb67d1fda641274f2d634eefa82b4220bc7"
+    },
+    {
+      "file": "TreewidthSixClosureParents-02.jsonl",
+      "lines": 612,
+      "chars": 44985,
+      "blob": "dea0ca31753dce663e69815fec8ad29b7dbadae0"
+    },
+    {
+      "file": "TreewidthSixClosureParents-03.jsonl",
+      "lines": 603,
+      "chars": 44935,
+      "blob": "f8994a8bf7308a00aed5dbb4896d9e450948f9ce"
+    },
+    {
+      "file": "TreewidthSixClosureParents-04.jsonl",
+      "lines": 603,
+      "chars": 44935,
+      "blob": "251c82004bc50d3a453ad12074c11aadcd7af93b"
+    },
+    {
+      "file": "TreewidthSixClosureParents-05.jsonl",
+      "lines": 608,
+      "chars": 44956,
+      "blob": "4efe03ac942553ae50ed7431951761bfd696ea0c"
+    },
+    {
+      "file": "TreewidthSixClosureParents-06.jsonl",
+      "lines": 605,
+      "chars": 44964,
+      "blob": "4d9aa02ac0c75c0a6ff66504989999b3ab2d93ec"
+    },
+    {
+      "file": "TreewidthSixClosureParents-07.jsonl",
+      "lines": 609,
+      "chars": 44996,
+      "blob": "25ee1cb738a655176b1aa0f4db97518506575af6"
+    },
+    {
+      "file": "TreewidthSixClosureParents-08.jsonl",
+      "lines": 607,
+      "chars": 44941,
+      "blob": "d22d3917f39fa8de0f052cee9b7b8989f5f008af"
+    },
+    {
+      "file": "TreewidthSixClosureParents-09.jsonl",
+      "lines": 610,
+      "chars": 44997,
+      "blob": "c57c1826975181f70e8176eb2f30139c073e82aa"
+    },
+    {
+      "file": "TreewidthSixClosureParents-10.jsonl",
+      "lines": 89,
+      "chars": 6548,
+      "blob": "4571a85e30d0f6233c17be9b3dd4f63cab1437dd"
+    }
+  ]
+}

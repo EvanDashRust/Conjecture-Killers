@@ -1,0 +1,25 @@
+strand words {1: [''], 2: ['D', 'W'], 3: ['DD', 'DW', 'WD'], 4: ['DDW', 'WDD', 'WDW'], 5: ['WDDW']}
+parallel assignments after the two local rules and direct tests 8
+prime 3 end triples 0 middle triples 0
+prime 5 end triples 0 middle triples 0
+prime 3 closed bands 1 assignments 8
+  DW 1 1 W D
+  DW 1 1 W W
+  DW W D 1 1
+  DW W W 1 1
+  WD 1 1 D W
+  WD 1 1 W W
+  WD D W 1 1
+  WD W W 1 1
+prime 3 closed bands 2 assignments 4
+  DW WD 1 WDW 1 1 W W
+  DW WD WDW 1 W W 1 1
+  WD DW 1 WDW W W 1 1
+  WD DW WDW 1 1 1 W W
+prime 5 closed bands 1 assignments 0
+prime 5 closed bands 2 assignments 0
+tree templates with at least three sites 13 survivors 0
+partial assignments accepted 3319 rejected 6906
+cycles pruning whole length choices 658
+tested direct incidences at prescribed ends 48
+PASS. Finite templates only.

@@ -1,0 +1,11 @@
+literal distance masks 32768
+short cyclic assignments 2496 survivors 0
+hanger states 13
+open strand states [1, 14, 44, 73, 89, 104, 116, 115, 105, 93, 77, 58, 39, 24, 13, 6, 1, 0]
+prices [3, 6, 9, 12, 15] edge and root counts [(230, 277), (531, 254), (245, 28), (13, 1), (2, 0)]
+prices [5, 10, 15] edge and root counts [(172, 118), (134, 4), (6, 0)]
+prices [7, 14] edge and root counts [(140, 27), (9, 0)]
+prices [11] edge and root counts [(77, 7), (0, 0)]
+prices [13] edge and root counts [(39, 2), (0, 0)]
+prices [17] edge and root counts [(1, 0)]
+PASS. Finite propagation only.

@@ -1,0 +1,9 @@
+primary residue sets 8178 direct or reference choices 53235 largest required pair count 10
+heterogeneous pair sumsets 829 strict growth checks 68531
+global references 727 other records 23273 strictly larger floors 21905
+secondary menus 8174 passing 7709 translations 90029
+tested odd primes with a full nonzero orbit 3 5 11 13 19 29 37 53 59 61 67 83
+late power intervals through modulus 100 verified
+primary simple routes 1645 with physical references 728
+local correction routes 1650 remote cycles 4500 omitted double references 7350
+PASS. Finite modular and local route controls only.

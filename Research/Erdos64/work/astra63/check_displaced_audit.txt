@@ -1,0 +1,5 @@
+distance warning (2000, 1250, 1290, 400) w distance 710 d distance 40 shared subbin 12
+endpoint bracket comparisons 133484
+opposite routes, nearby routes, remote groups, groups with an original
+end w outside the active subbin, thinned lists 1952 884 131 14 48
+PASS. Contact-order and route controls only.

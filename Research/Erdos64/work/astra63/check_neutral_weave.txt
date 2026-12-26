@@ -1,0 +1,6 @@
+Python 3.14.7
+literal alternating routes 17850
+sliding lists 2800 moves 603400 nonmonotone histories 1017
+same-power end pairs 16000
+gap splitting controls 3030
+PASS. Finite arithmetic and routing checks only.

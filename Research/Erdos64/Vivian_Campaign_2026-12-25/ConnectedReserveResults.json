@@ -1,0 +1,33 @@
+{
+  "labels": 145428,
+  "oneMissing": 134520,
+  "nearOpposite": 145428,
+  "cycles": 290856,
+  "maxOutsidePrice": 14,
+  "polynomialMargins": [
+    {
+      "lambda": 0.0001,
+      "epsilon": 0.000001,
+      "lowerMargin": 0.000048,
+      "armMargin": 0.09994900000000001
+    },
+    {
+      "lambda": 1e-7,
+      "epsilon": 9.999999999999999e-10,
+      "lowerMargin": 4.8e-8,
+      "armMargin": 0.00009994899999999999
+    },
+    {
+      "lambda": 1e-10,
+      "epsilon": 1e-12,
+      "lowerMargin": 4.8e-11,
+      "armMargin": 9.9949e-8
+    },
+    {
+      "lambda": 1e-13,
+      "epsilon": 1e-15,
+      "lowerMargin": 4.8000000000000004e-14,
+      "armMargin": 9.9949e-11
+    }
+  ]
+}

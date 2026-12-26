@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 238: four-hub pseudoforest ceiling 31, m=0 excluded; refined shared-endpoint and weighted path conflicts. Unrestricted #64 open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 239: two-defect rotation matching core, terminal-end orbit distinctions, and smallest-boundary shore restrictions. Unrestricted #64 open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 239 written argument](Pass-239.md), [finite replay](TwoDefectRotation239.js), [receipts](TwoDefectRotation239Results.json).
 - [Pass 238 written argument](Pass-238.md), [finite replay](FourHubCeiling238.js), [receipts](FourHubCeiling238Results.json).
 - [Pass 237 written argument](Pass-237.md), [finite replay](EndpointReservation237.js), [receipts](EndpointReservation237Results.json).
 - [Pass 237 addendum: arbitrary-hub endpoint inequality](Pass-237-Addendum.md), [arithmetic replay](GeneralEndpoints237.js), [receipt](GeneralEndpoints237Results.json).

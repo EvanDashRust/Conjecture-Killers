@@ -1,0 +1,11 @@
+Python 3.14.7
+series ordered pairs 16129 strict retention with unchanged band ([0, 1, 3], [0, 1, 2, 3])
+priced hosts [('cuts', 17739), ('endpoint', 0), ('paired', 318609), ('restricted', 0)]
+K4 endpoint equality 4
+padded K4 strict band 4
+48 rungs selected paths only, four paired windows, differences 5 10 9
+labelled graphs 6 scheme 0 depth [(0, 23236), (1, 8560), (2, 972)]
+  positive cuts [('both', 4704), ('cuts', 44552), ('endpoint', 13620), ('nested', 2856), ('nonconstant', 28480), ('offrail', 336), ('restricted', 1056)]
+labelled graphs 6 scheme 1 depth [(0, 23466), (1, 9140), (2, 162)]
+  positive cuts [('both', 797), ('cuts', 18347), ('endpoint', 112), ('nested', 334), ('nonconstant', 9851), ('offrail', 309), ('restricted', 8246)]
+PASS

@@ -41,7 +41,7 @@ Pass 154 completes the triangle-free arbitrary-degree **treewidth-six** theorem:
 
 Pass 155 independently verifies all 2,548,613 star candidates and 4,934 accepted reduced join labelings. A separate explicit double-orbit enumeration independently checks all 19,056,051 state pairs, with 6,379 actual double orbits, 4,577 accepted and 1,802 physically rejected. Every accepted orbit matches the primary closure; no mismatch, missing state, or complete graph. The triangle-free treewidth-six theorem thus has a complete independently checked physical closure certificate, not a Lean proof.
 
-Pass 156 verifies mixed ordinary treewidth-six completion families: 2,514 states for direct links, 947 for singleton connectors, 100 and four for three-port blocks with bounded attachment distance. The line-graph adjacent-edge pairing lemma enables virtual links through disjoint connector blocks in arbitrary exterior networks, with an exact routing-coverage and Hall-deficiency obstruction. Absorbing all legal root-edge subsets gives 16,851 residual signatures and compatible direct/connector families of 4,035/1,104 types with at least six roots, plus 2,634 direct-only single-heavy types and 873 single-heavy connector types subject to aggregate coverage. All remain conditional on actual rooted module supply in a true minimum host.
+Pass 156 verifies mixed ordinary treewidth-six completion families: 2,514 states for direct links, 947 for singleton connectors, 100 and four for three-port blocks with bounded attachment distance. The line-graph adjacent-edge pairing lemma enables virtual links through disjoint connector blocks in arbitrary exterior networks, with an exact routing-coverage and Hall-deficiency obstruction. Absorbing all legal root-edge subsets gives 16,851 residual signatures and compatible direct/connector families of 4,035/1,104 types with at least six roots, plus 2,634 direct-only single-heavy types and 873 single-heavy connector types subject to aggregate coverage. Thin cubic exterior paths give further necessary odd-component/isolated-vertex conditions. All remain conditional on actual rooted module supply in a true minimum host.
 
 ## Chronological working archive
 
@@ -119,6 +119,7 @@ Pass 156 verifies mixed ordinary treewidth-six completion families: 2,514 states
 - [Pass 156 singleton connector addendum](Pass-156-Singleton-Connector-Addendum.md), [bounded connector addendum](Pass-156-Bounded-Connector-Addendum.md), [verified family IDs/results](TreewidthSixBoundedConnectorFamilies.json), and [audit](TreewidthSixBoundedConnectorPhysicalAudit.js)
 - [Pass 156 routing coverage and Hall deficiency](Pass-156-Connector-Coverage-Addendum.md)
 - [Pass 156 absorbed-root addendum](Pass-156-Absorbed-Addendum.md), [catalogue replay](TreewidthSixAbsorbedMixedCatalogue.js), and [selected families](TreewidthSixAbsorbedMixedFamilies.json)
+- [Pass 156 thin cubic exterior path obstruction](Pass-156-Thin-Exterior-Addendum.md)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

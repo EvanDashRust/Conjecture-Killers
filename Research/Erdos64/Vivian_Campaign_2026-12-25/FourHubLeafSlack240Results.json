@@ -1,0 +1,1220 @@
+{
+  "total": 1889,
+  "words": 5565,
+  "reports": {
+    "29": {
+      "records": 70,
+      "unique": 24,
+      "survivors": [
+        {
+          "x": {
+            "G2": 11,
+            "G4": 52,
+            "H": 0,
+            "m": 3,
+            "q": 3,
+            "e": 0,
+            "b": 2,
+            "I": 0,
+            "ct": 0,
+            "B": 3,
+            "D": 21,
+            "delta": 6,
+            "Cn": 0,
+            "bC": 0,
+            "M": 0,
+            "opts": [],
+            "n": 31
+          },
+          "slack": 2,
+          "count": 111,
+          "pool": [
+            17,
+            17,
+            17
+          ],
+          "first": [
+            [],
+            [],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "x": {
+            "G2": 11,
+            "G4": 52,
+            "H": 0,
+            "m": 3,
+            "q": 3,
+            "e": 1,
+            "b": 1,
+            "I": 0,
+            "ct": 0,
+            "B": 4,
+            "D": 19,
+            "delta": 8,
+            "Cn": 0,
+            "bC": 0,
+            "M": 0,
+            "opts": [],
+            "n": 31
+          },
+          "slack": 2,
+          "count": 111,
+          "pool": [
+            17,
+            17,
+            17
+          ],
+          "first": [
+            [],
+            [],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "x": {
+            "G2": 11,
+            "G4": 52,
+            "H": 0,
+            "m": 3,
+            "q": 3,
+            "e": 2,
+            "b": 0,
+            "I": 0,
+            "ct": 0,
+            "B": 5,
+            "D": 17,
+            "delta": 10,
+            "Cn": 0,
+            "bC": 0,
+            "M": 0,
+            "opts": [],
+            "n": 31
+          },
+          "slack": 2,
+          "count": 111,
+          "pool": [
+            17,
+            17,
+            17
+          ],
+          "first": [
+            [],
+            [],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "G2": 3,
+          "G4": 23,
+          "allowSlack": 1,
+          "tests": 10434,
+          "pool": [
+            13,
+            5
+          ],
+          "poolLengths": [
+            [
+              0,
+              1,
+              3,
+              4
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 3,
+          "G4": 53,
+          "allowSlack": 1,
+          "tests": 10434,
+          "pool": [
+            13,
+            8
+          ],
+          "poolLengths": [
+            [
+              0,
+              1,
+              3,
+              4
+            ],
+            [
+              0,
+              1,
+              3,
+              6
+            ]
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 7,
+          "G4": 3,
+          "allowSlack": 0,
+          "tests": 2082,
+          "pool": [
+            8,
+            8,
+            0
+          ],
+          "poolLengths": [
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              5
+            ],
+            []
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 7,
+          "G4": 7,
+          "allowSlack": 0,
+          "tests": 4674,
+          "pool": [
+            0,
+            0,
+            0
+          ],
+          "poolLengths": [
+            [],
+            [],
+            []
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 7,
+          "G4": 7,
+          "allowSlack": 2,
+          "tests": 7803,
+          "pool": [
+            17,
+            17,
+            17
+          ],
+          "poolLengths": [
+            [
+              0,
+              1,
+              3,
+              4,
+              6,
+              7
+            ],
+            [
+              0,
+              1,
+              3,
+              4,
+              6,
+              7
+            ],
+            [
+              0,
+              1,
+              3,
+              4,
+              6,
+              7
+            ]
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 11,
+          "G4": 20,
+          "allowSlack": 0,
+          "tests": 2082,
+          "pool": [
+            4,
+            5,
+            5
+          ],
+          "poolLengths": [
+            [
+              2
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 11,
+          "G4": 52,
+          "allowSlack": 0,
+          "tests": 4674,
+          "pool": [
+            5,
+            5,
+            5
+          ],
+          "poolLengths": [
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 11,
+          "G4": 52,
+          "allowSlack": 2,
+          "tests": 7803,
+          "pool": [
+            17,
+            17,
+            17
+          ],
+          "poolLengths": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          ],
+          "joint": 111,
+          "survivors": [
+            [
+              [],
+              [],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              [],
+              [],
+              [
+                1,
+                0
+              ]
+            ],
+            [
+              [],
+              [],
+              [
+                2,
+                0
+              ]
+            ],
+            [
+              [],
+              [],
+              [
+                3,
+                0
+              ]
+            ],
+            [
+              [],
+              [],
+              [
+                0,
+                0,
+                3,
+                3,
+                0
+              ]
+            ],
+            [
+              [],
+              [
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              [],
+              [
+                0
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            [
+              [],
+              [
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                3,
+                0
+              ]
+            ],
+            [
+              [],
+              [
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            [
+              [],
+              [
+                1
+              ],
+              [
+                3,
+                0
+              ]
+            ]
+          ],
+          "count": 111
+        },
+        {
+          "G2": 12,
+          "G4": 7,
+          "allowSlack": 0,
+          "tests": 3116,
+          "pool": [
+            2,
+            8
+          ],
+          "poolLengths": [
+            [
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 12,
+          "G4": 15,
+          "allowSlack": 1,
+          "tests": 10434,
+          "pool": [
+            5,
+            17
+          ],
+          "poolLengths": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              3,
+              4
+            ]
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 12,
+          "G4": 22,
+          "allowSlack": 0,
+          "tests": 3360,
+          "pool": [
+            0,
+            0
+          ],
+          "poolLengths": [
+            [],
+            []
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 12,
+          "G4": 22,
+          "allowSlack": 0,
+          "tests": 3360,
+          "pool": [
+            0,
+            0
+          ],
+          "poolLengths": [
+            [],
+            []
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 12,
+          "G4": 23,
+          "allowSlack": 1,
+          "tests": 10434,
+          "pool": [
+            12,
+            14
+          ],
+          "poolLengths": [
+            [
+              0,
+              1,
+              3,
+              4
+            ],
+            [
+              0,
+              1,
+              3,
+              4,
+              6
+            ]
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 13,
+          "G4": 5,
+          "allowSlack": 0,
+          "tests": 2082,
+          "pool": [
+            4,
+            1,
+            0
+          ],
+          "poolLengths": [
+            [
+              2
+            ],
+            [
+              5
+            ],
+            []
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 13,
+          "G4": 12,
+          "allowSlack": 0,
+          "tests": 2376,
+          "pool": [
+            0,
+            7,
+            7
+          ],
+          "poolLengths": [
+            [],
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 13,
+          "G4": 13,
+          "allowSlack": 0,
+          "tests": 5040,
+          "pool": [
+            0,
+            0,
+            0
+          ],
+          "poolLengths": [
+            [],
+            [],
+            []
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 13,
+          "G4": 13,
+          "allowSlack": 2,
+          "tests": 8577,
+          "pool": [
+            15,
+            11,
+            11
+          ],
+          "poolLengths": [
+            [
+              0,
+              1,
+              3,
+              4
+            ],
+            [
+              0,
+              1,
+              3,
+              4,
+              6
+            ],
+            [
+              0,
+              1,
+              3,
+              4,
+              6
+            ]
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 13,
+          "G4": 33,
+          "allowSlack": 0,
+          "tests": 2376,
+          "pool": [
+            8,
+            1,
+            1
+          ],
+          "poolLengths": [
+            [
+              2
+            ],
+            [
+              5
+            ],
+            [
+              5
+            ]
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 13,
+          "G4": 36,
+          "allowSlack": 0,
+          "tests": 2082,
+          "pool": [
+            4,
+            5,
+            6
+          ],
+          "poolLengths": [
+            [
+              2
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 13,
+          "G4": 37,
+          "allowSlack": 0,
+          "tests": 5040,
+          "pool": [
+            0,
+            0,
+            0
+          ],
+          "poolLengths": [
+            [],
+            [],
+            []
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 13,
+          "G4": 37,
+          "allowSlack": 2,
+          "tests": 8577,
+          "pool": [
+            14,
+            10,
+            8
+          ],
+          "poolLengths": [
+            [
+              0,
+              1,
+              3,
+              4
+            ],
+            [
+              0,
+              1,
+              3,
+              4
+            ],
+            [
+              0,
+              1,
+              3,
+              6
+            ]
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 13,
+          "G4": 44,
+          "allowSlack": 0,
+          "tests": 5040,
+          "pool": [
+            0,
+            0,
+            0
+          ],
+          "poolLengths": [
+            [],
+            [],
+            []
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 13,
+          "G4": 44,
+          "allowSlack": 2,
+          "tests": 8577,
+          "pool": [
+            9,
+            13,
+            13
+          ],
+          "poolLengths": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              3,
+              4,
+              6
+            ],
+            [
+              0,
+              1,
+              3,
+              4,
+              6
+            ]
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 15,
+          "G4": 4,
+          "allowSlack": 0,
+          "tests": 752,
+          "pool": [
+            4,
+            4,
+            0,
+            5
+          ],
+          "poolLengths": [
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [],
+            [
+              2,
+              5
+            ]
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        }
+      ]
+    },
+    "30": {
+      "records": 27,
+      "unique": 9,
+      "survivors": [],
+      "checks": [
+        {
+          "G2": 3,
+          "G4": 23,
+          "allowSlack": 0,
+          "tests": 5900,
+          "pool": [
+            0,
+            0
+          ],
+          "poolLengths": [
+            [],
+            []
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 3,
+          "G4": 53,
+          "allowSlack": 0,
+          "tests": 5900,
+          "pool": [
+            0,
+            0
+          ],
+          "poolLengths": [
+            [],
+            []
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 7,
+          "G4": 7,
+          "allowSlack": 1,
+          "tests": 7803,
+          "pool": [
+            17,
+            17,
+            17
+          ],
+          "poolLengths": [
+            [
+              0,
+              1,
+              3,
+              4,
+              6,
+              7
+            ],
+            [
+              0,
+              1,
+              3,
+              4,
+              6,
+              7
+            ],
+            [
+              0,
+              1,
+              3,
+              4,
+              6,
+              7
+            ]
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 11,
+          "G4": 52,
+          "allowSlack": 1,
+          "tests": 7803,
+          "pool": [
+            17,
+            17,
+            17
+          ],
+          "poolLengths": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 12,
+          "G4": 15,
+          "allowSlack": 0,
+          "tests": 5900,
+          "pool": [
+            0,
+            0
+          ],
+          "poolLengths": [
+            [],
+            []
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 12,
+          "G4": 23,
+          "allowSlack": 0,
+          "tests": 5900,
+          "pool": [
+            0,
+            0
+          ],
+          "poolLengths": [
+            [],
+            []
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 13,
+          "G4": 13,
+          "allowSlack": 1,
+          "tests": 8577,
+          "pool": [
+            15,
+            11,
+            11
+          ],
+          "poolLengths": [
+            [
+              0,
+              1,
+              3,
+              4
+            ],
+            [
+              0,
+              1,
+              3,
+              4,
+              6
+            ],
+            [
+              0,
+              1,
+              3,
+              4,
+              6
+            ]
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 13,
+          "G4": 37,
+          "allowSlack": 1,
+          "tests": 8577,
+          "pool": [
+            14,
+            10,
+            8
+          ],
+          "poolLengths": [
+            [
+              0,
+              1,
+              3,
+              4
+            ],
+            [
+              0,
+              1,
+              3,
+              4
+            ],
+            [
+              0,
+              1,
+              3,
+              6
+            ]
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 13,
+          "G4": 44,
+          "allowSlack": 1,
+          "tests": 8577,
+          "pool": [
+            9,
+            13,
+            13
+          ],
+          "poolLengths": [
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              3,
+              4,
+              6
+            ],
+            [
+              0,
+              1,
+              3,
+              4,
+              6
+            ]
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        }
+      ]
+    },
+    "31": {
+      "records": 15,
+      "unique": 5,
+      "survivors": [],
+      "checks": [
+        {
+          "G2": 7,
+          "G4": 7,
+          "allowSlack": 0,
+          "tests": 4674,
+          "pool": [
+            0,
+            0,
+            0
+          ],
+          "poolLengths": [
+            [],
+            [],
+            []
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 11,
+          "G4": 52,
+          "allowSlack": 0,
+          "tests": 4674,
+          "pool": [
+            5,
+            5,
+            5
+          ],
+          "poolLengths": [
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 13,
+          "G4": 13,
+          "allowSlack": 0,
+          "tests": 5040,
+          "pool": [
+            0,
+            0,
+            0
+          ],
+          "poolLengths": [
+            [],
+            [],
+            []
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 13,
+          "G4": 37,
+          "allowSlack": 0,
+          "tests": 5040,
+          "pool": [
+            0,
+            0,
+            0
+          ],
+          "poolLengths": [
+            [],
+            [],
+            []
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        },
+        {
+          "G2": 13,
+          "G4": 44,
+          "allowSlack": 0,
+          "tests": 5040,
+          "pool": [
+            0,
+            0,
+            0
+          ],
+          "poolLengths": [
+            [],
+            [],
+            []
+          ],
+          "joint": 0,
+          "survivors": [],
+          "count": 0
+        }
+      ]
+    }
+  }
+}

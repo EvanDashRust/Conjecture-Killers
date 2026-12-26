@@ -1,5 +1,10 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · physical length rates on a weighted line
+
+[Stationary price rates](work/astra63/stationary_price_rates.md) gives the full inner physical grid for a comparison line with integrable linear maximum lengths and finite exterior components. The proof splits the price between two extremal paths, retaining a short interval for exact residue changes. A crossing component is excluded from every chosen return. This lets the earlier foot-phase contradiction apply to a line chosen by bounded weights. [No geodesic localization](work/astra63/no_geodesic_localization.md) now excludes (L) even on a positive fraction of any comparable geodesic under the embedded order and sublinear losses hypotheses. Written deductions, no new kernel checks. Use the escaping sections of [geodesic weak pieces](work/astra63/geodesic_weak.md) with the infimum asymptotic maximum-to-distance ratio in place of the factor two. The difficulty is the case of two exits on opposite sides of the entry.
+
+
 ## 26 December · Forbidding one specified edge in every simultaneous test
 
 [Single avoidance](work/astra63/signed_single_avoidance.md) gives one fractional family of balanced simple circuits with edge load at most 6375 that pays at least one for **every feasible binary linear test with any one forbidden edge**. This includes each individually possible trivalent turn and a use test with one distant conflict. [Terminal disagreement](work/astra63/terminal_disagreement.md) keeps two opposite-colored odd columns connected in an induced subgraph omitting the designated column with probability at least 1/64. Written proofs with independent reading and separate [finite checks](work/astra63/terminal_disagreement_check.txt) of the two-forest and partition steps. No Lean verification.

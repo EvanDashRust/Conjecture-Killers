@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 243: occurrence-level center transversals reduce the long odd-circle threshold from 32,000 to 119 and extend fourfold descent to mixed paths. Unrestricted #64 open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 244: exact Eulerian-carrier affine cycle merger and forced compatible carriers through an auxiliary cubic matching, excluding eleven full six-port types and mixed 3/4/6 decompositions. Unrestricted #64 open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 244 written argument](Pass-244.md), [finite replay](EulerCarrier244.js), [receipts](EulerCarrier244Results.json).
 - [Pass 243 written argument](Pass-243.md), [finite replay](CenterTransversal243.js), [receipts](CenterTransversal243Results.json).
 - [Pass 243 addendum: actual branching sites](Pass-243-Addendum.md), [branch replay](BranchTransversal243.js), [receipts](BranchTransversal243Results.json).
 - [Pass 242 written argument](Pass-242.md), [finite replay](CycleAbsorption242.js), [receipts](CycleAbsorption242Results.json).

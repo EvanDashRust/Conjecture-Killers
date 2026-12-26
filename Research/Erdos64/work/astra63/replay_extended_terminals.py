@@ -89,7 +89,7 @@ def sources():
 def main():
     p=ArgumentParser(description=__doc__)
     p.add_argument('--part',choices=['ordinary','subcubic','spare','all'],default='all')
-    p.add_argument('--through',type=int,default=16,
+    p.add_argument('--through',type=int,default=19,
                    help='last spare row only, from 2 through 19')
     p.add_argument('--cxx',default='g++')
     p.add_argument('--zig',action='store_true',help='use c++ subcommand')

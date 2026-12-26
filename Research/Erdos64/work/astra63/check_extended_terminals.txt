@@ -1,7 +1,7 @@
 Python 3.14.7
 closed maxima 20 22 calls 4206342 largest order 88
 closed maxima 2 27 calls 1792050 largest order 28
-three sockets calls 632169 largest order 53 completions 31 table size 48
+three sockets calls 14899872 largest order 78 completions 31 table size 48
 order 3 degrees [2, 2, 2] port distances (1, 1, 1) cycles (3,)
 order 7 degrees [2, 2, 2, 3, 3, 3, 3] port distances (2, 2, 3) cycles (3, 5, 6, 7)
 order 7 degrees [2, 2, 2, 3, 3, 3, 3] port distances (2, 2, 2) cycles (3, 5, 6)

@@ -144,7 +144,7 @@ def verify():
     table={(4,2,1)}
     pos=sp+1
     visits=largest=0
-    for b in range(2,17):
+    for b in range(2,20):
         for flag in range(2):
             if flag and b in {3,7,15}:
                 continue

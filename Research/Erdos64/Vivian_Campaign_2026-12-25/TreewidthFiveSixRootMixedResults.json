@@ -1,0 +1,31 @@
+{
+  "ordinaryStates": 98,
+  "sixActiveDegreeOneTwo": 58,
+  "types": [
+    32,
+    36,
+    39,
+    65,
+    73,
+    74,
+    78,
+    80,
+    81,
+    86,
+    87,
+    88,
+    89,
+    90,
+    93,
+    96,
+    97
+  ],
+  "contactPairs": 153,
+  "safe": 1427,
+  "badContacts": 0,
+  "example": [],
+  "uniqueMenus": 73,
+  "pairSums": 374,
+  "pairChecks": 70125,
+  "badSum": null
+}

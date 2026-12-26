@@ -1,0 +1,5 @@
+mask against single depth 491520
+full attached tree states 13
+girth at least 12 [(9, 9), (16, 13), (38, 27), (73, 64), (135, 91), (107, 44), (58, 21), (29, 6), (6, 3), (2, 1), (0, 0)]
+no 14-cycle [(9, 9), (16, 13), (38, 28), (76, 74), (158, 64), (68, 9), (7, 0)]
+PASS. Finite propagation only.

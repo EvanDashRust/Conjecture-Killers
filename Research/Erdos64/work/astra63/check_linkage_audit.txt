@@ -1,0 +1,19 @@
+all labelled five-site graphs, two terminal sets
+  Q meets retained separator 606008
+  charged old private part 2327
+  nonempty losses 115292
+  old parts charged to Q 2016
+  placements 1049576
+  retained nonterminal side 115292
+  return loss after cuts 103482
+  two-label-budget sides 96892
+larger sampled graphs
+  Q meets retained separator 903
+  charged old private part 274
+  nonempty losses 2577
+  old parts charged to Q 201
+  placements 6000
+  retained nonterminal side 2577
+  return loss after cuts 1078
+  two-label-budget sides 1299
+PASS. Recomputed-core accounting only.

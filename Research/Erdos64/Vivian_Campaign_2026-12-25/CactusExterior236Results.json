@@ -1,0 +1,97 @@
+{
+  "cactusForests": {
+    "graphs": 5000,
+    "vertices": 764823,
+    "blocks": 210956,
+    "cycles": 163813,
+    "leafBlocks": 61003,
+    "triangles": 21227,
+    "scales4Leaf": 43012,
+    "chainGroups": 17790,
+    "scales4Chain": 17760,
+    "scales8Chain": 30,
+    "maxCycleCount": 96,
+    "maxEssential": 55,
+    "maxChain": 19,
+    "complexBlocks": 0,
+    "complexLeaves": 0,
+    "rankTotal": 163813,
+    "abstractBoundTests": 5000
+  },
+  "mixedBlockForests": {
+    "graphs": 5000,
+    "vertices": 886448,
+    "blocks": 210902,
+    "cycles": 136222,
+    "leafBlocks": 60866,
+    "triangles": 17768,
+    "scales4Leaf": 36834,
+    "chainGroups": 11141,
+    "scales4Chain": 11122,
+    "scales8Chain": 19,
+    "maxCycleCount": 87,
+    "maxEssential": 61,
+    "maxChain": 16,
+    "complexBlocks": 35360,
+    "complexLeaves": 9048,
+    "rankTotal": 206942,
+    "abstractBoundTests": 5000
+  },
+  "localChainCases": {
+    "long": 1219,
+    "pair": 84,
+    "triple": 648,
+    "pairExamples": {
+      "0": 2,
+      "1": 0,
+      "2": 2,
+      "3": 2,
+      "4": 2,
+      "5": 2,
+      "6": 2,
+      "7": 2,
+      "8": 2,
+      "9": 2,
+      "10": 2,
+      "11": 2,
+      "12": 2,
+      "13": 2,
+      "14": 2,
+      "15": 2,
+      "16": 2,
+      "17": 2,
+      "18": 2,
+      "19": 2,
+      "20": 2
+    }
+  },
+  "circularWords": {
+    "tested": 9828,
+    "survivors": {
+      "3": 6,
+      "4": 0,
+      "5": 30,
+      "6": 0,
+      "7": 0,
+      "8": 0
+    },
+    "examples": {
+      "3": [
+        2,
+        1,
+        0
+      ],
+      "4": null,
+      "5": [
+        2,
+        1,
+        1,
+        0,
+        0
+      ],
+      "6": null,
+      "7": null,
+      "8": null
+    }
+  }
+}

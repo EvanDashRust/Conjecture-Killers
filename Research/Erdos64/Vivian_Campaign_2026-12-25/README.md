@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 235: exact binary moment algebra, series/parallel response elimination, and strict incidence-rank vanishing test for branched trace supports. Unrestricted #64 open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 236: effective finite order ceiling for cactus and bounded complex-block excess exteriors; three-hub pseudoforest cap 31 with terminal-free pure cycles excluded. Unrestricted #64 open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 236 written argument](Pass-236.md), [finite replay](CactusExterior236.js), [receipts](CactusExterior236Results.json).
 - [Pass 235 written argument](Pass-235.md), [finite replay](TraceMoments235.js), [receipts](TraceMoments235Results.json).
 - [Pass 235 addendum: local bit-union vanishing](Pass-235-Addendum.md), [replay](BitUnion235.js), [receipts](BitUnion235Results.json).
 - [Pass 234 written argument](Pass-234.md), [finite replay](FeedbackRank234.js), [receipts](FeedbackRank234Results.json).

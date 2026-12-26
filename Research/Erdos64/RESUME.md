@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · threefold detour comparison
+
+[Geodesic threefold](work/astra63/geodesic_threefold.md) gives \(b\ge(3-o(1))d\) for the embedded dyadic-free class of order at most N with \(O(d^{1-\delta})\) incidence losses. Written, separately read under the earlier inputs. No new formal replay. Any finite asymptotic lower envelope \(\lambda\) now forces a two-connected three-contact W with all three terminal pairs near \(\lambda\), a central u almost between v,w, and **every** cycle through v,w shorter than their maximum simple path by at least \(d(v,w)-o(d(v,w))\). Adding a two-edge v,w return still opens no dyadic.
+
+Seek exact interpolation on this particular v,w pair. The near-minimum comparison can be used on smaller physical pieces. A necessary next check is whether positive mass can be carried by very large straddling intervals, and whether tiny pieces can supply a gap-free grid with uniformly negligible end loss. A finite cutoff and unrestricted closure remain outstanding.
+
+
 ## 26 December · physical length rates on a weighted line
 
 [Stationary price rates](work/astra63/stationary_price_rates.md) gives the full inner physical grid for a comparison line with integrable linear maximum lengths and finite exterior components. The proof splits the price between two extremal paths, retaining a short interval for exact residue changes. A crossing component is excluded from every chosen return. This lets the earlier foot-phase contradiction apply to a line chosen by bounded weights. [No geodesic localization](work/astra63/no_geodesic_localization.md) now excludes (L) even on a positive fraction of any comparable geodesic under the embedded order and sublinear losses hypotheses. Written deductions, no new kernel checks. Use the escaping sections of [geodesic weak pieces](work/astra63/geodesic_weak.md) with the infimum asymptotic maximum-to-distance ratio in place of the factor two. The difficulty is the case of two exits on opposite sides of the entry.

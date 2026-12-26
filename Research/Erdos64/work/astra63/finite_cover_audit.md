@@ -1,0 +1,43 @@
+# Independent finite review of the cover and the support count
+
+I reviewed the specified checkout versions of [the double cover](double_cover.md) (c45af54e), [even support weights](dyadic_support.md) (630fac5) and the adjacent [exact trace detector](support_trace_product.md) (ac1e549). This is a written audit under the stated finite comparisons. It uses no growing minimum.
+
+**Verdict.** The simultaneous low-column discard, component rank comparison, odd-pair distance and median test hold with the scopes below. The original borderline assertion for the witness count required a qualification about zero. The [corrected text](https://github.com/EvanDashRust/Conjecture-Killers/commit/03c818e91abaca21429e9baef41d6ed2f2ea074f) includes that qualification and the explicit control. The support count, even when strengthened significantly, cannot by itself force a single circuit at either tested weight. The examples here still have other physical powers or additional bivalents.
+
+## Cover checks
+
+* At either order minimum, connectedness follows by keeping any component. For rank, take the connected minimum with order minimized second. The paired graph need not be connected. After pruning, use one surviving component K at a time. For its surviving columns every incident edge uses one actual incidence in that column role. Hence \(\deg_K x\le\deg_G x\), and the sum of the degree excesses over two bounds its connected rank by the original rank. The order bound \((2n+k)/3<n\) breaks a tie. No estimate of the rank of the whole double cover is used. The incidence packing and forest comparisons spending **two** deficiencies require the two-defect convention, including in the rank variant. A one-defect rank minimum by itself does not justify spending two.
+* After the row trim, discarding columns of degree at most two removes at most \(2(n-u)\) incidences from \(3n-b\). Erasing at most \(2k-b-1\) more still leaves at least \(n+2u-2k+1\). The free columns are chosen after these erasures. Two nonadjacent free vertices in the paired graph cannot alone support an edge. With one leaf removed its neighbor loses at most one degree. With two leaves at a common neighbor at worst that neighbor becomes a leaf and its removal costs just one more bivalent. In the other cases at most two bivalents are left. An originally active nonfree vertex had at least three distinct neighbors, so the surviving graph is nonempty.
+* For any five columns all of whose pairs share a row, uniqueness follows from square exclusion. A triple on those columns uses three pairs. Two such triples on five names meet exactly once, so a third would have to include a used pair. Each spoils only two of the five four-subsets. A remaining four-subset has six different pair rows, giving eight in the cover. This test is safe with parallels between roles. If there are fewer than five surviving columns **before** extra erasures, the small-case argument works as stated. At four the two internal pair rows of a physical four-vertex path give its two diagonals, leaving the four perimeter pairs outside U.
+* In the general incidence threshold with at least five columns, the n row charge can be replaced by the number v of **nonempty** rows. An empty row costs no degree in the polynomial. A singleton row can be deleted with its sole incidence, keeping \(e-v-2u\) unchanged. Deleting a column with at most two incidences cannot lower this quantity. This gives a useful iterative trimming convention up to the last stage with at least five columns. The original proof's isolated argument for four columns uses full stars and the pre-erasure equality. It need not apply to a general trimmed subgraph.
+* Two different occurrences of a name have opposite roles and therefore odd separation. An innermost interval between such occurrences cannot have a repeated name inside. For a noncrossing pair take the two disjoint position intervals before passing to innermost pairs. Each new cycle has a vertex name whose two occurrences were both spent there, so the cycles differ. The two unused gaps are both walks between them and each pays the minimum distance. With all chords crossing, splitting at one gives two simple odd cycles. They cannot be identical because equal lengths would force the even length D. These arguments establish the distance inequality with distance in the actual used-edge graph. They do not give disjoint physical cycles.
+* At degree at most three, the two visits to a repeated name must share an incident edge. Such an edge uses both lifts and its two endpoints both repeat. A ring of doubled edges would exhaust the walk on one physical cycle. A simple lift going twice around that cycle needs the physical cycle odd, whereas D is even. Thus the doubled edges form paths and there are at least two repeated names. For a forest column set S with syndrome of weight at most two, this forces a nontrivial induced path with the two odd rows as its ends. Only internal path vertices can repeat. The median of any three hypothesized equal-label vertices belongs to all three selections, contradicting their binary sum zero. The private-row variant is legitimate because the added rows are all discarded before building the physical projection and none of the selected columns can disappear.
+
+The [forest matching refinement](forest_label_matching.md) reduces the number of possible duplicate pairs by checking every side branch of an eligible path. Its [checker](check_cover_audit.py) also gives physical examples with even endpoint distance and with two distinct duplicate pairs in the same tree.
+
+## Even support and the exact detector
+
+For the connected deletion the total rank loss of a nonempty proper prefix S is
+\[
+   \sum_{v\in S}d(v)-|E(S)|-|S|+1-\#\mathrm{components}(G-S).
+\]
+Connectedness of S gives the advertised upper bound. In the overshoot case the last vertex already lost an edge unless S is empty. The discarded excess can therefore be charged using the stated inequality. The only negative local terms are bivalents, of which the prefix captures at least one if any exist. The resulting loss bound \(2r-3p+\max(0,b-1)\le r-p\) uses \(r\le2p-1\) and \(b\le2\). The retained graph can be disconnected.
+
+The binary indicator has degree at most \(p-1\), or \(p-2\) on the even-cardinality subspace. The maximum-degree monomial argument yields the asserted counts. In the robust form the constraints must be **linear** over the binary field. For deletion of a nonbridge at rank p the parity calculation correctly counts spanning forests avoiding that edge, since the remaining \(p-1\) selected coordinate forms are independent exactly when their deletion kills the entire residual cycle space.
+
+At the borderline \(\rho=p-2\), the determinant ensures an odd count on every coset **including the zero word** where applicable. On the three arms \(0,2,3,1\), \(0,4,5,1\), \(0,6,7,1\) and additional edges 24 and 35, the nondegenerate two-space of unions of arm pairs has weights \(0,6,6,6\). The whole even-cardinality space has dimension three and alternating rank two. The other coset has weights \(4,6,8,8\). The precise conclusion is that the zero fiber may have no nonempty witness. This does not affect the spanning assertion at \(\rho\ge p\).
+
+I also checked the detector's separation of circuits from even supports. In the square-zero derivative identity, the two disjoint words complement one another inside the target support. Unit coordinates must first be split off as stated. The adjugate expansion isolates a basis in a zero hyperplane, and its complement in the graphic case has cycle-space dimension one and n edges on n vertices, hence is connected. The first translated derivative at a bicyclic complement counts the length of the other cycle or of the omitted theta arm modulo two, as claimed. Neither detector asserts nonvanishing for a generic even word of power weight.
+
+See [the moment bound and obstruction family](witness_moments.md). They strengthen the affine counts and give 2-connected cubic bipartite graphs at every scale \(p\ge16\) with full spanning, the untrimmed weight cap and no simple cycle at p or \(2p\). The graphs do have physical squares. Thus they test an inference about selected weights, without refuting the unrestricted conjecture.
+
+## Reproduction
+
+Run the two standalone scripts with assertions enabled.
+
+~~~sh
+python -B check_cover_audit.py
+python -B check_witness_moments.py
+~~~
+
+[Forest and zero-fiber receipt](check_cover_audit.txt) · [Moment and cubic graph receipt](check_witness_moments.txt). The tests concern only the displayed finite calculations. No exhaustive graph-order claim is made.

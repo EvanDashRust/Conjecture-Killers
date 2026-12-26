@@ -1,0 +1,28 @@
+p q h 2 1 1 closed and matrix lower bounds 4 4 direct counts [4]
+p q h 2 2 2 closed and matrix lower bounds 14 16 direct counts [16]
+p q h 2 3 3 closed and matrix lower bounds 46 64 direct counts [64]
+p q h 2 4 4 closed and matrix lower bounds 146 256 direct counts [256]
+p q h 2 5 5 closed and matrix lower bounds 454 1024 direct counts [1024]
+p q h 4 1 0 closed and matrix lower bounds 1 1 direct counts [1, 3]
+p q h 4 2 1 closed and matrix lower bounds 6 6 direct counts [10, 6]
+p q h 4 3 2 closed and matrix lower bounds 26 28 direct counts [28, 36]
+p q h 4 4 3 closed and matrix lower bounds 98 120 direct counts [136, 120]
+p q h 4 5 4 closed and matrix lower bounds 342 496 direct counts [496, 528]
+p q h 8 3 0 closed and matrix lower bounds 1 1 direct counts [1, 27, 27, 9]
+p q h 8 4 1 closed and matrix lower bounds 10 10 direct counts [82, 108, 54, 12]
+p q h 8 5 2 closed and matrix lower bounds 62 66 direct counts [406, 270, 90, 258]
+moment checks 5718
+two-connected cubic bipartite n, r, p, rho 38 20 16 16
+lengths 4, 6 and every even price from 18 to 26
+counts at p and 2p 10575 190320
+explicit spanning family of dimension 20
+two-connected cubic bipartite n, r, p, rho 92 47 32 34
+lengths 4, 6 and every even price from 42 to 62
+counts at p and 2p 4232889375 8378121002340
+two-connected cubic bipartite n, r, p, rho 182 92 64 64
+lengths 4, 6 and every even price from 82 to 122
+counts at p and 2p 125497172732668207875 140336365653570436518880080
+two-connected cubic bipartite n, r, p, rho 380 191 128 130
+lengths 4, 6 and every even price from 170 to 254
+counts at p and 2p 1227534176607577093429493393646377131323375 44667167293093361518183025549180999606839532715826049796
+PASS. Finite controls only.

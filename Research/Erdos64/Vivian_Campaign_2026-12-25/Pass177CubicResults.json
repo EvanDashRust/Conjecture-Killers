@@ -1,0 +1,466 @@
+{
+  "first": {
+    "skippedRows": 0,
+    "skippedPairs": 0,
+    "dead": 0,
+    "cspNodes": 652857,
+    "pairConflictPrunes": 521499,
+    "assignmentDuplicates": 7418,
+    "fourConflictPrunes": 6521,
+    "k": 6,
+    "target": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "prefixStates": 0,
+    "startExpanded": 0,
+    "expanded": 379,
+    "states": 10162,
+    "pairs": 72018,
+    "pairCuts": 255075,
+    "countRejected": 162913,
+    "allHallRejected": 68621,
+    "variantPairs": 114464,
+    "screenedVariantGroups": 0,
+    "duplicate": 0,
+    "cycle": 0,
+    "accepted": 114464,
+    "new": 10161,
+    "dominated": 104303,
+    "byCut": {
+      "3": 5,
+      "4": 60,
+      "5": 813,
+      "6": 9284
+    },
+    "stopped": "time cap",
+    "complete": false,
+    "zero": null,
+    "hallHits": 3954831,
+    "hallMisses": 1817231,
+    "index": {
+      "queries": 71886,
+      "postings": 153058,
+      "variantChecks": 153058,
+      "indexedVariants": 10162,
+      "indexedStates": 10162,
+      "histReject": 0,
+      "domainReject": 80164,
+      "searchNodes": 461466,
+      "wordVisits": 4298123,
+      "wordIntersections": 31018619,
+      "capacity": 65536
+    },
+    "internedSignatures": 5349
+  },
+  "firstRaw": {
+    "states": 10162,
+    "maxOrder": 28,
+    "strict": 0,
+    "certificates": []
+  },
+  "firstCaps": {
+    "states": 10162,
+    "atlas": {
+      "3": {
+        "1:0": 1,
+        "3:3": 1
+      },
+      "4": {
+        "1:0": 1,
+        "2:1": 3,
+        "3:3": 6
+      },
+      "5": {
+        "1:0": 1,
+        "2:1": 10,
+        "3:2": 15,
+        "3:3": 25
+      },
+      "6": {
+        "1:0": 1,
+        "2:0": 10,
+        "2:1": 25,
+        "3:2": 105,
+        "3:3": 90
+      }
+    },
+    "groups": {
+      "1:0": {
+        "tested": 10162,
+        "dup": 2628,
+        "pair": 7534,
+        "larger": 0,
+        "accept": 0
+      },
+      "3:3": {
+        "tested": 856250,
+        "dup": 66641,
+        "pair": 789609,
+        "larger": 0,
+        "accept": 0
+      },
+      "2:0": {
+        "tested": 92840,
+        "dup": 10304,
+        "pair": 82532,
+        "larger": 4,
+        "accept": 0
+      },
+      "2:1": {
+        "tested": 240410,
+        "dup": 29042,
+        "pair": 211364,
+        "larger": 4,
+        "accept": 0
+      },
+      "3:2": {
+        "tested": 987015,
+        "dup": 66010,
+        "pair": 921005,
+        "larger": 0,
+        "accept": 0
+      }
+    },
+    "survivors": [
+      {
+        "id": 19,
+        "cap": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "vertices": 2,
+        "edges": 0
+      },
+      {
+        "id": 19,
+        "cap": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "vertices": 2,
+        "edges": 0
+      },
+      {
+        "id": 19,
+        "cap": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "vertices": 2,
+        "edges": 0
+      },
+      {
+        "id": 19,
+        "cap": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "vertices": 2,
+        "edges": 0
+      },
+      {
+        "id": 19,
+        "cap": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "vertices": 2,
+        "edges": 1
+      },
+      {
+        "id": 19,
+        "cap": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "vertices": 2,
+        "edges": 1
+      },
+      {
+        "id": 19,
+        "cap": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "vertices": 2,
+        "edges": 1
+      },
+      {
+        "id": 19,
+        "cap": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "vertices": 2,
+        "edges": 1
+      }
+    ],
+    "accepts": []
+  },
+  "final": {
+    "skippedRows": 0,
+    "skippedPairs": 0,
+    "dead": 0,
+    "cspNodes": 186766,
+    "pairConflictPrunes": 84431,
+    "assignmentDuplicates": 977,
+    "fourConflictPrunes": 2701,
+    "k": 6,
+    "target": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "prefixStates": 10162,
+    "startExpanded": 379,
+    "expanded": 651,
+    "states": 12789,
+    "pairs": 140840,
+    "pairCuts": 507168,
+    "countRejected": 390573,
+    "allHallRejected": 105647,
+    "variantPairs": 39423,
+    "screenedVariantGroups": 0,
+    "duplicate": 0,
+    "cycle": 0,
+    "accepted": 39423,
+    "new": 2627,
+    "dominated": 36796,
+    "byCut": {
+      "3": 5,
+      "4": 62,
+      "5": 871,
+      "6": 11851
+    },
+    "stopped": "time cap",
+    "complete": false,
+    "zero": null,
+    "hallHits": 7138780,
+    "hallMisses": 4029738,
+    "index": {
+      "queries": 29393,
+      "postings": 169632,
+      "variantChecks": 169632,
+      "indexedVariants": 12789,
+      "indexedStates": 12789,
+      "histReject": 0,
+      "domainReject": 113628,
+      "searchNodes": 276439,
+      "wordVisits": 3551274,
+      "wordIntersections": 23758345,
+      "capacity": 65536
+    },
+    "internedSignatures": 10494
+  },
+  "caps": {
+    "states": 12789,
+    "atlas": {
+      "3": {
+        "1:0": 1,
+        "3:3": 1
+      },
+      "4": {
+        "1:0": 1,
+        "2:1": 3,
+        "3:3": 6
+      },
+      "5": {
+        "1:0": 1,
+        "2:1": 10,
+        "3:2": 15,
+        "3:3": 25
+      },
+      "6": {
+        "1:0": 1,
+        "2:0": 10,
+        "2:1": 25,
+        "3:2": 105,
+        "3:3": 90
+      }
+    },
+    "groups": {
+      "1:0": {
+        "tested": 12789,
+        "dup": 2862,
+        "pair": 9927,
+        "larger": 0,
+        "accept": 0
+      },
+      "3:3": {
+        "tested": 1088742,
+        "dup": 72605,
+        "pair": 1016137,
+        "larger": 0,
+        "accept": 0
+      },
+      "2:0": {
+        "tested": 118510,
+        "dup": 11252,
+        "pair": 107254,
+        "larger": 4,
+        "accept": 0
+      },
+      "2:1": {
+        "tested": 305171,
+        "dup": 31652,
+        "pair": 273515,
+        "larger": 4,
+        "accept": 0
+      },
+      "3:2": {
+        "tested": 1257420,
+        "dup": 71968,
+        "pair": 1185452,
+        "larger": 0,
+        "accept": 0
+      }
+    },
+    "survivors": [
+      {
+        "id": 19,
+        "cap": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "vertices": 2,
+        "edges": 0
+      },
+      {
+        "id": 19,
+        "cap": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "vertices": 2,
+        "edges": 0
+      },
+      {
+        "id": 19,
+        "cap": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "vertices": 2,
+        "edges": 0
+      },
+      {
+        "id": 19,
+        "cap": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "vertices": 2,
+        "edges": 0
+      },
+      {
+        "id": 19,
+        "cap": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "vertices": 2,
+        "edges": 1
+      },
+      {
+        "id": 19,
+        "cap": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "vertices": 2,
+        "edges": 1
+      },
+      {
+        "id": 19,
+        "cap": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "vertices": 2,
+        "edges": 1
+      },
+      {
+        "id": 19,
+        "cap": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "vertices": 2,
+        "edges": 1
+      }
+    ],
+    "accepts": []
+  },
+  "verify": {
+    "restored": 12789,
+    "largerCrossWitnesses": 8
+  }
+}

@@ -1,0 +1,5 @@
+cycle 5 patterns ['..DDW', '..WDD', '..WDW'] gcd counts [(1, 10), (3, 6)]
+cycle 6 patterns ['.DW.DW', '.WD.WD'] gcd counts [(0, 8), (2, 8), (4, 8)]
+six-cycle closures passed at all 18 tested exterior lengths
+bands 1 patterns 8 gcd counts [(1, 128)]
+bands 2 patterns 4 gcd counts [(1, 576)]

@@ -1,0 +1,6 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+TwoCuts.lean
+'Erdos64.TwoCuts.continueThrough' does not depend on any axioms
+'Erdos64.TwoCuts.obstruction' does not depend on any axioms
+'Erdos64.TwoCuts.chooseAccess' depends on axioms: [propext, Quot.sound]
+'Erdos64.TwoCuts.closeAtPower' depends on axioms: [propext, Quot.sound]

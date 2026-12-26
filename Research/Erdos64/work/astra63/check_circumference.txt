@@ -1,0 +1,10 @@
+c=27 option lists=46 row tests=261 literal additions=209970
+c=29 option lists=47 row tests=279 literal additions=250068
+c=30 option lists=49 row tests=290 literal additions=282320
+c=31 option lists=51 row tests=306 literal additions=302298
+c=33 option lists=53 row tests=339 literal additions=369084
+c=35 option lists=55 row tests=368 literal additions=438786
+c=37 option lists=55 row tests=382 literal additions=493198
+c=39 option lists=55 row tests=395 literal additions=553182
+root triple checks=91390
+PASS. Finite controls only.

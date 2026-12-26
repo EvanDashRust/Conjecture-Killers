@@ -1,0 +1,4 @@
+function orderFixed(P,S){
+ let lo=Array(S).fill(Infinity),hi=Array(S).fill(-Infinity);lo[0]=hi[0]=0;let rounds=0;for(;rounds<500;rounds++){let L=lo.slice(),H=hi.slice();for(let [a,b] of P.stars){L[b]=Math.min(L[b],lo[a]+1);H[b]=Math.max(H[b],hi[a]+1)}for(let [a,b,c] of P.joins){L[c]=Math.min(L[c],lo[a]+lo[b]);H[c]=Math.max(H[c],hi[a]+hi[b])}if(L.every((x,i)=>x===lo[i])&&H.every((x,i)=>x===hi[i])){rounds++;break}lo=L;hi=H}return{rounds,settled:rounds<500,states:S,reachable:lo.filter(Number.isFinite).length,unequal:lo.filter((v,i)=>v!==hi[i]).length,maxInterior:Math.max(...hi),lo,hi};
+}
+const fs=require("node:fs"),r=JSON.parse(fs.readFileSync(process.argv[2],"utf8")),q=r.closure||r;if(!q.complete||!q.productions)throw Error("need complete production closure output");console.log(JSON.stringify(orderFixed(q.productions,q.states),null,2));

@@ -30,3 +30,5 @@ node TriangleFreeTreewidthOrbitProfiles.js 6 > tw5.json
 node TreewidthFiveSixRootMixed.js tw5.json
 ```
 Results: [TreewidthFiveSixRootMixedResults.json](TreewidthFiveSixRootMixedResults.json).
+
+**Additional external-only family.** If it is explicitly assumed that no root-internal completion edges are used, six further types (70,77,82,85,92,95) can mix with the 17 internally blocked ones. In the pooled 23-type census, all 276 unordered type pairs give 2,647 surviving two-edge contacts; every survivor shares a root. There are 89 distinct menus, 424 distinct shifted pair-sum masks, and all 90,100 unordered pair-sum pairings contain a complementary sum 32. Therefore the same conflict-selection theorem excludes arbitrary external-only completion of these 23 types. For the six additional types internal edges are admissible and cannot be ruled out by this result. Replay with `node TreewidthFiveSixRootMixed.js tw5.json --extended`; [extended counts](TreewidthFiveSixRootExtendedResults.json).

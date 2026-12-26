@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 241: higher spanning-forest moments, affine Gram parity, low-rank degree drop, and canonical XOR at the power-support threshold. Unrestricted #64 open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 242: finite synthesis of affine even-support forcing and exact structural cycle absorption on pinned quotient circuits. Unrestricted #64 open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 242 written argument](Pass-242.md), [finite replay](CycleAbsorption242.js), [receipts](CycleAbsorption242Results.json).
 - [Pass 241 written argument](Pass-241.md), [finite replay](HigherMoments241.js), [receipts](HigherMoments241Results.json).
 - [Pass 240 written argument](Pass-240.md), [finite replay](FourHubLeafSlack240.js), [receipts](FourHubLeafSlack240Results.json).
 - [Pass 239 written argument](Pass-239.md), [finite replay](TwoDefectRotation239.js), [receipts](TwoDefectRotation239Results.json).

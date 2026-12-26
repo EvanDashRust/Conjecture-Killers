@@ -3,3 +3,4 @@ SideProjection.lean
 'Erdos64.SideProjection.grid' depends on axioms: [propext, Quot.sound]
 'Erdos64.SideProjection.run_and_grid' depends on axioms: [propext, Quot.sound]
 'Erdos64.SideProjection.hit_near_center' depends on axioms: [propext, Quot.sound]
+'Erdos64.SideProjection.recentered' depends on axioms: [propext, Quot.sound]

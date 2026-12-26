@@ -168,6 +168,40 @@ def integer_intervals():
     print("centering hypotheses",tests,"covered targets in full slices",targets)
 
 
+def large_run_starts():
+    # Each work ear has low price P, plus f on alternate ears.
+    # Every outgoing turn costs 1. Charge the closing routes separately.
+    # Use only integers, doubling centers to include half-integers.
+    fails_old = good = 0
+    for p,q in ((128,16384),(512,65536),(2048,262144)):
+        for f in (1,3,4,7):
+            center = [0]
+            for j in range(1,q+1):
+                center.append(center[-1]+2*(p+1)+(f if j%2==0 else 0))
+            from bisect import bisect_left
+            for side in (2*q,3*q,4*q):
+                assert 30*side<=center[-1] and side>q
+                for div in range(5,16):
+                    b = (div*center[-1]+49)//50
+                    for toll in (0,p//2,p):
+                        def exact(j):
+                            assert 0<j<q
+                            minimum = j*p+j-1+toll+side
+                            if b < minimum:
+                                return False
+                            rises,run = divmod(b-minimum,f)
+                            return (rises<=j//2 and 0<=run<f
+                                    and minimum+rises*f+run == b)
+                        old_index=bisect_left(center,2*b)
+                        new_index=bisect_left(center,2*(b-side))
+                        fails_old += not exact(old_index)
+                        assert 4*(2*p+2*f+2) <= (new_index//2)*f
+                        assert exact(new_index),(p,q,f,side,b,toll,new_index)
+                        good += 1
+    assert fails_old
+    print("large run starts",good,"uncorrected misses",fails_old,"recentered misses",0)
+
+
 if __name__ == '__main__':
     if not __debug__:
         raise RuntimeError("enable assertions")
@@ -175,3 +209,4 @@ if __name__ == '__main__':
     two_reserves()
     end_choices()
     integer_intervals()
+    large_run_starts()

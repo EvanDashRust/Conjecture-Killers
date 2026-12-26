@@ -74,9 +74,7 @@ Suppose then it lies at distance j from a in an ac strand of length A. There are
 \[
                         l=2j-A-w(ad) .
 \]
-Both c and d belong to the first band. Its clean internal strands cost at least three, so \(l\ge3\). Since \(A>j\) this forces \(j=5,A=6,w(ad)=1,l=3\). Thus \(q=3\). There is just one choice of d. If there were two, 2-connectivity of \(R-a\) would give a two-fan from c to the two d's and a connector between the arms avoiding c. The same crossed-total argument contradicts every d,c route having price three.
-
-The first band is a tree with just two arms to a. Its leaves must meet both terminals by simplicity and degree, so they are c,d. They are adjacent in that tree by \(l=3\), hence it has just two vertices. If there is another band, its interior connects the two distinct onward seam endpoints at cost at least three, giving an alternative of cost at least five between c and d. For a single band the two arms to b must sum to three and agree modulo three, impossible for positive lengths. This proves that all strands are clean.
+Both c and d belong to the first band. Its clean internal strands cost at least three, so \(l\ge3\). Since \(A>j\) this forces \(j=5,A=6,w(ad)=1,l=3\). Thus \(q=3\), since an internal first-band path has price divisible by q. But the two arms at a must then have equal lengths modulo three, whereas \(A=6\) and \(w(ad)=1\). This proves that all strands are clean.
 
 ## Closing the finite templates
 

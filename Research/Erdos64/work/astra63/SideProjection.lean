@@ -68,8 +68,23 @@ theorem hit_near_center (l : List Int) (f base target arc err : Int)
     ∃ s r, Pays f l s ∧ 0 ≤ r ∧ r < f ∧ base+s+r = target := by
   exact run_and_grid l f base target hf (by omega) (by omega)
 
+/-- Fix the sum s of the two side-run starts before choosing the arc.
+Only the residual target and the routing cost enter the error test. -/
+theorem recentered (l : List Int) (f s toll target arc err : Int)
+    (hf : 0 < f)
+    (left : 2*(target-s) - err ≤ arc)
+    (right : arc ≤ 2*(target-s) + err)
+    (slack₁ : arc - err ≤ 2*(toll+l.sum) + (l.length : Int)*f)
+    (slack₂ : 2*(toll+l.sum) + (l.length : Int)*f ≤ arc + err)
+    (room : 2*err ≤ (l.length : Int)*f) :
+    ∃ z r, Pays f l z ∧ 0 ≤ r ∧ r < f ∧ s+toll+z+r = target := by
+  obtain ⟨z,r,paid,lo,hi,hit⟩ :=
+    hit_near_center l f toll (target-s) arc err hf left right slack₁ slack₂ room
+  exact ⟨z,r,paid,lo,hi,by omega⟩
+
 end Erdos64.SideProjection
 
 #print axioms Erdos64.SideProjection.grid
 #print axioms Erdos64.SideProjection.run_and_grid
 #print axioms Erdos64.SideProjection.hit_near_center
+#print axioms Erdos64.SideProjection.recentered

@@ -1,0 +1,192 @@
+{
+  "control": {
+    "cspNodes": 1317,
+    "pairConflictPrunes": 0,
+    "assignmentDuplicates": 0,
+    "fourConflictPrunes": 0,
+    "k": 4,
+    "target": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "prefixStates": 0,
+    "startExpanded": 0,
+    "expanded": 151,
+    "states": 151,
+    "pairs": 11476,
+    "pairCuts": 33698,
+    "countRejected": 27663,
+    "allHallRejected": 5801,
+    "variantPairs": 522,
+    "screenedVariantGroups": 0,
+    "duplicate": 0,
+    "cycle": 0,
+    "accepted": 522,
+    "new": 149,
+    "dominated": 373,
+    "byCut": {
+      "3": 5,
+      "4": 146
+    },
+    "stopped": null,
+    "complete": true,
+    "zero": null,
+    "hallHits": 77027,
+    "hallMisses": 6158,
+    "index": {
+      "queries": 367,
+      "postings": 4079,
+      "variantChecks": 243,
+      "indexedVariants": 151,
+      "indexedStates": 151,
+      "histReject": 1900,
+      "domainReject": 19,
+      "searchNodes": 1111
+    },
+    "internedSignatures": 604
+  },
+  "independent": {
+    "a": {
+      "states": 151,
+      "derivations": 149,
+      "leaves": 2,
+      "masks": 20402,
+      "tuples": 2059771,
+      "variants": 922002,
+      "duplicate": 619,
+      "cycle": 920861,
+      "accepted": 522,
+      "missing": 0,
+      "zero": 0,
+      "covered": 522
+    },
+    "b": [
+      {
+        "d": 6,
+        "target": [
+          4,
+          8,
+          16,
+          32
+        ],
+        "checked": 80,
+        "masks": 6080,
+        "tuples": 4706299,
+        "added": 4948
+      },
+      {
+        "d": 8,
+        "target": [
+          3,
+          4,
+          8,
+          16
+        ],
+        "checked": 40,
+        "masks": 30560,
+        "tuples": 6929389,
+        "added": 23382
+      }
+    ]
+  },
+  "priorRawScan": {
+    "states": 16001,
+    "dead": 669,
+    "verified": 669
+  },
+  "unsaturatedContextScan": {
+    "states": 16001,
+    "edges": 823,
+    "verified": 823,
+    "dead": 818,
+    "strictRawNonCover": 159
+  },
+  "saturatedScan": {
+    "states": 16001,
+    "edges": 1074,
+    "verified": 1074,
+    "strictRawNonCover": 416,
+    "dead": 1061,
+    "byCut": {
+      "3": 1,
+      "4": 13,
+      "5": 205,
+      "6": 842
+    },
+    "ms": 33120,
+    "index": {
+      "queries": 16001,
+      "postings": 21809228,
+      "variantChecks": 159727,
+      "indexedVariants": 16001,
+      "indexedStates": 16001,
+      "histReject": 10601216,
+      "domainReject": 135669,
+      "searchNodes": 95539
+    }
+  },
+  "mixed": {
+    "skippedRows": 0,
+    "skippedPairs": 256,
+    "dead": 1061,
+    "cspNodes": 121604,
+    "pairConflictPrunes": 68944,
+    "assignmentDuplicates": 581,
+    "fourConflictPrunes": 201,
+    "k": 6,
+    "target": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "prefixStates": 16001,
+    "startExpanded": 200,
+    "expanded": 285,
+    "states": 21001,
+    "pairs": 20482,
+    "pairCuts": 72540,
+    "countRejected": 36905,
+    "allHallRejected": 28409,
+    "variantPairs": 28012,
+    "screenedVariantGroups": 0,
+    "duplicate": 0,
+    "cycle": 0,
+    "accepted": 28012,
+    "new": 5000,
+    "dominated": 23012,
+    "byCut": {
+      "3": 6,
+      "4": 141,
+      "5": 2275,
+      "6": 18579
+    },
+    "stopped": "state cap",
+    "complete": false,
+    "zero": null,
+    "hallHits": 1552721,
+    "hallMisses": 208694,
+    "index": {
+      "queries": 20493,
+      "postings": 33162725,
+      "variantChecks": 579462,
+      "indexedVariants": 21001,
+      "indexedStates": 21001,
+      "histReject": 18450552,
+      "domainReject": 475277,
+      "searchNodes": 408843
+    },
+    "internedSignatures": 1770
+  },
+  "verification": {
+    "restored": 21001,
+    "base": 16001,
+    "added": 5000,
+    "verifiedCoverMaps": 1074,
+    "strict": 416,
+    "deadChainsReachingLive": 1061,
+    "deadCyclesOrMissing": 0
+  }
+}

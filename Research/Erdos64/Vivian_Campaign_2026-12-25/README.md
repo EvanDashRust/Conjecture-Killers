@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 227: tight-prism physical extension restrictions in the balanced five-edge small branch, including no internal chord or shared first neighbor. Unrestricted #64 open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 228: embedded tight prism impossible below order 50, and a sharper small-branch A-anchor hexagon budget. Unrestricted #64 open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 228 written argument](Pass-228.md), [prism closure and anchor replay](PrismClosure228.js), [finite receipts](PrismClosure228Results.json).
 - [Pass 227 written argument](Pass-227.md), [prism extension replay](PrismExtension227.js), [finite receipts](PrismExtension227Results.json).
 - [Pass 226 written argument](Pass-226.md), [local detachment replay](RankDetach226.js), [expanded models replay](RankDetachModels226.js), [finite receipts](RankDetach226Results.json).
 - [Pass 225 written argument](Pass-225.md), [split and rank replay](DeficitSplit225.js), [finite receipts](DeficitSplit225Results.json).

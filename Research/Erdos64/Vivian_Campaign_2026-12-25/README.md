@@ -47,7 +47,7 @@ Pass 157 supplies an exact add-only common-bag repair algorithm for scattered de
 
 Pass 158 proves exact interior-order rigidity in both complete rooted banks, establishes independently recounted sharp deficit/order spectra, and excludes 26 of 183 general rooted three/four-incidence port profiles via strictly smaller substitutes preserving all one/two-turn masks. For triangle-free width six, the exact five/six-incidence catalogue has 73 types; the sufficient smaller-replacement test eliminates none (sharp rooted size bounds 15/18 still hold). Global supply and higher-width cases remain open.
 
-Pass 159 establishes the two-shore small-cut obstruction: all 3/4-incidence general width-four and 5/6-incidence triangle-free width-six pairings force a dyadic cycle crossing exactly twice. The same conditional theorem extends to 7–9 cut edges for triangle-free rooted width six: 8,880,400 type pairs scanned by independent methods, only eight twice-crossing exceptions (four each at deficits 8 and 9), and all 258 residual physical glued graphs contain a 4- or 8-cycle. The requisite rooted decompositions and exact deficit incidence are not guaranteed in an arbitrary minimum host. The unrestricted conjecture remains open.
+Pass 159 establishes the two-shore small-cut obstruction: all 3/4-incidence general width-four and 5/6-incidence triangle-free width-six pairings force a dyadic cycle crossing exactly twice. The same conditional theorem extends to 7–9 cut edges for triangle-free rooted width six: 8,880,400 type pairs scanned by independent methods, only eight twice-crossing exceptions (four each at deficits 8 and 9), and all 258 residual physical glued graphs contain a 4- or 8-cycle. The surplus-incidence addendum removes cut-deficit equality and positive internal degree for cuts of size up to seven, provided all cut endpoints share a width-six root bag in each triangle-free shore. The requisite rooted decompositions are not guaranteed in an arbitrary minimum host. The unrestricted conjecture remains open.
 
 ## Chronological working archive
 
@@ -137,6 +137,7 @@ Pass 159 establishes the two-shore small-cut obstruction: all 3/4-incidence gene
 - [Pass 158 remaining eight-pole small-replacement exclusion](Pass-158-Three-Pole-No-Small-Replacement.md)
 - [Pass 159 exact twice-crossing 3–6 cut obstruction](Pass-159.md), [replay](SmallCutTwiceCrossingAudit.js), [results](SmallCutTwiceCrossingResults.json)
 - [Pass 159 exact 7–9 cut extension](Pass-159-Large-Cut-Addendum.md), [replay](TriangleFreeTw6LargeCutAudit.js), [results and residual graphs](TriangleFreeTw6LargeCutResults.json)
+- [Pass 159 arbitrary cut surplus through seven](Pass-159-Surplus-Cut-Addendum.md), [replay](TriangleFreeTw6SurplusCutAudit.js), [results](TriangleFreeTw6SurplusCutResults.json)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

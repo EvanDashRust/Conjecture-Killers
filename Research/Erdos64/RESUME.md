@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · Simultaneous routing with arbitrary local edge orders
+
+[Ordered turns](work/astra63/ordered_turn_fraction.md) forces a single simple cycle of length greater than K with at least 1/64 of its end-bit prescriptions met, in minimum degree at least \(32K,\ K\ge128\). Count low-change walks using the Euclidean norm of strict triangular transition blocks. Stack erasure costs at most four decisions per long cycle. [Physical lift](work/astra63/pooled_ladders.md) pools the bounded menus from all those good turns. At rung scale D, with at least \(4(R+1)\) ranks per ladder, the graph of occupied pairs of bins of diameter \(RD/4096\) has \(O_K(D/R)\) average degree. The exact physical lift uses even grids and disjoint single visits. No second parity, large spectrum, third arm, or degree cap is needed. Both written proofs received a separate reading. No Lean check.
+
+In the optimal packing, the surviving ladders at each common pair occur in opposite orders and concatenate. This leaves contacts within one bin, multiplicities, and the use of third incidences to reach terminals. The next test is the walk count with an arbitrary turn-gain matrix in place of the order test, so that many-port physical pieces can replace the two-rail template. No unrestricted reduction to those pieces is assumed.
+
+
 ## 25 December · Single-parity physical turns and an order obstruction
 
 [Shifted powers](work/astra63/shifted_spoke_windows.md) counts matched ladders even when **only even changes** are available. Compare each good individual module to a fixed pole chain, then shift its actual source by the power so obtained. A collision closes via one direct and one woven route to exactly **twice the first power**, even across wildly different price scales. In the rich-price two-exit case a violation at scale D now requires at least \(\Omega(D/\log^{38}D)\) actual target sites for good folds. The stronger window statement needs the additional reach hypotheses there. The proof received a separate reading.

@@ -98,8 +98,13 @@ def band_paths():
                     xs = [-1, -2, -4, -5] + [dist+i for i in (1, 2, 4, 5)]
                     xs += [t + q*j + i+1 for j, e in enumerate(path)
                            for i, mark in enumerate(e) if mark == 'D']
+                    # Pairs must use distinct physical marks. In one
+                    # hexagon the four values can refer to only two
+                    # sites via different routes. Ignore within-hex pairs.
                     assert any(abs(x-y) in (2, 6, 14)
-                               for x, y in combinations_with_replacement(xs, 2))
+                               for i, x in enumerate(xs)
+                               for j, y in enumerate(xs[:i])
+                               if i >= 8 or (4 <= i and j < 4)), (q, t, u, path)
                     tests += 1
     print('short internal joins', tests, 'zero survivors')
 

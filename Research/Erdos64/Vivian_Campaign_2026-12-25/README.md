@@ -193,6 +193,7 @@ Pass 168 **completes triangle-free carving width seven** (target lengths 3,4,8,1
 - [Pass 180 wedge suppression and exact multi-defect terminal SAT](Pass-180.md), [576 physical certificates](WedgeSuppressionCertificates.json), [independent verifier](WedgeSuppressionVerifier.js), [scan](WedgeSuppressionScan.js), [repair control](WedgeRepairControl.js), [terminal SAT control](TerminalDefectSATControl.js), [20,735-state cubic checkpoint](CubicCarvingSix20735.json), [results](Pass180Results.json)
 - [Pass 180 addendum: concrete triangle fan obstruction](Pass-180-Addendum.md), [recipient port replay](WedgeRecipientPortControl.js), [results](WedgeRecipientPortControl.json)
 - [Pass 181 rigid power-of-two paths and odd-factor concentration](Pass-181.md), [modular controls](ModularConnectorControl.js), [21,599-state cubic delta](CubicCarvingSix21599Delta.json), [210 additional physical suppression certificates](WedgeSuppression5523DeltaCertificates.json), [scan](WedgeSuppressionDeltaScan.js), [repair controls](WedgeTwoAndIdentifyRepairControl.js), [results](Pass181Results.json)
+- [Pass 181 addendum: physical bin-segment theta](Pass-181-Addendum.md), [control](BinSegmentThetaControl.js), [results](BinSegmentThetaResults.json)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

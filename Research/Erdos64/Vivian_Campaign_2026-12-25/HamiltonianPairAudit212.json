@@ -1,0 +1,55 @@
+{
+  "pairs": [
+    {
+      "n": 21,
+      "out": [],
+      "unmatched": 0,
+      "edges": 114,
+      "pairs": 5253,
+      "bad": 0
+    },
+    {
+      "n": 40,
+      "out": [],
+      "unmatched": -1,
+      "edges": 580,
+      "pairs": 151670,
+      "bad": 0
+    },
+    {
+      "n": 41,
+      "out": [],
+      "unmatched": 0,
+      "edges": 585,
+      "pairs": 154290,
+      "bad": 0
+    },
+    {
+      "n": 40,
+      "out": [
+        0,
+        5
+      ],
+      "unmatched": -1,
+      "edges": 455,
+      "pairs": 92821,
+      "bad": 0
+    },
+    {
+      "n": 40,
+      "out": [
+        0,
+        5,
+        13
+      ],
+      "unmatched": 1,
+      "edges": 334,
+      "pairs": 49673,
+      "bad": 0
+    }
+  ],
+  "checkpoint": {
+    "prefixes": 46,
+    "bad": []
+  }
+}

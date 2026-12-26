@@ -1,0 +1,655 @@
+{
+  "base": [
+    {
+      "cubic": false,
+      "b": 0,
+      "discard": 20,
+      "witness": {
+        "n": 144,
+        "A": [
+          0,
+          1,
+          71
+        ],
+        "B": [
+          0,
+          1,
+          71
+        ],
+        "a": {
+          "pass": true
+        },
+        "d": {
+          "pass": true
+        }
+      },
+      "stats": {}
+    },
+    {
+      "cubic": false,
+      "b": 1,
+      "discard": 72,
+      "witness": {
+        "n": 140,
+        "A": [
+          0,
+          2,
+          68
+        ],
+        "B": [
+          0,
+          2,
+          68
+        ],
+        "a": {
+          "pass": true
+        },
+        "d": {
+          "pass": true
+        }
+      },
+      "stats": {}
+    },
+    {
+      "cubic": false,
+      "b": 2,
+      "discard": 115,
+      "witness": {
+        "n": 136,
+        "A": [
+          0,
+          3,
+          65
+        ],
+        "B": [
+          0,
+          3,
+          65
+        ],
+        "a": {
+          "pass": true
+        },
+        "d": {
+          "pass": true
+        }
+      },
+      "stats": {}
+    },
+    {
+      "cubic": false,
+      "b": 3,
+      "discard": 84,
+      "witness": {
+        "n": 122,
+        "A": [
+          0,
+          4,
+          57
+        ],
+        "B": [
+          0,
+          4,
+          57
+        ],
+        "a": {
+          "pass": true
+        },
+        "d": {
+          "pass": true
+        }
+      },
+      "stats": {}
+    },
+    {
+      "cubic": false,
+      "b": 4,
+      "discard": 27,
+      "witness": {
+        "n": 108,
+        "A": [
+          0,
+          5,
+          49
+        ],
+        "B": [
+          0,
+          5,
+          49
+        ],
+        "a": {
+          "pass": true
+        },
+        "d": {
+          "pass": true
+        }
+      },
+      "stats": {}
+    },
+    {
+      "cubic": true,
+      "b": 0,
+      "discard": 20,
+      "witness": {
+        "n": 144,
+        "A": [
+          0,
+          0,
+          72
+        ],
+        "B": [
+          0,
+          0,
+          72
+        ],
+        "a": {
+          "pass": true
+        },
+        "d": {
+          "pass": true
+        }
+      },
+      "stats": {}
+    },
+    {
+      "cubic": true,
+      "b": 1,
+      "discard": 0,
+      "witness": null,
+      "stats": {}
+    },
+    {
+      "cubic": true,
+      "b": 2,
+      "discard": 18,
+      "witness": {
+        "n": 140,
+        "A": [
+          0,
+          2,
+          68
+        ],
+        "B": [
+          0,
+          2,
+          68
+        ],
+        "a": {
+          "pass": true
+        },
+        "d": {
+          "pass": true
+        }
+      },
+      "stats": {}
+    },
+    {
+      "cubic": true,
+      "b": 3,
+      "discard": 17,
+      "witness": {
+        "n": 138,
+        "A": [
+          0,
+          0,
+          68
+        ],
+        "B": [
+          0,
+          6,
+          64
+        ],
+        "a": {
+          "pass": true
+        },
+        "d": {
+          "pass": true
+        }
+      },
+      "stats": {}
+    },
+    {
+      "cubic": true,
+      "b": 4,
+      "discard": 9,
+      "witness": {
+        "n": 122,
+        "A": [
+          0,
+          4,
+          57
+        ],
+        "B": [
+          0,
+          4,
+          57
+        ],
+        "a": {
+          "pass": true
+        },
+        "d": {
+          "pass": true
+        }
+      },
+      "stats": {}
+    },
+    {
+      "cubic": true,
+      "b": 5,
+      "discard": 5,
+      "witness": {
+        "n": 114,
+        "A": [
+          0,
+          2,
+          54
+        ],
+        "B": [
+          0,
+          8,
+          50
+        ],
+        "a": {
+          "pass": true
+        },
+        "d": {
+          "pass": true
+        }
+      },
+      "stats": {}
+    }
+  ],
+  "typed": [
+    {
+      "cubic": false,
+      "b": 0,
+      "discard": 20,
+      "witness": {
+        "n": 144,
+        "A": [
+          0,
+          1,
+          71
+        ],
+        "B": [
+          0,
+          1,
+          71
+        ],
+        "a": {
+          "pass": true,
+          "h": 0,
+          "Q": 2,
+          "max": 81,
+          "d0": 47,
+          "visits": 4
+        },
+        "d": {
+          "pass": true,
+          "h": 0,
+          "Q": 2,
+          "max": 81,
+          "d0": 47,
+          "visits": 4
+        }
+      },
+      "stats": {
+        "visits": 8,
+        "classes": 700
+      }
+    },
+    {
+      "cubic": false,
+      "b": 1,
+      "discard": 76,
+      "witness": {
+        "n": 142,
+        "A": [
+          0,
+          2,
+          69
+        ],
+        "B": [
+          0,
+          2,
+          69
+        ],
+        "a": {
+          "pass": true,
+          "h": 0,
+          "Q": 4,
+          "max": 82,
+          "d0": 23,
+          "visits": 16
+        },
+        "d": {
+          "pass": true,
+          "h": 0,
+          "Q": 4,
+          "max": 82,
+          "d0": 23,
+          "visits": 16
+        }
+      },
+      "stats": {
+        "visits": 48,
+        "classes": 1110
+      }
+    },
+    {
+      "cubic": false,
+      "b": 2,
+      "discard": 122,
+      "witness": {
+        "n": 138,
+        "A": [
+          0,
+          3,
+          66
+        ],
+        "B": [
+          0,
+          3,
+          66
+        ],
+        "a": {
+          "pass": true,
+          "h": 0,
+          "Q": 8,
+          "max": 81,
+          "d0": 11,
+          "visits": 40
+        },
+        "d": {
+          "pass": true,
+          "h": 0,
+          "Q": 8,
+          "max": 81,
+          "d0": 11,
+          "visits": 40
+        }
+      },
+      "stats": {
+        "visits": 183,
+        "classes": 1712
+      }
+    },
+    {
+      "cubic": false,
+      "b": 3,
+      "discard": 111,
+      "witness": {
+        "n": 128,
+        "A": [
+          0,
+          4,
+          60
+        ],
+        "B": [
+          0,
+          4,
+          60
+        ],
+        "a": {
+          "pass": true,
+          "h": 0,
+          "Q": 16,
+          "max": 71,
+          "d0": 5,
+          "visits": 63
+        },
+        "d": {
+          "pass": true,
+          "h": 0,
+          "Q": 16,
+          "max": 71,
+          "d0": 5,
+          "visits": 63
+        }
+      },
+      "stats": {
+        "visits": 666,
+        "classes": 2919
+      }
+    },
+    {
+      "cubic": false,
+      "b": 4,
+      "discard": 27,
+      "witness": {
+        "n": 108,
+        "A": [
+          0,
+          5,
+          49
+        ],
+        "B": [
+          0,
+          5,
+          49
+        ],
+        "a": {
+          "pass": true,
+          "h": 0,
+          "Q": 32,
+          "max": 52,
+          "d0": 2,
+          "visits": 31
+        },
+        "d": {
+          "pass": true,
+          "h": 0,
+          "Q": 32,
+          "max": 52,
+          "d0": 2,
+          "visits": 31
+        }
+      },
+      "stats": {
+        "visits": 62,
+        "classes": 210
+      }
+    },
+    {
+      "cubic": true,
+      "b": 0,
+      "discard": 20,
+      "witness": {
+        "n": 144,
+        "A": [
+          0,
+          0,
+          72
+        ],
+        "B": [
+          0,
+          0,
+          72
+        ],
+        "a": {
+          "pass": true,
+          "h": 0,
+          "Q": 1,
+          "max": 72,
+          "d0": 72,
+          "visits": 1
+        },
+        "d": {
+          "pass": true,
+          "h": 0,
+          "Q": 1,
+          "max": 72,
+          "d0": 72,
+          "visits": 1
+        }
+      },
+      "stats": {
+        "visits": 2,
+        "classes": 292
+      }
+    },
+    {
+      "cubic": true,
+      "b": 1,
+      "discard": 0,
+      "witness": null,
+      "stats": {}
+    },
+    {
+      "cubic": true,
+      "b": 2,
+      "discard": 19,
+      "witness": {
+        "n": 142,
+        "A": [
+          0,
+          2,
+          69
+        ],
+        "B": [
+          0,
+          2,
+          69
+        ],
+        "a": {
+          "pass": true,
+          "h": 0,
+          "Q": 4,
+          "max": 82,
+          "d0": 23,
+          "visits": 16
+        },
+        "d": {
+          "pass": true,
+          "h": 0,
+          "Q": 4,
+          "max": 82,
+          "d0": 23,
+          "visits": 16
+        }
+      },
+      "stats": {
+        "visits": 48,
+        "classes": 1110
+      }
+    },
+    {
+      "cubic": true,
+      "b": 3,
+      "discard": 18,
+      "witness": {
+        "n": 140,
+        "A": [
+          0,
+          0,
+          69
+        ],
+        "B": [
+          0,
+          6,
+          65
+        ],
+        "a": {
+          "pass": true,
+          "h": 0,
+          "Q": 4,
+          "max": 78,
+          "d0": 23,
+          "visits": 16
+        },
+        "d": {
+          "pass": true,
+          "h": 0,
+          "Q": 16,
+          "max": 139,
+          "d0": 9,
+          "visits": 22
+        }
+      },
+      "stats": {
+        "visits": 72,
+        "classes": 750
+      }
+    },
+    {
+      "cubic": true,
+      "b": 4,
+      "discard": 12,
+      "witness": {
+        "n": 128,
+        "A": [
+          0,
+          4,
+          60
+        ],
+        "B": [
+          0,
+          4,
+          60
+        ],
+        "a": {
+          "pass": true,
+          "h": 0,
+          "Q": 16,
+          "max": 71,
+          "d0": 5,
+          "visits": 63
+        },
+        "d": {
+          "pass": true,
+          "h": 0,
+          "Q": 16,
+          "max": 71,
+          "d0": 5,
+          "visits": 63
+        }
+      },
+      "stats": {
+        "visits": 390,
+        "classes": 1300
+      }
+    },
+    {
+      "cubic": true,
+      "b": 5,
+      "discard": 7,
+      "witness": {
+        "n": 118,
+        "A": [
+          0,
+          2,
+          56
+        ],
+        "B": [
+          0,
+          8,
+          52
+        ],
+        "a": {
+          "pass": true,
+          "h": 1,
+          "Q": 32,
+          "max": 52,
+          "d0": 2,
+          "visits": 59
+        },
+        "d": {
+          "pass": true,
+          "h": 0,
+          "Q": 64,
+          "max": 121,
+          "d0": 2,
+          "visits": 42
+        }
+      },
+      "stats": {
+        "visits": 188,
+        "classes": 338
+      }
+    }
+  ],
+  "audit": {
+    "cases": 132,
+    "tests": 284026,
+    "mismatches": []
+  }
+}

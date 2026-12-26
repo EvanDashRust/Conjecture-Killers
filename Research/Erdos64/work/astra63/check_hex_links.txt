@@ -1,0 +1,14 @@
+two hexagons 28 tests, zero survivors
+hexagon extension state counts [1, 2, 4, 3, 2, 4, 4, 3, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0]
+short internal joins 1116 zero survivors
+prime 3 legs and roots [(219, 283), (487, 254), (233, 28), (13, 1), (2, 0)]
+prime 5 legs and roots [(164, 122), (116, 4), (7, 0)]
+prime 7 legs and roots [(134, 30), (13, 0)]
+prime 11 legs and roots [(81, 7), (0, 0)]
+prime 13 legs and roots [(44, 3), (0, 0)]
+prime 17 legs and roots [(3, 0)]
+prime 19 legs and roots [(0, 0)]
+prime 23 legs and roots [(0, 0)]
+prime 29 legs and roots [(0, 0)]
+prime 31 legs and roots [(0, 0)]
+prime 37 legs and roots [(0, 0)]

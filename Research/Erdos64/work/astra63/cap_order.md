@@ -18,7 +18,7 @@ The second test is exact for the terminal upper bound. Deleting st from the new 
 
 The second implementation computes a whole price row per old starting site, keeping separate masks for the two kinds of paths. Stop a continuation only when no unvisited deficient target with a nonempty mask remains. Traversal of saturated internal sites is unrestricted. The two programs make the same pivot choice by scanning deficient sites in decreasing order, taking the first minimum, and numbering new sites on each arm from the center. The order in which different moves are explored is immaterial to the counts. Reversing the numbering within an arm can affect pivot ties, which is why that convention is specified here.
 
-Both programs abort on a branch meeting the degree conditions or running out of storage. Larger artificial completions are not inferred from this search. The [control](replay_cap_order.py) reproduces all 26 earlier rows at order cap 28 with the marked-edge version, including the node and move counts.
+Both programs abort on a branch meeting the degree conditions or running out of storage. Larger artificial completions are not inferred from this search. The [control](replay_cap_order.py) reproduces all 26 earlier rows at order cap 28 with the marked-edge version, including the node and move counts. A full marked-edge replay with the order caps of the current receipt also matched all 32 rows, including move counts.
 
 ## Reproduction and consequence
 

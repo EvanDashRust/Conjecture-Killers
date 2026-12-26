@@ -3,12 +3,12 @@ literal alphabet tests 87890
 two 0 lower 144 profiles discarded 20
 two 1 lower 140 profiles discarded 72
 two 2 lower 136 profiles discarded 115
-two 3 lower 116 profiles discarded 57
+two 3 lower 122 profiles discarded 84
 two 4 lower 108 profiles discarded 27
 cubic 0 lower 144 profiles discarded 20
 cubic 1 no numerical profile
 cubic 2 lower 140 profiles discarded 18
 cubic 3 lower 138 profiles discarded 17
-cubic 4 lower 116 profiles discarded 6
+cubic 4 lower 122 profiles discarded 9
 cubic 5 lower 114 profiles discarded 5
 PASS. Arithmetic checks only.

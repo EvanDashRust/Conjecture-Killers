@@ -14,7 +14,7 @@ def separated(k,q):
     return comb(k,2)-q*comb(a,2)-a*b
 
 
-def certificate(A,B,M=36,N=39):
+def certificate(A,B,M=36,N=40):
     """Columns A, rows B. The three entries are degrees 1,2,3."""
     _,u2,c=A
     _,v2,v3=B
@@ -115,5 +115,5 @@ if __name__=='__main__':
     assert __debug__
     print("Python",'.'.join(map(str,version_info[:3])))
     local()
-    limits(36,39)
+    limits(36,40)
     print("PASS. Arithmetic checks only.")

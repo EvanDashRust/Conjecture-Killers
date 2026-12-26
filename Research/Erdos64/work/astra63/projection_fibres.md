@@ -10,7 +10,7 @@ Suppose a dyadic-free graph has a bipartite subgraph on t columns and t rows, wi
 \]
 Indeed trim to three at each row as necessary. In [the capacity argument](terminal_comparison.md#a-capacity-bound-for-arbitrary-degrees) free one column. The number of variables is greater than \(t+2(t-1)\). The binary indicator sum must vanish, giving a nonzero solution as zero is already a solution. Pairing the two used edges at each used row gives an actual price-two projection. It is simple by square exclusion. Every dyadic would lift to twice its length in the physical graph. There are at most \(2t\) incidences after projection, and only one column can have degree below three among the q active columns. If it is a leaf, prune it. A nonempty graph remains and in either case it has at most one bivalent and minimum degree at least two. To use \(3q-1\le 2t\) take q **after** the possible pruning. Thus \(3N-1\le 2t\).
 
-In particular any dyadic-free graph of minimum degree at least three that becomes bipartite by deleting **at most one edge** has at least \(2\lceil(3N-1)/2\rceil\) vertices. Use the smaller side as columns and take that many rows on the other side. With one monochromatic edge the only possible losses are at its two ends on the same side. If the sides tie take that side as columns. Otherwise omit one endpoint when both are on the larger side. This yields (1). For \(N\ge39\) by [circumference](circumference_search.md) this gives **at least 116 vertices**, with no maximum degree condition.
+In particular any dyadic-free graph of minimum degree at least three that becomes bipartite by deleting **at most one edge** has at least \(2\lceil(3N-1)/2\rceil\) vertices. Use the smaller side as columns and take that many rows on the other side. With one monochromatic edge the only possible losses are at its two ends on the same side. If the sides tie take that side as columns. Otherwise omit one endpoint when both are on the larger side. This yields (1). For \(N\ge40\) by [circumference](circumference_search.md) this gives **at least 120 vertices**, with no maximum degree condition.
 
 ## Subcubic incidence fibres
 
@@ -51,15 +51,15 @@ Second, use \(t=u_2\) and suppose \(2v+1<3N\). No nonzero column selection can h
 
 ## Finite consequences by maximum cut
 
-For a graph with exactly two bivalents and all other sites cubic, or a cubic graph, let b count the edges outside a maximum cut, equivalently the minimum number of edge deletions for bipartiteness. With [\(M_3\ge36\)](cap_order.md), [\(N\ge39\)](circumference_search.md), and [the four-deletion theorem](four_deletions.md), the following are lower bounds on the order if the graph is dyadic-free. A dash indicates a cut count impossible by degree arithmetic alone. The bounds are not constructions.
+For a graph with exactly two bivalents and all other sites cubic, or a cubic graph, let b count the edges outside a maximum cut, equivalently the minimum number of edge deletions for bipartiteness. With [\(M_3\ge36\)](cap_order.md), [\(N\ge40\)](circumference_search.md), and [the four-deletion theorem](four_deletions.md), the following are lower bounds on the order if the graph is dyadic-free. A dash indicates a cut count impossible by degree arithmetic alone. The bounds are not constructions.
 
 | Exact b | Two bivalents | Cubic |
 |---:|---:|---:|
 | 0 | 144 | 144 |
 | 1 | 140 | — |
 | 2 | 136 | 140 |
-| 3 | 116 | 138 |
-| 4 | 108 | 116 |
+| 3 | 122 | 138 |
+| 4 | 108 | 122 |
 | 5 | Not tested | 114 |
 
 To reproduce, use the [integer test](check_projection_fibres.py) with assertions enabled, giving [this output](check_projection_fibres.txt). The two classes have even order, already at least \(3m_0-4=104\) in these ranges by the four-deletion theorem. For the cubic case with b five, first delete one of the five edges. For crossing parts of orders \(u\le v\), the two degree deficits from three add to \(2b+2\) or \(2b\), respectively, with difference \(3(v-u)\). Neither side has an isolated vertex by maximality. Leaves must originally have been bivalents. In the cubic case both deficits are even. Enumerate these relaxed profiles, applying (2) in both orientations and the two refinements. For the subcubic class with just **one** bivalent, deleting it leaves exactly two and cannot increase b, so one may take one plus the weakest two-bivalent bound up to that b.

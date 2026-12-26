@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · The internal degree condition survives all endpoint rotations
+
+[Rotation barrier](work/astra63/rotation_barrier.md) constructs arbitrarily large dyadic-free graphs on \(18+504a\) vertices for powers of two \(a\ge16\), in which **every endpoint of every longest path has degree three**. Even adding the common-apex 3-connectivity test and spacing the \(72a\) degree-two sites at distance at least five does not suffice. The construction has actual bivalents and is not a counterexample to #64. Written proof and separate check, with a [replay](work/astra63/rotation_verify.py) of the small path table and all 618 skeleton cycles. No Lean replay.
+
+The endpoints alone cannot account for the incidence loss. Check how much the critical role of the third incidences constrains cycle phases on the skeleton once many physical turns are available, and whether any genuinely high-cost third arms in the preceding test can remain outside that control.
+
+
 ## 26 December · Third-arm costs on physical cycles
 
 [Center arm charge](work/astra63/center_arm_charge.md) uses two sections around each retained rank. A cycle through the central arm has a single traversed member of exactly one matched pair of half-rails. Thus the gains of **all** its arms are available independently. The signed cycle theorem bounds the sum of their positive scores \(b-2a+v-2u\), allowing gaps up to \(v-u+2\) in the fixed-parity arm menu and all even gains \([u,v]\) in a rail. Inactive exceptions cost at most two per source interval plus twice the path count. This works at repeated labels on the packing. Written argument separately checked.

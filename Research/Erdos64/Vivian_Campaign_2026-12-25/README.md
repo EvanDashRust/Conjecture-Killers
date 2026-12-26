@@ -1,6 +1,6 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** This directory preserves the chronological working research from December 23–25, 2026, through Pass 148. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
+**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 149. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
 
 ## Recent external result (December 24)
 
@@ -26,6 +26,8 @@ Pass 146 closes the mixed independent-old-connector completion case for the orde
 Pass 147 classifies all weak-turn order-14 first-square modules into 17 residual signatures and proves repeated contacts form a matching. Exact absorption gives 48 active signatures and a smaller simple minimum-degree-three graph; direct-edge constraints and an explicit singleton-square countercontrol narrow but do not close the remaining physical cycle-lifting obligation.
 
 Pass 148 establishes the triangle-free arbitrary-degree pathwidth-six C4/C8/C16 theorem by an exact 1,851-state closure and a separate complete physical audit of all 731,630 candidate stars and 7,249 survivors. It also gives a rooted partial-order bound; it does not establish a global pathwidth bound or unrestricted theorem.
+
+Pass 149 improves the rooted order bound to 36 for triangle-free pathwidth-six C4/C8/C16-free graphs whose low-degree vertices lie in one bag (including a single defect). All 119,301,840 high-depth boundary bijections are rejected by actual two-path cycles. It also accelerates exact star screening; the width-seven search is still incomplete.
 
 ## Chronological working archive
 
@@ -81,6 +83,7 @@ Pass 148 establishes the triangle-free arbitrary-degree pathwidth-six C4/C8/C16 
 - [Pass 148: triangle-free pathwidth-six exact closure and independent physical audit](Pass-148.md)
 - [Pass 148 companion: full-mask direct-cycle seed refinement](Pass-148-Direct-Seed-Companion.md)
 - [Profile replay](PathwidthSixProfiles.js), [literal audit](PathwidthSixLiteralAudit.js), [cubic/defect control](PathwidthSixCubicProfiles.js), and [results](PathwidthSixResults.json)
+- [Pass 149: two-sided common-bag defect bound and star screening](Pass-149.md), [two-sided replay](PathwidthSixTwoSided.js), and [optimized star replay](PathwidthStarScreen.js)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

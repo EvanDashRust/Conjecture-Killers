@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 210: conditional gate extends to difference five and primitive-root primes; order-146 rank-two projective-plane case excluded, leaving nullity zero or one. Unrestricted #64 open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 211: full 15-shape unpruned failed-tree catalogue (16 bridges, 26 label edges); arbitrary fixed difference gate in principal, conditional order-146 kernel must be invertible. Unrestricted #64 open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 211 written argument](Pass-211.md), [full tree replay](FullFailureTrees211.js), [catalogue and physical-distance audit](FullFailureTrees211Results.json), [b26 order-28 checkpoint](TwoDefectOrder28b26Checkpoint211.json).
 - [Pass 210 written argument](Pass-210.md), [frame replay](ProjectiveCubeFrame210.js), [controls](ProjectiveCubeFrame210Results.json), [order-28 b26](TwoDefectOrder28b26Checkpoint210.json).
 - [Pass 209 written argument](Pass-209.md), [weighted-band replay](CongruentBands209.js), [results](CongruentBands209Results.json), [b26 order-28 checkpoint](TwoDefectOrder28b26Checkpoint209.json).
 - [Pass 208 written argument](Pass-208.md), [boundary theta replay](BoundaryTheta208.js), [finite controls](BoundaryTheta208Results.json), [closed b27 order-28 row](TwoDefectOrder28b27Closed208.json).

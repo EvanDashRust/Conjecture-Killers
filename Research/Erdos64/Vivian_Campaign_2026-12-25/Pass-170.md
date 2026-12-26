@@ -36,4 +36,6 @@ The 16,001-state checkpoint was resumed at complete row 200, retaining all old r
 - [GeneralCarvingSixSaturatedPrune.json](GeneralCarvingSixSaturatedPrune.json): exact cover maps and retired IDs.
 - [ContextualSaturatedResults.json](ContextualSaturatedResults.json): measured controls and readback results.
 
-No Lean certification, unrestricted proof, or width-six closure is claimed. Next: reassess width-eight under the stronger signature, improve sparse cover indexing and cycle-CSP, and continue general width six from this checkpoint.
+A further width-eight diagnostic restored all 1,126 triangle-free frontier states from Pass 169. Neither the old raw-mask dominance nor the new saturated dominance found any removable distinct state within that early bank. Thus the observed compression is concentrated in the general width-six bank so far; the new signature is not a demonstrated speedup for width eight.
+
+No Lean certification, unrestricted proof, or width-six closure is claimed. Next: improve sparse cover indexing and cycle-CSP and continue general width six from this checkpoint.

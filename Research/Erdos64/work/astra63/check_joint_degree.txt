@@ -1,0 +1,11 @@
+unpruned closure [1, 2, 3, 5, 7, 9, 10, 11, 12, 13] max size 16
+three simultaneously allowed children 0
+children 0 D 0 W 0 configurations 1 largest total 0 incidences <= 0
+children 0 D 1 W 0 configurations 1 largest total 0 incidences <= 1
+children 0 D 0 W 1 configurations 1 largest total 0 incidences <= 2
+children 0 D 1 W 1 configurations 1 largest total 0 incidences <= 3
+children 1 D 0 W 0 configurations 13 largest total 16 incidences <= 1
+children 1 D 1 W 0 configurations 2 largest total 7 incidences <= 2
+children 1 D 0 W 1 configurations 5 largest total 15 incidences <= 3
+children 2 D 0 W 0 configurations 6 largest total 14 incidences <= 2
+PASS. Tree rules only.

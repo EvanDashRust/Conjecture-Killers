@@ -1,0 +1,32 @@
+{
+  "representatives": [
+    {
+      "checked": 2000,
+      "records": 730774,
+      "maxOrder": 20
+    },
+    {
+      "checked": 2000,
+      "records": 767866,
+      "maxOrder": 21
+    },
+    {
+      "checked": 2174,
+      "records": 570739,
+      "maxOrder": 24
+    }
+  ],
+  "total": {
+    "checked": 6174,
+    "records": 2069379,
+    "maxOrder": 24
+  },
+  "root": {
+    "states": 6174,
+    "cases": 8470,
+    "calls": 54860,
+    "attempts": 32853,
+    "winner": null,
+    "complete": true
+  }
+}

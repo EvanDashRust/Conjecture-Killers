@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · no bounded terminal detour ratio at growing distance
+
+[Recursive saturation](work/astra63/recursive_saturation.md) rules out \(b=O(d)\) along a sequence of growing terminal distances in the embedded dyadic-free class of order at most N with at most \(C d^{1-\delta}\) damaged sites. It recurses inside large free ears only, accounts for lower-envelope errors at the leaves and pools the remaining split sections in one assembly. A linear interval on each extremizing pair would then force a dyadic in the folded return. This is a written proof with separate reading under the prior structural and computer-assisted inputs. No Lean replay. It gives no numerical cutoff for a finite minimum.
+
+Use this to separate long-access from short-access obstructions. A growing embedded 2-connected piece with bounded damage must have diameter little-o of its circumference if diameter tends to infinity and circumference bounds the longest path between diameter endpoints up to a constant. Check that last path condition wherever needed. The direct consequence for every fixed three-contact pair of growing maximum is that the minimum is little-o of that maximum. The finite exclusion, the unbounded-ratio case and arbitrary two-contact sides remain open.
+
+
 ## 26 December · single lengths through priced rungs
 
 [Priced two rails](work/astra63/priced_two_rails.md) extends the two-rail method of [Chen, Hao and Shan](https://arxiv.org/abs/2612.39949) to rungs of arbitrary common positive integer price, and gives a quantitative version for leaf groups in trees with the physical distance bound. The exchange can have either sign. A running maximum and a third signed path replace the monotone exchange count. The proof received a separate reading. [Polylogarithmic terminal count](work/astra63/polylog_terminal_count.md) derives \(m\le C\log^{33}(2m)(k+z)\) for ordinary lengths, including the count through every specified edge at the one-defect minimum. Written, no Lean replay.

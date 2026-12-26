@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · Bounded failure trees at arbitrary approach prices
+
+**[Restart here for the bridge checkpoint](work/astra63/BridgeHandoff.md)**. [Any fixed positive difference](work/astra63/full_difference_gate.md) now forces the original fold apart from a negligible family. [Even rigid approaches](work/astra63/free_failure_tree.md) permit only a tree of failed bridges of depth at most ten before individually successful pieces. [Deep marks](work/astra63/deep_marks.md) · [finite block test](work/astra63/residue_block.md) · [finite searches](work/astra63/FiniteHandoff.md). These are written results under their stated hypotheses. The separate finite one-defect exclusion reaches circumference 39 with no order cutoff. No full proof or certified counterexample.
+
 ## 26 December · Fixed differences, repeated targets and the transition between price scales
 
 **[Restart here for the side-arm checkpoint](work/astra63/SideHandoff.md)**. [Arbitrary adjustable access](work/astra63/arbitrary_gate.md) · [physical windows](work/astra63/fixed_difference_windows.md) · [two disjoint reserves](work/astra63/side_projection.md) · [three-tip ladders](work/astra63/side_ladders.md) · [remaining fixed-difference obstruction](work/astra63/fixed_gate_restriction.md). The [finite handoff](work/astra63/FiniteHandoff.md) now includes the subcubic cap and incidence projections. The direct projection and the embedded applications have different hypotheses. The graph arguments are written and the new Lean checks are arithmetic. No complete proof or certified counterexample.

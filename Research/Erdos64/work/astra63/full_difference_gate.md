@@ -1,0 +1,15 @@
+# One bounded difference at an arbitrary price is enough
+
+Work in the [embedded configuration of the gate test](small_gate.md), including its growing-order convention, previous dependencies and privacy conditions. Take nonempty private hanging components, one per original approach from the optimal packing to a joint.
+
+**Corollary.** For any fixed positive integer K, suppose each approach has two simple options whose lengths differ by a number in \(\{1,\ldots,K\}\). Their lengths are otherwise unrestricted. In all but \(o(m)\) records the **entire original component** folds successfully, with precisely two actual label edges from distinct inward sites to distinct labels, and one or two incidences at the joint.
+
+Indeed first fix just one approach per record. By [the arbitrary-access tree theorem](free_failure_tree.md), if a positive family fails we retain a positive family where every failed block is a bridge. Restore both original approach options, which does not affect the block tree, its folds, or the success of its individual children. Take a deepest failed bridge in each retained record. Its two terminal arms each inherit the change by fixing the rest of the passage. This is excluded by [the deepest bridge theorem](deepest_bridge.md) for the given K. The degree and incidence conclusions follow by [the one-defect test](gated_fold.md).
+
+There is no circular use of this corollary. The deepest bridge theorem uses the [previous fixed-difference restriction](fixed_gate_restriction.md). The arbitrary tree theorem uses the result for changes through four, for which the bridge theorem already sufficed. In particular the version with K unrestricted is not an input to the residue block proof.
+
+Consequently, for a positive family of **failed** original components with arbitrary private collections of access options, all but \(o(m)\) of those families of options have their least positive price difference larger than a threshold tending to infinity sufficiently slowly. This follows by diagonalizing over fixed K, using infinity for a singleton price set. The supports must be private across records including the retained choices. No lower bound is asserted for arbitrary paths meeting other records.
+
+A related local consequence concerns an individual failed chain. On a positive family one may prescribe **any one** failed descendant per record. Extend the private approaches to the entrances of the prescribed descendants along their ancestor block chains, keeping all the simple passage choices there. At any fixed K, only \(o(m)\) records can offer such a bounded difference before the chosen failed descendant. Otherwise the corollary applies at that descendant with its own private approach. The length paid before reaching the ancestor blocks is immaterial.
+
+This is a written deduction. It concerns failure of a fold, not the absence of a large body admitting a successful fold. The latter case, including with just a rigid approach, still occurs in the [linked obstruction](linked_obstruction.md).

@@ -4,6 +4,7 @@
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
 - [Pass 235 written argument](Pass-235.md), [finite replay](TraceMoments235.js), [receipts](TraceMoments235Results.json).
+- [Pass 235 addendum: local bit-union vanishing](Pass-235-Addendum.md), [replay](BitUnion235.js), [receipts](BitUnion235Results.json).
 - [Pass 234 written argument](Pass-234.md), [finite replay](FeedbackRank234.js), [receipts](FeedbackRank234Results.json).
 - [Pass 234 addendum: pseudoforest ceiling](Pass-234-Addendum.md), [revised replay](Pseudoforest234.js), [receipts](Pseudoforest234Results.json).
 - [Pass 233 written argument](Pass-233.md), [contact profile replay](TransversalPair233.js), [threshold replay](FewerRows233.js), [finite receipts](Pass233Results.json).

@@ -1,0 +1,36 @@
+{
+  "ct": 166634,
+  "records": [
+    {
+      "s": 3,
+      "tested": 4021
+    },
+    {
+      "s": 4,
+      "tested": 12172
+    },
+    {
+      "s": 5,
+      "tested": 22772
+    },
+    {
+      "s": 6,
+      "tested": 33857
+    },
+    {
+      "s": 7,
+      "tested": 43059
+    },
+    {
+      "s": 8,
+      "tested": 50753
+    }
+  ],
+  "example": [
+    3,
+    5,
+    6
+  ],
+  "exampleField": 256,
+  "examplePolynomial": []
+}

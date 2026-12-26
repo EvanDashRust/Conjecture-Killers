@@ -198,6 +198,7 @@ Pass 168 **completes triangle-free carving width seven** (target lengths 3,4,8,1
 - [Pass 182 addendum: single-hub multi-vertex identification](Pass-182-Addendum.md), [scan](PureGroupIdentificationScan.js), [results](PureGroupIdentificationResults.json)
 - [Pass 183 congruent terminal-core order accounting and unary strips](Pass-183.md), [mod-4 strip](UnaryLadderControl.js), [mod-5 strip](UnaryLadderFiveControl.js), [mixed strip](UnaryMixedStripControl.js), [22,500-state cubic delta](CubicCarvingSix22500Delta.json), [results](Pass183Results.json)
 - [Pass 184 centred exact interpolation and improved conditional core order](Pass-184.md), [arithmetic controls](CenteredClosureControl.js), [23,495-state cubic delta](CubicCarvingSix23495Delta.json), [77 additional suppression certificates](WedgeSuppression5968DeltaCertificates.json), [scan](WedgeSuppression5968DeltaScan.js), [results](Pass184Results.json)
+- [Pass 184 addendum: improved small-price-menu logarithmic scales](Pass-184-Addendum.md)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

@@ -1,0 +1,12 @@
+Python 3.14.7
+closed maxima 20 22 calls 4206342 largest order 88
+closed maxima 2 27 calls 1792050 largest order 28
+three sockets calls 632169 largest order 53 completions 31 table size 48
+order 3 degrees [2, 2, 2] port distances (1, 1, 1) cycles (3,)
+order 7 degrees [2, 2, 2, 3, 3, 3, 3] port distances (2, 2, 3) cycles (3, 5, 6, 7)
+order 7 degrees [2, 2, 2, 3, 3, 3, 3] port distances (2, 2, 2) cycles (3, 5, 6)
+order 8 degrees [2, 2, 2, 3, 3, 3, 3, 4] port distances (2, 2, 2) cycles (3, 5, 6, 7)
+order 8 degrees [2, 2, 2, 3, 3, 3, 3, 4] port distances (2, 3, 3) cycles (3, 5, 6, 7)
+order 15 degrees [2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3] port distances (3, 3, 5) cycles (3, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15)
+fifteen-site adjacency 4098 13 74 22 40 208 164 352 1664 17664 2816 13312 10241 22528 8704
+PASS. Checks the records and their spectra, not exhaustiveness.

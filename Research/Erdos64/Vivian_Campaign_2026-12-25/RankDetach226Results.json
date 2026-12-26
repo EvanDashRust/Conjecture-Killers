@@ -1,0 +1,276 @@
+{
+  "catalogues": {
+    "results": [
+      {
+        "duplicate": null,
+        "abstract": {
+          "cuts": 10,
+          "singles": 13,
+          "pairs": 43,
+          "singleOnly": {
+            "minimumRecords": 3,
+            "twoCovers": 0
+          },
+          "pairOnly": {
+            "minimumRecords": 3,
+            "twoCovers": 0
+          },
+          "joint": {
+            "minimumRecords": 3,
+            "twoCovers": 0
+          }
+        },
+        "physical": {
+          "exteriorGraphs": 32768,
+          "originalFree": 94,
+          "quotients": 940,
+          "forced": 408,
+          "free": 532,
+          "singleOnly": 408,
+          "pairOnly": 0,
+          "both": 0,
+          "rankChecks": 940,
+          "recordChecks": 128
+        }
+      },
+      {
+        "duplicate": [
+          0,
+          4
+        ],
+        "abstract": {
+          "cuts": 6,
+          "singles": 12,
+          "pairs": 30,
+          "singleOnly": {
+            "minimumRecords": 2,
+            "twoCovers": 2
+          },
+          "pairOnly": {
+            "minimumRecords": 2,
+            "twoCovers": 11
+          },
+          "joint": {
+            "minimumRecords": 2,
+            "twoCovers": 25
+          }
+        },
+        "physical": {
+          "exteriorGraphs": 1024,
+          "originalFree": 13,
+          "quotients": 78,
+          "forced": 26,
+          "free": 52,
+          "singleOnly": 26,
+          "pairOnly": 0,
+          "both": 0,
+          "rankChecks": 78,
+          "recordChecks": 11
+        }
+      }
+    ]
+  },
+  "expandedModels": [
+    {
+      "name": "single triangle",
+      "links": [
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          0,
+          3,
+          14
+        ]
+      ],
+      "order": 29,
+      "original": {
+        "lengths": [
+          5,
+          9,
+          12,
+          18,
+          19,
+          22,
+          23
+        ],
+        "count": 7
+      },
+      "singles": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          3,
+          16
+        ],
+        [
+          2,
+          3,
+          8
+        ]
+      ],
+      "quotients": [
+        [
+          4
+        ],
+        [
+          16
+        ],
+        [
+          4,
+          8,
+          16
+        ],
+        [
+          8
+        ],
+        [
+          4
+        ],
+        [
+          16
+        ],
+        [
+          8
+        ],
+        [
+          4
+        ],
+        [
+          16
+        ],
+        [
+          8
+        ]
+      ]
+    },
+    {
+      "name": "pair-only",
+      "links": [
+        [
+          0,
+          3,
+          34
+        ],
+        [
+          1,
+          5,
+          26
+        ],
+        [
+          1,
+          4,
+          38
+        ],
+        [
+          3,
+          5,
+          22
+        ],
+        [
+          2,
+          5,
+          26
+        ],
+        [
+          3,
+          4,
+          34
+        ]
+      ],
+      "order": 184,
+      "original": {
+        "lengths": [
+          25,
+          30,
+          31,
+          37,
+          38,
+          43,
+          51,
+          52,
+          55,
+          58,
+          61,
+          65,
+          66,
+          69,
+          73,
+          76,
+          77,
+          84,
+          85,
+          86,
+          87,
+          89,
+          91,
+          92,
+          94,
+          98,
+          99,
+          101,
+          104,
+          105,
+          108,
+          120,
+          123,
+          125,
+          126,
+          127,
+          130,
+          137,
+          161
+        ],
+        "count": 46
+      },
+      "singles": [],
+      "quotients": [
+        [
+          64,
+          128
+        ],
+        [
+          64
+        ],
+        [
+          64
+        ],
+        [
+          64,
+          128
+        ],
+        [
+          64
+        ],
+        [
+          64
+        ],
+        [
+          64
+        ],
+        [
+          64,
+          128
+        ],
+        [
+          64
+        ],
+        [
+          64,
+          128
+        ]
+      ]
+    }
+  ]
+}

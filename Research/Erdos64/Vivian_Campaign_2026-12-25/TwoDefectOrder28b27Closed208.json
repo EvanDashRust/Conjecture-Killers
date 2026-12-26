@@ -1,0 +1,24 @@
+{
+  "b": 27,
+  "kind": "two",
+  "stats": {
+    "b": 27,
+    "kind": "two",
+    "calls": 112125,
+    "leaves": 62455,
+    "chords": 112124,
+    "tripods": 0,
+    "depth": 10,
+    "order": 28,
+    "pairs": 15652381,
+    "literal": 0,
+    "degreeReject": 1018,
+    "singletonRepair": 0,
+    "frozenReject": 133,
+    "orderRejectedMoves": 0,
+    "maskLimitedAudit": 122284
+  },
+  "pending": [],
+  "done": true,
+  "ms": 4739
+}

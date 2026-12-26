@@ -1,6 +1,6 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 178. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
+**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 179. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
 
 ## Recent external result (December 24)
 
@@ -188,6 +188,7 @@ Pass 168 **completes triangle-free carving width seven** (target lengths 3,4,8,1
 - [Pass 177 finite raw replacement certificates](Pass-177.md), [physical library](RawFiniteReplacementCertificates.json), [independent verifier](RawFiniteReplacementVerifier.js), [scan](RawFiniteReplacementScan.js), [results](RawFiniteReplacementResults.json), [cubic frontier](Pass-177-Addendum.md), [cubic replay](CubicCarvingSix.js), [12,789 states](CubicCarvingSix12789.json), [cubic results](Pass177CubicResults.json)
 - [Pass 178 all-scale connected matching-price replacement and converse](Pass-178.md), [physical library](ConnectedFiniteReplacementCertificates.json), [independent verifier](ConnectedFiniteReplacementVerifier.js), [scan](ConnectedFiniteReplacementScan.js), [distinguishing-context control](ConnectedPriceDistinguishingControl.js), [17,216-state cubic checkpoint](CubicCarvingSix17216.json), [results](Pass178Results.json)
 - [Pass 178 addendum: five cubic-to-noncubic strict reductions](Pass-178-Addendum.md), [physical certificates](CrossBankCubicReplacementCertificates.json), [cross-bank scan](CrossBankCubicReplacementScan.js), [results](CrossBankCubicReplacementResults.json)
+- [Pass 179 common-hub branching connector comparison](Pass-179.md), [routing control](CommonHubConnectorControl.js), [19,360-state cubic checkpoint](CubicCarvingSix19360.json), [new cross-bank scan](CrossBankCubicNewScan.js), [results](Pass179Results.json)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

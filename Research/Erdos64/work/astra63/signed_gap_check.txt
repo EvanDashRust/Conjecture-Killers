@@ -1,0 +1,9 @@
+Reproduce from work/astra63 with python signed_gap_check.py
+Python 3.14.7
+Scope is the mixed-gap construction only, using farthest extension.
+Check nonconsecutive edge disjointness, a connected 2-regular sum per gap,
+and simultaneous load at most 3 on path edges and chords.
+The larger local samples use 16 to 99 sites and seed 613
+Exhaustive six sites cases 59049 chains 9 max gaps 1 max load 1
+Sampled larger cases cases 10000 chains 15628 max gaps 8 max load 2
+PASS. Total mixed chains checked 15637

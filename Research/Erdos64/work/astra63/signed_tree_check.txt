@@ -1,0 +1,6 @@
+Two-tree binary matrix check. Seed 640033
+All 3 x 4 {'cases': 65536, 'forward': 3804, 'groups': 48, 'max_group_count': 1, 'max_recovery_depth': 1, 'need_recovery': 48, 'recoveries': 48}
+All 4 x 3 {'cases': 32768, 'forward': 906, 'max_recovery_depth': 0, 'need_recovery': 0, 'recoveries': 0}
+Sampled matrices {'cases': 3000, 'forward': 701, 'groups': 13, 'max_group_count': 1, 'max_recovery_depth': 1, 'need_recovery': 13, 'recoveries': 13}
+Sampled joined units {'cases': 1000, 'forward': 5382, 'groups': 2143, 'max_group_count': 4, 'max_recovery_depth': 5, 'need_recovery': 616, 'recoveries': 1008}
+PASS

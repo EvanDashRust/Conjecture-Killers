@@ -133,6 +133,8 @@ Pass 158 proves exact interior-order rigidity in both complete rooted banks, est
 - [Pass 158 complete rooted deficit spectrum](Pass-158-Deficit-Spectrum-Addendum.md), [literal replay](RootedDeficitSpectrumLiteral.js), [tables](RootedDeficitSpectrumResults.json), [attaining witnesses](RootedDeficitSpectrumWitnesses.json)
 - [Pass 158 five/six-incidence catalogue](Pass-158-Five-Six-Pole-Addendum.md), [replay](TriangleFreeTw6FiveSixPortProfiles.js), [data](TriangleFreeTw6FiveSixPortProfiles.json)
 - [Pass 158 remaining eight-pole small-replacement exclusion](Pass-158-Three-Pole-No-Small-Replacement.md)
+- [Pass 159 exact twice-crossing 3–6 cut obstruction](Pass-159.md), [replay](SmallCutTwiceCrossingAudit.js), [results](SmallCutTwiceCrossingResults.json)
+- [Pass 159 exact 7–9 cut extension](Pass-159-Large-Cut-Addendum.md), [replay](TriangleFreeTw6LargeCutAudit.js), [results and residual graphs](TriangleFreeTw6LargeCutResults.json)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

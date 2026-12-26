@@ -1,0 +1,9 @@
+open ends 7 middle isomorphism types 7
+no end extends to another end or one middle band
+consecutive middles 2 lists 26
+consecutive middles 3 lists 44
+consecutive middles 4 lists 56
+consecutive middles 5 lists 0
+PASS. All cycle tests used only true link lengths.
+eight: two-site middle bands 2 lists 9
+eight: two-site middle bands 3 lists 0

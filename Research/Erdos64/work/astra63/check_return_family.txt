@@ -1,0 +1,9 @@
+eight-site cap 1 missing 15-4 16-1 16-4 19-2 59-3 69-2
+eight-site cap 2 missing 16-1 16-4 56-2 59-3 69-4
+eight-site cap 3 missing 16-4 19-2 59-1 69-4
+eight-site cap 4 missing 15-4 16-4 56-2 59-1 69-2
+caps 45
+subtraction representatives 75 undominated 52 minimum 12 states 8369
+price representatives 365 undominated 46 minimum 10 states 18071
+matching representatives 25 undominated 25 minimum 6 states 473
+PASS. Necessary records, without simultaneous realizability.

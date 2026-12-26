@@ -1,0 +1,13 @@
+witness order 11 same pairing masks 83 systems by visits [(1, 28), (2, 70), (3, 28), (4, 1)]
+witness order 11 same pairing masks 85 systems by visits [(1, 28), (2, 70), (3, 28), (4, 1)]
+witness order 12 same pairing masks 82 86 systems by visits [(1, 21), (2, 35), (3, 7)]
+witness order 12 same pairing masks 84 86 systems by visits [(1, 21), (2, 35), (3, 7)]
+witness order 13 same pairing masks 80 82 systems by visits [(1, 21), (2, 70), (3, 14)]
+witness order 13 same pairing masks 80 84 systems by visits [(1, 21), (2, 70), (3, 14)]
+nine to six, missing internal cases 5 exterior cases 6
+nine to eight, missing internal cases 5 exterior cases 4
+tail and apex mixed cuts 254
+weighted path controls including chord alternatives 2842
+mask 83 eight sites, all singles pass and paired price two fails
+eight-port chains, first missing single price 4
+PASS. Positive lifts, arithmetic and local controls.

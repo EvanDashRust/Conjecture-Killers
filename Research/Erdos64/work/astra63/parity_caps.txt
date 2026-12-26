@@ -1,0 +1,11 @@
+J14 single prices 204 paired totals 707
+kind 0 nodes 415938 trials 2356937 valid 404412 completed 88
+kind 1 nodes 334979 trials 1784893 valid 323598 completed 194
+kind 2 nodes 83603 trials 459779 valid 80058 completed 0
+mask 80 minimum 13 histories 4
+mask 82 minimum 12 histories 174
+mask 83 minimum 11 histories 6
+mask 84 minimum 12 histories 98
+mask 85 minimum 11 histories 4
+mask 86 minimum 12 histories 20
+passing masks 6 of 128, one- and two-passage tests only

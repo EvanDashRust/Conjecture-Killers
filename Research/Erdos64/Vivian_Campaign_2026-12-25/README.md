@@ -1,6 +1,6 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 158. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
+**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 159. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
 
 ## Recent external result (December 24)
 
@@ -46,6 +46,8 @@ Pass 156 verifies mixed ordinary treewidth-six completion families: 2,514 states
 Pass 157 supplies an exact add-only common-bag repair algorithm for scattered deficits and reproduces the general (triangles allowed) treewidth-four 6,742-state closure with 32-bit masks. The general rooted order bound is sharply 35; exact deficits ≤2 are impossible, deficit 3 has sharp order 15 and deficit 4 sharp order 30. A general three/four-pole direct mixture family of 91 signatures has dyadic transfer, and an exact smaller-pole substitution excludes one eight-site three-edge shore in a true minimum host. General treewidth-five search remains incomplete.
 
 Pass 158 proves exact interior-order rigidity in both complete rooted banks, establishes independently recounted sharp deficit/order spectra, and excludes 26 of 183 general rooted three/four-incidence port profiles via strictly smaller substitutes preserving all one/two-turn masks. For triangle-free width six, the exact five/six-incidence catalogue has 73 types; the sufficient smaller-replacement test eliminates none (sharp rooted size bounds 15/18 still hold). Global supply and higher-width cases remain open.
+
+Pass 159 establishes the two-shore small-cut obstruction: all 3/4-incidence general width-four and 5/6-incidence triangle-free width-six pairings force a dyadic cycle crossing exactly twice. The same conditional theorem extends to 7–9 cut edges for triangle-free rooted width six: 8,880,400 type pairs scanned by independent methods, only eight twice-crossing exceptions (four each at deficits 8 and 9), and all 258 residual physical glued graphs contain a 4- or 8-cycle. The requisite rooted decompositions and exact deficit incidence are not guaranteed in an arbitrary minimum host. The unrestricted conjecture remains open.
 
 ## Chronological working archive
 

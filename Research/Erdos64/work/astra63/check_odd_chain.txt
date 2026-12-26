@@ -1,0 +1,21 @@
+persistent single band 3 assignments 36 different price lists [(1, 4), (2, 5), (2, 8), (4, 7)]
+persistent single band 5 assignments 10 different price lists [(2, 7), (3, 8), (4, 9)]
+motion 3 3 entries 3 pairs 0 chains tried 0 survive 0
+motion 5 3 entries 3 pairs 14 chains tried 76 survive 0
+motion 7 3 entries 3 pairs 10 chains tried 36 survive 0
+motion 11 3 entries 3 pairs 0 chains tried 0 survive 0
+motion 13 3 entries 3 pairs 0 chains tried 0 survive 0
+motion 17 3 entries 3 pairs 0 chains tried 0 survive 0
+motion 3 4 entries 35 pairs 42 chains tried 378 survive 0
+motion 5 4 entries 35 pairs 0 chains tried 0 survive 0
+motion 7 4 entries 35 pairs 0 chains tried 0 survive 0
+motion 11 4 entries 35 pairs 0 chains tried 0 survive 0
+motion 13 4 entries 35 pairs 0 chains tried 0 survive 0
+motion 17 4 entries 35 pairs 0 chains tried 0 survive 0
+motion 3 5 entries 1 pairs 0 chains tried 0 survive 0
+motion 5 5 entries 1 pairs 0 chains tried 0 survive 0
+motion 7 5 entries 1 pairs 0 chains tried 0 survive 0
+motion 11 5 entries 1 pairs 0 chains tried 0 survive 0
+motion 13 5 entries 1 pairs 0 chains tried 0 survive 0
+motion 17 5 entries 1 pairs 0 chains tried 0 survive 0
+PASS. Finite cases only.

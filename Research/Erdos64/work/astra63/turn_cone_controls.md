@@ -1,0 +1,37 @@
+# Exact checks and constructions for fractional turn balancing
+
+At a site of a simple graph, a local triangle on three incident edges assigns weight one to each of the three pairs and zero to other turns. We seek a nonzero nonnegative combination of physical simple cycles whose turn counts at each site are a nonnegative combination of its local triangles.
+
+## Two selected coverings of each tree edge
+
+Let a finite family of paths lie in a tree and designate any collection of tree edges covered by at least two paths. The paths admit a three-coloring such that the covering set of every designated edge contains at least two colors.
+
+Root the tree and order the paths by nondecreasing depth of their highest vertex, breaking ties arbitrarily. For each designated edge select its first two covering paths. All it requires is that these two receive different colors. Given a path P, its highest vertex divides it into at most two downward chains. On each such chain the sets of earlier paths covering an edge decrease by inclusion as one moves downwards. Indeed the top of an earlier path crossing the edge is an ancestor of or coincides with P's highest vertex, so that path covers the whole chain prefix ending at the edge. When P is selected second, exactly one earlier covering path remains. On each chain it must be the same earlier path until the earlier set empties. This leaves at most two colors to avoid when processing P, proving the assertion by greedy coloring.
+
+In particular assign a random sign to each path. Choose one of the three colors uniformly, fixing its paths to −1. Give every other path independent fair signs. Then each individual mean is −1/3, while the mean product on each designated edge's covering set is zero. Conditional on the excluded color, at least one factor is an independent fair sign. This is the needed parity law for the bridge-tree calculation when each affected quartic site contributes one path and its fixed 2:2 partition.
+
+## A planar positive certificate
+
+Let a finite simple 3-connected plane graph have degrees three or four. Suppose there are nonnegative edge weights w_e with total one at every quartic site, all incident weights equal at each cubic site, and total at most one around each face. Give the simple boundary of a face F the coefficient 1−sum(w_e around F). For each edge e give the boundary of the union of its two incident faces the coefficient w_e. Facial boundaries are simple, and two incident faces meet in exactly their common edge together with its endpoints by polyhedral connectivity. Their union therefore has a simple perimeter.
+
+At a quartic site with incident edges 1,2,3,4 in cyclic order, the multiplicity of any pair i,j is w_k+w_l for the complementary pair k,l. For adjacent i,j the face between them and unions across its other edges supply 1−w_i−w_j. The two centered unions at k,l supply opposite pair i,j when those two positions are opposite. This is exactly the local triangle combination with triangle omitting k of weight w_k. At a cubic site with incident weight w, the face and neighboring unions give 1−2w for a pair, and the union across the third edge gives another w. Thus all three turns equal 1−w. In particular graphs with every face of size at most four use w_e=1/4 everywhere. Their quartic turns have multiplicity 1/2 and cubic turns 3/4.
+
+## Three-edge assembly
+
+For a nontrivial three-edge cut of a 3-connected simple graph, the incidences on each side have three distinct endpoints. Otherwise deleting at most two attachment sites separates residual sites on the two sides. If one side had only two sites, its three external edges and at most one internal edge would give total degree at most five, contrary to minimum degree three. Its connected shore capped by a new vertex joining the three attachments is simple and 3-connected: after deleting two old vertices, each surviving component still reaches a surviving attachment by 3-connectivity of the original host; deleting the cap and an old site leaves a connected shore because a disconnection would leave a component using at most one of the three external attachments other than that old site, a two-site separation in the original graph.
+
+If the two capped shores have feasible nonzero turn measures, the uncut graph does too. Each cubic cap has equal mass on its three turns. A zero cap mass gives a solution already supported physically in one shore. Otherwise rescale the two measures to the same positive mass per cap turn. Couple cycles through each matching turn by the product of their coefficients divided by that turn mass. Remove the caps and join the two physical paths by the two corresponding seams. The result is a simple cycle and reproduces both turn marginals. Cycles avoiding the caps are kept. The same splice works across an ordinary distinct-ended two-edge cut when both sides can close by adding a single cap edge without identifying its incidences.
+
+## Line graphs of 3-edge-connected cubic graphs
+
+Let R be a finite simple 3-edge-connected cubic graph and take Q=L(R). View each component of a uniformly random binary even edge set of R as a simple cycle in Q. Fix a site of Q corresponding to uv in R. The graph R−{u,v} is connected: if it split, each component would need at least three of the four outgoing incidences at u and v. The projection of the even edge space onto the two stars at u,v is consequently uniform among local patterns of even degree at each. Each such pattern extends by pairing boundary demands in that connected graph; even total follows from the local parities. Thus each of the four turns at uv using one of the other edges of u and one of the other edges of v occurs with probability 1/8. Add the actual triangle of Q at each cubic vertex of R with coefficient 1/8. Each of the other two turns at uv now occurs with the same multiplicity. All six turns have equal weight, including when R is nonplanar.
+
+## Finite check
+
+The [independent checker](turn_three_connectivity_probe.py) tested the stored complete catalogues of connected graphs of orders eight and nine, selected degrees three or four and checked connectivity after each possible two-site deletion. It enumerates physical cycles up to reversal and rotation, solves the normalized primal system, then uses exact rational arithmetic to verify every coefficient, all turn counts and normalization. All 100 eligible eight-site graphs and 546 nine-site graphs had certificates. The [receipt](turn_three_small_receipt.txt) includes the hash of the rational certificate stream for each order. From the campaign working directory:
+
+    python work/dec14-checkout/Research/Erdos64/work/astra63/turn_three_connectivity_probe.py work/constructions/graph8c.g6 work/constructions/graph9c.g6 --exact --deps work/parity/lp_deps
+
+A stronger certificate sets every incidence edge mass to one and all turns at v to 1/(deg(v)−1). The [uniform receipt](turn_three_uniform_receipt.txt) verifies this exact rational system on every tested graph at orders seven through nine, including all 22 eligible seven-site graphs. Replay with `--uniform` in place of `--exact`, including `work/constructions/graph7c.g6` among the input paths.
+
+The nearby literature on compatible circuit decompositions prescribes transitions to avoid and asks for an integral decomposition covering all edges. In particular its obstructed transition system on K5 does not separate the fractional turn cone here. [Fleischner, Genest and Jackson](https://doi.org/10.1002/jgt.20262)

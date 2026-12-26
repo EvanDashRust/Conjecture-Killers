@@ -1,0 +1,2 @@
+graph8c.g6 by number of quartic vertices [(0, 4), (2, 20), (4, 43), (6, 27), (8, 6)] exact primal hash 3a948764f8167e3ace3f69a89a41f448f26e5d5189a72eb9405863d7242d8207
+graph9c.g6 by number of quartic vertices [(1, 19), (3, 137), (5, 254), (7, 120), (9, 16)] exact primal hash eeb2fc44e49e0e3e7e911eac4f86dad32ae07cf649fe8902a98db300ab26a7bc

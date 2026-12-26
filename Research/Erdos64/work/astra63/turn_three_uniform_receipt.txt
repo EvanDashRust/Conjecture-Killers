@@ -1,0 +1,3 @@
+graph7c.g6 by number of quartic vertices [(1, 3), (3, 10), (5, 7), (7, 2)] uniform exact hash c1fb46e462e0a9ae0a7c38441ec7bd66ad41d6af3f825eb6c802f8ceefe994db
+graph8c.g6 by number of quartic vertices [(0, 4), (2, 20), (4, 43), (6, 27), (8, 6)] uniform exact hash cd776208f533032c55ac3092b836f82bff0b7bd165c5a4d4a2d22151cdb9e4d1
+graph9c.g6 by number of quartic vertices [(1, 19), (3, 137), (5, 254), (7, 120), (9, 16)] uniform exact hash 3ae907637f7d549fa3497c47a0af3b958d4c6cb1aaae7ac322da98abdb4c9eb5

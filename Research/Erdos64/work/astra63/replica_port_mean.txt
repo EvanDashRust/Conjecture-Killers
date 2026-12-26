@@ -1,0 +1,9 @@
+branch sites 3 labelled survivors 0 cross-copy means []
+branch sites 4 labelled survivors 2 cross-copy means [('3/2', 2)]
+branch sites 5 labelled survivors 0 cross-copy means []
+branch sites 6 labelled survivors 24 cross-copy means [('15/4', 24)]
+three-edge arms 3 ports 6 total 27 mean 9/5
+three-edge arms 4 ports 8 total 48 mean 12/7
+three-edge arms 7 ports 14 total 147 mean 21/13
+three-edge arms 11 ports 22 total 363 mean 11/7
+five-edge branch with a private triangle at its middle edge, cross-copy mean 58/9

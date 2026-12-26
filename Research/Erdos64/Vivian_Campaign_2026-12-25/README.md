@@ -191,6 +191,7 @@ Pass 168 **completes triangle-free carving width seven** (target lengths 3,4,8,1
 - [Pass 179 common-hub branching connector comparison](Pass-179.md), [routing control](CommonHubConnectorControl.js), [19,360-state cubic checkpoint](CubicCarvingSix19360.json), [new cross-bank scan](CrossBankCubicNewScan.js), [results](Pass179Results.json)
 - [Pass 179 addendum: exact edge-contraction screening](Pass-179-Addendum.md), [scan](EdgeContractionPriceScan.js), [results](EdgeContractionPriceResults.json)
 - [Pass 180 wedge suppression and exact multi-defect terminal SAT](Pass-180.md), [576 physical certificates](WedgeSuppressionCertificates.json), [independent verifier](WedgeSuppressionVerifier.js), [scan](WedgeSuppressionScan.js), [repair control](WedgeRepairControl.js), [terminal SAT control](TerminalDefectSATControl.js), [20,735-state cubic checkpoint](CubicCarvingSix20735.json), [results](Pass180Results.json)
+- [Pass 180 addendum: concrete triangle fan obstruction](Pass-180-Addendum.md), [recipient port replay](WedgeRecipientPortControl.js), [results](WedgeRecipientPortControl.json)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

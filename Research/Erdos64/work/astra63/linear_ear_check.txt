@@ -1,0 +1,19 @@
+m 9 p 1 families incl empty 362880 valid nonempty 362879 max ratios for K 2K 3K normalized-width ['3/1', '3/2', '3/3', '3/1']
+worst single-menu example ([(4, 7, 1), (5, 8, 1), (6, 9, 1)], [0, 2])
+m 9 p 2 families incl empty 40320 valid nonempty 3176 max ratios for K 2K 3K normalized-width ['2/1', '2/2', '2/3', '2/1']
+worst single-menu example ([(4, 7, 2), (6, 9, 2)], [0, 1])
+m 9 p 3 families incl empty 5040 valid nonempty 341 max ratios for K 2K 3K normalized-width ['2/1', '2/2', '2/3', '2/1']
+worst single-menu example ([(2, 6, 3), (5, 9, 3)], [0, 1])
+m 9 p 4 families incl empty 720 valid nonempty 89 max ratios for K 2K 3K normalized-width ['2/1', '2/2', '2/3', '2/1']
+worst single-menu example ([(0, 5, 4), (4, 9, 4)], [0, 1])
+m 9 p 5 families incl empty 120 valid nonempty 33 max ratios for K 2K 3K normalized-width ['1/1', '1/2', '1/3', '1/1']
+worst single-menu example ([(3, 9, 5)], [0, 1])
+m 9 p 6 families incl empty 24 valid nonempty 12 max ratios for K 2K 3K normalized-width ['1/1', '1/2', '1/3', '1/1']
+worst single-menu example ([(2, 9, 6)], [0, 1])
+m 9 p 7 families incl empty 6 valid nonempty 4 max ratios for K 2K 3K normalized-width ['1/1', '1/2', '1/3', '1/1']
+worst single-menu example ([(1, 9, 7)], [0, 1])
+m 9 p 8 families incl empty 2 valid nonempty 1 max ratios for K 2K 3K normalized-width ['1/1', '1/2', '1/3', '1/1']
+worst single-menu example ([(0, 9, 8)], [0, 1])
+nested 2 K=[0,1] cycle lengths [13, 20, 21]
+nested 5 K=[0,1] cycle lengths [13, 20, 21, 28, 29, 36, 37, 44, 45]
+nested 10 K=[0,1] cycle lengths [13, 20, 21, 28, 29, 36, 37, 44, 45, 52, 53, 60, 61, 68, 69, 76, 77, 84, 85]

@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · logarithmic amplification for physical terminal spectra
+
+[Equal-price ears](work/astra63/linear_ear_signatures.md) gives a linear three-summand count for private ears of any fixed common length. [Signed count](work/astra63/linear_signed_count.md) gives \(m\le10^5 L |3K-K|+5z+1\) for actual savings K and \(L=1+\lceil\log_2(m+1)\rceil\), through the one-defect minimum. [Logarithmic amplification](work/astra63/logarithmic_amplification.md) uses this only for growth of ordinary sums of independent choices. Terminal spectra with fixed damage bound and gcd one of differences give a whole integer interval with total loss \(O(H\log(2H))\) at maximum width H. Signed combinations are never traversed. Written proofs separately read, [finite diagnostics](work/astra63/linear_ear_check.txt) of the first calculation, no Lean replay.
+
+In particular, in a finite-ratio extremal folded return, passages of individual width \(o(d/\log d)\) have total width \(o(d)\). Almost all mass must concentrate at scales from order \(d/\log d\) to \(o(d)\). Next test the new [Chen–Hao–Shan preprint](https://arxiv.org/abs/2612.39949) at arbitrary rung cost and with grouped contacts. Its unweighted result alone is insufficient for the physical application.
+
+
 ## 26 December · a common obstructing modulus and a bound on the whole chain
 
 [Uneven sumsets](work/astra63/uneven_sumsets.md) treats arbitrary independent spectra of gcd one using Kneser and two disjoint reserves. At the extremal two-edge return, **every** partition of its simultaneous passages into packets of maximum width \(H=o(d)\) satisfies \(\sum_I(|\sum_{i\in I}A_i|-1)\le120H\). In particular typical arms by span now have zero limiting integer density despite macroscopic interpolation. Of any two disjoint small reserves one must have \(\sum(|A_i\bmod q|-1)<q-1\) at a common modulus from the size of the reserve plus two up to H. Written, independently read with the standard Kneser input. No new formal replay.

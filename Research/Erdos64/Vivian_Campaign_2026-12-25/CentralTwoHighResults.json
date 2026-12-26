@@ -1,0 +1,1158 @@
+{
+  "symbolic": {
+    "stats": {
+      "cases": [
+        {
+          "cross": [],
+          "closed": true,
+          "found": false,
+          "calls": 3,
+          "cycleReject": 0,
+          "noSupply": 1,
+          "memo": 0
+        },
+        {
+          "cross": [
+            [
+              1,
+              1
+            ]
+          ],
+          "closed": true,
+          "found": false,
+          "calls": 4,
+          "cycleReject": 2,
+          "noSupply": 0,
+          "memo": 0
+        },
+        {
+          "cross": [
+            [
+              1,
+              2
+            ]
+          ],
+          "closed": true,
+          "found": false,
+          "calls": 3,
+          "cycleReject": 2,
+          "noSupply": 0,
+          "memo": 0
+        },
+        {
+          "cross": [
+            [
+              2,
+              1
+            ]
+          ],
+          "closed": true,
+          "found": false,
+          "calls": 3,
+          "cycleReject": 2,
+          "noSupply": 0,
+          "memo": 0
+        },
+        {
+          "cross": [
+            [
+              2,
+              2
+            ]
+          ],
+          "closed": true,
+          "found": false,
+          "calls": 3,
+          "cycleReject": 0,
+          "noSupply": 2,
+          "memo": 0
+        },
+        {
+          "cross": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "closed": true,
+          "found": false,
+          "calls": 5,
+          "cycleReject": 2,
+          "noSupply": 1,
+          "memo": 0
+        },
+        {
+          "cross": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "closed": true,
+          "found": false,
+          "calls": 32,
+          "cycleReject": 0,
+          "noSupply": 10,
+          "memo": 0
+        },
+        {
+          "cross": [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "closed": true,
+          "found": false,
+          "calls": 3,
+          "cycleReject": 0,
+          "noSupply": 2,
+          "memo": 0
+        },
+        {
+          "cross": [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "closed": true,
+          "found": false,
+          "calls": 1,
+          "cycleReject": 0,
+          "noSupply": 1,
+          "memo": 0
+        }
+      ],
+      "calls": 57,
+      "cycleReject": 8,
+      "noSupply": 17,
+      "memo": 0,
+      "valid": 0
+    },
+    "witnesses": [],
+    "timed": false,
+    "ms": 9
+  },
+  "palette": {
+    "K": 7,
+    "P": 21,
+    "stats": {
+      "cases": [
+        {
+          "cross": [],
+          "done": true,
+          "found": false,
+          "calls": 20106,
+          "centralNodes": 1117,
+          "goodNodes": 0,
+          "completeCentral": 0,
+          "compatReject": 19530,
+          "cycleReject": 0,
+          "noSupply": 0
+        },
+        {
+          "cross": [
+            [
+              1,
+              1
+            ]
+          ],
+          "done": true,
+          "found": false,
+          "calls": 2953,
+          "centralNodes": 145,
+          "goodNodes": 36,
+          "completeCentral": 36,
+          "compatReject": 2628,
+          "cycleReject": 72,
+          "noSupply": 0
+        },
+        {
+          "cross": [
+            [
+              1,
+              2
+            ]
+          ],
+          "done": true,
+          "found": false,
+          "calls": 1333,
+          "centralNodes": 73,
+          "goodNodes": 0,
+          "completeCentral": 0,
+          "compatReject": 1260,
+          "cycleReject": 36,
+          "noSupply": 0
+        },
+        {
+          "cross": [
+            [
+              2,
+              1
+            ]
+          ],
+          "done": true,
+          "found": false,
+          "calls": 20107,
+          "centralNodes": 1117,
+          "goodNodes": 0,
+          "completeCentral": 0,
+          "compatReject": 19530,
+          "cycleReject": 0,
+          "noSupply": 0
+        },
+        {
+          "cross": [
+            [
+              2,
+              2
+            ]
+          ],
+          "done": true,
+          "found": false,
+          "calls": 157,
+          "centralNodes": 7,
+          "goodNodes": 0,
+          "completeCentral": 0,
+          "compatReject": 150,
+          "cycleReject": 0,
+          "noSupply": 0
+        },
+        {
+          "cross": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "done": true,
+          "found": false,
+          "calls": 2198,
+          "centralNodes": 74,
+          "goodNodes": 36,
+          "completeCentral": 36,
+          "compatReject": 774,
+          "cycleReject": 12,
+          "noSupply": 30
+        },
+        {
+          "cross": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "done": true,
+          "found": false,
+          "calls": 39728,
+          "centralNodes": 1118,
+          "goodNodes": 540,
+          "completeCentral": 540,
+          "compatReject": 14190,
+          "cycleReject": 0,
+          "noSupply": 540
+        },
+        {
+          "cross": [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "done": true,
+          "found": false,
+          "calls": 158,
+          "centralNodes": 7,
+          "goodNodes": 0,
+          "completeCentral": 0,
+          "compatReject": 150,
+          "cycleReject": 0,
+          "noSupply": 0
+        },
+        {
+          "cross": [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "done": true,
+          "found": false,
+          "calls": 38,
+          "centralNodes": 1,
+          "goodNodes": 0,
+          "completeCentral": 0,
+          "compatReject": 36,
+          "cycleReject": 0,
+          "noSupply": 0
+        }
+      ],
+      "calls": 86778,
+      "centralNodes": 3659,
+      "goodNodes": 612,
+      "compatReject": 58248,
+      "degreeReject": 0,
+      "cycleReject": 120,
+      "noSupply": 570,
+      "completeCentral": 612,
+      "solutions": 0
+    },
+    "witnesses": [],
+    "timed": false,
+    "ms": 470
+  },
+  "dead": [
+    {
+      "cross": [],
+      "selected": [
+        [
+          "A1",
+          "X2:66",
+          "X66:66"
+        ],
+        [
+          "B1",
+          "X66:2",
+          "X66:66"
+        ]
+      ],
+      "known": [
+        2,
+        2
+      ],
+      "target": [
+        "A1",
+        "B1",
+        "A2",
+        "B2"
+      ],
+      "unsatisfied": "A1"
+    },
+    {
+      "cross": [
+        [
+          2,
+          2
+        ]
+      ],
+      "selected": [
+        [
+          "A2",
+          "B2",
+          "X2:2"
+        ],
+        [
+          "A1",
+          "X2:66",
+          "X66:66"
+        ]
+      ],
+      "known": [
+        2,
+        2
+      ],
+      "target": [
+        "A1",
+        "B1",
+        "A2",
+        "B2"
+      ],
+      "unsatisfied": "A1"
+    },
+    {
+      "cross": [
+        [
+          2,
+          2
+        ]
+      ],
+      "selected": [
+        [
+          "A2",
+          "B2",
+          "X2:2"
+        ],
+        [
+          "A1",
+          "X3:66",
+          "X67:66"
+        ]
+      ],
+      "known": [
+        3,
+        2
+      ],
+      "target": [
+        "A1",
+        "B1",
+        "A2",
+        "B2",
+        "A3"
+      ],
+      "unsatisfied": "A1"
+    },
+    {
+      "cross": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "selected": [
+        [
+          "A1",
+          "B1",
+          "X1:1"
+        ],
+        [
+          "A1",
+          "B2",
+          "X1:2"
+        ],
+        [
+          "B1",
+          "X66:3",
+          "X66:67"
+        ],
+        [
+          "A2",
+          "X1:1",
+          "X66:1"
+        ]
+      ],
+      "known": [
+        2,
+        3
+      ],
+      "target": [
+        "A1",
+        "B1",
+        "B2",
+        "B3",
+        "A2"
+      ],
+      "unsatisfied": "A2"
+    },
+    {
+      "cross": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "selected": [
+        [
+          "A1",
+          "B2",
+          "X1:2"
+        ],
+        [
+          "A1",
+          "B3",
+          "X1:3"
+        ],
+        [
+          "B1",
+          "X66:2",
+          "X66:66"
+        ],
+        [
+          "B1",
+          "X67:2",
+          "X67:66"
+        ],
+        [
+          "B3",
+          "X68:1",
+          "X68:67"
+        ],
+        [
+          "A2",
+          "X1:1",
+          "X66:1"
+        ]
+      ],
+      "known": [
+        4,
+        3
+      ],
+      "target": [
+        "A1",
+        "B1",
+        "B2",
+        "B3",
+        "A2",
+        "A3"
+      ],
+      "unsatisfied": "A2"
+    },
+    {
+      "cross": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "selected": [
+        [
+          "A1",
+          "B2",
+          "X1:2"
+        ],
+        [
+          "A1",
+          "B3",
+          "X1:3"
+        ],
+        [
+          "B1",
+          "X66:2",
+          "X66:66"
+        ],
+        [
+          "B1",
+          "X67:3",
+          "X67:67"
+        ],
+        [
+          "A2",
+          "X1:1",
+          "X66:1"
+        ]
+      ],
+      "known": [
+        3,
+        3
+      ],
+      "target": [
+        "A1",
+        "B1",
+        "B2",
+        "B3",
+        "A2",
+        "A3"
+      ],
+      "unsatisfied": "A2"
+    },
+    {
+      "cross": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "selected": [
+        [
+          "A1",
+          "B2",
+          "X1:2"
+        ],
+        [
+          "A1",
+          "B3",
+          "X1:3"
+        ],
+        [
+          "B1",
+          "X66:2",
+          "X66:66"
+        ],
+        [
+          "B1",
+          "X67:4",
+          "X67:68"
+        ],
+        [
+          "B3",
+          "X68:1",
+          "X68:67"
+        ],
+        [
+          "A2",
+          "X1:1",
+          "X66:1"
+        ]
+      ],
+      "known": [
+        4,
+        4
+      ],
+      "target": [
+        "A1",
+        "B1",
+        "B2",
+        "B3",
+        "A2",
+        "B4",
+        "A3"
+      ],
+      "unsatisfied": "A2"
+    },
+    {
+      "cross": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "selected": [
+        [
+          "A1",
+          "B2",
+          "X1:2"
+        ],
+        [
+          "A1",
+          "B3",
+          "X1:3"
+        ],
+        [
+          "B1",
+          "X66:3",
+          "X66:67"
+        ],
+        [
+          "B1",
+          "X67:2",
+          "X67:66"
+        ],
+        [
+          "A2",
+          "X1:1",
+          "X66:1"
+        ]
+      ],
+      "known": [
+        3,
+        3
+      ],
+      "target": [
+        "A1",
+        "B1",
+        "B2",
+        "B3",
+        "A2",
+        "A3"
+      ],
+      "unsatisfied": "A2"
+    },
+    {
+      "cross": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "selected": [
+        [
+          "A1",
+          "B2",
+          "X1:2"
+        ],
+        [
+          "A1",
+          "B3",
+          "X1:3"
+        ],
+        [
+          "B1",
+          "X66:3",
+          "X66:67"
+        ],
+        [
+          "B1",
+          "X67:3",
+          "X67:67"
+        ],
+        [
+          "B2",
+          "X68:1",
+          "X68:66"
+        ],
+        [
+          "A2",
+          "X1:1",
+          "X66:1"
+        ]
+      ],
+      "known": [
+        4,
+        3
+      ],
+      "target": [
+        "A1",
+        "B1",
+        "B2",
+        "B3",
+        "A2",
+        "A3"
+      ],
+      "unsatisfied": "A2"
+    },
+    {
+      "cross": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "selected": [
+        [
+          "A1",
+          "B2",
+          "X1:2"
+        ],
+        [
+          "A1",
+          "B3",
+          "X1:3"
+        ],
+        [
+          "B1",
+          "X66:3",
+          "X66:67"
+        ],
+        [
+          "B1",
+          "X67:4",
+          "X67:68"
+        ],
+        [
+          "B2",
+          "X68:1",
+          "X68:66"
+        ],
+        [
+          "A2",
+          "X1:1",
+          "X66:1"
+        ]
+      ],
+      "known": [
+        4,
+        4
+      ],
+      "target": [
+        "A1",
+        "B1",
+        "B2",
+        "B3",
+        "A2",
+        "B4",
+        "A3"
+      ],
+      "unsatisfied": "A2"
+    },
+    {
+      "cross": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "selected": [
+        [
+          "A1",
+          "B2",
+          "X1:2"
+        ],
+        [
+          "A1",
+          "B3",
+          "X1:3"
+        ],
+        [
+          "B1",
+          "X66:4",
+          "X66:68"
+        ],
+        [
+          "B1",
+          "X67:2",
+          "X67:66"
+        ],
+        [
+          "B3",
+          "X68:1",
+          "X68:67"
+        ],
+        [
+          "A2",
+          "X1:1",
+          "X66:1"
+        ]
+      ],
+      "known": [
+        4,
+        4
+      ],
+      "target": [
+        "A1",
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "A2",
+        "A3"
+      ],
+      "unsatisfied": "A2"
+    },
+    {
+      "cross": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "selected": [
+        [
+          "A1",
+          "B2",
+          "X1:2"
+        ],
+        [
+          "A1",
+          "B3",
+          "X1:3"
+        ],
+        [
+          "B1",
+          "X66:4",
+          "X66:68"
+        ],
+        [
+          "B1",
+          "X67:3",
+          "X67:67"
+        ],
+        [
+          "B2",
+          "X68:1",
+          "X68:66"
+        ],
+        [
+          "A2",
+          "X1:1",
+          "X66:1"
+        ]
+      ],
+      "known": [
+        4,
+        4
+      ],
+      "target": [
+        "A1",
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "A2",
+        "A3"
+      ],
+      "unsatisfied": "A2"
+    },
+    {
+      "cross": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "selected": [
+        [
+          "A1",
+          "B2",
+          "X1:2"
+        ],
+        [
+          "A1",
+          "B3",
+          "X1:3"
+        ],
+        [
+          "B1",
+          "X66:4",
+          "X66:68"
+        ],
+        [
+          "B1",
+          "X67:4",
+          "X67:68"
+        ],
+        [
+          "B2",
+          "X68:1",
+          "X68:66"
+        ],
+        [
+          "A2",
+          "X1:1",
+          "X66:1"
+        ]
+      ],
+      "known": [
+        4,
+        4
+      ],
+      "target": [
+        "A1",
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "A2",
+        "A3"
+      ],
+      "unsatisfied": "A2"
+    },
+    {
+      "cross": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "selected": [
+        [
+          "A1",
+          "B2",
+          "X1:2"
+        ],
+        [
+          "A1",
+          "B3",
+          "X1:3"
+        ],
+        [
+          "B1",
+          "X66:4",
+          "X66:68"
+        ],
+        [
+          "B1",
+          "X67:5",
+          "X67:69"
+        ],
+        [
+          "B2",
+          "X68:1",
+          "X68:66"
+        ],
+        [
+          "A2",
+          "X1:1",
+          "X66:1"
+        ]
+      ],
+      "known": [
+        4,
+        5
+      ],
+      "target": [
+        "A1",
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "A2",
+        "B5",
+        "A3"
+      ],
+      "unsatisfied": "A2"
+    },
+    {
+      "cross": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "selected": [
+        [
+          "A2",
+          "B1",
+          "X2:1"
+        ],
+        [
+          "A2",
+          "B2",
+          "X2:2"
+        ],
+        [
+          "A1",
+          "X2:66",
+          "X66:66"
+        ]
+      ],
+      "known": [
+        2,
+        2
+      ],
+      "target": [
+        "A1",
+        "B1",
+        "A2",
+        "B2"
+      ],
+      "unsatisfied": "A1"
+    },
+    {
+      "cross": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "selected": [
+        [
+          "A2",
+          "B1",
+          "X2:1"
+        ],
+        [
+          "A2",
+          "B2",
+          "X2:2"
+        ],
+        [
+          "A1",
+          "X3:66",
+          "X67:66"
+        ]
+      ],
+      "known": [
+        3,
+        2
+      ],
+      "target": [
+        "A1",
+        "B1",
+        "A2",
+        "B2",
+        "A3"
+      ],
+      "unsatisfied": "A1"
+    },
+    {
+      "cross": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "selected": [
+        [
+          "A2",
+          "B2",
+          "X2:2"
+        ],
+        [
+          "A2",
+          "B3",
+          "X2:3"
+        ]
+      ],
+      "known": [
+        2,
+        3
+      ],
+      "target": [
+        "A1",
+        "B1",
+        "A2",
+        "B2",
+        "B3"
+      ],
+      "unsatisfied": "A1"
+    }
+  ]
+}

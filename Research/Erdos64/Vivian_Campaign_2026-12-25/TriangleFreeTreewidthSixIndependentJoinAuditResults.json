@@ -1,0 +1,64 @@
+{
+  "batches": [
+    {
+      "start": 1,
+      "end": 2000,
+      "stats": {
+        "pairs": 1999000,
+        "countRejects": 1687026,
+        "nodes": 28976202,
+        "candidateLabelings": 546341,
+        "orbits": 4234,
+        "accepted": 2892,
+        "rejected": 1342,
+        "records": 1326266,
+        "maxOrder": 21,
+        "membershipChecks": 6913
+      }
+    },
+    {
+      "start": 2000,
+      "end": 4000,
+      "stats": {
+        "pairs": 5999000,
+        "countRejects": 5897303,
+        "nodes": 6328705,
+        "candidateLabelings": 17311,
+        "orbits": 1699,
+        "accepted": 1278,
+        "rejected": 421,
+        "records": 565649,
+        "maxOrder": 22,
+        "membershipChecks": 3196
+      }
+    },
+    {
+      "start": 4000,
+      "end": 6174,
+      "stats": {
+        "pairs": 11058051,
+        "countRejects": 11024888,
+        "nodes": 1299077,
+        "candidateLabelings": 4536,
+        "orbits": 446,
+        "accepted": 407,
+        "rejected": 39,
+        "records": 140452,
+        "maxOrder": 23,
+        "membershipChecks": 911
+      }
+    }
+  ],
+  "total": {
+    "pairs": 19056051,
+    "countRejects": 18609217,
+    "nodes": 36603984,
+    "candidateLabelings": 568188,
+    "orbits": 6379,
+    "accepted": 4577,
+    "rejected": 1802,
+    "records": 2032367,
+    "maxOrder": 23,
+    "membershipChecks": 11020
+  }
+}

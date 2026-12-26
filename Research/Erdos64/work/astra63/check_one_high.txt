@@ -1,0 +1,3 @@
+blocks 1 {'networks': 16, 'tests': 1744, 'independent controls': 294}
+blocks 2 {'networks': 532, 'tests': 16406272, 'independent controls': 7637040}
+later coefficient control [1, 19]

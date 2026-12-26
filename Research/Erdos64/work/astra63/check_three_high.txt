@@ -1,0 +1,7 @@
+TTZ representatives 45 tested 45 surviving 0
+TNO representatives 240 tested 96 surviving 0
+NNN DDD color patterns 0
+NNN DDP color patterns 0
+NNN DPP color patterns 0
+NNN PPP color patterns 5
+NNN representatives 640 tested 128 surviving 0

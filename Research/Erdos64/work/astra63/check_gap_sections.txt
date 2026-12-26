@@ -1,0 +1,8 @@
+Python 3.14.7
+subcells 8 maximum avoiding occupancy 4
+subcells 16 maximum avoiding occupancy 10
+slope instances 65536
+signed versus ordinary ordered pairs 16129
+physical routing [('dyadic_distinct', 580), ('dyadic_shared', 338), ('interlacing', 4992), ('simple_cycles', 157248), ('wrong_bit_even_menu', 1456)]
+seven-site supergraphs 131072 [('both_rail_tips', 23248), ('common_terminals', 348648), ('off_path_cut', 21104), ('restorations', 348648), ('second_cut_off_path', 22856)]
+PASS. Finite local tests only.

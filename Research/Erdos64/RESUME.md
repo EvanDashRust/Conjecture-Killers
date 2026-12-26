@@ -1,5 +1,11 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · Terminal potential, repeated exterior labels and actual dyadic closure across a gap
+
+The [truncated potential](work/astra63/truncated_potential.md) proves Alice's proposed charge of \(m/46\) per cut. The refinement \(J=\Phi+|K|-1\) preserves every actual price at free choices. The [exterior descent](work/astra63/exterior_potential.md) bins the eventual returned price separately from the maximum. It gives \(d=O((1+\Phi+u+|Y|)\log^{202}(2M))\) without a bound on the ratio of maximum to distance. [Rail controls](work/astra63/check_truncated_potential.txt) · [returned ladder](work/astra63/check_returned_ladder.txt).
+
+[Disjoint sections in an extracted gap](work/astra63/gap_sections.md) transfer new separator losses to a sparse set of internal marks while retaining the old exterior labels. [No macroscopic gap](work/astra63/no_macro_gap.md) converts the signed counts into simultaneous ordinary passages and closes a simple dyadic in X under a positive relative gap assumption. In the embedded finite simple 3-connected host setting with polynomially sparse damage and order at most the one-defect minimum, all gaps among unrestricted terminal lengths are \(o(B)\) for growing terminal maximum B, including the first price. [Finite controls](work/astra63/check_gap_sections.txt). Written results using the specified comparison and computer-assisted inputs. No new Lean check. Small missing windows, the embedded hypotheses and the finite minimum remain open.
+
 ## 26 December · Two-rail handoff for a fresh session
 
 **[Start here for the complete restart note, verification and commands](work/astra63/TwoRailHandoff.md).** The last proof commit is [7272dee](https://github.com/EvanDashRust/Conjecture-Killers/commit/7272dee30ad8dd0f083a7600af482cd78e212f31) on `research/erdos64-astra63`. This checkpoint supplies partial results. The unrestricted conjecture remains unresolved here.

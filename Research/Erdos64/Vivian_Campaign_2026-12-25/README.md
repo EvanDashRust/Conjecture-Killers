@@ -1,6 +1,6 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 151. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
+**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 152. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
 
 ## Recent external result (December 24)
 
@@ -32,6 +32,8 @@ Pass 149 improves the rooted order bound to 36 for triangle-free pathwidth-six C
 Pass 150 closes the triangle-free pathwidth-six single degree-two defect case for arbitrary maximum degree. The exact two-sided joins and final bag completion examine 59,063 compatible unions and 426,341 root configurations, none completing a counterexample. An independent literal physical search rechecks every root configuration with the same result. The earlier ordinary literal-audit replay source was repaired and all original counts independently reproduced. Its marked-edge addendum excludes common-bag nonadjacent two-defect completions (1,205,444 final configurations), proving that a dyadic cycle can avoid any specified edge in this triangle-free width-six class. Arbitrary widths and triangles remain unresolved.
 
 Pass 151 proves the sharp four-unit degree-deficit obstruction for triangle-free pathwidth-six graphs with all deficient vertices in one bag, implying two-edge avoidance for co-bag marks and excluding connected rooted shores with at most four cut edges. Independent literal rechecking now covers the full marked-edge two-defect completion census. The treewidth addendum establishes the triangle-free arbitrary-degree treewidth-five theorem and rooted deficit-four bound with a full physical audit of all 98 states, 15,861 stars, and 4,753 join pairs. The second addendum proves a finite maximum of 11 interior vertices (17 total with the root bag) for every triangle-free target-free rooted treewidth-five partial, via the complete join/forget production fixed point. Treewidth six remains incomplete.
+
+Pass 152 independently physically rechecks all deficit-four root completions. Exact double-orbit join acceleration reproduces the full treewidth-five bank and reaches over 4,000 discovered states in an incomplete treewidth-six search. The order-17 witness direct-completion argument is repaired by a conflict-graph independent interface selection, guaranteeing distinct sockets. Exact mixed contact and quartet-sum tests then exclude direct saturation of arbitrary mixtures of all 17 internally blocked six-root state types, or 23 types if external-only saturation is assumed. Added connectors, other types and unrestricted minimal-host supply remain open.
 
 ## Chronological working archive
 
@@ -95,6 +97,9 @@ Pass 151 proves the sharp four-unit degree-deficit obstruction for triangle-free
 - [Pass 151: sharp degree-deficit obstruction and full two-defect audit](Pass-151.md), [deficit replay](PathwidthSixDeficitFour.js), [results](PathwidthSixDeficitFourResults.json), [two-defect literal replay](PathwidthSixTwoDefectLiteralAudit.js), [audit results](PathwidthSixTwoDefectLiteralResults.json)
 - [Pass 151 treewidth addendum: exact triangle-free treewidth-five and rooted-deficit theorem](Pass-151-Treewidth-Addendum.md), [closure](TriangleFreeTreewidthProfiles.js), [literal audit](TriangleFreeTreewidthLiteralAudit.js), and [results](TriangleFreeTreewidthResults.json)
 - [Pass 151 second treewidth addendum: rooted partial order ≤17](Pass-151-Treewidth-Order-Addendum.md), [production replay](TriangleFreeTreewidthProductions.js), and [results](TriangleFreeTreewidthProductionResults.json)
+- [Pass 152: physical deficit audit, exact orbit acceleration and witness menu census](Pass-152.md), [literal audit](PathwidthSixDeficitFourLiteralAudit.js), [orbit replay](TriangleFreeTreewidthOrbitProfiles.js), [order-17 menus](Order17DirectMenus.json)
+- [Pass 152 first addendum: conflict-graph socket-selection repair](Pass-152-Direct-Completion-Addendum.md)
+- [Pass 152 second addendum: mixed 17/23-type direct completion obstruction](Pass-152-Mixed-Six-Root-Addendum.md), [mixed replay](TreewidthFiveSixRootMixed.js), [17-type results](TreewidthFiveSixRootMixedResults.json), [23-type results](TreewidthFiveSixRootExtendedResults.json)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

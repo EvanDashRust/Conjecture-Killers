@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · Exact hits from two spectra and outside adjustments
+
+**[Restart here for the physical interval checkpoint](work/astra63/PhysicalIntervalsHandoff.md)**. [Audit and correction](work/astra63/return_gap_audit.md) · [two-spectrum parity](work/astra63/two_spectrum_parity.md) · [physical intervals](work/astra63/physical_intervals.md) · [neighboring weak pieces](work/astra63/adjacent_weak.md). Two ordinary gaps and one adjustable parity can suffice. Private short switches, even with distant tips, force an actual dyadic under the routing hypotheses. On the packing the neighboring-entry test now permits unrelated prices and labels. Only the finite integer lemma has a new [Lean proof](work/astra63/TwoSpectrumParity.lean). Other results are written deductions under the earlier inputs, with [finite local checks](work/astra63/check_physical_intervals.txt). The general linkage, embedded hypotheses and finite-minimum obstruction remain open.
+
 ## 26 December · Restart after the quantitative gap bound
 
 **[Start with the return and spectrum handoff](work/astra63/ReturnGapHandoff.md)**. Last mathematical commit [2665799](https://github.com/EvanDashRust/Conjecture-Killers/commit/26657995ce9e0fcbf1656539fc2925cf087af859). All seven named checker receipts replayed from the fetched commit. The unrestricted problem is unresolved.

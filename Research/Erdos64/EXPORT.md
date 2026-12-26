@@ -1,5 +1,7 @@
 # Erdős #64 research export
 
+**26 December 2026 · [Two-rail restart handoff](work/astra63/TwoRailHandoff.md) · [Current proof index](RESUME.md).** The latest written arguments, finite checker, replay record and unresolved implication are collected there. The December 23 summary below is retained for context.
+
 **Paused 23 December 2026. [Consolidated handoff and open obligations](work/astra63/continuation_23.md). [Resume the campaign here](RESUME.md).** See the [ASTRA proof catalog](work/astra63/CATALOG.md) and [detailed progress record](ASTRA_PROGRESS_23.md). [Bounded two-defect witnesses](work/astra63/bounded_witness.md) and the [line closure](work/astra63/line_closure.md) have written proofs with targeted reviews. Other results cover large bounded-degree 3-connected graphs, sparse high-degree sets under a connectivity condition, and long returns in the one-defect reduction. The [restricted witness theorem](work/astra63/missing_terminal.md) forces bounded three-bivalent subgraphs or actual one-defect witnesses. [Line transfer](work/astra63/fragment_n.md) at one defect is conditional on localization. No unrestricted resolution.
 
 [ASTRA 6.3 restart](ASTRA_6_3_RESTART.md) covers the December 11 recovery, the full triangle-free marked 3d+8 result, local bounds allowing triangles, two terminal paths differing by two, and an exclusion for return lengths through chains inside a single block. The unrestricted problem remains open.

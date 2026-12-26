@@ -1,5 +1,14 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · Two-rail handoff for a fresh session
+
+**[Start here for the complete restart note, verification and commands](work/astra63/TwoRailHandoff.md).** The last proof commit is [7272dee](https://github.com/EvanDashRust/Conjecture-Killers/commit/7272dee30ad8dd0f083a7600af482cd78e212f31) on `research/erdos64-astra63`. This checkpoint supplies partial results. The unrestricted conjecture remains unresolved here.
+
+For two internally disjoint terminal paths of prices $x,y$ with $m$ mutually vertex-disjoint rungs in arbitrary order, [shortfall](work/astra63/rung_budget.md) gives $m\le3(2b-x-y)$ and [terminal differences](work/astra63/rung_differences.md) gives $m\le23(\lvert K-K\rvert-1)$, where $K$ is the actual simple terminal spectrum and $b$ bounds it. A maximum-total pair pays for a rail cut by at least $m/6$ decrease of width. The [nested exit ladder](work/astra63/nested_exit_ladder.md) and [exterior-width argument](work/astra63/exterior_width.md) control the free parallel choices under the embedded one-defect comparison inputs. Both elementary inequalities passed a [17,739-host check](work/astra63/check_rung_differences.txt). The 48-rung controls check selected routes only. Written proofs, no new Lean replay.
+
+The first missing step is to accumulate usable price growth across nested cuts with repeated exterior labels. The proof does not show that the difference count drops when a cut is taken. A signed sum need not be a path length. The handoff records the exact question and the distinct finite-minimum obstruction.
+
+
 ## 26 December · a gap forces dense simultaneous short connections to the outside tails
 
 [Gap leaf](work/astra63/gap_leaf.md) uses the shortest simple terminal path above a gap. One reversal and a four-ear route give a noncrossing graph of richly connected bins. An interior bin yields a geodesic interval with a small set of exterior labels on the two tails. [Short approaches](work/astra63/short_gap_approaches.md) proves that if the gap is a fixed fraction of the terminal maximum b, every macroscopic part of that interval has \(b^{1-o(1)}\) disjoint approaches except at their final labels. All but \(O(b^{1-\mu})\) of **any prescribed family** can be realized simultaneously with the same ends at prices \(\le b^{1-10^{-10}}\). Long disjoint ears with third leads into a common outside tail are sparse by weaving. The marked-path cut then allows a one-defect test and polynomial interpolation at the specified target. Both notes separately read, with the charge for restored separator sites included. No new Lean replay.

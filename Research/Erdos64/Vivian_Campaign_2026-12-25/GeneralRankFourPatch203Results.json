@@ -1,0 +1,2339 @@
+{
+  "kernels": [
+    {
+      "k": 2,
+      "r": 4,
+      "raw": 1,
+      "kernels": [
+        {
+          "key": "5",
+          "es": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "k": 3,
+      "r": 4,
+      "raw": 7,
+      "kernels": [
+        {
+          "key": "123",
+          "es": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "key": "222",
+          "es": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "r": 4,
+      "raw": 54,
+      "kernels": [
+        {
+          "key": "012121",
+          "es": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "key": "012211",
+          "es": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "key": "012220",
+          "es": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        },
+        {
+          "key": "012310",
+          "es": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        },
+        {
+          "key": "111112",
+          "es": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "k": 5,
+      "r": 4,
+      "raw": 255,
+      "kernels": [
+        {
+          "key": "0012102200",
+          "es": [
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "key": "0012111110",
+          "es": [
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        },
+        {
+          "key": "0012111200",
+          "es": [
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "key": "0111111011",
+          "es": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "records": [
+    {
+      "k": 2,
+      "key": "5",
+      "n": 2,
+      "assignments": 1,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 2,
+      "key": "5",
+      "n": 3,
+      "assignments": 1,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 2,
+      "key": "5",
+      "n": 4,
+      "assignments": 2,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 2,
+      "key": "5",
+      "n": 5,
+      "assignments": 3,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 2,
+      "key": "5",
+      "n": 6,
+      "assignments": 5,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 2,
+      "key": "5",
+      "n": 7,
+      "assignments": 7,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 2,
+      "key": "5",
+      "n": 8,
+      "assignments": 10,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 2,
+      "key": "5",
+      "n": 9,
+      "assignments": 13,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 2,
+      "key": "5",
+      "n": 10,
+      "assignments": 18,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 2,
+      "key": "5",
+      "n": 11,
+      "assignments": 23,
+      "valid": 1,
+      "good": 0,
+      "examples": [],
+      "bad": [
+        {
+          "ls": [
+            2,
+            3,
+            3,
+            3,
+            3
+          ],
+          "bad": [
+            0,
+            2
+          ],
+          "g": 3
+        }
+      ]
+    },
+    {
+      "k": 2,
+      "key": "5",
+      "n": 12,
+      "assignments": 30,
+      "valid": 2,
+      "good": 0,
+      "examples": [],
+      "bad": [
+        {
+          "ls": [
+            2,
+            3,
+            3,
+            3,
+            4
+          ],
+          "bad": [
+            2,
+            10
+          ],
+          "g": 3
+        },
+        {
+          "ls": [
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "bad": [
+            0,
+            1
+          ],
+          "g": 0
+        }
+      ]
+    },
+    {
+      "k": 2,
+      "key": "5",
+      "n": 13,
+      "assignments": 37,
+      "valid": 1,
+      "good": 0,
+      "examples": [],
+      "bad": [
+        {
+          "ls": [
+            3,
+            3,
+            3,
+            3,
+            4
+          ],
+          "bad": [
+            0,
+            10
+          ],
+          "g": 5
+        }
+      ]
+    },
+    {
+      "k": 3,
+      "key": "123",
+      "n": 3,
+      "assignments": 1,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 3,
+      "key": "123",
+      "n": 4,
+      "assignments": 3,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 3,
+      "key": "123",
+      "n": 5,
+      "assignments": 8,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 3,
+      "key": "123",
+      "n": 6,
+      "assignments": 17,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 3,
+      "key": "123",
+      "n": 7,
+      "assignments": 33,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 3,
+      "key": "123",
+      "n": 8,
+      "assignments": 58,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 3,
+      "key": "123",
+      "n": 9,
+      "assignments": 97,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 3,
+      "key": "123",
+      "n": 10,
+      "assignments": 153,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 3,
+      "key": "123",
+      "n": 11,
+      "assignments": 233,
+      "valid": 1,
+      "good": 1,
+      "examples": [
+        [
+          1,
+          2,
+          3,
+          2,
+          3,
+          3
+        ]
+      ],
+      "bad": []
+    },
+    {
+      "k": 3,
+      "key": "123",
+      "n": 12,
+      "assignments": 342,
+      "valid": 2,
+      "good": 2,
+      "examples": [
+        [
+          1,
+          2,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3,
+          2,
+          3,
+          3
+        ]
+      ],
+      "bad": []
+    },
+    {
+      "k": 3,
+      "key": "123",
+      "n": 13,
+      "assignments": 489,
+      "valid": 5,
+      "good": 1,
+      "examples": [
+        [
+          2,
+          1,
+          5,
+          2,
+          3,
+          3
+        ]
+      ],
+      "bad": [
+        {
+          "ls": [
+            1,
+            1,
+            5,
+            3,
+            3,
+            3
+          ],
+          "bad": [
+            0,
+            5
+          ],
+          "g": 3
+        },
+        {
+          "ls": [
+            1,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "bad": [
+            0,
+            1
+          ],
+          "g": 5
+        }
+      ]
+    },
+    {
+      "k": 3,
+      "key": "222",
+      "n": 3,
+      "assignments": 1,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 3,
+      "key": "222",
+      "n": 4,
+      "assignments": 3,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 3,
+      "key": "222",
+      "n": 5,
+      "assignments": 9,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 3,
+      "key": "222",
+      "n": 6,
+      "assignments": 19,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 3,
+      "key": "222",
+      "n": 7,
+      "assignments": 39,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 3,
+      "key": "222",
+      "n": 8,
+      "assignments": 69,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 3,
+      "key": "222",
+      "n": 9,
+      "assignments": 119,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 3,
+      "key": "222",
+      "n": 10,
+      "assignments": 189,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 3,
+      "key": "222",
+      "n": 11,
+      "assignments": 294,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 3,
+      "key": "222",
+      "n": 12,
+      "assignments": 434,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 3,
+      "key": "222",
+      "n": 13,
+      "assignments": 630,
+      "valid": 9,
+      "good": 9,
+      "examples": [
+        [
+          1,
+          4,
+          2,
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          4,
+          3,
+          3,
+          2,
+          3
+        ]
+      ],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012121",
+      "n": 4,
+      "assignments": 1,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012121",
+      "n": 5,
+      "assignments": 5,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012121",
+      "n": 6,
+      "assignments": 17,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012121",
+      "n": 7,
+      "assignments": 45,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012121",
+      "n": 8,
+      "assignments": 103,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012121",
+      "n": 9,
+      "assignments": 211,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012121",
+      "n": 10,
+      "assignments": 399,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012121",
+      "n": 11,
+      "assignments": 707,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012121",
+      "n": 12,
+      "assignments": 1190,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012121",
+      "n": 13,
+      "assignments": 1918,
+      "valid": 16,
+      "good": 12,
+      "examples": [
+        [
+          1,
+          1,
+          5,
+          1,
+          2,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          1,
+          1,
+          5,
+          3
+        ]
+      ],
+      "bad": [
+        {
+          "ls": [
+            1,
+            3,
+            3,
+            2,
+            3,
+            3,
+            1
+          ],
+          "bad": [
+            1,
+            3
+          ],
+          "g": 3
+        },
+        {
+          "ls": [
+            1,
+            3,
+            3,
+            3,
+            2,
+            3,
+            1
+          ],
+          "bad": [
+            9,
+            10
+          ],
+          "g": 3
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "key": "012211",
+      "n": 4,
+      "assignments": 1,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012211",
+      "n": 5,
+      "assignments": 5,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012211",
+      "n": 6,
+      "assignments": 17,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012211",
+      "n": 7,
+      "assignments": 45,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012211",
+      "n": 8,
+      "assignments": 103,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012211",
+      "n": 9,
+      "assignments": 211,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012211",
+      "n": 10,
+      "assignments": 399,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012211",
+      "n": 11,
+      "assignments": 707,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012211",
+      "n": 12,
+      "assignments": 1190,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012211",
+      "n": 13,
+      "assignments": 1918,
+      "valid": 16,
+      "good": 12,
+      "examples": [
+        [
+          1,
+          1,
+          5,
+          2,
+          3,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          1,
+          4,
+          2,
+          3
+        ]
+      ],
+      "bad": [
+        {
+          "ls": [
+            1,
+            3,
+            3,
+            2,
+            3,
+            3,
+            1
+          ],
+          "bad": [
+            8,
+            12
+          ],
+          "g": 3
+        },
+        {
+          "ls": [
+            1,
+            3,
+            3,
+            3,
+            3,
+            2,
+            1
+          ],
+          "bad": [
+            1,
+            2
+          ],
+          "g": 3
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "key": "012220",
+      "n": 4,
+      "assignments": 1,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012220",
+      "n": 5,
+      "assignments": 4,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012220",
+      "n": 6,
+      "assignments": 13,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012220",
+      "n": 7,
+      "assignments": 32,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012220",
+      "n": 8,
+      "assignments": 71,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012220",
+      "n": 9,
+      "assignments": 140,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012220",
+      "n": 10,
+      "assignments": 259,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012220",
+      "n": 11,
+      "assignments": 448,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012220",
+      "n": 12,
+      "assignments": 742,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012220",
+      "n": 13,
+      "assignments": 1176,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012310",
+      "n": 4,
+      "assignments": 1,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012310",
+      "n": 5,
+      "assignments": 4,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012310",
+      "n": 6,
+      "assignments": 12,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012310",
+      "n": 7,
+      "assignments": 29,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012310",
+      "n": 8,
+      "assignments": 62,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012310",
+      "n": 9,
+      "assignments": 120,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012310",
+      "n": 10,
+      "assignments": 217,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012310",
+      "n": 11,
+      "assignments": 370,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012310",
+      "n": 12,
+      "assignments": 603,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "012310",
+      "n": 13,
+      "assignments": 945,
+      "valid": 4,
+      "good": 1,
+      "examples": [
+        [
+          1,
+          1,
+          5,
+          2,
+          3,
+          3,
+          1
+        ]
+      ],
+      "bad": [
+        {
+          "ls": [
+            1,
+            1,
+            4,
+            2,
+            3,
+            3,
+            2
+          ],
+          "bad": [
+            3,
+            7
+          ],
+          "g": 3
+        },
+        {
+          "ls": [
+            1,
+            1,
+            4,
+            3,
+            3,
+            3,
+            1
+          ],
+          "bad": [
+            1,
+            2
+          ],
+          "g": 3
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "key": "111112",
+      "n": 4,
+      "assignments": 1,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "111112",
+      "n": 5,
+      "assignments": 6,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "111112",
+      "n": 6,
+      "assignments": 22,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "111112",
+      "n": 7,
+      "assignments": 62,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "111112",
+      "n": 8,
+      "assignments": 148,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "111112",
+      "n": 9,
+      "assignments": 314,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "111112",
+      "n": 10,
+      "assignments": 610,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "111112",
+      "n": 11,
+      "assignments": 1106,
+      "valid": 6,
+      "good": 6,
+      "examples": [
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          3,
+          3
+        ],
+        [
+          2,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3
+        ]
+      ],
+      "bad": []
+    },
+    {
+      "k": 4,
+      "key": "111112",
+      "n": 12,
+      "assignments": 1897,
+      "valid": 14,
+      "good": 10,
+      "examples": [
+        [
+          2,
+          1,
+          2,
+          3,
+          1,
+          3,
+          3
+        ],
+        [
+          2,
+          1,
+          3,
+          2,
+          1,
+          3,
+          3
+        ]
+      ],
+      "bad": [
+        {
+          "ls": [
+            3,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3
+          ],
+          "bad": [
+            0,
+            1
+          ],
+          "g": 3
+        },
+        {
+          "ls": [
+            3,
+            1,
+            2,
+            1,
+            2,
+            3,
+            3
+          ],
+          "bad": [
+            2,
+            3
+          ],
+          "g": 3
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "key": "111112",
+      "n": 13,
+      "assignments": 3108,
+      "valid": 34,
+      "good": 30,
+      "examples": [
+        [
+          1,
+          1,
+          2,
+          4,
+          2,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          2,
+          5,
+          2,
+          2,
+          3
+        ]
+      ],
+      "bad": [
+        {
+          "ls": [
+            3,
+            1,
+            2,
+            1,
+            2,
+            3,
+            4
+          ],
+          "bad": [
+            2,
+            11
+          ],
+          "g": 3
+        },
+        {
+          "ls": [
+            3,
+            2,
+            1,
+            2,
+            1,
+            3,
+            4
+          ],
+          "bad": [
+            2,
+            11
+          ],
+          "g": 3
+        }
+      ]
+    },
+    {
+      "k": 5,
+      "key": "0012102200",
+      "n": 5,
+      "assignments": 1,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0012102200",
+      "n": 6,
+      "assignments": 5,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0012102200",
+      "n": 7,
+      "assignments": 18,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0012102200",
+      "n": 8,
+      "assignments": 50,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0012102200",
+      "n": 9,
+      "assignments": 121,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0012102200",
+      "n": 10,
+      "assignments": 261,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0012102200",
+      "n": 11,
+      "assignments": 520,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0012102200",
+      "n": 12,
+      "assignments": 968,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0012102200",
+      "n": 13,
+      "assignments": 1710,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0012111110",
+      "n": 5,
+      "assignments": 1,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0012111110",
+      "n": 6,
+      "assignments": 7,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0012111110",
+      "n": 7,
+      "assignments": 29,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0012111110",
+      "n": 8,
+      "assignments": 91,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0012111110",
+      "n": 9,
+      "assignments": 239,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0012111110",
+      "n": 10,
+      "assignments": 553,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0012111110",
+      "n": 11,
+      "assignments": 1163,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0012111110",
+      "n": 12,
+      "assignments": 2269,
+      "valid": 12,
+      "good": 12,
+      "examples": [
+        [
+          1,
+          2,
+          3,
+          3,
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3,
+          3,
+          2,
+          1,
+          2,
+          1
+        ]
+      ],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0012111110",
+      "n": 13,
+      "assignments": 4166,
+      "valid": 46,
+      "good": 40,
+      "examples": [
+        [
+          1,
+          1,
+          5,
+          2,
+          1,
+          2,
+          3,
+          1
+        ],
+        [
+          1,
+          1,
+          5,
+          2,
+          1,
+          3,
+          2,
+          1
+        ]
+      ],
+      "bad": [
+        {
+          "ls": [
+            1,
+            1,
+            4,
+            1,
+            1,
+            3,
+            3,
+            2
+          ],
+          "bad": [
+            1,
+            4
+          ],
+          "g": 3
+        },
+        {
+          "ls": [
+            1,
+            1,
+            4,
+            1,
+            2,
+            3,
+            3,
+            1
+          ],
+          "bad": [
+            2,
+            3
+          ],
+          "g": 3
+        }
+      ]
+    },
+    {
+      "k": 5,
+      "key": "0012111200",
+      "n": 5,
+      "assignments": 1,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0012111200",
+      "n": 6,
+      "assignments": 6,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0012111200",
+      "n": 7,
+      "assignments": 23,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0012111200",
+      "n": 8,
+      "assignments": 68,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0012111200",
+      "n": 9,
+      "assignments": 171,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0012111200",
+      "n": 10,
+      "assignments": 382,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0012111200",
+      "n": 11,
+      "assignments": 781,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0012111200",
+      "n": 12,
+      "assignments": 1488,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0012111200",
+      "n": 13,
+      "assignments": 2678,
+      "valid": 10,
+      "good": 7,
+      "examples": [
+        [
+          1,
+          1,
+          4,
+          1,
+          3,
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          1,
+          5,
+          1,
+          2,
+          1,
+          2,
+          3
+        ]
+      ],
+      "bad": [
+        {
+          "ls": [
+            1,
+            2,
+            3,
+            1,
+            1,
+            2,
+            3,
+            3
+          ],
+          "bad": [
+            1,
+            5
+          ],
+          "g": 3
+        },
+        {
+          "ls": [
+            1,
+            3,
+            3,
+            1,
+            1,
+            1,
+            3,
+            3
+          ],
+          "bad": [
+            0,
+            4
+          ],
+          "g": 3
+        }
+      ]
+    },
+    {
+      "k": 5,
+      "key": "0111111011",
+      "n": 5,
+      "assignments": 1,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0111111011",
+      "n": 6,
+      "assignments": 8,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0111111011",
+      "n": 7,
+      "assignments": 36,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0111111011",
+      "n": 8,
+      "assignments": 120,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0111111011",
+      "n": 9,
+      "assignments": 330,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0111111011",
+      "n": 10,
+      "assignments": 792,
+      "valid": 0,
+      "good": 0,
+      "examples": [],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0111111011",
+      "n": 11,
+      "assignments": 1716,
+      "valid": 8,
+      "good": 8,
+      "examples": [
+        [
+          1,
+          1,
+          2,
+          1,
+          3,
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          1,
+          2,
+          3,
+          1,
+          1,
+          2,
+          3
+        ]
+      ],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0111111011",
+      "n": 12,
+      "assignments": 3432,
+      "valid": 32,
+      "good": 32,
+      "examples": [
+        [
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          4,
+          3
+        ],
+        [
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          3,
+          4
+        ]
+      ],
+      "bad": []
+    },
+    {
+      "k": 5,
+      "key": "0111111011",
+      "n": 13,
+      "assignments": 6435,
+      "valid": 164,
+      "good": 164,
+      "examples": [
+        [
+          1,
+          1,
+          1,
+          1,
+          3,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          4,
+          4
+        ]
+      ],
+      "bad": []
+    }
+  ],
+  "extensions": [
+    {
+      "n": 11,
+      "key": "5",
+      "ls": [
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "allowedChords": [],
+      "allowedEars": []
+    },
+    {
+      "n": 12,
+      "key": "5",
+      "ls": [
+        2,
+        3,
+        3,
+        3,
+        4
+      ],
+      "allowedChords": [],
+      "allowedEars": []
+    },
+    {
+      "n": 12,
+      "key": "5",
+      "ls": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "allowedChords": [],
+      "allowedEars": []
+    },
+    {
+      "n": 12,
+      "key": "111112",
+      "ls": [
+        3,
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "allowedChords": [],
+      "allowedEars": []
+    },
+    {
+      "n": 12,
+      "key": "111112",
+      "ls": [
+        3,
+        1,
+        2,
+        1,
+        2,
+        3,
+        3
+      ],
+      "allowedChords": [],
+      "allowedEars": []
+    },
+    {
+      "n": 12,
+      "key": "111112",
+      "ls": [
+        3,
+        2,
+        1,
+        2,
+        1,
+        3,
+        3
+      ],
+      "allowedChords": [],
+      "allowedEars": []
+    },
+    {
+      "n": 12,
+      "key": "111112",
+      "ls": [
+        3,
+        2,
+        2,
+        1,
+        1,
+        3,
+        3
+      ],
+      "allowedChords": [],
+      "allowedEars": []
+    }
+  ]
+}

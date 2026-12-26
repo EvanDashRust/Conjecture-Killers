@@ -4,6 +4,7 @@
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
 - [Pass 203 written argument](Pass-203.md), [patch replay](AdjustablePatch203.js), [classification and independent checks](AdjustablePatch203Results.json), [two-defect order-27 engine](TwoDefectOrder27Search203.js), [four completed rows](TwoDefectOrder27Closed203.json).
+- [Pass 203 addendum: arbitrary-degree patch extension](Pass-203-Addendum.md), [replay](GeneralRankFourPatch203.js), [results](GeneralRankFourPatch203Results.json).
 - [Pass 202 written extension](Pass-202.md), [scale ledger](StretchScaleLedger.js), [finite results](Pass202Results.json), [b24 checkpoint](TwoDefectOrder27b24Checkpoint202.json), [b23 checkpoint](TwoDefectOrder27b23Checkpoint202.json).
 - [Pass 201 written proof](Pass-201.md), [independent tree and spacer controls](FailureTreeAndMovingSpacer.js), [shape/lead receipts](FailureTree201Results.json), [results](Pass201Results.json), [b25 closed](TwoDefectOrder27b25Checkpoint201.json), [b24](TwoDefectOrder27b24Checkpoint201.json), [b23](TwoDefectOrder27b23Checkpoint201.json).
 - [Pass 200 written argument](Pass-200.md), [symbolic replay](FourHighSymbolicSearch.js), [audit and residual IDs](FourHighSymbolicAudit.json), [receipts 1–500](FourHighSymbolicResults1-500.json), [501–1000](FourHighSymbolicResults501-1000.json), [1001–1500](FourHighSymbolicResults1001-1500.json), [1501–1974](FourHighSymbolicResults1501-1974.json).

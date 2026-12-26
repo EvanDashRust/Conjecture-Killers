@@ -1,0 +1,782 @@
+{
+  "split": [
+    {
+      "d": 6,
+      "cuts": 10,
+      "motifs": 45,
+      "maxCover": 4,
+      "lower": 3,
+      "tripleBound": 3,
+      "mantelBound": 2,
+      "tests": [
+        {
+          "k": 3,
+          "nodes": 3,
+          "prunes": 0,
+          "memo": 0,
+          "complete": true,
+          "found": true
+        }
+      ],
+      "min": 3,
+      "witness": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "stopped": false
+    },
+    {
+      "d": 7,
+      "cuts": 35,
+      "motifs": 105,
+      "maxCover": 12,
+      "lower": 4,
+      "tripleBound": 3,
+      "mantelBound": 3,
+      "tests": [
+        {
+          "k": 4,
+          "nodes": 694,
+          "prunes": 669,
+          "memo": 25,
+          "complete": true,
+          "found": false
+        },
+        {
+          "k": 5,
+          "nodes": 5,
+          "prunes": 0,
+          "memo": 0,
+          "complete": true,
+          "found": true
+        }
+      ],
+      "min": 5,
+      "witness": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            5
+          ]
+        ]
+      ],
+      "stopped": false
+    },
+    {
+      "d": 8,
+      "cuts": 91,
+      "motifs": 210,
+      "maxCover": 28,
+      "lower": 5,
+      "tripleBound": 4,
+      "mantelBound": 3,
+      "tests": [
+        {
+          "k": 5,
+          "nodes": 57663,
+          "prunes": 56454,
+          "memo": 1137,
+          "complete": true,
+          "found": false
+        },
+        {
+          "k": 6,
+          "nodes": 6,
+          "prunes": 0,
+          "memo": 0,
+          "complete": true,
+          "found": true
+        }
+      ],
+      "min": 6,
+      "witness": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            7
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            5
+          ]
+        ]
+      ],
+      "stopped": false
+    },
+    {
+      "d": 9,
+      "cuts": 210,
+      "motifs": 378,
+      "maxCover": 60,
+      "lower": 6,
+      "tripleBound": 5,
+      "mantelBound": 4,
+      "tests": [
+        {
+          "k": 6,
+          "nodes": 309359,
+          "prunes": 304964,
+          "memo": 3889,
+          "complete": false,
+          "found": false
+        }
+      ],
+      "min": null,
+      "witness": null,
+      "stopped": true
+    },
+    {
+      "d": 10,
+      "cuts": 456,
+      "motifs": 630,
+      "maxCover": 124,
+      "lower": 7,
+      "tripleBound": 5,
+      "mantelBound": 5,
+      "tests": [
+        {
+          "k": 7,
+          "nodes": 25290,
+          "prunes": 25079,
+          "memo": 206,
+          "complete": false,
+          "found": false
+        }
+      ],
+      "min": null,
+      "witness": null,
+      "stopped": true
+    }
+  ],
+  "capBefore": {
+    "states": 29001,
+    "atlas": {
+      "3": {
+        "1:0": 1,
+        "3:3": 1
+      },
+      "4": {
+        "1:0": 1,
+        "2:1": 3,
+        "3:3": 6
+      },
+      "5": {
+        "1:0": 1,
+        "2:1": 10,
+        "3:2": 15,
+        "3:3": 25
+      },
+      "6": {
+        "1:0": 1,
+        "2:0": 10,
+        "2:1": 25,
+        "3:2": 105,
+        "3:3": 90
+      }
+    },
+    "groups": {
+      "1:0": {
+        "tested": 29001,
+        "dup": 11249,
+        "pair": 17752,
+        "larger": 0,
+        "accept": 0
+      },
+      "3:3": {
+        "tested": 2407722,
+        "dup": 300800,
+        "pair": 2106922,
+        "larger": 0,
+        "accept": 0
+      },
+      "2:1": {
+        "tested": 677903,
+        "dup": 129842,
+        "pair": 548057,
+        "larger": 4,
+        "accept": 0
+      },
+      "3:2": {
+        "tested": 2766720,
+        "dup": 300143,
+        "pair": 2466577,
+        "larger": 0,
+        "accept": 0
+      },
+      "2:0": {
+        "tested": 259340,
+        "dup": 46436,
+        "pair": 212896,
+        "larger": 8,
+        "accept": 0
+      }
+    },
+    "survivors": [
+      {
+        "id": 48,
+        "cap": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "vertices": 2,
+        "edges": 0
+      },
+      {
+        "id": 48,
+        "cap": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "vertices": 2,
+        "edges": 0
+      },
+      {
+        "id": 48,
+        "cap": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "vertices": 2,
+        "edges": 0
+      },
+      {
+        "id": 48,
+        "cap": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "vertices": 2,
+        "edges": 0
+      },
+      {
+        "id": 48,
+        "cap": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "vertices": 2,
+        "edges": 1
+      },
+      {
+        "id": 48,
+        "cap": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "vertices": 2,
+        "edges": 1
+      },
+      {
+        "id": 48,
+        "cap": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "vertices": 2,
+        "edges": 1
+      },
+      {
+        "id": 48,
+        "cap": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "vertices": 2,
+        "edges": 1
+      },
+      {
+        "id": 115,
+        "cap": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "vertices": 2,
+        "edges": 0
+      },
+      {
+        "id": 115,
+        "cap": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "vertices": 2,
+        "edges": 0
+      },
+      {
+        "id": 115,
+        "cap": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "vertices": 2,
+        "edges": 0
+      },
+      {
+        "id": 115,
+        "cap": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "vertices": 2,
+        "edges": 0
+      }
+    ],
+    "accepts": []
+  },
+  "capAfter": {
+    "states": 39001,
+    "atlas": {
+      "3": {
+        "1:0": 1,
+        "3:3": 1
+      },
+      "4": {
+        "1:0": 1,
+        "2:1": 3,
+        "3:3": 6
+      },
+      "5": {
+        "1:0": 1,
+        "2:1": 10,
+        "3:2": 15,
+        "3:3": 25
+      },
+      "6": {
+        "1:0": 1,
+        "2:0": 10,
+        "2:1": 25,
+        "3:2": 105,
+        "3:3": 90
+      }
+    },
+    "groups": {
+      "1:0": {
+        "tested": 39001,
+        "dup": 14292,
+        "pair": 24709,
+        "larger": 0,
+        "accept": 0
+      },
+      "3:3": {
+        "tested": 3284514,
+        "dup": 381504,
+        "pair": 2903010,
+        "larger": 0,
+        "accept": 0
+      },
+      "2:1": {
+        "tested": 922529,
+        "dup": 164825,
+        "pair": 757700,
+        "larger": 4,
+        "accept": 0
+      },
+      "3:2": {
+        "tested": 3784665,
+        "dup": 380830,
+        "pair": 3403835,
+        "larger": 0,
+        "accept": 0
+      },
+      "2:0": {
+        "tested": 355790,
+        "dup": 59106,
+        "pair": 296676,
+        "larger": 8,
+        "accept": 0
+      }
+    },
+    "survivors": [
+      {
+        "id": 48,
+        "cap": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "vertices": 2,
+        "edges": 0
+      },
+      {
+        "id": 48,
+        "cap": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "vertices": 2,
+        "edges": 0
+      },
+      {
+        "id": 48,
+        "cap": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "vertices": 2,
+        "edges": 0
+      },
+      {
+        "id": 48,
+        "cap": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "vertices": 2,
+        "edges": 0
+      },
+      {
+        "id": 48,
+        "cap": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "vertices": 2,
+        "edges": 1
+      },
+      {
+        "id": 48,
+        "cap": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "vertices": 2,
+        "edges": 1
+      },
+      {
+        "id": 48,
+        "cap": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "vertices": 2,
+        "edges": 1
+      },
+      {
+        "id": 48,
+        "cap": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "vertices": 2,
+        "edges": 1
+      },
+      {
+        "id": 115,
+        "cap": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "vertices": 2,
+        "edges": 0
+      },
+      {
+        "id": 115,
+        "cap": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "vertices": 2,
+        "edges": 0
+      },
+      {
+        "id": 115,
+        "cap": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "vertices": 2,
+        "edges": 0
+      },
+      {
+        "id": 115,
+        "cap": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "vertices": 2,
+        "edges": 0
+      }
+    ],
+    "accepts": []
+  },
+  "frontier": {
+    "skippedRows": 0,
+    "skippedPairs": 185,
+    "dead": 1127,
+    "cspNodes": 272937,
+    "pairConflictPrunes": 227121,
+    "assignmentDuplicates": 2172,
+    "fourConflictPrunes": 943,
+    "k": 6,
+    "target": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "prefixStates": 29001,
+    "startExpanded": 360,
+    "expanded": 421,
+    "states": 39001,
+    "pairs": 23775,
+    "pairCuts": 83987,
+    "countRejected": 34864,
+    "allHallRejected": 36815,
+    "variantPairs": 51585,
+    "screenedVariantGroups": 0,
+    "duplicate": 0,
+    "cycle": 0,
+    "accepted": 51585,
+    "new": 10000,
+    "dominated": 41585,
+    "byCut": {
+      "3": 6,
+      "4": 158,
+      "5": 3258,
+      "6": 35579
+    },
+    "stopped": "state cap",
+    "complete": false,
+    "zero": null,
+    "hallHits": 2001779,
+    "hallMisses": 451427,
+    "index": {
+      "queries": 39116,
+      "postings": 713091,
+      "variantChecks": 713091,
+      "indexedVariants": 39001,
+      "indexedStates": 39001,
+      "histReject": 0,
+      "domainReject": 606792,
+      "searchNodes": 434879,
+      "wordVisits": 12801255,
+      "wordIntersections": 86565658,
+      "capacity": 65536
+    },
+    "internedSignatures": 2832
+  },
+  "verification": {
+    "restored": 39001,
+    "added": 23000,
+    "coverMaps": 1140,
+    "verified": 1140
+  },
+  "largerCrossRechecked": 12
+}

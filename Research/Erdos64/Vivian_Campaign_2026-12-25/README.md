@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 216: modulus-eight rigid slots reduced to bounded clean templates; capped K4 excluded at both residual moduli. Unrestricted #64 open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 217: fixed power-of-two menu point projection and radius-one internal bare boundary-volume bound. Unrestricted #64 open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 217 written argument](Pass-217.md), [menu arithmetic controls](PowerTwoMenu217.js), [results](PowerTwoMenu217Results.json).
 - [Pass 216 written argument](Pass-216.md), [band/template replay](EvenBands216.js), [finite receipts](EvenBands216Results.json).
 - [Pass 215 written argument](Pass-215.md), [mixed cycle-module replay](ModulusFour215.js), [finite receipts](ModulusFour215Results.json).
 - [Pass 214 written argument](Pass-214.md), [mixed module replay](MixedSubdivision214.js), [finite receipts](MixedSubdivision214Results.json).

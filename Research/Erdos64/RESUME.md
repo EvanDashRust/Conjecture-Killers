@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · long approaches at adjustable sites
+
+[Source reserves](work/astra63/source_reserves.md) uses the adjacent packing segment to supply the menu even for a rigid main arm and permits third prices up to \(O(B^{3/2})\). [Deepest price](work/astra63/deepest_price.md) selects a branch by first-hit maximum relative to access and raises the allowed access exponent in the offset lemma to \(4/5\). [Long access cut](work/astra63/long_access_cut.md) removes all access restrictions for simultaneously linked large hanging components in the return core at **any** sparse cut, when the sources have disjoint bounded changes nearby. Pair marked paths at their first foreign rail or use a small transversal to shorten access. A hit at a blue terminal ends the path there. Written under the earlier cited inputs, separately read, no new Lean check.
+
+Thus in the [linked obstruction](work/astra63/linked_obstruction.md) one must confront positive-density systems without a packing of these changes, for every fixed neighborhood bound. Test folding bounded neighborhoods at several such origins including their actual hanging branches. Do not assume the prices at neighboring arms are comparable. The finite minimum and unrestricted reductions remain separate.
+
+
 ## 26 December · adjustable sources exclude repeated labels even with unequal prices
 
 [Forbidden offsets](work/astra63/forbidden_offsets.md) forces many missing distance scales at each occupied site. When the same forced power recurs, vary its offset. When many powers occur, compare to the least one. An ordinary comparison chain can end at a **prescribed socket**, leaving the other one bivalent. [Adjustable sources](work/astra63/adjustable_sources.md) gives a summable \(O(m/\log^4 D)\) count for the actual linked weak records at scale D with access at most \(D^{1/6}\) on source segments admitting a fixed proportional interval of one parity. It requires no adjustment on the target side and no bound on label multiplicities. With small body circumference use path changes of bounded jump. With large circumference count triangles on bins and force a shared label by three opposite-order tests. Written deductions with a separate reading of the two main arguments under the cited inputs. No new Lean replay.

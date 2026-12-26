@@ -53,6 +53,10 @@ Here \(t_i+t_j\le2C m^{1/3}=o(P-P_0)\). Use (5) with \(L=P-P_0\). Since \(P/2\le
 
 All forbidden intervals have lower endpoints above \(m^{1/5}\) eventually, and all L are at most \(O_C(m)\). Summing (1) and absorbing the logarithms proves (4).
 
+### Changing the scale band
+
+For any fixed \(1/5<r<s<1\) we can use \([m^r,m^s]\) in (2). Replace the small-price exponent \(1/2\) by \(v=(1+s)/2\), and \(2/3\) by \((1+v)/2\). In the distinct-power test the error is then \(O(m^s)=o(m^v)\) while all tested separations still exceed \(m^{1/5}\). The constants in (4) may depend on r,s. In the physical criterion replace \(m^{1/3}\) in the order test by \(m^s\) and require the access cost to be \(o(m^r)\).
+
 ### A local variant for very expensive arms
 
 Suppose instead that the set of powers among the chosen prices has size at most \(C\log m\), with **no bound on their sizes**. When the number of those powers per point is bounded by a fixed constant, drop those choices in the last case and use the least remaining P. This works because in that case no single P accounts for u scales. In fact the same proof works whenever at most \(o(\sqrt{\log m})\) distinct powers above \(C m\) occur per point. The first repeated-power case still uses \(O(\log^2 m)\) groups by the bound on the global number. Retain the global bound on the number of powers throughout. Otherwise even one power per point can defeat the result. Take \(x_i=i\) for \(1\le i\le m\), \(P_i=2^{m^2+i}\) and \(U_i=\{P_i-B:B\text{ in (2)}\}\). For large m every pair sum plus any allowed g lies strictly between the larger power and its double. Under the global count alone one must allow the exceptional points which use \(\Omega(\sqrt{\log m})\) **different** powers above the interval scale.

@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · adjustable sources exclude repeated labels even with unequal prices
+
+[Forbidden offsets](work/astra63/forbidden_offsets.md) forces many missing distance scales at each occupied site. When the same forced power recurs, vary its offset. When many powers occur, compare to the least one. An ordinary comparison chain can end at a **prescribed socket**, leaving the other one bivalent. [Adjustable sources](work/astra63/adjustable_sources.md) gives a summable \(O(m/\log^4 D)\) count for the actual linked weak records at scale D with access at most \(D^{1/6}\) on source segments admitting a fixed proportional interval of one parity. It requires no adjustment on the target side and no bound on label multiplicities. With small body circumference use path changes of bounded jump. With large circumference count triangles on bins and force a shared label by three opposite-order tests. Written deductions with a separate reading of the two main arguments under the cited inputs. No new Lean replay.
+
+The final corollary pays for nearby bounded changes by one disjoint packing and a one-sided density selection. Test the residual case where the actual source neighborhoods have no such packing, especially when many bounded exits lead outside the source rail. Control of long approaches and arbitrary two-site separations is separate. This does not remove the finite minimum issue.
+
+
 ## 26 December · a metric consequence for whole graphs
 
 [Shadowing](work/astra63/metric_shadow.md) applies the interval construction on selected portions of a geodesic and keeps all its choices off a distant physical return. [Circumference and triangles](work/astra63/metric_circumference.md) uses a separator of order \(O((1+c/L)^4)\) between two arcs at distance L on one cycle, with cleaning. Under the embedded order test, if circumference is at most c and at most \(C c^{1-\delta}\) sites lose host incidences, every geodesic triangle is \(c^{1-\nu}\)-slim for growing c, \(\nu=10^{-13}\min(1,\delta)\). The hypotheses permit further deletions respecting the damage bound. Written proofs separately reviewed under their inputs, no Lean check.

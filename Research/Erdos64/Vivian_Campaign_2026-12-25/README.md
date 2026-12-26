@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 240: four-hub pseudoforest ceiling lowered to 29, all order-30/31 arithmetic profiles excluded by actual leaf-prefix slack. Unrestricted #64 open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 241: higher spanning-forest moments, affine Gram parity, low-rank degree drop, and canonical XOR at the power-support threshold. Unrestricted #64 open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 241 written argument](Pass-241.md), [finite replay](HigherMoments241.js), [receipts](HigherMoments241Results.json).
 - [Pass 240 written argument](Pass-240.md), [finite replay](FourHubLeafSlack240.js), [receipts](FourHubLeafSlack240Results.json).
 - [Pass 239 written argument](Pass-239.md), [finite replay](TwoDefectRotation239.js), [receipts](TwoDefectRotation239Results.json).
 - [Pass 238 written argument](Pass-238.md), [finite replay](FourHubCeiling238.js), [receipts](FourHubCeiling238Results.json).

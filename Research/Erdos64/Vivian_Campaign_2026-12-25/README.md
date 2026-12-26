@@ -1,6 +1,6 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 181. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
+**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 182. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
 
 ## Recent external result (December 24)
 
@@ -194,6 +194,7 @@ Pass 168 **completes triangle-free carving width seven** (target lengths 3,4,8,1
 - [Pass 180 addendum: concrete triangle fan obstruction](Pass-180-Addendum.md), [recipient port replay](WedgeRecipientPortControl.js), [results](WedgeRecipientPortControl.json)
 - [Pass 181 rigid power-of-two paths and odd-factor concentration](Pass-181.md), [modular controls](ModularConnectorControl.js), [21,599-state cubic delta](CubicCarvingSix21599Delta.json), [210 additional physical suppression certificates](WedgeSuppression5523DeltaCertificates.json), [scan](WedgeSuppressionDeltaScan.js), [repair controls](WedgeTwoAndIdentifyRepairControl.js), [results](Pass181Results.json)
 - [Pass 181 addendum: physical bin-segment theta](Pass-181-Addendum.md), [control](BinSegmentThetaControl.js), [results](BinSegmentThetaResults.json)
+- [Pass 182 mixed rigid-link alternative and simultaneous identification](Pass-182.md), [pure pair-identification scan](PurePairIdentificationScan.js), [physical matching-support control](MatchingSupportControl.js), [wedge double-identification control](WedgeDoubleIdentificationControl.js), [22,186-state cubic delta](CubicCarvingSix22186Delta.json), [results](Pass182Results.json)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

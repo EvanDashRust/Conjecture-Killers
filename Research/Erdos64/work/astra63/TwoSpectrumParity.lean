@@ -93,8 +93,63 @@ theorem exact_total (A B : Spectrum) (d t₀ t₁ : Int)
     hit A B (d-t₁) (d-t₀) (by omega) (by omega) (by omega) (by omega)
   exact ⟨x,y,d-x-y,hx,hy,by omega,by omega,by omega,by omega⟩
 
+/-- A consecutive run starting at an arbitrary position fills all the
+spaces between a connector's prices, with step bounded by the run size. -/
+theorem tile (A T : Spectrum) (p q : Int) (step : T.gap ≤ q)
+    (run : ∀ x, p ≤ x → x < p+q → A.has x)
+    (n : Int) (h1 : p + T.lo ≤ n) (h2 : n ≤ p+q-1 + T.hi) :
+    ∃ x t, A.has x ∧ T.has t ∧ x+t = n := by
+  have hq := T.positive
+  by_cases h : n-(p+q-1) ≤ T.lo
+  · exact ⟨n-T.lo,T.lo,run _ (by omega) (by omega),T.first,by omega⟩
+  obtain ⟨t,ht,ht1,ht2⟩ := window T (n-(p+q-1)) (by omega) (by omega)
+  exact ⟨n-t,t,run _ (by omega) (by omega),ht,by omega⟩
+
+/-- Add a second, independently chosen, bounded-gap spectrum. -/
+theorem run_total (A B T : Spectrum) (p q : Int) (step : T.gap ≤ q)
+    (run : ∀ x, p ≤ x → x < p+q → A.has x)
+    (wide : B.gap ≤ T.hi - T.lo + q)
+    (d : Int) (h1 : p + T.lo + B.lo ≤ d) (h2 : d ≤ p+q-1 + T.hi + B.hi) :
+    ∃ x y t, A.has x ∧ B.has y ∧ T.has t ∧ x+y+t = d := by
+  have usePrice (y : Int) (hy : B.has y)
+      (l : p + T.lo ≤ d-y) (u : d-y ≤ p+q-1 + T.hi) :
+      ∃ x z t, A.has x ∧ B.has z ∧ T.has t ∧ x+z+t = d := by
+    obtain ⟨x,t,hx,ht,e⟩ := tile A T p q step run (d-y) l u
+    exact ⟨x,y,t,hx,hy,ht,by omega⟩
+  by_cases h : d-(p+q-1+T.hi) ≤ B.lo
+  · exact usePrice B.lo B.first (by omega) (by omega)
+  obtain ⟨y,hy,hy1,hy2⟩ :=
+    window B (d-(p+q-1+T.hi)) (by omega) (by omega)
+  exact usePrice y hy (by omega) (by omega)
+
+/-- Unlocated-run rule. The connector can have irregular gap sizes.
+A target among D, 2D and 4D is hit, so in particular a power of two
+is attained whenever D is a power of two at least four. -/
+theorem unlocated_run (A B T : Spectrum) (p q D : Int)
+    (step : T.gap ≤ q) (run : ∀ x, p ≤ x → x < p+q → A.has x)
+    (wide : B.gap ≤ T.hi - T.lo + q) (slack : B.lo ≤ T.hi - T.lo + q - 1)
+    (cost : T.lo + B.lo ≤ D) (low : 0 ≤ p + T.hi)
+    (amax : A.hi < 2*D) (bmax : D ≤ B.hi)
+    (zone : T.lo + B.lo ≤ 2*D-p ∨ T.hi ≥ (2*D-p)+(2*D-B.hi)) :
+    ∃ x y t, A.has x ∧ B.has y ∧ T.has t ∧
+       (x+y+t = D ∨ x+y+t = 2*D ∨ x+y+t = 4*D) := by
+  have pos := T.positive
+  have h := (A.bounds p (run p (by omega) (by omega))).2
+  have reach := run_total A B T p q step run wide
+  by_cases first : p+T.lo+B.lo ≤ D
+  · obtain ⟨x,y,t,hx,hy,ht,e⟩ := reach D first (by omega)
+    exact ⟨x,y,t,hx,hy,ht,Or.inl e⟩
+  by_cases second : p+T.lo+B.lo ≤ 2*D
+  · obtain ⟨x,y,t,hx,hy,ht,e⟩ := reach (2*D) second (by omega)
+    exact ⟨x,y,t,hx,hy,ht,Or.inr (Or.inl e)⟩
+  obtain ⟨x,y,t,hx,hy,ht,e⟩ := reach (4*D) (by omega) (by omega)
+  exact ⟨x,y,t,hx,hy,ht,Or.inr (Or.inr e)⟩
+
 end Erdos64.TwoSpectrumParity
 
 #print axioms Erdos64.TwoSpectrumParity.window
 #print axioms Erdos64.TwoSpectrumParity.hit
 #print axioms Erdos64.TwoSpectrumParity.exact_total
+#print axioms Erdos64.TwoSpectrumParity.tile
+#print axioms Erdos64.TwoSpectrumParity.run_total
+#print axioms Erdos64.TwoSpectrumParity.unlocated_run

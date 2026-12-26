@@ -4,6 +4,7 @@
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
 - [Pass 237 written argument](Pass-237.md), [finite replay](EndpointReservation237.js), [receipts](EndpointReservation237Results.json).
+- [Pass 237 addendum: arbitrary-hub endpoint inequality](Pass-237-Addendum.md), [arithmetic replay](GeneralEndpoints237.js), [receipt](GeneralEndpoints237Results.json).
 - [Pass 236 written argument](Pass-236.md), [finite replay](CactusExterior236.js), [receipts](CactusExterior236Results.json).
 - [Pass 236 addendum: terminal-bearing unicyclic components](Pass-236-Addendum.md), [word replay](TerminalRims236.js), [receipts](TerminalRims236Results.json).
 - [Pass 235 written argument](Pass-235.md), [finite replay](TraceMoments235.js), [receipts](TraceMoments235Results.json).

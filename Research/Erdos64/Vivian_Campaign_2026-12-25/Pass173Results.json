@@ -1,0 +1,224 @@
+{
+  "mabelTip": "e05aaad1b6589f2f861f0c584f0ac4238c7b85aa",
+  "potential": {
+    "rails": 11826,
+    "nearMaxRestricted": 349,
+    "qFailures": 0,
+    "chargeFailures": 0,
+    "hostCuts": 640,
+    "nested": 44,
+    "strictA": 0,
+    "physicalFailures": 0,
+    "series": 1500
+  },
+  "amplifier": {
+    "sets": 2047,
+    "witnesses": 33280,
+    "dp": 127,
+    "maxCopies": 11040,
+    "maxRatio": 0,
+    "nontrivialResidue": 2,
+    "examples": [
+      {
+        "K": [
+          0,
+          6,
+          10,
+          21
+        ],
+        "M": 34,
+        "delta": 0.7857142857142857,
+        "h": 1,
+        "g": 1,
+        "q": 1,
+        "copies": 52,
+        "lower": 241,
+        "upper": 285
+      },
+      {
+        "K": [
+          0,
+          5,
+          11,
+          19,
+          48
+        ],
+        "M": 71,
+        "delta": 0.7291666666666666,
+        "h": 1,
+        "g": 1,
+        "q": 1,
+        "copies": 60,
+        "lower": 552,
+        "upper": 728
+      },
+      {
+        "K": [
+          1000,
+          1001,
+          1300,
+          1600,
+          1999
+        ],
+        "M": 50,
+        "delta": 0.024524524524524523,
+        "h": 1,
+        "g": 1,
+        "q": 1,
+        "copies": 1320,
+        "lower": 1320000,
+        "upper": 1322432
+      },
+      {
+        "K": [
+          0,
+          1,
+          101,
+          102,
+          10001,
+          10002,
+          10102
+        ],
+        "M": 60,
+        "delta": 0.0029202138190457336,
+        "h": 1,
+        "g": 1,
+        "q": 1,
+        "copies": 11040,
+        "lower": 190120,
+        "upper": 230196
+      },
+      {
+        "K": [
+          0,
+          37,
+          74,
+          111,
+          148,
+          1000
+        ],
+        "M": 31,
+        "delta": 0.015,
+        "h": 37,
+        "g": 1,
+        "q": 37,
+        "copies": 2340,
+        "lower": 36000,
+        "upper": 38406
+      }
+    ]
+  },
+  "random": {
+    "cases": 400,
+    "witnesses": 4800,
+    "qNontrivial": 40,
+    "maxCopies": 10452,
+    "maxObservedConstant": 6
+  },
+  "ladders": [
+    {
+      "D": 2048,
+      "g": 1,
+      "N": 408,
+      "copies": 92,
+      "optionalPairs": 158,
+      "optionalGroups": 158,
+      "unused": 0,
+      "low": 339071,
+      "high": 1219341,
+      "target": 524287,
+      "dyadic": 524288,
+      "returnPrice": 1,
+      "physicalVertices": 992,
+      "usedOptional": 27,
+      "allLeftConnectionsNonunit": true,
+      "amplifier": {
+        "M": 1025,
+        "W": 512,
+        "h": 1,
+        "q": 1,
+        "delta": 1,
+        "lower": 188416,
+        "upper": 197632
+      }
+    },
+    {
+      "D": 2048,
+      "g": 2,
+      "N": 408,
+      "copies": 148,
+      "optionalPairs": 130,
+      "optionalGroups": 129,
+      "unused": 1,
+      "low": 526195,
+      "high": 1223433,
+      "target": 1048575,
+      "dyadic": 1048576,
+      "returnPrice": 1,
+      "physicalVertices": 1720,
+      "usedOptional": 90,
+      "allLeftConnectionsNonunit": true,
+      "amplifier": {
+        "M": 513,
+        "W": 512,
+        "h": 2,
+        "q": 1,
+        "delta": 0.5,
+        "lower": 303104,
+        "upper": 320512
+      }
+    },
+    {
+      "D": 4096,
+      "g": 5,
+      "N": 818,
+      "copies": 332,
+      "optionalPairs": 243,
+      "optionalGroups": 143,
+      "unused": 4,
+      "low": 2335172,
+      "high": 4905922,
+      "target": 4194302,
+      "dyadic": 4194304,
+      "returnPrice": 2,
+      "physicalVertices": 3426,
+      "usedOptional": 160,
+      "allLeftConnectionsNonunit": true,
+      "amplifier": {
+        "M": 409,
+        "W": 1020,
+        "h": 5,
+        "q": 1,
+        "delta": 0.2,
+        "lower": 1359872,
+        "upper": 1442632
+      }
+    },
+    {
+      "D": 8192,
+      "g": 7,
+      "N": 1638,
+      "copies": 460,
+      "optionalPairs": 589,
+      "optionalGroups": 334,
+      "unused": 5,
+      "low": 6685822,
+      "high": 19604280,
+      "target": 8388607,
+      "dyadic": 8388608,
+      "returnPrice": 1,
+      "physicalVertices": 3926,
+      "usedOptional": 56,
+      "allLeftConnectionsNonunit": true,
+      "amplifier": {
+        "M": 585,
+        "W": 2044,
+        "h": 7,
+        "q": 1,
+        "delta": 0.14285714285714285,
+        "lower": 3768320,
+        "upper": 3999432
+      }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+order 2 graphs 2 {'deletions': 24, 'exceptions': 2, 'pairs': 8}
+order 3 graphs 8 {'attached': 12, 'deletions': 1128, 'exceptions': 72, 'pairs': 240}
+order 4 graphs 64 {'attached': 1464, 'deletions': 91648, 'exceptions': 3056, 'pairs': 10240}
+order 5 graphs 1024 {'attached': 203520, 'deletions': 5081600, 'exceptions': 191080, 'pairs': 768000}
+PASS. Finite core and projection logic only.

@@ -1,0 +1,42 @@
+# An adjustable entry can cost arbitrarily much
+
+Work under [the full embedded packing and comparison assumptions](failure_tree.md). Retain the disjointness of records and all their options. We give a version of [the gate result](gated_fold.md) without the price restriction on the gate. This uses the two-scale tests and [the moving-crossing argument](two_exits_full.md). It is a written implication with their earlier dependencies.
+
+**Theorem.** Suppose an approach from its private source a to the joint x has a translated menu of diameter at most a fixed K, of difference gcd one or two. Even with **no bound on the actual length of the approach**, in all but \(o(m)\) records the original hanging component V at x folds successfully.
+
+We will prove the following more local test as well. Use a block B in the rooted tree of \(V\cup\{x\}\) as in [the opening tests](failure_tree.md#opening-tests-without-a-depth-charge). Suppose an opening between different labels, of power price \(P_0\) allowing two, uses a B path (possibly trivial) and two direct or individually successful final branches based at nonentrance sites. Take disjoint records as above, one such opening per record. It suffices that for **each** of the two final incidences the prices from a to the actual label, through the block chain and that incidence, offer such a menu. The two menus may be on different passages. Then there are \(o(m)\) records. We require that every used approach can be continued along the block chain with all choices there. The joint may be the source itself in this local test.
+
+The theorem follows by choosing a deepest failure in any positive family of failures. Each of the two arms can use the gate menu with a fixed continuation.
+
+## The opening scale
+
+Argue on a presumed positive family in the local test. At each \(P_0\) orient the openings on C with bounded outdegree, keeping a positive fraction with distinct tails y at that price. Assume \(P_0\to\infty\) uniformly by the projection count. Call the other opening end z. Use the notation \(v_y,v_z,q_y,q_z,c\) of [the gate proof](gated_fold.md#a-deepest-failure-and-one-opening-price), in particular
+\[
+                         P_0\le c^2+q_y+q_z.
+\]
+Write p for the maximum of the a,y arm E with all the indicated choices. As before \(p\ge c/2,\ p\ge q_y\), and p pays for the maximum prefix up to the entrance of B. If p is bounded, there is a bounded approach to the original joint. The original component fails, impossible on a positive family by [bounded access](failure_tree.md#bounded-access). Take p tending uniformly to infinity by thinning. The off-path count discards y outside A because its own arm has the menu. Thus y is on A, with no use of reference paths.
+
+Take the following cases.
+
+1. If \(q_z\le p^{7/4}\), the first case in [the gate proof](gated_fold.md#when-the-other-last-branch-costs-at-most-p74) works with exactly these menus. In particular for a diverging y child the other label of that same child gives the third tip. Both the y and the additional turn have their unit choices there. With a bounded final y branch use z. Its large maximum for the span check is obtained independently of the chosen pair of third prices, and its menu is part of the local hypothesis. Since \(P_0\le6p^2\), no comparison with the overall size of V or with the initial access is needed.
+2. If \(q_z>p^{7/4}\), the z child is large and individually successful. Both its labels can be required on A by the unit arm estimate. Access to its entry costs \(O(p)\) by the prefix and a short passage inside B. If \(q_z\le p^{2+\gamma}\), use the same partner and polynomial distance argument as [the cheaper third side](bounded_difference_gate.md#making-the-third-side-cheaper) for sufficiently small fixed \(\gamma>0\). Its entire outer cost is bounded by \(O(p)\) even if the prefix up to x was long. Thus the third cost is \(O(p^{2-\gamma})\), the sum condition holds, and \(P_0\le6p^{2+\gamma}\). Here the main menu is given, so no payment for other attachments of V is involved.
+
+Both cases have negligible count. All uses of the third-tip count here are at the power-opening orientation, with the tail y private per \(P_0\), the original a globally private, and the other label separated from the tails by coloring.
+
+## An expensive z child with the cheap tip on the packing
+
+It remains that \(q_z>p^{2+\gamma}\). Use the actual successful child at \(v_z\), without a descent anywhere else in V. Use a fixed passage to its spare from a, of cost at most \(3p+1\), through the prefix and a short B route. Its **other** label z' has arm maximum \(\gtrsim\sqrt{q_z}\), hence also polynomially larger than p. Either target has the short-access geometry on its own dyadic scale. If \(z'=y\), use the first [target count](adjacent_weak.md#two-counts-for-the-long-side) at that target. Indeed on its dyadic scale \(D'\) there are just \(O(\log(2D'))\) possible \(P_0\) by the last display and \(q_z=O((D')^2)\). This costs \(o(m)\). Thus y differs from **both** child labels. Thin by one common coloring of C so that neither child label on any retained record is a retained y.
+
+From y we can also reach the spare in at most \(3p+1\) steps. Reverse the final y branch to \(v_y\), use a B arc to \(v_z\) avoiding the entrance, and take the possible lead. At equality of sites no arc is needed. Distinct last branches have disjoint open interiors. The options to both child labels, from each of a and y separately, now have large prices exceeding p. The label positions have that much separation from each end by packing optimality. These are alternatives on the same support; one may not perform both crossings in the same record.
+
+Let D be the dyadic floor of the larger long-arm maximum from a. Then \(P_0\le O(D)\) and \(p\le D^{1/2-\eta}\) for a fixed \(\eta>0\), after reducing the exponent slack. For each D there are \(O(\log(2D))\) occurrences per y. Discard the cases with y in the long target bin by the constant-target run argument in [two exits](two_exits_full.md#producing-the-two-scales). The long target differs from y and all sources are outside C. Split at fixed D into matchings of short tips by their y occurrences.
+
+If \(\log_2(2D)>\log_2^3(2p)\), use [the very different scales test](two_exits_full.md#very-different-scales). In the other range use [the shortfall test](two_exits_full.md#a-large-shortfall-or-a-remote-tip), apart from its nearly neutral exception. Both apply to the actual main E and its given menu. The factor \(O(\log(2D))\) is paid by taking \(J=5\). The tests include the case of a main arm visiting the joint of the long branch.
+
+## The nearly neutral exception
+
+Regroup the exception by dyadic floor P of p, \(L=\log_2(2P)\). Now \(P_0\) has only \(O(L^3)\) possibilities. If there were \(m/L^3\) records at this scale, thin to a matching at cost \(O(L^3)\), with at least \(m/L^7\) left for large P. They are ordinary rungs with private tips a,y on the same packing path. Their offered prices and spans satisfy (1) of [the neutral weave](neutral_weave.md). The successful z children are the actual modules, disjoint with their accesses from the other ranks off their labels. Either end can be used for the access of cost at most \(3p+1\le7P\). This changes only a constant in the weave, since \(7P=o(A_*)\). Each module price has logarithm \(O(L^3)\), and the labels reach both tips at prices greater than p as checked above.
+
+For precision, in [the final matching proof](two_exits_full.md#almost-no-saving-left) discard pairs of bins with fewer than \(P/L^{10}\) entries after the light pairs. Greedy matching retains at least \(m/L^{19}\) ranks. Take a maximal matching of ranks to their two labels and use the six-terminal forest. Discard the matched ranks, then split the lists at the \(O(m/P)\) label sites on the rails. No failure removal is needed here as these modules already fold. The groups of size \(\lfloor P/L^{30}\rfloor\) number at least a constant times \(mL^{11}/P\) for large P, contradicting the \(O(mL^3/P)\) bound on their physical doubled openings. Summing the main-scale bound proves the local test.
+
+In particular, neither a polylogarithmic initial access nor a bound on all first-hit prices in the full component is required here. The bounded difference **gcd** condition remains on the two arms. [The other gate result](bounded_difference_gate.md) uses a single bounded positive difference, at the cost of the polylogarithmic bound on the original access.

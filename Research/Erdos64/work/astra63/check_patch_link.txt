@@ -1,0 +1,5 @@
+Python 3.14.7
+re-entering rail unions and triangle prices 9000 14844
+blue rail pairing controls 59000
+transversal tests, private prefixes, exposed sides 61179 66756 77987
+PASS. Finite controls only.

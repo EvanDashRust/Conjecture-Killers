@@ -1,0 +1,15 @@
+{
+  "grid": {
+    "cases": 270,
+    "tests": 27000,
+    "sideLargerThanQ": 270,
+    "failCount": 0,
+    "examples": []
+  },
+  "residue": {
+    "cases": 500,
+    "grid": 280,
+    "rigid": 220,
+    "fail": []
+  }
+}

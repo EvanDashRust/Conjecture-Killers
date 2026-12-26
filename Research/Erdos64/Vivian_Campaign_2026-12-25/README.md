@@ -4,6 +4,7 @@
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
 - [Pass 243 written argument](Pass-243.md), [finite replay](CenterTransversal243.js), [receipts](CenterTransversal243Results.json).
+- [Pass 243 addendum: actual branching sites](Pass-243-Addendum.md), [branch replay](BranchTransversal243.js), [receipts](BranchTransversal243Results.json).
 - [Pass 242 written argument](Pass-242.md), [finite replay](CycleAbsorption242.js), [receipts](CycleAbsorption242Results.json).
 - [Pass 241 written argument](Pass-241.md), [finite replay](HigherMoments241.js), [receipts](HigherMoments241Results.json).
 - [Pass 240 written argument](Pass-240.md), [finite replay](FourHubLeafSlack240.js), [receipts](FourHubLeafSlack240Results.json).

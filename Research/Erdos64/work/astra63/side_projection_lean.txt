@@ -1,0 +1,5 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+SideProjection.lean
+'Erdos64.SideProjection.grid' depends on axioms: [propext, Quot.sound]
+'Erdos64.SideProjection.run_and_grid' depends on axioms: [propext, Quot.sound]
+'Erdos64.SideProjection.hit_near_center' depends on axioms: [propext, Quot.sound]

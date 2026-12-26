@@ -1,0 +1,95 @@
+{
+  "ledger": {
+    "n": 1044
+  },
+  "rows": [
+    {
+      "b": 26,
+      "stats": {
+        "b": 26,
+        "kind": "two",
+        "calls": 72954,
+        "leaves": 40371,
+        "chords": 72953,
+        "tripods": 0,
+        "depth": 10,
+        "order": 27,
+        "pairs": 9506183,
+        "literal": 0,
+        "degreeReject": 658,
+        "singletonRepair": 0,
+        "frozenReject": 77,
+        "orderRejectedMoves": 0,
+        "maskLimitedAudit": 74267
+      },
+      "pending": 0,
+      "done": true
+    },
+    {
+      "b": 25,
+      "stats": {
+        "b": 25,
+        "kind": "two",
+        "calls": 157766,
+        "leaves": 98845,
+        "chords": 123417,
+        "tripods": 34348,
+        "depth": 11,
+        "order": 27,
+        "pairs": 21679866,
+        "literal": 0,
+        "degreeReject": 1128,
+        "singletonRepair": 0,
+        "frozenReject": 68,
+        "orderRejectedMoves": 0,
+        "maskLimitedAudit": 169373
+      },
+      "pending": 0,
+      "done": true
+    },
+    {
+      "b": 24,
+      "stats": {
+        "b": 24,
+        "kind": "two",
+        "calls": 221888,
+        "leaves": 150660,
+        "chords": 136680,
+        "tripods": 85608,
+        "depth": 10,
+        "order": 27,
+        "pairs": 26617751,
+        "literal": 0,
+        "degreeReject": 1095,
+        "singletonRepair": 0,
+        "frozenReject": 67,
+        "orderRejectedMoves": 0,
+        "maskLimitedAudit": 207951
+      },
+      "pending": 401,
+      "done": false
+    },
+    {
+      "b": 23,
+      "stats": {
+        "b": 23,
+        "kind": "two",
+        "calls": 235712,
+        "leaves": 170470,
+        "chords": 118106,
+        "tripods": 118414,
+        "depth": 10,
+        "order": 27,
+        "pairs": 24758491,
+        "literal": 0,
+        "degreeReject": 815,
+        "singletonRepair": 0,
+        "frozenReject": 87,
+        "orderRejectedMoves": 156948,
+        "maskLimitedAudit": 193425
+      },
+      "pending": 809,
+      "done": false
+    }
+  ]
+}

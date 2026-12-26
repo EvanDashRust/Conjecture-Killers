@@ -1,0 +1,79 @@
+# A private approach with a change of at most four, at any cost
+
+Use the full embedded hypotheses of [the gate argument](arbitrary_gate.md). Thus a finite simple dyadic-free \(X\subseteq H\) has order at most the one-defect minimum N, H is 3-connected, the packing A has maximum order \(m\to\infty\) among at most \(h=o(m)\) paths, and C has order \(o(m)\) and contains every site of X with an incidence loss from H. Use the earlier comparison, geometric and computer-assisted inputs in the growing-order convention.
+
+For each record take a private approach from its source \(a\in A-C\) to a joint x of a connected hanging component V. Its only exits are to x and to C, and all its stars are retained. The options meet A only at a, miss C and meet \(V\cup\{x\}\) just at x. All supports, sources, joints and bodies are disjoint outside C between records.
+
+**Theorem.** If the approach offers two prices with positive difference **at most four**, all but \(o(m)\) of the original components fold successfully. There is no upper bound on the prices. In particular the two changes three and four do not require supplementary options on the approach.
+
+The proof uses [fixed difference windows](fixed_difference_windows.md), [side projection](side_projection.md), [the transition argument](side_ladders.md) and their consequence [the fixed-difference restriction](fixed_gate_restriction.md). Other new inputs are [the deepest bridge test](deepest_bridge.md), [two corrections on neutral ranks](neutral_residues.md), and [the finite residue block lemma](residue_block.md). The deduction is written and conditional on those inputs. No complete solution of Erdős #64 is asserted.
+
+## A local test and a common set of data
+
+A block B with entrance u is final here if the fold of its descending component fails and **every** child below it succeeds. We keep all direct incidences to C at \(B-u\), of type D, and all individually successful children W there. The children have the physical three sockets, possible single lead and two label incidences of [the opening tests](failure_tree.md#opening-tests-without-a-depth-charge).
+
+Take one such block per record. The following preliminary steps also work when the initial approach is rigid but both ends of a **specified** power opening at this block each admit a price difference in \(\{1,2,3,4\}\) on their own full approach-and-arm spectra. Different openings must meet this condition separately when invoked. Use the original component in every test.
+
+A positive family with a power opening between W's is impossible by [the local arbitrary gate](arbitrary_gate.md). Each W supplies its own unit. Thus outside \(o(m)\) records there are no such openings anywhere in the chosen blocks. In particular there is no repeated W at one base or two W's at adjacent bases, by the [four-offset comparison](folded_spacers.md). No vertex has three different W neighbors by [the three-branch comparison](unbounded_group_strands.md#three-elementary-rules). These comparisons use one W per base in the neighbor test. A power between equal actual labels would be a physical cycle. For direct incidences discard duplicate bases and D sites joined by a simple path of length two or six in B. These give physical cycles or fixed-price openings, including price two for duplicates, and the latter cost \(O(|C|)\) by projection. Each of these counts is for existence, by choosing one witness.
+
+Suppose a positive family has final blocks with openings having the two price differences just specified. Choose one opening per block. Apply [the fixed-difference restriction](fixed_gate_restriction.md). After thinning we have the following data.
+
+* The oriented tail y is direct at \(t\in B-u\). The price set through the whole designated chain to that edge has maximum p. It includes a fixed difference f between one and four. We may prescribe which indicated difference to keep on the tail. Let c be the circumference of B, one for a bridge. Then \(c\le2p\), and the prefix from a to u costs at most p.
+* The main arm ends at \(w=w(y)\in A\) after the possible reference for y off A. The reference record was set aside across all scales. Write \(p'\in[p,2p]\) for the new maximum and \(P=2^{\lfloor\log_2 p'\rfloor}\), \(L=\log_2(2P)\). P diverges uniformly. The family satisfies (1) of [the extra-run calculation](neutral_extra.md). All options on this arm are nearly neutral. The y sites have multiplicity \(O(L^3)\) per P. Every w belongs to a fixed set of order \(o(m)\), disjoint from the remaining sources.
+* The largest child below B has maximum Q from its base to its labels, with \(Q>P^2 L^j\) eventually for every fixed j and \(\log_2 Q=O(L^3)\). It gives the required module of [the neutral-rank test](neutral_extra.md) with accesses of cost \(O(P)\) from either main tip. Both labels are on A and globally separate from all main tips after the thinning.
+
+If f is one or two these data are impossible directly by [the moving-crossing argument](arbitrary_gate.md#the-nearly-neutral-exception). Its use at this point only needs the displayed geometry, the unit or two-unit main change, and the folded module. References are private on splitting by y occurrence at each P. Alternatively repeat that argument on the present scale classes. Assume therefore \(f=3\) or 4.
+
+## How to test a different incidence
+
+In this data there cannot on a positive subfamily be two simple arm prices from a to a label \(d\in C\), at cost \(O(P)\) and different modulo f. Require the arms private in the original record, meeting A only at their ends and C just at d. The label can be y itself. This test does **not** need a bound on the absolute difference.
+
+If \(d=y\) use the same reference that produced w. Otherwise separate all d from all y on this subfamily by one coloring, and handle d on A directly. For d off A take a second set of references, now to d. For each such d choose one record in this subfamily with the cheapest offered price to d, as measured before any extension. Reserve its passage, discarding the entire record, losing at most \(|C|\) records. Extend each other pair to the corresponding reference source. The shift is \(O(P)\) at the retained record. These extra references are physical and miss all retained records off C, also missing the earlier y references. They were taken from the family still present, with an arm out of its own original support. A repeated reference in this second set is precisely the convention in [two corrections](neutral_residues.md). At a common reference the shortened turn omits both copies.
+
+At P split into \(O(L^3)\) classes with distinct y. Thus inside each class all primary references are private, and the resulting extra endpoints either equal the record's w or are globally separate from the main tips. Take one of these cases at a time. The two-correction theorem gives a bound \(O(m/L^7)\) per class. This costs \(o(m)\) on the diverging dyadic tail, proving the test.
+
+Two useful consequences hold outside a negligible family, since the witnesses can be chosen anywhere in B.
+
+1. At **every** direct site \(v\in B-u\), the simple u,v prices in B of length at most \(10p\) are congruent modulo f. Fix the same prefix and append the indicated direct edge. The resulting costs are \(O(P)\). In particular all u,t prices are congruent.
+2. Every W child has first-hit maximum greater than P, apart from the same kind of discard. Otherwise take its unit pair at a label and an approach to its base through B of price at most c from u. These two prices are \(O(P)\). Both labels of every remaining W can be taken on A. Indeed either label-arm maximum dominates \(\sqrt P\) by the vine and cycle bounds, so an off-A choice violates [the unit arm estimate](ui_scales.md) on a positive family. Also y differs from every such label. Otherwise y is on A and we can follow the arm from a to that label through W. By optimality every such price is at most the a,w span, which is at most \(3P\). Apply the test to its unit pair.
+
+The second consequence does not assume that the largest child is based near t. It holds even for children not used in the chosen opening.
+
+## No direct site between two W bases
+
+We prove this prohibition for final blocks on a positive family in the following slightly more general setting. Assume the site t between two W bases has an actual direct edge to y and the arm to y via t has a difference in \(\{1,2,3,4\}\). The initial approach need not supply it. No condition on the other D sites is needed.
+
+Both neighboring W's must have a lead of one. Otherwise at distance two the combined spacer would cost at most three, yielding a prohibited W,W opening. With both leads one the offset-four alternative gives either such an opening or a dyadic in one of the folded poles' through prices plus three. The latter is a real opening through t with the D end at y. It cannot close at y. Its W arm has a unit. Apply the preceding analysis **to this opening**. The oriented tail must be the D end, since a W tail opposite a direct end was discarded in the fixed-difference restriction. In particular we have the same primary data and the two consequences above. Color so all four of the two neighboring W's actual labels avoid all the retained y sites. This is possible at constant loss since none equals its own y.
+
+### Counting labels of the two neighboring children
+
+At P the total number of distinct label sites of these two children is
+\[
+                           O(m L^3/\sqrt P).                    \tag{2}
+\]
+To see this split by y occurrence into \(O(L^3)\) matchings of the main tips. Each of the four labels can be reached from both a,w at cost at least \(\delta\sqrt P\) for an absolute \(\delta>0\). From w use its possible reference and the three steps to the spare via y. From a use the prefix and a B route to the W base. The child maxima and their lower bounds were checked above. Take each of the four target assignments separately.
+
+Use the [label count in the bridge proof](deepest_bridge.md#the-data-retained-across-scales) with the following refinement. At the original \(P/128\) bins split into constantly many matchings of opposite-order ladders, using the span bound \(3P\). Inside each matched pair subdivide both rails into pieces of at most \(\lfloor\delta\sqrt P/128\rfloor\) sites, decreasing \(\delta\) below one if necessary. Split the rank list whenever **either** tip changes piece. Since both orders are monotone this costs \(O(\sqrt P)\) lists per original pair. For each resulting list use the hulls of its two tip lists as its rails. They are disjoint across lists by strict order. Take these as actual bins, subdividing the unused portions of A to the same size cap, keeping the hulls intact. This gives \(O(m/\sqrt P)\) bins including all end pieces. Lists with fewer than three rungs can just be charged directly. Each chosen target is outside its own two bins by optimality. The [six-terminal forest](r1.md#a-six-terminal-switch-for-repeated-physical-contacts-on-a) now applies at the reduced scale \(\delta\sqrt P\), reducing the scale by a constant for rounding if necessary and using the correspondingly smaller bin cap. The long main prices still pay for all spare rungs. This proves (2). Keeping the original bin pairs unsplit at this lower price need not give the required target separation.
+
+### Comparing several centers at one actual y
+
+Use [the two ranges of the bridge argument](deepest_bridge.md#a-different-occurrence-at-a-cheaper-scale), still with Q the **largest** child maximum below B. At P discard records having another retained record at the same y of largest maximum at most P. Such a record supplies f consecutive prices from w to one of that other record's two neighboring children's labels. The only change in the proof is that the access to the other spare through y now costs three, still \(O(P)\). The child has growing order by consequence 2 at its own scale. Distinct y classes give the same reference and support checks as there. Thus the extra-run result again costs \(o(m)\).
+
+Group the rest into triples with common y, leaving at most \(2|C|\) unused. As in [the nonexposed case](deepest_bridge.md#three-occurrences-with-no-cheap-one), for a triple of largest main scale R with \(l=\log_2(2R)\), its three main logarithms are all in \([c_1l^{1/3},l]\) for a constant \(c_1>0\), since every one of its three Q's exceeds R. By (2) the full set of possible neighboring child labels over this range has order
+\[
+                           O(m l^4 2^{-c_1 l^{1/3}/2}).
+\]
+
+Make an abstract comparison with two common centers y and z and one separate center \(t_i\) per record of the triple. Use the edge \(yt_i\). Between \(t_i\) and z use **both** neighboring folded poles, each with one joining edge at the spare and another at its folded end. Thus every site has degree at least three, including the three \(t_i\)'s. All copies are disjoint before adding the specified edges, and the comparison is simple. A dyadic exists. Outside an individual pole every cycle uses entire branches. It either uses the two branches of one record, which unfolds to the already prohibited W,W opening through its t, or it uses \(t_i,y,t_j\) with one branch of each record. In the latter case unfold both arms, placing the two artificial joining edges of each branch on the two actual steps from its center t to its spare. This gives a power opening between actual child labels, with interior through y. Equal labels would form a physical dyadic.
+
+Its price logarithm is \(O(l^3)\). There are \(O(l^3)\) triples per y at R, by their maximum-scale representatives. Split at each R into that many lists with distinct y. The projected paths in any such list are disjoint off their labels and do not use any of the references. At each price their graph is simple and dyadic-free, and so has linear size by the order comparison. We obtain \(O(m l^{10}2^{-c_1l^{1/3}/2})\) triples at R, summable with vanishing normalized tail. This proves the prohibition.
+
+## Completion for a change on the initial approach
+
+A fixed difference one or two on the initial approach is covered by [the arbitrary gate](arbitrary_gate.md). Suppose a positive family of failures remains with initial difference three or four. Take a common f, and a deepest failed block B per record. It is final. A bridge is excluded by [the bridge result](deepest_bridge.md). At a nonbridge **every direct incidence** in \(B-u\) has this difference by the initial approach. Thus we may first discard all records with a direct site between two W bases by the preceding prohibition, taking a new opening there if necessary. Also discard the preliminary W,W and D,D exceptions.
+
+Choose an opening in each remaining B. Both arms offer the initial difference. Apply the common data argument with this f, yielding the direct site t and the congruences of consequence 1. Mark t and every other direct site D. At other sites of \(B-u\) with a W child mark W. Every bivalent of B other than u is marked by the complete host incidences and the success of all children. All the hypotheses of [the residue block lemma](residue_block.md) hold. Its u,t maximum is at most p. The lemma contradicts the congruences. This proves the theorem.
+
+The proof at a nonbridge uses the initial change twice, first to permit a newly selected opening at a D between W bases, then at the final chosen opening. Applying it without those checks to an arbitrary rigid approach would leave a gap. It does not yet exclude a positive family of successful components with rigid access.
+
+[Finite checks](check_small_gate.py) · [receipt](check_small_gate.txt) · [independent block enumeration](check_residue_block.txt). The structural lemma has a written proof independent of the enumeration. These are not a formal proof of the embedding reductions.

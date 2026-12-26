@@ -1,0 +1,5 @@
+correction modulus 3 ordered price pairs 1536
+correction modulus 4 ordered price pairs 1728
+two crossings, local turns, external turns 10000 10000 10000
+subdivided ladders 1840
+same-center and cross-center cycles 3 12

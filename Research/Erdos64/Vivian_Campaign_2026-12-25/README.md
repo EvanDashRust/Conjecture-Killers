@@ -1,6 +1,6 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 165. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
+**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 166. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
 
 ## Recent external result (December 24)
 
@@ -60,6 +60,8 @@ Pass 163 proves a target-complement signature quotient and exact pair-set Hall s
 Pass 164 adds an exact terminal-state rule conditional on a finite pair-complement cover invariant, dynamically weakening the cover and reactivating any invalidated terminal states. The general carving-width-five full-target frontier contains 6,975 verified states: 3,091 terminal under the current invariant, 3,884 active, and 2,102 fully expanded rows. Independent recomputation matches every cover antichain and terminal ID; 19 complement-cover extensions reactivated none (nine dynamic, ten terminal-first), after a separate fixed raw-cover run detected one violation. The width-five closure remains incomplete.
 
 Pass 165 proves the incremental terminal-delta rule and advances the full-target general carving-width-five frontier to 9,367 restored states, 5,388 terminal under the independently recomputed invariant, 3,979 active, and cursor 4,139. The search remains incomplete. A pinned seam deletion certificate additionally covers cubic nine-edge cuts with one or two disjoint crossing triangles, at most six endpoints per rooted shore, and a connected incidence graph or one endpoint set of size at most five. A strengthened signature-count/Hall interning test reproduces the complete 154-state general width-four control.
+
+Pass 166 **completes the general carving-width-five case (triangles allowed)**. The final 10,238-state certificate (6,251 terminal, 3,987 active) closes without an empty-cut profile. A separate full bitset/count, matching and literal path-family audit verifies all 10,235 nonleaf derivations and all 7,950,078 active pairs: 63,331 accepted labelled joins, all exact, dominated or directly terminal, with zero missing and zero completions. This is an independently checked bounded computational theorem, not unrestricted or Lean-certified. The next general width-six search is incomplete at 2,501 states. The pinned nine-edge cubic triangle case also closes under its rooted-shore and endpoint-count assumptions via base deletions plus the previous exact-incidence theorem.
 
 ## Chronological working archive
 
@@ -164,6 +166,9 @@ Pass 165 proves the incremental terminal-delta rule and advances the full-target
 - [Pass 165 incremental terminal-delta proof and width-five frontier](Pass-165.md), [replay/resumer](WidthFiveDeltaInvariantAudit.js), [results](WidthFiveDeltaInvariantResults.json), [verified checkpoint](WidthFiveFullTargets9367.json)
 - [Pass 165 pinned seam triangle transversal](Pass-165-Pinned-Seam.md), [replay](PinnedSeamCubicAudit.js), [census](PinnedSeamCubicResults.json)
 - [Pass 165 stronger signature count control](Pass-165-Signature-Count.md), [replay](PairSignatureCountControl.js), [results](PairSignatureCountControlResults.json)
+- [Pass 166 complete general carving-width-five theorem](Pass-166.md), [full independent verifier](GeneralCarvingWidthFiveAudit.js), [results](GeneralCarvingWidthFiveResults.json), [all 10,238 verified parent states](WidthFiveFullTargets10238.json)
+- [Pass 166 cubic nine-edge pinned base-deletion addendum](Pass-166-Pinned-Base-Addendum.md), [replay](PinnedSeamBaseDeletionAudit.js), [results](PinnedSeamBaseDeletionResults.json)
+- [Pass 166 incomplete general carving-width-six frontier](Pass-166-General-Six-Frontier.md), [replay](GeneralCarvingSixFrontier.js), [results](GeneralCarvingSixFrontierResults.json), [checkpoint](GeneralCarvingSix2501.json)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

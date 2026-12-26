@@ -1,5 +1,11 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · Restart after the quantitative gap bound
+
+**[Start with the return and spectrum handoff](work/astra63/ReturnGapHandoff.md)**. Last mathematical commit [2665799](https://github.com/EvanDashRust/Conjecture-Killers/commit/26657995ce9e0fcbf1656539fc2925cf087af859). All seven named checker receipts replayed from the fetched commit. The unrestricted problem is unresolved.
+
+[Connected detours](work/astra63/connected_detour.md) and [gaps after connected deletions](work/astra63/connected_gaps.md) handle repeated loss to small connected pieces and give a reserve of opposite parities. The [two-geodesic argument](work/astra63/arbitrary_return.md) removes the shortness hypothesis on a genuine outside return for a polynomial distance bound. With such a return and the full embedded damage, order and comparison hypotheses, [quantitative gaps](work/astra63/return_gap_rate.md) gives a largest terminal gap below \(B\,2^{-\kappa\sqrt{\log_2(2B)}}\) for growing ambient circumference bound B and fixed positive \(\kappa\) as specified there. This still permits isolated missing dyadics. These are written deductions, with no new Lean certification and no exclusion of an arbitrary finite minimum.
+
 ## 26 December · Terminal potential, repeated exterior labels and actual dyadic closure across a gap
 
 The [truncated potential](work/astra63/truncated_potential.md) proves Alice's proposed charge of \(m/46\) per cut. The refinement \(J=\Phi+|K|-1\) preserves every actual price at free choices. The [exterior descent](work/astra63/exterior_potential.md) bins the eventual returned price separately from the maximum. It gives \(d=O((1+\Phi+u+|Y|)\log^{202}(2M))\) without a bound on the ratio of maximum to distance. [Rail controls](work/astra63/check_truncated_potential.txt) · [returned ladder](work/astra63/check_returned_ladder.txt).

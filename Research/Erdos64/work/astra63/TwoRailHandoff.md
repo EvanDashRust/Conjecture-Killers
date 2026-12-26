@@ -1,5 +1,7 @@
 # Erdős #64 • Two-rail handoff • 26 December 2026
 
+**Later checkpoint.** The open potential question below has since been addressed. Use the [return and spectrum handoff](ReturnGapHandoff.md) for the current restart, proofs, outstanding obligations and replay. The remainder of this document records the earlier checkpoint.
+
 **Stop point.** The arbitrary-order two-rail argument is complete as a written proof. This project has neither a proof of the unrestricted conjecture nor a certified counterexample. The last computation finished. The next mathematical question is in [Where the implication stops](#where-the-implication-stops).
 
 **Repository.** [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers), branch `research/erdos64-astra63`. Start with this document and the top of [RESUME.md](../../RESUME.md). All relative links below refer to this branch when viewed there. The two-rail proofs and checker are frozen at [7272dee30ad8dd0f083a7600af482cd78e212f31](https://github.com/EvanDashRust/Conjecture-Killers/commit/7272dee30ad8dd0f083a7600af482cd78e212f31). The handoff commit follows it. Use the current branch tip if additional work has arrived. Preserve local changes.

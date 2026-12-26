@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 218: high-degree exterior-link counting, prime phase constraints, and conditional damage bound by restoring neutral odd arms. Unrestricted #64 open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 219: three-incidence bound at simultaneously linked bare joints, preserving high degrees through sparse nonpacking cuts. Unrestricted #64 open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 219 written argument](Pass-219.md), [joint assembly replay](JointAssembly219.js), [finite receipts](JointAssembly219Results.json).
 - [Pass 218 written argument](Pass-218.md), [exterior contact replay](ExteriorContacts218.js), [finite receipts](ExteriorContacts218Results.json).
 - [Pass 217 written argument](Pass-217.md), [menu arithmetic controls](PowerTwoMenu217.js), [results](PowerTwoMenu217Results.json).
 - [Pass 216 written argument](Pass-216.md), [band/template replay](EvenBands216.js), [finite receipts](EvenBands216Results.json).

@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · a common obstructing modulus and a bound on the whole chain
+
+[Uneven sumsets](work/astra63/uneven_sumsets.md) treats arbitrary independent spectra of gcd one using Kneser and two disjoint reserves. At the extremal two-edge return, **every** partition of its simultaneous passages into packets of maximum width \(H=o(d)\) satisfies \(\sum_I(|\sum_{i\in I}A_i|-1)\le120H\). In particular typical arms by span now have zero limiting integer density despite macroscopic interpolation. Of any two disjoint small reserves one must have \(\sum(|A_i\bmod q|-1)<q-1\) at a common modulus from the size of the reserve plus two up to H. Written, independently read with the standard Kneser input. No new formal replay.
+
+Test fine-scale residue growth in these sparse spectra. The bound works for all partitions of one simultaneous system, with no independence across incompatible systems.
+
+
 ## 26 December · a simultaneous mesh and its necessary concentration
 
 [Extremal mesh](work/astra63/extremal_mesh.md) reorients the tight straddlers at will and forces a macroscopic reversal if too many starts have macroscopic spans. Every asymptotically extremal geodesic admits independent three-contact passages spanning \(d-o(d)\), of maximum individual size \(o(d)\). They traverse an arbitrary subinterval at any target from span to \(\lambda\) times span with \(o(d)\) error. This is for physical paths with the chosen terminals. The two-edge return used for the obstruction is in the folded graph. Written with separate review, no Lean replay.

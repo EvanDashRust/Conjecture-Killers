@@ -1,0 +1,81 @@
+{
+  "stars": [
+    {
+      "stats": {
+        "states": 2000,
+        "candidates": 829304,
+        "accepted": 4802,
+        "records": 640946,
+        "maxOrder": 20
+      },
+      "expanded": 2000,
+      "states": 6174,
+      "starNew": 0,
+      "stopped": ""
+    },
+    {
+      "stats": {
+        "states": 2000,
+        "candidates": 832897,
+        "accepted": 3267,
+        "records": 525147,
+        "maxOrder": 22
+      },
+      "expanded": 4000,
+      "states": 6174,
+      "starNew": 0,
+      "stopped": ""
+    },
+    {
+      "stats": {
+        "states": 2174,
+        "candidates": 886412,
+        "accepted": 3441,
+        "records": 413604,
+        "maxOrder": 24
+      },
+      "expanded": 6174,
+      "states": 6174,
+      "starNew": 0,
+      "stopped": ""
+    }
+  ],
+  "starTotal": {
+    "states": 6174,
+    "candidates": 2548613,
+    "accepted": 11510,
+    "records": 1579697,
+    "maxOrder": 24
+  },
+  "joins": [
+    {
+      "stats": {
+        "joins": 4582,
+        "records": 2053472,
+        "maxOrder": 22
+      },
+      "complete": false,
+      "expanded": 4205,
+      "states": 5367,
+      "strongJoins": 4582
+    },
+    {
+      "stats": {
+        "joins": 352,
+        "records": 117982,
+        "maxOrder": 23
+      },
+      "complete": true,
+      "expanded": 6174,
+      "states": 6174,
+      "strongJoins": 352,
+      "starNew": 0,
+      "joinNew": 0
+    }
+  ],
+  "joinTotal": {
+    "joins": 4934,
+    "records": 2171454,
+    "maxOrder": 23
+  }
+}

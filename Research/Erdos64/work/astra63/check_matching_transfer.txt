@@ -1,0 +1,8 @@
+rank, even dimension, alternating rank 11 10 10 marked checks 143360 windows {8: 39, 16: 294}
+marked determinant and upper-size masks [(7, 8), (7, 9), (8, 9), (10, 11), (10, 12), (11, 12)] [(7, 8), (7, 9), (8, 9), (10, 11), (10, 12), (11, 12)]
+rank, even dimension, alternating rank 4 3 2 marked checks 360 windows {}
+rank, even dimension, alternating rank 4 4 4 marked checks 360 windows {}
+arbitrary degree (connected, 2-regular off isolates) {(False, True): 10, (True, False): 412, (True, True): 123}
+four paths, false marks at eight 6
+affine completion tests, degree equalities, nonzero 277 28 23
+prism, number of monomials by count on the subspace [{8: 1}, {4: 9}, {2: 15, 4: 3}, {0: 1, 2: 3}]

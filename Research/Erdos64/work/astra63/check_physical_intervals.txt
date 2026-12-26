@@ -1,0 +1,8 @@
+Python 3.14.7
+spine-target cycles 5376 old route repeats 1792 off-spine cycles 5376
+ordered spectra 65536 windows 335940 extended 3661761 tight lower endpoints 507
+sharpness for 60 equal odd gaps
+cut orders 5913 simple reversals 25148
+alternating four-ear overlays 10296 interior run tests 5880
+near and remote routes 512 dyadic closures 576 shared targets 64 length 2048
+PASS. Finite local tests only.

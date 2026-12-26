@@ -1,4 +1,5 @@
 eligible connected labelled graphs {4: 7, 5: 146, 6: 8518}
 small [('affine tests', 303576), ('all', 7786), ('enumerated', 8671), ('exact', 870), ('partial-first', 15), ('spanning', 2783), ('tree tests', 34815), ('words', 319064)]
 cubic n 18 p 8 alternating rank 8 span 9 witnesses by size and component count [((8, 2), 51), ((16, 3), 68)]
+borderline p 4, zero fiber [0, 6, 6, 6] other coset [4, 6, 8, 8]
 connected deletion cases 2367 [('affine tests', 5786), ('all', 372), ('enumerated', 195), ('exact', 1842), ('partial', 127), ('partial-first', 26), ('spanning', 173), ('tree tests', 71), ('words', 699104)]

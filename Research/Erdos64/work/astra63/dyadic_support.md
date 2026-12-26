@@ -86,9 +86,11 @@ Consequences when the maximum weight is below \(3p\) are as follows.
 
 * For any \(s\ge0\) with \(\rho\ge p-2+2s\), **every** consistent system of s affine binary tests on L admits at least \(2^{\dim L-s-p+2}\) solutions of weight divisible by p, counting zero if present. In particular any physically attainable pattern of values on s named edges among even-cardinality even sets is still attainable at weight p or \(2p\) if it has a one. Here tests may also specify intersection parities with arbitrary edge sets.
 * If \(\rho\ge p\), the nonempty witnesses of sizes p and \(2p\) **span L** by symmetric difference. Indeed every nonzero linear functional on L takes the value one on one of them.
-* At the borderline \(\rho=p-2\) they project onto every coset of every nondegenerate \((p-2)\)-space. In particular this covers every value of any linear map whose kernel contains such a space.
+* At the borderline \(\rho=p-2\), the divisible supports **including zero** meet every coset of every nondegenerate \((p-2)\)-space. Thus nonempty witnesses realize every nonzero value in the image of any linear map whose kernel contains such a space. The zero fiber can meet the divisible supports only at the empty word.
 
 For the first assertion the common kernel loses at most \(2s\) in rank, by removing at most s rows and their corresponding columns in an adapted basis. It therefore contains a nondegenerate D of dimension \(p-2\). To see this, split off a pair with pairing one and pass to its orthogonal complement, repeatedly. Every coset of D in the prescribed affine fiber now contributes an odd number by (2). The third assertion is (2) directly. None of these arguments presupposes that the graph is bipartite.
+
+For the zero fiber take three paths \(0,2,3,1\), \(0,4,5,1\), \(0,6,7,1\), together with the edges \(24,35\). Then \(r=p=4\), \(\dim L=3\) and \(\rho=2\). The three pairwise unions of the original paths and the empty word form a nondegenerate two-space D since two different unions intersect in three edges. Its nonempty words all weigh six. The other coset has weights \(4,6,8,8\). This example arose in independent review of the borderline claim.
 
 This distinction matters to the original problem. Under dyadic-cycle avoidance each generator here must decompose into at least two physical cycles. Even in the spanning case, a sum of such generators is not required to have power size.
 

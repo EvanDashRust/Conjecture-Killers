@@ -238,6 +238,21 @@ def trim():
     print('connected deletion cases', trials, sorted(stats.items()))
 
 
+def zero_fiber():
+    paths = [[0, 2, 3, 1], [0, 4, 5, 1], [0, 6, 7, 1]]
+    E = [tuple(sorted(pair)) for Q in paths for pair in zip(Q, Q[1:])]
+    E += [(2, 4), (3, 5)]
+    A = cycles(8, E)
+    L = restriction(A, (1 << len(E))-1)
+    D = [7 | (7 << 3), 7 | (7 << 6)]
+    assert len(A) == 4 and len(L) == 3 and gram_rank(L) == gram_rank(D) == 2
+    assert set(span(D)) <= set(span(L))
+    weights = sorted(x.bit_count() for x in span(D))
+    outside = sorted(x.bit_count() for x in set(span(L))-set(span(D)))
+    assert weights == [0, 6, 6, 6] and outside == [4, 6, 8, 8]
+    print('borderline p 4, zero fiber', weights, 'other coset', outside)
+
+
 def cubic_control():
     # Two K3,3 end blocks with a subdivided edge and a K4 minus an edge.
     E = []
@@ -265,4 +280,5 @@ if __name__ == '__main__':
         raise RuntimeError('enable assertions')
     small()
     cubic_control()
+    zero_fiber()
     trim()

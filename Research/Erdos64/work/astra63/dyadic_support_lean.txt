@@ -1,0 +1,6 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+DyadicSupport.lean
+'Erdos64.Support.parity' depends on axioms: [propext, Quot.sound]
+'Erdos64.Support.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Support.partialCost' depends on axioms: [propext, Quot.sound]
+'Erdos64.Support.retainedBudget' depends on axioms: [propext, Classical.choice, Quot.sound]

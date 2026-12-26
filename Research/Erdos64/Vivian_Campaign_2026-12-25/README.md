@@ -1,9 +1,10 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 229: the tight prism is excluded below order 52 by complete order-50 saturation analysis. Unrestricted #64 open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 229: the tight prism is excluded below order 52 by complete order-50 saturation analysis, and further seven-column rank reductions. Unrestricted #64 open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
 - [Pass 229 written argument](Pass-229.md), [boundary replay](PrismBoundary229.js), [finite receipts](PrismBoundary229Results.json).
+- [Pass 229 addendum](Pass-229-Addendum.md), [rank support replay](SevenFull229.js), [finite receipts](SevenFull229Results.json).
 - [Pass 228 written argument](Pass-228.md), [prism closure and anchor replay](PrismClosure228.js), [finite receipts](PrismClosure228Results.json).
 - [Pass 228 addendum](Pass-228-Addendum.md), [A-path forest replay](APathForest228.js), [finite receipts](APathForest228Results.json).
 - [Pass 227 written argument](Pass-227.md), [prism extension replay](PrismExtension227.js), [finite receipts](PrismExtension227Results.json).

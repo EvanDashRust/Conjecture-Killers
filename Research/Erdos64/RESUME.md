@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · Operation Vise · hub contacts and pendant sides
+
+**[Current dependency map](work/astra63/ViseHandoff.md#structural-route-through-the-later-hub-set)** · [local rules](work/astra63/pendant_rules.md) · [pruning the retained graph](work/astra63/pruning_law.md) · [finite rank descent](work/astra63/rank_split.md). The geometry is still conditional. See [the finite bridge audit](work/astra63/ViseHandoff.md#two-logical-tasks) before using any growing-order step. No unrestricted resolution.
+
 ## 26 December · Operation Vise
 
 **[Current restart and dependency map](work/astra63/ViseHandoff.md)**. The growing embedded hypotheses force [many high sites linked at once](work/astra63/bare_high_linkage.md) and [disjoint returns of diverging length at positive limiting density](work/astra63/long_private_returns.md). The [finite bridge audit](work/astra63/ViseHandoff.md#two-logical-tasks) is essential. The unrestricted conjecture remains open. Numerical extensions are suspended pending a specific proof dependency.

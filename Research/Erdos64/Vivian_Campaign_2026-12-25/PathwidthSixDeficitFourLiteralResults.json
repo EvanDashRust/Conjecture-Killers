@@ -1,0 +1,12 @@
+{
+  "joins": 59063,
+  "rootCases": 64454,
+  "rootCalls": 362088,
+  "edgeAttempts": 129636,
+  "winners": 0,
+  "physicalRejectSamples": 812,
+  "physicalJoinSamples": 609,
+  "mergedRecordSamples": 228589,
+  "complete": true,
+  "elapsedMs": 109710
+}

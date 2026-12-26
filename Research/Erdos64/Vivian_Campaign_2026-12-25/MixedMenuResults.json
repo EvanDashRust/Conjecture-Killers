@@ -1,0 +1,87 @@
+{
+  "mixed": [
+    {
+      "menus": 300,
+      "matched": 300,
+      "h": 1,
+      "g": 1,
+      "q": 1,
+      "delta": 1,
+      "Wlo": 41,
+      "Whi": 79,
+      "used": 13,
+      "batches": 13,
+      "lo": 69828,
+      "hi": 70084,
+      "witnesses": 257
+    },
+    {
+      "menus": 300,
+      "matched": 300,
+      "h": 2,
+      "g": 2,
+      "q": 1,
+      "delta": 0.5,
+      "Wlo": 82,
+      "Whi": 158,
+      "used": 20,
+      "batches": 20,
+      "lo": 80756,
+      "hi": 81216,
+      "witnesses": 231
+    },
+    {
+      "menus": 300,
+      "matched": 300,
+      "h": 3,
+      "g": 3,
+      "q": 1,
+      "delta": 0.3333333333333333,
+      "Wlo": 123,
+      "Whi": 237,
+      "used": 28,
+      "batches": 28,
+      "lo": 125883,
+      "hi": 126717,
+      "witnesses": 279
+    },
+    {
+      "menus": 300,
+      "matched": 300,
+      "h": 5,
+      "g": 5,
+      "q": 1,
+      "delta": 0.2,
+      "Wlo": 205,
+      "Whi": 395,
+      "used": 43,
+      "batches": 43,
+      "lo": 198980,
+      "hi": 200350,
+      "witnesses": 275
+    }
+  ],
+  "residue": {
+    "menus": 1000,
+    "matched": 1000,
+    "h": 5,
+    "g": 1,
+    "q": 5,
+    "delta": 0.06944444444444445,
+    "Wlo": 201,
+    "Whi": 216,
+    "used": 142,
+    "batches": 138,
+    "lo": 825424,
+    "hi": 826490,
+    "witnesses": 1067
+  },
+  "interface": {
+    "plunneckePairs": 65025,
+    "equality": 64,
+    "unevenTests": 251,
+    "empty": 99,
+    "integers": 155233
+  },
+  "latestMabel": "b26f96882c67dfd6951f6c3f7669053a081c304a"
+}

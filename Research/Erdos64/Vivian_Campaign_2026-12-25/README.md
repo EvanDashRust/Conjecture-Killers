@@ -169,6 +169,7 @@ Pass 166 **completes the general carving-width-five case (triangles allowed)**. 
 - [Pass 166 complete general carving-width-five theorem](Pass-166.md), [full independent verifier](GeneralCarvingWidthFiveAudit.js), [results](GeneralCarvingWidthFiveResults.json), [all 10,238 verified parent states](WidthFiveFullTargets10238.json)
 - [Pass 166 cubic nine-edge pinned base-deletion addendum](Pass-166-Pinned-Base-Addendum.md), [replay](PinnedSeamBaseDeletionAudit.js), [results](PinnedSeamBaseDeletionResults.json)
 - [Pass 166 incomplete general carving-width-six frontier](Pass-166-General-Six-Frontier.md), [replay](GeneralCarvingSixFrontier.js), [results](GeneralCarvingSixFrontierResults.json), [checkpoint](GeneralCarvingSix2501.json)
+- [Pass 166 invariant color-refinement canonicalization control](Pass-166-Canon-Control.md), [replay and rebase](RefinedPortCanonControl.js), [results](RefinedPortCanonControlResults.json)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

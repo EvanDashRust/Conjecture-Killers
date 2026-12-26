@@ -1,0 +1,39 @@
+{
+  "truncChecks": 297,
+  "truthChecks": 2036,
+  "deltaChecks": 13,
+  "translationChecks": 1125,
+  "dimensionChecks": 3192,
+  "smallQuotient": [
+    {
+      "k": 1,
+      "t": 0,
+      "quotientDimension": 4,
+      "maxLabels": 16
+    },
+    {
+      "k": 1,
+      "t": 1,
+      "quotientDimension": 2,
+      "maxLabels": 4
+    },
+    {
+      "k": 2,
+      "t": 0,
+      "quotientDimension": 6,
+      "maxLabels": 64
+    },
+    {
+      "k": 2,
+      "t": 1,
+      "quotientDimension": 4,
+      "maxLabels": 16
+    },
+    {
+      "k": 2,
+      "t": 2,
+      "quotientDimension": 2,
+      "maxLabels": 4
+    }
+  ]
+}

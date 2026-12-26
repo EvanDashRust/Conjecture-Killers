@@ -1,6 +1,6 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 167. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
+**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 168. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
 
 ## Recent external result (December 24)
 
@@ -64,6 +64,8 @@ Pass 165 proves the incremental terminal-delta rule and advances the full-target
 Pass 166 **completes the general carving-width-five case (triangles allowed)**. The final 10,238-state certificate (6,251 terminal, 3,987 active) closes without an empty-cut profile. A separate full bitset/count, matching and literal path-family audit verifies all 10,235 nonleaf derivations and all 7,950,078 active pairs: 63,331 accepted labelled joins, all exact, dominated or directly terminal, with zero missing and zero completions. This is an independently checked bounded computational theorem, not unrestricted or Lean-certified. The next general width-six search is incomplete at 2,501 states. The pinned nine-edge cubic triangle case also closes under its rooted-shore and endpoint-count assumptions via base deletions plus the previous exact-incidence theorem.
 
 Pass 167 introduces an exact state-level dominance index using matching-size histograms, row-domain pruning and a bijection backtrack, replacing the large labelled-variant index. The previous general width-six bank is rebased under invariant color refinement and advances reproducibly to 10,001 states (141 fully expanded), with all representative hashes restored. The stronger deficit-budget triangle-free subcubic searches are also incomplete; no new unbounded theorem is claimed.
+
+Pass 168 **completes triangle-free carving width seven** (target lengths 3,4,8,16 when triangles are not excluded) via a 1,594-state target-complement cover and exact pair-compatible stub assignment CSP. Independent replay verifies all 1,589 nonleaf derivations and all 1,271,215 state pairs, covering every one of 37,572 accepted labelled joins with zero missing or empty cuts. The general width-six frontier (triangles allowed) advances to 16,001 restored states but remains incomplete. Unrestricted conjecture remains open.
 
 ## Chronological working archive
 
@@ -173,6 +175,8 @@ Pass 167 introduces an exact state-level dominance index using matching-size his
 - [Pass 166 incomplete general carving-width-six frontier](Pass-166-General-Six-Frontier.md), [replay](GeneralCarvingSixFrontier.js), [results](GeneralCarvingSixFrontierResults.json), [checkpoint](GeneralCarvingSix2501.json)
 - [Pass 166 invariant color-refinement canonicalization control](Pass-166-Canon-Control.md), [replay and rebase](RefinedPortCanonControl.js), [results](RefinedPortCanonControlResults.json)
 - [Pass 167 exact state index and general width-six frontier](Pass-167.md), [replay](GeneralCarvingSixStateIndex.js), [results](GeneralCarvingSixStateIndexResults.json), [refined checkpoint](GeneralCarvingSixRefined10001.json), [partial deficit grammar replay](DeficitCarvingFrontier.js)
+- [Pass 168 complete independently audited triangle-free carving-width-seven theorem](Pass-168.md), [replay](TriangleFreeCarvingSevenAudit.js), [results](TriangleFreeCarvingSevenResults.json), [all 1,594 verified states](TriangleFreeCarvingSeven1594.json)
+- [Pass 168 general width-six CSP frontier](Pass-168-General-Six-Frontier.md), [replay](GeneralCarvingSixCSP.js), [checkpoint](GeneralCarvingSixCSP16001.json)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

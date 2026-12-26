@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 234: explicit finite ceiling from a low-rank exterior; feedback vertex number at least four and pseudoforest deletion number at least three. Unrestricted #64 open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 235: exact binary moment algebra, series/parallel response elimination, and strict incidence-rank vanishing test for branched trace supports. Unrestricted #64 open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 235 written argument](Pass-235.md), [finite replay](TraceMoments235.js), [receipts](TraceMoments235Results.json).
 - [Pass 234 written argument](Pass-234.md), [finite replay](FeedbackRank234.js), [receipts](FeedbackRank234Results.json).
 - [Pass 234 addendum: pseudoforest ceiling](Pass-234-Addendum.md), [revised replay](Pseudoforest234.js), [receipts](Pseudoforest234Results.json).
 - [Pass 233 written argument](Pass-233.md), [contact profile replay](TransversalPair233.js), [threshold replay](FewerRows233.js), [finite receipts](Pass233Results.json).

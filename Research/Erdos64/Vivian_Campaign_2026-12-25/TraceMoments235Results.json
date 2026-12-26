@@ -1,0 +1,270 @@
+{
+  "fieldAndNetworkChecks": [
+    {
+      "s": 2,
+      "atoms": 4,
+      "pairs": 4,
+      "randomNetworks": 150,
+      "bundleZeroTests": 0
+    },
+    {
+      "s": 3,
+      "atoms": 12,
+      "pairs": 60,
+      "randomNetworks": 150,
+      "bundleZeroTests": 233
+    },
+    {
+      "s": 4,
+      "atoms": 28,
+      "pairs": 356,
+      "randomNetworks": 150,
+      "bundleZeroTests": 685
+    },
+    {
+      "s": 5,
+      "atoms": 60,
+      "pairs": 576,
+      "randomNetworks": 150,
+      "bundleZeroTests": 1057
+    },
+    {
+      "s": 6,
+      "atoms": 124,
+      "pairs": 576,
+      "randomNetworks": 150,
+      "bundleZeroTests": 1404
+    },
+    {
+      "s": 7,
+      "atoms": 252,
+      "pairs": 576,
+      "randomNetworks": 150,
+      "bundleZeroTests": 1603
+    }
+  ],
+  "bitAllocation": {
+    "count": 998,
+    "nonzero": 131
+  },
+  "rankTwoSaturation": [
+    {
+      "groups": [
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ]
+      ],
+      "A": 43,
+      "L": 10,
+      "localProductsNonzero": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "groups": [
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "A": 38,
+      "L": 10,
+      "localProductsNonzero": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "groups": [
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          3,
+          5,
+          7
+        ]
+      ],
+      "A": 45,
+      "L": 12,
+      "localProductsNonzero": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "groups": [
+        [
+          3,
+          6,
+          7
+        ],
+        [
+          3,
+          9,
+          10
+        ],
+        [
+          3,
+          5,
+          6
+        ]
+      ],
+      "A": 52,
+      "L": 10,
+      "localProductsNonzero": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "groups": [
+        [
+          15
+        ],
+        [
+          15
+        ],
+        [
+          7,
+          25
+        ]
+      ],
+      "A": 62,
+      "L": 10,
+      "localProductsNonzero": [
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "fourPathSearch": {
+    "cap": 66,
+    "checked": 18890,
+    "dyadicFree": 12564,
+    "nonzero": 343,
+    "best": {
+      "any": {
+        "L": [
+          2,
+          4,
+          5,
+          9
+        ],
+        "A": 20,
+        "s": 5,
+        "weight": 2
+      },
+      "even": {
+        "L": [
+          2,
+          4,
+          8,
+          10
+        ],
+        "A": 24,
+        "s": 5,
+        "weight": 1
+      },
+      "odd": {
+        "L": [
+          3,
+          9,
+          17,
+          37
+        ],
+        "A": 66,
+        "s": 7,
+        "weight": 5
+      },
+      "noPower": {
+        "L": [
+          3,
+          6,
+          9,
+          18
+        ],
+        "A": 36,
+        "s": 6,
+        "weight": 4
+      }
+    }
+  },
+  "counterLiteral": [
+    {
+      "kind": "any",
+      "L": [
+        2,
+        4,
+        5,
+        9
+      ],
+      "coefficient": 1
+    },
+    {
+      "kind": "even",
+      "L": [
+        2,
+        4,
+        8,
+        10
+      ],
+      "coefficient": 1
+    },
+    {
+      "kind": "odd",
+      "L": [
+        3,
+        9,
+        17,
+        37
+      ],
+      "coefficient": 1
+    },
+    {
+      "kind": "noPower",
+      "L": [
+        3,
+        6,
+        9,
+        18
+      ],
+      "coefficient": 1
+    }
+  ]
+}

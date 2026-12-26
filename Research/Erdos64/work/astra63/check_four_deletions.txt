@@ -1,0 +1,10 @@
+Python 3.14.7
+order 3 port distances (1, 1, 1) mixed tests 3
+order 7 port distances (2, 2, 3) mixed tests 21
+rows 12 local dimension 5 maps and kernels 2
+order 7 port distances (2, 2, 2) mixed tests 21
+rows 12 local dimension 5 maps and kernels 1
+order 15 port distances (3, 3, 5) mixed tests 57
+rows 24 local dimension 9 maps and kernels 189
+576 seeds, SHA256 80d2dc6630e5c17795afd2c4ff91328f3e3584be8fc1ee66dc13fdf2864e68bf
+PASS. Starting configurations only.

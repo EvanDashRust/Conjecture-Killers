@@ -1,0 +1,11 @@
+seed 1 calls 2839634
+seed 2 calls 2901345
+seed 3 calls 3037862
+seed 4 calls 5380607
+seed 5 calls 6346921
+seed 6 calls 6439563
+seed 7 calls 4228023
+seed 8 calls 4301700
+seed 9 calls 4312695
+seeds 576 calls 39793148 masks 175001080 literal rows 7107
+CLOSED

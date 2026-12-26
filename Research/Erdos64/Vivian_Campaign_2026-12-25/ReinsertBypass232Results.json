@@ -1,0 +1,11 @@
+{
+  "exteriorGraphs": 512,
+  "originals": 146,
+  "checked": 438,
+  "forced": 84,
+  "free": 354,
+  "single": 84,
+  "pair": 0,
+  "both": 0,
+  "reinsertionArithmetic": "PASS"
+}

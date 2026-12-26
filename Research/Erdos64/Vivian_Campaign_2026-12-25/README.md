@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 231: fixed high-column degree bounds at low slack, multi-row high-degree counts, and a bounded exceptional high-row count at arbitrary fixed slack. Unrestricted #64 open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 232: two-sided reinsertion excludes single-vertex odd transversals and terminal-plus-one transversals; direct rank surgery tests. Unrestricted #64 open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 232 written argument](Pass-232.md), [reinsertion and bypass replay](ReinsertBypass232.js), [finite receipts](ReinsertBypass232Results.json).
 - [Pass 231 written argument](Pass-231.md), [four-label cancellation replay](SlackFour231.js), [finite receipts](SlackFour231Results.json).
 - [Pass 231 addendum](Pass-231-Addendum.md), [even-shift replay](EvenRowShifts231.js), [finite receipts](EvenRowShifts231Results.json).
 - [Pass 230 written argument](Pass-230.md), [Boolean rank replay](AllHighCounts230.js), [finite receipts](AllHighCounts230Results.json).

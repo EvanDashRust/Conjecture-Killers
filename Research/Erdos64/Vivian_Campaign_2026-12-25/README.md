@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 204: modular patch incompatibility, arbitrary-access serial gates, exact seven-site theta ear rigidity and symbolic K4 spectrum test. Order-28 auxiliary search incomplete; conditional M≥28. Structural supply and unrestricted #64 remain unresolved.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 205: typed incidence-fibre bounds improve six near-bipartite subcubic order exclusions. The cubic bipartite order-144 case forces full-support dimension-three incidence kernels, conditional on principal N≥39 and M3≥36. Unrestricted #64 remains open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 205 written argument](Pass-205.md), [typed fibre replay](TypedProjectionFibres205.js), [arithmetic results](TypedProjectionFibres205Results.json).
 - [Pass 204 written argument](Pass-204.md), [symbolic patch replay](ModularPatch204.js), [results](ModularPatch204Results.json), [order-28 engine](TwoDefectOrder28Search204.js), [b27](TwoDefectOrder28b27Checkpoint204.json), [b26](TwoDefectOrder28b26Checkpoint204.json), [b25](TwoDefectOrder28b25Checkpoint204.json), [b24](TwoDefectOrder28b24Checkpoint204.json), [b23](TwoDefectOrder28b23Checkpoint204.json).
 - [Pass 203 written argument](Pass-203.md), [patch replay](AdjustablePatch203.js), [classification and independent checks](AdjustablePatch203Results.json), [two-defect order-27 engine](TwoDefectOrder27Search203.js), [four completed rows](TwoDefectOrder27Closed203.json).
 - [Pass 203 addendum: arbitrary-degree patch extension](Pass-203-Addendum.md), [replay](GeneralRankFourPatch203.js), [results](GeneralRankFourPatch203Results.json).

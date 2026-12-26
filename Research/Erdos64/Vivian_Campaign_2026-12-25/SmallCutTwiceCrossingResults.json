@@ -1,0 +1,89 @@
+{
+  "primary": [
+    {
+      "t": 3,
+      "checked": 126,
+      "invalid": 0,
+      "valid": 126,
+      "pairs": 21,
+      "noSurvivor": 21,
+      "badByArity": {
+        "2": 126
+      },
+      "survivors": []
+    },
+    {
+      "t": 4,
+      "checked": 378072,
+      "invalid": 260,
+      "valid": 377812,
+      "pairs": 15753,
+      "noSurvivor": 15753,
+      "badByArity": {
+        "2": 377812
+      },
+      "survivors": []
+    },
+    {
+      "t": 5,
+      "checked": 1800,
+      "invalid": 40,
+      "valid": 1760,
+      "pairs": 15,
+      "noSurvivor": 15,
+      "badByArity": {
+        "2": 1760
+      },
+      "survivors": []
+    },
+    {
+      "t": 6,
+      "checked": 1689120,
+      "invalid": 3776,
+      "valid": 1685344,
+      "pairs": 2346,
+      "noSurvivor": 2346,
+      "badByArity": {
+        "2": 1685344
+      },
+      "survivors": []
+    }
+  ],
+  "independent": {
+    "direct": [
+      {
+        "t": 3,
+        "checked": 126,
+        "invalid": 0,
+        "valid": 126,
+        "success": 126,
+        "exceptional": []
+      },
+      {
+        "t": 4,
+        "checked": 378072,
+        "invalid": 260,
+        "valid": 377812,
+        "success": 377812,
+        "exceptional": []
+      },
+      {
+        "t": 5,
+        "checked": 1800,
+        "invalid": 40,
+        "valid": 1760,
+        "success": 1760,
+        "exceptional": []
+      },
+      {
+        "t": 6,
+        "checked": 1689120,
+        "invalid": 3776,
+        "valid": 1685344,
+        "success": 1685344,
+        "exceptional": []
+      }
+    ],
+    "physical": []
+  }
+}

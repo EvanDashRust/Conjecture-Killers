@@ -1,0 +1,4 @@
+variable triples 645120 some negative 7416 tight 0 plus explicit equality
+two-stage detour signatures 79272 nested lifts 1377
+two unlocated runs 12000 span conditions 7132 minimum above straight 1194 small H 1147
+signed gcd and zero 325

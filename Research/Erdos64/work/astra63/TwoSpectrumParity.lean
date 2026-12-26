@@ -145,6 +145,65 @@ theorem unlocated_run (A B T : Spectrum) (p q D : Int)
   obtain ⟨x,y,t,hx,hy,ht,e⟩ := reach (4*D) (by omega) (by omega)
   exact ⟨x,y,t,hx,hy,ht,Or.inr (Or.inr e)⟩
 
+/-- An endpoint error on the scale of the grid width is permitted.
+The straight span can be much smaller than that width. The second
+arm only needs its maximum to lie above the second run start. -/
+theorem span_total (A B T : Spectrum) (p q D H W s : Int)
+    (step : T.gap ≤ q) (run : ∀ x, p ≤ x → x < p+q → A.has x)
+    (amin : 0 ≤ p) (amax : A.hi < 2*D) (bmax : D ≤ B.hi)
+    (pa : H ≤ 2*D-p) (pa' : 2*D-p < 2*H) (pb : 2*D-B.hi < 2*H)
+    (select : 4*s ≤ H ∨ 16*H ≤ s) (size : 64*s ≤ D)
+    (scale : 0 < W) (cap : W ≤ D) (nonneg : 0 ≤ T.lo)
+    (place₁ : 64*(T.lo-s) ≤ W) (place₂ : 64*(s-T.hi) ≤ W)
+    (width : W ≤ T.hi-T.lo) (gaps : B.gap ≤ W) (init : 64*B.lo ≤ W) :
+    ∃ x y t, A.has x ∧ B.has y ∧ T.has t ∧
+       (x+y+t = D ∨ x+y+t = 2*D ∨ x+y+t = 4*D) := by
+  have hq := T.positive
+  have zone : T.lo + B.lo ≤ 2*D-p ∨ T.hi ≥ (2*D-p)+(2*D-B.hi) := by
+    by_cases h : 8*H ≤ W
+    · right
+      omega
+    rcases select with l | r
+    · left
+      omega
+    · right
+      omega
+  exact unlocated_run A B T p q D step run (by omega) (by omega)
+    (by omega) (by omega) amax bmax zone
+
+/-- For three routes to the same bin, two consecutive detours or
+the outer detour have discrepancy at least two thirds of the price
+of the middle route. The turns can have either orientation. -/
+theorem three_detours (x y z a b c u v w : Int) (tri : w ≤ u+v) :
+    2*b ≤ 3*(a+b+u-(y-x)) ∨
+    2*b ≤ 3*(b+c+v-(z-y)) ∨
+    2*b ≤ 3*((z-x)-(a+c+w)) := by
+  omega
+
+/-- If the connector's upper end dominates its minimum, one can
+choose the run on either arm, without matching the two run floors. -/
+theorem either_run (A B T : Spectrum) (p r q D : Int)
+    (step : T.gap ≤ q)
+    (run₁ : ∀ x, p ≤ x → x < p+q → A.has x)
+    (run₂ : ∀ y, r ≤ y → y < r+q → B.has y)
+    (left : D ≤ A.hi ∧ A.hi < 2*D) (right : D ≤ B.hi ∧ B.hi < 2*D)
+    (wide₁ : A.gap ≤ T.hi-T.lo) (wide₂ : B.gap ≤ T.hi-T.lo)
+    (bottom : A.lo ≥ 0 ∧ B.lo ≥ 0 ∧ T.lo ≥ 0)
+    (small₁ : T.lo + A.lo ≤ D) (small₂ : T.lo + B.lo ≤ D)
+    (span : 2*T.lo + A.lo + B.lo ≤ T.hi) :
+    ∃ x y t, A.has x ∧ B.has y ∧ T.has t ∧
+       (x+y+t = D ∨ x+y+t = 2*D ∨ x+y+t = 4*D) := by
+  have hq := T.positive
+  have bounds₁ := A.bounds p (run₁ p (by omega) (by omega))
+  have bounds₂ := B.bounds r (run₂ r (by omega) (by omega))
+  by_cases h : T.lo + A.lo ≤ 2*D-r
+  · obtain ⟨y,x,t,hy,hx,ht,hit'⟩ :=
+      unlocated_run B A T r q D step run₂ (by omega) (by omega)
+        small₁ (by omega) right.2 left.1 (Or.inl h)
+    exact ⟨x,y,t,hx,hy,ht,by omega⟩
+  exact unlocated_run A B T p q D step run₁ (by omega) (by omega)
+    small₂ (by omega) left.2 right.1 (by omega)
+
 end Erdos64.TwoSpectrumParity
 
 #print axioms Erdos64.TwoSpectrumParity.window
@@ -153,3 +212,6 @@ end Erdos64.TwoSpectrumParity
 #print axioms Erdos64.TwoSpectrumParity.tile
 #print axioms Erdos64.TwoSpectrumParity.run_total
 #print axioms Erdos64.TwoSpectrumParity.unlocated_run
+#print axioms Erdos64.TwoSpectrumParity.span_total
+#print axioms Erdos64.TwoSpectrumParity.three_detours
+#print axioms Erdos64.TwoSpectrumParity.either_run

@@ -6,6 +6,9 @@ TwoSpectrumParity.lean
 'Erdos64.TwoSpectrumParity.tile' depends on axioms: [propext, Quot.sound]
 'Erdos64.TwoSpectrumParity.run_total' depends on axioms: [propext, Quot.sound]
 'Erdos64.TwoSpectrumParity.unlocated_run' depends on axioms: [propext, Quot.sound]
+'Erdos64.TwoSpectrumParity.span_total' depends on axioms: [propext, Quot.sound]
+'Erdos64.TwoSpectrumParity.three_detours' depends on axioms: [propext, Quot.sound]
+'Erdos64.TwoSpectrumParity.either_run' depends on axioms: [propext, Quot.sound]
 ResidueWindows.lean
 'Erdos64.ResidueWindows.block' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos64.ResidueWindows.advance' depends on axioms: [propext, Classical.choice, Quot.sound]

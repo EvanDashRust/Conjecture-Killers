@@ -1,0 +1,144 @@
+{
+  "order27": [
+    {
+      "b": 26,
+      "stats": {
+        "b": 26,
+        "kind": "two",
+        "calls": 72954,
+        "leaves": 40371,
+        "chords": 72953,
+        "tripods": 0,
+        "depth": 10,
+        "order": 27,
+        "pairs": 9506183,
+        "literal": 0,
+        "degreeReject": 658,
+        "singletonRepair": 0,
+        "frozenReject": 77,
+        "orderRejectedMoves": 0,
+        "maskLimitedAudit": 74267
+      },
+      "pending": 0,
+      "done": true
+    },
+    {
+      "b": 25,
+      "stats": {
+        "b": 25,
+        "kind": "two",
+        "calls": 50240,
+        "leaves": 31969,
+        "chords": 38802,
+        "tripods": 11632,
+        "depth": 9,
+        "order": 27,
+        "pairs": 7663602,
+        "literal": 0,
+        "degreeReject": 241,
+        "singletonRepair": 0,
+        "frozenReject": 18,
+        "orderRejectedMoves": 0,
+        "maskLimitedAudit": 59871
+      },
+      "pending": 195,
+      "done": false
+    },
+    {
+      "b": 24,
+      "stats": {
+        "b": 24,
+        "kind": "two",
+        "calls": 61632,
+        "leaves": 43470,
+        "chords": 34101,
+        "tripods": 28054,
+        "depth": 9,
+        "order": 27,
+        "pairs": 7273312,
+        "literal": 0,
+        "degreeReject": 218,
+        "singletonRepair": 0,
+        "frozenReject": 24,
+        "orderRejectedMoves": 0,
+        "maskLimitedAudit": 56822
+      },
+      "pending": 524,
+      "done": false
+    },
+    {
+      "b": 23,
+      "stats": {
+        "b": 23,
+        "kind": "two",
+        "calls": 68736,
+        "leaves": 51448,
+        "chords": 30915,
+        "tripods": 39188,
+        "depth": 8,
+        "order": 27,
+        "pairs": 6761433,
+        "literal": 0,
+        "degreeReject": 201,
+        "singletonRepair": 0,
+        "frozenReject": 39,
+        "orderRejectedMoves": 61888,
+        "maskLimitedAudit": 52823
+      },
+      "pending": 1368,
+      "done": false
+    }
+  ],
+  "c44": {
+    "roots": 20,
+    "closed": 20,
+    "nodes": 3916950,
+    "capReject": 2089220,
+    "sets": 829872,
+    "counts": {
+      "14": 766728,
+      "15": 60880,
+      "16": 2264
+    },
+    "potentialReject": 792470,
+    "perWReject": 36907,
+    "remaining": 495
+  },
+  "c45": {
+    "roots": 26,
+    "closed": 26,
+    "nodes": 4253241,
+    "capReject": 3103735,
+    "sets": 104232,
+    "counts": {
+      "19": 99984,
+      "20": 4248
+    },
+    "potentialReject": 69010,
+    "perWReject": 35118,
+    "remaining": 104
+  },
+  "code46": {
+    "roots": 26,
+    "closed": 0,
+    "nodes": 13123584,
+    "capReject": 9026853,
+    "sets": 2048505,
+    "counts": {
+      "21": 1760159,
+      "22": 263812,
+      "23": 23585,
+      "24": 949
+    },
+    "potentialReject": 2047458,
+    "perWReject": 981,
+    "remaining": 66
+  },
+  "center": {
+    "simpleGraphs": 64,
+    "c4Free": 54,
+    "fourEdgeC4Free": 12,
+    "attachmentPairs": 48,
+    "attachmentFailures": 48
+  }
+}

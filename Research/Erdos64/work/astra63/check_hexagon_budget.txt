@@ -1,0 +1,19 @@
+u=25 polynomial cases 277 tight [(5, 2, 9)]
+3840 times L at least 192346 so L at least 51
+u y Xmin main-cutoff numerator L-lower L-upper
+26 32 -14 -12 21312 56 55
+27 33 -15 -13 22976 60 58
+28 34 -14 -14 26112 68 60
+29 35 -15 -15 28560 75 62
+30 36 -16 -16 31392 82 64
+31 37 -15 -15 36576 96 67
+theta ranges for u up to 25
+u 18 upper on six times excess in nontrivial cases 0
+u 19 upper on six times excess in nontrivial cases 0
+u 20 upper on six times excess in nontrivial cases 0
+u 21 upper on six times excess in nontrivial cases 0
+u 22 upper on six times excess in nontrivial cases 1
+u 23 upper on six times excess in nontrivial cases 1
+u 24 upper on six times excess in nontrivial cases 1
+u 25 upper on six times excess in nontrivial cases 2
+PASS. Arithmetic checks only.

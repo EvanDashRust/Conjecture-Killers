@@ -1,0 +1,5 @@
+real parts 10 10, bivalents 5 5, dyadic-free
+representatives by size [(1, 10), (3, 5), (7, 5)]
+labels 1 2 3 8 10 32 42 128 170 131 40 41 130 9 138 uncovered nonzero label 161
+external return tests through length six 135
+PASS. A local control only.

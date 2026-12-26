@@ -1,0 +1,16 @@
+PREFIX ONLY. Last marked length 26.
+physical order 6 histories 5 two-connected 4
+physical order 8 histories 12 two-connected 12
+physical order 10 histories 18 two-connected 8
+physical order 12 histories 12 two-connected 12
+physical order 14 histories 77 two-connected 52
+physical order 16 histories 166 two-connected 166 minimum exterior bound 62
+physical order 18 histories 26 two-connected 20 minimum exterior bound 86
+physical order 20 histories 0 two-connected 0
+physical order 22 histories 46 two-connected 16 minimum exterior bound 137
+physical order 24 histories 0 two-connected 0
+physical order 26 histories 0 two-connected 0
+physical order 28 histories 0 two-connected 0
+physical order 30 histories 0 two-connected 0
+cap 31 calls 14829375 price rows 101183886 histories 362
+PASS. Local checks on the receipt only.

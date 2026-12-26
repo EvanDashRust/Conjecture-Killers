@@ -1,0 +1,10 @@
+physical order 6 histories 5 two-connected 4
+physical order 8 histories 12 two-connected 12
+physical order 10 histories 18 two-connected 8
+physical order 12 histories 12 two-connected 12
+physical order 14 histories 77 two-connected 52
+physical order 16 histories 166 two-connected 166 minimum exterior bound 62
+physical order 18 histories 26 two-connected 20 minimum exterior bound 86
+physical order 20 histories 0 two-connected 0
+cap 21 calls 393927 price rows 2212593 histories 316
+PASS. Local checks on the receipt only.

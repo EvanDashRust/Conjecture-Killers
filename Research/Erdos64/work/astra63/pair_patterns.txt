@@ -1,0 +1,34 @@
+fixed leaf 0 0 unions 22 linear 6 accepted 4 overlap 2x4
+fixed leaf 0 1 unions 390 linear 34 accepted 4 overlap 2x4
+fixed leaf 0 2 unions 392 linear 36 accepted 2 overlap 3x2
+fixed leaf 0 3 unions 390 linear 30 accepted 4 overlap 1x4
+fixed leaf 1 1 unions 74590 linear 442 accepted 0 overlap
+fixed leaf 1 2 unions 72498 linear 1298 accepted 0 overlap
+fixed leaf 1 3 unions 74534 linear 906 accepted 0 overlap
+fixed leaf 2 2 unions 78782 linear 1040 accepted 2 overlap 4x1 6x1
+fixed leaf 2 3 unions 72242 linear 1454 accepted 2 overlap 1x2
+fixed leaf 3 3 unions 74212 linear 1370 accepted 0 overlap
+fixed triangle 1 1
+  columns 0 1 2 3 -1 -1 -1 rows 2 1 0 3 4 5 6 12 13 14 10 15
+  columns 4 3 2 1 0 5 -1 rows 8 6 7 5 4 3 1 2 0 9 10 12
+unions 6277 linear 171 accepted 2 overlap 4x1 6x1
+fixed triangle 1 3
+unions 12564 linear 228 accepted 0 overlap
+fixed triangle 3 3
+unions 19128 linear 288 accepted 0 overlap
+extra hexagon at 0
+unions 1134 linear 90 accepted 72 overlap 1x36 2x36
+extra hexagon at 1
+unions 34590 linear 1770 accepted 54 overlap 2x42 3x12
+  common 0 1 fresh touches 0 3
+  common 0 1 fresh touches 2 3
+  common 3 4 fresh touches 5 7
+  common 3 4 fresh touches 4 8
+  common 3 4 fresh touches 5 8
+  common 0 5 fresh touches 0 9
+  common 0 5 fresh touches 1 9
+extra hexagon at 3
+unions 34584 linear 1572 accepted 78 overlap 1x36 2x36 3x6
+fixed center
+unions 1431012 linear 5634 accepted 0 overlap
+PASS. Local unions only.

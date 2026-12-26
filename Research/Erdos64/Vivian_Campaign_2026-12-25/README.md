@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 220: incidence-split high-degree return/cycle packing and private two-step spoke systems. Unrestricted #64 open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 221: conditional upper order bound by small-shore parity descent, bounded odd-cycle supply, and clean high-degree switch fans. Unrestricted #64 open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 221 written argument](Pass-221.md), [small shore replay](SmallShore221.js), [finite receipts](SmallShore221Results.json).
 - [Pass 220 written argument](Pass-220.md), [incidence split replay](IncidenceSplit220.js), [finite receipts](IncidenceSplit220Results.json).
 - [Pass 219 written argument](Pass-219.md), [joint assembly replay](JointAssembly219.js), [finite receipts](JointAssembly219Results.json).
 - [Pass 218 written argument](Pass-218.md), [exterior contact replay](ExteriorContacts218.js), [finite receipts](ExteriorContacts218Results.json).

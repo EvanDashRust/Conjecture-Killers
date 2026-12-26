@@ -1,0 +1,10 @@
+{
+  "graphs": 1024,
+  "markedCases": 31744,
+  "skippedBoundaryOne": 18960,
+  "smallCapChecks": 920,
+  "augmentationChecks": 3744,
+  "pruneChecks": 920,
+  "bipartiteCopies": 3760,
+  "crossCycles": 5670
+}

@@ -195,6 +195,7 @@ Pass 168 **completes triangle-free carving width seven** (target lengths 3,4,8,1
 - [Pass 181 rigid power-of-two paths and odd-factor concentration](Pass-181.md), [modular controls](ModularConnectorControl.js), [21,599-state cubic delta](CubicCarvingSix21599Delta.json), [210 additional physical suppression certificates](WedgeSuppression5523DeltaCertificates.json), [scan](WedgeSuppressionDeltaScan.js), [repair controls](WedgeTwoAndIdentifyRepairControl.js), [results](Pass181Results.json)
 - [Pass 181 addendum: physical bin-segment theta](Pass-181-Addendum.md), [control](BinSegmentThetaControl.js), [results](BinSegmentThetaResults.json)
 - [Pass 182 mixed rigid-link alternative and simultaneous identification](Pass-182.md), [pure pair-identification scan](PurePairIdentificationScan.js), [physical matching-support control](MatchingSupportControl.js), [wedge double-identification control](WedgeDoubleIdentificationControl.js), [22,186-state cubic delta](CubicCarvingSix22186Delta.json), [results](Pass182Results.json)
+- [Pass 182 addendum: single-hub multi-vertex identification](Pass-182-Addendum.md), [scan](PureGroupIdentificationScan.js), [results](PureGroupIdentificationResults.json)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

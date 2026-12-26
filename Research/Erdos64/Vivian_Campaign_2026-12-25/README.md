@@ -1,6 +1,6 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 150. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
+**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 151. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
 
 ## Recent external result (December 24)
 
@@ -30,6 +30,8 @@ Pass 148 establishes the triangle-free arbitrary-degree pathwidth-six C4/C8/C16 
 Pass 149 improves the rooted order bound to 36 for triangle-free pathwidth-six C4/C8/C16-free graphs whose low-degree vertices lie in one bag (including a single defect). All 119,301,840 high-depth boundary bijections are rejected by actual two-path cycles. The addendum improves the bound further to 26 vertices using exact permutation backtracking for all depth sums 20–29. It also accelerates exact star screening; the width-seven search is still incomplete.
 
 Pass 150 closes the triangle-free pathwidth-six single degree-two defect case for arbitrary maximum degree. The exact two-sided joins and final bag completion examine 59,063 compatible unions and 426,341 root configurations, none completing a counterexample. An independent literal physical search rechecks every root configuration with the same result. The earlier ordinary literal-audit replay source was repaired and all original counts independently reproduced. Its marked-edge addendum excludes common-bag nonadjacent two-defect completions (1,205,444 final configurations), proving that a dyadic cycle can avoid any specified edge in this triangle-free width-six class. Arbitrary widths and triangles remain unresolved.
+
+Pass 151 proves the sharp four-unit degree-deficit obstruction for triangle-free pathwidth-six graphs with all deficient vertices in one bag, implying two-edge avoidance for co-bag marks and excluding connected rooted shores with at most four cut edges. Independent literal rechecking now covers the full marked-edge two-defect completion census. The treewidth addendum establishes the triangle-free arbitrary-degree treewidth-five theorem and rooted deficit-four bound with a full physical audit of all 98 states, 15,861 stars, and 4,753 join pairs. Treewidth six remains incomplete.
 
 ## Chronological working archive
 
@@ -90,6 +92,8 @@ Pass 150 closes the triangle-free pathwidth-six single degree-two defect case fo
 - [Pass 150: exact triangle-free width-six one-defect theorem](Pass-150.md), [complete replay](PathwidthSixOneDefect.js), and [results](PathwidthSixOneDefectResults.json)
 - [Pass 150 addendum: physical audit of every accepted root join](Pass-150-Literal-Addendum.md), [literal replay](PathwidthSixOneDefectLiteralAudit.js), and [audit results](PathwidthSixOneDefectLiteralResults.json)
 - [Pass 150 second addendum: marked-edge avoidance](Pass-150-Marked-Edge-Addendum.md), [two-defect replay](PathwidthSixTwoDefect.js), and [results](PathwidthSixTwoDefectResults.json)
+- [Pass 151: sharp degree-deficit obstruction and full two-defect audit](Pass-151.md), [deficit replay](PathwidthSixDeficitFour.js), [results](PathwidthSixDeficitFourResults.json), [two-defect literal replay](PathwidthSixTwoDefectLiteralAudit.js), [audit results](PathwidthSixTwoDefectLiteralResults.json)
+- [Pass 151 treewidth addendum: exact triangle-free treewidth-five and rooted-deficit theorem](Pass-151-Treewidth-Addendum.md), [closure](TriangleFreeTreewidthProfiles.js), [literal audit](TriangleFreeTreewidthLiteralAudit.js), and [results](TriangleFreeTreewidthResults.json)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

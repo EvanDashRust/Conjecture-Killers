@@ -1,0 +1,8 @@
+Python 3.14.7
+connected-boundary comparisons 102400 sets 315600
+four-route physical flank systems 4608
+monotone triples 73920
+run positions, seed 6405 144060 hits at D,2D,4D [96006, 48051, 3]
+nested block tests, seed 6464 1120 discarded 4245 of 47390
+power budgets and 25 remote exponent pairs
+PASS. Local controls only.

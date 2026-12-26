@@ -1,0 +1,7 @@
+two reciprocal moment lists checked, field orders [4, 8, 16, 32, 64, 128]
+mixed-trace checks 88 failures if regular terms omitted 14
+all subgraphs of labelled K4, full coefficient checks 64
+cubic countercontrol [(0, 1), (4, 2), (8, 10)] all-ones parity 1
+four-path contractions compared with direct sums 184
+four-path exception (1, 2, 4, 5) physical cycle lengths [3, 5, 6, 6, 7, 9]
+PASS. These checks do not prove nonvanishing on arbitrary graphs.

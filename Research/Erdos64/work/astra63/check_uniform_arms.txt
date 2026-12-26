@@ -1,0 +1,7 @@
+three-connected cubic order 50, no 3, 4 or 8 cycle
+nonsingular adjacency, unit right sides 50 minimum nonisolated sites in a support 9
+four-edge branches [0, 1, 5, 28, 31] tip component sizes [1, 2, 2, 2, 2, 2, 4] exposable tips [49]
+four-edge paths [[0, 25, 33, 32, 31], [0, 29, 23, 27, 28], [1, 2, 3, 22, 28], [1, 9, 10, 35, 31], [1, 45, 20, 39, 5], [5, 4, 26, 30, 31], [5, 12, 19, 18, 28]]
+lifted squares 3 one physical cycle [31, 32, 33, 25, 0, 29, 23, 27, 28, 22, 3, 2, 1, 9, 10, 35]
+list systems 6373 matchings 50911
+quota tests by (large, disjoint) [((False, False), 89981), ((False, True), 4667), ((True, False), 98427), ((True, True), 54973)]

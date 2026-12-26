@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 224: five- and six-high-column opposite-degree bounds, extending the conditional bipartite order ceiling. Unrestricted #64 open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 225: degree-eight near-bipartite rigidity, an effective conditional order ceiling and robust forced odd-cycle pairs; two of three remaining seven-column Ramsey cases excluded. Unrestricted #64 open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 225 written argument](Pass-225.md), [split and rank replay](DeficitSplit225.js), [finite receipts](DeficitSplit225Results.json).
 - [Pass 224 written argument](Pass-224.md), [affine edge replay](AffineEdges224.js), [finite receipts](AffineEdges224Results.json).
 - [Pass 223 written argument](Pass-223.md), [shadow replay](Shadow223.js), [finite receipts](Shadow223Results.json).
 - [Pass 222 written argument](Pass-222.md), [monochromatic hub replay](MonochromaticHubs222.js), [finite receipts](MonochromaticHubs222Results.json).

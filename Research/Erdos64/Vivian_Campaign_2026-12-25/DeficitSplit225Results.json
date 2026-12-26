@@ -1,0 +1,145 @@
+{
+  "profiles": [
+    [
+      8,
+      4,
+      4,
+      12
+    ]
+  ],
+  "twoOther": [
+    {
+      "h": 4,
+      "minA": 11,
+      "maxA": 23,
+      "minM": 25,
+      "maxM": 49,
+      "conditionalMinA": 13
+    },
+    {
+      "h": 5,
+      "minA": 12,
+      "maxA": 17,
+      "minM": 27,
+      "maxM": 37,
+      "conditionalMinA": 13
+    },
+    {
+      "h": 6,
+      "minA": 13,
+      "maxA": 13,
+      "minM": 29,
+      "maxM": 29,
+      "conditionalMinA": 13
+    },
+    {
+      "h": 8,
+      "minA": 15,
+      "maxA": 17,
+      "minM": 33,
+      "maxM": 37,
+      "conditionalMinA": 15
+    }
+  ],
+  "five": {
+    "v": 5,
+    "d": 5,
+    "examined": 252,
+    "zeroPassed": 75,
+    "survivors": [
+      [
+        0,
+        1,
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        1,
+        2,
+        2,
+        3
+      ]
+    ]
+  },
+  "six": {
+    "v": 6,
+    "d": 8,
+    "examined": 3003,
+    "zeroPassed": 688,
+    "survivors": [
+      [
+        0,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        2,
+        2,
+        2,
+        2,
+        3
+      ],
+      [
+        0,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      [
+        0,
+        2,
+        2,
+        2,
+        2,
+        5
+      ],
+      [
+        0,
+        2,
+        2,
+        2,
+        2,
+        6
+      ]
+    ]
+  },
+  "hard": {
+    "v": 5,
+    "d": 8,
+    "examined": 1287,
+    "zeroPassed": 228,
+    "survivors": [
+      [
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        2,
+        2,
+        2,
+        3
+      ]
+    ]
+  },
+  "split": {
+    "tested": 25088,
+    "originalFree": 8110,
+    "splitDyadic": 36,
+    "cyclesChecked": 36,
+    "examples": {
+      "3+5": 36
+    }
+  }
+}

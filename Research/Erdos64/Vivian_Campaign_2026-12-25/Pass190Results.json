@@ -1,0 +1,222 @@
+{
+  "oneDeficit": {
+    "enumerated": 2131016,
+    "dyadicFree": 3565,
+    "eligible": 10686,
+    "nontrivial": 10662,
+    "gcdOne": 10662,
+    "pathOnly": 24,
+    "random": 20000,
+    "byN": {
+      "3": {
+        "graphs": 8,
+        "eligible": 15,
+        "nontrivial": 3,
+        "dyadicFree": 8
+      },
+      "4": {
+        "graphs": 64,
+        "eligible": 48,
+        "nontrivial": 36,
+        "dyadicFree": 16
+      },
+      "5": {
+        "graphs": 1024,
+        "eligible": 180,
+        "nontrivial": 180,
+        "dyadicFree": 60
+      },
+      "6": {
+        "graphs": 32768,
+        "eligible": 360,
+        "nontrivial": 360,
+        "dyadicFree": 120
+      },
+      "7": {
+        "graphs": 2097152,
+        "eligible": 10080,
+        "nontrivial": 10080,
+        "dyadicFree": 3360
+      }
+    }
+  },
+  "twoDeficit": {
+    "enumerated": 2131016,
+    "dyadicFree": 32456,
+    "eligible": 221904,
+    "nontrivial": 212614,
+    "pathOnly": 9290,
+    "random": 20000,
+    "byN": {
+      "3": {
+        "graphs": 8,
+        "eligible": 15,
+        "nontrivial": 3,
+        "dyadicFree": 8
+      },
+      "4": {
+        "graphs": 64,
+        "eligible": 228,
+        "nontrivial": 72,
+        "dyadicFree": 54
+      },
+      "5": {
+        "graphs": 1024,
+        "eligible": 1800,
+        "nontrivial": 1140,
+        "dyadicFree": 310
+      },
+      "6": {
+        "graphs": 32768,
+        "eligible": 15480,
+        "nontrivial": 13320,
+        "dyadicFree": 2640
+      },
+      "7": {
+        "graphs": 2097152,
+        "eligible": 204120,
+        "nontrivial": 197820,
+        "dyadicFree": 29400
+      }
+    },
+    "smallDifference": 212614
+  },
+  "residue": {
+    "randomCases": 10000,
+    "passed": 3072,
+    "full": 9120,
+    "notFull": 880,
+    "quotientChecks": 2132,
+    "heterogeneous": 1,
+    "sharp": 127,
+    "periodChecks": 10000
+  },
+  "cubic": [
+    {
+      "batchAuditCuts": 77250,
+      "batchRows": 142,
+      "batchPotentialPairs": 569491,
+      "batchPotentialCuts": 2203270,
+      "batchCandidateCuts": 444008,
+      "batchWords": 80918,
+      "batchIntersections": 1064153,
+      "skippedRows": 15,
+      "skippedPairs": 0,
+      "dead": 5058,
+      "cspNodes": 36095,
+      "pairConflictPrunes": 14423,
+      "assignmentDuplicates": 246,
+      "fourConflictPrunes": 6,
+      "k": 6,
+      "target": [
+        4,
+        8,
+        16,
+        32
+      ],
+      "prefixStates": 25733,
+      "startExpanded": 4285,
+      "expanded": 4441,
+      "states": 25801,
+      "pairs": 361557,
+      "pairCuts": 2200411,
+      "countRejected": 1759262,
+      "allHallRejected": 438196,
+      "variantPairs": 8104,
+      "screenedVariantGroups": 0,
+      "duplicate": 0,
+      "cycle": 0,
+      "accepted": 8104,
+      "new": 68,
+      "dominated": 8036,
+      "byCut": {
+        "3": 5,
+        "4": 65,
+        "5": 1149,
+        "6": 24582
+      },
+      "stopped": "time cap",
+      "complete": false,
+      "zero": null,
+      "hallHits": 35180886,
+      "hallMisses": 21814753,
+      "index": {
+        "queries": 4352,
+        "postings": 73068,
+        "variantChecks": 73068,
+        "indexedVariants": 25801,
+        "indexedStates": 25801,
+        "histReject": 0,
+        "domainReject": 53462,
+        "searchNodes": 82976,
+        "wordVisits": 1065083,
+        "wordIntersections": 5996464,
+        "capacity": 65536
+      },
+      "internedSignatures": 68161
+    },
+    {
+      "batchAuditCuts": 79955,
+      "batchRows": 120,
+      "batchPotentialPairs": 496860,
+      "batchPotentialCuts": 1926840,
+      "batchCandidateCuts": 314929,
+      "batchWords": 70540,
+      "batchIntersections": 953086,
+      "skippedRows": 3,
+      "skippedPairs": 0,
+      "dead": 5058,
+      "cspNodes": 36137,
+      "pairConflictPrunes": 18673,
+      "assignmentDuplicates": 264,
+      "fourConflictPrunes": 58,
+      "k": 6,
+      "target": [
+        4,
+        8,
+        16,
+        32
+      ],
+      "prefixStates": 25801,
+      "startExpanded": 4441,
+      "expanded": 4563,
+      "states": 25834,
+      "pairs": 269906,
+      "pairCuts": 1926335,
+      "countRejected": 1611911,
+      "allHallRejected": 312181,
+      "variantPairs": 7280,
+      "screenedVariantGroups": 0,
+      "duplicate": 0,
+      "cycle": 0,
+      "accepted": 7280,
+      "new": 33,
+      "dominated": 7247,
+      "byCut": {
+        "3": 5,
+        "4": 65,
+        "5": 1151,
+        "6": 24613
+      },
+      "stopped": "time cap",
+      "complete": false,
+      "zero": null,
+      "hallHits": 28917402,
+      "hallMisses": 18251321,
+      "index": {
+        "queries": 4280,
+        "postings": 63964,
+        "variantChecks": 63964,
+        "indexedVariants": 25834,
+        "indexedStates": 25834,
+        "histReject": 0,
+        "domainReject": 47849,
+        "searchNodes": 59263,
+        "wordVisits": 1240228,
+        "wordIntersections": 7691360,
+        "capacity": 65536
+      },
+      "internedSignatures": 70210
+    }
+  ]
+}

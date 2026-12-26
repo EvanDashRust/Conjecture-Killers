@@ -1,0 +1,11 @@
+// Finite local controls for two-terminal low-deficit dyadic-free graphs.
+function gcd(a,b){a=Math.abs(a);b=Math.abs(b);while(b){let t=a%b;a=b;b=t}return a}
+function paths(adj,s,t){let P=new Set();function walk(v,seen,len){if(v===t){P.add(len);return}let m=adj[v]&~seen;while(m){let z=m&-m;m^=z;let w=31-Math.clz32(z);walk(w,seen|z,len+1)}}walk(s,1<<s,0);return [...P].sort((a,b)=>a-b)}
+function dyadic(adj){let n=adj.length;for(let v=0;v<n;v++)for(let w=v+1;w<n;w++){let c=adj[v]&adj[w];if(c&&(c&(c-1)))return true}if(n>=8)for(let s=0;s<n;s++){function walk(v,seen,len){if(len===7)return !!(adj[v]&(1<<s));let m=adj[v]&~seen&~((1<<s)-1);while(m){let z=m&-m;m^=z;if(walk(31-Math.clz32(z),seen|z,len+1))return true}return false}if(walk(s,1<<s,0))return true}return false}
+function pop(x){let n=0;while(x){x&=x-1;n++}return n}
+let stats={enumerated:0,dyadicFree:0,eligible:0,nontrivial:0,gcdOne:0,pathOnly:0,random:0,byN:{}};
+function check(adj){let n=adj.length,low=adj.map(pop).map((d,i)=>d<3?i:-1).filter(i=>i>=0);if(low.length>3)return;if(dyadic(adj))return;stats.dyadicFree++;for(let a=0;a<n;a++)for(let b=a+1;b<n;b++){if(low.filter(v=>v!==a&&v!==b).length>1)continue;let p=paths(adj,a,b);if(!p.length)continue;stats.eligible++;let d=0;for(let l of p)d=gcd(d,l-p[0]);if(p.length===1&&p[0]<=2){stats.pathOnly++;continue}stats.nontrivial++;if(d!==1)throw Error("local comparison failure "+JSON.stringify({adj,a,b,p,low}));stats.gcdOne++}}
+for(let n=3;n<=7;n++){let pairs=[];for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)pairs.push([i,j]);let start={...stats},adj=Array(n).fill(0),count=1<<pairs.length;for(let t=0;t<count;t++){stats.enumerated++;if(t){let k=31-Math.clz32(t&-t),[i,j]=pairs[k];adj[i]^=1<<j;adj[j]^=1<<i}check(adj)}stats.byN[n]={graphs:stats.enumerated-start.enumerated,eligible:stats.eligible-start.eligible,nontrivial:stats.nontrivial-start.nontrivial,dyadicFree:stats.dyadicFree-start.dyadicFree}}
+let seed=190;function rnd(n){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed%n}
+for(let t=0;t<20000;t++){let n=8+rnd(5),adj=Array(n).fill(0);for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)if(rnd(100)<20+rnd(15)){adj[i]|=1<<j;adj[j]|=1<<i}stats.random++;check(adj)}
+console.log(JSON.stringify(stats,null,2));

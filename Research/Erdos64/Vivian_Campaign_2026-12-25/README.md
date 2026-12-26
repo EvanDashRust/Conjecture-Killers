@@ -1,6 +1,6 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 156. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
+**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 157. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
 
 ## Recent external result (December 24)
 
@@ -42,6 +42,8 @@ Pass 154 completes the triangle-free arbitrary-degree **treewidth-six** theorem:
 Pass 155 independently verifies all 2,548,613 star candidates and 4,934 accepted reduced join labelings. A separate explicit double-orbit enumeration independently checks all 19,056,051 state pairs, with 6,379 actual double orbits, 4,577 accepted and 1,802 physically rejected. Every accepted orbit matches the primary closure; no mismatch, missing state, or complete graph. The triangle-free treewidth-six theorem thus has a complete independently checked physical closure certificate, not a Lean proof.
 
 Pass 156 verifies mixed ordinary treewidth-six completion families: 2,514 states for direct links, 947 for singleton connectors, 100 and four for three-port blocks with bounded attachment distance. The line-graph adjacent-edge pairing lemma enables virtual links through disjoint connector blocks in arbitrary exterior networks, with an exact routing-coverage and Hall-deficiency obstruction. Absorbing all legal root-edge subsets gives 16,851 residual signatures and compatible direct/connector families of 4,035/1,104 types with at least six roots, plus 2,634 direct-only single-heavy types and 873 single-heavy connector types subject to aggregate coverage. Thin cubic exterior paths give further necessary odd-component/isolated-vertex conditions. All remain conditional on actual rooted module supply in a true minimum host.
+
+Pass 157 supplies an exact add-only common-bag repair algorithm for scattered deficits and reproduces the general (triangles allowed) treewidth-four 6,742-state closure with 32-bit masks. The general rooted order bound is sharply 35; exact deficits ≤2 are impossible, deficit 3 has sharp order 15 and deficit 4 sharp order 30. A general three/four-pole direct mixture family of 91 signatures has dyadic transfer, and an exact smaller-pole substitution excludes one eight-site three-edge shore in a true minimum host. General treewidth-five search remains incomplete.
 
 ## Chronological working archive
 
@@ -120,6 +122,10 @@ Pass 156 verifies mixed ordinary treewidth-six completion families: 2,514 states
 - [Pass 156 routing coverage and Hall deficiency](Pass-156-Connector-Coverage-Addendum.md)
 - [Pass 156 absorbed-root addendum](Pass-156-Absorbed-Addendum.md), [catalogue replay](TreewidthSixAbsorbedMixedCatalogue.js), and [selected families](TreewidthSixAbsorbedMixedFamilies.json)
 - [Pass 156 thin cubic exterior path obstruction](Pass-156-Thin-Exterior-Addendum.md)
+- [Pass 157 exact bag repair](Pass-157-Bag-Repair.md) and [replay](RootBagRepair.js)
+- [Pass 157 general treewidth-four rooted bounds](Pass-157-General-Width-Addendum.md), [general closure](GeneralTreewidthProfiles.js), [rooted census](GeneralTreewidthFourRooted.js), [results](GeneralTreewidthFourRootResults.json), [sharp witnesses](GeneralTreewidthFourRootWitnesses.json)
+- [Pass 157 general pole mixed families](Pass-157-General-Pole-Addendum.md), [replay](GeneralTreewidthFourPoleFamilies.js), [results](GeneralTreewidthFourPoleFamilies.json)
+- [Pass 157 exact three-pole substitution](Pass-157-Three-Pole-Substitution-Addendum.md), [pair patterns](GeneralThreePoleDetailed.json)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

@@ -1,0 +1,13 @@
+# Pass 150 second addendum — marked-edge avoidance at triangle-free pathwidth six
+
+**Theorem.** Every finite simple triangle-free graph G of pathwidth at most six and minimum degree at least three has, for each marked edge e, a simple cycle of length 4, 8 or 16 avoiding e. No maximum-degree restriction.
+
+The underlying new finite-state conclusion is: a triangle-free width-six graph H with exactly two nonadjacent degree-two vertices, all other degrees ≥3, and a path decomposition in which a single bag contains both degree-two vertices, must contain C4, C8 or C16.
+
+Use the exact two-sided split and ordinary profile bank of Pass 150. The set of possible joined unfinished profiles is unchanged by the final root degree requirements. The same depth exclusions (≥20 by single paths, 19 by full alternating systems) apply. For every surviving union at depth sums ≤18, choose every unordered pair of actual boundary slots of initial degree ≤2 as defects. Both have target degree exactly two; all other actual slots have target ≥3. Disallow any new edge between the defects (there are no pre-existing bag edges). When choosing an incident edge for an unsatisfied site, do not permit either defect's degree to exceed two. The same exhaustive degree-deficiency branching and exact path-family transition apply. Every possible completion of the stated type is included.
+
+The complete run reproduced 309,722 unordered profile pairs, 1,683,595 weak-screen bijections and 59,063 full-test joins. It tested **1,205,444** actual-bag/two-defect configurations, with 1,336,017 final root search calls and 130,573 root-edge attempts. **Zero completed graphs**, no cap hit. The ordinary bank and the single-defect completion were independently physically audited in Pass 150; this two-defect target variant is an exact primary replay, not an additional independent literal audit.
+
+For marked edge e=uv in the theorem, delete e. If both original degrees exceed three, the remaining graph meets Pass 148's ordinary min-degree condition. If exactly one original degree is three, it meets Pass 150's single-degree-two condition. Otherwise u and v become nonadjacent degree-two vertices, and the original decomposition had a bag containing both endpoints of e, still a valid bag in the edge-deleted graph. Apply the new two-defect conclusion. In every case the dyadic cycle in G−e avoids e.
+
+Replay [PathwidthSixTwoDefect.js](PathwidthSixTwoDefect.js); executed results [PathwidthSixTwoDefectResults.json](PathwidthSixTwoDefectResults.json). The scope is triangle-free pathwidth ≤6, not arbitrary carving width, general two-defect bodies with terminals in disjoint bags, triangles, or all graphs. No Lean certification or unrestricted solution.

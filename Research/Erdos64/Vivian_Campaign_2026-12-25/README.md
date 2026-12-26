@@ -1,6 +1,6 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 161. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
+**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 162. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
 
 ## Recent external result (December 24)
 
@@ -52,6 +52,8 @@ Pass 159 establishes the two-shore small-cut obstruction: all 3/4-incidence gene
 Pass 160 extends the arbitrary-surplus triangle-free rooted width-six two-shore theorem to cuts of size eight: 36,641,080 type pairs independently scanned, 17 residual pairs, all 191 physical gluings have a dyadic cycle. A separate three-shore theorem handles every 8/9-edge intershore pattern when each shore has at most six cut edges and a common width-six boundary bag, even allowing crossing triangles. Independent scans agree; all 516 residual physical gluings have C4 or C8. Consequently triangle-free minimum-degree-three graphs of carving width at most six with at most one internal node of edge traffic greater than seven satisfy the conjecture. This structural class is conditional; unrestricted cases remain open.
 
 Pass 161 removes the one-exceptional-node restriction: all triangle-free minimum-degree-three graphs of carving width at most six contain C4/C8/C16. An exact high-split closure audits 442 physical residuals: 30 contain C8, 398 have verified rooted width-six elimination orders, and 14 exceptional 17-vertex shores have every pair of their six boundary vertices connected by every length 6–14 (1,890 explicit paths). Such an exception cannot extend at any width-six carving join without creating C16. Independently replayed bounded result, not unrestricted or Lean-certified. A separate seam-capacity theorem gives a sharp connected-incidence cutoff of 11 edges with at most six endpoints per side for width-six co-bag gluing. The general width-four two-shore theorem extends to arbitrary surplus and isolated cut endpoints through size four; the general carving-width-four induction has an explicit 238-pattern remaining frontier.
+
+Pass 162 closes the general (triangles allowed) carving-width-four case by a direct exact 217-state cut-port grammar, with all 1,807,339 labelled joins independently replayed. An independently audited 159-state dominance cover and a separate rooted exceptional closure (62 exceptional full-mask states; 1,121,304 joins) agree. General carving-width-five searches are incomplete; three exact/subset-cover parent checkpoints are published. The unrestricted conjecture remains open.
 
 ## Chronological working archive
 
@@ -147,6 +149,9 @@ Pass 161 removes the one-exceptional-node restriction: all triangle-free minimum
 - [Pass 161 complete triangle-free carving-width-six theorem](Pass-161.md), [replay](TriangleFreeCarvingWidthSixAudit.js), [results and dense paths](TriangleFreeCarvingWidthSixResults.json)
 - [Pass 161 exact seam-width and connected eleven-edge bound](Pass-161-Seam-Addendum.md), [replay](RootBagSeamCapacityAudit.js), [results](RootBagSeamCapacityResults.json)
 - [Pass 161 general width-four surplus cut theorem and incomplete carving frontier](Pass-161-General-Surplus-Addendum.md), [replay](GeneralWidthFourSurplusCutAudit.js), [results](GeneralWidthFourSurplusCutResults.json)
+- [Pass 162 complete general carving-width-four theorem](Pass-162.md), [replay](GeneralCarvingPortGrammar.js), [results](GeneralCarvingPortGrammarResults.json)
+- [Pass 162 independent rooted exceptional-profile proof](Pass-162-Exceptional-Addendum.md), [replay](GeneralCarvingFourExceptionalAudit.js), [results](GeneralCarvingFourExceptionalResults.json)
+- [Incomplete width-five exact checkpoint](WidthFiveExact5001.json), [dominance checkpoint](WidthFiveDominant2001.json), [short-target dominance checkpoint](WidthFiveShortDominant3001.json)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

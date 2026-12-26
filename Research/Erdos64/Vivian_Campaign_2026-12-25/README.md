@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 230: all fixed high-column counts bounded by one polynomial argument, including tight two-defect cuts. Unrestricted #64 open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 231: fixed high-column degree bounds beyond tightness at slack at most three, and a linear count of opposite sites above degree four. Unrestricted #64 open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 231 written argument](Pass-231.md), [four-label cancellation replay](SlackFour231.js), [finite receipts](SlackFour231Results.json).
 - [Pass 230 written argument](Pass-230.md), [Boolean rank replay](AllHighCounts230.js), [finite receipts](AllHighCounts230Results.json).
 - [Pass 229 written argument](Pass-229.md), [boundary replay](PrismBoundary229.js), [finite receipts](PrismBoundary229Results.json).
 - [Pass 229 addendum](Pass-229-Addendum.md), [rank support replay](SevenFull229.js), [finite receipts](SevenFull229Results.json).

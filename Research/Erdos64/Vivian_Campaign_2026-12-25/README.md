@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 242: finite synthesis of affine even-support forcing and exact structural cycle absorption on pinned quotient circuits. Unrestricted #64 open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 243: occurrence-level center transversals reduce the long odd-circle threshold from 32,000 to 119 and extend fourfold descent to mixed paths. Unrestricted #64 open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 243 written argument](Pass-243.md), [finite replay](CenterTransversal243.js), [receipts](CenterTransversal243Results.json).
 - [Pass 242 written argument](Pass-242.md), [finite replay](CycleAbsorption242.js), [receipts](CycleAbsorption242Results.json).
 - [Pass 241 written argument](Pass-241.md), [finite replay](HigherMoments241.js), [receipts](HigherMoments241Results.json).
 - [Pass 240 written argument](Pass-240.md), [finite replay](FourHubLeafSlack240.js), [receipts](FourHubLeafSlack240Results.json).

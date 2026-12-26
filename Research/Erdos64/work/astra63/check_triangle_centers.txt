@@ -1,0 +1,5 @@
+ring orders [7, 7, 7] physical n 42 degrees [(3, 6), (4, 1)] lifts by (h,b) [((4, 0), 5), ((4, 1), 2)]
+ring orders [7, 7, 5, 5] physical n 48 degrees [(2, 1), (3, 6), (4, 1)] lifts by (h,b) [((4, 0), 4)]
+ring orders [7, 7, 5, 5] physical n 48 degrees [(2, 1), (3, 6), (4, 1)] lifts by (h,b) [((4, 0), 2), ((8, 1), 2), ((8, 2), 1)]
+ring orders [31, 31, 31] physical n 186 degrees [(3, 28), (4, 3)] lifts by (h,b) [((4, 0), 12), ((8, 0), 36)]
+nonempty subsets by unavoidable omissions [(2, 10), (3, 23), (4, 14), (5, 7), (6, 7), (7, 2)]

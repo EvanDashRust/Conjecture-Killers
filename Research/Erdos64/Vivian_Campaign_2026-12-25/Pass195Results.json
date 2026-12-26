@@ -1,0 +1,187 @@
+{
+  "singleHigh": {
+    "stats": {
+      "configs": 3896,
+      "params": 0,
+      "insufficient": 2624,
+      "wNodes": 5330,
+      "crossNodes": 384,
+      "cycleReject": 6968,
+      "degreeReject": 0,
+      "rankReject": 152,
+      "leaf": 0,
+      "solutions": 0
+    },
+    "counts": {},
+    "witnesses": []
+  },
+  "independent": {
+    "stats": {
+      "configs": 3896,
+      "insufficient": 2624,
+      "sets": 1093663,
+      "rowFail": 1069075,
+      "cycleFail": 24588,
+      "valid": 0,
+      "rankFail": 0
+    },
+    "by": {}
+  },
+  "order27": [
+    {
+      "b": 26,
+      "stats": {
+        "b": 26,
+        "kind": "two",
+        "calls": 38400,
+        "leaves": 21332,
+        "chords": 38416,
+        "tripods": 0,
+        "depth": 10,
+        "order": 27,
+        "pairs": 5390155,
+        "literal": 0,
+        "degreeReject": 279,
+        "singletonRepair": 0,
+        "frozenReject": 42,
+        "orderRejectedMoves": 0,
+        "maskLimitedAudit": 42110
+      },
+      "pending": 17,
+      "done": false,
+      "ms": 75050
+    },
+    {
+      "b": 25,
+      "stats": {
+        "b": 25,
+        "kind": "two",
+        "calls": 28480,
+        "leaves": 18391,
+        "chords": 21615,
+        "tripods": 7078,
+        "depth": 8,
+        "order": 27,
+        "pairs": 4316809,
+        "literal": 0,
+        "degreeReject": 116,
+        "singletonRepair": 0,
+        "frozenReject": 10,
+        "orderRejectedMoves": 0,
+        "maskLimitedAudit": 33725
+      },
+      "pending": 214,
+      "done": false,
+      "ms": 75088
+    },
+    {
+      "b": 24,
+      "stats": {
+        "b": 24,
+        "kind": "two",
+        "calls": 34176,
+        "leaves": 24291,
+        "chords": 18530,
+        "tripods": 16243,
+        "depth": 8,
+        "order": 27,
+        "pairs": 4041410,
+        "literal": 0,
+        "degreeReject": 92,
+        "singletonRepair": 0,
+        "frozenReject": 4,
+        "orderRejectedMoves": 0,
+        "maskLimitedAudit": 31573
+      },
+      "pending": 598,
+      "done": false,
+      "ms": 75083
+    },
+    {
+      "b": 23,
+      "stats": {
+        "b": 23,
+        "kind": "two",
+        "calls": 38784,
+        "leaves": 29476,
+        "chords": 16650,
+        "tripods": 23490,
+        "depth": 7,
+        "order": 27,
+        "pairs": 3701110,
+        "literal": 0,
+        "degreeReject": 109,
+        "singletonRepair": 0,
+        "frozenReject": 19,
+        "orderRejectedMoves": 37776,
+        "maskLimitedAudit": 28914
+      },
+      "pending": 1357,
+      "done": false,
+      "ms": 75046
+    }
+  ],
+  "carving": {
+    "batchAuditCuts": 54319,
+    "batchRows": 75,
+    "batchPotentialPairs": 350325,
+    "batchPotentialCuts": 1355878,
+    "batchCandidateCuts": 235156,
+    "batchWords": 49842,
+    "batchIntersections": 674067,
+    "skippedRows": 24,
+    "skippedPairs": 0,
+    "dead": 5058,
+    "cspNodes": 8427,
+    "pairConflictPrunes": 3110,
+    "assignmentDuplicates": 51,
+    "fourConflictPrunes": 0,
+    "k": 6,
+    "target": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "prefixStates": 26615,
+    "startExpanded": 5065,
+    "expanded": 5163,
+    "states": 26623,
+    "pairs": 206930,
+    "pairCuts": 1354849,
+    "countRejected": 1120722,
+    "allHallRejected": 233357,
+    "variantPairs": 2001,
+    "screenedVariantGroups": 0,
+    "duplicate": 0,
+    "cycle": 0,
+    "accepted": 2001,
+    "new": 8,
+    "dominated": 1993,
+    "byCut": {
+      "3": 5,
+      "4": 65,
+      "5": 1176,
+      "6": 25377
+    },
+    "stopped": "time cap",
+    "complete": false,
+    "zero": null,
+    "hallHits": 24542992,
+    "hallMisses": 10619470,
+    "index": {
+      "queries": 864,
+      "postings": 7675,
+      "variantChecks": 7675,
+      "indexedVariants": 26623,
+      "indexedStates": 26623,
+      "histReject": 0,
+      "domainReject": 5555,
+      "searchNodes": 9522,
+      "wordVisits": 247383,
+      "wordIntersections": 1337652,
+      "capacity": 65536
+    },
+    "internedSignatures": 77866
+  }
+}

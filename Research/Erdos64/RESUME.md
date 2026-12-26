@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · A compatible turn at every visit, including arbitrary turn parity
+
+[Compatible cycles](work/astra63/compatible_long_cycle.md) gives simple cycles of length \(\Omega_t(D^{1/t^2}/\log^3(2D))\) taking allowed turns everywhere if the simple graph has edge-to-site ratio D and every \(t+1\) incident edges at one site contain an allowed pair. Local graphs are arbitrary and the degree ratios are unrestricted. Maximal matching of distinct pairs at the high vertices permits induction while preserving physical simplicity. [Parity and exact lifting](work/astra63/compatible_exact_lift.md) gives a zero total for arbitrary turn and edge bits using a long compatible subdivision and nine parity equations. It then pays for the physical connector lengths and holes in the menus via an exact integer sumset bound. The two external inputs there are Thomas–Wollan Corollary 1.3 and Lev Corollary 1. The arguments received a separate reading under those inputs. No Lean check.
+
+This bypasses simultaneous multiple visits when usable **local** turns occur in every bounded group of incidences, on a quotient dense enough for the stated price and surplus parameters. A positive total across all turns is a different hypothesis. The remaining problem is to manufacture the needed local turns and density from actual incidences, or force a dyadic within the obstruction to extraction. In particular the simple quotient discards parallel multiplicity. Current immediate test is to turn the large-bin order theorem into a multiscale concentration statement.
+
+
 ## 26 December · Simultaneous routing with arbitrary local edge orders
 
 [Ordered turns](work/astra63/ordered_turn_fraction.md) forces a single simple cycle of length greater than K with at least 1/64 of its end-bit prescriptions met, in minimum degree at least \(32K,\ K\ge128\). Count low-change walks using the Euclidean norm of strict triangular transition blocks. Stack erasure costs at most four decisions per long cycle. [Physical lift](work/astra63/pooled_ladders.md) pools the bounded menus from all those good turns. At rung scale D, with at least \(4(R+1)\) ranks per ladder, the graph of occupied pairs of bins of diameter \(RD/4096\) has \(O_K(D/R)\) average degree. The exact physical lift uses even grids and disjoint single visits. No second parity, large spectrum, third arm, or degree cap is needed. Both written proofs received a separate reading. No Lean check.

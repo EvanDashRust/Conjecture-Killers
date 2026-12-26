@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 209: generalized cheap exposure and selected-child restriction; subcubic residue-rigid nonbridge reduces to a direct-child access of three or four. Auxiliary order-28 b26 advanced, incomplete. Unrestricted #64 open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 210: conditional gate extends to difference five and primitive-root primes; order-146 rank-two projective-plane case excluded, leaving nullity zero or one. Unrestricted #64 open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 210 written argument](Pass-210.md), [frame replay](ProjectiveCubeFrame210.js), [controls](ProjectiveCubeFrame210Results.json), [order-28 b26](TwoDefectOrder28b26Checkpoint210.json).
 - [Pass 209 written argument](Pass-209.md), [weighted-band replay](CongruentBands209.js), [results](CongruentBands209Results.json), [b26 order-28 checkpoint](TwoDefectOrder28b26Checkpoint209.json).
 - [Pass 208 written argument](Pass-208.md), [boundary theta replay](BoundaryTheta208.js), [finite controls](BoundaryTheta208Results.json), [closed b27 order-28 row](TwoDefectOrder28b27Closed208.json).
 - [Pass 207 written argument](Pass-207.md), [arithmetic replay](FixedDifferenceSide207.js), [controls](FixedDifferenceSide207Results.json).

@@ -1,0 +1,6 @@
+Python 3.14.7
+physical path choices 27280
+triple orders 533416
+chain positions 125004
+subtree packings and transversals 10500
+PASS. Local controls only.

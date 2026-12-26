@@ -1,6 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 186. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
+**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 187. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
+
+Latest: Pass 187 gives a short free-port physical menu packing under the explicit rail/ear density condition, and a full congruence theorem for rich poor two-rail pieces after at most four extreme ears are discarded. Cubic width-six frontier 24,982, still incomplete; 4,973 exact contextual retirements. Prescribed source-tip compatibility remains open.
 
 ## Recent external result (December 24)
 
@@ -202,6 +204,7 @@ Pass 168 **completes triangle-free carving width seven** (target lengths 3,4,8,1
 - [Pass 185 terminal clustering, compression and variable fast descent](Pass-185.md), [cluster control](TerminalClusterControl.js), [center repair](CenterDeletionRepairControl.js), [three-star compression](TripleStarCompressionControl.js), [hybrid hub compression](HybridHubCompressionControl.js), [descent controls](DescentExponentControl.js), [23,690-state cubic delta](CubicCarvingSix23690Delta.json), [results](Pass185Results.json)
 - [Pass 185 addendum: same-order edge migration](Pass-185-Addendum.md), [physical maps](EdgeMigrationCertificates.json), [scan and verifier](EdgeMigrationScan.js), [audit](EdgeMigrationResults.json)
 - [Pass 186 cross-ear supply and batch-pruned frontier](Pass-186.md), [transversal control](ExposureTransversalControl.js), [4,841 retirement maps](CubicSixRetire23998.json), [batch replay](CubicBatchCarvingSix.js), [23,998 delta](CubicCarvingSix23998Delta.json), [24,140 delta](CubicCarvingSix24140Delta.json), [24,353 delta](CubicCarvingSix24353Delta.json), [results](Pass186Results.json)
+- [Pass 187 short physical menus and two-rail modular rigidity](Pass-187.md), [cycle menu control](ShortEarCycleMenus.js), [phase and complete path control](TwoRailPhaseMenus.js), [24,566 delta](CubicCarvingSix24566Delta.json), [24,982 delta](CubicCarvingSix24982Delta.json), [4,973 retirements](CubicSixRetire24982.json), [results](Pass187Results.json)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

@@ -1,0 +1,48 @@
+{
+  "scan": {
+    "states": 53221,
+    "maxOrder": 20,
+    "maps": 87,
+    "strictOrder": 26,
+    "sameOrderLowerEdges": 61,
+    "verified": 87,
+    "byCut": {
+      "6": 87
+    },
+    "ms": 45334,
+    "index": {
+      "queries": 53221,
+      "postings": 1158187,
+      "variantChecks": 1158187,
+      "indexedVariants": 53221,
+      "indexedStates": 53221,
+      "histReject": 0,
+      "domainReject": 962383,
+      "searchNodes": 606502,
+      "wordVisits": 18783453,
+      "wordIntersections": 89591431,
+      "capacity": 65536
+    }
+  },
+  "physical": {
+    "graphs": 160,
+    "paths": 138836,
+    "familyTests": 338902,
+    "cycleTests": 17286,
+    "maxOrder": 19,
+    "certificates": 87,
+    "strictOrder": 26,
+    "sameOrderEdges": 61
+  },
+  "independent": {
+    "graphs": 160,
+    "paths": 138836,
+    "familyTests": 338902,
+    "cycleTests": 17286,
+    "certificates": 87,
+    "strictOrder": 26,
+    "sameOrderLowerEdges": 61,
+    "oldHighHigh": 0,
+    "oldCubic": 0
+  }
+}

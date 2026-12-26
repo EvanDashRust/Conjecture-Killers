@@ -2,7 +2,7 @@
 
 This is a separate **finite computer-assisted** result toward [the one-defect reduction](terminal_comparison.md). It does not use the embedded-host hypotheses, a growing sequence, an assumed comparison through any unverified order, or an earlier census of graphs. All graphs are finite, simple and undirected. A dyadic is \(4,8,16,\ldots\), and paths and cycles are simple with lengths in edges.
 
-**Result for the completed range.** Every nonempty graph of minimum degree at least two with at most one bivalent and circumference at most 35 has a dyadic cycle. Equivalently the circumference of any graph avoiding dyadics in this degree class is at least 36. The conclusion applies in particular at minimum degree three. There is no maximum degree assumption. The enumeration uses a longest cycle as its initial subgraph. Its largest stored order is not an order cutoff for the statement.
+**Result for the completed range.** Every nonempty graph of minimum degree at least two with at most one bivalent and circumference at most 37 has a dyadic cycle. Equivalently the circumference of any graph avoiding dyadics in this degree class is at least 38. The conclusion applies in particular at minimum degree three. There is no maximum degree assumption. The enumeration uses a longest cycle as its initial subgraph. Its largest stored order is not an order cutoff for the statement.
 
 ## A separate input checked through maximum 19
 
@@ -44,13 +44,13 @@ At any partial embedding into a target there is therefore at least one daughter 
 
 ## Replay and counts
 
-The [receipt](circumference_search.txt) contains 18 ordinary-link rows and 87 circumference rows, through 35 inclusive. The powers in this range need no search since C itself would be dyadic. A qualifying nonempty finite graph has a cycle by its minimum degree. The 18 prerequisite rows visited **455,702** nodes, at largest stored order 60. The 87 circumference rows visited **182,859,089** nodes. Their largest stored order was 82 and the largest recursive depth 15, with no node limit. The two sets of rows use different storage and counters.
+The [receipt](circumference_search.txt) contains 18 ordinary-link rows and 93 circumference rows, through 37 inclusive. The powers in this range need no search since C itself would be dyadic. A qualifying nonempty finite graph has a cycle by its minimum degree. The 18 prerequisite rows visited **455,702** nodes, at largest stored order 60. The 93 circumference rows visited **340,045,155** nodes. Their largest stored order was 83 and the largest recursive depth 15, with no node limit. The two sets of rows use different storage and counters.
 
 | Case | Nodes including roots | Largest stored order | Depth |
 |---|---:|---:|---:|
-| a | 79,945,171 | 68 | 13 |
-| b | 96,453,127 | 82 | 15 |
-| c | 6,460,791 | 54 | 10 |
+| a | 142,222,694 | 76 | 13 |
+| b | 186,012,884 | 83 | 15 |
+| c | 11,809,577 | 56 | 10 |
 
 The first row format is lower bound, maximum terminal price, nodes, leaves, chords, tripods, depth, order, status. The second is circumference, case, calls, immediate stops, chords, tripods, exceptional ears, designations, order, depth, rows of path prices, literal ear tests, status. In each row the node count is one plus the number of moves made. In the circumference rows through 14 there were 300,387 comparisons with literal ear insertion.
 
@@ -58,7 +58,7 @@ From this directory use Python 3 and a C++20 compiler. A short replay, the full 
 
 ~~~sh
 python -B replay_circumference.py --through 14 > quick.txt
-python -B replay_circumference.py --through 35 --jobs 4 > full.txt
+python -B replay_circumference.py --through 37 --jobs 4 > full.txt
 diff -u circumference_search.txt full.txt
 g++ -std=c++20 -O3 check_circumference.cpp -o check_circumference
 ./check_circumference > checks.txt
@@ -69,4 +69,4 @@ The [driver](replay_circumference.py) hashes the sources with normalized line en
 
 [Additional controls](check_circumference.cpp) compare 411 full move lists and their truncations against direct loops, with 2,620 path-price rows and 2,898,906 literal ear insertions on families reaching 99 sites. These exercise both bit widths, including indices 63 and 64. A further 91,390 tests check orientation of triples in the root convention. [Control receipt](check_circumference.txt). These tests share the graph primitives with the primary search. They are not a second exhaustive solver.
 
-**Scope.** This is a written reduction with exhaustive finite C++ calculations. It has no Lean verification. The graph order was unrestricted, but the proof of the exceptional two-foot reduction uses \(c\le39\), and the reported conclusion only uses the rows through 35. Neither a girth hypothesis nor a bound on the ratio of order to circumference enters. This does not rule out an arbitrary finite [one-defect minimum](terminal_comparison.md).
+**Scope.** This is a written reduction with exhaustive finite C++ calculations. It has no Lean verification. The graph order was unrestricted, but the proof of the exceptional two-foot reduction uses \(c\le39\), and the reported conclusion only uses the rows through 37. Neither a girth hypothesis nor a bound on the ratio of order to circumference enters. This does not rule out an arbitrary finite [one-defect minimum](terminal_comparison.md).

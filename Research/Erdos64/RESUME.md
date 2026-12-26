@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · Circumference, terminal profiles and finite cut obstructions
+
+**[Restart here for the finite checkpoint](work/astra63/FiniteHandoff.md)**. [Circumference](work/astra63/circumference_search.md) is at least 38 in any one-defect obstruction, without an order bound. [Ordinary and three-socket classification](work/astra63/extended_terminals.md) · [incidence packing](work/astra63/incidence_packing.md) · [four edge deletions](work/astra63/four_deletions.md). These include exhaustive finite calculations and separate written arguments. The two-defect, subcubic two-defect and one-defect minima are distinct notions. No general proof or counterexample.
+
 ## 26 December · Prescribed path lengths in an expanding region
 
 **[Restart here for exact residues and routing](work/astra63/StableHandoff.md)**. [Stable modulus](work/astra63/stable_expander.md) and [prescribed anchors](work/astra63/prescribed_anchors.md) give an interval of actual prices in one residue after a controlled deletion, without a degree or order comparison. [Outside returns](work/astra63/outside_residues.md) and [residue windows](work/astra63/residue_windows.md) give conditions for an exact hit. The graph arguments are written. [General arithmetic](work/astra63/ResidueWindows.lean) and [two-set arithmetic](work/astra63/TwoSpectrumParity.lean) passed standalone Lean 4.34.1. The full conjecture remains unresolved.

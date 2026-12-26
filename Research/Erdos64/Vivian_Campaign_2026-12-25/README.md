@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 203: exact smallest triangle-free adjustable-patch classification and subcubic rank-four order-12 theorem, with independent finite replays. Completed order-27 auxiliary search; conditional M≥28 using the principal ordinary-link lower bound. Structural supply and unrestricted #64 remain unresolved.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 204: modular patch incompatibility, arbitrary-access serial gates, exact seven-site theta ear rigidity and symbolic K4 spectrum test. Order-28 auxiliary search incomplete; conditional M≥28. Structural supply and unrestricted #64 remain unresolved.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 204 written argument](Pass-204.md), [symbolic patch replay](ModularPatch204.js), [results](ModularPatch204Results.json), [order-28 engine](TwoDefectOrder28Search204.js), [b27](TwoDefectOrder28b27Checkpoint204.json), [b26](TwoDefectOrder28b26Checkpoint204.json), [b25](TwoDefectOrder28b25Checkpoint204.json), [b24](TwoDefectOrder28b24Checkpoint204.json), [b23](TwoDefectOrder28b23Checkpoint204.json).
 - [Pass 203 written argument](Pass-203.md), [patch replay](AdjustablePatch203.js), [classification and independent checks](AdjustablePatch203Results.json), [two-defect order-27 engine](TwoDefectOrder27Search203.js), [four completed rows](TwoDefectOrder27Closed203.json).
 - [Pass 203 addendum: arbitrary-degree patch extension](Pass-203-Addendum.md), [replay](GeneralRankFourPatch203.js), [results](GeneralRankFourPatch203Results.json).
 - [Pass 202 written extension](Pass-202.md), [scale ledger](StretchScaleLedger.js), [finite results](Pass202Results.json), [b24 checkpoint](TwoDefectOrder27b24Checkpoint202.json), [b23 checkpoint](TwoDefectOrder27b23Checkpoint202.json).

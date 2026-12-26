@@ -1,0 +1,2 @@
+single-path tests [('boundary', 119), ('partial', 59), ('rows', 2274)] smaller replacements 0
+bipartite exterior 43 colorings, 3552 ring choices, 3552 fail for all colorings already on single paths, passing choices 0

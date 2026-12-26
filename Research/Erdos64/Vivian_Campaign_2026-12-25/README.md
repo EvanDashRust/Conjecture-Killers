@@ -1,6 +1,6 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 179. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
+**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 180. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
 
 ## Recent external result (December 24)
 
@@ -190,6 +190,7 @@ Pass 168 **completes triangle-free carving width seven** (target lengths 3,4,8,1
 - [Pass 178 addendum: five cubic-to-noncubic strict reductions](Pass-178-Addendum.md), [physical certificates](CrossBankCubicReplacementCertificates.json), [cross-bank scan](CrossBankCubicReplacementScan.js), [results](CrossBankCubicReplacementResults.json)
 - [Pass 179 common-hub branching connector comparison](Pass-179.md), [routing control](CommonHubConnectorControl.js), [19,360-state cubic checkpoint](CubicCarvingSix19360.json), [new cross-bank scan](CrossBankCubicNewScan.js), [results](Pass179Results.json)
 - [Pass 179 addendum: exact edge-contraction screening](Pass-179-Addendum.md), [scan](EdgeContractionPriceScan.js), [results](EdgeContractionPriceResults.json)
+- [Pass 180 wedge suppression and exact multi-defect terminal SAT](Pass-180.md), [576 physical certificates](WedgeSuppressionCertificates.json), [independent verifier](WedgeSuppressionVerifier.js), [scan](WedgeSuppressionScan.js), [repair control](WedgeRepairControl.js), [terminal SAT control](TerminalDefectSATControl.js), [20,735-state cubic checkpoint](CubicCarvingSix20735.json), [results](Pass180Results.json)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

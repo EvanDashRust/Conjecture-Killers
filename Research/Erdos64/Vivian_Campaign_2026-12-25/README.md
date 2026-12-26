@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 214: close all sustained bare subdivisions of minimum link length four; isolate disjoint twelve-cycle modules for modulus four. Unrestricted #64 open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 215: modulus-four genuine subdivisions closed; even modulus ≥16 clean slots reduce to paths. Unrestricted #64 open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 215 written argument](Pass-215.md), [mixed cycle-module replay](ModulusFour215.js), [finite receipts](ModulusFour215Results.json).
 - [Pass 214 written argument](Pass-214.md), [mixed module replay](MixedSubdivision214.js), [finite receipts](MixedSubdivision214Results.json).
 - [Pass 213 written argument](Pass-213.md), [decorated subdivision replay](DecoratedSubdivisions213.js), [finite receipts](DecoratedSubdivisions213Results.json).
 - [Pass 212 written argument](Pass-212.md), [parity/sign controls](InverseSupport212.js), [results](InverseSupport212Results.json), [typed N40 replay](TypedProjectionFibres212.js), [limits](TypedProjectionFibres212Results.json), [Hamiltonian search](HamiltonianOneDefect212.js), [pair audit](HamiltonianPairAudit212.json), [open checkpoint](Hamiltonian41Checkpoint212.json), [b26 order-28 checkpoint](TwoDefectOrder28b26Checkpoint212.json).

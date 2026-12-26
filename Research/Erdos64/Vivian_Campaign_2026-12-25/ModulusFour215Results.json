@@ -1,0 +1,332 @@
+{
+  "mask": {
+    "modules": 183,
+    "stubs": true,
+    "rows": [
+      {
+        "depth": 1,
+        "all": 246,
+        "plain": 5,
+        "F": 78,
+        "ordinary": 428,
+        "cycleF": 38,
+        "cyclePlain": 68,
+        "calls": 35037,
+        "complete": 11196,
+        "modules": 106
+      },
+      {
+        "depth": 2,
+        "all": 1155,
+        "plain": 498,
+        "F": 534,
+        "ordinary": 1671,
+        "cycleF": 57,
+        "cyclePlain": 149,
+        "calls": 220098,
+        "complete": 25938,
+        "modules": 106
+      },
+      {
+        "depth": 3,
+        "all": 2493,
+        "plain": 1405,
+        "F": 1043,
+        "ordinary": 2349,
+        "cycleF": 47,
+        "cyclePlain": 121,
+        "calls": 768260,
+        "complete": 120508,
+        "modules": 105
+      },
+      {
+        "depth": 4,
+        "all": 2521,
+        "plain": 1443,
+        "F": 1005,
+        "ordinary": 1272,
+        "cycleF": 7,
+        "cyclePlain": 33,
+        "calls": 495968,
+        "complete": 10892,
+        "modules": 29
+      },
+      {
+        "depth": 5,
+        "all": 1103,
+        "plain": 752,
+        "F": 312,
+        "ordinary": 127,
+        "cycleF": 0,
+        "cyclePlain": 1,
+        "calls": 6141,
+        "complete": 8,
+        "modules": 2
+      },
+      {
+        "depth": 6,
+        "all": 82,
+        "plain": 67,
+        "F": 15,
+        "ordinary": 0,
+        "cycleF": 0,
+        "cyclePlain": 0,
+        "calls": 612,
+        "complete": 0,
+        "modules": 0
+      }
+    ],
+    "last": [
+      0,
+      0,
+      0
+    ]
+  },
+  "literal": {
+    "modules": 183,
+    "pool": 7991,
+    "rows": [
+      {
+        "depth": 1,
+        "all": 246,
+        "plain": 5,
+        "F": 78,
+        "ordinary": 428,
+        "cycleF": 38,
+        "cyclePlain": 68,
+        "calls": 37065,
+        "completions": 11612,
+        "full": [
+          485,
+          38,
+          68
+        ]
+      },
+      {
+        "depth": 2,
+        "all": 1155,
+        "plain": 498,
+        "F": 534,
+        "ordinary": 1671,
+        "cycleF": 57,
+        "cyclePlain": 149,
+        "calls": 232238,
+        "completions": 27530,
+        "full": [
+          1851,
+          57,
+          149
+        ]
+      },
+      {
+        "depth": 3,
+        "all": 2493,
+        "plain": 1405,
+        "F": 1043,
+        "ordinary": 2349,
+        "cycleF": 47,
+        "cyclePlain": 121,
+        "calls": 832191,
+        "completions": 125252,
+        "full": [
+          2529,
+          47,
+          121
+        ]
+      },
+      {
+        "depth": 4,
+        "all": 2521,
+        "plain": 1443,
+        "F": 1005,
+        "ordinary": 1272,
+        "cycleF": 7,
+        "cyclePlain": 33,
+        "calls": 554006,
+        "completions": 11228,
+        "full": [
+          1459,
+          7,
+          33
+        ]
+      },
+      {
+        "depth": 5,
+        "all": 1103,
+        "plain": 752,
+        "F": 312,
+        "ordinary": 127,
+        "cycleF": 0,
+        "cyclePlain": 1,
+        "calls": 6199,
+        "completions": 8,
+        "full": [
+          127,
+          0,
+          1
+        ]
+      },
+      {
+        "depth": 6,
+        "all": 82,
+        "plain": 67,
+        "F": 15,
+        "ordinary": 0,
+        "cycleF": 0,
+        "cyclePlain": 0,
+        "calls": 612,
+        "completions": 0,
+        "full": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "last": [
+      0,
+      0,
+      0
+    ],
+    "cache": 9181092
+  },
+  "totals": {
+    "maskCalls": 1526116,
+    "literalCalls": 1662311
+  },
+  "parallel": {
+    "4": [
+      {
+        "l": 1,
+        "h": 5,
+        "count": 5,
+        "active": 0,
+        "unsafe": 5,
+        "fs": 4,
+        "examples": [
+          {
+            "D": [
+              4,
+              3
+            ],
+            "W": [
+              2,
+              5
+            ],
+            "F": null,
+            "diff": [
+              2,
+              0
+            ]
+          },
+          {
+            "D": [
+              4
+            ],
+            "W": [
+              2,
+              5
+            ],
+            "F": "01(10(11()))",
+            "diff": [
+              2
+            ]
+          },
+          {
+            "D": [
+              4
+            ],
+            "W": [
+              2,
+              5
+            ],
+            "F": "00(01(10(11())),11())",
+            "diff": [
+              2
+            ]
+          },
+          {
+            "D": [
+              4
+            ],
+            "W": [
+              2,
+              5
+            ],
+            "F": "00(01(10(11())),10(11()))",
+            "diff": [
+              2
+            ]
+          },
+          {
+            "D": [
+              4
+            ],
+            "W": [
+              2,
+              5
+            ],
+            "F": "00(01(10(01(00(01(10(11())),10(11()))))),01(10(11())))",
+            "diff": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "l": 3,
+        "h": 3,
+        "count": 2,
+        "active": 2,
+        "unsafe": 0,
+        "fs": 0,
+        "examples": []
+      }
+    ],
+    "8": [
+      {
+        "l": 3,
+        "h": 3,
+        "count": 2,
+        "active": 2,
+        "unsafe": 0,
+        "fs": 0,
+        "examples": []
+      }
+    ],
+    "16": [
+      {
+        "l": 3,
+        "h": 3,
+        "count": 2,
+        "active": 2,
+        "unsafe": 0,
+        "fs": 0,
+        "examples": []
+      }
+    ]
+  },
+  "evenArmChain": [
+    {
+      "q": 4,
+      "k": 3,
+      "tests": 50,
+      "valid": 0,
+      "examples": []
+    },
+    {
+      "q": 4,
+      "k": 4,
+      "tests": 123,
+      "valid": 0,
+      "examples": []
+    },
+    {
+      "q": 4,
+      "k": 5,
+      "tests": 284,
+      "valid": 0,
+      "examples": []
+    }
+  ]
+}

@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · One-joint folds, two-exit passages and moving crossings
+
+**[Restart here for the new geometric checkpoint](work/astra63/FoldHandoff.md)**. [Original folds](work/astra63/failure_tree.md) handle bounded private access even with no initial change. [Linked two-exit passages](work/astra63/two_exits_full.md) now need neither both parities nor many individual prices. [Long-access consequence](work/astra63/one_exit_frontier.md). Written implications under the embedded hypotheses, with a [Lean check of the tree reduction table](work/astra63/FailureTree.lean). The separate [circumference exclusion](work/astra63/circumference_search.md) now reaches 38. The unrestricted problem remains unresolved.
+
 ## 26 December · Circumference, terminal profiles and finite cut obstructions
 
 **[Restart here for the finite checkpoint](work/astra63/FiniteHandoff.md)**. [Circumference](work/astra63/circumference_search.md) is at least 38 in any one-defect obstruction, without an order bound. [Ordinary and three-socket classification](work/astra63/extended_terminals.md) · [incidence packing](work/astra63/incidence_packing.md) · [four edge deletions](work/astra63/four_deletions.md). These include exhaustive finite calculations and separate written arguments. The two-defect, subcubic two-defect and one-defect minima are distinct notions. No general proof or counterexample.

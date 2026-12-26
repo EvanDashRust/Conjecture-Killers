@@ -67,7 +67,7 @@ def main():
     p.add_argument('--zig', action='store_true', help='use c++ subcommand of --cxx')
     p.add_argument('--native', action='store_true', help='compile for the current CPU')
     p.add_argument('--jobs', type=int, default=1, help='number of concurrent cases')
-    p.add_argument('--through', type=int, default=37, help='last circumference to run')
+    p.add_argument('--through', type=int, default=38, help='last circumference to run')
     p.add_argument('--first', type=int, default=3, help='first circumference to run')
     p.add_argument('--cases', choices=['a','b','c','abc'],default='abc')
     p.add_argument('--ordinary', action='store_true', help='run just the prerequisite')

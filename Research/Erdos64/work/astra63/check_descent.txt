@@ -1,0 +1,5 @@
+Python 3.14.7
+two-level tests 26880 eligible 14990 moves 10188 moves off a maximizing route 823
+deep tests, seed 6421 11782 moves 187285 longest descent 36 moves off a maximizing route 1099
+mixed price menus 4096 sum cardinality total 95431 two nonvacuous 4000-arm grids [15001, 15001]
+PASS. Numerical controls only.

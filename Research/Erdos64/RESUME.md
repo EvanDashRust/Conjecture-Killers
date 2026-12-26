@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · a metric consequence for whole graphs
+
+[Shadowing](work/astra63/metric_shadow.md) applies the interval construction on selected portions of a geodesic and keeps all its choices off a distant physical return. [Circumference and triangles](work/astra63/metric_circumference.md) uses a separator of order \(O((1+c/L)^4)\) between two arcs at distance L on one cycle, with cleaning. Under the embedded order test, if circumference is at most c and at most \(C c^{1-\delta}\) sites lose host incidences, every geodesic triangle is \(c^{1-\nu}\)-slim for growing c, \(\nu=10^{-13}\min(1,\delta)\). The hypotheses permit further deletions respecting the damage bound. Written proofs separately reviewed under their inputs, no Lean check.
+
+Long paths can still run between nearby sites. Test how several passages at the same two physical labels constrain those long paths and whether a path-local argument pays for the exterior contacts. Neither the finite exception issue nor the one-defect reduction is closed.
+
+
 ## 26 December · a polynomial detour alternative with a full interval
 
 [Polynomial interval](work/astra63/polynomial_interval.md) supplies a whole integer interval \([a,c]\) of physical terminal prices with \(c/a\to\infty\) when \(d\to\infty\), \(b\le d^{1+\epsilon}\), under the embedded order test and \(C d^{1-\delta}\) incidence losses. Here \(\epsilon=\min(10^{-8},\delta/100)\). In particular a dyadic-free two-edge return requires \(b>d^{1+\epsilon}\) eventually. Use extreme starts across all levels of each shared exterior hub, halve the maximum on descent, and sum the shortest physical prices before choosing the lengths. The argument received separate review under all cited inputs. No Lean replay or numerical finite cutoff.

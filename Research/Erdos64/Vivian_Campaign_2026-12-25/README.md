@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 205: typed incidence-fibre bounds improve six near-bipartite subcubic order exclusions. The cubic bipartite order-144 case forces full-support dimension-three incidence kernels, conditional on principal N≥39 and M3≥36. Unrestricted #64 remains open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 206: cubic bipartite order 144 excluded via an exact full-support orthogonality theorem; conditional lower bound 146. Order-146 rank-three kernels excluded, rank-two forces a 13-site projective plane. Order-148 label screen and order-28 auxiliary checkpoint remain incomplete. Unrestricted #64 open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 206 written argument](Pass-206.md), [full-support label replay](FullSupportLabels206.js), [arithmetic results](FullSupportLabels206Results.json), [order-28 b27 checkpoint](TwoDefectOrder28b27Checkpoint206.json).
 - [Pass 205 written argument](Pass-205.md), [typed fibre replay](TypedProjectionFibres205.js), [arithmetic results](TypedProjectionFibres205Results.json).
 - [Pass 204 written argument](Pass-204.md), [symbolic patch replay](ModularPatch204.js), [results](ModularPatch204Results.json), [order-28 engine](TwoDefectOrder28Search204.js), [b27](TwoDefectOrder28b27Checkpoint204.json), [b26](TwoDefectOrder28b26Checkpoint204.json), [b25](TwoDefectOrder28b25Checkpoint204.json), [b24](TwoDefectOrder28b24Checkpoint204.json), [b23](TwoDefectOrder28b23Checkpoint204.json).
 - [Pass 203 written argument](Pass-203.md), [patch replay](AdjustablePatch203.js), [classification and independent checks](AdjustablePatch203Results.json), [two-defect order-27 engine](TwoDefectOrder27Search203.js), [four completed rows](TwoDefectOrder27Closed203.json).

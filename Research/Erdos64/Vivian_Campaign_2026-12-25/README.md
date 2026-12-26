@@ -1,6 +1,6 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 160. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
+**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 161. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
 
 ## Recent external result (December 24)
 
@@ -50,6 +50,8 @@ Pass 158 proves exact interior-order rigidity in both complete rooted banks, est
 Pass 159 establishes the two-shore small-cut obstruction: all 3/4-incidence general width-four and 5/6-incidence triangle-free width-six pairings force a dyadic cycle crossing exactly twice. The same conditional theorem extends to 7–9 cut edges for triangle-free rooted width six: 8,880,400 type pairs scanned by independent methods, only eight twice-crossing exceptions (four each at deficits 8 and 9), and all 258 residual physical glued graphs contain a 4- or 8-cycle. The surplus-incidence addendum removes cut-deficit equality and positive internal degree for cuts of size up to seven, provided all cut endpoints share a width-six root bag in each triangle-free shore. The requisite rooted decompositions are not guaranteed in an arbitrary minimum host. The unrestricted conjecture remains open.
 
 Pass 160 extends the arbitrary-surplus triangle-free rooted width-six two-shore theorem to cuts of size eight: 36,641,080 type pairs independently scanned, 17 residual pairs, all 191 physical gluings have a dyadic cycle. A separate three-shore theorem handles every 8/9-edge intershore pattern when each shore has at most six cut edges and a common width-six boundary bag, even allowing crossing triangles. Independent scans agree; all 516 residual physical gluings have C4 or C8. Consequently triangle-free minimum-degree-three graphs of carving width at most six with at most one internal node of edge traffic greater than seven satisfy the conjecture. This structural class is conditional; unrestricted cases remain open.
+
+Pass 161 removes the one-exceptional-node restriction: all triangle-free minimum-degree-three graphs of carving width at most six contain C4/C8/C16. An exact high-split closure audits 442 physical residuals: 30 contain C8, 398 have verified rooted width-six elimination orders, and 14 exceptional 17-vertex shores have every pair of their six boundary vertices connected by every length 6–14 (1,890 explicit paths). Such an exception cannot extend at any width-six carving join without creating C16. Independently replayed bounded result, not unrestricted or Lean-certified. A separate seam-capacity theorem gives a sharp connected-incidence cutoff of 11 edges with at most six endpoints per side for width-six co-bag gluing.
 
 ## Chronological working archive
 
@@ -142,6 +144,8 @@ Pass 160 extends the arbitrary-surplus triangle-free rooted width-six two-shore 
 - [Pass 159 arbitrary cut surplus through seven](Pass-159-Surplus-Cut-Addendum.md), [replay](TriangleFreeTw6SurplusCutAudit.js), [results](TriangleFreeTw6SurplusCutResults.json)
 - [Pass 160 arbitrary surplus eight-cut theorem](Pass-160.md), [replay](TriangleFreeTw6SurplusEightAudit.js), [results](TriangleFreeTw6SurplusEightResults.json)
 - [Pass 160 three-shore and carving-tree theorem](Pass-160-Three-Shore-Addendum.md), [replay](TriangleFreeTw6ThreeShoreAudit.js), [results and explicit cycles](TriangleFreeTw6ThreeShoreResults.json)
+- [Pass 161 complete triangle-free carving-width-six theorem](Pass-161.md), [replay](TriangleFreeCarvingWidthSixAudit.js), [results and dense paths](TriangleFreeCarvingWidthSixResults.json)
+- [Pass 161 exact seam-width and connected eleven-edge bound](Pass-161-Seam-Addendum.md), [replay](RootBagSeamCapacityAudit.js), [results](RootBagSeamCapacityResults.json)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

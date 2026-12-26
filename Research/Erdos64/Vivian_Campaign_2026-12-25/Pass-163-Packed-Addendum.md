@@ -1,0 +1,9 @@
+# Pass 163 addendum — compact index and direct triangle-free carving-width-six cover
+
+Store each labelled variant using only a state ID and permutation index, weight and root count, rather than copying its whole signature vector. The indexed mask postings are unchanged; candidate verification reads the parent vector through the precomputed permutation map. Exact width-four control produces the identical 154 state keys and every previous count.
+
+Applying the same target-aware direct carving grammar with k=6 and target set {3,4,8,16} gives a complete 89-state dominance cover (d3:1; d4:2; d5:7; d6:79). All four leaf degrees 3..6 are covered, all 89 states expanded, 4,005 unordered pairs and 15,128 pair-cut sizes. 12,826 pair-cut count rejects and 2,077 all-subset Hall rejects leave 13,059 actually tested labelled joins: 330 duplicate-edge rejects, 11,200 target-cycle rejects, 1,529 accepted (85 new and 1,444 dominated). No empty-cut profile. This gives a compact direct grammar proof of the triangle-free carving-width-six result already independently established by the different rooted-decomposition method in Pass 161. Triangles in this scan are forbidden, so the conclusion on triangle-free graphs is a 4,8,16 cycle.
+
+The direct 89-state bank and replay are retained. A separate unscreened literal replay was attempted but interrupted for time before completion; do not claim this particular 89-state bank has been independently exhaustively audited yet. The prior Pass 161 proof remains independent support for the theorem. The frontier and proof assumptions remain bounded, not unrestricted.
+
+Replay: `node TriangleFreeCarvingSixTargetCover.js` (the same compact signature/Hall proof as Pass 163). The packed index can also be substituted into the width-five continuation to save substantial memory.

@@ -1,0 +1,46 @@
+{
+  "enumerations": [
+    {
+      "graphs": 1024,
+      "initialMarks": 32768,
+      "componentMarks": 10346,
+      "leafMarks": 20160,
+      "leafBodyChecks": 3930,
+      "boundaryChecks": 87771,
+      "bipartiteGraphs": 291,
+      "hubChoices": 3230,
+      "folds": 3245,
+      "duplicates": 1095,
+      "liftedDyadics": 0
+    },
+    {
+      "graphs": 32768,
+      "initialMarks": 2097152,
+      "componentMarks": 382584,
+      "leafMarks": 1032720,
+      "leafBodyChecks": 99378,
+      "boundaryChecks": 11791292,
+      "bipartiteGraphs": 2992,
+      "hubChoices": 49848,
+      "folds": 57324,
+      "duplicates": 22902,
+      "liftedDyadics": 0
+    }
+  ],
+  "fixture": {
+    "cycle": [
+      8,
+      1,
+      2,
+      3,
+      8
+    ],
+    "physicalOpening": [
+      6,
+      1,
+      2,
+      3,
+      7
+    ]
+  }
+}

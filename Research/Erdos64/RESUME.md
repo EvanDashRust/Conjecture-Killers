@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · a simultaneous mesh and its necessary concentration
+
+[Extremal mesh](work/astra63/extremal_mesh.md) reorients the tight straddlers at will and forces a macroscopic reversal if too many starts have macroscopic spans. Every asymptotically extremal geodesic admits independent three-contact passages spanning \(d-o(d)\), of maximum individual size \(o(d)\). They traverse an arbitrary subinterval at any target from span to \(\lambda\) times span with \(o(d)\) error. This is for physical paths with the chosen terminals. The two-edge return used for the obstruction is in the folded graph. Written with separate review, no Lean replay.
+
+The integer step remains substantial. A positive fraction of the span has to concentrate in the largest \(\exp(O(\sqrt{\log d\log\log d}))\) pieces or the existing integer amplification closes the folded cycle. Attack by sharpening the menu-count bound using additive growth of independently selectable smaller passages, or by controlling the mass at all these scales simultaneously.
+
+
 ## 26 December · threefold detour comparison
 
 [Geodesic threefold](work/astra63/geodesic_threefold.md) gives \(b\ge(3-o(1))d\) for the embedded dyadic-free class of order at most N with \(O(d^{1-\delta})\) incidence losses. Written, separately read under the earlier inputs. No new formal replay. Any finite asymptotic lower envelope \(\lambda\) now forces a two-connected three-contact W with all three terminal pairs near \(\lambda\), a central u almost between v,w, and **every** cycle through v,w shorter than their maximum simple path by at least \(d(v,w)-o(d(v,w))\). Adding a two-edge v,w return still opens no dyadic.

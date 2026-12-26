@@ -1,0 +1,12 @@
+Python 3.14.7
+four-rung physical controls 594 two branches at every free step
+simple exit price 200000512 initial maximum 100000255
+simultaneous routes 27 half gains (243, 232, 216) designed closer cycle 8192
+exact integer DP 512 512 128 covered 116512 349984
+exact integer DP 512 512 128 covered 172704 340832
+exact integer DP 512 512 128 covered 143970 344928
+exact integer DP 2048 1280 320 covered 1097680 3048400
+exact integer DP 2048 1280 320 covered 1825680 3846640
+exact integer DP 2048 1280 320 covered 1449117 3438385
+negative control without unit changes misses all gains 2 mod 4
+PASS. No degree, comparison, or asymptotic certification.

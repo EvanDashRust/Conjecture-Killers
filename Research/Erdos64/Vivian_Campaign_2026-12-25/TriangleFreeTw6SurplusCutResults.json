@@ -1,0 +1,143 @@
+{
+  "rootSets": 8473,
+  "visits": 114508,
+  "eligible": 80479,
+  "byDef": {
+    "3": 1,
+    "4": 2,
+    "5": 1420,
+    "6": 11809,
+    "7": 67247
+  },
+  "hashByDef": {
+    "3": 2337556117,
+    "4": 488459136,
+    "5": 4156025586,
+    "6": 3062004134,
+    "7": 2924430628
+  },
+  "primary": [
+    {
+      "d": 3,
+      "types": 1,
+      "pairs": 1,
+      "countReject": 0,
+      "rowReject": 1,
+      "searchReject": 0,
+      "searchNodes": 0,
+      "survivors": 0,
+      "sample": [],
+      "next": [
+        1,
+        1
+      ],
+      "stopped": false
+    },
+    {
+      "d": 4,
+      "types": 2,
+      "pairs": 3,
+      "countReject": 1,
+      "rowReject": 2,
+      "searchReject": 0,
+      "searchNodes": 0,
+      "survivors": 0,
+      "sample": [],
+      "next": [
+        2,
+        2
+      ],
+      "stopped": false
+    },
+    {
+      "d": 5,
+      "types": 7,
+      "pairs": 28,
+      "countReject": 22,
+      "rowReject": 5,
+      "searchReject": 1,
+      "searchNodes": 11,
+      "survivors": 0,
+      "sample": [],
+      "next": [
+        7,
+        7
+      ],
+      "stopped": false
+    },
+    {
+      "d": 6,
+      "types": 86,
+      "pairs": 3741,
+      "countReject": 3674,
+      "rowReject": 47,
+      "searchReject": 20,
+      "searchNodes": 439,
+      "survivors": 0,
+      "sample": [],
+      "next": [
+        86,
+        86
+      ],
+      "stopped": false
+    },
+    {
+      "d": 7,
+      "types": 1050,
+      "pairs": 551775,
+      "countReject": 549895,
+      "rowReject": 1661,
+      "searchReject": 219,
+      "searchNodes": 3728,
+      "survivors": 0,
+      "sample": [],
+      "next": [
+        1050,
+        1050
+      ],
+      "stopped": false
+    }
+  ],
+  "independent": [
+    {
+      "d": 3,
+      "total": 1,
+      "prefilter": 0,
+      "negative": 1,
+      "checks": 4,
+      "positive": []
+    },
+    {
+      "d": 4,
+      "total": 3,
+      "prefilter": 1,
+      "negative": 2,
+      "checks": 18,
+      "positive": []
+    },
+    {
+      "d": 5,
+      "total": 28,
+      "prefilter": 22,
+      "negative": 6,
+      "checks": 88,
+      "positive": []
+    },
+    {
+      "d": 6,
+      "total": 3741,
+      "prefilter": 3674,
+      "negative": 67,
+      "checks": 1995,
+      "positive": []
+    },
+    {
+      "d": 7,
+      "total": 551775,
+      "prefilter": 549895,
+      "negative": 1880,
+      "checks": 60753,
+      "positive": []
+    }
+  ]
+}

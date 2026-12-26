@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · Prescribed path lengths in an expanding region
+
+**[Restart here for exact residues and routing](work/astra63/StableHandoff.md)**. [Stable modulus](work/astra63/stable_expander.md) and [prescribed anchors](work/astra63/prescribed_anchors.md) give an interval of actual prices in one residue after a controlled deletion, without a degree or order comparison. [Outside returns](work/astra63/outside_residues.md) and [residue windows](work/astra63/residue_windows.md) give conditions for an exact hit. The graph arguments are written. [General arithmetic](work/astra63/ResidueWindows.lean) and [two-set arithmetic](work/astra63/TwoSpectrumParity.lean) passed standalone Lean 4.34.1. The full conjecture remains unresolved.
+
 ## 26 December · A whole-core bound and first-hit descent
 
 **[Restart here for terminal cores and the hanging descent](work/astra63/MenuHandoff.md)**. [Congruent cores](work/astra63/congruent_core_order.md) now bound total bare order, including repeated exterior labels. [Small menus](work/astra63/small_price_menus.md) and [variable projection](work/astra63/variable_projection.md) give [accessible weak pieces](work/astra63/large_hanging.md) in the fast first-hit case without an initial switch. Written under the cited inputs with a finite transition test. The remaining arbitrary access and finite minimum are separate from these deductions.

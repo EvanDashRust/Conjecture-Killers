@@ -1,0 +1,9 @@
+{
+  "graphs": 1024,
+  "terminalSets": 25600,
+  "coreEdges": 106560,
+  "orientedClonedReturns": 99840,
+  "orientedClonedCycles": 30720,
+  "markedPaths": 70144,
+  "cutChecks": 231936
+}

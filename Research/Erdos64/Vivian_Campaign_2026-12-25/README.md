@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 219: three-incidence bound at simultaneously linked bare joints, preserving high degrees through sparse nonpacking cuts. Unrestricted #64 open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 220: incidence-split high-degree return/cycle packing and private two-step spoke systems. Unrestricted #64 open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 220 written argument](Pass-220.md), [incidence split replay](IncidenceSplit220.js), [finite receipts](IncidenceSplit220Results.json).
 - [Pass 219 written argument](Pass-219.md), [joint assembly replay](JointAssembly219.js), [finite receipts](JointAssembly219Results.json).
 - [Pass 218 written argument](Pass-218.md), [exterior contact replay](ExteriorContacts218.js), [finite receipts](ExteriorContacts218Results.json).
 - [Pass 217 written argument](Pass-217.md), [menu arithmetic controls](PowerTwoMenu217.js), [results](PowerTwoMenu217Results.json).

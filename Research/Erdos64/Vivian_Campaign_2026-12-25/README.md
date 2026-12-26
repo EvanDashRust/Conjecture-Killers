@@ -1,6 +1,6 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 149. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
+**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 150. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
 
 ## Recent external result (December 24)
 
@@ -28,6 +28,8 @@ Pass 147 classifies all weak-turn order-14 first-square modules into 17 residual
 Pass 148 establishes the triangle-free arbitrary-degree pathwidth-six C4/C8/C16 theorem by an exact 1,851-state closure and a separate complete physical audit of all 731,630 candidate stars and 7,249 survivors. It also gives a rooted partial-order bound; it does not establish a global pathwidth bound or unrestricted theorem.
 
 Pass 149 improves the rooted order bound to 36 for triangle-free pathwidth-six C4/C8/C16-free graphs whose low-degree vertices lie in one bag (including a single defect). All 119,301,840 high-depth boundary bijections are rejected by actual two-path cycles. The addendum improves the bound further to 26 vertices using exact permutation backtracking for all depth sums 20–29. It also accelerates exact star screening; the width-seven search is still incomplete.
+
+Pass 150 closes the triangle-free pathwidth-six single degree-two defect case for arbitrary maximum degree. The exact two-sided joins and final bag completion examine 59,063 compatible unions and 426,341 root configurations, none completing a counterexample. An independent literal physical search rechecks every root configuration with the same result. The earlier ordinary literal-audit replay source was repaired and all original counts independently reproduced. Arbitrary widths and triangles remain unresolved.
 
 ## Chronological working archive
 
@@ -85,6 +87,8 @@ Pass 149 improves the rooted order bound to 36 for triangle-free pathwidth-six C
 - [Profile replay](PathwidthSixProfiles.js), [literal audit](PathwidthSixLiteralAudit.js), [cubic/defect control](PathwidthSixCubicProfiles.js), and [results](PathwidthSixResults.json)
 - [Pass 149: two-sided common-bag defect bound and star screening](Pass-149.md), [two-sided replay](PathwidthSixTwoSided.js), and [optimized star replay](PathwidthStarScreen.js)
 - [Pass 149 addendum: common-bag defect bound improved to 26](Pass-149-Two-Sided-Addendum.md) and [exact backtracking replay](PathwidthSixTwoSidedBacktrack.js)
+- [Pass 150: exact triangle-free width-six one-defect theorem](Pass-150.md), [complete replay](PathwidthSixOneDefect.js), and [results](PathwidthSixOneDefectResults.json)
+- [Pass 150 addendum: physical audit of every accepted root join](Pass-150-Literal-Addendum.md), [literal replay](PathwidthSixOneDefectLiteralAudit.js), and [audit results](PathwidthSixOneDefectLiteralResults.json)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

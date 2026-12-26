@@ -1,6 +1,6 @@
-function census(data){
+function census(data,extended=false){
  const S0=data.statesData.filter(s=>s.ds.every(d=>d===1||d===2)),S=[];function L(m){let a=[];for(let i=0;i<16;i++)if(m>>i&1)a.push(i);return a}
- for(let s of S0){let P=Array.from({length:6},()=>new Uint16Array(6));for(let e of s.fs)if(e.p.length===1){let u=e.p[0]/6|0,v=e.p[0]%6;P[u][v]|=e.m;P[v][u]|=e.m}let masks=[];for(let u=0;u<6;u++)for(let v=u+1;v<6;v++)masks.push(P[u][v]);if(masks.every(m=>m&((1<<3)|(1<<7)|(1<<15))))S.push({id:s.id,ds:s.ds,P:P.map(x=>[...x]),masks})}
+ for(let s of S0){let P=Array.from({length:6},()=>new Uint16Array(6));for(let e of s.fs)if(e.p.length===1){let u=e.p[0]/6|0,v=e.p[0]%6;P[u][v]|=e.m;P[v][u]|=e.m}let masks=[];for(let u=0;u<6;u++)for(let v=u+1;v<6;v++)masks.push(P[u][v]);if(masks.every(m=>m&((1<<3)|(1<<7)|(1<<15)))||(extended&&[70,77,82,85,92,95].includes(s.id)))S.push({id:s.id,ds:s.ds,P:P.map(x=>[...x]),masks})}
  const D=new Set([4,8,16,32]),badContacts=[];let contactPairs=0,safe=0;
  for(let i=0;i<S.length;i++)for(let j=i;j<S.length;j++){let a=S[i],b=S[j],A=a.P.map((r,i)=>r.map((m,j)=>i===j?[0]:L(m))),B=b.P.map((r,i)=>r.map((m,j)=>i===j?[0]:L(m)));contactPairs++;for(let k=0;k<36;k++)for(let l=k+1;l<36;l++){let u=k/6|0,v=k%6,x=l/6|0,y=l%6;if((u===x&&a.ds[u]!==1)||(v===y&&b.ds[v]!==1))continue;if(A[u][x].some(l=>B[v][y].some(m=>D.has(l+m+2))))continue;safe++;if(u!==x&&v!==y)badContacts.push({a:a.id,b:b.id,edges:[[u,v],[x,y]]})}}
  let U=[...new Set(S.flatMap(s=>s.masks))],pairs=new Map;
@@ -8,4 +8,4 @@ function census(data){
  let V=[...pairs.values()],badSum=null;outer:for(let i=0;i<V.length;i++)for(let j=i;j<V.length;j++){let a=V[i].m,b=V[j].m,ok=false;for(let k=0;k<=32;k++)if((a>>BigInt(k)&1n)&&(b>>BigInt(32-k)&1n)){ok=true;break}if(!ok){badSum={i,j,menus:[...V[i].ids,...V[j].ids].map(x=>U[x])};break outer}}
  return {ordinaryStates:data.statesData.length,sixActiveDegreeOneTwo:S0.length,types:S.map(s=>s.id),contactPairs,safe,badContacts,uniqueMenus:U.length,pairSums:V.length,pairChecks:V.length*(V.length+1)/2,badSum};
 }
-const fs=require("node:fs"),d=JSON.parse(fs.readFileSync(process.argv[2],"utf8"));if(d.n!==6||!d.complete||d.statesData.length!==98)throw Error("need exact six-slot closure");console.log(JSON.stringify(census(d),null,2));
+const fs=require("node:fs"),d=JSON.parse(fs.readFileSync(process.argv[2],"utf8"));if(d.n!==6||!d.complete||d.statesData.length!==98)throw Error("need exact six-slot closure");console.log(JSON.stringify(census(d,process.argv.includes('--extended')),null,2));

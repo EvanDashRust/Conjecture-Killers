@@ -1,0 +1,6 @@
+apex order cap 30 lengths 27 calls 12402454 price rows 99317946
+physical order 3 port distances (1, 1, 1) histories 1
+physical order 7 port distances (2, 2, 2) histories 2
+physical order 7 port distances (2, 2, 3) histories 3
+physical order 15 port distances (3, 3, 5) histories 3
+PASS. Recorded graphs and counters only.

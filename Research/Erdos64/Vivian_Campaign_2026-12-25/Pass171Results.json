@@ -358,5 +358,23 @@
       "capacity": 65536
     },
     "internedSignatures": 1060
+  },
+  "terminalDiagnostic": {
+    "live": 27874,
+    "cut6": 25034,
+    "unique": {
+      "2": 118,
+      "3": 54666
+    },
+    "minimal": {
+      "2": 8,
+      "3": 395
+    },
+    "tests": 24612530,
+    "witness": {
+      "2": 22065,
+      "3": 0
+    },
+    "terminal": 2969
   }
 }

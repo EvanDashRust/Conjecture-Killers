@@ -1,0 +1,220 @@
+{
+  "rows": [
+    {
+      "q": 3,
+      "n": 1,
+      "assign": 9,
+      "congruent": 3,
+      "local": 3,
+      "cyclefree": 2
+    },
+    {
+      "q": 3,
+      "n": 2,
+      "assign": 27,
+      "congruent": 5,
+      "local": 5,
+      "cyclefree": 0
+    },
+    {
+      "q": 3,
+      "n": 3,
+      "assign": 81,
+      "congruent": 8,
+      "local": 8,
+      "cyclefree": 0
+    },
+    {
+      "q": 3,
+      "n": 4,
+      "assign": 243,
+      "congruent": 13,
+      "local": 13,
+      "cyclefree": 0
+    },
+    {
+      "q": 3,
+      "n": 5,
+      "assign": 729,
+      "congruent": 21,
+      "local": 21,
+      "cyclefree": 0
+    },
+    {
+      "q": 3,
+      "n": 6,
+      "assign": 2187,
+      "congruent": 34,
+      "local": 34,
+      "cyclefree": 0
+    },
+    {
+      "q": 3,
+      "n": 7,
+      "assign": 6561,
+      "congruent": 55,
+      "local": 55,
+      "cyclefree": 0
+    },
+    {
+      "q": 4,
+      "n": 1,
+      "assign": 4,
+      "congruent": 2,
+      "local": 2,
+      "cyclefree": 0
+    },
+    {
+      "q": 4,
+      "n": 2,
+      "assign": 12,
+      "congruent": 4,
+      "local": 4,
+      "cyclefree": 0
+    },
+    {
+      "q": 4,
+      "n": 3,
+      "assign": 36,
+      "congruent": 4,
+      "local": 4,
+      "cyclefree": 0
+    },
+    {
+      "q": 4,
+      "n": 4,
+      "assign": 108,
+      "congruent": 12,
+      "local": 12,
+      "cyclefree": 0
+    },
+    {
+      "q": 4,
+      "n": 5,
+      "assign": 324,
+      "congruent": 20,
+      "local": 20,
+      "cyclefree": 0
+    },
+    {
+      "q": 4,
+      "n": 6,
+      "assign": 972,
+      "congruent": 44,
+      "local": 44,
+      "cyclefree": 0
+    },
+    {
+      "q": 4,
+      "n": 7,
+      "assign": 2916,
+      "congruent": 84,
+      "local": 84,
+      "cyclefree": 0
+    },
+    {
+      "q": 6,
+      "n": 1,
+      "assign": 0,
+      "congruent": 0,
+      "local": 0,
+      "cyclefree": 0
+    },
+    {
+      "q": 6,
+      "n": 2,
+      "assign": 0,
+      "congruent": 0,
+      "local": 0,
+      "cyclefree": 0
+    },
+    {
+      "q": 6,
+      "n": 3,
+      "assign": 0,
+      "congruent": 0,
+      "local": 0,
+      "cyclefree": 0
+    },
+    {
+      "q": 6,
+      "n": 4,
+      "assign": 0,
+      "congruent": 0,
+      "local": 0,
+      "cyclefree": 0
+    },
+    {
+      "q": 6,
+      "n": 5,
+      "assign": 0,
+      "congruent": 0,
+      "local": 0,
+      "cyclefree": 0
+    },
+    {
+      "q": 6,
+      "n": 6,
+      "assign": 0,
+      "congruent": 0,
+      "local": 0,
+      "cyclefree": 0
+    },
+    {
+      "q": 6,
+      "n": 7,
+      "assign": 0,
+      "congruent": 0,
+      "local": 0,
+      "cyclefree": 0
+    }
+  ],
+  "surv": [
+    {
+      "q": 3,
+      "n": 1,
+      "w": 3,
+      "l": [
+        1,
+        1
+      ],
+      "rr": [
+        2,
+        2
+      ],
+      "s": [],
+      "paths": [
+        3,
+        6
+      ],
+      "cycles": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "q": 3,
+      "n": 1,
+      "w": 3,
+      "l": [
+        2,
+        2
+      ],
+      "rr": [
+        1,
+        1
+      ],
+      "s": [],
+      "paths": [
+        3,
+        6
+      ],
+      "cycles": [
+        5,
+        6,
+        7
+      ]
+    }
+  ]
+}

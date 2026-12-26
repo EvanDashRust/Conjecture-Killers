@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 208: boundary-aware patch theorem, seven-site Theta(2,3,3) exact classification, full-menu residue rigidity and smaller off-A exposure constraints. Auxiliary order-28 b27 row closed; other rows incomplete. Unrestricted #64 open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 209: generalized cheap exposure and selected-child restriction; subcubic residue-rigid nonbridge reduces to a direct-child access of three or four. Auxiliary order-28 b26 advanced, incomplete. Unrestricted #64 open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 209 written argument](Pass-209.md), [weighted-band replay](CongruentBands209.js), [results](CongruentBands209Results.json), [b26 order-28 checkpoint](TwoDefectOrder28b26Checkpoint209.json).
 - [Pass 208 written argument](Pass-208.md), [boundary theta replay](BoundaryTheta208.js), [finite controls](BoundaryTheta208Results.json), [closed b27 order-28 row](TwoDefectOrder28b27Closed208.json).
 - [Pass 207 written argument](Pass-207.md), [arithmetic replay](FixedDifferenceSide207.js), [controls](FixedDifferenceSide207Results.json).
 - [Pass 206 written argument](Pass-206.md), [full-support label replay](FullSupportLabels206.js), [arithmetic results](FullSupportLabels206Results.json), [order-28 b27 checkpoint](TwoDefectOrder28b27Checkpoint206.json).

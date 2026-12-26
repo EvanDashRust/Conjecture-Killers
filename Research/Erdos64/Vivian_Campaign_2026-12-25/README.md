@@ -1,8 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 188. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
+**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 189. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
 
-Latest: Pass 188 extends exact price congruence to physically nested rail trees, derives the general parity-overlap identity, and exhibits arbitrarily large necessary simultaneous excursion interactions without geodesic span control. Cubic width-six frontier 25,416, still incomplete; 4,973 exact contextual retirements. Prescribed source-tip compatibility in arbitrary hosts remains open.
+Latest: Pass 189 extends the nested rail-tree theorem to noninterleaving siblings, forces a localized good menu on fully covered short-price chord intervals, and archives exact integer-span controls for bounded connected interactions. Cubic width-six frontier 25,733, still incomplete; 5,058 verified retirements at 25,627. Arbitrary-host attachment and source-tip compatibility remain open.
 
 ## Recent external result (December 24)
 
@@ -208,6 +208,7 @@ Pass 168 **completes triangle-free carving width seven** (target lengths 3,4,8,1
 - [Pass 187 addendum: exact entire two-rail spectrum by matching parity](Pass-187-Addendum.md), [full-spectrum control](TwoRailFullSpectrumControl.js), [audit](TwoRailFullSpectrumResults.json)
 - [Pass 188 nested trees, overlap and unbounded interactions](Pass-188.md), [rail-network controls](RailTreeOverlapControl.js), [connected-excursion chain](ConnectedExcursionChain.js), [exact chord frontier](ChordFrontierGcd.js), [bounded-span field scan](ChordSpanFieldControl.js), [25,030 delta](CubicCarvingSix25030Delta.json), [25,416 delta](CubicCarvingSix25416Delta.json), [results](Pass188Results.json)
 - [Pass 188 addendum: minimum connected modular witnesses](Pass-188-Addendum.md), [cut decomposition](ChordCutDecompositionControl.js), [modular witness DP](ChordResidueWitness.js), [receipts](ChordResidueWitnessResults.json)
+- [Pass 189 noninterleaving rails and local chord menu supply](Pass-189.md), [laminar-tree control](LaminarRailTreeControl.js), [crossed-phase control](CrossedContactPhaseControl.js), [local chord supply](LocalChordSupplyControl.js), [clean seed packing](CleanSeedMenuPacking.js), [integer interaction control](ChordIntegerSpanControl.js), [bounded-rank integer control](BoundedChordIntegerSpanControl.js), [field irreducibility control](ChordIrreducibleFieldControl.js), [25,627 delta](CubicCarvingSix25627Delta.json), [25,733 delta](CubicCarvingSix25733Delta.json), [5,058 retirement maps](CubicSixRetire25627.json), [results](Pass189Results.json)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

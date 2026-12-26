@@ -1,0 +1,1274 @@
+{
+  "laminar": {
+    "cases": 2000,
+    "paths": 58100,
+    "nonemptyBackbone": 0,
+    "nonzeroOverlap": 0,
+    "nestedSiblingPairs": 2579,
+    "gcdGt2": 709,
+    "allLocalDifferences": 15705
+  },
+  "crossPhase": {
+    "systems": 600,
+    "paths": 29017,
+    "poor": 254,
+    "middlePairs": 2202,
+    "poorMiddleChecks": 567
+  },
+  "localSupply": {
+    "cases": 1200,
+    "poor": 335,
+    "minimalIntervals": 2834,
+    "uncoveredFirst": 1261,
+    "adjacent": 628,
+    "goodWitnesses": 467,
+    "weightedGapWitnesses": 478,
+    "crossControls": 3379,
+    "cleanSeedControls": 0,
+    "markCharges": 199,
+    "fullMatchings": 11464,
+    "fullNonadjacent": 4026,
+    "fullUnitGcdGt2": 0,
+    "fullPrice3GcdGt2": 0
+  },
+  "packing": {
+    "systems": 1000,
+    "seeds": 8480,
+    "menus": 1693,
+    "localGcdChecks": 8480,
+    "maxP": 44
+  },
+  "integerSpan": {
+    "results": [
+      {
+        "k": 2,
+        "all": 3,
+        "conn": 2,
+        "runs": 1,
+        "failures": 0,
+        "singleIrred": 1,
+        "fullNotSpan": 0,
+        "ir": [
+          [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "k": 3,
+        "all": 15,
+        "conn": 8,
+        "runs": 8,
+        "failures": 0,
+        "singleIrred": 2,
+        "fullNotSpan": 0,
+        "ir": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "k": 4,
+        "all": 105,
+        "conn": 48,
+        "runs": 72,
+        "failures": 2,
+        "singleIrred": 2,
+        "fullNotSpan": 0,
+        "ir": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              4,
+              6
+            ]
+          ],
+          [
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              4,
+              7
+            ]
+          ]
+        ]
+      },
+      {
+        "k": 5,
+        "all": 945,
+        "conn": 384,
+        "runs": 768,
+        "failures": 27,
+        "singleIrred": 2,
+        "fullNotSpan": 0,
+        "ir": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          [
+            [
+              0,
+              8
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              6,
+              9
+            ]
+          ]
+        ]
+      },
+      {
+        "k": 6,
+        "all": 10395,
+        "conn": 3840,
+        "runs": 9600,
+        "failures": 307,
+        "singleIrred": 2,
+        "fullNotSpan": 0,
+        "ir": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              11
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              6,
+              9
+            ],
+            [
+              8,
+              10
+            ]
+          ],
+          [
+            [
+              0,
+              10
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              6,
+              9
+            ],
+            [
+              8,
+              11
+            ]
+          ]
+        ]
+      },
+      {
+        "k": 7,
+        "all": 135135,
+        "conn": 46080,
+        "runs": 138240,
+        "failures": 3574,
+        "singleIrred": 2,
+        "fullNotSpan": 0,
+        "ir": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              13
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              6,
+              9
+            ],
+            [
+              8,
+              11
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          [
+            [
+              0,
+              12
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              6,
+              9
+            ],
+            [
+              8,
+              11
+            ],
+            [
+              10,
+              13
+            ]
+          ]
+        ]
+      }
+    ],
+    "witness": {
+      "M": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "P": [
+        0,
+        6,
+        5,
+        3,
+        4,
+        2,
+        1,
+        7
+      ],
+      "req": [
+        [
+          3,
+          6
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "kind": "run",
+      "par": [
+        0,
+        6,
+        2,
+        4,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  },
+  "boundedInteger": {
+    "results": [
+      {
+        "k": 3,
+        "B": 3,
+        "all": 7,
+        "conn": 5,
+        "max": 2,
+        "forms": 7,
+        "failures": 0
+      },
+      {
+        "k": 3,
+        "B": 4,
+        "all": 12,
+        "conn": 8,
+        "max": 3,
+        "forms": 14,
+        "failures": 0
+      },
+      {
+        "k": 3,
+        "B": 5,
+        "all": 15,
+        "conn": 8,
+        "max": 3,
+        "forms": 14,
+        "failures": 0
+      },
+      {
+        "k": 4,
+        "B": 3,
+        "all": 16,
+        "conn": 10,
+        "max": 2,
+        "forms": 18,
+        "failures": 0
+      },
+      {
+        "k": 4,
+        "B": 4,
+        "all": 35,
+        "conn": 20,
+        "max": 3,
+        "forms": 56,
+        "failures": 0
+      },
+      {
+        "k": 4,
+        "B": 5,
+        "all": 63,
+        "conn": 34,
+        "max": 3,
+        "forms": 127,
+        "failures": 0
+      },
+      {
+        "k": 4,
+        "B": 6,
+        "all": 90,
+        "conn": 48,
+        "max": 4,
+        "forms": 192,
+        "failures": 0
+      },
+      {
+        "k": 4,
+        "B": 7,
+        "all": 105,
+        "conn": 48,
+        "max": 4,
+        "forms": 192,
+        "failures": 0
+      },
+      {
+        "k": 5,
+        "B": 3,
+        "all": 38,
+        "conn": 21,
+        "max": 2,
+        "forms": 49,
+        "failures": 0
+      },
+      {
+        "k": 5,
+        "B": 4,
+        "all": 105,
+        "conn": 49,
+        "max": 3,
+        "forms": 219,
+        "failures": 0
+      },
+      {
+        "k": 5,
+        "B": 5,
+        "all": 226,
+        "conn": 102,
+        "max": 3,
+        "forms": 610,
+        "failures": 0
+      },
+      {
+        "k": 5,
+        "B": 6,
+        "all": 417,
+        "conn": 192,
+        "max": 4,
+        "forms": 1404,
+        "failures": 0
+      },
+      {
+        "k": 5,
+        "B": 7,
+        "all": 645,
+        "conn": 296,
+        "max": 4,
+        "forms": 2328,
+        "failures": 0
+      },
+      {
+        "k": 6,
+        "B": 3,
+        "all": 89,
+        "conn": 45,
+        "max": 2,
+        "forms": 132,
+        "failures": 0
+      },
+      {
+        "k": 6,
+        "B": 4,
+        "all": 329,
+        "conn": 136,
+        "max": 3,
+        "forms": 1050,
+        "failures": 0
+      },
+      {
+        "k": 6,
+        "B": 5,
+        "all": 841,
+        "conn": 314,
+        "max": 3,
+        "forms": 2988,
+        "failures": 0
+      },
+      {
+        "k": 6,
+        "B": 6,
+        "all": 1787,
+        "conn": 688,
+        "max": 4,
+        "forms": 7964,
+        "failures": 0
+      },
+      {
+        "k": 6,
+        "B": 7,
+        "all": 3348,
+        "conn": 1320,
+        "max": 4,
+        "forms": 16953,
+        "failures": 0
+      },
+      {
+        "k": 7,
+        "B": 3,
+        "all": 209,
+        "conn": 95,
+        "max": 2,
+        "forms": 330,
+        "failures": 0
+      },
+      {
+        "k": 7,
+        "B": 4,
+        "all": 1014,
+        "conn": 364,
+        "max": 3,
+        "forms": 4234,
+        "failures": 0
+      },
+      {
+        "k": 7,
+        "B": 5,
+        "all": 3251,
+        "conn": 1035,
+        "max": 3,
+        "forms": 15643,
+        "failures": 0
+      },
+      {
+        "k": 7,
+        "B": 6,
+        "all": 7938,
+        "conn": 2569,
+        "max": 4,
+        "forms": 46942,
+        "failures": 0
+      },
+      {
+        "k": 7,
+        "B": 7,
+        "all": 16717,
+        "conn": 5586,
+        "max": 4,
+        "forms": 110220,
+        "failures": 0
+      },
+      {
+        "k": 8,
+        "B": 3,
+        "all": 491,
+        "conn": 201,
+        "max": 2,
+        "forms": 809,
+        "failures": 0
+      },
+      {
+        "k": 8,
+        "B": 4,
+        "all": 3116,
+        "conn": 953,
+        "max": 3,
+        "forms": 15633,
+        "failures": 0
+      },
+      {
+        "k": 8,
+        "B": 5,
+        "all": 12483,
+        "conn": 3434,
+        "max": 3,
+        "forms": 77380,
+        "failures": 0
+      },
+      {
+        "k": 8,
+        "B": 6,
+        "all": 36500,
+        "conn": 10218,
+        "max": 4,
+        "forms": 287479,
+        "failures": 0
+      },
+      {
+        "k": 8,
+        "B": 7,
+        "all": 86311,
+        "conn": 24518,
+        "max": 4,
+        "forms": 734217,
+        "failures": 0
+      },
+      {
+        "k": 9,
+        "B": 3,
+        "all": 1153,
+        "conn": 426,
+        "max": 2,
+        "forms": 1953,
+        "failures": 0
+      },
+      {
+        "k": 9,
+        "B": 4,
+        "all": 9610,
+        "conn": 2537,
+        "max": 3,
+        "forms": 57749,
+        "failures": 0
+      },
+      {
+        "k": 9,
+        "B": 5,
+        "all": 47481,
+        "conn": 11154,
+        "max": 3,
+        "forms": 349653,
+        "failures": 0
+      },
+      {
+        "k": 9,
+        "B": 6,
+        "all": 167631,
+        "conn": 40658,
+        "max": 4,
+        "forms": 1673200,
+        "failures": 0
+      }
+    ],
+    "witness": null,
+    "stopped": true
+  },
+  "field": {
+    "results": [
+      {
+        "k": 3,
+        "all": 15,
+        "connected": 8,
+        "irreducible": 2
+      },
+      {
+        "k": 4,
+        "all": 105,
+        "connected": 48,
+        "irreducible": 2
+      },
+      {
+        "k": 5,
+        "all": 945,
+        "connected": 384,
+        "irreducible": 2
+      },
+      {
+        "k": 6,
+        "all": 10395,
+        "connected": 3840,
+        "irreducible": 2
+      },
+      {
+        "k": 7,
+        "all": 135135,
+        "connected": 46080,
+        "irreducible": 2
+      }
+    ],
+    "examples": [
+      {
+        "k": 3,
+        "ex": [
+          {
+            "M": [
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            "F": [
+              0,
+              -1,
+              0,
+              0,
+              1,
+              0
+            ],
+            "span": 4
+          },
+          {
+            "M": [
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                5
+              ]
+            ],
+            "F": [
+              0,
+              -1,
+              0,
+              0,
+              1,
+              0
+            ],
+            "span": 4
+          }
+        ]
+      },
+      {
+        "k": 4,
+        "ex": [
+          {
+            "M": [
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            "F": [
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "span": 6
+          },
+          {
+            "M": [
+              [
+                0,
+                6
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                4,
+                7
+              ]
+            ],
+            "F": [
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "span": 6
+          }
+        ]
+      },
+      {
+        "k": 5,
+        "ex": [
+          {
+            "M": [
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                9
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                6,
+                8
+              ]
+            ],
+            "F": [
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "span": 8
+          },
+          {
+            "M": [
+              [
+                0,
+                8
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                6,
+                9
+              ]
+            ],
+            "F": [
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "span": 8
+          }
+        ]
+      },
+      {
+        "k": 6,
+        "ex": [
+          {
+            "M": [
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                11
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                6,
+                9
+              ],
+              [
+                8,
+                10
+              ]
+            ],
+            "F": [
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "span": 10
+          },
+          {
+            "M": [
+              [
+                0,
+                10
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                6,
+                9
+              ],
+              [
+                8,
+                11
+              ]
+            ],
+            "F": [
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "span": 10
+          }
+        ]
+      },
+      {
+        "k": 7,
+        "ex": [
+          {
+            "M": [
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                13
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                6,
+                9
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                10,
+                12
+              ]
+            ],
+            "F": [
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "span": 12
+          },
+          {
+            "M": [
+              [
+                0,
+                12
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                6,
+                9
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                10,
+                13
+              ]
+            ],
+            "F": [
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "span": 12
+          }
+        ]
+      }
+    ]
+  },
+  "cubic": [
+    {
+      "batchAuditCuts": 71584,
+      "batchRows": 143,
+      "batchPotentialPairs": 531674,
+      "batchPotentialCuts": 2052918,
+      "batchCandidateCuts": 413719,
+      "batchWords": 75881,
+      "batchIntersections": 1046813,
+      "skippedRows": 11,
+      "skippedPairs": 0,
+      "dead": 4973,
+      "cspNodes": 53745,
+      "pairConflictPrunes": 25405,
+      "assignmentDuplicates": 294,
+      "fourConflictPrunes": 10,
+      "k": 6,
+      "target": [
+        4,
+        8,
+        16,
+        32
+      ],
+      "prefixStates": 25416,
+      "startExpanded": 3974,
+      "expanded": 4127,
+      "states": 25627,
+      "pairs": 323723,
+      "pairCuts": 2048756,
+      "countRejected": 1639199,
+      "allHallRejected": 405135,
+      "variantPairs": 11578,
+      "screenedVariantGroups": 0,
+      "duplicate": 0,
+      "cycle": 0,
+      "accepted": 11578,
+      "new": 211,
+      "dominated": 11367,
+      "byCut": {
+        "3": 5,
+        "4": 65,
+        "5": 1149,
+        "6": 24408
+      },
+      "stopped": "time cap",
+      "complete": false,
+      "zero": null,
+      "hallHits": 28959088,
+      "hallMisses": 20858384,
+      "index": {
+        "queries": 7158,
+        "postings": 82913,
+        "variantChecks": 82913,
+        "indexedVariants": 25627,
+        "indexedStates": 25627,
+        "histReject": 0,
+        "domainReject": 59131,
+        "searchNodes": 99298,
+        "wordVisits": 1880732,
+        "wordIntersections": 9271787,
+        "capacity": 65536
+      },
+      "internedSignatures": 63915
+    },
+    {
+      "batchAuditCuts": 86247,
+      "batchRows": 152,
+      "batchPotentialPairs": 587404,
+      "batchPotentialCuts": 2253121,
+      "batchCandidateCuts": 349471,
+      "batchWords": 83214,
+      "batchIntersections": 1143084,
+      "skippedRows": 7,
+      "skippedPairs": 0,
+      "dead": 5058,
+      "cspNodes": 29948,
+      "pairConflictPrunes": 11892,
+      "assignmentDuplicates": 101,
+      "fourConflictPrunes": 10,
+      "k": 6,
+      "target": [
+        4,
+        8,
+        16,
+        32
+      ],
+      "prefixStates": 25627,
+      "startExpanded": 4127,
+      "expanded": 4285,
+      "states": 25733,
+      "pairs": 296935,
+      "pairCuts": 2250609,
+      "countRejected": 1903650,
+      "allHallRejected": 344412,
+      "variantPairs": 6760,
+      "screenedVariantGroups": 0,
+      "duplicate": 0,
+      "cycle": 0,
+      "accepted": 6760,
+      "new": 106,
+      "dominated": 6654,
+      "byCut": {
+        "3": 5,
+        "4": 65,
+        "5": 1149,
+        "6": 24514
+      },
+      "stopped": "time cap",
+      "complete": false,
+      "zero": null,
+      "hallHits": 27596312,
+      "hallMisses": 18784683,
+      "index": {
+        "queries": 4779,
+        "postings": 50621,
+        "variantChecks": 50621,
+        "indexedVariants": 25733,
+        "indexedStates": 25733,
+        "histReject": 0,
+        "domainReject": 34888,
+        "searchNodes": 62666,
+        "wordVisits": 1186668,
+        "wordIntersections": 6813379,
+        "capacity": 65536
+      },
+      "internedSignatures": 66061
+    }
+  ],
+  "retire": {
+    "states": 25627,
+    "edges": 5058,
+    "verified": 5058,
+    "strictRawNonCover": 403,
+    "dead": 5058,
+    "byCut": {
+      "3": 1,
+      "4": 10,
+      "5": 208,
+      "6": 4839
+    },
+    "ms": 37954,
+    "index": {
+      "queries": 25627,
+      "postings": 847992,
+      "variantChecks": 822365,
+      "indexedVariants": 25627,
+      "indexedStates": 25627,
+      "histReject": 0,
+      "domainReject": 593868,
+      "searchNodes": 728336,
+      "wordVisits": 7903209,
+      "wordIntersections": 46802493,
+      "capacity": 65536
+    },
+    "maxChain": 5,
+    "audit": 5058
+  }
+}

@@ -1,0 +1,4 @@
+Python 3.14.7
+61 exact rational damage exponents, 1 through 10^-60
+exact avoidance count and endpoint bounds for 2^4 through 2^18 subcells
+PASS. No finite graph threshold inferred.

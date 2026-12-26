@@ -1,0 +1,56 @@
+{
+  "cuts": {
+    "fullMatchings": 11463,
+    "connected": 4282,
+    "zeroCuts": 1177,
+    "oneCuts": 2596
+  },
+  "witnesses": {
+    "systems": 11464,
+    "paths": 408941,
+    "noViolation": 10,
+    "maxStates": 64,
+    "long": [
+      {
+        "k": 10,
+        "min": 10,
+        "price": 59,
+        "gain": 2,
+        "selected": 10,
+        "peak": 10,
+        "transitions": 162,
+        "visits": 128
+      },
+      {
+        "k": 100,
+        "min": 100,
+        "price": 599,
+        "gain": 2,
+        "selected": 100,
+        "peak": 10,
+        "transitions": 1872,
+        "visits": 1478
+      },
+      {
+        "k": 1000,
+        "min": 1000,
+        "price": 5999,
+        "gain": 2,
+        "selected": 1000,
+        "peak": 10,
+        "transitions": 18972,
+        "visits": 14978
+      },
+      {
+        "k": 5000,
+        "min": 5000,
+        "price": 29999,
+        "gain": 2,
+        "selected": 5000,
+        "peak": 10,
+        "transitions": 94972,
+        "visits": 74978
+      }
+    ]
+  }
+}

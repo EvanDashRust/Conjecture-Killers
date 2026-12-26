@@ -207,6 +207,7 @@ Pass 168 **completes triangle-free carving width seven** (target lengths 3,4,8,1
 - [Pass 187 short physical menus and two-rail modular rigidity](Pass-187.md), [cycle menu control](ShortEarCycleMenus.js), [phase and complete path control](TwoRailPhaseMenus.js), [24,566 delta](CubicCarvingSix24566Delta.json), [24,982 delta](CubicCarvingSix24982Delta.json), [4,973 retirements](CubicSixRetire24982.json), [results](Pass187Results.json)
 - [Pass 187 addendum: exact entire two-rail spectrum by matching parity](Pass-187-Addendum.md), [full-spectrum control](TwoRailFullSpectrumControl.js), [audit](TwoRailFullSpectrumResults.json)
 - [Pass 188 nested trees, overlap and unbounded interactions](Pass-188.md), [rail-network controls](RailTreeOverlapControl.js), [connected-excursion chain](ConnectedExcursionChain.js), [exact chord frontier](ChordFrontierGcd.js), [bounded-span field scan](ChordSpanFieldControl.js), [25,030 delta](CubicCarvingSix25030Delta.json), [25,416 delta](CubicCarvingSix25416Delta.json), [results](Pass188Results.json)
+- [Pass 188 addendum: minimum connected modular witnesses](Pass-188-Addendum.md), [cut decomposition](ChordCutDecompositionControl.js), [modular witness DP](ChordResidueWitness.js), [receipts](ChordResidueWitnessResults.json)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

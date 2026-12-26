@@ -1,0 +1,132 @@
+{
+  "sockets": [
+    2,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    14,
+    16,
+    17
+  ],
+  "tables": [
+    {
+      "a": 4,
+      "b": 4,
+      "total": 200,
+      "closed": 190
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "total": 300,
+      "closed": 250
+    },
+    {
+      "a": 5,
+      "b": 5,
+      "total": 130,
+      "closed": 90
+    },
+    {
+      "a": 5,
+      "b": 6,
+      "total": 300,
+      "closed": 170
+    },
+    {
+      "a": 6,
+      "b": 6,
+      "total": 200,
+      "closed": 50
+    }
+  ],
+  "return7": [
+    [
+      2,
+      14
+    ],
+    [
+      6,
+      17
+    ],
+    [
+      7,
+      12
+    ],
+    [
+      8,
+      11
+    ],
+    [
+      9,
+      16
+    ]
+  ],
+  "return9": [
+    [
+      2,
+      11
+    ],
+    [
+      2,
+      16
+    ],
+    [
+      6,
+      12
+    ],
+    [
+      6,
+      16
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      7,
+      17
+    ],
+    [
+      8,
+      12
+    ],
+    [
+      8,
+      14
+    ],
+    [
+      9,
+      14
+    ],
+    [
+      9,
+      17
+    ]
+  ],
+  "compatible4Pairs": 10,
+  "crossFamiliesTested": 90,
+  "crossFamiliesAccepted": [],
+  "dreamer": {
+    "profiles": 900,
+    "full": 0,
+    "partial": 3360,
+    "counts": [
+      {
+        "color": 0,
+        "bigPairs": 5,
+        "profiles": 450,
+        "solutions": 0
+      },
+      {
+        "color": 1,
+        "bigPairs": 5,
+        "profiles": 450,
+        "solutions": 0
+      }
+    ]
+  }
+}

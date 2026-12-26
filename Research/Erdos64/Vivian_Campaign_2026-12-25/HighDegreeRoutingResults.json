@@ -1,0 +1,22 @@
+{
+  "systems": 200,
+  "starts": 27936,
+  "maxLoad": 15,
+  "maxLength": 7,
+  "lengthThreeFans": 6068,
+  "uniformFans": 5181,
+  "rerouted": 4234,
+  "example": {
+    "d": 161,
+    "t": 36,
+    "mixed": 162,
+    "pure": 26,
+    "maxLoad": 10,
+    "longest": 7,
+    "fan": 33,
+    "subset": 113,
+    "protected": 1,
+    "disjoint": 28,
+    "rerouted": 23
+  }
+}

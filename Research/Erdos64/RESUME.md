@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · a distance test and a separate parity change
+
+[Congruent sections](work/astra63/congruent_section_distance.md) proves \(n=O((1+u+|Y|)\log^2(2L))\) for terminal **distance** in a physical split section with all terminal lengths congruent modulo some \(g>2\). Here u counts internal marks, Y the exterior labels, L bounds simple paths plus two, and the stated star and order conditions apply. Fold a shared marked pole too, charge projected openings, bound the ordinary rigid bands and bypass the sole exceptional link at unary nonseries nodes. [Section parity](work/astra63/section_parity.md) obtains a separate parity change in the extended spine neighborhood. These are written deductions. The shared-pole and middle-band checks and parity mechanisms received a separate reading. No Lean replay.
+
+Use the two tests on the final sections after a polynomial-length split. Take one combined span per off-spine label, joining its two extreme starts. Recurse only for passages of large maximum and substantial distance. To get an actual integer interval, protect the neighborhood of a single parity flip while summing the other spectra. Check physical collisions and the base price across all levels.
+
+
 ## 26 December · no bounded terminal detour ratio at growing distance
 
 [Recursive saturation](work/astra63/recursive_saturation.md) rules out \(b=O(d)\) along a sequence of growing terminal distances in the embedded dyadic-free class of order at most N with at most \(C d^{1-\delta}\) damaged sites. It recurses inside large free ears only, accounts for lower-envelope errors at the leaves and pools the remaining split sections in one assembly. A linear interval on each extremizing pair would then force a dyadic in the folded return. This is a written proof with separate reading under the prior structural and computer-assisted inputs. No Lean replay. It gives no numerical cutoff for a finite minimum.

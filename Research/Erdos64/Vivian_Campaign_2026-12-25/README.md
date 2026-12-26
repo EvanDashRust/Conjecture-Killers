@@ -1,6 +1,6 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 157. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
+**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 158. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
 
 ## Recent external result (December 24)
 
@@ -44,6 +44,8 @@ Pass 155 independently verifies all 2,548,613 star candidates and 4,934 accepted
 Pass 156 verifies mixed ordinary treewidth-six completion families: 2,514 states for direct links, 947 for singleton connectors, 100 and four for three-port blocks with bounded attachment distance. The line-graph adjacent-edge pairing lemma enables virtual links through disjoint connector blocks in arbitrary exterior networks, with an exact routing-coverage and Hall-deficiency obstruction. Absorbing all legal root-edge subsets gives 16,851 residual signatures and compatible direct/connector families of 4,035/1,104 types with at least six roots, plus 2,634 direct-only single-heavy types and 873 single-heavy connector types subject to aggregate coverage. Thin cubic exterior paths give further necessary odd-component/isolated-vertex conditions. All remain conditional on actual rooted module supply in a true minimum host.
 
 Pass 157 supplies an exact add-only common-bag repair algorithm for scattered deficits and reproduces the general (triangles allowed) treewidth-four 6,742-state closure with 32-bit masks. The general rooted order bound is sharply 35; exact deficits ≤2 are impossible, deficit 3 has sharp order 15 and deficit 4 sharp order 30. A general three/four-pole direct mixture family of 91 signatures has dyadic transfer, and an exact smaller-pole substitution excludes one eight-site three-edge shore in a true minimum host. General treewidth-five search remains incomplete.
+
+Pass 158 proves exact interior-order rigidity in both complete rooted banks, establishes independently recounted sharp deficit/order spectra, and excludes 26 of 183 general rooted three/four-incidence port profiles via strictly smaller substitutes preserving all one/two-turn masks. For triangle-free width six, the exact five/six-incidence catalogue has 73 types; the sufficient smaller-replacement test eliminates none (sharp rooted size bounds 15/18 still hold). Global supply and higher-width cases remain open.
 
 ## Chronological working archive
 
@@ -126,6 +128,11 @@ Pass 157 supplies an exact add-only common-bag repair algorithm for scattered de
 - [Pass 157 general treewidth-four rooted bounds](Pass-157-General-Width-Addendum.md), [general closure](GeneralTreewidthProfiles.js), [rooted census](GeneralTreewidthFourRooted.js), [results](GeneralTreewidthFourRootResults.json), [sharp witnesses](GeneralTreewidthFourRootWitnesses.json)
 - [Pass 157 general pole mixed families](Pass-157-General-Pole-Addendum.md), [replay](GeneralTreewidthFourPoleFamilies.js), [results](GeneralTreewidthFourPoleFamilies.json)
 - [Pass 157 exact three-pole substitution](Pass-157-Three-Pole-Substitution-Addendum.md), [pair patterns](GeneralThreePoleDetailed.json)
+- [Pass 158 exact rooted order rigidity](Pass-158.md), [replay](RootedProfileOrderRigidity.js), [fixed vectors](RootedProfileOrderRigidityResults.json)
+- [Pass 158 general three/four-pole substitution](Pass-158-General-Four-Pole-Addendum.md), [replay](GeneralSmallPoleSubstitution.js), [catalogue/mappings](GeneralSmallPoleSubstitutionResults.json)
+- [Pass 158 complete rooted deficit spectrum](Pass-158-Deficit-Spectrum-Addendum.md), [literal replay](RootedDeficitSpectrumLiteral.js), [tables](RootedDeficitSpectrumResults.json), [attaining witnesses](RootedDeficitSpectrumWitnesses.json)
+- [Pass 158 five/six-incidence catalogue](Pass-158-Five-Six-Pole-Addendum.md), [replay](TriangleFreeTw6FiveSixPortProfiles.js), [data](TriangleFreeTw6FiveSixPortProfiles.json)
+- [Pass 158 remaining eight-pole small-replacement exclusion](Pass-158-Three-Pole-No-Small-Replacement.md)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

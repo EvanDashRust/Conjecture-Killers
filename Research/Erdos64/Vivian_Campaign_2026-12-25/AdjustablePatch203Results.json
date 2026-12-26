@@ -1,0 +1,6119 @@
+{
+  "parallel": {
+    "theta": 1220,
+    "thetaGood": 14,
+    "thetaMismatch": [],
+    "four": 2895,
+    "fourGood": 663,
+    "firstFour": [
+      [
+        1,
+        2,
+        4,
+        5
+      ],
+      [
+        1,
+        2,
+        5,
+        5
+      ],
+      [
+        1,
+        2,
+        4,
+        8
+      ],
+      [
+        1,
+        4,
+        5,
+        5
+      ],
+      [
+        1,
+        2,
+        4,
+        9
+      ],
+      [
+        1,
+        2,
+        5,
+        8
+      ],
+      [
+        1,
+        4,
+        5,
+        6
+      ],
+      [
+        2,
+        3,
+        4,
+        7
+      ],
+      [
+        1,
+        2,
+        4,
+        10
+      ],
+      [
+        1,
+        2,
+        5,
+        9
+      ],
+      [
+        1,
+        4,
+        6,
+        6
+      ],
+      [
+        1,
+        5,
+        5,
+        6
+      ],
+      [
+        2,
+        3,
+        4,
+        8
+      ],
+      [
+        1,
+        2,
+        4,
+        11
+      ],
+      [
+        1,
+        2,
+        5,
+        10
+      ],
+      [
+        1,
+        4,
+        5,
+        8
+      ],
+      [
+        2,
+        4,
+        5,
+        7
+      ],
+      [
+        1,
+        4,
+        5,
+        9
+      ],
+      [
+        1,
+        4,
+        6,
+        8
+      ],
+      [
+        1,
+        5,
+        5,
+        8
+      ],
+      [
+        2,
+        3,
+        4,
+        10
+      ],
+      [
+        2,
+        3,
+        7,
+        7
+      ],
+      [
+        1,
+        2,
+        4,
+        13
+      ],
+      [
+        1,
+        2,
+        5,
+        12
+      ],
+      [
+        1,
+        2,
+        8,
+        9
+      ],
+      [
+        1,
+        4,
+        6,
+        9
+      ],
+      [
+        1,
+        5,
+        6,
+        8
+      ],
+      [
+        2,
+        3,
+        4,
+        11
+      ],
+      [
+        2,
+        3,
+        7,
+        8
+      ],
+      [
+        2,
+        4,
+        5,
+        9
+      ],
+      [
+        1,
+        2,
+        5,
+        13
+      ],
+      [
+        1,
+        2,
+        8,
+        10
+      ],
+      [
+        1,
+        2,
+        9,
+        9
+      ],
+      [
+        1,
+        5,
+        5,
+        10
+      ],
+      [
+        1,
+        5,
+        6,
+        9
+      ],
+      [
+        2,
+        4,
+        7,
+        8
+      ],
+      [
+        1,
+        2,
+        8,
+        11
+      ],
+      [
+        1,
+        2,
+        9,
+        10
+      ],
+      [
+        1,
+        4,
+        6,
+        11
+      ],
+      [
+        1,
+        4,
+        8,
+        9
+      ],
+      [
+        2,
+        3,
+        7,
+        10
+      ],
+      [
+        3,
+        4,
+        7,
+        8
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        1,
+        2,
+        4,
+        16
+      ],
+      [
+        1,
+        2,
+        8,
+        12
+      ],
+      [
+        1,
+        2,
+        9,
+        11
+      ],
+      [
+        1,
+        2,
+        10,
+        10
+      ],
+      [
+        1,
+        4,
+        9,
+        9
+      ],
+      [
+        1,
+        5,
+        5,
+        12
+      ],
+      [
+        1,
+        5,
+        8,
+        9
+      ],
+      [
+        2,
+        3,
+        7,
+        11
+      ],
+      [
+        2,
+        3,
+        8,
+        10
+      ],
+      [
+        2,
+        4,
+        7,
+        10
+      ],
+      [
+        2,
+        4,
+        8,
+        9
+      ],
+      [
+        4,
+        5,
+        6,
+        8
+      ],
+      [
+        1,
+        2,
+        4,
+        17
+      ],
+      [
+        1,
+        2,
+        5,
+        16
+      ],
+      [
+        1,
+        2,
+        8,
+        13
+      ],
+      [
+        1,
+        2,
+        9,
+        12
+      ],
+      [
+        1,
+        2,
+        10,
+        11
+      ],
+      [
+        1,
+        4,
+        5,
+        14
+      ],
+      [
+        1,
+        4,
+        8,
+        11
+      ],
+      [
+        1,
+        5,
+        6,
+        12
+      ],
+      [
+        1,
+        5,
+        8,
+        10
+      ],
+      [
+        1,
+        6,
+        8,
+        9
+      ],
+      [
+        2,
+        4,
+        5,
+        13
+      ],
+      [
+        2,
+        4,
+        7,
+        11
+      ],
+      [
+        4,
+        5,
+        7,
+        8
+      ]
+    ],
+    "formMismatch": []
+  },
+  "rank3": {
+    "kernels": [
+      {
+        "name": "K4",
+        "k": 4,
+        "es": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "name": "double ladder",
+        "k": 4,
+        "es": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ]
+      },
+      {
+        "name": "doubled triangle",
+        "k": 3,
+        "es": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    ],
+    "records": [
+      {
+        "name": "K4",
+        "n": 4,
+        "assignments": 1,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      {
+        "name": "double ladder",
+        "n": 4,
+        "assignments": 1,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      {
+        "name": "doubled triangle",
+        "n": 4,
+        "assignments": 3,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      {
+        "name": "K4",
+        "n": 5,
+        "assignments": 6,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      {
+        "name": "double ladder",
+        "n": 5,
+        "assignments": 4,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      {
+        "name": "doubled triangle",
+        "n": 5,
+        "assignments": 8,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      {
+        "name": "K4",
+        "n": 6,
+        "assignments": 21,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      {
+        "name": "double ladder",
+        "n": 6,
+        "assignments": 12,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      {
+        "name": "doubled triangle",
+        "n": 6,
+        "assignments": 16,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      {
+        "name": "K4",
+        "n": 7,
+        "assignments": 56,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      {
+        "name": "double ladder",
+        "n": 7,
+        "assignments": 28,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      {
+        "name": "doubled triangle",
+        "n": 7,
+        "assignments": 30,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      {
+        "name": "K4",
+        "n": 8,
+        "assignments": 126,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      {
+        "name": "double ladder",
+        "n": 8,
+        "assignments": 58,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      {
+        "name": "doubled triangle",
+        "n": 8,
+        "assignments": 50,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      {
+        "name": "K4",
+        "n": 9,
+        "assignments": 252,
+        "valid": 12,
+        "good": 12,
+        "examples": [
+          [
+            1,
+            2,
+            2,
+            2,
+            3,
+            1
+          ],
+          [
+            1,
+            2,
+            2,
+            3,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            3,
+            2,
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "double ladder",
+        "n": 9,
+        "assignments": 108,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      {
+        "name": "doubled triangle",
+        "n": 9,
+        "assignments": 80,
+        "valid": 1,
+        "good": 1,
+        "examples": [
+          [
+            2,
+            3,
+            2,
+            3,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "K4",
+        "n": 10,
+        "assignments": 462,
+        "valid": 48,
+        "good": 36,
+        "examples": [
+          [
+            1,
+            1,
+            3,
+            4,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            3,
+            4,
+            2,
+            1
+          ],
+          [
+            1,
+            1,
+            4,
+            3,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "name": "double ladder",
+        "n": 10,
+        "assignments": 188,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      {
+        "name": "doubled triangle",
+        "n": 10,
+        "assignments": 120,
+        "valid": 2,
+        "good": 2,
+        "examples": [
+          [
+            2,
+            3,
+            3,
+            3,
+            1
+          ],
+          [
+            3,
+            3,
+            2,
+            3,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "K4",
+        "n": 11,
+        "assignments": 792,
+        "valid": 84,
+        "good": 72,
+        "examples": [
+          [
+            1,
+            1,
+            2,
+            4,
+            2,
+            3
+          ],
+          [
+            1,
+            1,
+            2,
+            4,
+            3,
+            2
+          ],
+          [
+            1,
+            1,
+            2,
+            5,
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "name": "double ladder",
+        "n": 11,
+        "assignments": 308,
+        "valid": 8,
+        "good": 2,
+        "examples": [
+          [
+            1,
+            5,
+            2,
+            3,
+            1,
+            1
+          ],
+          [
+            2,
+            3,
+            1,
+            5,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "doubled triangle",
+        "n": 11,
+        "assignments": 175,
+        "valid": 10,
+        "good": 3,
+        "examples": [
+          [
+            1,
+            5,
+            2,
+            3,
+            2
+          ],
+          [
+            2,
+            3,
+            1,
+            5,
+            2
+          ],
+          [
+            2,
+            4,
+            2,
+            4,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "K4",
+        "n": 12,
+        "assignments": 1287,
+        "valid": 150,
+        "good": 138,
+        "examples": [
+          [
+            1,
+            1,
+            1,
+            3,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            1,
+            4,
+            3,
+            4
+          ],
+          [
+            1,
+            1,
+            1,
+            4,
+            4,
+            3
+          ]
+        ]
+      },
+      {
+        "name": "double ladder",
+        "n": 12,
+        "assignments": 483,
+        "valid": 23,
+        "good": 10,
+        "examples": [
+          [
+            1,
+            5,
+            2,
+            3,
+            1,
+            2
+          ],
+          [
+            1,
+            5,
+            2,
+            3,
+            2,
+            1
+          ],
+          [
+            1,
+            5,
+            2,
+            4,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "doubled triangle",
+        "n": 12,
+        "assignments": 245,
+        "valid": 23,
+        "good": 8,
+        "examples": [
+          [
+            1,
+            5,
+            2,
+            3,
+            3
+          ],
+          [
+            1,
+            5,
+            2,
+            4,
+            2
+          ],
+          [
+            1,
+            5,
+            3,
+            4,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "K4",
+        "n": 13,
+        "assignments": 2002,
+        "valid": 344,
+        "good": 276,
+        "examples": [
+          [
+            1,
+            1,
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            1,
+            1,
+            3,
+            5,
+            4
+          ],
+          [
+            1,
+            1,
+            1,
+            4,
+            3,
+            5
+          ]
+        ]
+      },
+      {
+        "name": "double ladder",
+        "n": 13,
+        "assignments": 728,
+        "valid": 52,
+        "good": 20,
+        "examples": [
+          [
+            1,
+            4,
+            1,
+            5,
+            1,
+            3
+          ],
+          [
+            1,
+            4,
+            1,
+            5,
+            2,
+            2
+          ],
+          [
+            1,
+            4,
+            1,
+            5,
+            3,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "doubled triangle",
+        "n": 13,
+        "assignments": 336,
+        "valid": 35,
+        "good": 17,
+        "examples": [
+          [
+            1,
+            4,
+            1,
+            5,
+            4
+          ],
+          [
+            1,
+            5,
+            1,
+            4,
+            4
+          ],
+          [
+            1,
+            5,
+            1,
+            5,
+            3
+          ]
+        ]
+      },
+      {
+        "name": "K4",
+        "n": 14,
+        "assignments": 3003,
+        "valid": 774,
+        "good": 702,
+        "examples": [
+          [
+            1,
+            1,
+            1,
+            3,
+            5,
+            5
+          ],
+          [
+            1,
+            1,
+            1,
+            4,
+            4,
+            5
+          ],
+          [
+            1,
+            1,
+            1,
+            4,
+            5,
+            4
+          ]
+        ]
+      },
+      {
+        "name": "double ladder",
+        "n": 14,
+        "assignments": 1064,
+        "valid": 112,
+        "good": 48,
+        "examples": [
+          [
+            1,
+            4,
+            1,
+            5,
+            1,
+            4
+          ],
+          [
+            1,
+            4,
+            1,
+            5,
+            2,
+            3
+          ],
+          [
+            1,
+            4,
+            1,
+            5,
+            3,
+            2
+          ]
+        ]
+      },
+      {
+        "name": "doubled triangle",
+        "n": 14,
+        "assignments": 448,
+        "valid": 58,
+        "good": 26,
+        "examples": [
+          [
+            1,
+            4,
+            1,
+            5,
+            5
+          ],
+          [
+            1,
+            4,
+            1,
+            6,
+            4
+          ],
+          [
+            1,
+            5,
+            1,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "name": "K4",
+        "n": 15,
+        "assignments": 4368,
+        "valid": 1338,
+        "good": 1086,
+        "examples": [
+          [
+            1,
+            1,
+            1,
+            3,
+            4,
+            7
+          ],
+          [
+            1,
+            1,
+            1,
+            3,
+            7,
+            4
+          ],
+          [
+            1,
+            1,
+            1,
+            4,
+            3,
+            7
+          ]
+        ]
+      },
+      {
+        "name": "double ladder",
+        "n": 15,
+        "assignments": 1512,
+        "valid": 220,
+        "good": 100,
+        "examples": [
+          [
+            1,
+            4,
+            1,
+            6,
+            1,
+            4
+          ],
+          [
+            1,
+            4,
+            1,
+            6,
+            2,
+            3
+          ],
+          [
+            1,
+            4,
+            1,
+            6,
+            3,
+            2
+          ]
+        ]
+      },
+      {
+        "name": "doubled triangle",
+        "n": 15,
+        "assignments": 588,
+        "valid": 108,
+        "good": 46,
+        "examples": [
+          [
+            1,
+            4,
+            1,
+            6,
+            5
+          ],
+          [
+            1,
+            4,
+            2,
+            4,
+            6
+          ],
+          [
+            1,
+            4,
+            2,
+            7,
+            3
+          ]
+        ]
+      },
+      {
+        "name": "K4",
+        "n": 16,
+        "assignments": 6188,
+        "valid": 1845,
+        "good": 1530,
+        "examples": [
+          [
+            1,
+            1,
+            1,
+            3,
+            4,
+            8
+          ],
+          [
+            1,
+            1,
+            1,
+            3,
+            5,
+            7
+          ],
+          [
+            1,
+            1,
+            1,
+            3,
+            7,
+            5
+          ]
+        ]
+      },
+      {
+        "name": "double ladder",
+        "n": 16,
+        "assignments": 2100,
+        "valid": 352,
+        "good": 122,
+        "examples": [
+          [
+            1,
+            5,
+            2,
+            3,
+            1,
+            6
+          ],
+          [
+            1,
+            5,
+            2,
+            3,
+            2,
+            5
+          ],
+          [
+            1,
+            5,
+            2,
+            3,
+            3,
+            4
+          ]
+        ]
+      },
+      {
+        "name": "doubled triangle",
+        "n": 16,
+        "assignments": 756,
+        "valid": 164,
+        "good": 60,
+        "examples": [
+          [
+            1,
+            5,
+            2,
+            3,
+            7
+          ],
+          [
+            1,
+            5,
+            2,
+            4,
+            6
+          ],
+          [
+            1,
+            5,
+            2,
+            7,
+            3
+          ]
+        ]
+      },
+      {
+        "name": "K4",
+        "n": 17,
+        "assignments": 8568,
+        "valid": 2532,
+        "good": 2226,
+        "examples": [
+          [
+            1,
+            1,
+            2,
+            3,
+            3,
+            9
+          ],
+          [
+            1,
+            1,
+            2,
+            3,
+            4,
+            8
+          ],
+          [
+            1,
+            1,
+            2,
+            3,
+            6,
+            6
+          ]
+        ]
+      },
+      {
+        "name": "double ladder",
+        "n": 17,
+        "assignments": 2856,
+        "valid": 500,
+        "good": 200,
+        "examples": [
+          [
+            1,
+            4,
+            1,
+            5,
+            1,
+            7
+          ],
+          [
+            1,
+            4,
+            1,
+            5,
+            2,
+            6
+          ],
+          [
+            1,
+            4,
+            1,
+            5,
+            3,
+            5
+          ]
+        ]
+      },
+      {
+        "name": "doubled triangle",
+        "n": 17,
+        "assignments": 960,
+        "valid": 219,
+        "good": 86,
+        "examples": [
+          [
+            1,
+            4,
+            1,
+            5,
+            8
+          ],
+          [
+            1,
+            4,
+            1,
+            6,
+            7
+          ],
+          [
+            1,
+            4,
+            1,
+            8,
+            5
+          ]
+        ]
+      }
+    ]
+  },
+  "minimal": {
+    "rank3": {
+      "4:K4": {
+        "n": 4,
+        "name": "K4",
+        "assignments": 1,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      "4:double ladder": {
+        "n": 4,
+        "name": "double ladder",
+        "assignments": 1,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      "4:doubled triangle": {
+        "n": 4,
+        "name": "doubled triangle",
+        "assignments": 5,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      "4:four rails": {
+        "n": 4,
+        "name": "four rails",
+        "assignments": 10,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      "5:K4": {
+        "n": 5,
+        "name": "K4",
+        "assignments": 6,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      "5:double ladder": {
+        "n": 5,
+        "name": "double ladder",
+        "assignments": 6,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      "5:doubled triangle": {
+        "n": 5,
+        "name": "doubled triangle",
+        "assignments": 15,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      "5:four rails": {
+        "n": 5,
+        "name": "four rails",
+        "assignments": 20,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      "6:K4": {
+        "n": 6,
+        "name": "K4",
+        "assignments": 21,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      "6:double ladder": {
+        "n": 6,
+        "name": "double ladder",
+        "assignments": 21,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      "6:doubled triangle": {
+        "n": 6,
+        "name": "doubled triangle",
+        "assignments": 35,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      "6:four rails": {
+        "n": 6,
+        "name": "four rails",
+        "assignments": 35,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      "7:K4": {
+        "n": 7,
+        "name": "K4",
+        "assignments": 56,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      "7:double ladder": {
+        "n": 7,
+        "name": "double ladder",
+        "assignments": 56,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      "7:doubled triangle": {
+        "n": 7,
+        "name": "doubled triangle",
+        "assignments": 70,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      "7:four rails": {
+        "n": 7,
+        "name": "four rails",
+        "assignments": 56,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      "8:K4": {
+        "n": 8,
+        "name": "K4",
+        "assignments": 126,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      "8:double ladder": {
+        "n": 8,
+        "name": "double ladder",
+        "assignments": 126,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      "8:doubled triangle": {
+        "n": 8,
+        "name": "doubled triangle",
+        "assignments": 126,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      "8:four rails": {
+        "n": 8,
+        "name": "four rails",
+        "assignments": 84,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      "9:K4": {
+        "n": 9,
+        "name": "K4",
+        "assignments": 252,
+        "valid": 12,
+        "good": 12,
+        "examples": [
+          [
+            1,
+            2,
+            2,
+            2,
+            3,
+            1
+          ],
+          [
+            1,
+            2,
+            2,
+            3,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            3,
+            2,
+            2,
+            1
+          ],
+          [
+            1,
+            3,
+            2,
+            2,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            2,
+            2,
+            1,
+            3
+          ],
+          [
+            2,
+            1,
+            2,
+            3,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            3,
+            2,
+            1,
+            2
+          ],
+          [
+            2,
+            2,
+            1,
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            1,
+            1,
+            3,
+            2
+          ],
+          [
+            2,
+            3,
+            1,
+            1,
+            2,
+            2
+          ],
+          [
+            3,
+            1,
+            2,
+            2,
+            1,
+            2
+          ],
+          [
+            3,
+            2,
+            1,
+            1,
+            2,
+            2
+          ]
+        ]
+      },
+      "9:double ladder": {
+        "n": 9,
+        "name": "double ladder",
+        "assignments": 252,
+        "valid": 0,
+        "good": 0,
+        "examples": []
+      },
+      "9:doubled triangle": {
+        "n": 9,
+        "name": "doubled triangle",
+        "assignments": 210,
+        "valid": 4,
+        "good": 4,
+        "examples": [
+          [
+            2,
+            3,
+            2,
+            3,
+            1
+          ],
+          [
+            2,
+            3,
+            3,
+            2,
+            1
+          ],
+          [
+            3,
+            2,
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            2,
+            3,
+            2,
+            1
+          ]
+        ]
+      },
+      "9:four rails": {
+        "n": 9,
+        "name": "four rails",
+        "assignments": 120,
+        "valid": 4,
+        "good": 0,
+        "examples": [
+          [
+            2,
+            3,
+            3,
+            3
+          ],
+          [
+            3,
+            2,
+            3,
+            3
+          ],
+          [
+            3,
+            3,
+            2,
+            3
+          ],
+          [
+            3,
+            3,
+            3,
+            2
+          ]
+        ]
+      }
+    },
+    "extras": [],
+    "cubic": {},
+    "total": 0
+  },
+  "rank4Kernels": {
+    "n": 6,
+    "raw": 550,
+    "unique": [
+      {
+        "key": "000120111210000",
+        "es": [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ]
+      },
+      {
+        "key": "000120120201000",
+        "es": [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            5
+          ]
+        ]
+      },
+      {
+        "key": "000121101110100",
+        "es": [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      },
+      {
+        "key": "001110111111000",
+        "es": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ]
+        ]
+      },
+      {
+        "key": "001111011101100",
+        "es": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  "rank4": [
+    {
+      "n": 6,
+      "key": "000120111210000",
+      "assignments": 1,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 6,
+      "key": "000120120201000",
+      "assignments": 1,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 6,
+      "key": "000121101110100",
+      "assignments": 1,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 6,
+      "key": "001110111111000",
+      "assignments": 1,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 6,
+      "key": "001111011101100",
+      "assignments": 1,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 7,
+      "key": "000120111210000",
+      "assignments": 7,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 7,
+      "key": "000120120201000",
+      "assignments": 6,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 7,
+      "key": "000121101110100",
+      "assignments": 8,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 7,
+      "key": "001110111111000",
+      "assignments": 9,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 7,
+      "key": "001111011101100",
+      "assignments": 9,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 8,
+      "key": "000120111210000",
+      "assignments": 30,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 8,
+      "key": "000120120201000",
+      "assignments": 24,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 8,
+      "key": "000121101110100",
+      "assignments": 37,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 8,
+      "key": "001110111111000",
+      "assignments": 45,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 8,
+      "key": "001111011101100",
+      "assignments": 45,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 9,
+      "key": "000120111210000",
+      "assignments": 98,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 9,
+      "key": "000120120201000",
+      "assignments": 74,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 9,
+      "key": "000121101110100",
+      "assignments": 128,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 9,
+      "key": "001110111111000",
+      "assignments": 165,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 9,
+      "key": "001111011101100",
+      "assignments": 165,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 10,
+      "key": "000120111210000",
+      "assignments": 269,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 10,
+      "key": "000120120201000",
+      "assignments": 195,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 10,
+      "key": "000121101110100",
+      "assignments": 367,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 10,
+      "key": "001110111111000",
+      "assignments": 495,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 10,
+      "key": "001111011101100",
+      "assignments": 495,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 11,
+      "key": "000120111210000",
+      "assignments": 651,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 11,
+      "key": "000120120201000",
+      "assignments": 456,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 11,
+      "key": "000121101110100",
+      "assignments": 920,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 11,
+      "key": "001110111111000",
+      "assignments": 1287,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 11,
+      "key": "001111011101100",
+      "assignments": 1287,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 12,
+      "key": "000120111210000",
+      "assignments": 1432,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 12,
+      "key": "000120120201000",
+      "assignments": 976,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 12,
+      "key": "000121101110100",
+      "assignments": 2083,
+      "valid": 2,
+      "good": 2,
+      "badExamples": [],
+      "examples": [
+        [
+          1,
+          1,
+          4,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          1,
+          4,
+          2,
+          1,
+          1,
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "n": 12,
+      "key": "001110111111000",
+      "assignments": 3003,
+      "valid": 78,
+      "good": 78,
+      "badExamples": [],
+      "examples": [
+        [
+          1,
+          1,
+          1,
+          1,
+          2,
+          3,
+          2,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3,
+          2,
+          2,
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "n": 12,
+      "key": "001111011101100",
+      "assignments": 3003,
+      "valid": 54,
+      "good": 54,
+      "badExamples": [],
+      "examples": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          1,
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "n": 13,
+      "key": "000120111210000",
+      "assignments": 2920,
+      "valid": 6,
+      "good": 6,
+      "badExamples": [],
+      "examples": [
+        [
+          1,
+          2,
+          3,
+          1,
+          1,
+          1,
+          2,
+          3,
+          2
+        ],
+        [
+          1,
+          2,
+          3,
+          1,
+          1,
+          1,
+          3,
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "n": 13,
+      "key": "000120120201000",
+      "assignments": 1944,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 13,
+      "key": "000121101110100",
+      "assignments": 4352,
+      "valid": 22,
+      "good": 20,
+      "badExamples": [
+        {
+          "ls": [
+            1,
+            1,
+            4,
+            1,
+            1,
+            1,
+            3,
+            2,
+            2
+          ],
+          "bad": [
+            1,
+            4
+          ],
+          "g": 3
+        },
+        {
+          "ls": [
+            1,
+            1,
+            4,
+            2,
+            2,
+            1,
+            3,
+            1,
+            1
+          ],
+          "bad": [
+            1,
+            4
+          ],
+          "g": 3
+        }
+      ],
+      "examples": [
+        [
+          1,
+          1,
+          4,
+          1,
+          1,
+          2,
+          3,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          4,
+          1,
+          1,
+          2,
+          3,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "n": 13,
+      "key": "001110111111000",
+      "assignments": 6435,
+      "valid": 144,
+      "good": 144,
+      "badExamples": [],
+      "examples": [
+        [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          3,
+          1,
+          4
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          3,
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "n": 13,
+      "key": "001111011101100",
+      "assignments": 6435,
+      "valid": 120,
+      "good": 120,
+      "badExamples": [],
+      "examples": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          5
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          1,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "n": 14,
+      "key": "000120111210000",
+      "assignments": 5598,
+      "valid": 30,
+      "good": 28,
+      "badExamples": [
+        {
+          "ls": [
+            1,
+            1,
+            4,
+            1,
+            3,
+            1,
+            1,
+            4,
+            1
+          ],
+          "bad": [
+            1,
+            4
+          ],
+          "g": 3
+        },
+        {
+          "ls": [
+            1,
+            3,
+            3,
+            1,
+            1,
+            1,
+            3,
+            3,
+            1
+          ],
+          "bad": [
+            0,
+            4
+          ],
+          "g": 4
+        }
+      ],
+      "examples": [
+        [
+          1,
+          1,
+          4,
+          1,
+          1,
+          3,
+          2,
+          3,
+          1
+        ],
+        [
+          1,
+          2,
+          3,
+          1,
+          1,
+          1,
+          1,
+          4,
+          3
+        ]
+      ]
+    },
+    {
+      "n": 14,
+      "key": "000120120201000",
+      "assignments": 3654,
+      "valid": 0,
+      "good": 0,
+      "badExamples": [],
+      "examples": []
+    },
+    {
+      "n": 14,
+      "key": "000121101110100",
+      "assignments": 8518,
+      "valid": 102,
+      "good": 94,
+      "badExamples": [
+        {
+          "ls": [
+            1,
+            1,
+            4,
+            1,
+            1,
+            2,
+            3,
+            2,
+            2
+          ],
+          "bad": [
+            0,
+            9
+          ],
+          "g": 3
+        },
+        {
+          "ls": [
+            1,
+            1,
+            4,
+            2,
+            2,
+            2,
+            3,
+            1,
+            1
+          ],
+          "bad": [
+            0,
+            11
+          ],
+          "g": 3
+        }
+      ],
+      "examples": [
+        [
+          1,
+          1,
+          4,
+          1,
+          1,
+          2,
+          4,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          4,
+          1,
+          1,
+          2,
+          4,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "n": 14,
+      "key": "001110111111000",
+      "assignments": 12870,
+      "valid": 810,
+      "good": 810,
+      "badExamples": [],
+      "examples": [
+        [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          5
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "n": 14,
+      "key": "001111011101100",
+      "assignments": 12870,
+      "valid": 474,
+      "good": 474,
+      "badExamples": [],
+      "examples": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          3,
+          5
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          3,
+          1,
+          5
+        ]
+      ]
+    },
+    {
+      "n": 15,
+      "key": "000120111210000",
+      "assignments": 10194,
+      "valid": 113,
+      "good": 97,
+      "badExamples": [
+        {
+          "ls": [
+            1,
+            1,
+            4,
+            1,
+            2,
+            2,
+            3,
+            3,
+            1
+          ],
+          "bad": [
+            0,
+            1
+          ],
+          "g": 3
+        },
+        {
+          "ls": [
+            1,
+            1,
+            4,
+            1,
+            3,
+            1,
+            1,
+            4,
+            2
+          ],
+          "bad": [
+            1,
+            2
+          ],
+          "g": 3
+        }
+      ],
+      "examples": [
+        [
+          1,
+          1,
+          4,
+          1,
+          1,
+          3,
+          2,
+          3,
+          2
+        ],
+        [
+          1,
+          1,
+          4,
+          1,
+          1,
+          3,
+          2,
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "n": 15,
+      "key": "000120120201000",
+      "assignments": 6540,
+      "valid": 2,
+      "good": 1,
+      "badExamples": [
+        {
+          "ls": [
+            1,
+            1,
+            4,
+            1,
+            1,
+            4,
+            1,
+            4,
+            1
+          ],
+          "bad": [
+            0,
+            3
+          ],
+          "g": 3
+        }
+      ],
+      "examples": [
+        [
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          2,
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "n": 15,
+      "key": "000121101110100",
+      "assignments": 15792,
+      "valid": 376,
+      "good": 358,
+      "badExamples": [
+        {
+          "ls": [
+            1,
+            2,
+            3,
+            1,
+            1,
+            3,
+            3,
+            2,
+            2
+          ],
+          "bad": [
+            6,
+            9
+          ],
+          "g": 3
+        },
+        {
+          "ls": [
+            1,
+            2,
+            3,
+            2,
+            2,
+            3,
+            3,
+            1,
+            1
+          ],
+          "bad": [
+            6,
+            11
+          ],
+          "g": 3
+        }
+      ],
+      "examples": [
+        [
+          1,
+          1,
+          4,
+          1,
+          1,
+          1,
+          4,
+          2,
+          3
+        ],
+        [
+          1,
+          1,
+          4,
+          1,
+          1,
+          1,
+          4,
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "n": 15,
+      "key": "001110111111000",
+      "assignments": 24310,
+      "valid": 2220,
+      "good": 2220,
+      "badExamples": [],
+      "examples": [
+        [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          6,
+          3
+        ]
+      ]
+    },
+    {
+      "n": 15,
+      "key": "001111011101100",
+      "assignments": 24310,
+      "valid": 1547,
+      "good": 1532,
+      "badExamples": [
+        {
+          "ls": [
+            1,
+            1,
+            2,
+            3,
+            2,
+            2,
+            2,
+            2,
+            3
+          ],
+          "bad": [
+            0,
+            5
+          ],
+          "g": 3
+        },
+        {
+          "ls": [
+            1,
+            1,
+            2,
+            3,
+            3,
+            1,
+            3,
+            1,
+            3
+          ],
+          "bad": [
+            0,
+            5
+          ],
+          "g": 3
+        }
+      ],
+      "examples": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          3,
+          7
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          6,
+          4
+        ]
+      ]
+    },
+    {
+      "n": 16,
+      "key": "000120111210000",
+      "assignments": 17772,
+      "valid": 286,
+      "good": 235,
+      "badExamples": [
+        {
+          "ls": [
+            1,
+            1,
+            4,
+            1,
+            2,
+            2,
+            1,
+            4,
+            3
+          ],
+          "bad": [
+            0,
+            1
+          ],
+          "g": 3
+        },
+        {
+          "ls": [
+            1,
+            1,
+            4,
+            1,
+            2,
+            3,
+            1,
+            4,
+            2
+          ],
+          "bad": [
+            1,
+            15
+          ],
+          "g": 3
+        }
+      ],
+      "examples": [
+        [
+          1,
+          1,
+          4,
+          1,
+          1,
+          3,
+          3,
+          3,
+          2
+        ],
+        [
+          1,
+          1,
+          4,
+          1,
+          1,
+          3,
+          3,
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "n": 16,
+      "key": "000120120201000",
+      "assignments": 11232,
+      "valid": 27,
+      "good": 12,
+      "badExamples": [
+        {
+          "ls": [
+            1,
+            1,
+            4,
+            1,
+            1,
+            4,
+            2,
+            4,
+            1
+          ],
+          "bad": [
+            2,
+            15
+          ],
+          "g": 3
+        },
+        {
+          "ls": [
+            1,
+            1,
+            4,
+            1,
+            2,
+            3,
+            2,
+            3,
+            2
+          ],
+          "bad": [
+            9,
+            12
+          ],
+          "g": 3
+        }
+      ],
+      "examples": [
+        [
+          1,
+          1,
+          4,
+          2,
+          2,
+          3,
+          2,
+          3,
+          1
+        ],
+        [
+          1,
+          2,
+          3,
+          1,
+          1,
+          4,
+          2,
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "n": 16,
+      "key": "000121101110100",
+      "assignments": 27966,
+      "valid": 1082,
+      "good": 1010,
+      "badExamples": [
+        {
+          "ls": [
+            1,
+            1,
+            4,
+            1,
+            1,
+            1,
+            3,
+            2,
+            5
+          ],
+          "bad": [
+            1,
+            4
+          ],
+          "g": 3
+        },
+        {
+          "ls": [
+            1,
+            1,
+            4,
+            1,
+            1,
+            1,
+            3,
+            5,
+            2
+          ],
+          "bad": [
+            1,
+            4
+          ],
+          "g": 3
+        }
+      ],
+      "examples": [
+        [
+          1,
+          1,
+          4,
+          1,
+          1,
+          1,
+          5,
+          2,
+          3
+        ],
+        [
+          1,
+          1,
+          4,
+          1,
+          1,
+          1,
+          5,
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "n": 16,
+      "key": "001110111111000",
+      "assignments": 43758,
+      "valid": 3276,
+      "good": 3276,
+      "badExamples": [],
+      "examples": [
+        [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          3,
+          7
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          7,
+          3
+        ]
+      ]
+    },
+    {
+      "n": 16,
+      "key": "001111011101100",
+      "assignments": 43758,
+      "valid": 3858,
+      "good": 3837,
+      "badExamples": [
+        {
+          "ls": [
+            1,
+            1,
+            1,
+            4,
+            3,
+            1,
+            3,
+            1,
+            4
+          ],
+          "bad": [
+            0,
+            5
+          ],
+          "g": 4
+        },
+        {
+          "ls": [
+            1,
+            2,
+            1,
+            1,
+            5,
+            2,
+            1,
+            3,
+            3
+          ],
+          "bad": [
+            2,
+            3
+          ],
+          "g": 4
+        }
+      ],
+      "examples": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          3,
+          8
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          7,
+          4
+        ]
+      ]
+    }
+  ],
+  "audit": {
+    "small": [
+      {
+        "name": "K4",
+        "ls": [
+          1,
+          2,
+          2,
+          2,
+          3,
+          1
+        ],
+        "cycles": [
+          5,
+          6,
+          7,
+          9
+        ],
+        "good": true,
+        "gm": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "K4",
+        "ls": [
+          1,
+          2,
+          2,
+          3,
+          2,
+          1
+        ],
+        "cycles": [
+          5,
+          6,
+          7,
+          9
+        ],
+        "good": true,
+        "gm": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "K4",
+        "ls": [
+          1,
+          2,
+          3,
+          2,
+          2,
+          1
+        ],
+        "cycles": [
+          5,
+          6,
+          7,
+          9
+        ],
+        "good": true,
+        "gm": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "K4",
+        "ls": [
+          1,
+          3,
+          2,
+          2,
+          2,
+          1
+        ],
+        "cycles": [
+          5,
+          6,
+          7,
+          9
+        ],
+        "good": true,
+        "gm": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "K4",
+        "ls": [
+          2,
+          1,
+          2,
+          2,
+          1,
+          3
+        ],
+        "cycles": [
+          5,
+          6,
+          7,
+          9
+        ],
+        "good": true,
+        "gm": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "K4",
+        "ls": [
+          2,
+          1,
+          2,
+          3,
+          1,
+          2
+        ],
+        "cycles": [
+          5,
+          6,
+          7,
+          9
+        ],
+        "good": true,
+        "gm": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "K4",
+        "ls": [
+          2,
+          1,
+          3,
+          2,
+          1,
+          2
+        ],
+        "cycles": [
+          5,
+          6,
+          7,
+          9
+        ],
+        "good": true,
+        "gm": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "K4",
+        "ls": [
+          2,
+          2,
+          1,
+          1,
+          2,
+          3
+        ],
+        "cycles": [
+          5,
+          6,
+          7,
+          9
+        ],
+        "good": true,
+        "gm": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "K4",
+        "ls": [
+          2,
+          2,
+          1,
+          1,
+          3,
+          2
+        ],
+        "cycles": [
+          5,
+          6,
+          7,
+          9
+        ],
+        "good": true,
+        "gm": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "K4",
+        "ls": [
+          2,
+          3,
+          1,
+          1,
+          2,
+          2
+        ],
+        "cycles": [
+          5,
+          6,
+          7,
+          9
+        ],
+        "good": true,
+        "gm": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "K4",
+        "ls": [
+          3,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "cycles": [
+          5,
+          6,
+          7,
+          9
+        ],
+        "good": true,
+        "gm": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "K4",
+        "ls": [
+          3,
+          2,
+          1,
+          1,
+          2,
+          2
+        ],
+        "cycles": [
+          5,
+          6,
+          7,
+          9
+        ],
+        "good": true,
+        "gm": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "doubled triangle",
+        "ls": [
+          2,
+          3,
+          2,
+          3,
+          1
+        ],
+        "cycles": [
+          5,
+          6,
+          7
+        ],
+        "good": true,
+        "gm": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "doubled triangle",
+        "ls": [
+          2,
+          3,
+          3,
+          2,
+          1
+        ],
+        "cycles": [
+          5,
+          6,
+          7
+        ],
+        "good": true,
+        "gm": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "doubled triangle",
+        "ls": [
+          3,
+          2,
+          2,
+          3,
+          1
+        ],
+        "cycles": [
+          5,
+          6,
+          7
+        ],
+        "good": true,
+        "gm": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "doubled triangle",
+        "ls": [
+          3,
+          2,
+          3,
+          2,
+          1
+        ],
+        "cycles": [
+          5,
+          6,
+          7
+        ],
+        "good": true,
+        "gm": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "four rails",
+        "ls": [
+          2,
+          3,
+          3,
+          3
+        ],
+        "cycles": [
+          5,
+          6
+        ],
+        "good": false,
+        "gm": [
+          [
+            0,
+            1,
+            3,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            3,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            3,
+            3,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "four rails",
+        "ls": [
+          3,
+          2,
+          3,
+          3
+        ],
+        "cycles": [
+          5,
+          6
+        ],
+        "good": false,
+        "gm": [
+          [
+            0,
+            1,
+            1,
+            1,
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            3,
+            3,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "four rails",
+        "ls": [
+          3,
+          3,
+          2,
+          3
+        ],
+        "cycles": [
+          5,
+          6
+        ],
+        "good": false,
+        "gm": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            3,
+            3,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "four rails",
+        "ls": [
+          3,
+          3,
+          3,
+          2
+        ],
+        "cycles": [
+          5,
+          6
+        ],
+        "good": false,
+        "gm": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            3,
+            3,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      }
+    ],
+    "rank4": [
+      {
+        "key": "000120111210000",
+        "valid": 6,
+        "good": 6,
+        "mismatches": 0
+      },
+      {
+        "key": "000120120201000",
+        "valid": 0,
+        "good": 0,
+        "mismatches": 0
+      },
+      {
+        "key": "000121101110100",
+        "valid": 24,
+        "good": 22,
+        "mismatches": 0
+      },
+      {
+        "key": "001110111111000",
+        "valid": 222,
+        "good": 222,
+        "mismatches": 0
+      },
+      {
+        "key": "001111011101100",
+        "valid": 174,
+        "good": 174,
+        "mismatches": 0
+      }
+    ],
+    "checked": 426
+  },
+  "weightedAudit": {
+    "total": 309002,
+    "results": [
+      {
+        "key": "000120111210000",
+        "n": 6,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "000120111210000",
+        "n": 7,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "000120111210000",
+        "n": 8,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "000120111210000",
+        "n": 9,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "000120111210000",
+        "n": 10,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "000120111210000",
+        "n": 11,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "000120111210000",
+        "n": 12,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "000120111210000",
+        "n": 13,
+        "valid": 6,
+        "expected": 6,
+        "match": true
+      },
+      {
+        "key": "000120111210000",
+        "n": 14,
+        "valid": 30,
+        "expected": 30,
+        "match": true
+      },
+      {
+        "key": "000120111210000",
+        "n": 15,
+        "valid": 113,
+        "expected": 113,
+        "match": true
+      },
+      {
+        "key": "000120111210000",
+        "n": 16,
+        "valid": 286,
+        "expected": 286,
+        "match": true
+      },
+      {
+        "key": "000120120201000",
+        "n": 6,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "000120120201000",
+        "n": 7,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "000120120201000",
+        "n": 8,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "000120120201000",
+        "n": 9,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "000120120201000",
+        "n": 10,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "000120120201000",
+        "n": 11,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "000120120201000",
+        "n": 12,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "000120120201000",
+        "n": 13,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "000120120201000",
+        "n": 14,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "000120120201000",
+        "n": 15,
+        "valid": 2,
+        "expected": 2,
+        "match": true
+      },
+      {
+        "key": "000120120201000",
+        "n": 16,
+        "valid": 27,
+        "expected": 27,
+        "match": true
+      },
+      {
+        "key": "000121101110100",
+        "n": 6,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "000121101110100",
+        "n": 7,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "000121101110100",
+        "n": 8,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "000121101110100",
+        "n": 9,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "000121101110100",
+        "n": 10,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "000121101110100",
+        "n": 11,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "000121101110100",
+        "n": 12,
+        "valid": 2,
+        "expected": 2,
+        "match": true
+      },
+      {
+        "key": "000121101110100",
+        "n": 13,
+        "valid": 22,
+        "expected": 22,
+        "match": true
+      },
+      {
+        "key": "000121101110100",
+        "n": 14,
+        "valid": 102,
+        "expected": 102,
+        "match": true
+      },
+      {
+        "key": "000121101110100",
+        "n": 15,
+        "valid": 376,
+        "expected": 376,
+        "match": true
+      },
+      {
+        "key": "000121101110100",
+        "n": 16,
+        "valid": 1082,
+        "expected": 1082,
+        "match": true
+      },
+      {
+        "key": "001110111111000",
+        "n": 6,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "001110111111000",
+        "n": 7,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "001110111111000",
+        "n": 8,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "001110111111000",
+        "n": 9,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "001110111111000",
+        "n": 10,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "001110111111000",
+        "n": 11,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "001110111111000",
+        "n": 12,
+        "valid": 78,
+        "expected": 78,
+        "match": true
+      },
+      {
+        "key": "001110111111000",
+        "n": 13,
+        "valid": 144,
+        "expected": 144,
+        "match": true
+      },
+      {
+        "key": "001110111111000",
+        "n": 14,
+        "valid": 810,
+        "expected": 810,
+        "match": true
+      },
+      {
+        "key": "001110111111000",
+        "n": 15,
+        "valid": 2220,
+        "expected": 2220,
+        "match": true
+      },
+      {
+        "key": "001110111111000",
+        "n": 16,
+        "valid": 3276,
+        "expected": 3276,
+        "match": true
+      },
+      {
+        "key": "001111011101100",
+        "n": 6,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "001111011101100",
+        "n": 7,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "001111011101100",
+        "n": 8,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "001111011101100",
+        "n": 9,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "001111011101100",
+        "n": 10,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "001111011101100",
+        "n": 11,
+        "valid": 0,
+        "expected": 0,
+        "match": true
+      },
+      {
+        "key": "001111011101100",
+        "n": 12,
+        "valid": 54,
+        "expected": 54,
+        "match": true
+      },
+      {
+        "key": "001111011101100",
+        "n": 13,
+        "valid": 120,
+        "expected": 120,
+        "match": true
+      },
+      {
+        "key": "001111011101100",
+        "n": 14,
+        "valid": 474,
+        "expected": 474,
+        "match": true
+      },
+      {
+        "key": "001111011101100",
+        "n": 15,
+        "valid": 1547,
+        "expected": 1547,
+        "match": true
+      },
+      {
+        "key": "001111011101100",
+        "n": 16,
+        "valid": 3858,
+        "expected": 3858,
+        "match": true
+      }
+    ]
+  }
+}

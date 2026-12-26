@@ -1,0 +1,98 @@
+[
+  {
+    "b": 26,
+    "kind": "two",
+    "stats": {
+      "b": 26,
+      "kind": "two",
+      "calls": 72954,
+      "leaves": 40371,
+      "chords": 72953,
+      "tripods": 0,
+      "depth": 10,
+      "order": 27,
+      "pairs": 9506183,
+      "literal": 0,
+      "degreeReject": 658,
+      "singletonRepair": 0,
+      "frozenReject": 77,
+      "orderRejectedMoves": 0,
+      "maskLimitedAudit": 74267
+    },
+    "pending": [],
+    "done": true,
+    "ms": 58956
+  },
+  {
+    "b": 25,
+    "kind": "two",
+    "stats": {
+      "b": 25,
+      "kind": "two",
+      "calls": 157766,
+      "leaves": 98845,
+      "chords": 123417,
+      "tripods": 34348,
+      "depth": 11,
+      "order": 27,
+      "pairs": 21679866,
+      "literal": 0,
+      "degreeReject": 1128,
+      "singletonRepair": 0,
+      "frozenReject": 68,
+      "orderRejectedMoves": 0,
+      "maskLimitedAudit": 169373
+    },
+    "pending": [],
+    "done": true,
+    "ms": 8421
+  },
+  {
+    "b": 24,
+    "kind": "two",
+    "stats": {
+      "b": 24,
+      "kind": "two",
+      "calls": 270780,
+      "leaves": 184555,
+      "chords": 165232,
+      "tripods": 105547,
+      "depth": 10,
+      "order": 27,
+      "pairs": 30783345,
+      "literal": 0,
+      "degreeReject": 1461,
+      "singletonRepair": 0,
+      "frozenReject": 67,
+      "orderRejectedMoves": 0,
+      "maskLimitedAudit": 240494
+    },
+    "pending": [],
+    "done": true,
+    "ms": 68275
+  },
+  {
+    "b": 23,
+    "kind": "two",
+    "stats": {
+      "b": 23,
+      "kind": "two",
+      "calls": 339672,
+      "leaves": 244492,
+      "chords": 171609,
+      "tripods": 168062,
+      "depth": 10,
+      "order": 27,
+      "pairs": 34233787,
+      "literal": 0,
+      "degreeReject": 1321,
+      "singletonRepair": 0,
+      "frozenReject": 87,
+      "orderRejectedMoves": 189318,
+      "maskLimitedAudit": 267451
+    },
+    "pending": [],
+    "done": true,
+    "ms": 69178
+  }
+]

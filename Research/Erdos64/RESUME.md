@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · Physical adjustments using arbitrary bounded returns
+
+**[Restart here for the bounded returns checkpoint](work/astra63/BoundedReturnsHandoff.md)**. [Distant unit edges](work/astra63/remote_unit.md) · [nearby chords](work/astra63/nearby_chords.md) · [off-packing labels](work/astra63/off_packing_fold.md) · [arbitrary bounded prices](work/astra63/bounded_remote.md) · [bounded patterns](work/astra63/bounded_patterns.md). A common fold works on bounded physical neighborhoods of the packing under the stated decoration hypotheses, even at unrelated prices. The [Lean arithmetic file](work/astra63/TwoSpectrumParity.lean) now includes a rule for a run at an unknown position. The graph steps are written deductions, including substantial earlier dependencies. No unrestricted proof or certified counterexample.
+
 ## 26 December · Exact hits from two spectra and outside adjustments
 
 **[Restart here for the physical interval checkpoint](work/astra63/PhysicalIntervalsHandoff.md)**. [Audit and correction](work/astra63/return_gap_audit.md) · [two-spectrum parity](work/astra63/two_spectrum_parity.md) · [physical intervals](work/astra63/physical_intervals.md) · [neighboring weak pieces](work/astra63/adjacent_weak.md). Two ordinary gaps and one adjustable parity can suffice. Private short switches, even with distant tips, force an actual dyadic under the routing hypotheses. On the packing the neighboring-entry test now permits unrelated prices and labels. Only the finite integer lemma has a new [Lean proof](work/astra63/TwoSpectrumParity.lean). Other results are written deductions under the earlier inputs, with [finite local checks](work/astra63/check_physical_intervals.txt). The general linkage, embedded hypotheses and finite-minimum obstruction remain open.

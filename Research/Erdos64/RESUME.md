@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · Forbidding one specified edge in every simultaneous test
+
+[Single avoidance](work/astra63/signed_single_avoidance.md) gives one fractional family of balanced simple circuits with edge load at most 6375 that pays at least one for **every feasible binary linear test with any one forbidden edge**. This includes each individually possible trivalent turn and a use test with one distant conflict. [Terminal disagreement](work/astra63/terminal_disagreement.md) keeps two opposite-colored odd columns connected in an induced subgraph omitting the designated column with probability at least 1/64. Written proofs with independent reading and separate [finite checks](work/astra63/terminal_disagreement_check.txt) of the two-forest and partition steps. No Lean verification.
+
+A trivalent turn in a simple 3-connected graph fails exactly when the sign functional equals the coordinate of an edge used in that turn. In an ordinary cubic 3-connected graph every turn is on a simple even cycle. The weighted implication requires independent physical changes covering the needed grid. It does not give usable gain at a bare vertex. Seek activation by testing one track while disabling a competing track, and bound the residual case when all arms are long relative to the attainable adjustment or the exposed graph loses connectivity.
+
+
 ## 26 December · The internal degree condition survives all endpoint rotations
 
 [Rotation barrier](work/astra63/rotation_barrier.md) constructs arbitrarily large dyadic-free graphs on \(18+504a\) vertices for powers of two \(a\ge16\), in which **every endpoint of every longest path has degree three**. Even adding the common-apex 3-connectivity test and spacing the \(72a\) degree-two sites at distance at least five does not suffice. The construction has actual bivalents and is not a counterexample to #64. Written proof and separate check, with a [replay](work/astra63/rotation_verify.py) of the small path table and all 618 skeleton cycles. No Lean replay.

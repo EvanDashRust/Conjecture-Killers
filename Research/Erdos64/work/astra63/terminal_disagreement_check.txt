@@ -1,0 +1,13 @@
+forests 2 connected labeled graphs 1 holes 2
+forests 3 connected labeled graphs 4 holes 12
+forests 4 connected labeled graphs 38 holes 152
+forests 5 connected labeled graphs 728 holes 3640
+forests 6 connected labeled graphs 26704 holes 160224
+tree 2 shapes 1 eligible colorings with hole 0 minimum favorite fraction 1/1
+tree 3 shapes 2 eligible colorings with hole 11 minimum favorite fraction 1/1
+tree 4 shapes 4 eligible colorings with hole 174 minimum favorite fraction 1/2
+tree 5 shapes 9 eligible colorings with hole 2068 minimum favorite fraction 1/2
+tree 6 shapes 20 eligible colorings with hole 20181 minimum favorite fraction 1/2
+tree 7 shapes 48 eligible colorings with hole 192182 minimum favorite fraction 1/2
+tree 8 shapes 115 eligible colorings with hole 1711389 minimum favorite fraction 1/2
+tree 9 shapes 286 eligible colorings with hole 15152973 minimum favorite fraction 1/2

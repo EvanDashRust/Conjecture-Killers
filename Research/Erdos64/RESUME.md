@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · Third-arm costs on physical cycles
+
+[Center arm charge](work/astra63/center_arm_charge.md) uses two sections around each retained rank. A cycle through the central arm has a single traversed member of exactly one matched pair of half-rails. Thus the gains of **all** its arms are available independently. The signed cycle theorem bounds the sum of their positive scores \(b-2a+v-2u\), allowing gaps up to \(v-u+2\) in the fixed-parity arm menu and all even gains \([u,v]\) in a rail. Inactive exceptions cost at most two per source interval plus twice the path count. This works at repeated labels on the packing. Written argument separately checked.
+
+In particular for the rich-rung matched ladders remaining in [thin traversals](work/astra63/thin_traversals.md), the test costs \(O_K(m/\log^{30}(2D))\) ranks even with one parity. The residual third arms have no short private passage to any usable label at scale \(D^2/\log^{30}D\). The obstruction requires long **access** as well as insufficient interpolation. Next test whether very long exits supply several adjustable sections through a common smaller-scale passage, or force a long cycle in a graph of actual target labels. No claim of a general cut reduction.
+
+
 ## 26 December · Simultaneous tests for balanced **simple** cycles
 
 [Arbitrary signed graph](work/astra63/signed_graph_cover.md) constructs one fractional family of balanced simple cycles of edge load at most 33. It gives weight at least one to **every** binary linear test for which some balanced cycle tests one, counting independently for each test. This includes using exactly one of two rails. Two trees suffice to restore all necessary connections across even pivots. The [path version](work/astra63/signed_path_cover.md) gives load at most 28 by intervals. [Active rail charge](work/astra63/active_rail_charge.md) bounds the total available even gain of all active pairs at arbitrary scales on a physical path with private triggers. It specifies when the ladder menus suffice. [Overlapping ladders](work/astra63/overlapping_ladders.md) gives a separate large-bin bound and a controlled merge across scales in optimal packings. Written arguments with separate review, no Lean replay. Finite tests of the two-tree and mixed-gap steps only are linked in the proofs.

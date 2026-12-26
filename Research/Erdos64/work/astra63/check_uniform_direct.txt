@@ -1,0 +1,5 @@
+length two, rank 38 nonempty candidates 47 independent 0
+length four, branches 4 systems 20425 by odd component count {2: 36, 4: 1150, 6: 6770, 8: 10331, 10: 1974, 12: 164}
+length four, branches 5 systems 871440 by odd component count {2: 2472, 4: 55674, 6: 258252, 8: 362342, 10: 161988, 12: 28844, 14: 1868}
+length four, branches 6 systems 38373 by odd component count {2: 48, 4: 1130, 6: 6245, 8: 12784, 10: 11220, 12: 5568, 14: 1211, 16: 158, 18: 9}
+length four, branches 7 systems 697026 by odd component count {2: 344, 4: 10388, 6: 73740, 8: 187892, 10: 217736, 12: 139702, 14: 53496, 16: 11760, 18: 1804, 20: 164}

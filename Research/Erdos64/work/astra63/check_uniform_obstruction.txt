@@ -1,0 +1,16 @@
+K4 positive controls passed for both lengths, costs 0 and 1
+F connectivity >= 2 C3..C8 counts (0, 0, 4, 8, 10, 0) C16 verified
+F plus a common neighbor of all three ports is 3-connected
+F length 2 states 4 zero-cost words ['000'] required opposite words absent []
+F length 4 states 76 zero-cost words ['000', '121', '142', '211', '220', '221', '412'] required opposite words absent ['110', '112', '122', '212', '231', '321']
+G42 connectivity >= 3 C3..C8 counts (0, 0, 8, 17, 20, 0) C16 verified
+G42 length 2 full transfer nonempty states 0
+G42 length 4 full transfer nonempty states 0
+H connectivity >= 2 C3..C8 counts (0, 0, 2, 10, 18, 0) C16 verified
+H length 2 states 1 zero-cost words ['0'] required opposite words absent []
+H length 4 states 5 zero-cost words ['0'] required opposite words absent []
+H length 2 independent nonempty sets 134231 minimum loss 2
+H length 4 branches 4 starts 6625 distinct-spoke starts 688 completions 0
+H length 4 branches 5 starts 242163 distinct-spoke starts 7055 completions 0
+G54 connectivity >= 1 C3..C8 counts (0, 0, 4, 20, 36, 0) C16 verified
+All assertions passed.

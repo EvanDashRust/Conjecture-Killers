@@ -70,7 +70,7 @@ There is **no** subdivision in H of a nonempty simple graph of minimum degree tw
 
 No donor edge can pay for two of these initial edges. Otherwise it joins two full branches by an exit of this kind at each end. With just one joining edge the physical length is three. With at least two joining edges there is at least one additional triangle edge between them and the length is at least five. Neither case has length two or four. Hence the number of donor edges is at least \(2(s-b)\) where \(b\le1\) counts bivalent branches. This exceeds \((3s-b)/2\) since \(s>3b\), impossible.
 
-Such H already has a different valid descent by collapsing every triangle and using one internal edge per visited triangle. The obstruction is to fixed paths representing each donor edge, not to choosing the internal passage depending on the two incident edges of the cycle. No assertion here rules out lengths eight or higher, and no example here avoids every physical power.
+Such H already has a different valid descent by collapsing every triangle and using one internal edge per visited triangle. The obstruction is to fixed paths representing each donor edge, not to choosing the internal passage depending on the two incident edges of the cycle. No example here avoids every physical power. A [separate three-connected triangle-free obstruction](uniform_obstruction.md) defeats all the uniform powers of two above one on 42 sites, while containing a sixteen-cycle.
 
 ## Testing what the four-edge condition adds
 

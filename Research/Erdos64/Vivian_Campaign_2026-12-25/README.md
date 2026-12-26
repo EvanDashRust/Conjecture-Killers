@@ -178,6 +178,7 @@ Pass 168 **completes triangle-free carving width seven** (target lengths 3,4,8,1
 - [Pass 168 complete independently audited triangle-free carving-width-seven theorem](Pass-168.md), [replay](TriangleFreeCarvingSevenAudit.js), [results](TriangleFreeCarvingSevenResults.json), [all 1,594 verified states](TriangleFreeCarvingSeven1594.json)
 - [Pass 168 general width-six CSP frontier](Pass-168-General-Six-Frontier.md), [replay](GeneralCarvingSixCSP.js), [checkpoint](GeneralCarvingSixCSP16001.json)
 - [Pass 169 incomplete triangle-free carving-width-eight frontier](Pass-169.md), [replay and continuation](TriangleFreeCarvingEightFrontier.js), [1,126-state checkpoint](TriangleFreeCarvingEight1126.json)
+- [Pass 170 contextual saturated boundary dominance](Pass-170.md), [replay and independent controls](ContextualSaturatedPortGrammar.js), [results](ContextualSaturatedResults.json), [general width-six 21,001-state mixed checkpoint](GeneralCarvingSixSaturated21001.json), [verified retirement maps](GeneralCarvingSixSaturatedPrune.json)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

@@ -1,0 +1,744 @@
+{
+  "planes": [
+    [
+      1,
+      2,
+      3
+    ],
+    [
+      4,
+      8,
+      12
+    ],
+    [
+      5,
+      10,
+      15
+    ],
+    [
+      7,
+      9,
+      14
+    ],
+    [
+      6,
+      11,
+      13
+    ]
+  ],
+  "stats": {
+    "multisets": 3876,
+    "requiredLow": 38,
+    "rank4": 0,
+    "rank4BadContained": 0,
+    "goodCounts": [
+      19,
+      19,
+      19,
+      19
+    ],
+    "types": {
+      "2:2": 12,
+      "2:3": 4,
+      "3:3": 48,
+      "3:4": 12
+    },
+    "offsetCounts": {
+      "0": 768,
+      "2": 576,
+      "4": 80,
+      "8": 576,
+      "12": 624
+    },
+    "affineChecks": 161376,
+    "affineMismatch": 0
+  },
+  "patterns": [
+    [
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        1,
+        5,
+        9
+      ],
+      [
+        1,
+        5,
+        13
+      ],
+      [
+        1,
+        9,
+        13
+      ],
+      [
+        2,
+        6,
+        10
+      ],
+      [
+        2,
+        6,
+        14
+      ],
+      [
+        2,
+        10,
+        14
+      ],
+      [
+        3,
+        7,
+        11
+      ],
+      [
+        3,
+        7,
+        15
+      ],
+      [
+        3,
+        11,
+        15
+      ],
+      [
+        4,
+        8,
+        12
+      ],
+      [
+        5,
+        9,
+        13
+      ],
+      [
+        6,
+        10,
+        14
+      ],
+      [
+        7,
+        11,
+        15
+      ],
+      [
+        1,
+        5,
+        9,
+        13
+      ],
+      [
+        2,
+        6,
+        10,
+        14
+      ],
+      [
+        3,
+        7,
+        11,
+        15
+      ]
+    ],
+    [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        4,
+        5,
+        7
+      ],
+      [
+        4,
+        6,
+        7
+      ],
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10
+      ],
+      [
+        8,
+        9,
+        11
+      ],
+      [
+        8,
+        10,
+        11
+      ],
+      [
+        9,
+        10,
+        11
+      ],
+      [
+        12,
+        13,
+        14
+      ],
+      [
+        12,
+        13,
+        15
+      ],
+      [
+        12,
+        14,
+        15
+      ],
+      [
+        13,
+        14,
+        15
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        12,
+        13,
+        14,
+        15
+      ]
+    ],
+    [
+      [
+        5,
+        10
+      ],
+      [
+        5,
+        15
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        1,
+        4,
+        11
+      ],
+      [
+        1,
+        4,
+        14
+      ],
+      [
+        1,
+        11,
+        14
+      ],
+      [
+        2,
+        7,
+        8
+      ],
+      [
+        2,
+        7,
+        13
+      ],
+      [
+        2,
+        8,
+        13
+      ],
+      [
+        3,
+        6,
+        9
+      ],
+      [
+        3,
+        6,
+        12
+      ],
+      [
+        3,
+        9,
+        12
+      ],
+      [
+        4,
+        11,
+        14
+      ],
+      [
+        5,
+        10,
+        15
+      ],
+      [
+        6,
+        9,
+        12
+      ],
+      [
+        7,
+        8,
+        13
+      ],
+      [
+        1,
+        4,
+        11,
+        14
+      ],
+      [
+        2,
+        7,
+        8,
+        13
+      ],
+      [
+        3,
+        6,
+        9,
+        12
+      ]
+    ],
+    [
+      [
+        6,
+        11
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        1,
+        7,
+        10
+      ],
+      [
+        1,
+        7,
+        12
+      ],
+      [
+        1,
+        10,
+        12
+      ],
+      [
+        2,
+        4,
+        9
+      ],
+      [
+        2,
+        4,
+        15
+      ],
+      [
+        2,
+        9,
+        15
+      ],
+      [
+        3,
+        5,
+        8
+      ],
+      [
+        3,
+        5,
+        14
+      ],
+      [
+        3,
+        8,
+        14
+      ],
+      [
+        4,
+        9,
+        15
+      ],
+      [
+        5,
+        8,
+        14
+      ],
+      [
+        6,
+        11,
+        13
+      ],
+      [
+        7,
+        10,
+        12
+      ],
+      [
+        1,
+        7,
+        10,
+        12
+      ],
+      [
+        2,
+        4,
+        9,
+        15
+      ],
+      [
+        3,
+        5,
+        8,
+        14
+      ]
+    ]
+  ],
+  "spectral": [
+    {
+      "d": 4,
+      "sum": 12,
+      "m1": 0,
+      "m2": 48,
+      "constantNumerator": 2,
+      "constantDenominator": 12
+    },
+    {
+      "d": 5,
+      "sum": 6,
+      "m1": 0,
+      "m2": 30,
+      "constantNumerator": 1,
+      "constantDenominator": 6
+    },
+    {
+      "d": 6,
+      "sum": 16,
+      "m1": 0,
+      "m2": 96,
+      "constantNumerator": 2,
+      "constantDenominator": 16
+    },
+    {
+      "d": 7,
+      "sum": 8,
+      "m1": 0,
+      "m2": 56,
+      "constantNumerator": 1,
+      "constantDenominator": 8
+    },
+    {
+      "d": 8,
+      "sum": 20,
+      "m1": 0,
+      "m2": 160,
+      "constantNumerator": 2,
+      "constantDenominator": 20
+    },
+    {
+      "d": 9,
+      "sum": 10,
+      "m1": 0,
+      "m2": 90,
+      "constantNumerator": 1,
+      "constantDenominator": 10
+    },
+    {
+      "d": 10,
+      "sum": 24,
+      "m1": 0,
+      "m2": 240,
+      "constantNumerator": 2,
+      "constantDenominator": 24
+    },
+    {
+      "d": 11,
+      "sum": 12,
+      "m1": 0,
+      "m2": 132,
+      "constantNumerator": 1,
+      "constantDenominator": 12
+    },
+    {
+      "d": 12,
+      "sum": 28,
+      "m1": 0,
+      "m2": 336,
+      "constantNumerator": 2,
+      "constantDenominator": 28
+    },
+    {
+      "d": 13,
+      "sum": 14,
+      "m1": 0,
+      "m2": 182,
+      "constantNumerator": 1,
+      "constantDenominator": 14
+    },
+    {
+      "d": 14,
+      "sum": 32,
+      "m1": 0,
+      "m2": 448,
+      "constantNumerator": 2,
+      "constantDenominator": 32
+    },
+    {
+      "d": 15,
+      "sum": 16,
+      "m1": 0,
+      "m2": 240,
+      "constantNumerator": 1,
+      "constantDenominator": 16
+    },
+    {
+      "d": 16,
+      "sum": 36,
+      "m1": 0,
+      "m2": 576,
+      "constantNumerator": 2,
+      "constantDenominator": 36
+    },
+    {
+      "d": 17,
+      "sum": 18,
+      "m1": 0,
+      "m2": 306,
+      "constantNumerator": 1,
+      "constantDenominator": 18
+    },
+    {
+      "d": 18,
+      "sum": 40,
+      "m1": 0,
+      "m2": 720,
+      "constantNumerator": 2,
+      "constantDenominator": 40
+    },
+    {
+      "d": 19,
+      "sum": 20,
+      "m1": 0,
+      "m2": 380,
+      "constantNumerator": 1,
+      "constantDenominator": 20
+    },
+    {
+      "d": 20,
+      "sum": 44,
+      "m1": 0,
+      "m2": 880,
+      "constantNumerator": 2,
+      "constantDenominator": 44
+    },
+    {
+      "d": 21,
+      "sum": 22,
+      "m1": 0,
+      "m2": 462,
+      "constantNumerator": 1,
+      "constantDenominator": 22
+    },
+    {
+      "d": 22,
+      "sum": 48,
+      "m1": 0,
+      "m2": 1056,
+      "constantNumerator": 2,
+      "constantDenominator": 48
+    },
+    {
+      "d": 23,
+      "sum": 24,
+      "m1": 0,
+      "m2": 552,
+      "constantNumerator": 1,
+      "constantDenominator": 24
+    },
+    {
+      "d": 24,
+      "sum": 52,
+      "m1": 0,
+      "m2": 1248,
+      "constantNumerator": 2,
+      "constantDenominator": 52
+    },
+    {
+      "d": 25,
+      "sum": 26,
+      "m1": 0,
+      "m2": 650,
+      "constantNumerator": 1,
+      "constantDenominator": 26
+    },
+    {
+      "d": 26,
+      "sum": 56,
+      "m1": 0,
+      "m2": 1456,
+      "constantNumerator": 2,
+      "constantDenominator": 56
+    },
+    {
+      "d": 27,
+      "sum": 28,
+      "m1": 0,
+      "m2": 756,
+      "constantNumerator": 1,
+      "constantDenominator": 28
+    },
+    {
+      "d": 28,
+      "sum": 60,
+      "m1": 0,
+      "m2": 1680,
+      "constantNumerator": 2,
+      "constantDenominator": 60
+    },
+    {
+      "d": 29,
+      "sum": 30,
+      "m1": 0,
+      "m2": 870,
+      "constantNumerator": 1,
+      "constantDenominator": 30
+    },
+    {
+      "d": 30,
+      "sum": 64,
+      "m1": 0,
+      "m2": 1920,
+      "constantNumerator": 2,
+      "constantDenominator": 64
+    },
+    {
+      "d": 31,
+      "sum": 32,
+      "m1": 0,
+      "m2": 992,
+      "constantNumerator": 1,
+      "constantDenominator": 32
+    },
+    {
+      "d": 32,
+      "sum": 68,
+      "m1": 0,
+      "m2": 2176,
+      "constantNumerator": 2,
+      "constantDenominator": 68
+    },
+    {
+      "d": 33,
+      "sum": 34,
+      "m1": 0,
+      "m2": 1122,
+      "constantNumerator": 1,
+      "constantDenominator": 34
+    },
+    {
+      "d": 34,
+      "sum": 72,
+      "m1": 0,
+      "m2": 2448,
+      "constantNumerator": 2,
+      "constantDenominator": 72
+    },
+    {
+      "d": 35,
+      "sum": 36,
+      "m1": 0,
+      "m2": 1260,
+      "constantNumerator": 1,
+      "constantDenominator": 36
+    },
+    {
+      "d": 36,
+      "sum": 76,
+      "m1": 0,
+      "m2": 2736,
+      "constantNumerator": 2,
+      "constantDenominator": 76
+    },
+    {
+      "d": 37,
+      "sum": 38,
+      "m1": 0,
+      "m2": 1406,
+      "constantNumerator": 1,
+      "constantDenominator": 38
+    },
+    {
+      "d": 38,
+      "sum": 80,
+      "m1": 0,
+      "m2": 3040,
+      "constantNumerator": 2,
+      "constantDenominator": 80
+    },
+    {
+      "d": 39,
+      "sum": 40,
+      "m1": 0,
+      "m2": 1560,
+      "constantNumerator": 1,
+      "constantDenominator": 40
+    },
+    {
+      "d": 40,
+      "sum": 84,
+      "m1": 0,
+      "m2": 3360,
+      "constantNumerator": 2,
+      "constantDenominator": 84
+    }
+  ]
+}

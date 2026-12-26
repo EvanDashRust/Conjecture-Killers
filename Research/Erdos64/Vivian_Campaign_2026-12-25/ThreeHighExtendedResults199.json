@@ -1,0 +1,3747 @@
+{
+  "runs": [
+    {
+      "ds": [
+        4,
+        5,
+        6
+      ],
+      "rs": [
+        {
+          "ds": [
+            4,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            0,
+            0
+          ],
+          "stats": {
+            "calls": 2253,
+            "supplyReject": 721,
+            "cycleReject": 2149,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 226,
+            "maxDepth": 8
+          },
+          "tasks": 226,
+          "pos": 226,
+          "done": true,
+          "witnesses": [],
+          "ms": 181,
+          "ext": 360,
+          "lines": 670
+        },
+        {
+          "ds": [
+            4,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            0,
+            1
+          ],
+          "stats": {
+            "calls": 2429,
+            "supplyReject": 1469,
+            "cycleReject": 1288,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 313,
+            "maxDepth": 6
+          },
+          "tasks": 313,
+          "pos": 313,
+          "done": true,
+          "witnesses": [],
+          "ms": 69,
+          "ext": 360,
+          "lines": 678
+        },
+        {
+          "ds": [
+            4,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            0,
+            2
+          ],
+          "stats": {
+            "calls": 2429,
+            "supplyReject": 1469,
+            "cycleReject": 1166,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 313,
+            "maxDepth": 6
+          },
+          "tasks": 313,
+          "pos": 313,
+          "done": true,
+          "witnesses": [],
+          "ms": 77,
+          "ext": 360,
+          "lines": 678
+        },
+        {
+          "ds": [
+            4,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            0,
+            3
+          ],
+          "stats": {
+            "calls": 636,
+            "supplyReject": 350,
+            "cycleReject": 242,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 226,
+            "maxDepth": 5
+          },
+          "tasks": 226,
+          "pos": 226,
+          "done": true,
+          "witnesses": [],
+          "ms": 14,
+          "ext": 360,
+          "lines": 728
+        },
+        {
+          "ds": [
+            4,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            1,
+            0
+          ],
+          "stats": {
+            "calls": 1675,
+            "supplyReject": 981,
+            "cycleReject": 942,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 283,
+            "maxDepth": 6
+          },
+          "tasks": 283,
+          "pos": 283,
+          "done": true,
+          "witnesses": [],
+          "ms": 54,
+          "ext": 360,
+          "lines": 677
+        },
+        {
+          "ds": [
+            4,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            1,
+            1
+          ],
+          "stats": {
+            "calls": 2029,
+            "supplyReject": 1179,
+            "cycleReject": 764,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 254,
+            "maxDepth": 6
+          },
+          "tasks": 254,
+          "pos": 254,
+          "done": true,
+          "witnesses": [],
+          "ms": 55,
+          "ext": 360,
+          "lines": 674
+        },
+        {
+          "ds": [
+            4,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            1,
+            2
+          ],
+          "stats": {
+            "calls": 1689,
+            "supplyReject": 1197,
+            "cycleReject": 546,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 313,
+            "maxDepth": 5
+          },
+          "tasks": 313,
+          "pos": 313,
+          "done": true,
+          "witnesses": [],
+          "ms": 54,
+          "ext": 360,
+          "lines": 679
+        },
+        {
+          "ds": [
+            4,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            1,
+            3
+          ],
+          "stats": {
+            "calls": 730,
+            "supplyReject": 420,
+            "cycleReject": 246,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 254,
+            "maxDepth": 5
+          },
+          "tasks": 254,
+          "pos": 254,
+          "done": true,
+          "witnesses": [],
+          "ms": 18,
+          "ext": 360,
+          "lines": 730
+        },
+        {
+          "ds": [
+            4,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            2,
+            0
+          ],
+          "stats": {
+            "calls": 1669,
+            "supplyReject": 975,
+            "cycleReject": 923,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 283,
+            "maxDepth": 6
+          },
+          "tasks": 283,
+          "pos": 283,
+          "done": true,
+          "witnesses": [],
+          "ms": 48,
+          "ext": 360,
+          "lines": 677
+        },
+        {
+          "ds": [
+            4,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            2,
+            1
+          ],
+          "stats": {
+            "calls": 1688,
+            "supplyReject": 1196,
+            "cycleReject": 547,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 313,
+            "maxDepth": 5
+          },
+          "tasks": 313,
+          "pos": 313,
+          "done": true,
+          "witnesses": [],
+          "ms": 31,
+          "ext": 360,
+          "lines": 679
+        },
+        {
+          "ds": [
+            4,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            2,
+            2
+          ],
+          "stats": {
+            "calls": 2029,
+            "supplyReject": 1179,
+            "cycleReject": 697,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 254,
+            "maxDepth": 6
+          },
+          "tasks": 254,
+          "pos": 254,
+          "done": true,
+          "witnesses": [],
+          "ms": 56,
+          "ext": 360,
+          "lines": 674
+        },
+        {
+          "ds": [
+            4,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            2,
+            3
+          ],
+          "stats": {
+            "calls": 730,
+            "supplyReject": 420,
+            "cycleReject": 246,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 254,
+            "maxDepth": 5
+          },
+          "tasks": 254,
+          "pos": 254,
+          "done": true,
+          "witnesses": [],
+          "ms": 19,
+          "ext": 360,
+          "lines": 730
+        },
+        {
+          "ds": [
+            4,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            3,
+            0
+          ],
+          "stats": {
+            "calls": 931,
+            "supplyReject": 506,
+            "cycleReject": 416,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 226,
+            "maxDepth": 6
+          },
+          "tasks": 226,
+          "pos": 226,
+          "done": true,
+          "witnesses": [],
+          "ms": 25,
+          "ext": 360,
+          "lines": 720
+        },
+        {
+          "ds": [
+            4,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            3,
+            1
+          ],
+          "stats": {
+            "calls": 2278,
+            "supplyReject": 1468,
+            "cycleReject": 1441,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 254,
+            "maxDepth": 8
+          },
+          "tasks": 254,
+          "pos": 254,
+          "done": true,
+          "witnesses": [],
+          "ms": 53,
+          "ext": 360,
+          "lines": 723
+        },
+        {
+          "ds": [
+            4,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            3,
+            2
+          ],
+          "stats": {
+            "calls": 2267,
+            "supplyReject": 1458,
+            "cycleReject": 1424,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 254,
+            "maxDepth": 8
+          },
+          "tasks": 254,
+          "pos": 254,
+          "done": true,
+          "witnesses": [],
+          "ms": 64,
+          "ext": 360,
+          "lines": 723
+        },
+        {
+          "ds": [
+            4,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            3,
+            3
+          ],
+          "stats": {
+            "calls": 535,
+            "supplyReject": 309,
+            "cycleReject": 184,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 226,
+            "maxDepth": 6
+          },
+          "tasks": 226,
+          "pos": 226,
+          "done": true,
+          "witnesses": [],
+          "ms": 13,
+          "ext": 360,
+          "lines": 780
+        },
+        {
+          "ds": [
+            4,
+            5,
+            6
+          ],
+          "types": [
+            3,
+            0,
+            0
+          ],
+          "stats": {
+            "calls": 980,
+            "supplyReject": 579,
+            "cycleReject": 237,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 226,
+            "maxDepth": 6
+          },
+          "tasks": 226,
+          "pos": 226,
+          "done": true,
+          "witnesses": [],
+          "ms": 23,
+          "ext": 360,
+          "lines": 704
+        },
+        {
+          "ds": [
+            4,
+            5,
+            6
+          ],
+          "types": [
+            3,
+            0,
+            1
+          ],
+          "stats": {
+            "calls": 1287,
+            "supplyReject": 815,
+            "cycleReject": 611,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 283,
+            "maxDepth": 6
+          },
+          "tasks": 283,
+          "pos": 283,
+          "done": true,
+          "witnesses": [],
+          "ms": 30,
+          "ext": 360,
+          "lines": 710
+        },
+        {
+          "ds": [
+            4,
+            5,
+            6
+          ],
+          "types": [
+            3,
+            0,
+            2
+          ],
+          "stats": {
+            "calls": 1287,
+            "supplyReject": 815,
+            "cycleReject": 611,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 283,
+            "maxDepth": 6
+          },
+          "tasks": 283,
+          "pos": 283,
+          "done": true,
+          "witnesses": [],
+          "ms": 26,
+          "ext": 360,
+          "lines": 710
+        },
+        {
+          "ds": [
+            4,
+            5,
+            6
+          ],
+          "types": [
+            3,
+            0,
+            3
+          ],
+          "stats": {
+            "calls": 410,
+            "supplyReject": 184,
+            "cycleReject": 224,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 226,
+            "maxDepth": 6
+          },
+          "tasks": 226,
+          "pos": 226,
+          "done": true,
+          "witnesses": [],
+          "ms": 13,
+          "ext": 360,
+          "lines": 764
+        },
+        {
+          "ds": [
+            4,
+            5,
+            6
+          ],
+          "types": [
+            3,
+            3,
+            0
+          ],
+          "stats": {
+            "calls": 2186,
+            "supplyReject": 1412,
+            "cycleReject": 1321,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 226,
+            "maxDepth": 8
+          },
+          "tasks": 226,
+          "pos": 226,
+          "done": true,
+          "witnesses": [],
+          "ms": 58,
+          "ext": 360,
+          "lines": 756
+        },
+        {
+          "ds": [
+            4,
+            5,
+            6
+          ],
+          "types": [
+            3,
+            3,
+            3
+          ],
+          "stats": {
+            "calls": 746,
+            "supplyReject": 444,
+            "cycleReject": 302,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 226,
+            "maxDepth": 5
+          },
+          "tasks": 226,
+          "pos": 226,
+          "done": true,
+          "witnesses": [],
+          "ms": 17,
+          "ext": 360,
+          "lines": 816
+        }
+      ],
+      "done": true,
+      "ms": 5352
+    },
+    {
+      "ds": [
+        4,
+        6,
+        6
+      ],
+      "rs": [
+        {
+          "ds": [
+            4,
+            6,
+            6
+          ],
+          "types": [
+            0,
+            0,
+            0
+          ],
+          "stats": {
+            "calls": 4154,
+            "supplyReject": 1209,
+            "cycleReject": 3993,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 346,
+            "maxDepth": 8
+          },
+          "tasks": 346,
+          "pos": 346,
+          "done": true,
+          "witnesses": [],
+          "ms": 391,
+          "ext": 450,
+          "lines": 838
+        },
+        {
+          "ds": [
+            4,
+            6,
+            6
+          ],
+          "types": [
+            0,
+            0,
+            1
+          ],
+          "stats": {
+            "calls": 2697,
+            "supplyReject": 1601,
+            "cycleReject": 1536,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 451,
+            "maxDepth": 6
+          },
+          "tasks": 451,
+          "pos": 451,
+          "done": true,
+          "witnesses": [],
+          "ms": 81,
+          "ext": 450,
+          "lines": 849
+        },
+        {
+          "ds": [
+            4,
+            6,
+            6
+          ],
+          "types": [
+            0,
+            0,
+            2
+          ],
+          "stats": {
+            "calls": 2685,
+            "supplyReject": 1589,
+            "cycleReject": 1457,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 451,
+            "maxDepth": 6
+          },
+          "tasks": 451,
+          "pos": 451,
+          "done": true,
+          "witnesses": [],
+          "ms": 72,
+          "ext": 450,
+          "lines": 849
+        },
+        {
+          "ds": [
+            4,
+            6,
+            6
+          ],
+          "types": [
+            0,
+            0,
+            3
+          ],
+          "stats": {
+            "calls": 2087,
+            "supplyReject": 972,
+            "cycleReject": 604,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 346,
+            "maxDepth": 6
+          },
+          "tasks": 346,
+          "pos": 346,
+          "done": true,
+          "witnesses": [],
+          "ms": 63,
+          "ext": 450,
+          "lines": 914
+        },
+        {
+          "ds": [
+            4,
+            6,
+            6
+          ],
+          "types": [
+            0,
+            1,
+            1
+          ],
+          "stats": {
+            "calls": 2646,
+            "supplyReject": 1407,
+            "cycleReject": 807,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 380,
+            "maxDepth": 6
+          },
+          "tasks": 380,
+          "pos": 380,
+          "done": true,
+          "witnesses": [],
+          "ms": 77,
+          "ext": 450,
+          "lines": 843
+        },
+        {
+          "ds": [
+            4,
+            6,
+            6
+          ],
+          "types": [
+            0,
+            1,
+            2
+          ],
+          "stats": {
+            "calls": 2828,
+            "supplyReject": 2062,
+            "cycleReject": 797,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 488,
+            "maxDepth": 5
+          },
+          "tasks": 488,
+          "pos": 488,
+          "done": true,
+          "witnesses": [],
+          "ms": 61,
+          "ext": 450,
+          "lines": 851
+        },
+        {
+          "ds": [
+            4,
+            6,
+            6
+          ],
+          "types": [
+            0,
+            1,
+            3
+          ],
+          "stats": {
+            "calls": 4392,
+            "supplyReject": 3194,
+            "cycleReject": 863,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 380,
+            "maxDepth": 8
+          },
+          "tasks": 380,
+          "pos": 380,
+          "done": true,
+          "witnesses": [],
+          "ms": 83,
+          "ext": 450,
+          "lines": 917
+        },
+        {
+          "ds": [
+            4,
+            6,
+            6
+          ],
+          "types": [
+            0,
+            2,
+            2
+          ],
+          "stats": {
+            "calls": 2646,
+            "supplyReject": 1407,
+            "cycleReject": 787,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 380,
+            "maxDepth": 6
+          },
+          "tasks": 380,
+          "pos": 380,
+          "done": true,
+          "witnesses": [],
+          "ms": 69,
+          "ext": 450,
+          "lines": 843
+        },
+        {
+          "ds": [
+            4,
+            6,
+            6
+          ],
+          "types": [
+            0,
+            2,
+            3
+          ],
+          "stats": {
+            "calls": 4377,
+            "supplyReject": 3180,
+            "cycleReject": 888,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 380,
+            "maxDepth": 8
+          },
+          "tasks": 380,
+          "pos": 380,
+          "done": true,
+          "witnesses": [],
+          "ms": 82,
+          "ext": 450,
+          "lines": 917
+        },
+        {
+          "ds": [
+            4,
+            6,
+            6
+          ],
+          "types": [
+            0,
+            3,
+            3
+          ],
+          "stats": {
+            "calls": 973,
+            "supplyReject": 637,
+            "cycleReject": 222,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 346,
+            "maxDepth": 6
+          },
+          "tasks": 346,
+          "pos": 346,
+          "done": true,
+          "witnesses": [],
+          "ms": 20,
+          "ext": 450,
+          "lines": 992
+        },
+        {
+          "ds": [
+            4,
+            6,
+            6
+          ],
+          "types": [
+            3,
+            0,
+            0
+          ],
+          "stats": {
+            "calls": 1629,
+            "supplyReject": 957,
+            "cycleReject": 293,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 346,
+            "maxDepth": 6
+          },
+          "tasks": 346,
+          "pos": 346,
+          "done": true,
+          "witnesses": [],
+          "ms": 36,
+          "ext": 450,
+          "lines": 882
+        },
+        {
+          "ds": [
+            4,
+            6,
+            6
+          ],
+          "types": [
+            3,
+            0,
+            1
+          ],
+          "stats": {
+            "calls": 2207,
+            "supplyReject": 1443,
+            "cycleReject": 958,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 451,
+            "maxDepth": 6
+          },
+          "tasks": 451,
+          "pos": 451,
+          "done": true,
+          "witnesses": [],
+          "ms": 60,
+          "ext": 450,
+          "lines": 891
+        },
+        {
+          "ds": [
+            4,
+            6,
+            6
+          ],
+          "types": [
+            3,
+            0,
+            2
+          ],
+          "stats": {
+            "calls": 2207,
+            "supplyReject": 1443,
+            "cycleReject": 966,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 451,
+            "maxDepth": 6
+          },
+          "tasks": 451,
+          "pos": 451,
+          "done": true,
+          "witnesses": [],
+          "ms": 53,
+          "ext": 450,
+          "lines": 891
+        },
+        {
+          "ds": [
+            4,
+            6,
+            6
+          ],
+          "types": [
+            3,
+            0,
+            3
+          ],
+          "stats": {
+            "calls": 5358,
+            "supplyReject": 3178,
+            "cycleReject": 1217,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 346,
+            "maxDepth": 8
+          },
+          "tasks": 346,
+          "pos": 346,
+          "done": true,
+          "witnesses": [],
+          "ms": 149,
+          "ext": 450,
+          "lines": 960
+        },
+        {
+          "ds": [
+            4,
+            6,
+            6
+          ],
+          "types": [
+            3,
+            3,
+            3
+          ],
+          "stats": {
+            "calls": 1567,
+            "supplyReject": 1086,
+            "cycleReject": 342,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 346,
+            "maxDepth": 6
+          },
+          "tasks": 346,
+          "pos": 346,
+          "done": true,
+          "witnesses": [],
+          "ms": 32,
+          "ext": 450,
+          "lines": 1038
+        }
+      ],
+      "done": true,
+      "ms": 5954
+    },
+    {
+      "ds": [
+        5,
+        5,
+        5
+      ],
+      "rs": [
+        {
+          "ds": [
+            5,
+            5,
+            5
+          ],
+          "types": [
+            0,
+            0,
+            0
+          ],
+          "stats": {
+            "calls": 7934,
+            "supplyReject": 1564,
+            "cycleReject": 14751,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 374,
+            "maxDepth": 9
+          },
+          "tasks": 374,
+          "pos": 374,
+          "done": true,
+          "witnesses": [],
+          "ms": 734,
+          "ext": 384,
+          "lines": 716
+        },
+        {
+          "ds": [
+            5,
+            5,
+            5
+          ],
+          "types": [
+            0,
+            0,
+            1
+          ],
+          "stats": {
+            "calls": 2219,
+            "supplyReject": 1237,
+            "cycleReject": 1077,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 447,
+            "maxDepth": 6
+          },
+          "tasks": 447,
+          "pos": 447,
+          "done": true,
+          "witnesses": [],
+          "ms": 58,
+          "ext": 384,
+          "lines": 723
+        },
+        {
+          "ds": [
+            5,
+            5,
+            5
+          ],
+          "types": [
+            0,
+            0,
+            2
+          ],
+          "stats": {
+            "calls": 2219,
+            "supplyReject": 1237,
+            "cycleReject": 1019,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 447,
+            "maxDepth": 6
+          },
+          "tasks": 447,
+          "pos": 447,
+          "done": true,
+          "witnesses": [],
+          "ms": 61,
+          "ext": 384,
+          "lines": 723
+        },
+        {
+          "ds": [
+            5,
+            5,
+            5
+          ],
+          "types": [
+            0,
+            0,
+            3
+          ],
+          "stats": {
+            "calls": 1430,
+            "supplyReject": 719,
+            "cycleReject": 511,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 374,
+            "maxDepth": 8
+          },
+          "tasks": 374,
+          "pos": 374,
+          "done": true,
+          "witnesses": [],
+          "ms": 37,
+          "ext": 384,
+          "lines": 770
+        },
+        {
+          "ds": [
+            5,
+            5,
+            5
+          ],
+          "types": [
+            0,
+            1,
+            1
+          ],
+          "stats": {
+            "calls": 2268,
+            "supplyReject": 1278,
+            "cycleReject": 931,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 447,
+            "maxDepth": 6
+          },
+          "tasks": 447,
+          "pos": 447,
+          "done": true,
+          "witnesses": [],
+          "ms": 58,
+          "ext": 384,
+          "lines": 723
+        },
+        {
+          "ds": [
+            5,
+            5,
+            5
+          ],
+          "types": [
+            0,
+            1,
+            2
+          ],
+          "stats": {
+            "calls": 2549,
+            "supplyReject": 1657,
+            "cycleReject": 664,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 524,
+            "maxDepth": 6
+          },
+          "tasks": 524,
+          "pos": 524,
+          "done": true,
+          "witnesses": [],
+          "ms": 51,
+          "ext": 384,
+          "lines": 726
+        },
+        {
+          "ds": [
+            5,
+            5,
+            5
+          ],
+          "types": [
+            0,
+            1,
+            3
+          ],
+          "stats": {
+            "calls": 2702,
+            "supplyReject": 1655,
+            "cycleReject": 1559,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 447,
+            "maxDepth": 8
+          },
+          "tasks": 447,
+          "pos": 447,
+          "done": true,
+          "witnesses": [],
+          "ms": 57,
+          "ext": 384,
+          "lines": 774
+        },
+        {
+          "ds": [
+            5,
+            5,
+            5
+          ],
+          "types": [
+            0,
+            2,
+            2
+          ],
+          "stats": {
+            "calls": 2268,
+            "supplyReject": 1278,
+            "cycleReject": 904,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 447,
+            "maxDepth": 6
+          },
+          "tasks": 447,
+          "pos": 447,
+          "done": true,
+          "witnesses": [],
+          "ms": 57,
+          "ext": 384,
+          "lines": 723
+        },
+        {
+          "ds": [
+            5,
+            5,
+            5
+          ],
+          "types": [
+            0,
+            2,
+            3
+          ],
+          "stats": {
+            "calls": 2702,
+            "supplyReject": 1655,
+            "cycleReject": 1490,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 447,
+            "maxDepth": 8
+          },
+          "tasks": 447,
+          "pos": 447,
+          "done": true,
+          "witnesses": [],
+          "ms": 59,
+          "ext": 384,
+          "lines": 774
+        },
+        {
+          "ds": [
+            5,
+            5,
+            5
+          ],
+          "types": [
+            0,
+            3,
+            3
+          ],
+          "stats": {
+            "calls": 2928,
+            "supplyReject": 2022,
+            "cycleReject": 1042,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 374,
+            "maxDepth": 8
+          },
+          "tasks": 374,
+          "pos": 374,
+          "done": true,
+          "witnesses": [],
+          "ms": 52,
+          "ext": 384,
+          "lines": 826
+        },
+        {
+          "ds": [
+            5,
+            5,
+            5
+          ],
+          "types": [
+            3,
+            3,
+            3
+          ],
+          "stats": {
+            "calls": 1370,
+            "supplyReject": 812,
+            "cycleReject": 492,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 374,
+            "maxDepth": 5
+          },
+          "tasks": 374,
+          "pos": 374,
+          "done": true,
+          "witnesses": [],
+          "ms": 27,
+          "ext": 384,
+          "lines": 882
+        }
+      ],
+      "done": true,
+      "ms": 3648
+    },
+    {
+      "ds": [
+        5,
+        5,
+        6
+      ],
+      "rs": [
+        {
+          "ds": [
+            5,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            0,
+            0
+          ],
+          "stats": {
+            "calls": 11678,
+            "supplyReject": 1852,
+            "cycleReject": 26109,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 374,
+            "maxDepth": 9
+          },
+          "tasks": 374,
+          "pos": 374,
+          "done": true,
+          "witnesses": [],
+          "ms": 1337,
+          "ext": 480,
+          "lines": 896
+        },
+        {
+          "ds": [
+            5,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            0,
+            1
+          ],
+          "stats": {
+            "calls": 4369,
+            "supplyReject": 2701,
+            "cycleReject": 2225,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 524,
+            "maxDepth": 6
+          },
+          "tasks": 524,
+          "pos": 524,
+          "done": true,
+          "witnesses": [],
+          "ms": 137,
+          "ext": 480,
+          "lines": 907
+        },
+        {
+          "ds": [
+            5,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            0,
+            2
+          ],
+          "stats": {
+            "calls": 4369,
+            "supplyReject": 2701,
+            "cycleReject": 1979,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 524,
+            "maxDepth": 6
+          },
+          "tasks": 524,
+          "pos": 524,
+          "done": true,
+          "witnesses": [],
+          "ms": 124,
+          "ext": 480,
+          "lines": 907
+        },
+        {
+          "ds": [
+            5,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            0,
+            3
+          ],
+          "stats": {
+            "calls": 1774,
+            "supplyReject": 1298,
+            "cycleReject": 280,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 374,
+            "maxDepth": 5
+          },
+          "tasks": 374,
+          "pos": 374,
+          "done": true,
+          "witnesses": [],
+          "ms": 28,
+          "ext": 480,
+          "lines": 978
+        },
+        {
+          "ds": [
+            5,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            1,
+            0
+          ],
+          "stats": {
+            "calls": 3329,
+            "supplyReject": 2064,
+            "cycleReject": 1231,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 447,
+            "maxDepth": 6
+          },
+          "tasks": 447,
+          "pos": 447,
+          "done": true,
+          "witnesses": [],
+          "ms": 82,
+          "ext": 480,
+          "lines": 905
+        },
+        {
+          "ds": [
+            5,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            1,
+            1
+          ],
+          "stats": {
+            "calls": 3233,
+            "supplyReject": 1944,
+            "cycleReject": 1235,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 447,
+            "maxDepth": 6
+          },
+          "tasks": 447,
+          "pos": 447,
+          "done": true,
+          "witnesses": [],
+          "ms": 95,
+          "ext": 480,
+          "lines": 905
+        },
+        {
+          "ds": [
+            5,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            1,
+            2
+          ],
+          "stats": {
+            "calls": 3303,
+            "supplyReject": 2415,
+            "cycleReject": 671,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 524,
+            "maxDepth": 6
+          },
+          "tasks": 524,
+          "pos": 524,
+          "done": true,
+          "witnesses": [],
+          "ms": 77,
+          "ext": 480,
+          "lines": 910
+        },
+        {
+          "ds": [
+            5,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            1,
+            3
+          ],
+          "stats": {
+            "calls": 1708,
+            "supplyReject": 1039,
+            "cycleReject": 414,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 447,
+            "maxDepth": 6
+          },
+          "tasks": 447,
+          "pos": 447,
+          "done": true,
+          "witnesses": [],
+          "ms": 35,
+          "ext": 480,
+          "lines": 982
+        },
+        {
+          "ds": [
+            5,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            2,
+            0
+          ],
+          "stats": {
+            "calls": 3320,
+            "supplyReject": 2055,
+            "cycleReject": 1218,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 447,
+            "maxDepth": 6
+          },
+          "tasks": 447,
+          "pos": 447,
+          "done": true,
+          "witnesses": [],
+          "ms": 85,
+          "ext": 480,
+          "lines": 905
+        },
+        {
+          "ds": [
+            5,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            2,
+            1
+          ],
+          "stats": {
+            "calls": 3302,
+            "supplyReject": 2414,
+            "cycleReject": 672,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 524,
+            "maxDepth": 6
+          },
+          "tasks": 524,
+          "pos": 524,
+          "done": true,
+          "witnesses": [],
+          "ms": 74,
+          "ext": 480,
+          "lines": 910
+        },
+        {
+          "ds": [
+            5,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            2,
+            2
+          ],
+          "stats": {
+            "calls": 3233,
+            "supplyReject": 1944,
+            "cycleReject": 1130,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 447,
+            "maxDepth": 6
+          },
+          "tasks": 447,
+          "pos": 447,
+          "done": true,
+          "witnesses": [],
+          "ms": 88,
+          "ext": 480,
+          "lines": 905
+        },
+        {
+          "ds": [
+            5,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            2,
+            3
+          ],
+          "stats": {
+            "calls": 1708,
+            "supplyReject": 1039,
+            "cycleReject": 417,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 447,
+            "maxDepth": 6
+          },
+          "tasks": 447,
+          "pos": 447,
+          "done": true,
+          "witnesses": [],
+          "ms": 36,
+          "ext": 480,
+          "lines": 982
+        },
+        {
+          "ds": [
+            5,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            3,
+            0
+          ],
+          "stats": {
+            "calls": 1682,
+            "supplyReject": 857,
+            "cycleReject": 519,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 374,
+            "maxDepth": 6
+          },
+          "tasks": 374,
+          "pos": 374,
+          "done": true,
+          "witnesses": [],
+          "ms": 48,
+          "ext": 480,
+          "lines": 966
+        },
+        {
+          "ds": [
+            5,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            3,
+            1
+          ],
+          "stats": {
+            "calls": 3613,
+            "supplyReject": 2381,
+            "cycleReject": 2464,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 447,
+            "maxDepth": 8
+          },
+          "tasks": 447,
+          "pos": 447,
+          "done": true,
+          "witnesses": [],
+          "ms": 91,
+          "ext": 480,
+          "lines": 972
+        },
+        {
+          "ds": [
+            5,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            3,
+            2
+          ],
+          "stats": {
+            "calls": 3610,
+            "supplyReject": 2378,
+            "cycleReject": 2428,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 447,
+            "maxDepth": 8
+          },
+          "tasks": 447,
+          "pos": 447,
+          "done": true,
+          "witnesses": [],
+          "ms": 108,
+          "ext": 480,
+          "lines": 972
+        },
+        {
+          "ds": [
+            5,
+            5,
+            6
+          ],
+          "types": [
+            0,
+            3,
+            3
+          ],
+          "stats": {
+            "calls": 1059,
+            "supplyReject": 625,
+            "cycleReject": 328,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 374,
+            "maxDepth": 6
+          },
+          "tasks": 374,
+          "pos": 374,
+          "done": true,
+          "witnesses": [],
+          "ms": 25,
+          "ext": 480,
+          "lines": 1050
+        },
+        {
+          "ds": [
+            5,
+            5,
+            6
+          ],
+          "types": [
+            3,
+            3,
+            0
+          ],
+          "stats": {
+            "calls": 3592,
+            "supplyReject": 2336,
+            "cycleReject": 2804,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 374,
+            "maxDepth": 8
+          },
+          "tasks": 374,
+          "pos": 374,
+          "done": true,
+          "witnesses": [],
+          "ms": 106,
+          "ext": 480,
+          "lines": 1038
+        },
+        {
+          "ds": [
+            5,
+            5,
+            6
+          ],
+          "types": [
+            3,
+            3,
+            3
+          ],
+          "stats": {
+            "calls": 1454,
+            "supplyReject": 864,
+            "cycleReject": 440,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 374,
+            "maxDepth": 5
+          },
+          "tasks": 374,
+          "pos": 374,
+          "done": true,
+          "witnesses": [],
+          "ms": 31,
+          "ext": 480,
+          "lines": 1122
+        }
+      ],
+      "done": true,
+      "ms": 8690
+    },
+    {
+      "ds": [
+        5,
+        6,
+        6
+      ],
+      "rs": [
+        {
+          "ds": [
+            5,
+            6,
+            6
+          ],
+          "types": [
+            0,
+            0,
+            0
+          ],
+          "stats": {
+            "calls": 31196,
+            "supplyReject": 4603,
+            "cycleReject": 75612,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 562,
+            "maxDepth": 11
+          },
+          "tasks": 562,
+          "pos": 562,
+          "done": true,
+          "witnesses": [],
+          "ms": 5396,
+          "ext": 600,
+          "lines": 1122
+        },
+        {
+          "ds": [
+            5,
+            6,
+            6
+          ],
+          "types": [
+            0,
+            0,
+            1
+          ],
+          "stats": {
+            "calls": 5373,
+            "supplyReject": 3405,
+            "cycleReject": 2214,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 697,
+            "maxDepth": 6
+          },
+          "tasks": 697,
+          "pos": 697,
+          "done": true,
+          "witnesses": [],
+          "ms": 153,
+          "ext": 600,
+          "lines": 1136
+        },
+        {
+          "ds": [
+            5,
+            6,
+            6
+          ],
+          "types": [
+            0,
+            0,
+            2
+          ],
+          "stats": {
+            "calls": 5355,
+            "supplyReject": 3387,
+            "cycleReject": 2021,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 697,
+            "maxDepth": 6
+          },
+          "tasks": 697,
+          "pos": 697,
+          "done": true,
+          "witnesses": [],
+          "ms": 123,
+          "ext": 600,
+          "lines": 1136
+        },
+        {
+          "ds": [
+            5,
+            6,
+            6
+          ],
+          "types": [
+            0,
+            0,
+            3
+          ],
+          "stats": {
+            "calls": 2960,
+            "supplyReject": 1345,
+            "cycleReject": 1091,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 562,
+            "maxDepth": 6
+          },
+          "tasks": 562,
+          "pos": 562,
+          "done": true,
+          "witnesses": [],
+          "ms": 94,
+          "ext": 600,
+          "lines": 1228
+        },
+        {
+          "ds": [
+            5,
+            6,
+            6
+          ],
+          "types": [
+            0,
+            1,
+            1
+          ],
+          "stats": {
+            "calls": 4398,
+            "supplyReject": 2414,
+            "cycleReject": 1405,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 651,
+            "maxDepth": 6
+          },
+          "tasks": 651,
+          "pos": 651,
+          "done": true,
+          "witnesses": [],
+          "ms": 112,
+          "ext": 600,
+          "lines": 1133
+        },
+        {
+          "ds": [
+            5,
+            6,
+            6
+          ],
+          "types": [
+            0,
+            1,
+            2
+          ],
+          "stats": {
+            "calls": 5086,
+            "supplyReject": 3682,
+            "cycleReject": 969,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 792,
+            "maxDepth": 6
+          },
+          "tasks": 792,
+          "pos": 792,
+          "done": true,
+          "witnesses": [],
+          "ms": 114,
+          "ext": 600,
+          "lines": 1141
+        },
+        {
+          "ds": [
+            5,
+            6,
+            6
+          ],
+          "types": [
+            0,
+            1,
+            3
+          ],
+          "stats": {
+            "calls": 13880,
+            "supplyReject": 9807,
+            "cycleReject": 8157,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 651,
+            "maxDepth": 8
+          },
+          "tasks": 651,
+          "pos": 651,
+          "done": true,
+          "witnesses": [],
+          "ms": 365,
+          "ext": 600,
+          "lines": 1234
+        },
+        {
+          "ds": [
+            5,
+            6,
+            6
+          ],
+          "types": [
+            0,
+            2,
+            2
+          ],
+          "stats": {
+            "calls": 4398,
+            "supplyReject": 2414,
+            "cycleReject": 1366,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 651,
+            "maxDepth": 6
+          },
+          "tasks": 651,
+          "pos": 651,
+          "done": true,
+          "witnesses": [],
+          "ms": 105,
+          "ext": 600,
+          "lines": 1133
+        },
+        {
+          "ds": [
+            5,
+            6,
+            6
+          ],
+          "types": [
+            0,
+            2,
+            3
+          ],
+          "stats": {
+            "calls": 13913,
+            "supplyReject": 9840,
+            "cycleReject": 7403,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 651,
+            "maxDepth": 8
+          },
+          "tasks": 651,
+          "pos": 651,
+          "done": true,
+          "witnesses": [],
+          "ms": 326,
+          "ext": 600,
+          "lines": 1234
+        },
+        {
+          "ds": [
+            5,
+            6,
+            6
+          ],
+          "types": [
+            0,
+            3,
+            3
+          ],
+          "stats": {
+            "calls": 1798,
+            "supplyReject": 1132,
+            "cycleReject": 424,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 562,
+            "maxDepth": 6
+          },
+          "tasks": 562,
+          "pos": 562,
+          "done": true,
+          "witnesses": [],
+          "ms": 38,
+          "ext": 600,
+          "lines": 1336
+        },
+        {
+          "ds": [
+            5,
+            6,
+            6
+          ],
+          "types": [
+            3,
+            0,
+            0
+          ],
+          "stats": {
+            "calls": 2561,
+            "supplyReject": 1389,
+            "cycleReject": 621,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 562,
+            "maxDepth": 6
+          },
+          "tasks": 562,
+          "pos": 562,
+          "done": true,
+          "witnesses": [],
+          "ms": 77,
+          "ext": 600,
+          "lines": 1212
+        },
+        {
+          "ds": [
+            5,
+            6,
+            6
+          ],
+          "types": [
+            3,
+            0,
+            1
+          ],
+          "stats": {
+            "calls": 5405,
+            "supplyReject": 3598,
+            "cycleReject": 3911,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 697,
+            "maxDepth": 8
+          },
+          "tasks": 697,
+          "pos": 697,
+          "done": true,
+          "witnesses": [],
+          "ms": 138,
+          "ext": 600,
+          "lines": 1221
+        },
+        {
+          "ds": [
+            5,
+            6,
+            6
+          ],
+          "types": [
+            3,
+            0,
+            2
+          ],
+          "stats": {
+            "calls": 5405,
+            "supplyReject": 3598,
+            "cycleReject": 3919,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 697,
+            "maxDepth": 8
+          },
+          "tasks": 697,
+          "pos": 697,
+          "done": true,
+          "witnesses": [],
+          "ms": 130,
+          "ext": 600,
+          "lines": 1221
+        },
+        {
+          "ds": [
+            5,
+            6,
+            6
+          ],
+          "types": [
+            3,
+            0,
+            3
+          ],
+          "stats": {
+            "calls": 9030,
+            "supplyReject": 6184,
+            "cycleReject": 2828,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 562,
+            "maxDepth": 8
+          },
+          "tasks": 562,
+          "pos": 562,
+          "done": true,
+          "witnesses": [],
+          "ms": 251,
+          "ext": 600,
+          "lines": 1320
+        },
+        {
+          "ds": [
+            5,
+            6,
+            6
+          ],
+          "types": [
+            3,
+            3,
+            3
+          ],
+          "stats": {
+            "calls": 3417,
+            "supplyReject": 2304,
+            "cycleReject": 622,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 562,
+            "maxDepth": 7
+          },
+          "tasks": 562,
+          "pos": 562,
+          "done": true,
+          "witnesses": [],
+          "ms": 60,
+          "ext": 600,
+          "lines": 1428
+        }
+      ],
+      "done": true,
+      "ms": 15295
+    },
+    {
+      "ds": [
+        6,
+        6,
+        6
+      ],
+      "rs": [
+        {
+          "ds": [
+            6,
+            6,
+            6
+          ],
+          "types": [
+            0,
+            0,
+            0
+          ],
+          "stats": {
+            "calls": 53248,
+            "supplyReject": 2271,
+            "cycleReject": 180206,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 187,
+            "maxDepth": 11
+          },
+          "tasks": 830,
+          "pos": 187,
+          "done": false,
+          "witnesses": [],
+          "ms": 12007,
+          "ext": 750,
+          "lines": 1406
+        }
+      ],
+      "done": false,
+      "ms": 12723
+    }
+  ],
+  "six": [
+    {
+      "ds": [
+        6,
+        6,
+        6
+      ],
+      "types": [
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "calls": 189310,
+        "supplyReject": 14429,
+        "cycleReject": 602652,
+        "degreeReject": 0,
+        "complete": 0,
+        "closedTasks": 830,
+        "maxDepth": 11
+      },
+      "tasks": 830,
+      "pos": 830,
+      "done": true,
+      "witnesses": [],
+      "ms": 29999,
+      "ext": 750,
+      "lines": 1406
+    },
+    {
+      "ds": [
+        6,
+        6,
+        6
+      ],
+      "types": [
+        0,
+        0,
+        1
+      ],
+      "stats": {
+        "calls": 7060,
+        "supplyReject": 4046,
+        "cycleReject": 3131,
+        "degreeReject": 0,
+        "complete": 0,
+        "closedTasks": 995,
+        "maxDepth": 6
+      },
+      "tasks": 995,
+      "pos": 995,
+      "done": true,
+      "witnesses": [],
+      "ms": 283,
+      "ext": 750,
+      "lines": 1423
+    },
+    {
+      "ds": [
+        6,
+        6,
+        6
+      ],
+      "types": [
+        0,
+        1,
+        2
+      ],
+      "stats": {
+        "calls": 7961,
+        "supplyReject": 5866,
+        "cycleReject": 1188,
+        "degreeReject": 0,
+        "complete": 0,
+        "closedTasks": 1169,
+        "maxDepth": 6
+      },
+      "tasks": 1169,
+      "pos": 1169,
+      "done": true,
+      "witnesses": [],
+      "ms": 248,
+      "ext": 750,
+      "lines": 1431
+    },
+    {
+      "ds": [
+        6,
+        6,
+        6
+      ],
+      "types": [
+        0,
+        0,
+        3
+      ],
+      "stats": {
+        "calls": 4201,
+        "supplyReject": 2085,
+        "cycleReject": 1214,
+        "degreeReject": 0,
+        "complete": 0,
+        "closedTasks": 830,
+        "maxDepth": 6
+      },
+      "tasks": 830,
+      "pos": 830,
+      "done": true,
+      "witnesses": [],
+      "ms": 185,
+      "ext": 750,
+      "lines": 1542
+    },
+    {
+      "ds": [
+        6,
+        6,
+        6
+      ],
+      "types": [
+        0,
+        1,
+        3
+      ],
+      "stats": {
+        "calls": 20994,
+        "supplyReject": 14621,
+        "cycleReject": 12975,
+        "degreeReject": 0,
+        "complete": 0,
+        "closedTasks": 995,
+        "maxDepth": 10
+      },
+      "tasks": 995,
+      "pos": 995,
+      "done": true,
+      "witnesses": [],
+      "ms": 580,
+      "ext": 750,
+      "lines": 1551
+    },
+    {
+      "ds": [
+        6,
+        6,
+        6
+      ],
+      "types": [
+        0,
+        3,
+        3
+      ],
+      "stats": {
+        "calls": 13986,
+        "supplyReject": 9682,
+        "cycleReject": 3050,
+        "degreeReject": 0,
+        "complete": 0,
+        "closedTasks": 830,
+        "maxDepth": 8
+      },
+      "tasks": 830,
+      "pos": 830,
+      "done": true,
+      "witnesses": [],
+      "ms": 550,
+      "ext": 750,
+      "lines": 1680
+    },
+    {
+      "ds": [
+        6,
+        6,
+        6
+      ],
+      "types": [
+        3,
+        3,
+        3
+      ],
+      "stats": {
+        "calls": 8612,
+        "supplyReject": 6072,
+        "cycleReject": 1454,
+        "degreeReject": 0,
+        "complete": 0,
+        "closedTasks": 830,
+        "maxDepth": 7
+      },
+      "tasks": 830,
+      "pos": 830,
+      "done": true,
+      "witnesses": [],
+      "ms": 188,
+      "ext": 750,
+      "lines": 1818
+    }
+  ],
+  "seven": [
+    {
+      "ds": [
+        5,
+        5,
+        7
+      ],
+      "rs": [
+        {
+          "ds": [
+            5,
+            5,
+            7
+          ],
+          "types": [
+            0,
+            0,
+            0
+          ],
+          "stats": {
+            "calls": 15746,
+            "supplyReject": 2332,
+            "cycleReject": 38619,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 374,
+            "maxDepth": 9
+          },
+          "tasks": 374,
+          "pos": 374,
+          "done": true,
+          "witnesses": [],
+          "ms": 2029,
+          "ext": 576,
+          "lines": 1076
+        },
+        {
+          "ds": [
+            5,
+            5,
+            7
+          ],
+          "types": [
+            0,
+            0,
+            1
+          ],
+          "stats": {
+            "calls": 5535,
+            "supplyReject": 3739,
+            "cycleReject": 2611,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 524,
+            "maxDepth": 6
+          },
+          "tasks": 524,
+          "pos": 524,
+          "done": true,
+          "witnesses": [],
+          "ms": 261,
+          "ext": 576,
+          "lines": 1091
+        },
+        {
+          "ds": [
+            5,
+            5,
+            7
+          ],
+          "types": [
+            0,
+            0,
+            2
+          ],
+          "stats": {
+            "calls": 5535,
+            "supplyReject": 3739,
+            "cycleReject": 2350,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 524,
+            "maxDepth": 6
+          },
+          "tasks": 524,
+          "pos": 524,
+          "done": true,
+          "witnesses": [],
+          "ms": 248,
+          "ext": 576,
+          "lines": 1091
+        },
+        {
+          "ds": [
+            5,
+            5,
+            7
+          ],
+          "types": [
+            0,
+            0,
+            3
+          ],
+          "stats": {
+            "calls": 1774,
+            "supplyReject": 1298,
+            "cycleReject": 280,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 374,
+            "maxDepth": 5
+          },
+          "tasks": 374,
+          "pos": 374,
+          "done": true,
+          "witnesses": [],
+          "ms": 41,
+          "ext": 576,
+          "lines": 1186
+        },
+        {
+          "ds": [
+            5,
+            5,
+            7
+          ],
+          "types": [
+            0,
+            1,
+            0
+          ],
+          "stats": {
+            "calls": 4280,
+            "supplyReject": 2680,
+            "cycleReject": 1383,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 447,
+            "maxDepth": 6
+          },
+          "tasks": 447,
+          "pos": 447,
+          "done": true,
+          "witnesses": [],
+          "ms": 162,
+          "ext": 576,
+          "lines": 1087
+        },
+        {
+          "ds": [
+            5,
+            5,
+            7
+          ],
+          "types": [
+            0,
+            1,
+            1
+          ],
+          "stats": {
+            "calls": 4220,
+            "supplyReject": 2620,
+            "cycleReject": 1370,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 447,
+            "maxDepth": 6
+          },
+          "tasks": 447,
+          "pos": 447,
+          "done": true,
+          "witnesses": [],
+          "ms": 177,
+          "ext": 576,
+          "lines": 1087
+        },
+        {
+          "ds": [
+            5,
+            5,
+            7
+          ],
+          "types": [
+            0,
+            1,
+            2
+          ],
+          "stats": {
+            "calls": 3958,
+            "supplyReject": 3092,
+            "cycleReject": 790,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 524,
+            "maxDepth": 6
+          },
+          "tasks": 524,
+          "pos": 524,
+          "done": true,
+          "witnesses": [],
+          "ms": 116,
+          "ext": 576,
+          "lines": 1094
+        },
+        {
+          "ds": [
+            5,
+            5,
+            7
+          ],
+          "types": [
+            0,
+            1,
+            3
+          ],
+          "stats": {
+            "calls": 1777,
+            "supplyReject": 1153,
+            "cycleReject": 423,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 447,
+            "maxDepth": 6
+          },
+          "tasks": 447,
+          "pos": 447,
+          "done": true,
+          "witnesses": [],
+          "ms": 51,
+          "ext": 576,
+          "lines": 1190
+        },
+        {
+          "ds": [
+            5,
+            5,
+            7
+          ],
+          "types": [
+            0,
+            2,
+            0
+          ],
+          "stats": {
+            "calls": 4271,
+            "supplyReject": 2671,
+            "cycleReject": 1373,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 447,
+            "maxDepth": 6
+          },
+          "tasks": 447,
+          "pos": 447,
+          "done": true,
+          "witnesses": [],
+          "ms": 163,
+          "ext": 576,
+          "lines": 1087
+        },
+        {
+          "ds": [
+            5,
+            5,
+            7
+          ],
+          "types": [
+            0,
+            2,
+            1
+          ],
+          "stats": {
+            "calls": 3957,
+            "supplyReject": 3091,
+            "cycleReject": 791,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 524,
+            "maxDepth": 6
+          },
+          "tasks": 524,
+          "pos": 524,
+          "done": true,
+          "witnesses": [],
+          "ms": 122,
+          "ext": 576,
+          "lines": 1094
+        },
+        {
+          "ds": [
+            5,
+            5,
+            7
+          ],
+          "types": [
+            0,
+            2,
+            2
+          ],
+          "stats": {
+            "calls": 4220,
+            "supplyReject": 2620,
+            "cycleReject": 1247,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 447,
+            "maxDepth": 6
+          },
+          "tasks": 447,
+          "pos": 447,
+          "done": true,
+          "witnesses": [],
+          "ms": 162,
+          "ext": 576,
+          "lines": 1087
+        },
+        {
+          "ds": [
+            5,
+            5,
+            7
+          ],
+          "types": [
+            0,
+            2,
+            3
+          ],
+          "stats": {
+            "calls": 1777,
+            "supplyReject": 1153,
+            "cycleReject": 426,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 447,
+            "maxDepth": 6
+          },
+          "tasks": 447,
+          "pos": 447,
+          "done": true,
+          "witnesses": [],
+          "ms": 50,
+          "ext": 576,
+          "lines": 1190
+        },
+        {
+          "ds": [
+            5,
+            5,
+            7
+          ],
+          "types": [
+            0,
+            3,
+            0
+          ],
+          "stats": {
+            "calls": 2016,
+            "supplyReject": 1071,
+            "cycleReject": 679,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 374,
+            "maxDepth": 8
+          },
+          "tasks": 374,
+          "pos": 374,
+          "done": true,
+          "witnesses": [],
+          "ms": 101,
+          "ext": 576,
+          "lines": 1162
+        },
+        {
+          "ds": [
+            5,
+            5,
+            7
+          ],
+          "types": [
+            0,
+            3,
+            1
+          ],
+          "stats": {
+            "calls": 4753,
+            "supplyReject": 3305,
+            "cycleReject": 3539,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 447,
+            "maxDepth": 8
+          },
+          "tasks": 447,
+          "pos": 447,
+          "done": true,
+          "witnesses": [],
+          "ms": 162,
+          "ext": 576,
+          "lines": 1170
+        },
+        {
+          "ds": [
+            5,
+            5,
+            7
+          ],
+          "types": [
+            0,
+            3,
+            2
+          ],
+          "stats": {
+            "calls": 4753,
+            "supplyReject": 3305,
+            "cycleReject": 3473,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 447,
+            "maxDepth": 8
+          },
+          "tasks": 447,
+          "pos": 447,
+          "done": true,
+          "witnesses": [],
+          "ms": 158,
+          "ext": 576,
+          "lines": 1170
+        },
+        {
+          "ds": [
+            5,
+            5,
+            7
+          ],
+          "types": [
+            0,
+            3,
+            3
+          ],
+          "stats": {
+            "calls": 1059,
+            "supplyReject": 625,
+            "cycleReject": 328,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 374,
+            "maxDepth": 6
+          },
+          "tasks": 374,
+          "pos": 374,
+          "done": true,
+          "witnesses": [],
+          "ms": 32,
+          "ext": 576,
+          "lines": 1274
+        },
+        {
+          "ds": [
+            5,
+            5,
+            7
+          ],
+          "types": [
+            3,
+            3,
+            0
+          ],
+          "stats": {
+            "calls": 5470,
+            "supplyReject": 3648,
+            "cycleReject": 4124,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 374,
+            "maxDepth": 8
+          },
+          "tasks": 374,
+          "pos": 374,
+          "done": true,
+          "witnesses": [],
+          "ms": 249,
+          "ext": 576,
+          "lines": 1250
+        },
+        {
+          "ds": [
+            5,
+            5,
+            7
+          ],
+          "types": [
+            3,
+            3,
+            3
+          ],
+          "stats": {
+            "calls": 1510,
+            "supplyReject": 888,
+            "cycleReject": 472,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 374,
+            "maxDepth": 5
+          },
+          "tasks": 374,
+          "pos": 374,
+          "done": true,
+          "witnesses": [],
+          "ms": 44,
+          "ext": 576,
+          "lines": 1362
+        }
+      ],
+      "done": true,
+      "ms": 13040
+    },
+    {
+      "ds": [
+        5,
+        6,
+        7
+      ],
+      "rs": [
+        {
+          "ds": [
+            5,
+            6,
+            7
+          ],
+          "types": [
+            0,
+            0,
+            0
+          ],
+          "stats": {
+            "calls": 64616,
+            "supplyReject": 6307,
+            "cycleReject": 179229,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 562,
+            "maxDepth": 10
+          },
+          "tasks": 562,
+          "pos": 562,
+          "done": true,
+          "witnesses": [],
+          "ms": 14465,
+          "ext": 720,
+          "lines": 1348
+        },
+        {
+          "ds": [
+            5,
+            6,
+            7
+          ],
+          "types": [
+            0,
+            0,
+            1
+          ],
+          "stats": {
+            "calls": 9510,
+            "supplyReject": 6600,
+            "cycleReject": 3650,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 792,
+            "maxDepth": 7
+          },
+          "tasks": 792,
+          "pos": 792,
+          "done": true,
+          "witnesses": [],
+          "ms": 438,
+          "ext": 720,
+          "lines": 1367
+        },
+        {
+          "ds": [
+            5,
+            6,
+            7
+          ],
+          "types": [
+            0,
+            0,
+            2
+          ],
+          "stats": {
+            "calls": 9510,
+            "supplyReject": 6600,
+            "cycleReject": 3213,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 792,
+            "maxDepth": 7
+          },
+          "tasks": 792,
+          "pos": 792,
+          "done": true,
+          "witnesses": [],
+          "ms": 396,
+          "ext": 720,
+          "lines": 1367
+        },
+        {
+          "ds": [
+            5,
+            6,
+            7
+          ],
+          "types": [
+            0,
+            0,
+            3
+          ],
+          "stats": {
+            "calls": 2588,
+            "supplyReject": 1902,
+            "cycleReject": 334,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 562,
+            "maxDepth": 5
+          },
+          "tasks": 562,
+          "pos": 562,
+          "done": true,
+          "witnesses": [],
+          "ms": 69,
+          "ext": 720,
+          "lines": 1490
+        },
+        {
+          "ds": [
+            5,
+            6,
+            7
+          ],
+          "types": [
+            0,
+            1,
+            0
+          ],
+          "stats": {
+            "calls": 6434,
+            "supplyReject": 4095,
+            "cycleReject": 2391,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 697,
+            "maxDepth": 6
+          },
+          "tasks": 697,
+          "pos": 697,
+          "done": true,
+          "witnesses": [],
+          "ms": 256,
+          "ext": 720,
+          "lines": 1365
+        },
+        {
+          "ds": [
+            5,
+            6,
+            7
+          ],
+          "types": [
+            0,
+            1,
+            1
+          ],
+          "stats": {
+            "calls": 7251,
+            "supplyReject": 4598,
+            "cycleReject": 2052,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 651,
+            "maxDepth": 6
+          },
+          "tasks": 651,
+          "pos": 651,
+          "done": true,
+          "witnesses": [],
+          "ms": 310,
+          "ext": 720,
+          "lines": 1361
+        },
+        {
+          "ds": [
+            5,
+            6,
+            7
+          ],
+          "types": [
+            0,
+            1,
+            2
+          ],
+          "stats": {
+            "calls": 6409,
+            "supplyReject": 4998,
+            "cycleReject": 1108,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 792,
+            "maxDepth": 6
+          },
+          "tasks": 792,
+          "pos": 792,
+          "done": true,
+          "witnesses": [],
+          "ms": 205,
+          "ext": 720,
+          "lines": 1372
+        },
+        {
+          "ds": [
+            5,
+            6,
+            7
+          ],
+          "types": [
+            0,
+            1,
+            3
+          ],
+          "stats": {
+            "calls": 2747,
+            "supplyReject": 1784,
+            "cycleReject": 596,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 651,
+            "maxDepth": 5
+          },
+          "tasks": 651,
+          "pos": 651,
+          "done": true,
+          "witnesses": [],
+          "ms": 74,
+          "ext": 720,
+          "lines": 1496
+        },
+        {
+          "ds": [
+            5,
+            6,
+            7
+          ],
+          "types": [
+            0,
+            2,
+            0
+          ],
+          "stats": {
+            "calls": 6416,
+            "supplyReject": 4077,
+            "cycleReject": 2365,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 697,
+            "maxDepth": 6
+          },
+          "tasks": 697,
+          "pos": 697,
+          "done": true,
+          "witnesses": [],
+          "ms": 244,
+          "ext": 720,
+          "lines": 1365
+        },
+        {
+          "ds": [
+            5,
+            6,
+            7
+          ],
+          "types": [
+            0,
+            2,
+            1
+          ],
+          "stats": {
+            "calls": 6408,
+            "supplyReject": 4997,
+            "cycleReject": 1109,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 792,
+            "maxDepth": 6
+          },
+          "tasks": 792,
+          "pos": 792,
+          "done": true,
+          "witnesses": [],
+          "ms": 199,
+          "ext": 720,
+          "lines": 1372
+        },
+        {
+          "ds": [
+            5,
+            6,
+            7
+          ],
+          "types": [
+            0,
+            2,
+            2
+          ],
+          "stats": {
+            "calls": 7251,
+            "supplyReject": 4598,
+            "cycleReject": 1830,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 651,
+            "maxDepth": 6
+          },
+          "tasks": 651,
+          "pos": 651,
+          "done": true,
+          "witnesses": [],
+          "ms": 307,
+          "ext": 720,
+          "lines": 1361
+        },
+        {
+          "ds": [
+            5,
+            6,
+            7
+          ],
+          "types": [
+            0,
+            2,
+            3
+          ],
+          "stats": {
+            "calls": 2747,
+            "supplyReject": 1784,
+            "cycleReject": 599,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 651,
+            "maxDepth": 5
+          },
+          "tasks": 651,
+          "pos": 651,
+          "done": true,
+          "witnesses": [],
+          "ms": 67,
+          "ext": 720,
+          "lines": 1496
+        },
+        {
+          "ds": [
+            5,
+            6,
+            7
+          ],
+          "types": [
+            0,
+            3,
+            0
+          ],
+          "stats": {
+            "calls": 3862,
+            "supplyReject": 1851,
+            "cycleReject": 933,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 562,
+            "maxDepth": 6
+          },
+          "tasks": 562,
+          "pos": 562,
+          "done": true,
+          "witnesses": [],
+          "ms": 167,
+          "ext": 720,
+          "lines": 1478
+        },
+        {
+          "ds": [
+            5,
+            6,
+            7
+          ],
+          "types": [
+            0,
+            3,
+            1
+          ],
+          "stats": {
+            "calls": 19953,
+            "supplyReject": 14222,
+            "cycleReject": 15891,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 651,
+            "maxDepth": 10
+          },
+          "tasks": 651,
+          "pos": 651,
+          "done": true,
+          "witnesses": [],
+          "ms": 719,
+          "ext": 720,
+          "lines": 1486
+        },
+        {
+          "ds": [
+            5,
+            6,
+            7
+          ],
+          "types": [
+            0,
+            3,
+            2
+          ],
+          "stats": {
+            "calls": 19950,
+            "supplyReject": 14219,
+            "cycleReject": 14961,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 651,
+            "maxDepth": 10
+          },
+          "tasks": 651,
+          "pos": 651,
+          "done": true,
+          "witnesses": [],
+          "ms": 645,
+          "ext": 720,
+          "lines": 1486
+        },
+        {
+          "ds": [
+            5,
+            6,
+            7
+          ],
+          "types": [
+            0,
+            3,
+            3
+          ],
+          "stats": {
+            "calls": 1747,
+            "supplyReject": 1083,
+            "cycleReject": 562,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 562,
+            "maxDepth": 6
+          },
+          "tasks": 562,
+          "pos": 562,
+          "done": true,
+          "witnesses": [],
+          "ms": 50,
+          "ext": 720,
+          "lines": 1622
+        },
+        {
+          "ds": [
+            5,
+            6,
+            7
+          ],
+          "types": [
+            3,
+            0,
+            0
+          ],
+          "stats": {
+            "calls": 3233,
+            "supplyReject": 1733,
+            "cycleReject": 715,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 562,
+            "maxDepth": 6
+          },
+          "tasks": 562,
+          "pos": 562,
+          "done": true,
+          "witnesses": [],
+          "ms": 132,
+          "ext": 720,
+          "lines": 1458
+        },
+        {
+          "ds": [
+            5,
+            6,
+            7
+          ],
+          "types": [
+            3,
+            0,
+            1
+          ],
+          "stats": {
+            "calls": 6324,
+            "supplyReject": 4286,
+            "cycleReject": 5459,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 697,
+            "maxDepth": 8
+          },
+          "tasks": 697,
+          "pos": 697,
+          "done": true,
+          "witnesses": [],
+          "ms": 210,
+          "ext": 720,
+          "lines": 1470
+        },
+        {
+          "ds": [
+            5,
+            6,
+            7
+          ],
+          "types": [
+            3,
+            0,
+            2
+          ],
+          "stats": {
+            "calls": 6324,
+            "supplyReject": 4286,
+            "cycleReject": 5459,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 697,
+            "maxDepth": 8
+          },
+          "tasks": 697,
+          "pos": 697,
+          "done": true,
+          "witnesses": [],
+          "ms": 188,
+          "ext": 720,
+          "lines": 1470
+        },
+        {
+          "ds": [
+            5,
+            6,
+            7
+          ],
+          "types": [
+            3,
+            0,
+            3
+          ],
+          "stats": {
+            "calls": 1617,
+            "supplyReject": 1029,
+            "cycleReject": 284,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 562,
+            "maxDepth": 6
+          },
+          "tasks": 562,
+          "pos": 562,
+          "done": true,
+          "witnesses": [],
+          "ms": 49,
+          "ext": 720,
+          "lines": 1602
+        },
+        {
+          "ds": [
+            5,
+            6,
+            7
+          ],
+          "types": [
+            3,
+            3,
+            0
+          ],
+          "stats": {
+            "calls": 10326,
+            "supplyReject": 7250,
+            "cycleReject": 5308,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 562,
+            "maxDepth": 8
+          },
+          "tasks": 562,
+          "pos": 562,
+          "done": true,
+          "witnesses": [],
+          "ms": 377,
+          "ext": 720,
+          "lines": 1590
+        },
+        {
+          "ds": [
+            5,
+            6,
+            7
+          ],
+          "types": [
+            3,
+            3,
+            3
+          ],
+          "stats": {
+            "calls": 3577,
+            "supplyReject": 2424,
+            "cycleReject": 538,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 562,
+            "maxDepth": 7
+          },
+          "tasks": 562,
+          "pos": 562,
+          "done": true,
+          "witnesses": [],
+          "ms": 81,
+          "ext": 720,
+          "lines": 1734
+        }
+      ],
+      "done": true,
+      "ms": 36151
+    },
+    {
+      "ds": [
+        5,
+        7,
+        7
+      ],
+      "rs": [
+        {
+          "ds": [
+            5,
+            7,
+            7
+          ],
+          "types": [
+            0,
+            0,
+            0
+          ],
+          "stats": {
+            "calls": 120832,
+            "supplyReject": 10777,
+            "cycleReject": 355907,
+            "degreeReject": 0,
+            "complete": 0,
+            "closedTasks": 200,
+            "maxDepth": 11
+          },
+          "tasks": 790,
+          "pos": 200,
+          "done": false,
+          "witnesses": [],
+          "ms": 30062,
+          "ext": 864,
+          "lines": 1620
+        }
+      ],
+      "done": false,
+      "ms": 30968
+    }
+  ]
+}

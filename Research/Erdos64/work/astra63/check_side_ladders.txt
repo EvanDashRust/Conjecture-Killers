@@ -1,0 +1,3 @@
+overlaps 15750 more than one residue 13734
+physical section choices 1013 cluster moves 30700
+disjoint-hull choices 5808 zero target turns 2904

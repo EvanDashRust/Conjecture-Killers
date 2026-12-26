@@ -1,0 +1,8 @@
+Python 3.14.7
+metric subcells 32 all 6561 slope patterns, pairs 13122
+metric subcells 64 all 6561 slope patterns, pairs 26244
+metric subcells 128 all 6561 slope patterns, pairs 52488
+unit-scale slope switches, seed 6403, pairs 1600
+two-side cycles shared / same root / forward / reverse [64, 320, 576, 576]
+two-level power margins checked exactly
+PASS. Local controls only.

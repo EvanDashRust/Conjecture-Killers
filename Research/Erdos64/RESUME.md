@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · Operation Vise · unconditional finite step
+
+**[Dependency map](work/astra63/ViseHandoff.md#finite-parity-and-simple-circuits)**. A [finite parity argument](work/astra63/dyadic_support.md) forces a nonempty even edge set of power-of-two size, even with two bivalents. [Lean](work/astra63/DyadicSupport.lean) checks the algebraic existence step and two budget inequalities. This does **not** yet force one cycle. The [exact circuit tests](work/astra63/support_trace_product.md) exclude branching false positives at arbitrary maximum degree. The [local degree barrier](work/astra63/local_trace_barrier.md) prevents a direct total-degree shortcut in general. Keep the finite and growing statements separate.
+
 ## 26 December · Operation Vise · growing contradiction
 
 **[Restart with the status and dependency map](work/astra63/ViseHandoff.md#status-after-the-fixed-base-argument)**. [Sparse references](work/astra63/label_tiers.md) · [fixed-base proof](work/astra63/fixed_base.md) · [independent audit](work/astra63/fixed_base_audit.md) · [linear order consequence](work/astra63/embedded_loss.md). Under the cited inputs the growing embedded regime is impossible. This is a written argument. Only the stated sublemmas and computations have separate verification. **The arbitrary finite minimum remains open.** Continue with exact finite descent, preserving the distinction between the order and rank minima.

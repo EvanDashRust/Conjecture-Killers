@@ -1,0 +1,11 @@
+# Pass 177 addendum — exact cubic width-six frontier
+
+The minimum-order, then minimum-edge, one-defect minimizer of [terminal comparison](https://github.com/EvanDashRust/Conjecture-Killers/blob/2e2a51c8950e2081dc7f2da8351a042739b52501/Research/Erdos64/work/astra63/terminal_comparison.md) is cubic if it has no defect: an edge incident with a higher vertex can be deleted, leaving at most one bivalent vertex, contradicting minimum size. Therefore the cubic case deserves its own finite-width grammar; this is not a general cubic reduction when a defect exists.
+
+Use the packed saturated-context grammar with targets 4,8,16,32 but **only degree-three leaves**. Every representative is an actual open cubic fragment (degree three counting boundary stubs). Replacement by a similarly cubic fragment keeps the completed graph cubic. The contextual replacement proof of Pass 170 is unchanged. Width max six; incomplete.
+
+From scratch: 10,162 states, cursor379, cut 3–6:5/60/813/9284; 72,018 pairs, 255,075 pair-cuts, 114,464 accepted, 10,161 new. Replayed all 10,162 hashes. Exact raw smaller-order scan of this cubic bank found zero strict maps (maximum physical order 28); unlike the 87 general six-port certificates, it has no finite-order reduction of this kind in the examined bank.
+
+Continued to **12,789 states, cursor651**, cuts5/62/871/11851. Stage140,840 pairs,507,168 pair-cuts;390,573 count and105,647 Hall rejects;186,766 CSP nodes,84,431 pair and2,701 four-conflict prunes,977 equivalent assignments;39,423 accepted,2,627 new,36,796 dominated. Time cap, not closure. All12,789 hashes restored. Exact one-/two-/three-vertex cap audit (also including degree-valid noncubic caps, a stronger check) tests 12,789 single,118,510 two isolated,305,171 adjacent pair,1,257,420 three-path and1,088,742 triangle; zero empty, eight larger-cross reject witnesses individually replayed. No target-free completion found in this prefix. No width-six closure, finite-minimum elimination or Lean certification.
+
+[CubicCarvingSix.js](CubicCarvingSix.js), [CubicCarvingSix12789.json](CubicCarvingSix12789.json), [results](Pass177CubicResults.json). Default replay restores and audits caps; --continue seconds cap advances cubic only.

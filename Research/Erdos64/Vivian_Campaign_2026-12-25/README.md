@@ -4,6 +4,7 @@
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
 - [Pass 236 written argument](Pass-236.md), [finite replay](CactusExterior236.js), [receipts](CactusExterior236Results.json).
+- [Pass 236 addendum: terminal-bearing unicyclic components](Pass-236-Addendum.md), [word replay](TerminalRims236.js), [receipts](TerminalRims236Results.json).
 - [Pass 235 written argument](Pass-235.md), [finite replay](TraceMoments235.js), [receipts](TraceMoments235Results.json).
 - [Pass 235 addendum: local bit-union vanishing](Pass-235-Addendum.md), [replay](BitUnion235.js), [receipts](BitUnion235Results.json).
 - [Pass 234 written argument](Pass-234.md), [finite replay](FeedbackRank234.js), [receipts](FeedbackRank234Results.json).

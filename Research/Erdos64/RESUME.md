@@ -1,5 +1,12 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · single lengths through priced rungs
+
+[Priced two rails](work/astra63/priced_two_rails.md) extends the two-rail method of [Chen, Hao and Shan](https://arxiv.org/abs/2612.39949) to rungs of arbitrary common positive integer price, and gives a quantitative version for leaf groups in trees with the physical distance bound. The exchange can have either sign. A running maximum and a third signed path replace the monotone exchange count. The proof received a separate reading. [Polylogarithmic terminal count](work/astra63/polylog_terminal_count.md) derives \(m\le C\log^{33}(2m)(k+z)\) for ordinary lengths, including the count through every specified edge at the one-defect minimum. Written, no Lean replay.
+
+This strengthens the price-count dependency in projection tests. Exact interpolation still has to deal with concentration over the top logarithmically many passages. Investigate tighter control on how the large arms can coexist in a physical graph, including repeated contact pairs and true interlacing.
+
+
 ## 26 December · logarithmic amplification for physical terminal spectra
 
 [Equal-price ears](work/astra63/linear_ear_signatures.md) gives a linear three-summand count for private ears of any fixed common length. [Signed count](work/astra63/linear_signed_count.md) gives \(m\le10^5 L |3K-K|+5z+1\) for actual savings K and \(L=1+\lceil\log_2(m+1)\rceil\), through the one-defect minimum. [Logarithmic amplification](work/astra63/logarithmic_amplification.md) uses this only for growth of ordinary sums of independent choices. Terminal spectra with fixed damage bound and gcd one of differences give a whole integer interval with total loss \(O(H\log(2H))\) at maximum width H. Signed combinations are never traversed. Written proofs separately read, [finite diagnostics](work/astra63/linear_ear_check.txt) of the first calculation, no Lean replay.

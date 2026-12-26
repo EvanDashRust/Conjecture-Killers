@@ -1,0 +1,258 @@
+{
+  "survivors": [
+    {
+      "i": 0,
+      "n": 1,
+      "h": 0,
+      "diam": 0,
+      "D": 1,
+      "W": 1,
+      "leadMasks": [
+        0,
+        1
+      ]
+    },
+    {
+      "i": 1,
+      "n": 2,
+      "h": 1,
+      "diam": 1,
+      "D": 2,
+      "W": 1,
+      "leadMasks": [
+        0,
+        1
+      ]
+    },
+    {
+      "i": 2,
+      "n": 3,
+      "h": 2,
+      "diam": 2,
+      "D": 2,
+      "W": 2,
+      "leadMasks": [
+        3
+      ]
+    },
+    {
+      "i": 3,
+      "n": 5,
+      "h": 3,
+      "diam": 4,
+      "D": 3,
+      "W": 3,
+      "leadMasks": [
+        7
+      ]
+    },
+    {
+      "i": 4,
+      "n": 6,
+      "h": 3,
+      "diam": 5,
+      "D": 4,
+      "W": 3,
+      "leadMasks": [
+        6,
+        7
+      ]
+    },
+    {
+      "i": 7,
+      "n": 8,
+      "h": 4,
+      "diam": 5,
+      "D": 5,
+      "W": 4,
+      "leadMasks": [
+        15
+      ]
+    }
+  ],
+  "tree": {
+    "max": {
+      "n": 16,
+      "leaves": 4,
+      "d": 8,
+      "w": 9,
+      "h": 9,
+      "surplus": 0,
+      "diam": 10
+    },
+    "shapes": 15,
+    "clique": 2
+  },
+  "moving": {
+    "assignments": 1080,
+    "pairReject": 869,
+    "treeReject": 202,
+    "survive": 9,
+    "subsets": 2710
+  },
+  "audit": {
+    "assignments": 1080,
+    "subsets": 2710,
+    "matched": 15,
+    "pairDistances": 1927,
+    "orderChecks": 532,
+    "cycleShapeChecks": 532
+  },
+  "root": {
+    "nodes": 1302528,
+    "graphs": 209532,
+    "rootTests": 1665355,
+    "byOrder": [
+      {
+        "n": 3,
+        "nodes": 4,
+        "graphs": 1,
+        "roots": 3,
+        "done": true
+      },
+      {
+        "n": 4,
+        "nodes": 17,
+        "graphs": 0,
+        "roots": 0,
+        "done": true
+      },
+      {
+        "n": 5,
+        "nodes": 175,
+        "graphs": 12,
+        "roots": 60,
+        "done": true
+      },
+      {
+        "n": 6,
+        "nodes": 2841,
+        "graphs": 420,
+        "roots": 2520,
+        "done": true
+      },
+      {
+        "n": 7,
+        "nodes": 65292,
+        "graphs": 10020,
+        "roots": 70140,
+        "done": true
+      },
+      {
+        "n": 8,
+        "nodes": 1234199,
+        "graphs": 199079,
+        "roots": 1592632,
+        "done": false
+      }
+    ],
+    "byK": {
+      "3": [
+        1651141,
+        10088,
+        4126
+      ],
+      "4": [
+        1651141,
+        0,
+        14214
+      ],
+      "5": [
+        1651141,
+        0,
+        14214
+      ]
+    },
+    "weighted": 0
+  },
+  "order27": [
+    {
+      "b": 26,
+      "stats": {
+        "b": 26,
+        "kind": "two",
+        "calls": 72954,
+        "leaves": 40371,
+        "chords": 72953,
+        "tripods": 0,
+        "depth": 10,
+        "order": 27,
+        "pairs": 9506183,
+        "literal": 0,
+        "degreeReject": 658,
+        "singletonRepair": 0,
+        "frozenReject": 77,
+        "orderRejectedMoves": 0,
+        "maskLimitedAudit": 74267
+      },
+      "pending": 0,
+      "done": true
+    },
+    {
+      "b": 25,
+      "stats": {
+        "b": 25,
+        "kind": "two",
+        "calls": 157766,
+        "leaves": 98845,
+        "chords": 123417,
+        "tripods": 34348,
+        "depth": 11,
+        "order": 27,
+        "pairs": 21679866,
+        "literal": 0,
+        "degreeReject": 1128,
+        "singletonRepair": 0,
+        "frozenReject": 68,
+        "orderRejectedMoves": 0,
+        "maskLimitedAudit": 169373
+      },
+      "pending": 0,
+      "done": true
+    },
+    {
+      "b": 24,
+      "stats": {
+        "b": 24,
+        "kind": "two",
+        "calls": 187584,
+        "leaves": 128399,
+        "chords": 113510,
+        "tripods": 74476,
+        "depth": 10,
+        "order": 27,
+        "pairs": 23113422,
+        "literal": 0,
+        "degreeReject": 765,
+        "singletonRepair": 0,
+        "frozenReject": 61,
+        "orderRejectedMoves": 0,
+        "maskLimitedAudit": 180573
+      },
+      "pending": 403,
+      "done": false
+    },
+    {
+      "b": 23,
+      "stats": {
+        "b": 23,
+        "kind": "two",
+        "calls": 203840,
+        "leaves": 148135,
+        "chords": 101112,
+        "tripods": 103639,
+        "depth": 9,
+        "order": 27,
+        "pairs": 21563788,
+        "literal": 0,
+        "degreeReject": 629,
+        "singletonRepair": 0,
+        "frozenReject": 77,
+        "orderRejectedMoves": 141805,
+        "maskLimitedAudit": 168467
+      },
+      "pending": 912,
+      "done": false
+    }
+  ]
+}

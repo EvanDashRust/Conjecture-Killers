@@ -1,6 +1,6 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 154. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
+**Status: OPEN.** This directory preserves the chronological working research from December 23–26, 2026, through Pass 155. It is separate from the principal research files and contains conditional proof drafts, finite checks, negative controls, and explicit retractions. No unrestricted proof or Lean certification is claimed. Later corrections supersede earlier drafts; use the most recent pass for the active argument. The conjecture is [Erdős Problem 64](https://www.erdosproblems.com/64).
 
 ## Recent external result (December 24)
 
@@ -37,7 +37,9 @@ Pass 152 independently physically rechecks all deficit-four root completions. Ex
 
 Pass 153 absorbs all legal internal root-edge sets in the triangle-free treewidth-five bank, yielding 250 residual turn types and two maximum compatible families (61 six-root types and 52 with at least four single roots), plus a 65-type mixed aggregate-credit extension. The stronger exact join screen and compact parent checkpoint reach 4,985 discovered treewidth-six states; closure remains incomplete.
 
-Pass 154 completes the triangle-free arbitrary-degree **treewidth-six** theorem: 6,174 states, 19,056,051 join pairs, exact closure reproduced from empty. The rooted order bound is 25 and deficit-four obstruction also holds. All 6,174 physical representatives and 2,069,379 path-system records independently verified; all 8,470 final-root deficit configurations rejected by literal DFS. Separate accepted-join audit reached 4,582 of 4,934 orbit joins without mismatch before cap; full transition audit remains incomplete. Unrestricted conjecture remains open.
+Pass 154 completes the triangle-free arbitrary-degree **treewidth-six** theorem: 6,174 states, 19,056,051 join pairs, exact closure reproduced from empty. The rooted order bound is 25 and deficit-four obstruction also holds. All 6,174 physical representatives and 2,069,379 path-system records independently verified; all 8,470 final-root deficit configurations rejected by literal DFS. Pass 155 completes independent physical transition checks, including every candidate star, all primary accepted reduced join labelings, and an independent explicit double-orbit join enumeration. Unrestricted conjecture remains open.
+
+Pass 155 independently verifies all 2,548,613 star candidates and 4,934 accepted reduced join labelings. A separate explicit double-orbit enumeration independently checks all 19,056,051 state pairs, with 6,379 actual double orbits, 4,577 accepted and 1,802 physically rejected. Every accepted orbit matches the primary closure; no mismatch, missing state, or complete graph. The triangle-free treewidth-six theorem thus has a complete independently checked physical closure certificate, not a Lean proof.
 
 ## Chronological working archive
 
@@ -109,6 +111,8 @@ Pass 154 completes the triangle-free arbitrary-degree **treewidth-six** theorem:
 - [Pass 153 treewidth-six frontier addendum](Pass-153-Treewidth-Progress-Addendum.md), [resumable replay](TriangleFreeTreewidthParentResume.js), and [progress](TriangleFreeTreewidthStrongProgress.json)
 - [Pass 154: complete triangle-free treewidth-six theorem](Pass-154.md), [fresh replay](TriangleFreeTreewidthSixComplete.js), [results](TriangleFreeTreewidthSixCompleteResults.json), [parent certificate](TreewidthSixClosureParents-Manifest.json)
 - [Pass 154 rooted addendum: deficit-four theorem and literal representative audit](Pass-154-Rooted-Addendum.md), [audit](TriangleFreeTreewidthSixLiteralAudit.js), [audit results](TriangleFreeTreewidthSixLiteralAuditResults.json), [order-25 witness](TreewidthSixRootOrder25Witness.json)
+- [Pass 155: full literal star and accepted-join audit](Pass-155.md), [replay](TriangleFreeTreewidthSixTransitionLiteralAudit.js), [results](TriangleFreeTreewidthSixTransitionLiteralResults.json)
+- [Pass 155 independent join addendum](Pass-155-Independent-Join-Addendum.md), [explicit double-orbit replay](TriangleFreeTreewidthSixIndependentJoinAudit.js), [results](TriangleFreeTreewidthSixIndependentJoinAuditResults.json)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

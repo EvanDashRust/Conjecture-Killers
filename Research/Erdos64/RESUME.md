@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · Operation Vise · growing contradiction
+
+**[Restart with the status and dependency map](work/astra63/ViseHandoff.md#status-after-the-fixed-base-argument)**. [Sparse references](work/astra63/label_tiers.md) · [fixed-base proof](work/astra63/fixed_base.md) · [independent audit](work/astra63/fixed_base_audit.md) · [linear order consequence](work/astra63/embedded_loss.md). Under the cited inputs the growing embedded regime is impossible. This is a written argument. Only the stated sublemmas and computations have separate verification. **The arbitrary finite minimum remains open.** Continue with exact finite descent, preserving the distinction between the order and rank minima.
+
 ## 26 December · Operation Vise · hub contacts and pendant sides
 
 **[Current dependency map](work/astra63/ViseHandoff.md#structural-route-through-the-later-hub-set)** · [local rules](work/astra63/pendant_rules.md) · [pruning the retained graph](work/astra63/pruning_law.md) · [finite rank descent](work/astra63/rank_split.md). The geometry is still conditional. See [the finite bridge audit](work/astra63/ViseHandoff.md#two-logical-tasks) before using any growing-order step. No unrestricted resolution.

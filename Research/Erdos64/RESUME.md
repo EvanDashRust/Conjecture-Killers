@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 26 December · Bare return cores and odd residues
+
+**[Restart at the bare-core handoff](work/astra63/BareHandoff.md)**. It records the [independent audit](work/astra63/bridge_audit.md), the [corrected pricing](work/astra63/side_projection.md#prescribing-the-price), [odd slots with exceptions](work/astra63/odd_core_order.md), [the expansion cost](work/astra63/bare_expansion.md) and [reduction to bare localization](work/astra63/bare_localization.md). Read the [finite handoff](work/astra63/FiniteHandoff.md) separately. The graph deductions have explicit hypotheses and several finite computations. No unrestricted proof or certified counterexample.
+
 ## 26 December · Bounded failure trees at arbitrary approach prices
 
 **[Restart here for the bridge checkpoint](work/astra63/BridgeHandoff.md)**. [Any fixed positive difference](work/astra63/full_difference_gate.md) now forces the original fold apart from a negligible family. [Even rigid approaches](work/astra63/free_failure_tree.md) permit only a tree of failed bridges of depth at most ten before individually successful pieces. [Deep marks](work/astra63/deep_marks.md) · [finite block test](work/astra63/residue_block.md) · [finite searches](work/astra63/FiniteHandoff.md). These are written results under their stated hypotheses. The separate finite one-defect exclusion reaches circumference 39 with no order cutoff. No full proof or certified counterexample.

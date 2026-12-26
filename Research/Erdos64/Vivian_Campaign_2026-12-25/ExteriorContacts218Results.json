@@ -1,0 +1,147 @@
+{
+  "connectivity": [
+    {
+      "n": 4,
+      "graphs": 1,
+      "checks": 60,
+      "bad": 12,
+      "maxBad": 4
+    },
+    {
+      "n": 5,
+      "graphs": 26,
+      "checks": 4125,
+      "bad": 270,
+      "maxBad": 5
+    },
+    {
+      "n": 6,
+      "graphs": 1768,
+      "checks": 590040,
+      "bad": 16380,
+      "maxBad": 6
+    }
+  ],
+  "residues": [
+    {
+      "q": 3,
+      "H": 3,
+      "checked": 342,
+      "neutral": 30
+    },
+    {
+      "q": 3,
+      "H": 6,
+      "checked": 342,
+      "neutral": 30
+    },
+    {
+      "q": 5,
+      "H": 5,
+      "checked": 990,
+      "neutral": 30
+    },
+    {
+      "q": 5,
+      "H": 10,
+      "checked": 990,
+      "neutral": 30
+    },
+    {
+      "q": 11,
+      "H": 11,
+      "checked": 4950,
+      "neutral": 30
+    },
+    {
+      "q": 11,
+      "H": 22,
+      "checked": 4950,
+      "neutral": 30
+    },
+    {
+      "q": 13,
+      "H": 13,
+      "checked": 6942,
+      "neutral": 30
+    },
+    {
+      "q": 13,
+      "H": 26,
+      "checked": 6942,
+      "neutral": 30
+    },
+    {
+      "q": 19,
+      "H": 19,
+      "checked": 14934,
+      "neutral": 30
+    },
+    {
+      "q": 19,
+      "H": 38,
+      "checked": 14934,
+      "neutral": 30
+    },
+    {
+      "q": 29,
+      "H": 29,
+      "checked": 34974,
+      "neutral": 30
+    },
+    {
+      "q": 29,
+      "H": 58,
+      "checked": 34974,
+      "neutral": 30
+    },
+    {
+      "q": 37,
+      "H": 37,
+      "checked": 57054,
+      "neutral": 30
+    },
+    {
+      "q": 37,
+      "H": 74,
+      "checked": 57054,
+      "neutral": 30
+    },
+    {
+      "q": 53,
+      "H": 53,
+      "checked": 117342,
+      "neutral": 30
+    },
+    {
+      "q": 53,
+      "H": 106,
+      "checked": 117342,
+      "neutral": 30
+    },
+    {
+      "q": 59,
+      "H": 59,
+      "checked": 145494,
+      "neutral": 30
+    },
+    {
+      "q": 59,
+      "H": 118,
+      "checked": 145494,
+      "neutral": 30
+    },
+    {
+      "q": 61,
+      "H": 61,
+      "checked": 155550,
+      "neutral": 30
+    },
+    {
+      "q": 61,
+      "H": 122,
+      "checked": 155550,
+      "neutral": 30
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Python 3.14.7
+spanning-path hosts 1024 induced pieces 64512 block extensions 23795 nontrivial chains 76
+DFS controls, seed 6410 1200 extra ancestors 32502
+scale and packet inequalities checked
+PASS. Small local controls only.

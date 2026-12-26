@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 222: monochromatic-hub order ceiling independent of hub degree, plus four-high-column Ramsey degree bound. Unrestricted #64 open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 223: finite two-defect order ceiling with arbitrary hubs, an N/M bridge bound, and five-column shadow exclusion. Unrestricted #64 open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 223 written argument](Pass-223.md), [shadow replay](Shadow223.js), [finite receipts](Shadow223Results.json).
 - [Pass 222 written argument](Pass-222.md), [monochromatic hub replay](MonochromaticHubs222.js), [finite receipts](MonochromaticHubs222Results.json).
 - [Pass 221 written argument](Pass-221.md), [small shore replay](SmallShore221.js), [finite receipts](SmallShore221Results.json).
 - [Pass 220 written argument](Pass-220.md), [incidence split replay](IncidenceSplit220.js), [finite receipts](IncidenceSplit220Results.json).

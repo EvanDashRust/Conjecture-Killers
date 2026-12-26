@@ -189,6 +189,7 @@ Pass 168 **completes triangle-free carving width seven** (target lengths 3,4,8,1
 - [Pass 178 all-scale connected matching-price replacement and converse](Pass-178.md), [physical library](ConnectedFiniteReplacementCertificates.json), [independent verifier](ConnectedFiniteReplacementVerifier.js), [scan](ConnectedFiniteReplacementScan.js), [distinguishing-context control](ConnectedPriceDistinguishingControl.js), [17,216-state cubic checkpoint](CubicCarvingSix17216.json), [results](Pass178Results.json)
 - [Pass 178 addendum: five cubic-to-noncubic strict reductions](Pass-178-Addendum.md), [physical certificates](CrossBankCubicReplacementCertificates.json), [cross-bank scan](CrossBankCubicReplacementScan.js), [results](CrossBankCubicReplacementResults.json)
 - [Pass 179 common-hub branching connector comparison](Pass-179.md), [routing control](CommonHubConnectorControl.js), [19,360-state cubic checkpoint](CubicCarvingSix19360.json), [new cross-bank scan](CrossBankCubicNewScan.js), [results](Pass179Results.json)
+- [Pass 179 addendum: exact edge-contraction screening](Pass-179-Addendum.md), [scan](EdgeContractionPriceScan.js), [results](EdgeContractionPriceResults.json)
 - [Square local profile replay](SquareTurnProfileReplay.js)
 - [First-square frontier and interaction replay](SquareFrontierReplay.js)
 - [Exact square summary and interaction witnesses](SquareFrontierSummary.json)

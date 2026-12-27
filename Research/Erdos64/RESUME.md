@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Circuit cost, weighted patches and repeated violations
+
+Read [the latest dependency map](work/astra63/ViseClosure.md#many-slots-must-pass-the-obstruction-down), [the controlled skeleton result](work/astra63/controlled_skeleton.md) and [the restart notes](work/astra63/ViseHandoff.md). A bounded-degree skeleton of growing order must have many slots carrying further failures of the maximizing-route criterion at any fixed threshold. Degree and threshold restrictions remain. No unrestricted resolution is claimed.
+
 ## 27 December UTC · A maximizing path or two tracks of bounded mean price
 
 Use [the current implication](work/astra63/ViseClosure.md#the-route-that-now-has-to-occur), [maximizing routes](work/astra63/maximizing_routes.md) and [the restart notes](work/astra63/ViseHandoff.md). The physical length outside at most one child is now comparable with the number of traversed skeleton edges at a forced node. The unexplored exterior and the single finite target remain open.

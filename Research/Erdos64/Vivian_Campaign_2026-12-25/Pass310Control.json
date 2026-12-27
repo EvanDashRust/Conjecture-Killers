@@ -1,0 +1,78 @@
+{
+  "triple": {
+    "1": {
+      "total": 3,
+      "improved": 0,
+      "paths": 12,
+      "sharp": {
+        "orders": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "anchor": 2,
+        "max": 20,
+        "paths": 4
+      }
+    },
+    "2": {
+      "total": 12,
+      "improved": 9,
+      "paths": 150,
+      "sharp": {
+        "orders": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "anchor": 2,
+        "max": 20,
+        "paths": 12
+      }
+    },
+    "3": {
+      "total": 108,
+      "improved": 108,
+      "paths": 4698,
+      "sharp": null
+    },
+    "4": {
+      "total": 1728,
+      "improved": 1728,
+      "paths": 275040,
+      "sharp": null
+    }
+  },
+  "theta": {
+    "networks": 704,
+    "pairs": 73136,
+    "exactPairs": 104,
+    "allVariable": 660
+  },
+  "skeleton": {
+    "trials": 12000,
+    "threeConnected": 1282,
+    "maxPaths": 537903,
+    "offComponents": 1551,
+    "positiveAttachments": 261,
+    "oneInterval": 79,
+    "narrow": 43,
+    "broad": 218,
+    "chords": 271
+  }
+}

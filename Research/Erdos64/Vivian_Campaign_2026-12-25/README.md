@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 284 normalizes arbitrary q-free torso slots, extends exact weighted cycle constraints to all child links, and excludes duplicate three-branch menus at concentrated anchors by a smaller physical comparison. Genuine-defect host ceiling remains open; lower enumeration paused.
+**Status: OPEN.** Pass 285 replaces duplicate menu signatures by pair-and-power charges, gives a finite expanded rigid-piece bound at bounded cover even with unbounded top series, and records the principal reduction to the remaining large rigid skeleton. Global ceiling remains open.
 
+- [Pass 285 pair-and-power charging and expanded-cover bound](Pass-285.md).
 - [Pass 284 q-free slot normalization and duplicate three-branch descent](Pass-284.md), [controls](Pass284Control.js).
 - [Pass 283 recursive fragmentation and growing strict cores](Pass-283.md), [controls](Pass283Control.js).
 - [Pass 282 balanced sparse separators and quantitative adjustable core coverage](Pass-282.md), [controls](Pass282Control.js).

@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Operation Vise · finite pentagon theorems
+
+**[Updated dependency map and restart](work/astra63/ViseHandoff.md#spaced-turns-and-finite-price-tests--27-december-2026-utc)**. Written proofs for the [cubic pentagon factor](work/astra63/pentagon_factor.md), [triangle-free overlapping coverage](work/astra63/pentagon_coverage.md), [one arbitrary outside neighbor](work/astra63/pentagon_boundary.md) and [mixed factors with independent triangles](work/astra63/independent_repeats.md), including repeated seams. Two Lean files check specific arithmetic and endpoint consequences. [Pairing orders](work/astra63/pairing_orders.md) and [connected switch spectra](work/astra63/turn_switches.md) give other exact-hit criteria. The **arbitrary finite minimum is unresolved**. The new factor and coverage assumptions have not been forced there.
+
 ## 26 December · Operation Vise · finite double cover and simultaneous obstructions
 
 **[Restart map](work/astra63/ViseHandoff.md#finite-double-cover-rotations-and-scale-obstructions)**. [Cover theorem](work/astra63/double_cover.md) at both comparisons · [rotations](work/astra63/rotation_core.md) in the non-Hamiltonian cubic case · [finite audit](work/astra63/finite_cover_audit.md) · [multiple-scale obstruction](work/astra63/scale_support_barrier.md). The same examples can have robust [dyadics in the double cover](work/astra63/scale_cover_barrier.md) and no physical cycles of those large sizes. They do have a smaller physical power. The unrestricted conjecture remains open. Continue exact finite descent.

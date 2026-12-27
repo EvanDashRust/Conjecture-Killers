@@ -1,0 +1,3 @@
+physical terminal spectra 192 strictly longer minima 98
+rational checks on lambda 9801
+independent sums 270 applicable full intervals and hits 97

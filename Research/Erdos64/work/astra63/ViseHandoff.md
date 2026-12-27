@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## Logical distance versus greatest physical price
+
+**27 December UTC.** Start with [the live map](ViseClosure.md#detours-with-a-logical-geodesic-and-actual-passage-lengths), [the split](logical_geodesic_split.md), [the extremal account](logical_extremal_mesh.md) and [saturation](logical_saturation.md). Run `python -B check_logical_saturation.py`. Preserve the two different metrics and pay for the true exit slots. The next issue is extending [polynomial interpolation](polynomial_interval.md) to excess measured against logical steps. The [previous checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/f0733b89a010e36f42c5268c2c924af20e71a73b) corrected the ring formula. Last checked through Vivian 293 and Clarence 83e9975. Unrestricted problem open.
+
 ## Tree order and the two-arm correction
 
 **27 December UTC.** Use [the corrected tree statement](terminal_trees.md#exact-order-when-the-tree-is-present) and [the exact pair obstruction](pair_comparison_limit.md). The ring has k joins. A total of \(k+1\) paid units spends the only spare. [Vivian 291](https://github.com/EvanDashRust/Conjecture-Killers/blob/e756e526bb5210d4ac878636e0ca07fe86f82513/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-291.md) supplied the sharper size check and caught the extra unit in the displayed two-arm formula. The opening example through three and the subsequent ring construction already used the correct count. Run `python -B check_terminal_trees.py` and `python -B check_pair_comparison_limit.py`. Refresh the three heads. Clarence unchanged at 83e9975. Open.

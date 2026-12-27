@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Logical geodesics
+
+Open. The [detour ratio](work/astra63/logical_saturation.md) now diverges for growing logical distance in the fixed-slot regime using real maximum prices and the cited written inputs. This leaves the physical gap rate and the single finite minimum unresolved. Continue from [the handoff](work/astra63/ViseHandoff.md), checking all three heads.
+
 ## 27 December UTC · Corrected ring budget
 
 Open. In the [two-arm ring](work/astra63/terminal_trees.md), use \(s+(t-k)_+\le1\) with k pieces. [Exact tree order](work/astra63/terminal_trees.md#exact-order-when-the-tree-is-present) follows [Vivian 291](https://github.com/EvanDashRust/Conjecture-Killers/blob/e756e526bb5210d4ac878636e0ca07fe86f82513/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-291.md). [The converse](work/astra63/pair_comparison_limit.md) limits direct applications on spaced path sites. Continue at the [handoff](work/astra63/ViseHandoff.md).

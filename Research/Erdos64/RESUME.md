@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Finite incidence and arbitrary-degree transfer
+
+[Current dependency map](work/astra63/ViseHandoff.md#finite-incidence-descent-and-core-transfer) · [Lean-checked capacity and two-contact test at every order minimum](work/astra63/linear_pocket.md) · [Reproduction](work/astra63/IncidenceReplay.md) · [Written large-core transfer](work/astra63/truncated_transfer.md) and [review](work/astra63/trunc_review.md) · [Modular end blocks](work/astra63/modular_blocks.md) · [Parallel hexagon seams](work/astra63/hexagon_audit.md). Checked Vivian through Pass 264. Refresh main and check Clarence’s section on each restart. **Unrestricted #64 remains open.** A sufficiently large minimal core is a separate hypothesis from a large host.
+
 ## 27 December UTC · Two-edge descents and finite routes
 
 [Current restart](work/astra63/ViseHandoff.md#two-edge-descents-and-finite-route-tests) · [Small-core transfer](work/astra63/small_core_transfer.md), [explicit amplifications and comparisons](work/astra63/pocket_amplification.md), [chain audit](work/astra63/chain_audit.md), [opposite shores around one unit](work/astra63/reverse_rungs.md) · [Hexagon turns](work/astra63/hexagon_fan.md). Main through Vivian 257 reports the signed module lemma on every port count from two to four in its Lean setting. **The finite minimum and unrestricted conjecture remain open.** Keep separate the explicit failure constructions, the qualitative branching argument and the hypotheses on the supply of physical pieces.

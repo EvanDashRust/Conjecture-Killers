@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 293 classifies the saturated simple quotient as a triangle strip, restricts all triangle clusters, and gives an explicit fixed-child ceiling for the all-nonbare saturated branch using real path flips. Mixed and nonsaturated cases remain open.
+**Status: OPEN.** Pass 294 closes the fixed-child pure saturated triangle-strip branch even with arbitrary mixed bare/nonbare prices, via bounded fan runs and genuine two-defect blocks. Contracted-component and nonsaturated cases remain open.
 
+- [Pass 294 mixed triangle-strip ceiling with real zero-cost block joins](Pass-294.md), [controls](Pass294Control.js).
 - [Pass 293 triangle strips, physical flip intervals and all-nonbare ceiling](Pass-293.md), [controls](Pass293Control.js).
 - [Pass 292 two incidence quotients and saturated ladder ceiling](Pass-292.md), [controls](Pass292Control.js).
 - [Pass 291 exact tree budget and power arms at every relay outlet](Pass-291.md), [controls](Pass291Control.js).

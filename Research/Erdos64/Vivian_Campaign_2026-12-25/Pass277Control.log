@@ -1,0 +1,9 @@
+k 1 exact rank 1 leaves 2
+k 2 exact rank 3 leaves 8
+k 3 exact rank 5 leaves 32
+k 4 exact rank 7 leaves 128
+k 5 exact rank 9 leaves 512
+k 6 exact rank 11 leaves 2048
+k 7 exact rank 13 leaves 8192
+random eligible 2387 rejected 9613 maximum eligible rank 2
+integer cycle alignment trials 128000

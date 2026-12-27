@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Upper-ceiling focus: Pass 276 proves that a least two-defect obstruction has bounded order when only a bounded number of vertices exceed any fixed degree cutoff, even without two-connectivity after hub deletion. It also gives a sparse-hub alternative at a 3-connected unrestricted minimum: a linear supply of bounded genuine three-port caps with two distinct hub exits. The graph deductions use the prior written many-hub theorem; Lean checks finite accounting, not a full unrestricted ceiling. Earlier Pass 275 closed order-32 rows 28–31, a lower bound only.
+**Status: OPEN.** Pass 277 bounds Strahler branching rank of small-adhesion regions in terms of the number of high labels at the appropriate auxiliary minima, forces bounded caps to concentrate on repeated identical hub pairs, and proves exact return-price exclusions at shifts 0,1,2. No universal order bound yet. Upper-ceiling priority; lower search paused.
 
+- [Pass 277 rare-label rank and repeated-pair cap return theorem](Pass-277.md), [controls](Pass277Control.js).
 - [Pass 276 high-degree density, residual cut marking and three-port alternative](Pass-276.md), [Lean arithmetic and physical controls](Lean276/).
 - [Pass 275 order-32 rows 28–30 closed and one-high equality skeleton](Pass-275.md), [Lean and finite controls](Lean275/).
 - [Pass 274 addendum: new arbitrary-degree order-32 Hamiltonian row closed](Pass-274-Addendum.md).

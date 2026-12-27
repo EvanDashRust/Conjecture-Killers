@@ -62,3 +62,9 @@ python3 -B incidence/check_tight.py | diff -u incidence/check_tight.txt -
 ~~~
 
 All passed. These last two Lean files verify arithmetic from hypotheses. The graph arguments and enumeration are separate.
+
+## Graph-level uniform routes
+
+[Standard.lean](Lean/Eastern/Standard.lean) derives the comparison used in this project from unrestricted least order and then least edge count. It also constructs a lexicographic minimum from any finite counterexample. [RouteUniform.lean](Lean/Eastern/RouteUniform.lean) proves the flexible uniform projection budget for labels of two or three distinct terminals and any common length $2^{d+1}$. The proof in Lean includes binary selection, uniqueness of selected pairs, physical cycle lifting, a comparison with one exceptional vertex by gluing copies, and the large-terminal-set alternative by counting interior sites. The [binary proof](Lean/Eastern/RouteBinary.lean) and [gluing proof](Lean/Eastern/RouteWedge.lean) credit the preceding campaign work they adapt.
+
+The complete build and axiom audit passed on 37 roots, with only the standard axioms. These are graph theorems about a supplied family of private routes. Building each family used in the strongest coefficient is a separate proof obligation.

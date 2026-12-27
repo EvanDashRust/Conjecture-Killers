@@ -26,3 +26,13 @@ import Eastern
 #print axioms Eastern.Strict.packets
 #print axioms Eastern.Strict.positive
 #print axioms Eastern.Strict.density
+#print axioms Eastern.Standard.toLeast
+#print axioms Eastern.Standard.exists_of_counterexample
+#print axioms Eastern.RouteWedge.oneException
+#print axioms Eastern.RouteBinary.select
+#print axioms Eastern.RouteBinary.selectPairs
+#print axioms Eastern.RouteBinary.chooseEndpoints
+#print axioms Eastern.RouteBinary.labelBudget
+#print axioms Eastern.RouteUniform.System.liftNodup
+#print axioms Eastern.RouteUniform.System.exclude
+#print axioms Eastern.RouteUniform.budget

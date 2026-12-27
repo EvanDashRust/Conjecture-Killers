@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 296 proves a linear edge-deficit bound on high/active structure and feedback rank. Combined with Mabel's new actual-minimum finite forest result this excludes all growing near-saturated quotients at fixed mean. The unrestricted cyclic region remains open.
+**Status: OPEN.** Pass 297 localizes the density-deficit bound to arbitrary marker-free regions, removing expensive bridge-slot costs by O(boundary) group deletions. A local hereditary density gap follows at fixed circuit mean; the unrestricted cyclic case remains open.
 
+- [Pass 297 hereditary local density gap and bridge-price clipping](Pass-297.md), [controls](Pass297Control.js).
 - [Pass 296 uniform gap below edge saturation](Pass-296.md), [controls](Pass296Control.js).
 - [Pass 295 linear contraction bound and power-sized strip hub](Pass-295.md), [controls](Pass295Control.js).
 - [Pass 294 mixed triangle-strip ceiling with real zero-cost block joins](Pass-294.md), [controls](Pass294Control.js).

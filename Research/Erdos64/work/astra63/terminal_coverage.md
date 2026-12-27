@@ -14,6 +14,8 @@ Indeed remove hu and add qx. No loop or duplicate is possible. Suppose first \(x
 \]
 The order, edge count and one-bivalent status are unchanged. Hence there is a dyadic. If \(x=u\), the operation gives minimum degree three, with h still of degree at least four. Delete one further edge at h. At most one bivalent results, and the edge count has strictly decreased from H. Thus already before that further deletion there is a dyadic. In both cases every dyadic must use qx because all other edges are old. It opens to exactly the required path in \(H-hu\).
 
+The same deletion supplies a **second root**. In \(H-hu\) the bivalents are q and u. To any x distinct from q,u,h, of old degree at most \(d-2\), and not adjacent to u, there is a u,x path of length \(D-1\) avoiding hu. Add ux instead of qx above. Now q stays bivalent, u returns to degree three, and the square decrease is the same. Equivalently one of the two other neighbors of u starts a path of length \(D-2\) ending at x in \(H-u\), with the starting neighbor chosen by the witness. For x=q when u and q are not adjacent, the q,u case follows from the preceding extra-deletion argument. Thus for every h the constraints are simultaneous for every one of its incident edges, without claiming mutually disjoint witnesses.
+
 For any two vertices a,b not joined by an edge, adding ab and deleting two different edges ac,bd with c,d high and distinct, or \(c=d\) of degree at least five, also forces an a,b path of length \(D-1\) avoiding **both** edges. Here a,b are cubic in H, keep their degrees, and q is unchanged. The high sites stay full and the edge count drops by one. In particular two nonadjacent neighbors of the same site of degree at least five have such an odd return missing their two incident spokes. This does not ensure the return avoids the high vertex internally.
 
 ## What a missed site would force
@@ -59,5 +61,18 @@ A hit to x is a genuine physical occurrence of the requested number of edges. It
                        D_1+D_2+g-a-b+2
 \]
 is a power of two. In particular two hits with \(a=b=2\), the same power and a two-edge connector work. The comparisons above do not force opposite terminal choices, the same power, or the required disjointness. Even in a common exterior they must be established before using this criterion. The no-defect cubic branch also remains.
+
+## A physical control for the compatibility gap
+
+Take the cycle on \(0,1,\ldots,18\) in that order and add the six chords
+\[
+              1\,12,\quad 2\,8,\quad 3\,17,\quad
+              6\,8,\quad 8\,14,\quad 13\,18
+\]
+where each space separates the two endpoints. Take \(q=0,s=1,t=18\). This is a **negative control with eight extra bivalents**, not a counterexample. The full graph has every cycle length from 3 through 19 except 4, 8 and 16. Removing q leaves a 2-connected B whose s,t path spectrum is **every** integer from 3 through 17 except exactly 6 and 14. Nevertheless all sixteen auxiliary sites are reached from **both** terminals, allowing the power to differ, and all sixteen are reached at price 14 from at least one terminal. Even deleting **any one edge of B** leaves all sixteen reached from the union of the two starts.
+
+At price six there are 18 vertex-disjoint opposite-terminal path pairs, counted one choice at a time. None permits a simultaneous fresh two-edge join. At price fourteen there is no disjoint pair. So the spectrum, two-sided coverage, arbitrary single-edge avoidance in the union, and some same-price disjointness together still do not imply the required hit. Any application to a minimum needs an additional argument, for example using full degrees at precisely the sites where this example is deficient.
+
+[The fixed-graph check](check_coverage_control.py) counts paths both by depth-first enumeration and by summing multiplicities of subset and endpoint states. It also counts simple cycles independently up to orientation and tests the joining condition. Run `python -B check_coverage_control.py` for [the receipt](check_coverage_control.txt). These are finite computational facts.
 
 Run `python -B check_terminal_coverage.py` to exercise [the finite moves](check_terminal_coverage.py) and compare [the receipt](check_terminal_coverage.txt). The test graphs may have dyadics and are not presumed minimal. The checks concern degree budgets, exact openings and price alignment, independently of the minimality arguments.

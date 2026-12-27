@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · The missing compatibility condition
+
+[Current proof map](work/astra63/ViseClosure.md#exact-hits-to-auxiliary-sites-at-the-finite-minimum) and [handoff](work/astra63/ViseHandoff.md). The [finite control](work/astra63/terminal_coverage.md#a-physical-control-for-the-compatibility-gap) has both starting directions at every auxiliary site and misses precisely 6 and 14 in the terminal range from 3 through 17. It has eight additional bivalents. No unrestricted proof or counterexample.
+
 ## 27 December UTC · Exact terminal coverage in the actual minimum
 
 [The finite comparison](work/astra63/terminal_coverage.md) supplies exact power-minus-two paths to auxiliary sites from one of the two terminals, with specified avoidances. [The proof map](work/astra63/ViseClosure.md#exact-hits-to-auxiliary-sites-at-the-finite-minimum) distinguishes that statement from an s,t hit. [Restart](work/astra63/ViseHandoff.md). No unrestricted resolution.

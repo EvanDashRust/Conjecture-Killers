@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## Exact hits and their compatibility
+
+**27 December UTC.** Use [the proof map](ViseClosure.md#exact-hits-to-auxiliary-sites-at-the-finite-minimum). After [6e8b50e](https://github.com/EvanDashRust/Conjecture-Killers/commit/6e8b50e1d80eeee78ac8ccd73c662a673f44d2a8), include the second root and [the compatibility control](terminal_coverage.md#a-physical-control-for-the-compatibility-gap). Reproduce with `python -B check_coverage_control.py`. Even an almost complete spectrum plus two-sided auxiliary coverage and some disjoint pairs can fail. Use the true degree obligations. Eight extra low sites are present in this control. Keep the finite problem separate from the [fixed-parameter implication](nested_success.md). Last checked Vivian 284 and Clarence 83e9975, refresh all heads before resuming.
+
 ## The finite target after the high-site reduction
 
 **27 December UTC.** Read [the finite coverage result](terminal_coverage.md) and [the current dependency map](ViseClosure.md#exact-hits-to-auxiliary-sites-at-the-finite-minimum). Run `python -B check_terminal_coverage.py`. Avoid confusing an auxiliary hit from one of s,t with the required s,t hit. To use a folded side in H confirm its actual contacts and the residual degrees in H. The [preceding structural result](https://github.com/EvanDashRust/Conjecture-Killers/commit/a0c6455c83699db6bac3c4e4cb548f6ae7969f77) gives the distinct high linkage and repeated-label requirements at fixed slot parameters. It does not prove the finite case. Next attack compatibility of the s- and t-side hits and long accesses. Last checked through Vivian 284 and Clarence 83e9975. Refresh all heads.

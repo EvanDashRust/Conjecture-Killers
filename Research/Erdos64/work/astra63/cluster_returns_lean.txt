@@ -1,0 +1,9 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+ClusterReturns.lean
+'Erdos64.Clusters.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Clusters.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Clusters.neutral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Clusters.goodMany' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Clusters.badOld' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Clusters.shortcut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Clusters.lastChain' depends on axioms: [propext, Classical.choice, Quot.sound]

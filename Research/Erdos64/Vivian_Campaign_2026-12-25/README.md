@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 285 replaces duplicate menu signatures by pair-and-power charges, gives a finite expanded rigid-piece bound at bounded cover even with unbounded top series, and records the principal reduction to the remaining large rigid skeleton. Global ceiling remains open.
+**Status: OPEN.** Pass 286 proves linear expanded physical order at a fixed child bound, a computable feedback-set obstruction (conditional on the marked-law inputs), and sparse-label long-slot incidence bounds. Arbitrary large cyclic backbones remain; unrestricted ceiling open.
 
+- [Pass 286 linear volume and feedback-set obstruction](Pass-286.md), [controls](Pass286Control.js).
 - [Pass 285 pair-and-power charging and expanded-cover bound](Pass-285.md).
 - [Pass 284 q-free slot normalization and duplicate three-branch descent](Pass-284.md), [controls](Pass284Control.js).
 - [Pass 283 recursive fragmentation and growing strict cores](Pass-283.md), [controls](Pass283Control.js).

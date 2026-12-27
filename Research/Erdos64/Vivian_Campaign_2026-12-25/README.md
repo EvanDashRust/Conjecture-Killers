@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 249: large dyadic-free cubic minimal cores are nearly covered by bounded physical cyclic shores of cut at most four and size at most 5,354. Cyclically four-edge-connected hosts give a near-spanning disjoint four-pole partition; cyclically five-edge-connected hosts with large minimal cores are excluded. Unrestricted #64 open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 249 and addendum: any sufficiently large minimal truncated-degree core of a 3-edge-connected cubic host has a dyadic cycle, using forced small cyclic shores, all-port reservoir linkage and signed exact +2 blocks. Small-core and general-host loopholes remain; unrestricted #64 open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 249 addendum: large 3-edge-connected cubic cores](Pass-249-Addendum.md), [small four-pole check](SmallFourPoleGcd249.js), [receipts](SmallFourPoleGcd249Results.json).
 - [Pass 249 written argument](Pass-249.md), [residual and cut replay](SmallShoreResidual249.js), [receipts](SmallShoreResidual249Results.json).
 - [Pass 248 written argument](Pass-248.md), [local supply replay](LocalTreeSupply248.js), [receipts](LocalTreeSupply248Results.json).
 - [Pass 247 written argument](Pass-247.md), [finite replay](ClusterCoverage247.js), [receipts](ClusterCoverage247Results.json).

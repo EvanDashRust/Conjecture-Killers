@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 287 strengthens feedback-set bounds to any fixed long-cycle transversal, with explicit physical fragmentation and a computable conditional certificate. A separate line-law argument forces a linear packing of bounded logical cycles at fixed child bound. Unrestricted ceiling remains open.
+**Status: OPEN.** Pass 288 forces disjoint bounded two-exit fronts from the compulsory short-cycle carriers, even with unbounded logical degree. It rules out sparse-hub trapping and retains exact pair-price and physical-size budgets. The unrestricted finite ceiling remains open.
 
+- [Pass 288 bounded two-exit carrier fronts](Pass-288.md), [controls](Pass288Control.js).
 - [Pass 287 effective long-cycle transversal obstruction](Pass-287.md), [controls](Pass287Control.js).
 - [Pass 286 linear volume and feedback-set obstruction](Pass-286.md), [controls](Pass286Control.js).
 - [Pass 285 pair-and-power charging and expanded-cover bound](Pass-285.md).

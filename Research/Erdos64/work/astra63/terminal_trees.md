@@ -35,7 +35,7 @@ Use the following count of uncovered bivalents:
 \]
 then at least one \(E_{ij}\) contains a dyadic or 2. In (2), \(V(P)\) denotes the vertex set of the piece with menu P and \(|T|\) counts sites. It also suffices that the actual comparison constructed below has order below N. The value 2 is needed only if the two arms can both have price one with all intervening tree links of price zero.
 
-For just two arms there is no T. **Require at least two pieces in the combined list.** Count one list of all pieces on the entire route between the far ends of those arms, and t the total extra price. The budget is \(s+(t-k-1)_+\), using k pieces, subject to the same order test without \(2|T|\). This is the ordinary ring argument for \(k\ge2\). If \(k=2,t=0\) and both pieces contain their terminal edge, take those two prices to give 2 directly without constructing a simple graph. It includes the offsets through three for two pieces.
+For just two arms there is no T. **Require at least two pieces in the combined list.** Count one list of all pieces on the entire route between the far ends of those arms, and t the total extra price. The budget is \(b=s+(t-k)_+\le1\), using k pieces, subject to the same order test without \(2|T|\). This is the ordinary ring argument for \(k\ge2\). If \(k=2,t=0\) and both pieces contain their terminal edge, take those two prices to give 2 directly without constructing a simple graph. It includes the offsets through three for two pieces.
 
 ## Why the test forces one pair
 
@@ -55,6 +55,20 @@ Thus the two rail pairings agree. More than two arms would give disjoint circuit
 
 For the stated two-arm variant with \(k\ge2\), order the pieces around a ring. Two pieces can have both endpoints identified only in the case \(k=2,t=0\), with its terminal-edge exception already handled. The first k paid joins may each cost one and the last extra unit creates a single bivalent. A zero join identifies just the relevant adjacent terminals. An internal dyadic is unavailable and a crossing must go around the entire ring.
 
+## Exact order when the tree is present
+
+[Pass 291 §2](https://github.com/EvanDashRust/Conjecture-Killers/blob/e756e526bb5210d4ac878636e0ca07fe86f82513/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-291.md) gives the following improvement and flagged the two-arm misprint at [db6ccce](https://github.com/EvanDashRust/Conjecture-Killers/commit/db6ccce9682e20f523c703d9a2176bf071b183e5). The extra bivalent in a ring is spent at \(t=k+1\). There is no second spare there.
+
+Suppose the suppressed tree with d arms is physically present with the private interiors in the model below. Write q for the number of distinct retained actual labels, J for the unfolded physical support, V for the sum of orders of the K pieces, and t for all paid joins. Count a folded terminal as a single arm leaf before unfolding. For a prescribed exit count only the retained arm and charge its last edge. With a separate endpoint per arm, the split tree has order
+\[
+         |J|+d-q=V-K+t+1.
+\]
+Indeed a list of j pieces along an edge has \(j+1\) joins. A join of price c changes the disjoint vertex total by \(c-1\), including identification at zero. For \(n_T\) branch sites the tree has \(n_T-1+d\) links including its arms. The artificial leaves account for \(d-q\), also when unfolding one folded terminal to two real labels, since the original distinct retained labels count just once. The comparison has
+\[
+          2n_T+V-K-2(n_T-1)-d+t=V-K+t+2-d=|J|+1-q
+\]
+sites. For two arms use one original chain with two end sites and its ring with K joins, giving the same last expression. This applies to the simple comparison case. In the duplicate exception one already has the permitted price 2. Since \(q\ge1\), a real support of order below N suffices regardless of how many branch sites were doubled. A list of unrelated pairwise realizations still needs its own order comparison.
+
 ## Physical reading
 
 Use [successful terminal blocks](folded_density.md). A folded pole with entry v, folded site r and true union menu L supplies a whole arm piece. Its contribution counts **from v**. Every exposed lead from the physical base to v is paid in t, even if the comparison places it on the opposite side. One may instead prescribe an actual exit h on one arm by deleting the folded site, using the inward neighbor of h as the new pole, paying one extra unit for the final edge and spending the spare at the unused socket. This requires the distinct three sockets and the corresponding degrees.
@@ -65,10 +79,10 @@ Several consequences illustrate the budgets.
 
 * Three W arms, each with one pole and two bare units to a center, force some offset four. With two such arms and a third with three units the forced offset is four or five. In particular, once two specified arms miss at four, every third arm offered at cost three must hit at five with one of them.
 * Join two branching sites by a bare connector of length two, each with at least two W arms costing two units. The forced offset is four inside a pair of branches or six across the connector. One may simultaneously have arbitrarily many such length-two internal links in a larger branching tree. One length-three link is allowed. With k additional ordinary pieces on an internal link its bare allowance is \(k+2\) before using the spare.
-* With only **two** W arms, each one lead away from its marked base, a further two-step bare path between the bases costs **four** in all. Formula (1) for the two-arm case would cost two bivalents. This proof does not force an isolated pair at that offset.
+* With only **two** W arms, each one lead away from its marked base, a further two-step bare path between the bases costs **four** in all. The separate two-arm ring budget costs two bivalents. This proof does not force an isolated pair at that offset.
 
 The conclusion is a disjunction at true path prices. It does not certify an equal power on a second, disjoint opening. At the actual finite minimum one must also check the order of the actual comparison. No growing sequence, or chosen system of approaches, automatically satisfies the hypotheses for a particular pair or tree.
 
 ## Checks
 
-Run `python -B check_terminal_trees.py` and compare the [receipt](check_terminal_trees.txt). The [deterministic replay](check_terminal_trees.py) checks tree-edge distribution, zero contractions, and the set of crossed pieces on 300 examples, then enumerates all crossing cycles for 648 assignments on a pair of trivalent centers. It uses mock poles obtained by dropping one edge of a four-vertex complete graph. They have the exact prescribed degrees and their own internal dyadics. This is a control for the construction and projections only, with no nonexistence assertion about ordinary pieces.
+Run `python -B check_terminal_trees.py` and compare the [receipt](check_terminal_trees.txt). The [deterministic replay](check_terminal_trees.py) checks tree-edge distribution, zero contractions, and the set of crossed pieces on 300 examples, then enumerates all crossing cycles for 648 assignments on a pair of trivalent centers. It uses mock poles obtained by dropping one edge of a four-vertex complete graph. The additional ring check constructs real joins with and without a reserved bivalent, including the first illegal total. It checks the order formula on both types of assembly. The mock poles have the prescribed degree pattern and their own internal dyadics. This is a control for the construction and projections only, with no nonexistence assertion about ordinary pieces.

@@ -1,0 +1,6 @@
+blocks 249
+compatible_pairs 38337
+four_donor_pairs 48777
+rail_forms 549
+tight_triples 1
+triples 2421

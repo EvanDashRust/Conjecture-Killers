@@ -110,6 +110,8 @@ def test(tree,arms,specs,physical=False):
         assert len({tuple(sorted((u,v))) for u,v,t in edges}) == len(edges)
         deg = Counter(x for u,v,t in edges for x in (u,v))
         assert min(deg.values())>=2
+        assert len(deg)==sum(3*n+t for n,t in specs)+2-len(arms)
+        tot['tree_order_checks']+=1
         assert sum(d==2 for d in deg.values())<=1
     exp = Counter()
     for i,j in combinations(range(len(arms)),2):
@@ -159,6 +161,52 @@ for ds in product(range(4),repeat=5):
     if sum(d>2 for d in ds)>1:
         continue
     test([(0,1)],[0,0,1,1],[(0,ds[0])]+[(1,d) for d in ds[1:]],True)
+
+# A separate ring has k available joins, as opposed to k+1 on a path.
+# Use the same physical mock poles, splitting their middle edge to
+# reserve one real bivalent when s=1. Count vertices and degrees directly.
+def ring(k,t,s):
+    slots=[min(1,max(0,t-i)) for i in range(k)]
+    for i in range(max(0,t-k)):
+        slots[i]+=1
+    assert sum(slots)==t
+    nodes=list(range(4*k))
+    edges=[]
+    for i in range(k):
+        a,b,c,d=range(4*i,4*i+4)
+        edges.extend(((a,c),(a,d),(b,c),(b,d)))
+        if i==0 and s:
+            x=len(nodes)
+            nodes.append(x)
+            edges.extend(((c,x),(x,d)))
+        else:
+            edges.append((c,d))
+        r=4*((i+1)%k)
+        if slots[i]==0:
+            nodes[b]=r
+        elif slots[i]==1:
+            edges.append((b,r))
+        else:
+            x=len(nodes)
+            nodes.append(x)
+            edges.extend(((b,x),(x,r)))
+    pairs=[tuple(sorted((nodes[a],nodes[b]))) for a,b in edges]
+    assert len(set(pairs))==len(pairs) and all(a!=b for a,b in pairs)
+    deg=Counter(a for pair in pairs for a in pair)
+    assert min(deg.values())>=2
+    assert len(deg)==4*k+s-k+t
+    result=sum(v==2 for v in deg.values())
+    assert result==s+max(0,t-k)
+    assert (result<=1)==(t<=k+1-s)
+    tot['ring_placements']+=1
+    if t==k+2-s:
+        assert result==2
+        tot['first_illegal_totals']+=1
+
+for k in range(2,33):
+    for s in (0,1):
+        for t in range(k+3-s):
+            ring(k,t,s)
 
 for k,v in sorted(tot.items()):
     print(k,v)

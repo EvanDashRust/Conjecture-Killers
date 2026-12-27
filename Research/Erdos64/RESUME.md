@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Corrected ring budget
+
+Open. In the [two-arm ring](work/astra63/terminal_trees.md), use \(s+(t-k)_+\le1\) with k pieces. [Exact tree order](work/astra63/terminal_trees.md#exact-order-when-the-tree-is-present) follows [Vivian 291](https://github.com/EvanDashRust/Conjecture-Killers/blob/e756e526bb5210d4ac878636e0ca07fe86f82513/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-291.md). [The converse](work/astra63/pair_comparison_limit.md) limits direct applications on spaced path sites. Continue at the [handoff](work/astra63/ViseHandoff.md).
+
 ## 27 December UTC · Simultaneously usable turns
 
 [Two repeated children](work/astra63/two_child_routes.md) can be used in one parent passage. [Iteration](work/astra63/binary_transits.md) forces many bounded cycle supports with exponentially many independent leaves at every fixed depth. The connector cost still prevents a general hit. [Map](work/astra63/ViseClosure.md#simultaneous-turns-inside-nested-blocks) · [Restart](work/astra63/ViseHandoff.md). Unrestricted #64 remains open.

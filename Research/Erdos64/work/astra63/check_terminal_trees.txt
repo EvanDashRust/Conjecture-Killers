@@ -1,5 +1,8 @@
+first_illegal_totals 62
 formal_crossings 4101
 formal_trials 300
 internal_cycles 7776
 physical_crossings 62208
 physical_trials 648
+ring_placements 1209
+tree_order_checks 648

@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Two actual incidence quotients
+
+Open. Read [the finite comparison](work/astra63/weighted_second_quotient.md), [the current gap](work/astra63/ViseClosure.md#active-groups-in-a-genuine-two-terminal-decomposition) and [the restart handoff](work/astra63/ViseHandoff.md). At the actual defect minimum the marker-preserving rule strengthens the quotient results. The unsaturated cyclic case remains open.
+
 ## 27 December UTC · Successive powers and long returns
 
 Open. See [the current map](work/astra63/ViseClosure.md#total-route-cost-and-arbitrary-outside-returns) for a bound on total route cost and a power saving on minimum price with a genuine arbitrary return. The [handoff](work/astra63/ViseHandoff.md) records the order of the implications, dependence on fixed true-slot data and remaining higher gaps.

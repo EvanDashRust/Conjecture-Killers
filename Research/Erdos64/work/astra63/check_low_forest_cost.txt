@@ -1,0 +1,13 @@
+backbones 1736
+coincident_clips 14562
+correction_tests 9572
+even_rows 9840
+groups 1133
+hub_clips 390139
+large_fans 420
+lobe_pairs 2466
+long_collisions 5323
+matching_layouts 18098
+row_intervals 320200
+simple_graphs 1236
+weighted_rim_tests 1200

@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## Two incidence quotients at the actual witness
+
+**27 December UTC.** See [the map](ViseClosure.md#active-groups-in-a-genuine-two-terminal-decomposition), [finite criticality](weighted_second_quotient.md), [forest and fan bounds](low_forest_cost.md) and [paths inside groups](inside_hubs.md). Run `python -B check_low_forest_cost.py`. These use the actual minimum with defect, with distinct requirements on total price and circuit price. Work on the unsaturated cyclic part and do not transfer the deletion rights to auxiliary folds. The [previous sweep](https://github.com/EvanDashRust/Conjecture-Killers/commit/f02d1e95db5b54674128083d358506517ec00349) uses a separate asymptotic argument. Latest read through Vivian 295 and Clarence 83e9975. Open.
+
 ## First crossings of successive powers
 
 **27 December UTC.** Start at [the live map](ViseClosure.md#total-route-cost-and-arbitrary-outside-returns). The order is [the preceding polynomial checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/048d3dd7f4de8e7aad1758f031ca18044f4772fb), the logical part of [the section proof](logical_gap_sections.md), [the sweep](dyadic_sweep.md), [the arbitrary-return result](logical_arbitrary_return.md), then [occupation of all gap cells](logical_gap_sections.md#every-interior-cell-of-a-large-physical-gap-is-occupied). The scan does not depend on the last assertion. Run `python -B check_dyadic_sweep.py`. Seek signed price growth or a different source of switches in the occupied cells. Keep the finite one-defect target live separately. Last checked Vivian 294 and Clarence 83e9975. Open.

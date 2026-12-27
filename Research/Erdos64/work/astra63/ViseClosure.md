@@ -97,6 +97,12 @@ The written chain uses [anchor counting and a finite ball program](anchored_appl
 
 At a fixed rank the two remaining ways to support large order are a large population of actual high sites or bounded bodies with that much branching. There is no uniformity as r increases. Eliminating all bounded-rank cases would still require either a rank bound, or an argument using the increasingly branched bodies themselves. Long chains of bounded blocks can still occur. They no longer supply a separate term in this test.
 
+### Reducing which branching counts
+
+Use [the contracted rank](parallel_rank.md) as well as the original rank in the last display, with its own constants and packings. Contract the links of the decomposition tree between two dipoles connected through a series class of exactly two members, before computing the rank. This allows unbounded binary splitting inside one contracted vertex. Both conclusions are at the actual finite minima. Only the decomposition tree is contracted. Every cycle test uses original physical edges.
+
+The proof shows [more than half of every sufficiently long upper interval of even prices](parallel_trees.md#more-than-half-of-every-sufficiently-long-upper-interval), counted in units of two, in this region. [Reflecting two such tails](rail_tail.md) gives a forbidden dyadic whenever their relative positions fit. This bounds the number of parallel levels without a common power scale. The [scale dependence](rail_logarithmic.md) is sharp for the rail test alone with extra bivalents. The reductions do not yet control repeated branching via larger series classes or simple 3-connected atoms. Trying to propagate the price estimate through one of these is now a concrete target. The [arithmetic](check_rail_tail.txt) and [separated-scale](check_rail_logarithmic.txt) checks are finite controls.
+
 ### Earlier exterior-sensitive alternative
 
 The [scale alternative](rank_or_exterior.md) fits the actual one-defect minimum into a single test with two freely specified integer parameters. Fix a rank r in the cubic two-edge-cut decomposition and a required exterior gap g. Under the stated written and computer-assisted inputs there is a computable C with

@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Contract parallel splits before taking rank
+
+Read [the new coverage test](work/astra63/parallel_rank.md), [the proof map](work/astra63/ViseClosure.md#reducing-which-branching-counts) and [restart notes](work/astra63/ViseHandoff.md). The remaining rank can ignore whole regions of ordinary binary splits. Neither high sites nor all remaining branching have been eliminated. The constants are unevaluated. Check the current collaborator heads.
+
 ## 27 December UTC · Distinct high sites or fixed-rank bodies
 
 Read [the live dependencies](work/astra63/ViseClosure.md#current-finite-forcing-and-the-outstanding-alternatives), [coverage at N](work/astra63/anchored_application.md), [transfer to m](work/astra63/unrestricted_anchor.md) and [restart notes](work/astra63/ViseHandoff.md). The long-string term has been removed in the written argument. The high-site and branching terms remain, the constants depend on rank, and the unrestricted problem is still open. Preserve local work and fetch all heads.

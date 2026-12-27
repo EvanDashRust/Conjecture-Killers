@@ -1,0 +1,2 @@
+verified 64 rungs, 8064 inter-rung sum intervals
+checked all endpoint tails through R=65536 and hexagon grids through R=4096

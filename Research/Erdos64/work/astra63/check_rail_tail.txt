@@ -1,0 +1,3 @@
+nonempty half-price sets through 8 255 pair-distance tests 424320 forced witnesses 35231 avoiding 79715 same-scale spacing tests 41
+admissible synthetic rung words by length [10, 67, 314, 923, 1956, 3170, 4271, 4079]
+primary and secondary checks 48202 suffix tests 42454 short deficient tails with run bound checked 6511

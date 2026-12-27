@@ -1,0 +1,4 @@
+ring and three-copy cycles checked with multiplicities 70858
+ring inequality at b=2d through d=100000
+rung pair comparisons 13680 collisions 490
+all finite controls passed

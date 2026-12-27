@@ -1,0 +1,4 @@
+Path words 64
+Against the baseline only [('BB', 2), ('BPXB', 2), ('BQXB', 2), ('BXB', 2), ('BXPB', 2), ('BXQB', 2)]
+Against all admissible gains [('BB', 2), ('BXB', 2)]
+All local assertions passed.

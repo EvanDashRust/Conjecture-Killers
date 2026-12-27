@@ -1,0 +1,17 @@
+cubic cap n, accepted / varied / ladder 2 (3, 0, 3)
+cubic cap n, accepted / varied / ladder 4 (12, 12, 0)
+cubic cap n, accepted / varied / ladder 10 (0, 0, 0)
+cubic cap n, accepted / varied / ladder 6 (9, 9, 0)
+cubic cap n, accepted / varied / ladder 8 (0, 0, 0)
+cubic cap n, accepted / varied / ladder 10 (0, 0, 0)
+cubic cap n, accepted / varied / ladder 12 (0, 0, 0)
+single class; sites, classes, cuts (8, 1, 1)
+single class; sites, classes, cuts (12, 1, 3)
+single class; sites, classes, cuts (16, 1, 6)
+single class; sites, classes, cuts (20, 1, 10)
+single class; sites, classes, cuts (24, 1, 15)
+mixed classes; sites, classes, cuts (38, 5, 9)
+bounded-cost phase trials 18432
+mean-cost arithmetic passed
+string reserve and margin arithmetic passed
+mean entropy step and density checks passed

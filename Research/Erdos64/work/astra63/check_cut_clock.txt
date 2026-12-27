@@ -1,0 +1,6 @@
+physical cap and shift checks 384
+two-reduction menus 255
+porosity and translated-image checks 2496
+inactive-rung exclusions 772
+contact hulls checked; disjoint 20420 2540
+all local clock checks passed

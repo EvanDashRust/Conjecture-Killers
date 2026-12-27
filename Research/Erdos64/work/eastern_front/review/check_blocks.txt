@@ -1,0 +1,4 @@
+7 zeros, 5 routes, 5632 owner subsets checked
+5 zeros, 3 routes, 56 owner subsets checked
+3 zeros, 3 routes, 37 owner subsets checked
+4 zeros, 3 routes, 56 owner subsets checked

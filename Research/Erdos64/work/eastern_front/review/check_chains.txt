@@ -1,0 +1,6 @@
+'Eastern.Review.ZeroChains.exposure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.ZeroChains.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.ZeroChains.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.ZeroChains.doubles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.ZeroChains.cleans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.ZeroChains.global' depends on axioms: [propext, Classical.choice, Quot.sound]

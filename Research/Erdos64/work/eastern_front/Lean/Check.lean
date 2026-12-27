@@ -36,3 +36,9 @@ import Eastern
 #print axioms Eastern.RouteUniform.System.liftNodup
 #print axioms Eastern.RouteUniform.System.exclude
 #print axioms Eastern.RouteUniform.budget
+#print axioms Eastern.ZeroCount.exposure
+#print axioms Eastern.ZeroCount.forest
+#print axioms Eastern.ZeroCount.mixed
+#print axioms Eastern.ZeroCount.mixedSign
+#print axioms Eastern.ZeroCount.special
+#print axioms Eastern.ZeroCount.final

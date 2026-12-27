@@ -364,6 +364,12 @@ In the resulting reached logical law there are two surviving events. One has a l
 
 The [single-site test](finite_side_entry.md) gives a successful joint fold at sites with no exact mate or with one unavailable as an exterior entry. The [grouped-entrance argument](grouped_entrances.md) recovers physically disjoint variable passages from disjoint paths in the grouped graph at a factor of the footprint bound. The reverse implication fails for two hexagons. [Signed images on finite cells](finite_cells.md) give a contradiction for a stationary two-ended exact string under the listed decoration and compatibility tests. Those hypotheses are still necessary for this application. In particular an arbitrary finite pendant at a site with an available exact mate has not been classified by the single-site test. Higher branching and varying turns require further work.
 
+### Finite prices without a uniform ceiling
+
+On the untagged event [the base reduction](untagged_reduction.md) gives actual finite decorations and a common apex. [The bridge estimate](stationary_bridge_price.md) bounds the mean price on stationary bridge steps before any replacement of the sampling measure by physical volume. Under the cited stationary results this leaves one infinite, one-ended bare block. [A W-free power](varying_with_w.md) in a minimal varying piece and [the band argument](band_w_repair.md) address the price issue within one band. The rest of the change-gcd argument needs a bound across arbitrarily many bands and nested pieces, with no uniform price assumed on the old successful polar attachments.
+
+At a **single finite minimum**, [the normal cap](normal_cap.md) has order at most \(5\sigma+3\epsilon\), where \(\sigma\) is the total degree excess above three and \(\epsilon\) the number of bivalents. It tests existence of a path partition using exactly the required endpoints. The [Williams preprint](https://gallaiatlas.com/papers/odd-shores/) supplies the separation implication. A permitted exception in the lengths remains different from an exact forbidden cycle.
+
 ## The smallest remaining implications in this approach
 
 | Input now available | Needed to turn it into a contradiction | Status or adverse example |

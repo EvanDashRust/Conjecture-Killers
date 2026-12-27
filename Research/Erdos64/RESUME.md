@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · A bounded mean on bridge steps and an exact normal-partition cap
+
+[Bridge prices](work/astra63/stationary_bridge_price.md) in the untagged event and [the finite normal cap](work/astra63/normal_cap.md). [Map](work/astra63/ViseClosure.md#finite-prices-without-a-uniform-ceiling) and [restart](work/astra63/ViseHandoff.md). No general proof or certified counterexample.
+
 ## 27 December UTC · Finite sides and grouped entrances
 
 [Single-site condition](work/astra63/finite_side_entry.md), [grouped paths](work/astra63/grouped_entrances.md), and [finite-block calculation](work/astra63/finite_cells.md). [Map](work/astra63/ViseClosure.md#what-is-now-known-in-finite-blocks) and [restart](work/astra63/ViseHandoff.md). The all-block application needs the additional hypotheses listed there.

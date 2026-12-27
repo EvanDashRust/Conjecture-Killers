@@ -1,0 +1,2 @@
+[('cut tests', 90), ('cycle removals', 87), ('direct partition comparisons', 8), ('moving-root residuals', 2), ('one-cubic cycle removals', 1), ('small two-root caps', 3), ('theta removals', 1)]
+OK

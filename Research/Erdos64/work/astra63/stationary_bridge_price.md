@@ -1,0 +1,43 @@
+# Paying for bridge prices on the stationary core
+
+Use the [untagged reduction](untagged_reduction.md) in the reached base with its fixed obstruction schedule, uniform logical root, integrable logical degrees and individually finite slot prices. There are exterior contacts, meaning the direct slots and the terminal labels of the old successful sides. In this note the graph before restoring the individual old sides is the **base**. A path from a base site to a contact can continue across one attached side. Its logical length counts the actual slots including the last one. A mark in the expanded physical graph denotes a missing physical incidence at the deleted exterior vertex.
+
+**Result.** Core bridges have integrable maximum passage price with respect to their logical incidence measure. Under the earlier stationary-turn and single-block theorems, an untagged component therefore has exactly one infinite block, bare and one-ended, with finite attached parts. This uses no uniform bound or finite first moment for the orders of the successful sides.
+
+## An estimate along a single simple path
+
+For two distinct base vertices carrying contacts, every finite simple base path joining them, extended at both ends through their private contacts to actual exterior labels, has sum of slot maxima at most \(L_0\) times the total logical length. This is the [connector estimate](untagged_reduction.md#actual-prices-and-the-common-apex) in the limit. It uses actual finite lengths in a finite transfer. The two final exterior labels need not be different: coincidence gives the same price bound by a circuit. Every base site can reach such a contact at some finite logical cost.
+
+Take a simple base path P of length l. At each end choose an access to a contact, of at most r logical steps, going through the base to its owner and then using just that owner's direct or successful attachment. Let \(b_e\) be the maximum slot price at an edge e. For every truncation H,
+\[
+        \sum_{e\in P,\ e\ {\rm a\ base\ bridge}}\min(b_e,H)
+                   \le L_0(l+2r)+2rH.                             \tag{1}
+\]
+Indeed at most \(2r\) distinct bridges lie on the two accesses. Every other bridge of P separates the two owners in the base, since it separates the ends of P and neither access crosses it. If the owners coincide there are no such remaining bridges. Otherwise join them simply in the union of P and the two base portions of the accesses. Extend through their private terminal portions and use the connector bound. The resulting path accounts for **all** the remaining bridges and costs at most \(l+2r\) logical steps. The two initial accesses need not themselves be disjoint. We have never used a walk as an actual cycle.
+
+## First use a logical clock
+
+Represent bridges by edges in the logical block incidence tree and other blocks by centers. Use the part between infinite directions. In the all-finite-block case it is nonempty. Otherwise the locally finite incidence tree has only one end, and any three actual marks can be put on a finite side behind a physical vertex sufficiently far toward that end. That side with its one boundary vertex and the apex at its marks violates the one-defect comparison after pruning a possible boundary leaf. There are infinitely many marked owners by [the untagged argument](untagged_reduction.md). In the multiple-infinite-block case use [the live-corner result](infinite_recurrence.md#live-corners-and-the-scope-of-the-reduction). In either case work conditionally on the invariant event if it has positive probability.
+
+Use the stationary turns of [infinite recurrence](infinite_recurrence.md#the-stationary-law-on-physical-turns) **on the logical base first**, assigning one unit to each edge. This probability law is obtained by biasing a logical core vertex by its number of core directions and starting uniformly on one of them. At a block use the reversible finite-mean kernels of that note. At a bridge traverse its one edge. The normalization is positive and finite by visibility and integrable base degree. The kernel construction, including the full support at infinite blocks, uses only the stationary core hypotheses at this stage. The expected length \(\mu\) of a logical step between consecutive core vertices is finite. In particular no passage-price integrability has been used to construct this law.
+
+Consecutive steps form a simple base path, choosing simple traversals inside blocks. Different blocks on a nonbacktracking incidence-tree path can meet only at consecutive junctions. Each step contains at most one base bridge, and exactly one if it is itself a bridge step. Write \(Z_H\) for the clipped bridge price on one stationary step, zero on block steps. For N steps the two ends have the same marginal law. Write \(\epsilon_r\) for the probability that this marginal site has no contact within r logical steps. Then \(\epsilon_r\to0\), without any assumption on the mean distance. On failure of the access test use the bound NH on the entire clipped sum. Taking expectations in (1) gives
+\[
+                  N\mathbb E Z_H
+              \le L_0(N\mu+2r)+2rH+2NH\epsilon_r .
+\]
+First let N increase, then r, **both at fixed H**, then take \(H\to\infty\) by monotone convergence. Thus \(\mathbb E Z_\infty\le L_0\mu\). Since each outgoing bridge at a logical core vertex has the same intensity before degree normalization, this proves the stated integrability.
+
+## Restoring the physical graph
+
+Now use the [root change and stationary reduction](disjoint_weighted_patches.md#checking-the-change-of-root). We spell out the scope because these are two different walks.
+
+* Only finite groups are attached at a site and every slot has finite interior. Thus the mass transport measure obtained by assigning physical sites to their owners is sigma-finite. The old successful sides and the clipped contact slots enter only as private finite groups. They supply the actual marks, with a single common apex valid on every finite test. No normalization by their total physical volume is used.
+* By [the fixed-width cut](unconditional_rank_cut.md#what-one-can-keep-fixed-at-the-end), a nonbare logical edge on a cycle belongs to a block of bounded logical circumference. Indeed any cycle of sufficiently large order in its block can be included with this edge in a finite 2-connected subgraph. All-pairs variation by one on that slot would violate the fixed test. Each slot on a small-circumference block has bounded order by the circuit mean and the price-to-order bound. Physical incidence and finite-block tour costs there are integrable by charging the logical degrees, as in [priced envelopes](priced_envelopes.md#keeping-the-allowance-after-passing-to-the-marked-law). Every infinite block is bare.
+* A logical bridge lying between two infinite sides can contribute core sites only along its chain of block interfaces. Their number and the sum of minimum turn lengths along it are bounded by a constant times \(1+b_e\), because every through path visits these interfaces. This is precisely the bill just bounded. Other logical bridges add no core sites except their already counted possible base joint. The single-link argument uses neither the order of the slot nor the cost of a hypothetical passage after removing a pole.
+
+Thus on the all-finite and multiple-infinite-block events the physical core-degree normalization is finite and positive and the physical turn kernels have finite mean, including any actual core bridge. The finite-group and apex assumptions are those of [the untagged component](untagged_reduction.md). The [finite-block exclusion](vertex_rank.md#the-two-possible-kinds-of-turns) and [multiple-infinite-block exclusion](infinite_recurrence.md#the-resulting-residue-obstruction) apply exactly with the physical root change above. Both contradict visibility of marks.
+
+In the remaining unique-infinite-block case the block is bare. Its off-block parts are finite by sending from any infinite outside component to its unique base joint. Root on that block, retaining those parts as finite decorations. It has positive root mass and finite expected bare degree. Apply [the two-ended exclusion](two_ended_marks.md) and [many-ended exclusion](many_ends.md) as in the single-block step of the root change. This leaves one end. The integral estimate concerned only the other cases, so it did not assume any stationary traversal through a prescribed one-ended infinite block.
+
+What remains here is the change gcd in this one-ended block when some individually finite old W orders may be arbitrarily large. The calculation does not make those orders uniformly bounded.

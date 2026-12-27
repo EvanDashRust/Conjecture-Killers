@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## Finite prices, physical bridge costs and the normal cap
+
+**27 December UTC.** Start at [the latest map](ViseClosure.md#finite-prices-without-a-uniform-ceiling), [the finite-decorations reduction](untagged_reduction.md), [bridge integrability](stationary_bridge_price.md) and [the finite cap](normal_cap.md). Replay `python -B check_normal_cap.py` and `python -B check_finite_cells.py`. [Previous entrance checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/fe08c6ceb51165d9dc84fc5e2734b6959dfefbc9). Vivian through 307, Clarence 83e9975, Eastern Front fed2b7b. The two limiting events and the actual finite minimum must still be kept separate. Open.
+
 ## Possible entrances in finite blocks
 
 **27 December UTC.** [Scope and gaps](ViseClosure.md#what-is-now-known-in-finite-blocks), [site test](finite_side_entry.md), [packing and countermodel](grouped_entrances.md) and [conditional exact-string test](finite_cells.md). Use `python -B check_grouped_entrances.py` and `python -B check_finite_cells.py`. See also the [tagged-block checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/2dc80c2876a838dc774677588875e0a1bb4b2171) and [audit](later_root_audit_extra.md). For the separation of existing unweighted results from length-restricted turns see [the Williams reference](moving_roots.md#relation-to-prescriptions-without-a-length-requirement). Open.

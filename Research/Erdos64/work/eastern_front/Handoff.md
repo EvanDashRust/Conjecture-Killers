@@ -19,3 +19,6 @@ The [endpoint argument](incidence/EndpointExposure.md) and [tree cover](projecti
 [ZeroLayer](ZeroLayer.md) uses both ends of internal pieces and an eight-edge projection with the owner admitted as a terminal. [ZeroChains](review/ZeroChains.md) reaches $101/54$ by maximizing the extra end weight and using 7- and 5-vertex blocks with simultaneous marked triples. A natural next step is to sharpen the unmarked-site bound, to count forced exterior contacts, and to analyze the short clean singles tight in the bound. The ordinary cubic case remains open.
 
 The [graph-level Lean proof](Lean/Eastern/Density.lean) of Alice's $17/9$ is complete and has passed a fresh-kernel replay. Use `Lean/verify.sh`. On adding roots in `Check.lean`, regenerate the two logs from the Lean directory and verify them again. Follow-up work can lift the stronger comparisons and packings to the general flexible route budget.
+
+The [binary endpoint theorem](parity/Configurations.md) and the [zero-layer Hall theorem](Lean/Eastern/LayerZero.lean) are in the 65-root replay. The former is useful for odd cycles of local choices and four-terminal labels with one simultaneous perfect matching. The latter charges isolated zeros and, more generally, deficiencies in a bipartite copy of the zero layer against $x$. Consider these as additional independent projection budgets.
+

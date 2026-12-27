@@ -51,3 +51,16 @@ import Eastern
 #print axioms Eastern.Least.alice_data
 #print axioms Eastern.Standard.alice
 #print axioms Eastern.Counterexample.minimum_with_bound
+#print axioms Eastern.Parity.Moments.combine
+#print axioms Eastern.Parity.Moments.cancel
+#print axioms Eastern.Parity.Moments.bound
+#print axioms Eastern.Parity.budget
+#print axioms Eastern.Parity.pentagon_two
+#print axioms Eastern.Parity.quartet_three
+#print axioms Eastern.Parity.two_regions
+#print axioms Eastern.Least.twoFlexible
+#print axioms Eastern.Least.zeroWeight
+#print axioms Eastern.Least.zeroBudget
+#print axioms Eastern.Least.zeroSlackPlus
+#print axioms Eastern.Least.zeroHall
+#print axioms Eastern.Least.zeroMatching

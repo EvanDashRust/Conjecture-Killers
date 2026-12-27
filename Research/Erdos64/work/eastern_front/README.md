@@ -36,3 +36,9 @@ The [marked triple proof](projection/MarkedTriples.md) improves the estimate to 
 * Two routes reach $58/31$. [Tree cover](projection/TreeCover.md) uses a packing and a hitting set in a forest. [Endpoint exposure](incidence/EndpointExposure.md) counts the unmarked sites by changing a tiling. Both rely on a small local enumeration. The finite statements have independent replays.
 
 * A [projection through the zero layer](ZeroLayer.md) gives $85e\le159n$ by applying the forest argument to the zero vertices. [Direct chains](review/ZeroChains.md) instead retain marked packets while producing extra eight-edge routes, obtaining $54e\le101n$.
+
+## New projection tools
+
+* [Binary endpoint configurations](parity/Configurations.md) allow overlapping alternatives whenever every chosen endpoint pattern has a simultaneous realization. A five-cycle of choices pays twice the weight of a single route. A four-terminal pattern can pay three. The general budget and two parity certificates passed Lean kernel replay.
+* [Changing the terminals](Lean/Eastern/LayerZero.lean) gives a Hall bound on the zero layer. When $h>0$, all but at most $x-2$ vertices of $L_0$ can choose distinct neighbors within that layer. In particular isolated vertices in that layer cost projection slack. This conclusion is also kernel-checked.
+

@@ -1,0 +1,22 @@
+Owner sites [3, 4]
+Interior cycle lengths [6]
+Ordinary packing weight 1 minimum separator degree 2
+[] []
+[1, 5] [(1, 0, 10, 11, 12, 4, 5)]
+[5, 9] [(5, 4, 12, 13, 14, 8, 9)]
+[9, 2] [(2, 11, 12, 13, 14, 8, 9)]
+[2, 6] [(2, 3, 15, 4, 12, 13, 6)]
+[1, 6] [(1, 0, 10, 11, 12, 13, 6)]
+All moments below 2 vanish.
+Owner sites [0, 3, 4, 6]
+Interior cycle lengths [5, 6, 7]
+Ordinary packing weight 2 minimum separator degree 3
+[] []
+[1, 2] [(1, 0, 15, 4, 12, 11, 2)]
+[1, 5] [(1, 0, 10, 11, 12, 4, 5)]
+[2, 5] [(2, 11, 10, 0, 15, 4, 5)]
+[1, 8] [(1, 0, 15, 6, 13, 14, 8)]
+[2, 8] [(2, 3, 15, 6, 13, 14, 8)]
+[5, 8] [(5, 4, 15, 6, 13, 14, 8)]
+[1, 2, 5, 8] [(1, 0, 10, 11, 12, 4, 5), (2, 3, 15, 6, 13, 14, 8)]
+All moments below 3 vanish.

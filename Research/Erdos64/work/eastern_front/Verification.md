@@ -92,3 +92,14 @@ cd Lean
 ~~~
 
 The [axiom log](Lean/Check.log) covers 52 theorem roots at this checkpoint. The [replay](Lean/Replay.lean), adapted from Clarence and Vivian, traverses types and proof bodies and submits the dependency map to an empty kernel. The [receipt](Lean/Replay.log) shows 16,415 constants, no unsafe or partial declarations, and only propext, Classical.choice and Quot.sound as axioms. This result formalizes the multiplicative $17/9$ bound, independently of the additional finite saving and later written improvements.
+
+## Endpoint choices and the zero layer
+
+The [endpoint selection proof](Lean/Eastern/Parity.lean) permits different pairings in different states and requires exact counts at each terminal. The zero state occurs exactly once. The binary moment bound, the operation of combining disjoint regions, and the pentagon and quartet arrays are in the replay. The two specific physical examples in [Configurations](parity/Configurations.md) are checked separately by a direct Python enumeration.
+
+~~~sh
+(cd parity && python3 -B check_configurations.py) | diff -u parity/check_configurations.log -
+~~~
+
+[LayerZero](Lean/Eastern/LayerZero.lean) checks the length-two bound after adjoining a subset of vertices with no high neighbors, including the exact weight identity, boundary inequality, Hall condition and near matching. The latter is an injection into neighbors plus unused slots. It need not pair vertices symmetrically. The [receipt](Lean/Replay.log) at this checkpoint covers 65 roots and 16,594 constants, with the same three standard axioms.
+

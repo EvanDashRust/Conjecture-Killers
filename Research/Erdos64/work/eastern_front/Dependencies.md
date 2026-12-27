@@ -35,3 +35,10 @@ The precise order and size comparison is `Eastern.Standard`. Its conversion to `
 ## Complete Alice proof in Lean
 
 `Standard.exists_of_counterexample` → `Standard.toLeast` → layer counts and components → `Least.assign` → `Assignment.base` and `Base.choose_extra` → `Base.Chosen.weighted` using twoBudget and fourBudget → `Least.alice_data` → `Standard.alice`. The binary projection modules are not needed for this original bound. The finite word checks, the literature, and all files outside the pinned Lean project are absent from the theorem's proof dependencies.
+
+## Updates at 21:28 UTC
+
+[Pass 298](https://github.com/EvanDashRust/Conjecture-Killers/blob/ac69cee/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-298.md) has a linear excess conclusion in a rigid-skeleton setting with additional hypotheses. [Pass 299](https://github.com/EvanDashRust/Conjecture-Killers/blob/b73e17d/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-299.md), [Pass 300](https://github.com/EvanDashRust/Conjecture-Killers/blob/1fac276/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-300.md) and [Astra 5620519](https://github.com/EvanDashRust/Conjecture-Killers/commit/5620519) further study fixed physical slots, cuts and local returns. The new rank-cut test removes a smaller-failure condition within that analysis. Transfer from a return core to the unrestricted density problem would require the relevant localization and comparison data. Clarence remains at 83e9975.
+
+The independent endpoint-configuration theorem uses the uniform route lift and the one-bivalent gluing argument. The Hall argument on the zero layer uses the full-size version of the uniform projection theorem. This permits changing the terminal set even when it grows above half the graph's order.
+

@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 307 gives cofinal laminar exact pieces, one-endedness, a bivalent majority and positive-density completion damage in the tagged infinite-block regime; Mabel's late theorem excludes the tagged infinite-block event under the growing inputs. Remaining events: tagged all-finite blocks or no visible large success. Pass 306 odd-core conditional cubic ceiling remains; no uniform B or universal order ceiling. Eastern written 71/38; complete Lean 17/9.
+**Status: OPEN.** Pass 308 supplies a finite mean physical-price suspension and a conditional exclusion of the no-tag exterior-marked finite-block event. Tagged finite-block, exterior-unmarked, and infinite-block cases require separate work; unrestricted vertex ceiling open. Eastern written 1448/775; full Lean 17/9.
 
+- [Pass 308 finite-price marked core and stationary price budget](Pass-308.md), [controls](Pass308Control.js).
 - [Pass 307 cofinal exact pieces and positive decoration damage](Pass-307.md), [controls](Pass307Control.js).
 - [Pass 306 odd-core conditional ceiling and spectral forest transfer](Pass-306.md), [theta controls](Pass306ThetaControl.js), [forest controls](Pass306ForestControl.js).
 - [Pass 305 bounded multipole fragmentation and finite recut budget](Pass-305.md), [controls](Pass305Control.js).

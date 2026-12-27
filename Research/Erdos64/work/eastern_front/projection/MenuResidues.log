@@ -1,0 +1,6 @@
+'Eastern.MenuResidues.withA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.MenuResidues.enhanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.MenuResidues.missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.MenuResidues.arcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.MenuResidues.forest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.MenuResidues.total' depends on axioms: [propext, Classical.choice, Quot.sound]

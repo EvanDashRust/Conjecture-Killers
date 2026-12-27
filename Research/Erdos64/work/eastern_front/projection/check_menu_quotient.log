@@ -1,0 +1,30 @@
+VAAVVAAV (2, 3) (6, 7) 6 ((2, 3), (6, 7))
+VAAVVAAV (2, 3) (6, 7) 9 ((2, 1, 0, 4, 3), (6, 7))
+VAAVVAAV (2, 3) (6, 7) 10 ((2, 1, 0, 5, 4, 3), (6, 7))
+DAXVVAAV (1, 2) (6, 7) 6 ((1, 2), (6, 7))
+DAXVVAAV (1, 2) (6, 7) 9 ((1, 0, 4, 3, 2), (6, 7))
+DAXVVAAV (1, 2) (6, 7) 10 ((1, 0, 5, 4, 3, 2), (6, 7))
+DAAVVAAV (1, 2) (6, 7) 6 ((1, 2), (6, 7))
+DAAVVAAV (1, 2) (6, 7) 9 ((1, 0, 4, 3, 2), (6, 7))
+DAAVVAAV (1, 2) (6, 7) 10 ((1, 0, 5, 4, 3, 2), (6, 7))
+DAAVVAAV (2, 3) (6, 7) 6 ((2, 3), (6, 7))
+DAAVVAAV (2, 3) (6, 7) 9 ((2, 1, 0, 4, 3), (6, 7))
+DAAVVAAV (2, 3) (6, 7) 10 ((2, 1, 0, 5, 4, 3), (6, 7))
+DAAVVXAD (1, 2) (7, 8) 6 ((1, 2), (7, 8))
+DAAVVXAD (1, 2) (7, 8) 9 ((1, 0, 4, 3, 2), (7, 8))
+DAAVVXAD (1, 2) (7, 8) 10 ((1, 0, 5, 4, 3, 2), (7, 8))
+DAAVVXAD (2, 3) (7, 8) 6 ((2, 3), (7, 8))
+DAAVVXAD (2, 3) (7, 8) 9 ((2, 1, 0, 4, 3), (7, 8))
+DAAVVXAD (2, 3) (7, 8) 10 ((2, 1, 0, 5, 4, 3), (7, 8))
+All 21 long-row pairs checked
+Additional link VAAVVAAV 3 6 [5, 6, 7, 8]
+Additional link DAXVVAAV 1 6 [5, 6, 7, 8, 9, 10]
+Additional link AAVVAXVD 2 5 [5, 6, 7, 8, 9]
+Additional link AAAAAVVAXVD 5 8 [5, 6, 7, 8, 9]
+All shortcut pairs checked
+AAVVAAVVAAD (5, 6) (9, 10) [6, 9, 10, 11]
+AAVVAAVVAAD (5, 6) (10, 11) [6, 9, 10, 11]
+AVVAAVVAAVD (4, 5) (8, 9) [6, 9, 10, 11]
+AAAAAVVAAVVAAD (8, 9) (12, 13) [6, 9, 10, 11]
+AAAAAVVAAVVAAD (8, 9) (13, 14) [6, 9, 10, 11]
+Shared additional links checked

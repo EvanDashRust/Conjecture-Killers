@@ -1,0 +1,19 @@
+length 2 lists 36
+length 3 lists 120
+length 4 lists 330
+length 5 lists 792
+AAVVAAVVAAD star (1, 5, 6, 9) gain 1
+AVVAAVVAAAD star (1, 4, 5, 8, 9) gain 2
+AVVAAVVAAVD star (1, 4, 5, 8, 9) gain 2
+AAAAAVVAAVVAAD star (5, 8, 9, 12) gain 1
+DAAAVVAXVVAAVD star (2, 3, 7, 11, 12) gain 1
+VAAVVAAV partitions 4 ranks [(0, 1), (1, 2), (2, 1)]
+DAXVVAAV partitions 4 ranks [(1, 3), (2, 1)]
+AAVVAXVD partitions 4 ranks [(0, 2), (1, 2)]
+AAAAAVVAXVD partitions 61 ranks [(0, 14), (1, 39), (2, 8)]
+DAAAVVAAVVXXVVAAD partitions 9 ranks [(5, 6), (6, 3)]
+AAVVAAVVAAD partitions 8 ranks [(2, 8)]
+AVVAAVVAAAD partitions 4 ranks [(2, 4)]
+AVVAAVVAAVD partitions 3 ranks [(2, 3)]
+AAAAAVVAAVVAAD partitions 208 ranks [(2, 56), (3, 118), (4, 34)]
+DAAAVVAXVVAAVD partitions 6 ranks [(3, 3), (4, 3)]

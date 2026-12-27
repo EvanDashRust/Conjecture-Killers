@@ -1,0 +1,11 @@
+VAAVVAAV (2, 3) (6, 7) [6, 9, 10]
+DAXVVAAV (1, 2) (6, 7) [6, 9, 10]
+DAAVVAAV (1, 2) (6, 7) [6, 9, 10]
+DAAVVAAV (2, 3) (6, 7) [6, 9, 10]
+DAAVVXAD (1, 2) (7, 8) [6, 9, 10]
+DAAVVXAD (2, 3) (7, 8) [6, 9, 10]
+DAAAVVAAVVXXVVAAD (7, 8) (15, 16) [6, 9, 10, 11, 13, 14, 15, 18, 19]
+DAAAVVAAVVXXVVAAD (7, 8) (16, 17) [6, 9, 10, 11, 13, 14, 15, 18, 19]
+Additional A, B and E offers checked
+Increment counts checked through length 32768
+Cost-one A and E options checked

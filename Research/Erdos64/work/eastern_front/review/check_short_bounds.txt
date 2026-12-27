@@ -1,0 +1,2 @@
+'Eastern.Review.Short.clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Short.previousTotal' depends on axioms: [propext, Classical.choice, Quot.sound]

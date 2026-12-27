@@ -241,3 +241,19 @@ The exported [85 theorems](Lean/Check.lean) now include both menu rules, the phy
 ### Dimer interval checks
 
 The primary researcher reviewed the geometric packing bound and re-ran [check_dimer_cover.py](review/check_dimer_cover.py) and [check_dimer_arithmetic.sh](review/check_dimer_arithmetic.sh). The [44,658-node enumeration](review/check_dimer_cover.txt) and the [eight Lean arithmetic checks](review/check_dimer_arithmetic.txt) matched. The interval expansions and random projection are written proofs.
+
+### Split regions, contraction and owner contacts
+
+The following rerun from this directory gave exact matches and the merger arithmetic passed. The Lean invocations here check arithmetic, distinct from the graph-level roots in Lean/Check.lean.
+
+~~~sh
+set -eo pipefail
+(cd incidence && python3 -B check_contact_cycles.py | diff -u check_contact_cycles.txt -)
+(cd projection && for t in forest quotient residues; do python3 -B check_menu_$t.py | diff -u check_menu_$t.log -; done)
+(cd Lean && for t in Quotient Residues; do lean ../projection/Menu$t.lean | diff -u ../projection/Menu$t.log -; done)
+(cd Lean && lean ../incidence/WitnessMerging.lean)
+(cd review && for t in singles menus; do python3 -B check_short_$t.py | diff -u check_short_$t.txt -; done)
+(cd review && bash check_short_bounds.sh | diff -u check_short_bounds.txt -)
+~~~
+
+The price checks include disjoint routes within a repeated region where required, possible identifications of contacts and short sums. The proofs for unbounded lists, polygon cuts, the even-subgraph estimate and the deletion cascade are written arguments. The single-group classification uses binary order certificates in addition to elementary path packing.

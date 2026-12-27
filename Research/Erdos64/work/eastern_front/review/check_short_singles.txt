@@ -1,0 +1,52 @@
+duals order owner-hole assignments after-intervals after-binary
+1 2 1 1 1
+1 5 5 5 5
+1 8 13 3 1
+1 11 54 7 3
+1 14 224 30 1
+1 17 577 3 0
+1 20 1419 0 0
+1 23 4751 0 0
+1 26 17327 0 0
+2 2 0 0 0
+2 5 7 1 1
+2 8 20 1 1
+2 11 83 0 0
+2 14 738 28 1
+2 17 3112 7 0
+2 20 5680 0 0
+2 23 12891 0 0
+2 26 105944 0 0
+2 29 458337 0 0
+2 32 615924 0 0
+remaining words, f, g
+DV 0 0
+AAAVD 1 0
+AVAAD 1 0
+DAAAV 1 0
+DAAVV 1 0
+DAXVD 1 0
+DVAAV 1 0
+DAAVVAAV 1 1
+DAAVVXAD 1 1
+AAVVAAVVAAD 1 2
+AVVAAVVAAAD 1 2
+AVVAAVVAAVD 1 2
+AAAAAVVAAVVAAD 2 2
+DAAAVVAXVVAAVD 2 2
+cost-two test for f=K-1 and g=2
+order owner masks after-intervals after-binary
+2 1 0 0
+5 3 0 0
+8 4 0 0
+11 11 0 0
+14 81 13 0
+17 272 1 0
+20 400 0 0
+23 756 0 0
+26 5776 0 0
+six X sites at the exposure bound, g=0
+DVXXVVXXVVXXVV f at least 0 C at least 3
+DAAVVXXVVXXVVXXVV f at least 1 C at least 3
+duals 1 survivors before C test 2
+duals 2 survivors before C test 0

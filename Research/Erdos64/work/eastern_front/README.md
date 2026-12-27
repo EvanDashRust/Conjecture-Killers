@@ -62,6 +62,8 @@ The [marked triple proof](projection/MarkedTriples.md) improves the estimate to 
 
 * [A finite high-vertex gap](review/DimerGap.md) yields $(3+2^{-10000000})h\le n$ by giving projected cycles intervals of realizable lengths. This is a separate bound on the population of high vertices.
 
+* [Split regions](projection/MenuForest.md), [contraction](projection/MenuQuotient.md), [mixed residue rules](projection/MenuResidues.md) and [short menus](review/ShortMenus.md) constrain simultaneous realizations of the paths in the tight and cost-one tables. [Directed contacts](incidence/ContactCycles.md) bound the cycle rank of a second graph, on owners. [CascadeForest](incidence/CascadeForest.md) applies minimality to arbitrary nonempty proper collections of cubic components. [Witness merging](incidence/WitnessMerging.md) gives $p\le h+1$ for $p$ cubic components and $h>0$ and yields $7e\le13n$ when $p\ge h-1$.
+
 Earlier independent routes and supplementary estimates are in [AllOwners](incidence/AllOwners.md), [DirectedAvailability](review/DirectedAvailability.md), [FortySeven](review/FortySeven.md) and [TightSpokes](projection/TightSpokes.md). They are research notes outside the dependency chain of the strongest estimate.
 
 ## New projection tools

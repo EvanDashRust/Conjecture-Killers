@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof or counterexample. Pass 260 extends the large-core proof to arbitrary-degree hosts containing a fixed positive density of deep cubic vertices (under the stated local low-cut exclusion). In an order-minimum unrestricted counterexample above 2222, sufficiently large minimum cores must have linearly many high INTERNAL-degree incidences; in particular they cannot be subcubic. Fresh kernel replay: 25,367 declarations. High-degree-rich and small-core cases remain open.
+**Status: OPEN.** No unrestricted proof or counterexample. Pass 261 proves a physical exact two-subdivision descent and Hall thinning; an order-minimum counterexample forbids every (5,2–3) cross-incidence carrier and has e(H,L) ≤ 4|H|+|L| whenever the L side has cross-degree at most three. Combined with Pass 260, sufficiently large minimum cores force either linearly many high internal vertices or linearly many clean private cubic contacts. Fresh kernel replay: 25,608 declarations. The principal branch reports a separate written arbitrary-degree large-core alternative with a potential smaller comparison through order 5621, not covered by this replay; the small-core/large-host case remains open.
 
+- [Pass 261 physical exact subdivision, Hall thinning, incidence peeling and clean-private-contact dichotomy](Pass-261.md), [Lean source and replay](Lean261/).
 - [Pass 260 arbitrary-degree deep cubic ceiling and internal high-degree obstruction](Pass-260.md), [Lean source and replay](Lean260/).
 - [Pass 259 numerical addendum: sparse threshold 2452 and expansion 1/1225](Pass-259-Numerical-Addendum.md).
 - [Pass 259 addendum: explicit 2222 low-cut alternative and cubic expander host ceiling](Pass-259-Addendum.md), [Lean source and replay](Lean259-Addendum/).

@@ -1,0 +1,118 @@
+'VivianPortFlow.TwoSubdivision.lift_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+VivianExactSubdivision.lean:118:0: warning: automatically included section variable(s) unused in theorem `VivianPortFlow.minimum_forbids_exact_subdivision`:
+  [DecidableEq A]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'VivianPortFlow.minimum_forbids_exact_subdivision' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+VivianPairCompression.lean:10:0: warning: automatically included section variable(s) unused in theorem `VivianPortFlow.no_four_unique_pair`:
+  [Fintype A]
+  [Fintype B]
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [Fintype B] [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+VivianPairCompression.lean:40:6: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+VivianPairCompression.lean:40:8: warning: Variable name `a'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+VivianPairCompression.lean:40:11: warning: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+VivianPairCompression.lean:40:13: warning: Variable name `b'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+VivianPairCompression.lean:167:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'VivianPortFlow.minimum_forbids_pair_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+VivianTripleThinning.lean:15:0: warning: automatically included section variable(s) unused in theorem `VivianPortFlow.middleInc_eq_card`:
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+VivianTripleThinning.lean:22:0: warning: automatically included section variable(s) unused in theorem `VivianPortFlow.branchInc_eq_card`:
+  [Fintype A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+VivianTripleThinning.lean:151:67: warning: This simp argument is unused:
+  and_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [E, D]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+VivianTripleThinning.lean:152:102: warning: This simp argument is unused:
+  and_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [E, R']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VivianPortFlow.triple_thinning_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'VivianPortFlow.minimum_forces_capacity_deficiency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VivianPortFlow.deficient_neighborhood_majority_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VivianPortFlow.minimum_forbids_five_three_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+VivianHighIncidenceDescent.lean:136:0: warning: automatically included section variable(s) unused in theorem `VivianPortFlow.adjacent_subtype_count`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'VivianPortFlow.deficient_neighborhood_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VivianPortFlow.minimum_forbids_five_three_shore' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+VivianHighIncidencePeeling.lean:12:0: warning: automatically included section variable(s) unused in theorem `VivianPortFlow.crossInc_comm`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+VivianHighIncidencePeeling.lean:32:0: warning: automatically included section variable(s) unused in theorem `VivianPortFlow.crossInc_erase_left`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'VivianPortFlow.minimum_incidence_peeling_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+VivianPrivateContactDichotomy.lean:15:0: warning: automatically included section variable(s) unused in theorem `VivianPortFlow.high_contacts_positive`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'VivianPortFlow.shared_contacts_le_four_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VivianPortFlow.eventual_high_or_private_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VivianPortFlow.clean_private_physical_neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VivianPortFlow.eventual_high_or_clean_private' depends on axioms: [propext, Classical.choice, Quot.sound]

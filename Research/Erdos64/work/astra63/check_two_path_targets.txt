@@ -1,0 +1,9 @@
+direct winner allowed 6375
+joint included in target triple 20230
+joint outside target triple 11676
+max logical distance 4
+pole and interior links 328812
+traversable connected open sides 12728
+traversal access tests 150803
+two pole links 79128
+PASS finite linking and traversal claims only

@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Two distinct repeated labels at a time
+
+Use [the live map](work/astra63/ViseClosure.md#two-repeated-path-sites-at-once) and [restart notes](work/astra63/ViseHandoff.md). A new [written reduction](work/astra63/two_path_targets.md) at fixed cost eliminates the need to allow a lone repeated contact per approach. The two labels of an approach are different, but their pair need not recur. Ordinary high linkage and the finite targets are still open.
+
 ## 27 December UTC · Bypasses at repeated targets
 
 Read [the current dependency map](work/astra63/ViseClosure.md#when-a-repeated-terminal-can-be-bypassed) and [the restart notes](work/astra63/ViseHandoff.md). In the fixed-cost repeated case one can force private approaches through large adjustable patches and exclude short bypasses at their targets after a common sparse off-path deletion. [A longest-cycle example](work/astra63/bypass_labels.md#limit-of-a-path-only-test) with extra bivalents tests the path argument. The unrestricted conjecture remains open.

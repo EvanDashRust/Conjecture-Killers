@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## Two repeated labels for one approach
+
+**27 December UTC.** See [the newest implication](ViseClosure.md#two-repeated-path-sites-at-once) and [the proof](two_path_targets.md). For the fixed-end private-pair estimate use the middle-target weave before invoking the large-bin count. Charge actual slot prices on the path to the third terminal by (7), even for a single approach edge out to a hub. Run `python -B check_two_path_targets.py` alongside check_high_route.py. The previous [detour test](https://github.com/EvanDashRust/Conjecture-Killers/commit/b458ce084d2fa264dda9ff54720fd0a3b4cf743c) remains valid for both targets. With one private source and two repeated labels a fold can have **two** defects. A power opening is not automatic at N. The other high-degree case and the finite comparison gap persist. Last read through Vivian 284 and Clarence 83e9975. Fetch all branches.
+
 ## Avoiding short bypasses
 
 **27 December UTC.** Begin at [the live map](ViseClosure.md#when-a-repeated-terminal-can-be-bypassed) and [the bypass proof](bypass_labels.md). The rank cut in [6d08ba6](https://github.com/EvanDashRust/Conjecture-Killers/commit/6d08ba63fac8f20d35cd247ca582111a0b4ae7ab) yields long adjustable approaches when ordinary linkage fails. The loss per comparison is bounded by the number of chosen ears times the bypass span. Keep original gap coordinates. Run `python -B check_bypass_labels.py`. The control has extra bivalents. Next use actual third exits and full degrees, keeping the distinct-target alternative and both finite targets in view. Still open. Last read through Vivian 284 and Clarence 83e9975. Fetch all heads.

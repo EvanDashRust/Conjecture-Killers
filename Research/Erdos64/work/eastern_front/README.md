@@ -2,6 +2,8 @@
 
 **Open.** Suppose that a nonempty finite simple graph of minimum degree at least three with no power-of-two simple cycle exists. Minimize its order $n$ first and its size $e$ second, over all such graphs.
 
+**Variable-length projection phase.** [Passage lengths and virtual centers](menus/Passage.md) verifies Alice's ten pairs at lengths eight and sixteen and proves a stronger incidence-forest theorem. For $N>0$ seventeen-site groups with $t$ free high vertices, $6N\le t-1$. Virtual stars yield $F\ge N+2$ and $B\ge2N+2$ for the formerly tight groups. These restrictions are compatible with the density bound below.
+
 **Main written theorem.** [Short deficits](incidence/ShortDeficits.md) gives
 $$
  3(71n-38e)\ge17\rho+17j+129\varepsilon,\qquad 38e+6\le71n .

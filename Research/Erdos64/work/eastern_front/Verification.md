@@ -229,3 +229,7 @@ The [supplier check](parity/check_suppliers.py) enumerates owner sets and letter
 ### Short deficits and supplier comparisons
 
 The primary researcher replayed [the acyclic induction](incidence/check_acyclic.txt), the eleven-blank test and the optional nineteen-blank test with C++20, and compared the output of [ShortDeficits.lean](incidence/ShortDeficits.lean), [ProjectionGap.lean](projection/ProjectionGap.lean) and [SupplierColors.lean](projection/SupplierColors.lean) to their logs. All matched. See [the test commands](incidence/ShortDeficits.md#4-replay-and-scope). A separate reviewer reproduced the protected-supplier list by independent path searches and packing recursion. The written proof of ProtectedSupply now includes the single eligible hole of any five-site path explicitly.
+
+### Variable passages
+
+[The literal route tables](menus/Passage.md#3-the-seventeen-site-certificate) and the [enumeration receipt](menus/check_seventeen.txt) match on rerun. The checker compares direct interval pairs with an independent depth-first search on all pairs among the nine free sites, and checks every simple cycle length in four obstruction examples. The incidence theorem and the two star substitutions are written proofs. For the preceding phase, see also the independent [short-deficit audit](review/ShortDeficitsAudit.md).

@@ -85,3 +85,7 @@ I also considered forcing a dyadic weight using the binary cycle space and delet
 [ShortDeficits](incidence/ShortDeficits.md) uses [ProtectedSupply](parity/ProtectedSupply.md) with the clarified eligibility for five-site paths, [SevenGamma](incidence/SevenGamma.md), additional protected sites and the acyclic tree tests. [SupplierColors](projection/SupplierColors.md) is an independent improvement to the transfer and includes a separate variable-length argument at the two X sites.
 
 [ProjectionGap](projection/ProjectionGap.md) gives a symbolic strict loss on projections. This is conditional on [the embedded-loss input](https://github.com/EvanDashRust/Conjecture-Killers/blob/9f1302e/Research/Erdos64/work/astra63/embedded_loss.md) using the one-defect comparison. The finite reduction uses acyclic orientations and reachable vertex sets. The external constant is unevaluated and is not used in the stated numerical bounds.
+
+## Variable passages
+
+[Passage](menus/Passage.md) uses only the seventeen-site word and the disjoint regions for the incidence result. The two budget improvements additionally use unrestricted order minimality, the high-vertex count and the argument of [Configurations](parity/Configurations.md) allowing one exceptional terminal. They preserve all older comparisons using the old $f,g$ definitions. The three quantities $6N,F,B$ cannot be summed as if they used a single projection.

@@ -51,3 +51,13 @@ elan which lean
 ~~~
 
 The new claims concern a graph at an order minimum under the smaller-graph hypothesis in the statements. The proofs do not require a fixed equality between the unrestricted and one-defect minima.
+
+## Fractional factor replay
+
+The [fractional degree theorem](half_factor.md) uses the same inputs with the two Git modules of [Vivian 266](https://github.com/EvanDashRust/Conjecture-Killers/tree/4bb6c96dbdddaffabb68f992bd802900b4f7fb4b/Research/Erdos64/Vivian_Campaign_2026-12-25/Lean266) and four further Astra files. Include Mathlib.Combinatorics.Hall.Finite and Mathlib.Algebra.BigOperators.Group.Finset.Sigma in the selective cache. The factor option implies the capacity option. There are 159 calls, including both of the preceding combined replays and the new root list.
+
+~~~sh
+python -B replay_incidence.py --mathlib /path/to/mathlib4 --fang /path/to/Maths --lean /path/to/lean --work /path/to/new-factor-run --factor
+~~~
+
+The [receipt](factor_kernel.txt) records the 6,010-declaration Vivian 266 replay and the combined **29,523**-declaration replay. The latter includes contactBudget, quotaAllCuts, directedQuota, halfDegree, hostHalf and removeAnyVertex in Erdos64.BinaryIncidence. HalfDegree uses integer weights twice the fractional values. The prescribed-direction extension, the Euler tour argument and the Tutte constructions remain written results. No inference about the existence of an integral 2-factor in all least graphs is included.

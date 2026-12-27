@@ -1,0 +1,10 @@
+K4 barrier: eta -2, 55 vertex-pair deletions, 10 trivial 3-cuts, 60 factor choices rejected
+Projective group 150348 short words 1532 pole order 150331 host order 601331
+Physical port paths (0, 1) [28, 29, 30, 31, 32]
+Physical port paths (0, 2) [28, 29, 30, 31, 32]
+Physical port paths (1, 2) [28, 29, 30, 31, 32]
+High degrees (5, 4) eta -2, host order 901997
+High degrees (4, 4, 4) eta -2, host order 1202663
+Explicit seed with apex 18320 vertices, 80 cubic
+Bounded exchanges through 8 sites with scales [4096, 16384, 65536, 262144]
+Distinct low crossing lengths without/with center (1382, 2406) no powers

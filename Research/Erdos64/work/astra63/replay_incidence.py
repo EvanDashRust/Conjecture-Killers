@@ -1,4 +1,4 @@
-"""Rebuild Vivian 251–262 and the Astra incidence extension in a new directory.
+"""Rebuild Vivian 251–262 with optional 263 and 266 inputs, and the Astra incidence extension in a new directory.
 
 Python 3.10+, git, exact Lean 4.38.0-rc1 and the pinned Mathlib cache.
 Run with assertions on. This script is offline after the inputs have been supplied.
@@ -109,6 +109,26 @@ def extended(src,oldroots):
     return oldroots+added
 
 
+def factor_roots(src,roots):
+    # Extend the preceding cone with the Hall and weighted degree arguments.
+    base=(src/"AstraAllKernelReplay.lean").read_text(encoding="utf8")
+    hall=(src/"VivianKernelReplay266.lean").read_text(encoding="utf8")
+    begin="  let roots := ["
+    end="  let deps := collectDeps env roots"
+    assert hall.count(begin)==hall.count(end)==base.count(begin)==1
+    group=hall.split(begin,1)[1].split(end,1)[0].strip()
+    assert group.endswith("]")
+    extra=group[:-1].rstrip().rstrip(",")
+    added=["Erdos64.BinaryIncidence."+s for s in
+           ("contactBudget","cutQuota","crossOverlap","quotaAllCuts",
+            "allArcs","sideHall","claimArcs","separateChoices","directedQuota",
+            "halfDegree","hostHalf","removeAnyVertex")]
+    result="import AstraHalfFactor\n"+base
+    result=result.replace(begin,begin+", ".join(chr(96)*2+r for r in added)+", "+extra+",\n    ")
+    (src/"AstraFactorKernelReplay.lean").write_bytes(result.encode("utf8"))
+    return roots+added
+
+
 def order(src,ml):
     files = {".".join(p.relative_to(src).with_suffix("").parts):p for p in src.rglob("*.lean")}
     ordered = []
@@ -139,6 +159,8 @@ def summary(src,logs,modules,roots):
              "SHA256 of ordered module name and digest records "+manifest.hexdigest()]
     if "AstraAllKernelReplay" in modules:
         lines.append("Vivian 263 additions 44748a3f513f69bc74d1970479f7d0352e53efd3")
+    if "AstraFactorKernelReplay" in modules:
+        lines.append("Vivian 266 Hall 4bb6c96dbdddaffabb68f992bd802900b4f7fb4b")
     for m in ASTRA:
         lines.append(m+" "+hashlib.sha256((src/(m+".lean")).read_bytes()).hexdigest())
         data=(logs/(m+".log")).read_text(encoding="utf8")
@@ -166,7 +188,11 @@ def run():
     parser.add_argument("--lean",type=Path,required=True,help="Pinned Lean binary")
     parser.add_argument("--prepare-only",action="store_true")
     parser.add_argument("--capacity",action="store_true",help="Also run the 263 and linear pocket extensions")
+    parser.add_argument("--factor",action="store_true",help="Include capacity, Vivian 266 and half factors")
     a=parser.parse_args()
+    if a.factor:
+        a.capacity=True
+        ASTRA+=("AstraFactorCuts","AstraFactorHall","AstraDirectedQuota","AstraHalfFactor")
     if a.capacity:
         ASTRA+=("AstraBinary","AstraSelectPairs","AstraCapacity","AstraLinearPocket")
         REPLAYS+=("VivianKernelReplay263","AstraAllKernelReplay")
@@ -191,6 +217,12 @@ def run():
                   lambda p:re.fullmatch(r"Lean263/[^/]+263\.lean",p),src)
         assert n==8,n
         roots=extended(src,roots)
+    if a.factor:
+        n=extract(repo,"4bb6c96dbdddaffabb68f992bd802900b4f7fb4b",CAMPAIGN,
+                  lambda p:re.fullmatch(r"Lean266/[^/]+266\.lean",p),src)
+        assert n==2,n
+        REPLAYS+=("VivianKernelReplay266","AstraFactorKernelReplay")
+        roots=factor_roots(src,roots)
     mods=order(src,ml)
     print("Checked inputs for",len(mods),"modules",flush=True)
     if a.prepare_only:
@@ -211,6 +243,8 @@ def run():
     (root/"replay.txt").write_bytes(report.encode())
     print(report)
     expected="capacity_kernel.txt" if a.capacity else "incidence_kernel.txt"
+    if a.factor:
+        expected="factor_kernel.txt"
     assert report==(HERE/expected).read_text(encoding="utf8")
 
 

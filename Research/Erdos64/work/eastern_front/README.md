@@ -2,11 +2,11 @@
 
 **Open.** Suppose that a nonempty finite simple graph of minimum degree at least three with no power-of-two simple cycle exists. Minimize its order $n$ first and its size $e$ second, over all such graphs.
 
-**Main written theorem.** [Rooting a tree at a dual site](incidence/DualRoot.md) proves
+**Main written theorem.** [Retaining the cubic pieces in a tree](incidence/PhaseTree.md) proves
 $$
- 359n-192e\ge43\rho+350\varepsilon+5,
+ 43n-23e\ge6\rho+43\varepsilon,
 $$
-where $\rho$ is the cycle rank of the subgraph on the cubic vertices and $\varepsilon$ records whether any high vertex is free after assigning owners. In particular $e/n\le359/192$. The written proof uses a short path check and a finite inductive certificate covering arbitrary trees. The Lean checks have narrower scope as specified in [the verification record](Verification.md).
+where $\rho$ is the cycle rank of the subgraph on the cubic vertices and $\varepsilon$ records whether any high vertex is free after assigning owners. In particular $e/n\le43/23$. The written proof uses a short path check and a finite inductive certificate covering arbitrary trees. The Lean checks have narrower scope as specified in [the verification record](Verification.md).
 
 **Complete Lean theorem.** [Alice's argument, reviewed and completed](review/AliceAudit.md) gives
 $$
@@ -40,6 +40,9 @@ The [marked triple proof](projection/MarkedTriples.md) improves the estimate to 
 * [Endpoint losses](review/EndpointDeficit.md) and [a forest cover on the mixed components](projection/ForestChains.md) independently give $77e\le144n$, with different local counts. Combining them with the gap structure of a tight hitting set gives [the $187/100$ bound](projection/CoverEquality.md).
 
 * [Traversable arms](review/TraversableArms.md) reach $230/123$ by keeping additional sites available for eight-edge routes. [Counting unmarked and zero-layer vertices together](incidence/VirtualZeros.md) gives $273/146$ by a finite-state packing argument on entire trees. Distinguishing a leaf with both kinds of contact gives [the $359/192$ bound](incidence/DualRoot.md).
+
+* Two independent refinements reach $43/23$. [Two scores](review/TwoScores.md) changes the allowed seven-site paths when there are many unmarked sites. [Preserving the pieces](incidence/PhaseTree.md) instead tracks the original remainder assignments in the tree.
+* [The clean paths at the threshold](parity/Clean.md) restricts each acyclic clean single group attaining local equality to 12 words. In the double groups only one pair of words escapes a new charge against the four-edge projection. The four-terminal parity configurations eliminate both residual single words of length thirteen.
 
 Earlier independent routes and supplementary estimates are in [AllOwners](incidence/AllOwners.md), [DirectedAvailability](review/DirectedAvailability.md), [FortySeven](review/FortySeven.md) and [TightSpokes](projection/TightSpokes.md). They are research notes outside the dependency chain of the strongest estimate.
 

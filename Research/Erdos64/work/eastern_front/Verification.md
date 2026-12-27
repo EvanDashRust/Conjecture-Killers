@@ -142,3 +142,23 @@ All matched or passed, including 432,968 unrestricted and 856,718 restricted tra
 
 Supplementary checks for [AllOwners](incidence/AllOwners.md) and [FortySeven](review/FortySeven.md) also passed with the pinned toolchain.
 
+
+## The threshold $43/23$
+
+Two independent tree estimates reached this coefficient. [PhaseTree](incidence/PhaseTree.md) preserves a forest consisting of every site piece and one attachment per piece when choosing a spanning tree. This is what lets the induction track the assigned endpoints even after cuts. The restricted run now explicitly requires the recorded bound of $-3$ when there are at least five blanks. [TwoScores](review/TwoScores.md) instead uses a separate estimate for arbitrarily many blanks with a different endpoint convention. It gives a slightly smaller rank saving. I reviewed the physical state definitions, the end-of-piece and dual-root calculations, the short double groups and the separate summations.
+
+~~~sh
+(cd incidence && g++ -O3 -std=c++20 -Wall -Wextra -pedantic check_phase.cpp -o /tmp/check_phase && /tmp/check_phase) | diff -u incidence/check_phase.txt -
+(cd review && g++ -O3 -std=c++20 -Wall -Wextra -pedantic check_two_scores.cpp -o /tmp/check_two_scores && /tmp/check_two_scores) | diff -u review/check_two_scores.txt -
+(cd Lean && lean ../incidence/PhaseTree.lean)
+(cd review && bash check_two_scores.sh) | diff -u review/check_two_scores_lean.txt -
+~~~
+
+Both sets of finite certificates and both conditional Lean arithmetic proofs passed. For the further [clean classification](parity/Clean.md) the first check reduces the word list to 31. In 19 cases the second prints path realizations that certify a higher cost. The binary moment test counts endpoint incidences, so it permits a free terminal to repeat across sites. A six-edge interior path whose two ends met the same high vertex would itself close a physical octagon.
+
+~~~sh
+(cd parity && g++ -O3 -std=c++20 -Wall -Wextra -pedantic clean_candidates.cpp -o /tmp/clean_candidates && /tmp/clean_candidates | python3 -B check_clean.py) | diff -u parity/check_clean.log -
+~~~
+
+The replay matched. The short list describes necessary conditions for equality and includes no existence claim.
+

@@ -1,0 +1,9 @@
+unrestricted
+states 3560, nonempty arm states 1592
+site transitions 8583, zero transitions 1644586
+site root 18, zero root 3, dual leaf 15
+at most two owner-only marks
+states 9695, nonempty arm states 3966
+site transitions 22651, zero transitions 3972010
+site root 12, zero root 3, dual leaf 9
+at least five blank vertices -3

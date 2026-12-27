@@ -47,3 +47,10 @@ The independent endpoint-configuration theorem uses the uniform route lift and t
 
 [EndpointExposure](incidence/EndpointExposure.md) supplies the exact accounting and the local inequality on groups with no zero vertices. Its short path check is retained. [VirtualZeros](incidence/VirtualZeros.md) uses the simultaneous packet and eight-edge calculation of [ZeroChains](review/ZeroChains.md), the length-two [zero-layer bound](Lean/Eastern/LayerZero.lean), and an inductive packing argument covering every spanning tree. [DualRoot](incidence/DualRoot.md) improves the latter by one special root operation. The two forest-cover arguments and [TraversableArms](review/TraversableArms.md) provide separate bounds, including an alternative elimination of the exceptional isolated-zero configuration.
 
+
+## Updates at 21:48 UTC
+
+[Pass 301](https://github.com/EvanDashRust/Conjecture-Killers/blob/cc39d63/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-301.md) and [Astra bd0c08a](https://github.com/EvanDashRust/Conjecture-Killers/blob/bd0c08a/Research/Erdos64/work/astra63/localized_true_core.md) identify further restrictions after localization in the true-slot setting. The localization and slot data are still hypotheses. Clarence remains at 83e9975.
+
+I also considered forcing a dyadic weight using the binary cycle space and deleting a connected prefix to lower the weight cap. [Astra's even-support theorem](https://github.com/EvanDashRust/Conjecture-Killers/blob/bd0c08a/Research/Erdos64/work/astra63/dyadic_support.md) already proves that existence result even with two bivalent vertices. [Vivian 241](../../Vivian_Campaign_2026-12-25/Pass-241.md) and [244](../../Vivian_Campaign_2026-12-25/Pass-244.md) study the parity and merger problem. Disjoint cycles can have dyadic total length with none having that length individually, so no such support is counted as a solution.
+

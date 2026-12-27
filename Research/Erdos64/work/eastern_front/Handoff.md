@@ -28,3 +28,6 @@ The $144/77$ proofs use sharper endpoint losses or a forest hitting set. [CoverE
 
 [VirtualZeros](incidence/VirtualZeros.md) and [DualRoot](incidence/DualRoot.md) give $273/146$ and then $359/192$ via a finite packing calculation for arbitrary trees. Try approaching $43/23$ with the score $8P-13A-24W$ and its dual-leaf refinement. To break past it, look for extra costs on clean paths using the full set of terminals, or disjoint collections of eight-edge routes that also allow changing one owner into a terminal. Do not add disjointness requirements across independent physical lengths.
 
+
+[PhaseTree](incidence/PhaseTree.md) proves the nonnegative local term $T$ and gives $43n-23e\ge6\rho+43\varepsilon$. [Clean](parity/Clean.md) adds the formalized binary projection method to the clean equality analysis. The main obstacle is now the joint realization of tight groups. Keep the exact identity $\sum(g-C-2w+\delta)=U+F-E$. A deficit at a length-five group has to be paid elsewhere. Its owner can often be removed at the cost of one four-edge label because its exterior contacts can be reassigned or protected. A group with $f=M-2$ can promote its owner at zero net cost. That owner may fill a hole in another group, forcing higher weight.
+

@@ -1,0 +1,5 @@
+'Eastern.Review.TwoScores.score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.TwoScores.singles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.TwoScores.twoMixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.TwoScores.oneMixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.TwoScores.global' depends on axioms: [propext, Classical.choice, Quot.sound]

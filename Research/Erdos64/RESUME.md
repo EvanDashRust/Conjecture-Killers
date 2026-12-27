@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · All-root controls and four-port incidences
+
+The [local completion](work/astra63/petersen_ball.md) permits arbitrary depth, with extra bivalents outside. [Simultaneous return prices](work/astra63/joined_triangles.md) exclude a ten-site piece in the cubic branch. See [restart](work/astra63/ViseHandoff.md). Unrestricted #64 remains open.
+
 ## 27 December UTC · Positive density of smaller failures at fixed requirements
 
 [The new density argument](work/astra63/folded_density.md) counts actual disjoint sides on the scale of the entire skeleton and requires repeated *pairs* of labels. The density and physical upper size depend on the required lower price, multiplicity and interval fraction. Read [the map](work/astra63/ViseClosure.md#a-positive-density-of-smaller-failures-at-every-fixed-requested-scale) and [the handoff](work/astra63/ViseHandoff.md). Unrestricted problem open.

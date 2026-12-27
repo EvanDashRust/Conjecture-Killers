@@ -1,0 +1,6 @@
+link tile internal cycles [3, 6, 7, 10, 11, 12] prices [4, 6, 7, 8] independent lows [0, 3, 4, 11]
+internal-to-tree cases 2395 including 20 crossing turn cases
+R 0 marked through R+1 20 branch stubs 10 requests 350 compressed order 1410 first exponent 24
+R 1 marked through R+1 30 branch stubs 20 requests 1310 compressed order 5250 first exponent 28
+R 2 marked through R+1 50 branch stubs 40 requests 4430 compressed order 17730 first exponent 32
+OK

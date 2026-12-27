@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof or counterexample. Pass 258 verifies three physically disjoint adjustable routes at every target scale from D³−30D to 2D³ in the sufficiently large cubic minimal-core alternative. Fresh kernel replay: 24,591 declarations. Only terminal attachment/parity and exact dyadic closure remain for this large-cubic ceiling; finite cores, arbitrary degree and unrestricted #64 remain open.
+**Status: OPEN.** No unrestricted proof or counterexample. Pass 259 closes the large-cubic minimum-cardinality truncated-degree core ceiling in Lean: an absolute N exists such that a finite simple two-edge-connected cubic host with a minimal qualifying core of size at least N has a power-of-two cycle. No girth assumption. Fresh kernel replay: 24,645 declarations. N bounds the qualifying core, not the order of every cubic host; small cores, bridges, arbitrary degrees and unrestricted #64 remain open.
 
+- [Pass 259 large-cubic minimal-core ceiling (Lean-verified theorem)](Pass-259.md), [Lean source and replay](Lean259/).
 - [Pass 258 actual three-route assembly and length-scale alignment](Pass-258.md), [Lean source and replay](Lean258/).
 - [Pass 257 addendum: exact triple indexing and protected reserve budget](Pass-257-Addendum.md).
 - [Pass 257 all-port signed-three theorem, uniform signed bank and protected serial connectors](Pass-257.md), [Lean source and replay](Lean257/).

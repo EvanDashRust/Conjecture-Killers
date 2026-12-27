@@ -1,0 +1,10 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Vivian274.mixed_odd_cut' depends on axioms: [propext, Quot.sound]
+'Vivian274.retained_projection_license' depends on axioms: [propext, Quot.sound]
+'Vivian274.padded_dimension_bound' depends on axioms: [propext, Quot.sound]
+'Vivian274.tree_only_order' depends on axioms: [propext, Quot.sound]
+'Vivian274.two_forbidden_threshold' depends on axioms: [propext, Quot.sound]
+'Vivian274.mixed_pair_threshold' depends on axioms: [propext, Quot.sound]
+'Vivian274.two_additional_required_threshold' depends on axioms: [propext, Quot.sound]
+'Vivian274.two_forbidden_normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean exit: 0

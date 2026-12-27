@@ -1,0 +1,5 @@
+graphs=208 tests=18720 success=12963 failures=5757 forest=2865 cyclic=2892 low_parity=735 no_low=5022 parity_subsets=79797 formal_drops=289 prunes=0 zero=130 one=0 two=605 forest_above_threshold=76 padded_cases=2395 no_cyclic3=3560 rank_checks=5022 errors=0
+mode=0 tests=4784 failed=1170 forest=337 cyclic=833
+mode=1 tests=4784 failed=1644 forest=834 cyclic=810
+mode=2 tests=4576 failed=2172 forest=1618 cyclic=554
+mode=3 tests=4576 failed=771 forest=76 cyclic=695

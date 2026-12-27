@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 273 improves the explicit general chorded-hexagon loss bound from n≤33,024 B to n≤74 B, using a sharper physical turn penalty, socket-pair marginal charge, and two-sided deep-position sampling. Thus every cubic dyadic-free graph would leave at least a 1/1333 fraction outside any disjoint chorded-hexagon packing. Exact menu, dyadic-window, Bernoulli cylinder and rational expectation arithmetic verified in Lean 4.19, with independent finite track controls. The corresponding effective plain-hexagon bound and unrestricted dyadic-cycle theorem remain open.
+**Status: OPEN.** Pass 274 extends integral compatibility to r required matching edges and f forbidden ones: under the subcubic comparison license, failure gives a connected cyclic shore of cut ≤4r+2f−3 or order ≤2^(2r+2f−1)−2r−4f. Two simultaneous residual statuses yield thresholds 22/24/26 and cuts 5/7/9. The two-inclusion failure without cyclic three-shores localizes to a five-exit component with a bounded core (≤9, 23, or 53 vertices). Lean arithmetic and independent mixed controls passed. Also independently reproduced two complete Hamiltonian rows (order 30 and 31) of Clarence's newly published arbitrary-degree M≥32 certificate, exact counts. Unrestricted dyadic closure remains open.
 
+- [Pass 274 mixed integral matching, five-exit cores and independent M32 row audit](Pass-274.md), [Lean and finite controls](Lean274/).
 - [Pass 273 chorded-hexagon linear-loss constant 74 (from 33,024)](Pass-273.md), [Lean and finite controls](Lean273/).
 - [Pass 272 three-/four-vertex separator bounds and exact connector tests](Pass-272.md), [Lean and finite controls](Lean272/).
 - [Pass 271 integral cycle-cover compatibility and bounded physical shore obstructions](Pass-271.md), [Lean and finite controls](Lean271/).

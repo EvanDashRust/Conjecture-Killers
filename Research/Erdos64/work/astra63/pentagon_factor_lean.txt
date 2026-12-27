@@ -1,0 +1,13 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+PentagonFactor.lean
+'Erdos64.Pentagon.nextPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Pentagon.realize' depends on axioms: [propext, Quot.sound]
+'Erdos64.Pentagon.dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Pentagon.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Pentagon.oneBad' depends on axioms: [propext, Quot.sound]
+'Erdos64.Pentagon.square' depends on axioms: [propext, Quot.sound]
+'Erdos64.Pentagon.oldSuffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Pentagon.clearance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Pentagon.spareExit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Pentagon.pairRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Pentagon.lastFour' depends on axioms: [propext, Classical.choice, Quot.sound]

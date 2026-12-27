@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Computable upper search for M
+
+Start with [the current proof dependencies](work/astra63/ViseClosure.md#effective-upper-certificates-and-the-remaining-finite-gap). See [effective embedded loss](work/astra63/effective_embedded_loss.md) and [fixed comparisons at arbitrary host orders](work/astra63/fixed_comparison_matching.md). This is a conditional termination proof, with no evaluated numerical upper certificate and no conclusion that M or N is infinite. The whole conjecture is open. Preserve the order distinction in the proof map.
+
 ## 27 December UTC · Genuine vertex packing
 
 Start at [ViseClosure](work/astra63/ViseClosure.md) and [ViseHandoff](work/astra63/ViseHandoff.md) on research/erdos64-astra63. New [boundary proof](work/astra63/physical_gap_boundary.md), [physical core packing](work/astra63/physical_core_packing.md) and [matched full shores](work/astra63/matched_shores.md). The packing theorem handles unbounded degree. Its coefficient remains unevaluated. A matching of bounded two-terminal graphs does not yet yield a forbidden cycle. Check the [finite tests of all smaller tree replacements](work/astra63/simultaneous_exterior.md), Vivian through Pass 281 and Clarence through 83e9975 before continuing. Unrestricted #64 remains open.

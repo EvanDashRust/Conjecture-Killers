@@ -1,0 +1,12 @@
+arithmetic instances 96
+closed-star splits 13484471
+degree tables 84136
+instances 21034
+price 2 openings 60333
+price 4 marked paths 2484
+price 4 openings 1473
+price 8 marked paths 948
+price 8 openings 15
+tail rows 504816
+transport terms 367488
+PASS finite accounting only, no certificate radius or M computed.

@@ -1,6 +1,6 @@
 # Actual vertex-disjoint cores at arbitrary degree
 
-**Written deduction, 27 December UTC.** This uses [the hereditary gap boundary theorem](physical_gap_boundary.md) and [the localized uniform core gap](uniform_core_review.md#a-localized-form-of-the-comparison). All constants in the boundary theorem remain unevaluated. Its inputs are written mathematical results. No statement here is a Lean verification of the limit proofs.
+**Written deduction, 27 December UTC.** This uses [the hereditary gap boundary theorem](physical_gap_boundary.md) and [the localized uniform core gap](uniform_core_review.md#a-localized-form-of-the-comparison). All constants in the boundary theorem remain unevaluated. The later [boundary programs](boundary_certificate.md) give a termination proof for computing coefficients and comparison cutoffs under the stated sparsity conditions. Its inputs are written mathematical results. No statement here is a Lean verification of the limit proofs.
 
 For a dyadic-free graph X let \(b(J)=\sum_v(3-d_J(v))_+\) on any subgraph J. Put \(f(s)=s/(100\log_2(2s))\). A qualifying set is nonempty with \(b(X[U])\le f(|U|)\), and a core is such a set minimal under inclusion. We use the following local implication with absolute \(K\ge2811,\epsilon>0\).
 

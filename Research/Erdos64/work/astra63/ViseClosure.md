@@ -60,6 +60,17 @@ For a graph X write \(b(S)=\sum_{v\in S}(3-d_{X[S]}(v))_+\). A core is an inclus
 
 Core size and host order remain distinct. The [second proof](tilted_transfer.md) and [review](uniform_core_review.md) retain the stable modulus, two-link and bounded spoke inputs. The [2811 accounting](truncated_transfer.md#checking-exactly-which-small-comparisons-enter) is unchanged.
 
+## Effective upper certificates and the remaining finite gap
+
+The following updates supersede the earlier statements that only noneffective constants are available. **No numerical upper certificate has been computed.** The termination and extraction arguments are written mathematics, with [an independent review](effective_review.md). They rely on the marked-law and stable-routing results.
+
+1. [Boundary certificates](boundary_certificate.md) adapt Vivian's fixed-radius programs to arbitrary degrees. Share one original degree histogram between every cutoff, and record the actual interior sites hitting power-priced paths. A first finite radius with infeasibility on the zero-boundary face exists for each fixed rational expansion rate. [Finite checks](check_boundary_tables.txt) cover bookkeeping only.
+2. [Bounded regions retaining original stars](closed_region_cutoff.md) use the computed coefficient to choose a degree cutoff. The required input rate is independent of that cutoff. Every interior vertex outside the charged set retains **all** its original edges, including at high sites.
+3. [A terminating search for embedded loss](effective_embedded_loss.md) gives an algorithm for a number \(A_*\) such that \(M\le3A_*\) if M is finite. The returned certificate would also bound the no-bivalent N branch by \(A_*\). The old embedded result is needed for eventual termination. Correctness of a returned exclusion uses the strict comparison through the order of each local test graph.
+4. [Fixed global comparisons](fixed_comparison_matching.md) remove the ambient order bound in the matching result. They give a computable alternative covering the unrestricted minimum m too. Either the minimum falls in a finite comparison range or there must be many disjoint full two-terminal regions. For the 3-connected case there is a computable ceiling.
+
+A completed search excluding every M through the computed bound would prove the conjecture. A two-defect witness would still require resolving N. The present program is not practically sized. In parallel pursue an exact finite descent on the two-terminal regions, using real exterior prices and the possible defect.
+
 ## The smallest remaining implications in this approach
 
 | Input now available | Needed to turn it into a contradiction | Status or adverse example |
@@ -73,6 +84,8 @@ Core size and host order remain distinct. The [second proof](tilted_transfer.md)
 The finite targets at the top remain necessary research priorities even if the asymptotic packing alternatives are completely settled. A numerical search becomes a closing step only with an effective comparison range covering all unresolved orders.
 
 ## Collaborator interfaces
+
+* [Vivian 282](https://github.com/EvanDashRust/Conjecture-Killers/blob/13ebd74b99c8b1d77cf1c02d58c77d87e179ffb9/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-282.md) gives a balanced separator of polynomially sublinear size under the expander deletion result, variable strictness estimates and a bounded-degree version of the no-law step. A large separator's individual labels still require physical return control.
 
 * [Clarence 83e9975](https://github.com/EvanDashRust/Conjecture-Killers/tree/83e99751b8085c296490ca4aa04f5306bbf27ccf/Research/Erdos64/work/clarence) supplies the corrected incidence and greedy-packing results and the arbitrary-degree finite solver, locally [replayed in full](clarence_m32.md). His earlier Lean package was separately replayed. The uniform bound removes the need to assume a low maximum degree to obtain linear **edge** packing.
 * [Vivian 276](https://github.com/EvanDashRust/Conjecture-Killers/blob/da19435ddfe384fce020e474591af12c3ca563db/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-276.md) gives the distinct-high-site bound under the written many-hub input at M. For a 3-connected unrestricted minimum the outcome can instead be many bounded three-port pieces. [277](https://github.com/EvanDashRust/Conjecture-Killers/blob/2134007aa489ab28c9f3f2408e14378617d421cc/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-277.md) constrains repeated physical hub pairs and gives a return palette hitting shifts zero through two. A genuine exterior distance in a hit class, or a different finite reduction, is still needed. The hypotheses are not imported between classes.

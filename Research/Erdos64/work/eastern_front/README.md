@@ -4,11 +4,12 @@
 
 **Variable-length projection phase.** [Passage lengths and virtual centers](menus/Passage.md) verifies Alice's ten pairs at lengths eight and sixteen and proves a stronger incidence-forest theorem. For $N>0$ seventeen-site groups with $t$ free high vertices, $6N\le t-1$. The [graph-level Lean proof](Lean/Eastern/Seventeen.lean) includes the contacts, routes, and forest count. Virtual stars yield $F\ge N+2$ and $B\ge2N+2$ for the formerly tight groups. These restrictions are compatible with the density bound below.
 
-**Main written theorem.** [Short deficits](incidence/ShortDeficits.md) gives
+**Main written theorem.** [Menu gains and reweighting](review/WeightedMenus.md) gives
 $$
- 3(71n-38e)\ge17\rho+17j+129\varepsilon,\qquad 38e+6\le71n .
+ 2(1448n-775e)\ge210\rho+258j+1672\varepsilon+101L+231D_*,
+ \qquad 775e+105\le1448n .
 $$
-Here $\rho$ is the cycle rank of the subgraph on cubic vertices, $j$ counts certain double owners with an extra deletion saving and $\varepsilon$ records a free high vertex. Use the witness tie-break in [SecondWitness](review/SecondWitness.md). This final refinement of the first phase and the earlier [bound of $327/175$](parity/ProtectedSupply.md) use local graph arguments, short path checks and finite inductive certificates over arbitrary trees. The Lean checks of these stronger results have narrower scope as specified in [the verification record](Verification.md).
+Here $\rho$ is the cycle rank of the subgraph on cubic vertices, $j$ counts certain double owners with an extra deletion saving and $\varepsilon$ records a free high vertex. $L,D_*$ count families permitting extra four- or eight-edge choices. Use the witness tie-break in [SecondWitness](review/SecondWitness.md). This extends [the bound of $71/38$](incidence/ShortDeficits.md) and [the checkpoint at $327/175$](parity/ProtectedSupply.md) using virtual centers. These proofs include finite induction certificates over arbitrary trees. The Lean checks have narrower scope as specified in [the verification record](Verification.md).
 
 **Complete Lean theorem.** [Alice's argument, reviewed and completed](review/AliceAudit.md) gives
 $$

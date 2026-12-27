@@ -1,0 +1,7 @@
+'Eastern.Review.Weighted.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Weighted.double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Weighted.zeroCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Weighted.singles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Weighted.rankSingles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Weighted.ledger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Weighted.density' depends on axioms: [propext, Classical.choice, Quot.sound]

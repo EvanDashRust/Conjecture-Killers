@@ -257,3 +257,10 @@ set -eo pipefail
 ~~~
 
 The price checks include disjoint routes within a repeated region where required, possible identifications of contacts and short sums. The proofs for unbounded lists, polygon cuts, the even-subgraph estimate and the deletion cascade are written arguments. The single-group classification uses binary order certificates in addition to elementary path packing.
+
+[WeightedMenus](review/WeightedMenus.md) uses the preceding receipts. Its additional double-path enumeration and conditional arithmetic were separately rerun with exact matches.
+
+~~~sh
+(cd review && python3 -B check_short_double.py | diff -u check_short_double.txt -)
+(cd review && bash check_weighted_menus.sh | diff -u check_weighted_menus.txt -)
+~~~

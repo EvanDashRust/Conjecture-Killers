@@ -1,0 +1,7 @@
+P Q lower-f upper-g triangle (0=owner and one blank index between P and Q)
+DAAD AAXVVA 1 1 (1, 6, 11)
+DAAD AAAXAVVAA 2 1 (1, 7, 13)
+DAAD AAXAAAVVA 2 1 (1, 9, 14)
+DAAD AAAXAAVVA 2 1 (1, 8, 14)
+DAAD AAAAAXVVA 2 1 (1, 8, 14)
+DAAD AAAAAVVAXAAA 3 1 (1, 7, 13)

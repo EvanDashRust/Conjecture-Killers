@@ -1,0 +1,7 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Vivian275.all_two_of_tight' depends on axioms: [propext, Quot.sound]
+'Vivian275.free_piece_cyclic' depends on axioms: [propext, Quot.sound]
+'Vivian275.cyclic_piece_count' depends on axioms: [propext, Quot.sound]
+'Vivian275.free_vertex_bound' depends on axioms: [propext, Quot.sound]
+'Vivian275.hub_degree_bound' depends on axioms: [propext, Quot.sound]
+Lean exit: 0

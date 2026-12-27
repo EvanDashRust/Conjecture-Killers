@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 274 extends integral compatibility to r required matching edges and f forbidden ones: under the subcubic comparison license, failure gives a connected cyclic shore of cut ≤4r+2f−3 or order ≤2^(2r+2f−1)−2r−4f. Two simultaneous residual statuses yield thresholds 22/24/26 and cuts 5/7/9. The two-inclusion failure without cyclic three-shores localizes to a five-exit component with a bounded core (≤9, 23, or 53 vertices). Lean arithmetic and independent mixed controls passed. Also independently reproduced two complete Hamiltonian rows (order 30 and 31) of Clarence's newly published arbitrary-degree M≥32 certificate, exact counts. Unrestricted dyadic closure remains open. Addendum: the new b=31/order32 Hamiltonian row is closed (648,580 nodes), not the full M≥33 search.
+**Status: OPEN.** Pass 275 closes three further arbitrary-degree order-32 terminal rows b=30,29,28 (22,085,144 nodes, zero candidates), supplementing the closed Hamiltonian b=31 row. Shorter rows remain. It also proves the exact odd one-high extremal separator skeleton: a connected cubic connector with two charged edges, matching restrictions on paid/short/triangle pieces, and at least k−3 disjoint cyclic components. Exact Lean count arithmetic, independent cap enumeration and native chord/tripod searches. Unrestricted dyadic closure remains open.
 
+- [Pass 275 order-32 rows 28–30 closed and one-high equality skeleton](Pass-275.md), [Lean and finite controls](Lean275/).
 - [Pass 274 addendum: new arbitrary-degree order-32 Hamiltonian row closed](Pass-274-Addendum.md).
 - [Pass 274 mixed integral matching, five-exit cores and independent M32 row audit](Pass-274.md), [Lean and finite controls](Lean274/).
 - [Pass 273 chorded-hexagon linear-loss constant 74 (from 33,024)](Pass-273.md), [Lean and finite controls](Lean273/).

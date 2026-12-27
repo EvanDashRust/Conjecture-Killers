@@ -1,0 +1,12 @@
+size 1 hub_contacts 1 tested 1 legal 1 types [(0, (3,), True)]
+size 1 hub_contacts 2 tested 0 legal 0 types []
+size 2 hub_contacts 1 tested 8 legal 0 types []
+size 2 hub_contacts 2 tested 4 legal 2 types [(1, (3, 3), False)]
+size 3 hub_contacts 1 tested 108 legal 6 types [(3, (3, 3, 3), False)]
+size 3 hub_contacts 2 tested 108 legal 0 types []
+size 4 hub_contacts 1 tested 1792 legal 0 types []
+size 4 hub_contacts 2 tested 2688 legal 0 types []
+size 5 hub_contacts 1 tested 37750 legal 0 types []
+size 5 hub_contacts 2 tested 75500 legal 0 types []
+total_small_trials 117959
+connector_trials 5000 square_free 232 explicit_octagons 213 short_and_triangle_matchings 19

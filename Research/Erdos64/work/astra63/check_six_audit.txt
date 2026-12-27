@@ -1,0 +1,22 @@
+Physical turn pairs 38 menus 15
+Surviving parallel pairs ['ad', 'ak', 'as', 'dg', 'dp', 'gk', 'gs', 'kp', 'ps'] no triples
+Single-ear candidates 164 survivors 21
+  P p + 2 -> R2 multiplicity 5
+  P t + 3 -> X multiplicity 5
+  R2 a + 2 -> R4 multiplicity 2
+  R2 s + 2 -> R5 multiplicity 1
+  R2 w + 3 -> R6 multiplicity 1
+  T T + 4 -> R2 multiplicity 3
+  X a + 2 -> R6 multiplicity 2
+  X c + 1 -> R5 multiplicity 2
+Top-three-price tails passed. Single non-P misses through 7 [(4, 'c'), (5, 'b'), (6, 's')]
+Exceptional middle and three-site circuits passed.
+Fresh transitions 36 s-pivot triples [('R2', '3', '4', '2'), ('R2', '5', '4', '2')]
+Parallel-predecessor states with positive slack 12 neutral choice controls [('forced r', 2), ('two neutrals', 4)]
+Parallel and changed-seam checks passed for 20 ordered predecessor triples.
+Direct good-exit candidates through 24 sites [('pure survivors', 4), ('shape (2) survivors', 22), ('tested', 7469)]
+Small reclosure cases (d,k,D,target) [(0, 1, 8, 16), (0, 1, 16, 32), (0, 3, 8, 32), (0, 3, 16, 32), (0, 4, 8, 32), (0, 4, 16, 32), (1, 0, 16, 32), (1, 2, 16, 32), (1, 3, 16, 32), (1, 4, 16, 32)]
+Old t example, exit 2 original [33,63], shortcut (28, 54) hits [32]
+Old t example, exit 3 original [33,63], shortcut (29, 53) hits [32]
+Single b example, orders [42, 34, 10, 3, 43, 35] physical hits [[], [], [], [], [], [128]]
+All assertions passed.

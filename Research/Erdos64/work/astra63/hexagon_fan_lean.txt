@@ -1,0 +1,8 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+HexagonFan.lean
+'Erdos64.Hexagons.realize' depends on axioms: [propext, Quot.sound]
+'Erdos64.Hexagons.nextEvenPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Hexagons.smallGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Hexagons.mixed' depends on axioms: [propext, Quot.sound]
+'Erdos64.Hexagons.twoLevels' depends on axioms: [propext, Quot.sound]
+'Erdos64.Hexagons.parallelBound' depends on axioms: [propext, Quot.sound]

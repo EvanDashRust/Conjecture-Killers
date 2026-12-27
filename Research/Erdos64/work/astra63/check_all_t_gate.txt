@@ -1,0 +1,7 @@
+order, 2-connected, square-free, ordered exact pairs [(3, 1, 1, 0), (4, 10, 0, 0), (5, 238, 12, 0), (6, 11368, 420, 360)]
+glued systems, total vertices, maximum order 400 6979 37
+sibling stem 7 local maximum 3 nearest global arm base 8
+sibling stem 64 local maximum 3 nearest global arm base 65
+sibling stem 256 local maximum 3 nearest global arm base 257
+modulo-seven control [7, 14] global distances 38 35
+modulo-seven control [7, 14] global distances 262 259

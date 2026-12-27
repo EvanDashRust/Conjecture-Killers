@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## Nonlocalization and superlinear matching at fixed true slots
+
+**27 December UTC.** [Read the theorem](true_nonlocalization.md) with [the dependency map](ViseClosure.md#no-localization-even-with-cyclic-failures). The [bridge checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/a8e79dc3d611e7de2fab6fa228bd53a5c57a22be) is now used after [the whole-tree gate](all_t_gate.md) and [actual restoration](exact_cluster_closure.md). Use `python -B` on check_failed_forks.py, check_centered.py, check_pooled_slot_growth.py, check_all_t_gate.py, check_exact_cluster.py and check_tripod_physical.py. These are local consistency tests. The formal arithmetic and earlier graph results retain their own scopes. The new deduction is written. The finite nonvanishing problem is independent and unresolved.
+
 ## Failed bridge trees excluded at fixed true slots
 
 **27 December UTC.** Start at [the statement](bridge_tree_exclusion.md), [the dense-part proof](tripod_partition.md), [the physical interval lemma](tripod_expander.md) and [the dependency map](ViseClosure.md#bridge-trees-are-insufficient). Use `python -B` with check_failed_depth.py and check_tripod_partition.py. The [audits](tripod_turn_audit.md) are written, not Lean. Focus next on large failed nonbridges, bounded exact transitions, and transfer out of localization. In parallel the [finite path-partition checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/0b3db012ee88614587d98f343076b663b288a5b3) has no growing assumption. No proof or counterexample to the unrestricted problem.

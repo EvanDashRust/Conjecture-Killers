@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · No localized return core with fixed true slots
+
+[The combined result](work/astra63/true_nonlocalization.md) excludes a linear family of failures at bounded access and forces superlinear matching relative to the designated path. [Map](work/astra63/ViseClosure.md#no-localization-even-with-cyclic-failures) and [restart](work/astra63/ViseHandoff.md). All-order comparisons still required. The finite conjecture is open.
+
 ## 27 December UTC · The failed bridge alternative is excluded
 
 [Bridge-only failures](work/astra63/bridge_tree_exclusion.md) cannot give the linear family at fixed data. [The exact turn](work/astra63/tripod_expander.md) uses disjoint expanding parts and actual exterior contacts. See [map](work/astra63/ViseClosure.md#bridge-trees-are-insufficient) and [restart](work/astra63/ViseHandoff.md) for the remaining nonbridge and finite-minimum questions. Open.

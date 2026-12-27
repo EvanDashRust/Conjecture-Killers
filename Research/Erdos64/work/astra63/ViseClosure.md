@@ -322,7 +322,11 @@ The key finite comparison is [the two-site tree](exact_two_sites.md), which excl
 
 The key new steps are [cleaning through lower scales](all_scale_cleaning.md), [splitting into disjoint expanding parts](tripod_partition.md) and [constructing exact integer intervals through them](tripod_expander.md). A cycle in the resulting incidence graph lifts to an actual dyadic, so the incidence graph is a forest. See the [cut check](core_split_audit.md) and [routing audit](tripod_turn_audit.md).
 
-The remaining localized alternative has a nonbridge failed block on linearly many records, with the [area restriction](failed_area.md). Eliminating these would exclude localization. This use of sparse recuts depends on an unbounded comparison regime. It supplies neither a uniform degree bound nor a finite threshold for N.
+### No localization even with cyclic failures
+
+[The combined theorem](true_nonlocalization.md) eliminates **all** linear families of individual failures at bounded logical access. In a terminal failure with a large nonbridge, the [area restriction](failed_area.md) supplies a local successful side. The [whole failed tree](all_t_gate.md) uses both that scale and a separate global bound, [centered subgraphs](centered_root.md) and [pooled width](pooled_slot_growth.md) to reduce the remaining nonbridges to bounded exact transitions. The [unary bound](exact_transition_runs.md) and [restoration](exact_cluster_closure.md) then permit the preceding five-label test. See [the interface check](gate_interface_audit.md).
+
+Consequently, after subselection one fixed positive tolerance forces unbounded order relative to m at **all sparse recuts**. [Even a vertex cover of order O(m) is impossible](true_nonlocalization.md#in-fact-there-is-no-linear-vertex-cover), so the maximum matching divided by m tends to infinity. This does not give access of bounded length to arbitrary joints, and the tolerance statement does not allow a fixed positive fraction cut. The next missing implication in the fixed-base strategy is controlling the hanging parts at longer access, or replacing that step in [the tier selection](label_tiers.md#choosing-a-fixed-budget). This entire route still requires an unbounded comparison regime.
 
 ## The smallest remaining implications in this approach
 

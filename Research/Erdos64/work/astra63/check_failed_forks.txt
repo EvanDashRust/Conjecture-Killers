@@ -1,0 +1,6 @@
+small offset choices 2173 distinct offsets including seeds 2074
+V/R-only multiplicities requiring individual checks [(2, 0), (1, 1), (4, 1), (0, 2)]
+residue distances in 1/1024 units [64, 64, 64, 64, 64]
+K,b 4194304 268435456 W sizes 70239 70241 maximum socket gaps [13369340, 13369340]
+K,b 4194304 2147483648 W sizes 73829 73831 maximum socket gaps [13369340, 13369340]
+both sibling configurations pass the listed controls

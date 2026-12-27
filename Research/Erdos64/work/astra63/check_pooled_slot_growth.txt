@@ -1,0 +1,3 @@
+frontiers on six possible poles 32768
+balanced expression samples 1000
+nodes, unmarked minimal large expansions, retained leaves (519137, 12501, 13529)

@@ -1,0 +1,7 @@
+equal parallel, unequal parallel, weighted peripheral [120, 120, 120]
+interior site root-price checks 4919
+pure parallel length 3 word pairs [('DW', 'WD'), ('WD', 'DW')]
+pure parallel length 5 word pairs []
+blocked windows left before g=8 local test 16
+two-role subgroup checks 86368
+extra-arm residue checks at 3,4,6,8 passed

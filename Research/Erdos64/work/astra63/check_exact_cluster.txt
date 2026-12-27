@@ -1,0 +1,5 @@
+Admissible power words 94452 including 80569 with forced matches
+Transition and bridge-gap words 19720
+Ordered binary tree colorings 125106 including 1780 with rigid distances
+Private tripod systems with selected largest edge and root 2412
+Unused tripod tests 9321

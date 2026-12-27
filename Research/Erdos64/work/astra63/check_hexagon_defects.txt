@@ -1,0 +1,5 @@
+Normal R returns through seven turns, exceptions [(1, 0, 3), (1, 0, 's')]
+R socket partitions 14 triple parallel placements 576
+Sharp two-site control, physical cycle lengths [3, 5, 6, 7, 9, 10, 11]
+Complete and both pending phases, including reversal, checked
+Penultimate orientations 288 even digon switches 144

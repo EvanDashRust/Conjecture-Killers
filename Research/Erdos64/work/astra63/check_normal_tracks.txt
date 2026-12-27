@@ -1,0 +1,12 @@
+Endpoints 1 1 missed all-a interior counts [1]
+Endpoints 1 2 missed all-a interior counts [0]
+Endpoints 1 3 missed all-a interior counts [0]
+Endpoints 2 2 missed all-a interior counts []
+Endpoints 1 s missed all-a interior counts [0]
+Endpoints 1 w missed all-a interior counts [0]
+Endpoints 2 s missed all-a interior counts []
+Endpoints 2 w missed all-a interior counts []
+Endpoints s w missed all-a interior counts []
+Endpoints w w missed all-a interior counts []
+Three direct seams plus one a route always hit.
+All local assertions passed.

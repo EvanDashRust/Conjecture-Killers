@@ -1,0 +1,8 @@
+p,adjacent,channel sizes,base cycles,girth,frame data 256 True [10, 8, 1] 147 259 (171, 18, 19)
+p,adjacent,channel sizes,base cycles,girth,frame data 256 False [10, 32, 64] 3066 616 (220, 46, 47)
+p,adjacent,channel sizes,base cycles,girth,frame data 512 True [11, 8, 1] 166 515 (185, 20, 21)
+p,adjacent,channel sizes,base cycles,girth,frame data 512 False [11, 32, 64] 3172 1256 (234, 47, 48)
+p,adjacent,channel sizes,base cycles,girth,frame data 4096 True [14, 8, 1] 229 4099 (227, 23, 24)
+p,adjacent,channel sizes,base cycles,girth,frame data 4096 False [14, 32, 64] 3496 10216 (276, 50, 51)
+Small bare frame two-site deletions 40950
+OK

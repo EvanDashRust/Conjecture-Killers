@@ -1,0 +1,2 @@
+[('closed color systems', 99658), ('eligible forests', 5670), ('exact length checks', 338), ('ordered coefficients', 488), ('positive ordered', 381), ('positive unordered', 42), ('unordered marked sets', 445)]
+OK

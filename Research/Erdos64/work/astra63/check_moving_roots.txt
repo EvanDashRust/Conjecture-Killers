@@ -1,0 +1,5 @@
+n,roots,steps,eligible forests 10 6 [2, 2, 2, 2] 66
+n,roots,steps,eligible forests 10 4 [2, 2, 2] 308
+n,roots,steps,eligible forests 12 6 [2, 2, 2, 6] 492
+[('forced first paths', 41), ('forest evaluations', 148), ('live slides', 5209), ('path evaluations', 27894), ('peels before creating a cycle', 15), ('retained marked forests', 64), ('root instances', 14595), ('safe moves', 11045)]
+OK

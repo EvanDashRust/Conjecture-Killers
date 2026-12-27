@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## Several prescribed turns and ordered roots
+
+**27 December UTC.** See [the finite map](ViseClosure.md#distinguishing-paths-instead-of-only-counting-lengths), [cubic stars](moving_roots.md) and [arbitrary-degree trail interpolation](independent_roots.md). Run `python -B` on check_colored_forests.py, check_two_stars.py, check_restore_stars.py, check_moving_roots.py, check_pair_projection.py, check_independent_roots.py and check_independent_trails.py in one directory. The forest and trail tests are separate from [the arbitrary-access checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/598044b0dc348bdcd8f97784008b88517318dcf1). No unrestricted proof or certified counterexample.
+
 ## Arbitrary access and variable passages
 
 **27 December UTC.** [The shorter dependency route](ViseClosure.md#removing-the-approach-length-bound) uses [changing openings](arbitrary_change.md), [two-tip alternatives](variable_two_tips.md) and [the infinite-block test](infinite_variable.md). [Uniform lost-degree proof](stem_transfer.md) is a separate extension. Use `python -B` on check_component_ladders.py, check_component_routes.py, check_stem_cleaning.py, check_stem_leaves.py and check_infinite_variable.py. [The earlier fixed base](https://github.com/EvanDashRust/Conjecture-Killers/commit/80bf6c07b977fa7923f0cd2ef7284454fd1dd063) is still available. Checked Vivian through 306, Clarence 83e9975 and Eastern Front 65361bb. The estimates and limit tests are written. No finite solution yet.

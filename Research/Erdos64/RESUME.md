@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Multiple prescribed turns and individual terminal coefficients
+
+[Cubic stars](work/astra63/moving_roots.md), [independent roots](work/astra63/independent_roots.md) and [the comparison at N](work/astra63/pair_projection.md). [Map](work/astra63/ViseClosure.md#distinguishing-paths-instead-of-only-counting-lengths) and [restart](work/astra63/ViseHandoff.md). The finite nonvanishing problem remains.
+
 ## 27 December UTC · No cap on the approach to a changing test
 
 [Component separation](work/astra63/component_ladders.md) and [two private tips](work/astra63/variable_two_tips.md) force the [exact-piece alternative](work/astra63/infinite_variable.md) in any tagged infinite block. [Map](work/astra63/ViseClosure.md#removing-the-approach-length-bound) and [restart](work/astra63/ViseHandoff.md). Open.

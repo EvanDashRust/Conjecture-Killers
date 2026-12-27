@@ -1,0 +1,8 @@
+n,roots,live,extra marker,forest count 10 4 2 None 308
+n,roots,live,extra marker,forest count 10 6 3 (0, 4) 66
+n,roots,live,extra marker,forest count 10 6 2 None 66
+n,roots,live,extra marker,forest count 10 6 1 None 66
+n,roots,live,extra marker,forest count 10 6 0 None 66
+n,roots,live,extra marker,forest count 12 6 3 (2, 10) 492
+[('end repairs', 1334), ('initially nonsimple systems', 990), ('linear forests', 1064), ('marked extensions', 6), ('trail systems', 1234), ('weighted evaluations', 60)]
+OK

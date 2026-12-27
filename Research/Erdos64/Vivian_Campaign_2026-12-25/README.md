@@ -1,6 +1,6 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 308 supplies a finite mean physical-price suspension and a conditional exclusion of the no-tag exterior-marked finite-block event. Tagged finite-block, exterior-unmarked, and infinite-block cases require separate work; unrestricted vertex ceiling open. Eastern written 1448/775; full Lean 17/9.
+**Status: OPEN.** Pass 308 supplies a finite mean physical-price suspension and a conditional exclusion of the no-tag exterior-marked finite-block event. Mabel's late untagged reduction independently leaves a single bare one-ended block; the strip overhead and tagged finite-block cases remain. Unrestricted vertex ceiling open. Eastern written 1448/775; full Lean 17/9.
 
 - [Pass 308 finite-price marked core and stationary price budget](Pass-308.md), [controls](Pass308Control.js).
 - [Pass 307 cofinal exact pieces and positive decoration damage](Pass-307.md), [controls](Pass307Control.js).

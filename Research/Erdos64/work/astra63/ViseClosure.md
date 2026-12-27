@@ -13,6 +13,12 @@ These two alternatives cover all orders. See [terminal comparison](terminal_comp
 
 An alternative complete proof would produce from every H a strictly earlier graph in this same order, or an unconditional contradiction in an equivalent well-founded minimization. A new graph with fewer vertices and two bivalents does not by itself accomplish this.
 
+### What a successful finite replacement must use
+
+[Tree rigidity](tree_rigidity.md) shows that every smaller patch with the one-defect budget for a forest of trivalent trees, allowing a single bivalent, shortens some distance between distinct exterior contacts. This allows arbitrary degree and multiple incidences at a retained contact. [One simultaneous exterior](simultaneous_exterior.md) makes **every** such shortening fatal. In particular every pair of first and last edges at the deleted defect can have an arbitrarily large interval around a single power with just the required offset \(-2\) missing. The power may depend on the prescribed pair. The globally avoiding control has extra bivalents. The degree-restored control necessarily has a larger dyadic. Neither is a minimum.
+
+For a general cyclic patch use [the linked pairing test](universal_exterior.md). One exterior suffices to test every replacement of bounded order for universal validity over arbitrary exteriors. Any proposed comparison failing that test must use specific exterior information, such as the degree conditions together with **all** dyadic exclusions. The finite replay at the three-site patch covers [18,569 labeled candidates](check_simultaneous_exterior.txt), with [source](check_simultaneous_exterior.py). It tests the construction, with no restriction on the order of a hypothetical minimum.
+
 ## Comparison licenses
 
 | Symbol | Class and available comparison | Restriction |

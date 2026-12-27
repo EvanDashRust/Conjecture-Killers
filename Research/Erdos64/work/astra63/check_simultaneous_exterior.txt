@@ -1,0 +1,10 @@
+separate groups 84 tree sites 3023 internal group cycles 0 shifts 84
+mixed groups 18 tree sites 911 internal group cycles 156 shifts 84
+paired groups 6 tree sites 527 internal group cycles 546 shifts 84
+interior sites 0 admissible 57 {'external witness': 47, 'internal square': 10}
+interior sites 1 admissible 620 {'external witness': 218, 'internal square': 402}
+interior sites 2 admissible 17892 {'internal square': 16604, 'external witness': 1288}
+inclusion-minimal short-price lists 39
+minimum short-price transversal size 9 count 4
+example ((0, 1, 1), (0, 2, 1), (0, 2, 2), (0, 2, 3), (0, 3, 1), (1, 2, 1), (1, 3, 2), (1, 3, 3), (2, 3, 1))
+all six label fusions passed

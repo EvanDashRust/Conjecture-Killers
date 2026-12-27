@@ -1,0 +1,9 @@
+slack arithmetic through 30 units
+binary character means through degree 14 560
+abstract square-bearing example, tested selections 57342 full-rank omission patterns 8
+degree 4 admissible probes 25 blocked triples 10
+degree 5 admissible probes 60 blocked triples 20
+degree 6 admissible probes 105 blocked triples 56
+degree 7 admissible probes 105 blocked triples 224
+zero-sum tag sets through 511 nonzero symbols
+all finite controls passed

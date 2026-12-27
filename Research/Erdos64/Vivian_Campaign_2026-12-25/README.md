@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof or counterexample. Latest Pass 255: Lean verifies eligible 3/4-port apex connectivity, genuine three-fans, actual cycle-price divisibility and gcd divides 2 for chorded/short cycles. Fresh replay 24,046 declarations. Principal signed-three proof supplies a simpler written full local lemma; its graph formalization, serial assembly, finite cores and unrestricted #64 remain open.
+**Status: OPEN.** No unrestricted proof or counterexample. Pass 256: Lean verifies the full eligible 3/4-port signed-three local theorem (three actual same-pair signed path changes sum to +2), and the innermost two-port cyclic shore has distinct nonadjacent ports and every proper nonsingleton subcut at least three. Fresh kernel replay: 24,277 declarations. Two-port marker restoration and lifting, serial assembly, finite cores and unrestricted #64 remain open.
 
+- [Pass 256 full 3/4-port signed-three theorem and two-port reduction](Pass-256.md), [Lean source and replay](Lean256/).
 - [Pass 255 Lean-verified apex fans and local price divisibility](Pass-255.md), [Lean source and replay](Lean255/).
 - [Pass 254 Lean-verified all-port module bank](Pass-254.md), [Lean source and replay](Lean254/).
 - [Pass 253 connected-shore addendum](Pass-253-Connected-Addendum.md), [Lean result](Lean253/VivianConnectedShore.lean).

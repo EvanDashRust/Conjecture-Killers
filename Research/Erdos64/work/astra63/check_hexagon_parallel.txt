@@ -1,0 +1,8 @@
+Single returns from age 12 and joint returns beyond gap 21 checked to analytic cutoff
+Odd-pair gap table [(0, 1), (0, 4), (0, 10), (1, 3), (1, 9), (2, 2), (2, 8)]
+Group shapes 111 plus the five-direct test
+Physical checks by class [('direct', 22086), ('full', 16446), ('new', 6424)]
+Four direct returns with no immediate witness [('prefer', 796), ('rest', 32), ('reverse', 55), ('swap', 5)]
+Terminal rows up to reflection 16
+A and B rows 3 far rows 13
+Alternative seam at age one 543 [(8, 1), (16, 61), (32, 170), (64, 301), (128, 10)]

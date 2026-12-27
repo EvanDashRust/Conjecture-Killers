@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 309 bounds regular exact-link overhead in Mabel's untagged one-ended strips for d>2, d≠4, including arbitrary unused varying holes. Modulus four reduces the remaining overhead to unbounded-price two-edge W links; tagged finite cells and global transfer remain. Unrestricted vertex ceiling open. Eastern written 1448/775; full Lean 17/9.
+**Status: OPEN.** Pass 310 localizes broad unused varying returns at finitely many exceptional contact sites/components; narrow returns are exact away from their single anchor, and fixed all-pairs-variable patches cap old W prices. Pass 309 handles exact-link overhead for d>2, d≠4; modulus-four linear overhead and tagged finite cells remain. Unrestricted vertex ceiling open. Eastern written 1448/775; full Lean 17/9.
 
+- [Pass 310 three-contact exchanges, exact returns and local W caps](Pass-310.md), [controls](Pass310Control.js), [results](Pass310Control.json).
 - [Pass 309 exact-link overhead outside the two-edge W obstruction](Pass-309.md), [controls](Pass309Control.js), [results](Pass309Control.json).
 - [Pass 308 finite-price marked core and stationary price budget](Pass-308.md), [controls](Pass308Control.js).
 - [Pass 307 cofinal exact pieces and positive decoration damage](Pass-307.md), [controls](Pass307Control.js).

@@ -252,6 +252,46 @@ def stub_tests():
                 for j,v in enumerate(u,1):totals[j]+=v
     return totals
 
+def exponents():
+    from fractions import Fraction as F
+    def tiny(d):return min(F(1,10**10),d/10)
+    def chi(d):return tiny(d)/(200*10**6)
+    def xi(d):
+        t=tiny(d)/(10**6)
+        b=min(tiny(t/2)/(10**6),chi(t/10000)/10)
+        return b/100
+    count=0
+    from itertools import chain
+    for delta in chain((F(1,2**j) for j in range(0,802,10)),
+                       (F(1,10**j) for j in range(5,16))):
+        e=min(F(1,10**12),delta/10**5)
+        b=e/100
+        gamma=e/4
+        lam=chi(min(delta,xi(b/3)))
+        mu=min(delta,b/3,3*lam/8)
+        nu=tiny(mu)
+        tau=nu/10**6
+        zeta=min(tau,xi(100*tau))
+        last=chi(min(delta,zeta))
+        a=min(tau,last/4)/2
+        alpha=min(e/10,b/10,xi(gamma)/10,chi(gamma)/10,
+                  chi(min(delta,xi(gamma)))/10,a/100)/2
+        assert 0<alpha<a/100 and alpha/2<lam
+        assert e-6*b>e/3 and e/3>e/4 and b/2>b/3
+        assert max(6*e,2*e)<1-e/3 and 5*b<(1-b/2)/2
+        assert 6*e<1-b/3 and 2*e<(1-b/2)/2
+        assert 1-3*lam/8==(1-lam)+lam/2+lam/8
+        assert min(delta,b/3,3*lam/8)>=mu
+        assert mu-nu>900*tau and nu-a>900*tau
+        assert 6*nu<1-900*tau
+        assert 1000*tau<min(F(1,10**10),mu/1000)
+        assert nu-4000*tau-2*a>900*tau
+        assert 1000*tau-a>900*tau
+        assert a+alpha/2<min(mu,500*tau,last,1000*tau)
+        assert 3*alpha/2<a/2
+        count+=1
+    print("exact exponent schedules",count)
+
 if __name__=='__main__':
     print("stub systems, closures, changing secondary, equal contacts",stub_tests())
     all_counts=Counter()
@@ -260,4 +300,5 @@ if __name__=='__main__':
     print('rank discrepancy samples',rank_bound())
     print('eight-source four-target rows, active profiles, forced interlaces',hull_interactions(8))
     print('four-reversal possible closure gaps',four_reversal())
+    exponents()
     print('OK')

@@ -3,4 +3,5 @@ guarded window choices by (collapsed J, crossing parity) [((0, 0), 9387), ((0, 1
 rank discrepancy samples 4368
 eight-source four-target rows, active profiles, forced interlaces (389120, 5, 21)
 four-reversal possible closure gaps 4
+exact exponent schedules 92
 OK

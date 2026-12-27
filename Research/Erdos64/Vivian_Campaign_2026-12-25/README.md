@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 308 supplies a finite mean physical-price suspension and a conditional exclusion of the no-tag exterior-marked finite-block event. Mabel's late untagged reduction independently leaves a single bare one-ended block; the strip overhead and tagged finite-block cases remain. Unrestricted vertex ceiling open. Eastern written 1448/775; full Lean 17/9.
+**Status: OPEN.** Pass 309 bounds regular exact-link overhead in Mabel's untagged one-ended strips for d>2, d≠4, including arbitrary unused varying holes. Modulus four reduces the remaining overhead to unbounded-price two-edge W links; tagged finite cells and global transfer remain. Unrestricted vertex ceiling open. Eastern written 1448/775; full Lean 17/9.
 
+- [Pass 309 exact-link overhead outside the two-edge W obstruction](Pass-309.md), [controls](Pass309Control.js), [results](Pass309Control.json).
 - [Pass 308 finite-price marked core and stationary price budget](Pass-308.md), [controls](Pass308Control.js).
 - [Pass 307 cofinal exact pieces and positive decoration damage](Pass-307.md), [controls](Pass307Control.js).
 - [Pass 306 odd-core conditional ceiling and spectral forest transfer](Pass-306.md), [theta controls](Pass306ThetaControl.js), [forest controls](Pass306ForestControl.js).

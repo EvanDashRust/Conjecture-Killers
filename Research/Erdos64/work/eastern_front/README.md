@@ -65,6 +65,8 @@ The [marked triple proof](projection/MarkedTriples.md) improves the estimate to 
 
 * [Split regions](projection/MenuForest.md), [contraction](projection/MenuQuotient.md), [mixed residue rules](projection/MenuResidues.md) and [short menus](review/ShortMenus.md) constrain simultaneous realizations of the paths in the tight and cost-one tables. [Directed contacts](incidence/ContactCycles.md) bound the cycle rank of a second graph, on owners. [CascadeForest](incidence/CascadeForest.md) applies minimality to arbitrary nonempty proper collections of cubic components. [Witness merging](incidence/WitnessMerging.md) gives $p\le h+1$ for $p$ cubic components and $h>0$ and yields $7e\le13n$ when $p\ge h-1$.
 
+* [Separated contractions](menus/Separated.md) give at most $23t/12$ independent links with all prices five through eight. [Two-layer deletions](menus/TwoLayers.md), [real stars](review/RealStars.md) and [active owners](review/ActiveOwners.md) constrain entire families of short components. The [merged block bound](projection/MergedMarks.md) shows that violating $28/15$ requires $9(h-p)>h+2x+7\rho+44$ for $p$ cubic components and $x=2h-|L_2|$.
+
 Earlier independent routes and supplementary estimates are in [AllOwners](incidence/AllOwners.md), [DirectedAvailability](review/DirectedAvailability.md), [FortySeven](review/FortySeven.md) and [TightSpokes](projection/TightSpokes.md). They are research notes outside the dependency chain of the strongest estimate.
 
 ## New projection tools

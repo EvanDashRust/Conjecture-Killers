@@ -264,3 +264,18 @@ The price checks include disjoint routes within a repeated region where required
 (cd review && python3 -B check_short_double.py | diff -u check_short_double.txt -)
 (cd review && bash check_weighted_menus.sh | diff -u check_weighted_menus.txt -)
 ~~~
+
+### Contractions, deletion in two projections and merged blocks
+
+All commands below were rerun with exact matches. The integer arguments in Trading and MergedMarks, including the sharpened additive constant, are Lean-checked. The chosen matchings, incidence arguments, stars, and simple paths beyond the finite receipts have written proofs.
+
+~~~sh
+set -eo pipefail
+(cd menus && python3 -B check_layers.py | diff -u check_layers.txt -)
+(cd review && for t in real_stars active_owners; do python3 -B check_$t.py | diff -u check_$t.txt -; done)
+(cd projection && python3 -B check_merged_marks.py | diff -u check_merged_marks.log -)
+(cd Lean && lean ../menus/Trading.lean | diff -u ../menus/Trading.log -)
+(cd Lean && lean ../projection/MergedMarks.lean | diff -u ../projection/MergedMarks.log -)
+~~~
+
+The matching check includes route enumeration for all six rows, the small admissible owner masks in TwoLayers, exact fractions for the independent-set estimate, and bounded mixed-sum checks. The absence of a period-two gap for separated contractions at arbitrary sizes follows from the general interval proof. The seven-cycle obstruction to contracting an ordinary matching is an arithmetic example.

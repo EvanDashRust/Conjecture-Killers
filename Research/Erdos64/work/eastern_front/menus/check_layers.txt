@@ -1,0 +1,14 @@
+length 2 owner masks by end count [0, 0, 1]
+length 3 owner masks by end count [0, 2, 0]
+length 4 owner masks by end count [1, 2, 0]
+length 5 owner masks by end count [2, 4, 3]
+obstruction 4 [(1, 3), (1, 4), (2, 4)]
+obstruction 8 [(1, 3), (1, 8), (6, 8)]
+VAAVVAAV 3 6 [5, 6, 7, 8]
+DAXVVAAV 1 6 [5, 6, 7, 8, 9, 10]
+DAAVVAAV 3 6 [5, 6, 7, 8]
+DAAVVXAD 1 7 [5, 6, 7, 8, 9]
+AAVVAXVD 2 5 [5, 6, 7, 8, 9]
+AAAAAVVAXVD 5 8 [5, 6, 7, 8, 9]
+discrete interpolation denominator 81770 f(6) 20000 difference 1941 tau >= 625/2434
+mixed expansion sums through 64; ordinary matching obstruction 7 -> 4

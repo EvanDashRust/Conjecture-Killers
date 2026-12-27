@@ -1,0 +1,8 @@
+'Eastern.Trading.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Trading.share' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Trading.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Trading.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Trading.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Trading.conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Trading.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Trading.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+centers 3 path checked 4 with overlap 0 failures 0
+centers 3 cycle checked 18 with overlap 0 failures 0
+centers 6 path checked 12 with overlap 0 failures 0
+centers 6 cycle checked 120 with overlap 0 failures 0
+marked cycle 5 owner masks 11 failures 0
+marked cycle 11 owner masks 89 failures 0
+marked cycle 14 owner masks 225 failures 0
+marked cycle 17 owner masks 409 failures 0
+marked cycle 20 owner masks 4624 failures 0

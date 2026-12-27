@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof or counterexample. Latest Pass 254: Lean verifies a bank of L^20 disjoint linked eligible 2–4-port modules in every sufficiently large dyadic-free cubic two-edge-connected minimal core. Fresh replay 23,745 declarations, standard axioms only. Local gap gcd, serial reservoir assembly, finite cores and unrestricted #64 remain open.
+**Status: OPEN.** No unrestricted proof or counterexample. Latest Pass 255: Lean verifies eligible 3/4-port apex connectivity, genuine three-fans, actual cycle-price divisibility and gcd divides 2 for chorded/short cycles. Fresh replay 24,046 declarations. Principal signed-three proof supplies a simpler written full local lemma; its graph formalization, serial assembly, finite cores and unrestricted #64 remain open.
 
+- [Pass 255 Lean-verified apex fans and local price divisibility](Pass-255.md), [Lean source and replay](Lean255/).
 - [Pass 254 Lean-verified all-port module bank](Pass-254.md), [Lean source and replay](Lean254/).
 - [Pass 253 connected-shore addendum](Pass-253-Connected-Addendum.md), [Lean result](Lean253/VivianConnectedShore.lean).
 - [Pass 253 Lean-verified large cubic near-coverage](Pass-253.md), [Lean source and replay](Lean253/).

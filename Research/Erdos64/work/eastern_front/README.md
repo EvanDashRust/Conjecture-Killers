@@ -2,11 +2,11 @@
 
 **Open.** Suppose that a nonempty finite simple graph of minimum degree at least three with no power-of-two simple cycle exists. Minimize its order $n$ first and its size $e$ second, over all such graphs.
 
-**Main written theorem.** The [whole-component count](WholeComponents.md) proves
+**Main written theorem.** [Counting positive remainders twice](StrictGap.md) proves
 $$
- 15n-8e\ge2\rho,
+ 88n-47e\ge11\rho,
 $$
-where $\rho$ is the cycle rank of the subgraph on the cubic vertices. In particular $e/n\le15/8$. This is a graph-level written proof. It is independent of any finite search. The Lean checks have narrower scope as specified in [the verification record](Verification.md).
+where $\rho$ is the cycle rank of the subgraph on the cubic vertices. In particular $e/n\le88/47$. This is a graph-level written proof. It is independent of any finite search. The Lean checks have narrower scope as specified in [the verification record](Verification.md).
 
 **First checkpoint.** [Alice's argument, reviewed and completed](review/AliceAudit.md) gives
 $$
@@ -29,3 +29,6 @@ The [marked triple proof](projection/MarkedTriples.md) improves the estimate to 
 * [Changing the projection](incidence/Spokes.md) first gives $61e\le115n$ then $26e\le49n$. [An alternative](review/Flexible.md) accounts for all three choices of a pair in a single label.
 * [A finite local check](projection/LocalProjection.md) gives $43e\le81n$. Two separate implementations exclude the residual cases.
 * [Flexible local projections](projection/FlexibleProjection.md) give $17e\le32n$ without enumeration. [A separate combination](review/SecondProjection.md) uses shared low-degree charges.
+
+* [Whole cubic components](WholeComponents.md) give $15n-8e\ge 2\rho$. An [independent proof](projection/FifteenEighths.md) pays for the two-edge projection slack and includes a seven-site path argument.
+* [Counting positive remainders twice](StrictGap.md) uses these two results to pass $15/8$. Its four-edge labels allow three outer sites at a center in $L_0$.

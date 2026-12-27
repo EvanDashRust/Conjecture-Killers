@@ -22,3 +22,7 @@ import Eastern
 #print axioms Eastern.Grouped.localCost
 #print axioms Eastern.Grouped.twoRemainder
 #print axioms Eastern.Grouped.density
+#print axioms Eastern.Strict.doubleCap
+#print axioms Eastern.Strict.packets
+#print axioms Eastern.Strict.positive
+#print axioms Eastern.Strict.density

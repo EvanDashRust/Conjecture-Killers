@@ -42,3 +42,9 @@ The Lean project now also covers the layer partition, degree identity, decomposi
 ## Whole components
 
 [WholeComponents.md](WholeComponents.md) is a self-contained written proof of $15/8$. Independent adversarial reviews covered the owner grouping, two-component losses, single-path exception and physical privacy. The count in [Grouped.lean](Lean/Eastern/Grouped.lean) checks the double-owner cases, the two local bounds and the final summation from their graph inputs. It makes no claim that the existence of those inputs has been formalized. The Lean commands above also now check [protected packings on arbitrary connected sets](Lean/Eastern/Piece.lean) and [two- and four-edge projections](Lean/Eastern/Routes.lean) as graph theorems. All listed roots passed the axiom check with propext, Classical.choice and Quot.sound only.
+
+## Second remainder count
+
+[StrictGap.md](StrictGap.md) checks the first and last seven positions of the fully marked path, treating orders 14 and 17 separately. Every route through two owner contacts in the exceptional seven-site word has interval lengths summing to four, two more edges at the owner and two at the free terminals. Every label of weight two allows all three endpoint choices.
+
+[Strict.lean](Lean/Eastern/Strict.lean) checks the local arithmetic and both sums including the integer saving and cycle-rank terms. The regular build and axiom commands now check 27 roots. They do not formalize the path argument at length eight or the binary projection choice.

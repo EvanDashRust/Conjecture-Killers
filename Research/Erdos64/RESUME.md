@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Live restart after the strip audit
+
+[Exact remaining issue](work/astra63/strip_frontier.md), [conditioned strip transfer](work/astra63/untagged_strips.md), [map](work/astra63/ViseClosure.md#last-audit-before-continuing-the-strip-proof) and [restart](work/astra63/ViseHandoff.md). The unrestricted finite question remains open.
+
 ## 27 December UTC · A bounded mean on bridge steps and an exact normal-partition cap
 
 [Bridge prices](work/astra63/stationary_bridge_price.md) in the untagged event and [the finite normal cap](work/astra63/normal_cap.md). [Map](work/astra63/ViseClosure.md#finite-prices-without-a-uniform-ceiling) and [restart](work/astra63/ViseHandoff.md). No general proof or certified counterexample.

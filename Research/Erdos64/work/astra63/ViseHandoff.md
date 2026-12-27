@@ -2,6 +2,12 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## Live restart after the strip audit
+
+**27 December UTC.** Begin with [the audit](strip_frontier.md), [current map](ViseClosure.md#last-audit-before-continuing-the-strip-proof) and [bounded-width strips](untagged_strips.md). Check the overhead of a maximum-count route in a band with many unused varying links. The other active route needs the contact hypotheses of [finite cells](finite_cells.md) at a live antipode and a treatment of branching. [The previous verified tree](https://github.com/EvanDashRust/Conjecture-Killers/commit/f559341ba6429c06fb1b48279fa1cc42f8a7cdc4) includes the normal-cap and bridge estimates. For the cap replay include check_moving_roots.py and check_restore_stars.py. All these graph extensions are written. No unrestricted resolution, finite threshold or new end-to-end Lean proof.
+
+Monitor [Vivian 307](https://github.com/EvanDashRust/Conjecture-Killers/blob/a99b6c16c13f322e57093ce91e747ff460709203/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-307.md), Clarence 83e9975 and Eastern Front fed2b7b independently. Vivian's cofinal enclosure strengthens the exact-block alternative, and the [tagged infinite-block proof](tagged_infinite_block.md) already supplies the decoration test on that event. The one-defect minimum is still a separate target even if the growing proof succeeds.
+
 ## Finite prices, physical bridge costs and the normal cap
 
 **27 December UTC.** Start at [the latest map](ViseClosure.md#finite-prices-without-a-uniform-ceiling), [the finite-decorations reduction](untagged_reduction.md), [bridge integrability](stationary_bridge_price.md) and [the finite cap](normal_cap.md). Replay `python -B check_normal_cap.py` and `python -B check_finite_cells.py`. [Previous entrance checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/fe08c6ceb51165d9dc84fc5e2734b6959dfefbc9). Vivian through 307, Clarence 83e9975, Eastern Front fed2b7b. The two limiting events and the actual finite minimum must still be kept separate. Open.

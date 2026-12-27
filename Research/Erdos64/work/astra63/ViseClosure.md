@@ -370,6 +370,10 @@ On the untagged event [the base reduction](untagged_reduction.md) gives actual f
 
 At a **single finite minimum**, [the normal cap](normal_cap.md) has order at most \(5\sigma+3\epsilon\), where \(\sigma\) is the total degree excess above three and \(\epsilon\) the number of bivalents. It tests existence of a path partition using exactly the required endpoints. The [Williams preprint](https://gallaiatlas.com/papers/odd-shores/) supplies the separation implication. A permitted exception in the lengths remains different from an exact forbidden cycle.
 
+### Last audit before continuing the strip proof
+
+The [bounded-width strip draft](untagged_strips.md) uses earlier fixed captures in the auxiliary limit. The [audit](strip_frontier.md) distinguishes the endpoint-cost correction from a still missing bound on the cost outside the selected varying children. It would be premature to use the strip proof as a full contradiction. The retained tagged event with finite blocks also requires [more than the signed calculation](finite_cells.md).
+
 ## The smallest remaining implications in this approach
 
 | Input now available | Needed to turn it into a contradiction | Status or adverse example |

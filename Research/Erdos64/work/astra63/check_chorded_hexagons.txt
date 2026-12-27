@@ -1,0 +1,12 @@
+Chord exclusions and 21 physical menus checked
+Literal sum controls 52416
+R terminals with blocking exits [('double', 36), ('near', 898), ('plain', 168), ('swapped', 4490)]
+Allowed alternatives immediately before a double [('3', 24), ('s', 48)]
+W reached through R, before the final switch [(('s', 0), 94), (('s', 2), 94), (('w', 0), 47), (('w', 2), 47)]
+W reached directly, with an R exit before propagation [((1, 2, 2), 47), ((1, 2, 4), 47), ((2, 2, 4), 47), ((2, 2, 5), 47), ((2, 3, 4), 47), ((2, 3, 5), 47)]
+Multiple ordinary contacts to one R, shapes after parallels 16
+Fan row pool 1024 including 484 with an old R
+Mixed four-exit checks [('R', 0), ('W', 0), ('direct', 972)] A variants up to reflection 113
+Mixed fifth after pure row 0 A-head fifth tests 1089
+Alternative physical checks on A and B(1) [((1, 'R'), 47), ((1, 'direct'), 312), ((2, 'R'), 8), ((2, 'direct'), 262)]
+All chorded-factor extensions verified

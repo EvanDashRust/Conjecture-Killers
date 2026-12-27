@@ -1,0 +1,4 @@
+Threshold 8425, clean interiors 2808, folded comparisons 2811, doubled order 5621
+Power residue cases 47677 maximum period 2802
+Equal label sets True checked 6000 strict cut/deficit 4836
+Equal label sets False checked 6000 strict cut/deficit 5438

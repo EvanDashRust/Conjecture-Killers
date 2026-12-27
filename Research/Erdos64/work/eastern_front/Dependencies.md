@@ -73,3 +73,9 @@ I also considered forcing a dyadic weight using the binary cycle space and delet
 ### Mixed groups at costs two and three
 
 [MixedPromotion](incidence/MixedPromotion.md) uses [SeparatePacking](incidence/SeparatePacking.md), [EqualityTree](incidence/EqualityTree.md), [IntervalCuts](review/IntervalCuts.md), and two refinements of the finite tree checks. [SevenGamma](incidence/SevenGamma.md) adds the consecutive-position test and the all-high choice at charged doubles to [Blend](parity/Blend.md). Its proof can be used independently of the later changes to the deletion candidates.
+
+## Protecting both contacts and refresh at 22:34 UTC
+
+[ProtectedSupply](parity/ProtectedSupply.md) uses Blend, [MixedPromotion](incidence/MixedPromotion.md) and a short path check. It also uses [SeparatePacking](incidence/SeparatePacking.md) to exclude mixed singles at cost one. It uses neither the strengthened promotion for cost two nor the avoidance argument of SevenGamma. Both are available separately.
+
+[Main 5d68107](https://github.com/EvanDashRust/Conjecture-Killers/blob/5d68107/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-304.md) and [Astra 5640004](https://github.com/EvanDashRust/Conjecture-Killers/blob/5640004/Research/Erdos64/work/astra63/rank_rigidity.md) now force a protected rank threshold for simultaneous splits of the complementary paths in a subcubic induced-forest extremum. At equality the location of the cuts in a sufficiently long path is fixed up to the choice between the two ends. These statements use the subcubic degree bound, and short paths of order two pay zero. They do not directly constrain all projections occurring here. Clarence remains at 83e9975.

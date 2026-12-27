@@ -2,10 +2,9 @@
 
 **Open.** Suppose that a nonempty finite simple graph of minimum degree at least three with no power-of-two simple cycle exists. Minimize its order $n$ first and its size $e$ second, over all such graphs.
 
-**Main written theorem.** [A joint charge for supplying owners and second witnesses](parity/Blend.md) gives
+**Main written theorem.** [Protecting both exterior contacts](parity/ProtectedSupply.md) gives
 $$
- 8(114n-61e)\ge106\rho+82j+624\varepsilon,\qquad
- 61e+14\le114n .
+ 2(327n-175e)\ge70\rho+52j+414\varepsilon,\qquad 175e+35\le327n .
 $$
 Here $\rho$ is the cycle rank of the subgraph on cubic vertices, $j$ counts certain double owners with an extra deletion saving and $\varepsilon$ records a free high vertex. Use the witness tie-break in [SecondWitness](review/SecondWitness.md). The proof combines local graph arguments, short path checks and finite inductive certificates over arbitrary trees. The Lean checks of these stronger results have narrower scope as specified in [the verification record](Verification.md).
 
@@ -54,6 +53,8 @@ The [marked triple proof](projection/MarkedTriples.md) improves the estimate to 
 * [A parity restriction on the unmarked sites](parity/Blend.md#3-parity-in-the-exposure-estimate) sharpens the tree argument. Together with a count of the exterior contacts used up by blocked requests and a second witness, this gives $114/61$.
 
 * [Promoting the owners of mixed groups](incidence/MixedPromotion.md) and [protecting outer contacts](incidence/SevenGamma.md) give $160e+29\le299n$. The proof includes a rigidity argument for eleven consecutive positions on a path.
+
+* [Protecting both exterior contacts](parity/ProtectedSupply.md) gives $175e+35\le327n$. A supplier at two targets can gain two units on deletion. One extra terminal can restore a triple in each of two groups.
 
 Earlier independent routes and supplementary estimates are in [AllOwners](incidence/AllOwners.md), [DirectedAvailability](review/DirectedAvailability.md), [FortySeven](review/FortySeven.md) and [TightSpokes](projection/TightSpokes.md). They are research notes outside the dependency chain of the strongest estimate.
 

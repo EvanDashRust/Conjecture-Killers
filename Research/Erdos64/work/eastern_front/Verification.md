@@ -221,3 +221,7 @@ The same replay includes `Standard.edge_band`, which adds the handshaking lower 
 ### Additional tree tests and the $299/160$ route
 
 The primary researcher recompiled and compared the [separate](incidence/check_separate.txt), [promotion](incidence/check_promotion.txt), [third](incidence/check_third.txt) and [depth-six](review/check_depth_six.txt) tables. All matched. Use [the replay commands](incidence/MixedPromotion.md#3-replay). The [five arithmetic checks](incidence/MixedPromotion.lean) passed, as did [the ten arithmetic checks](incidence/SevenGamma.log) replayed with the pinned toolchain. The interval, packing and deletion arguments and the validity of the finite recurrences are written inputs.
+
+### $327/175$
+
+The [supplier check](parity/check_suppliers.py) enumerates owner sets and letters for both dual counts through the full finite length range in the proof. The [output](parity/check_suppliers.txt) leaves precisely DAAVVAAV and DAAVVXAD under the necessary filters. The [arithmetic file](parity/ProtectedSupply.lean) passed all [twelve checks](parity/ProtectedSupply.log) including the exceptional cost bounds and the summation. Use [the replay](parity/ProtectedSupply.md#replay-and-scope). The graph classifications, tree certificates and simultaneous changes of terminals are written hypotheses at this strength.

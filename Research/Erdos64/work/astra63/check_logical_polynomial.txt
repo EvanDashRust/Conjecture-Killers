@@ -1,0 +1,3 @@
+branch sites, permitted layouts, covered edges [(1, 1, 3), (2, 13, 73), (3, 556, 4671)]
+rational parameter cases 93
+minimum estimates 800 route intervals 800 positive closures 723

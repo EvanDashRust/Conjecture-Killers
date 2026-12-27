@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## A return paid in logical steps
+
+**27 December UTC.** Read [the new implication](ViseClosure.md#a-polynomial-detour-or-a-physically-usable-interval), [local section changes](logical_section_change.md) and [polynomial comparison](logical_polynomial_interval.md). Use the [underlying ratio result](https://github.com/EvanDashRust/Conjecture-Killers/commit/75d5a849d9f67e4fe4a742a94b730ad6064f8a14). In summing fixed logical routes charge their slots by interval excess, never equate them with bare logical lengths. Run `python -B check_logical_polynomial.py`. Next handle whole short routes, ordinary prices with sparse outside labels, and the finite branch separately. Last checked through Vivian 294 and Clarence 83e9975. Open.
+
 ## Logical distance versus greatest physical price
 
 **27 December UTC.** Start with [the live map](ViseClosure.md#detours-with-a-logical-geodesic-and-actual-passage-lengths), [the split](logical_geodesic_split.md), [the extremal account](logical_extremal_mesh.md) and [saturation](logical_saturation.md). Run `python -B check_logical_saturation.py`. Preserve the two different metrics and pay for the true exit slots. The next issue is extending [polynomial interpolation](polynomial_interval.md) to excess measured against logical steps. The [previous checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/f0733b89a010e36f42c5268c2c924af20e71a73b) corrected the ring formula. Last checked through Vivian 293 and Clarence 83e9975. Unrestricted problem open.

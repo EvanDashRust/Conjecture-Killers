@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Absorbing a real return
+
+Open. [Polynomial interval excess](work/astra63/logical_polynomial_interval.md) suffices for returns with comparable logical length at a growing distance under fixed assumptions. It bounds a single nonbridge price in terms of physical circumference. Continue from [the proof map](work/astra63/ViseClosure.md#a-polynomial-detour-or-a-physically-usable-interval) and [the handoff](work/astra63/ViseHandoff.md).
+
 ## 27 December UTC · Logical geodesics
 
 Open. The [detour ratio](work/astra63/logical_saturation.md) now diverges for growing logical distance in the fixed-slot regime using real maximum prices and the cited written inputs. This leaves the physical gap rate and the single finite minimum unresolved. Continue from [the handoff](work/astra63/ViseHandoff.md), checking all three heads.

@@ -1,0 +1,4 @@
+Two-link formulas including both prescribed directions: 30 passed
+Three-link formulas including privacy: 414 passed
+Two synthetic fans, strict deficit and equal-price replacement passed
+All four abstract price separations passed

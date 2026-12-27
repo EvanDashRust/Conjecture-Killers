@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof or counterexample. Pass 256: Lean verifies the full eligible 3/4-port signed-three local theorem (three actual same-pair signed path changes sum to +2), and the innermost two-port cyclic shore has distinct nonadjacent ports and every proper nonsingleton subcut at least three. Fresh kernel replay: 24,277 declarations. Two-port marker restoration and lifting, serial assembly, finite cores and unrestricted #64 remain open.
+**Status: OPEN.** No unrestricted proof or counterexample. Pass 257 closes the full 2/3/4-port signed-three local theorem in Lean, supplies 900D disjoint uniformly signed modules in the large cubic minimal-core alternative, and verifies protected serial connector banks and actual signed chain gluing. Fresh kernel replay: 24,429 declarations. Combining the bank into three independently adjustable, scale-aligned routes with parity closure, finite cores and unrestricted #64 remain open.
 
+- [Pass 257 all-port signed-three theorem, uniform signed bank and protected serial connectors](Pass-257.md), [Lean source and replay](Lean257/).
 - [Pass 256 full 3/4-port signed-three theorem and two-port reduction](Pass-256.md), [Lean source and replay](Lean256/).
 - [Pass 255 Lean-verified apex fans and local price divisibility](Pass-255.md), [Lean source and replay](Lean255/).
 - [Pass 254 Lean-verified all-port module bank](Pass-254.md), [Lean source and replay](Lean254/).

@@ -1,0 +1,6 @@
+'Erdos64.Hexagons.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Hexagons.nextEvenPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Hexagons.smallGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Hexagons.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Hexagons.twoLevels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.Hexagons.parallelBound' depends on axioms: [propext, Classical.choice, Quot.sound]

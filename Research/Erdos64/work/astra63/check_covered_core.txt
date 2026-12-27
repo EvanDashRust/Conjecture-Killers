@@ -1,0 +1,8 @@
+T uncovered [0, 1, 2]
+P uncovered []
+X uncovered []
+R2 uncovered [2]
+R4 uncovered [2, 6]
+R5 uncovered []
+R6 uncovered [2]
+R5 socket prices, parallel tests and exceptional triangle OK

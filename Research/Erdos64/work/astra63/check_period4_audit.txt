@@ -1,0 +1,10 @@
+Piece order and available sockets [('P', 5, 5), ('X', 7, 5), ('Y', 12, 6), ('Z', 14, 6), ('W', 17, 7)]
+Permutation and independence controls X 5 ban choices
+Permutation and independence controls Y 3 ban choices
+Permutation and independence controls Z 1 ban choices
+Permutation and independence controls W 1 ban choices
+Short pure-P and one-X price exclusions passed.
+Two F intersection patterns with labelled fresh sites [('chord', 86), ('one X, P count 3', 3), ('one X, P count 5', 6), ('one X, P count 7', 6), ('pure six', 6), ('square', 12)]
+Minimal menu counts, k=0..10 [1, 11, 17, 16, 17, 21, 25, 29, 33, 37, 41]
+Relaxed count-only tests 462498 misses [(2, 2, (3, 4, 6, 7)), (3, 0, ()), (3, 0, (3, 5, 6)), (4, 0, (3, 4, 6, 7)), (4, 1, (2, 5, 9, 10, 12)), (5, 1, ())]
+All assertions passed.

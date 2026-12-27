@@ -1,0 +1,3 @@
+Initial triple count 12 exceeds total capacity 9
+Distinct thinnings 9 lifted cycle lengths [(8, 1), (16, 8)]
+Further pure incidence assignments 105

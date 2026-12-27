@@ -1,0 +1,7 @@
+Audited root theorems: [Vivian270.bipartite_deficit_lower, Vivian270.bipartite_deficit_strict, Vivian270.tight_deficit_profiles, Vivian270.colour_defect_sum, Vivian270.colour_defect_exclusion, Vivian270.three_edge_reductions_force_three_columns, Vivian270.cubic_bipartizing_four, Vivian270.into_singleton_pos_iff, Vivian270.into_singleton_one, Vivian270.tight_cut_singleton, Vivian270.shared_bivalent_tight_cut, Vivian270.two_defect_disjoint_cut, Vivian270.separated_bivalent_reserve, Vivian270.separated_bivalent_prescription, Vivian270.binary_pair_colours, Vivian270.binary_triple_colours, Vivian270.balanced_six_defects]
+Total transitive constants in proof cone (types + proof bodies): 6680
+Axioms in transitive closure (3): #[propext, Classical.choice, Quot.sound]
+Unsafe/partial constants in transitive closure (0): #[]
+Opaque constants in transitive closure (2): #[Lean.opaqueId, String.Internal.append]
+Project modules used in transitive closure (0 modules):
+KERNEL REPLAY SUCCEEDED: all 6680 transitive constants (Init+Std+Batteries+Mathlib+Vivian270 + dependencies) verified by fresh Lean 4 kernel!

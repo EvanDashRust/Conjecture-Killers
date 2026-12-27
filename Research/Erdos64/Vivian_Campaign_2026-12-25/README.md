@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof or counterexample. Pass 269 establishes mixed two-arc prescribed/forbidden fractional-factor flexibility at the hypothetical order minimum (each physical edge independently takes any of weights 0, 1/2, 1), and exact row-by-row tight-cut structure when two genuine deficits consume the reserve. Fresh Lean replay: 6,636 transitive declarations; 92,557 independent feasible control tests. Integral cycle packing and unrestricted dyadic closure remain open.
+**Status: OPEN.** No unrestricted proof or counterexample. Pass 270 strictly strengthens CW-1 for subcubic incidence relations by analyzing equality via parity and a physical three-colour descent. It excludes bipartite subcubic deficiency-four/five carriers with both parts ≥2, implies at least four bipartizing edges at a cubic order minimum, and characterizes the exact two-defect tight-cut obstruction (the two bivalents share a neighbour). The main parity/descent theorem is written; the cut/allocation consequences and arithmetic are Lean-checked with explicit strict-capacity premises. Fresh replay: 6,680 declarations. Integral cycle closure remains open.
 
+- [Pass 270 strict cubic CW capacity and two-defect mixed cut reserve](Pass-270.md), [Lean and finite controls](Lean270/).
 - [Pass 269 mixed directed factor prescriptions and exact two-defect tight cuts](Pass-269.md), [Lean and finite controls](Lean269/).
 - [Pass 268 chorded hexagon audit, exact seam cycles and restricted two-defect census](Pass-268.md), [Lean and finite controls](Lean268/).
 - [Pass 267 physical two-vertex separator caps and exact seam ports](Pass-267.md), [Lean and finite controls](Lean267/).

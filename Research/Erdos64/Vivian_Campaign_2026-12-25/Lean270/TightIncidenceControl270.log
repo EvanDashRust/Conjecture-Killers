@@ -1,0 +1,15 @@
+a=2 b=2 carriers=0 roots=0 odd=0 zero_only_all_roots=0 colour_reductions=0 zero_carriers_C8=0 mismatches=0
+a=2 b=3 carriers=0 roots=0 odd=0 zero_only_all_roots=0 colour_reductions=0 zero_carriers_C8=0 mismatches=0
+a=2 b=4 carriers=0 roots=0 odd=0 zero_only_all_roots=0 colour_reductions=0 zero_carriers_C8=0 mismatches=0
+a=3 b=3 carriers=0 roots=0 odd=0 zero_only_all_roots=0 colour_reductions=0 zero_carriers_C8=0 mismatches=0
+a=3 b=4 carriers=0 roots=0 odd=0 zero_only_all_roots=0 colour_reductions=0 zero_carriers_C8=0 mismatches=0
+a=3 b=5 carriers=0 roots=0 odd=0 zero_only_all_roots=0 colour_reductions=0 zero_carriers_C8=0 mismatches=0
+a=4 b=4 carriers=0 roots=0 odd=0 zero_only_all_roots=0 colour_reductions=0 zero_carriers_C8=0 mismatches=0
+a=4 b=5 carriers=0 roots=0 odd=0 zero_only_all_roots=0 colour_reductions=0 zero_carriers_C8=0 mismatches=0
+a=4 b=6 carriers=6 roots=24 odd=0 zero_only_all_roots=0 colour_reductions=0 zero_carriers_C8=0 mismatches=0
+a=5 b=5 carriers=0 roots=0 odd=0 zero_only_all_roots=0 colour_reductions=0 zero_carriers_C8=0 mismatches=0
+a=5 b=6 carriers=16 roots=80 odd=0 zero_only_all_roots=0 colour_reductions=0 zero_carriers_C8=0 mismatches=0
+a=5 b=7 carriers=96 roots=480 odd=84 zero_only_all_roots=0 colour_reductions=0 zero_carriers_C8=0 mismatches=0
+a=6 b=6 carriers=22 roots=132 odd=0 zero_only_all_roots=0 colour_reductions=0 zero_carriers_C8=0 mismatches=0
+a=6 b=7 carriers=662 roots=3972 odd=744 zero_only_all_roots=0 colour_reductions=0 zero_carriers_C8=0 mismatches=0
+a=6 b=8 carriers=2586 roots=15516 odd=6360 zero_only_all_roots=132 colour_reductions=396 zero_carriers_C8=132 mismatches=0

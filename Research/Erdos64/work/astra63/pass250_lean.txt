@@ -1,0 +1,45 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'Erdos64.CoreAudit.thresholds' does not depend on any axioms
+'Erdos64.CoreAudit.parity_sharpens' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.CoreAudit.union_repair' depends on axioms: [propext, Quot.sound]
+'Erdos64.CoreAudit.two_shore_merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.CoreAudit.cubic_restoration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.CoreAudit.four_port_restoration' depends on axioms: [propext, Quot.sound]
+'Erdos64.CoreAudit.prune_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.CoreAudit.three_arms' depends on axioms: [propext, Quot.sound]
+'Erdos64.CoreAudit.apex_arms' depends on axioms: [propext, Quot.sound]
+'Erdos64.CoreAudit.copies' depends on axioms: [propext, Quot.sound]
+'Erdos64.CoreAudit.singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.CoreAudit.signature_card' does not depend on any axioms
+'Erdos64.CoreAudit.route_parity' depends on axioms: [propext, Quot.sound]
+'Erdos64.CoreAudit.route_target' depends on axioms: [propext, Quot.sound]
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'Erdos64.CoreAudit.thresholds' does not depend on any axioms
+'Erdos64.CoreAudit.parity_sharpens' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.CoreAudit.union_repair' depends on axioms: [propext, Quot.sound]
+'Erdos64.CoreAudit.two_shore_merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.CoreAudit.cubic_restoration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.CoreAudit.four_port_restoration' depends on axioms: [propext, Quot.sound]
+'Erdos64.CoreAudit.prune_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.CoreAudit.three_arms' depends on axioms: [propext, Quot.sound]
+'Erdos64.CoreAudit.apex_arms' depends on axioms: [propext, Quot.sound]
+'Erdos64.CoreAudit.copies' depends on axioms: [propext, Quot.sound]
+'Erdos64.CoreAudit.singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.CoreAudit.signature_card' does not depend on any axioms
+'Erdos64.CoreAudit.route_parity' depends on axioms: [propext, Quot.sound]
+'Erdos64.CoreAudit.route_target' depends on axioms: [propext, Quot.sound]
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'Erdos64.CoreAudit.thresholds' does not depend on any axioms
+'Erdos64.CoreAudit.parity_sharpens' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.CoreAudit.union_repair' depends on axioms: [propext, Quot.sound]
+'Erdos64.CoreAudit.two_shore_merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.CoreAudit.cubic_restoration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.CoreAudit.four_port_restoration' depends on axioms: [propext, Quot.sound]
+'Erdos64.CoreAudit.prune_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.CoreAudit.three_arms' depends on axioms: [propext, Quot.sound]
+'Erdos64.CoreAudit.apex_arms' depends on axioms: [propext, Quot.sound]
+'Erdos64.CoreAudit.copies' depends on axioms: [propext, Quot.sound]
+'Erdos64.CoreAudit.singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.CoreAudit.signature_card' does not depend on any axioms
+'Erdos64.CoreAudit.route_parity' depends on axioms: [propext, Quot.sound]
+'Erdos64.CoreAudit.route_target' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,12 @@
+Cut 1 strict numerical threshold 1111 next 1112
+Cut 2 strict numerical threshold 2451 next 2452
+Cut 3 strict numerical threshold 3876 next 3877
+Cut 4 strict numerical threshold 5354 next 5355
+Pruning lower weight 4096/375 absorption factor 512/137
+Deep radius 76245 signature bound 114682681
+Local-only 4/3/2 example. Direct intersection empty, union cut 4 union order 8
+Apex controls: q=w, singleton, reroute to z, no z contact (1, 1, 0) (2, 0, 0) (1, 1, 0) (1, 1, 0)
+Cube reroute toward opposite-side contact (2, 2, -2)
+Two-cut substitution passed with zero, one, and adjacent outer ports.
+Residual control: cost 3 via a used target, no target-free walk.
+All assertions passed.

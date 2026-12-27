@@ -1,0 +1,44 @@
+Lean 4.38.0-rc1 (4b0b4e9), Mathlib 59eeb892afd065d2c2235b764388c2ea2f47e00b, Fangtang 96e26f1f10ba1de172888af933c39a299ab52c5a
+c32b0f0674e72a9b17c9b3750350e46d6e110a064294a767593d254f5e117429  VivianReservoirInterface.lean
+9b0df6aae1156dc336b5b8ca17e0bb6cebbeea94de213415159d151da8459414  VivianReservoirStems.lean
+d6e253b95a78ede9ba37359f32f84cc3ca69c9a518e3436388a690a9e39e8721  VivianCleanSupply.lean
+dde7be7f45a87ab1366aba04945cdd7f2d30a1d8dac752ed778d6ec5f7eea141  VivianGeneralAssembly.lean
+4de9799427bc724424cfcacef4de2a3a88a5e7c3c42e657bce004149a4cd267a  VivianReservoirLoss.lean
+c9d83a14a435d7b6a1af9d59317a94d87c79d27e1f305fd6041f8a11ab8649f8  VivianPieceFromStems.lean
+9ccf65d39b3bfbc0096283ef6d6b9a5e352ae9483f336802d26f7b0c26b3ac6c  VivianLabelStems.lean
+3584959f0d3fd7a823d808332f43f76f697142e4738f3237ea93a3d4fc2c9b4a  VivianCleanPiece.lean
+1ceb10da552146ddb6f8e4f136dcf8d0721fc88cbac090bbd6339e33aed84b72  VivianCubicAsymptotics.lean
+6f31906b60a8f09abfffe76e0c8b06acfbc9020e339c5d4e1efd919c0333b05e  VivianCubicCoverage.lean
+b49747cd2582f4d3742e94f8bbf02d7283fff32e5831ec8fef755c0953dce3c0  VivianKernelReplay253.lean
+Audited root theorems: [theorem_C_minimal, theorem_core_even_cycles, Erdos64Vivian.stalled_multi_source_forces_small_cyclic_shore, Erdos64Vivian.multi_source_exception_bound, Erdos64Vivian.append_adjustable_families, Erdos64Vivian.adjustable_path_exact_cycle, Erdos64Vivian.clean_physical_five_stems_or_shore, Erdos64Vivian.arbitrary_degree_deficit_pocket, Erdos64Vivian.cubic_path_exits_or_small_boundary, Erdos64Vivian.choose_five_dummy_labels, Erdos64Vivian.stalled_arbitrary_degree_deficit_pocket, Erdos64Vivian.reservoir_forward_pruning_with_loss, Erdos64Vivian.reservoir_clean_path_stems, Erdos64Vivian.clean_cubic_center_supply, Erdos64Vivian.cubic_exit_center_permutation, Erdos64Vivian.clean_center_piece_or_shore, Erdos64VivianAssembly.piece_from_five_stems, Erdos64VivianAssembly.core_even_cycles, Erdos64Vivian.cubic_core_near_coverage_at_radius]
+Total transitive constants in proof cone (types + proof bodies): 22529
+Axioms in transitive closure (3): #[propext, Classical.choice, Quot.sound]
+Unsafe/partial constants in transitive closure (0): #[]
+Opaque constants in transitive closure (2): #[Lean.opaqueId, String.Internal.append]
+Project modules used in transitive closure (12 modules):
+  Main: 7 constants
+  TheoremC.Assembly: 203 constants
+  TheoremC.Asymptotics: 127 constants
+  TheoremC.CorePruning: 19 constants
+  TheoremC.Defs: 27 constants
+  TheoremC.Extraction: 73 constants
+  TheoremC.Linkage: 82 constants
+  TheoremC.LocalTree: 317 constants
+  TheoremC.Reservoirs: 73 constants
+  TheoremC.ResidualFlow: 254 constants
+  TheoremC.SmallSet: 109 constants
+  TheoremC.WalkHelpers: 13 constants
+Key proof-chain milestones present in transitive closure:
+  TheoremC.core_even_cycles: true
+  TheoremC.exists_minimalCore: true
+  TheoremC.minimalCore_girth_le_card: true
+  TheoremC.minimalCore_expansion: true
+  TheoremC.exists_N0_paramsOk: true
+  TheoremC.pruneE: true
+  TheoremC.small_set_lemma: true
+  TheoremC.exists_localSeedTree: true
+  TheoremC.exists_reservoirSystem: true
+  TheoremC.connection_rule: true
+  TheoremC.five_branch_linkage: true
+  TheoremC.build_piece: true
+KERNEL REPLAY SUCCEEDED: all 22529 transitive constants (Init+Std+Batteries+Mathlib+TheoremC+Main) verified by fresh Lean 4 kernel!

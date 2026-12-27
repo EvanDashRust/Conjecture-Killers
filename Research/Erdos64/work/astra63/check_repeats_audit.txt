@@ -1,0 +1,19 @@
+B [2, 3]
+C [1, 4]
+E [2, 3, 5, 6, 7]
+G [1, 4, 5, 6]
+M [3, 4, 6, 7]
+R [3, 4, 5, 6, 7]
+T [1, 2]
+All 15 pairs of counted increment types are contiguous.
+Ordered port assignments for two seams 922 admissible misses [('CM', 20), ('GM', 8)] P switches 40
+F thin exits, changed M turns, and the P diagonal test passed.
+Logical turn multiset checks through 18 sites 441200
+Selected misses [('Z numerical profile', 38), ('alternating', 80), ('one expanded T', 7), ('pure P', 10)]
+Open Z example, shared T/P q socket 3 long/short/middle [(33, 62), (9, 15), (30, 53)]
+Open Z example, shared T/P q socket 4 long/short/middle [(33, 62), (9, 15), (29, 54)]
+Open Z example, shared M q socket 3 long/short/middle [(33, 62), (9, 15), (30, 53)]
+Open Z example, shared M q socket 4 long/short/middle [(33, 62), (9, 15), (29, 54)]
+Open Z example, shared R q socket 3 long/short/middle [(33, 62), (9, 15), (30, 53)]
+Open Z example, shared R q socket 4 long/short/middle [(33, 62), (9, 15), (29, 54)]
+All assertions passed.

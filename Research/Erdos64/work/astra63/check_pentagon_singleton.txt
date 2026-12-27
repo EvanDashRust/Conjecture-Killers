@@ -1,0 +1,8 @@
+physical P,X pairs 10 10
+parallel exceptions ['GD', 'AD']
+original small turns at T count 0 checked 497
+original small turns at T count 1 checked 392
+exceptional T counts and X turns passed
+singleton small turns by T count {0: 216, 1: 164, 2: 120, 3: 84}
+retained small exceptions {0: ['UAB', 'UGGGAA', 'UGGAAA', 'UGAAAA', 'UAAAAA'], 1: ['UTA', 'UTGGGGA'], 2: ['UTTG', 'UTTA'], 3: ['UTTT']}
+arrow configurations {'triangle': 20, 'six-cycle': 48}

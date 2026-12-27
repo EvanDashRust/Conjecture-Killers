@@ -1,0 +1,9 @@
+physical P,X pairs 10 10
+2 {'histories': 4, 'initial': 20}
+3 {'histories': 15, 'initial': 8}
+4 {'histories': 54, 'initial': 2}
+5 {'histories': 189, 'initial': 48}
+6 {'histories': 675, 'initial': 85, 'arrows': 12}
+7 {'histories': 2430, 'initial': 15}
+8 {'histories': 8748, 'initial': 35}
+9 {'histories': 31347, 'initial': 2}

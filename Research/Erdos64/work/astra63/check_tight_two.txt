@@ -1,0 +1,5 @@
+Point-line DFS nodes [(2, 1), (3, 25), (4, 281), (5, 1524), (6, 3466), (7, 2312), (8, 440), (9, 24)]
+Four-line conflicts 3150 binary decisions 126817 no eleven-set
+Translated diameter-two sets 76 profiles [('parallel', 4), ('path3', 12), ('star2', 6), ('star3', 4)]
+Before the transverse test [('parallel', 24), ('star2', 24)]
+Every transverse triple forces an eight-cycle

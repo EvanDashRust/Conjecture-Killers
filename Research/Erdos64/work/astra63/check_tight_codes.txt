@@ -1,0 +1,11 @@
+All 65536 inner products zero
+C nonzero costs [(3, 36), (4, 53), (5, 56), (6, 61), (7, 26), (8, 12), (9, 10), (10, 1)]
+D nonzero costs [(3, 36), (4, 53), (5, 56), (6, 61), (7, 26), (8, 12), (9, 10), (10, 1)]
+Blocks 3 dimension 2 minimum 3 attained 3
+Blocks 4 dimension 4 minimum 3 attained 12
+Blocks 5 dimension 6 minimum 3 attained 34
+Blocks 6 dimension 8 minimum 3 attained 76
+Blocks 7 dimension 10 minimum 3 attained 145
+Blocks 8 dimension 12 minimum 3 attained 248
+Blocks 9 dimension 14 minimum 3 attained 392
+Blocks 10 dimension 16 minimum 3 attained 584

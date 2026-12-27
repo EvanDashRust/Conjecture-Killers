@@ -1,0 +1,9 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+LinearTracks.lean
+'Erdos64.LinearTracks.cycle_load' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.LinearTracks.forest_count' depends on axioms: [propext, Quot.sound]
+'Erdos64.LinearTracks.sample_bound' depends on axioms: [propext, Quot.sound]
+'Erdos64.LinearTracks.eligibility' depends on axioms: [propext, Quot.sound]
+'Erdos64.LinearTracks.local_sampling' depends on axioms: [propext, Quot.sound]
+'Erdos64.LinearTracks.order_bound' depends on axioms: [propext, Quot.sound]
+'Erdos64.LinearTracks.fill_site' depends on axioms: [propext, Classical.choice, Quot.sound]

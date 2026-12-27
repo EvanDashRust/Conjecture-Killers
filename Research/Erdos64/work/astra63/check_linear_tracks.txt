@@ -1,0 +1,4 @@
+Exact marked menu tests 9960
+All samples of 56 diagrams 4496 intervals 35954 bridges 892
+Two contacts per track pair 202950 eligible 145222
+Conditional interval checks 400

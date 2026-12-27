@@ -1,0 +1,4 @@
+exchange U order [1, 2, 3, 4] labels [0, 2, 3, 1] physical cycle [1, 7, 6, 10, 9, 8, 2, 17, 18, 3, 22, 23, 4, 14, 13, 12]
+n 6 physical order 31 stage, power [((2, 16), 1)]
+n 31 physical order 186 stage, power [((0, 16), 11), ((0, 32), 20)]
+general transitions by stage [(0, 256)]

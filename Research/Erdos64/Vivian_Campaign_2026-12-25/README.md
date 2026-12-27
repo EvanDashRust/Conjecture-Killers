@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 281 gives a terminating exact rational certificate search for every fixed cubic radius, conditional on the written marked-law inputs, joint distance-tail inequalities, and simultaneous physical cross-layer price separation. The unrestricted ceiling, quantitative uniform deficit rate and unbounded high-site case remain open; lower enumeration paused.
+**Status: OPEN.** Pass 282 derives balanced sublinear separators at all sufficiently large actual minima (conditional on the written expander path-deletion input), an explicit adjustable deficit gap, and incorporates the principal off-boundary expansion and genuine matched-shore supply. The universal order ceiling remains open; lower enumeration paused.
 
+- [Pass 282 balanced sparse separators and quantitative adjustable core coverage](Pass-282.md), [controls](Pass282Control.js).
 - [Pass 281 computable radius certificates, joint tails and cross-layer return separation](Pass-281.md), [controls](Pass281Control.js).
 - [Pass 280 effective radius-three and annular decomposition](Pass-280.md), [controls](Pass280Control.js).
 - [Pass 279 arbitrary deficit coefficient, compressed port coverage, radius two](Pass-279.md), [controls](Pass279Control.js).

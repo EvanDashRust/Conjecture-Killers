@@ -1,0 +1,4 @@
+primitive sets 335 binary series 112560 full diameter tests 1340 fork tests 477 strict 262 involutions 512
+one-new-price chains by depth [129, 221, 399, 434, 636, 1003, 1764, 3178, 4156]
+prefix tests 260936 rung pairs 64167 reflected cut tests 23555 multiple prices 8586
+seed plus extreme-pair tests 1794

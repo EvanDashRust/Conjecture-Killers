@@ -103,6 +103,14 @@ Use [the contracted rank](parallel_rank.md) as well as the original rank in the 
 
 The proof shows [more than half of every sufficiently long upper interval of even prices](parallel_trees.md#more-than-half-of-every-sufficiently-long-upper-interval), counted in units of two, in this region. [Reflecting two such tails](rail_tail.md) gives a forbidden dyadic whenever their relative positions fit. This bounds the number of parallel levels without a common power scale. The [scale dependence](rail_logarithmic.md) is sharp for the rail test alone with extra bivalents. The reductions do not yet control repeated branching via larger series classes or simple 3-connected atoms. Trying to propagate the price estimate through one of these is now a concrete target. The [arithmetic](check_rail_tail.txt) and [separated-scale](check_rail_logarithmic.txt) checks are finite controls.
 
+### Removing arbitrary series and parallel combinations
+
+The stronger [series and parallel theorem](series_rank.md) supersedes the restriction to classes of two. In (2) there, contract **every** dipole-to-dipole parent-child edge in the rooted decomposition tree before computing rank, even when a series class contains many other atoms. Charge whole bounded expansions as in that proof. The result again applies at N and m, with the recorded comparison thresholds. This does not bound branching mediated by simple atoms.
+
+There is also a direct test at N with **no degree bound**. In the genuine-defect case open the physical pole \(H-q\) using only the series and parallel rules, stopping each branch on reaching its first rigid piece. If every stopped piece has order at most B, [there is a computable order bound depending only on B](series_rank.md#unrestricted-degrees-at-n). The internal slots count towards each stopped order. Thus the next targets are large rigid skeletons and the possibility that bounded skeletons keep receiving large expanded slots. Eliminating large strings by itself does not deal with these two possibilities.
+
+The proof uses [more than half of the price range](series_density.md), [the tree weight and actual interval](series_area.md) and [physical comparisons](series_rank.md#the-exact-physical-interpretation). [The finite tests](check_series_area.txt) check arithmetic only. The general proof is written, uses the cited sumset theorem and earlier detour comparison, and has no evaluated threshold.
+
 ### Earlier exterior-sensitive alternative
 
 The [scale alternative](rank_or_exterior.md) fits the actual one-defect minimum into a single test with two freely specified integer parameters. Fix a rank r in the cubic two-edge-cut decomposition and a required exterior gap g. Under the stated written and computer-assisted inputs there is a computable C with

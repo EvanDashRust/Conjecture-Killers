@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · All adjacent dipoles can be contracted for the rank test
+
+Read [series and parallel coverage](work/astra63/series_rank.md), [current proof obligations](work/astra63/ViseClosure.md#removing-arbitrary-series-and-parallel-combinations) and [restart notes](work/astra63/ViseHandoff.md). The bound uses a written termination proof with no numerical exhaustion. In the genuine-defect branch with arbitrary degrees the next bottleneck is at the first rigid pieces, including their entire expansions. No unrestricted proof or counterexample yet.
+
 ## 27 December UTC · Contract parallel splits before taking rank
 
 Read [the new coverage test](work/astra63/parallel_rank.md), [the proof map](work/astra63/ViseClosure.md#reducing-which-branching-counts) and [restart notes](work/astra63/ViseHandoff.md). The remaining rank can ignore whole regions of ordinary binary splits. Neither high sites nor all remaining branching have been eliminated. The constants are unevaluated. Check the current collaborator heads.

@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Both finite branches
+
+[Finite rotations](work/astra63/finite_rotations.md) give two starts at every auxiliary site in the cubic branch and a distance test in the genuine-defect branch. See [the remaining compatibility issue](work/astra63/ViseClosure.md#exact-hits-to-auxiliary-sites-at-the-finite-minimum) and [restart notes](work/astra63/ViseHandoff.md). Unrestricted #64 is open.
+
 ## 27 December UTC · Common-label price conflicts
 
 [The finite criterion](work/astra63/two_label_conflicts.md) extends the median test to unequal scales and gives an exact obstruction for the abstract two-label problem. Forcing it on real supports and closing the original finite target remain open. [Proof map](work/astra63/ViseClosure.md#finite-conflicts-without-requiring-intervals) · [Handoff](work/astra63/ViseHandoff.md).

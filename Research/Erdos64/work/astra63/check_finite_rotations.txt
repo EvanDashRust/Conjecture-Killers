@@ -1,0 +1,8 @@
+angle lifts 3600
+edge exchanges 1260
+incidence patterns 478
+labelled cubic graphs 71
+one-longer contraction lifts 2880
+square orientations 24
+unchanged contraction lifts 2520
+PASS small rotations and lifts only

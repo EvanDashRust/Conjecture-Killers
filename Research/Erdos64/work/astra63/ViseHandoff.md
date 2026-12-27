@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## Both finite branches
+
+**27 December UTC.** Begin with [the finite rotations](finite_rotations.md) and [terminal coverage](terminal_coverage.md) at the actual N. The cubic comparison works at precisely the same order and size because of the bivalent tie-break. The defect rotation uses the final **minimum** distance tie-break after the square sum. The sole-high case uses the square after forcing distance two. Run `python -B check_finite_rotations.py`. The earlier [binary collision checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/86c5654cf897688192f750a235793eb6a745d209) still needs an occurrence argument. See [the map](ViseClosure.md#exact-hits-to-auxiliary-sites-at-the-finite-minimum). Open. Last checked through Vivian 284 and Clarence 83e9975, fetch before resuming.
+
 ## A finite test for common labels
 
 **27 December UTC.** Start with [the updated proof map](ViseClosure.md#finite-conflicts-without-requiring-intervals) and [the binary price criterion](two_label_conflicts.md). The prices used in the forest include all access and connector costs. Two adjusted occurrences at a power suffice if they are connected after suppressing equal-price conflicts. Test via `python -B check_two_label_conflicts.py`. The previous [finite target control](https://github.com/EvanDashRust/Conjecture-Killers/commit/7e5f7d66a800ae0a17106784493d5e25518d6b52) shows why a compatible physical pairing is needed. Still open. Check the three branch heads before resuming, last checked Vivian 284 and Clarence 83e9975.

@@ -1,0 +1,7 @@
+Audited root theorems: [Vivian266.slot_card_le, Vivian266.slot_union, Vivian266.reserveHall, Vivian266.contact_sum, Vivian266.contact_accounting, Vivian266.excess_two_three, Vivian266.capacity_reserve, Vivian266.physical_quota_reserve, Vivian266.localReserveHall, Vivian266.three_forbidden_local, Vivian266.graph_neighbor_reserve, Vivian266.weighted_capacity_quota, Vivian266.incidence_local_quota, Vivian266.conditional_three_profile, Vivian266.cw2_paid_lt, Vivian266.disjoint_two_leaf_stars, Vivian266.even_pair_cover_impossible, Vivian266.three_triples_need_six, Vivian266.six_full_cover_count]
+Total transitive constants in proof cone (types + proof bodies): 6010
+Axioms in transitive closure (3): #[propext, Classical.choice, Quot.sound]
+Unsafe/partial constants in transitive closure (0): #[]
+Opaque constants in transitive closure (2): #[Lean.opaqueId, String.Internal.append]
+Project modules used in transitive closure (0 modules):
+KERNEL REPLAY SUCCEEDED: all 6010 transitive constants (Init+Std+Batteries+Mathlib+Vivian266) verified by fresh Lean 4 kernel!

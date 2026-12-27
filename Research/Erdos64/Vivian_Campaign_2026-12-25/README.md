@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof or counterexample. Pass 265 Lean-verifies strict physical separator-cap descent, smaller-carrier connectivity and degree, virtual-edge exclusion, and weighted rigidity/exact-gap inheritance (7,222-declaration fresh replay); the disjoint-link property remains a stated input. New written simultaneous Hall quota allocation gives a two-exterior-vertex reserve from the principal weighted incidence theorem. Principal head 4c6d60c independently reproduced Pass 264 and reports its 29,387-declaration combined incidence replay.
+**Status: OPEN.** No unrestricted proof or counterexample. Pass 266 proves robust Hall quota allocation and disjoint physical stars (6,010-declaration fresh kernel replay), independently exhausts small 2/3-contact shadows through six branches, analytically extends Clarence's conditional CW-2 to sizes five and six, and corrects the singleton 2-edge-cut and deficit-three scope. All unrestricted small-core and onward-linkage gaps remain. Pass 265 checked the weighted cap descent conditional on disjoint links.
 
+- [Pass 266 physical Hall reserve, exact small shadows and Clarence audit](Pass-266.md), [Lean and finite replay](Lean266/).
 - [Pass 265 separator-cap descent and robust Hall routing lead](Pass-265.md), [Lean source and replay](Lean265/).
 - [Pass 264 physical movable-end and crossing lemmas, exhaustive nine-vertex audit](Pass-264.md), [Lean source and replay](Lean264/).
 - [Pass 263 exact one-defect wedge, two-weak-contact pocket and independently verified four-branch refinement](Pass-263.md), [Lean source and replay](Lean263/).

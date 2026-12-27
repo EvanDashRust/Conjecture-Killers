@@ -1,0 +1,6 @@
+n=1 leaves=1 accepted=1 max=0 maximizers=1
+n=2 leaves=2 accepted=2 max=1 maximizers=1
+n=3 leaves=9 accepted=9 max=3 maximizers=1
+n=4 leaves=96 accepted=86 max=5 maximizers=4
+n=5 leaves=2544 accepted=1403 max=6 maximizers=215
+n=6 leaves=173808 accepted=33504 max=8 maximizers=1080

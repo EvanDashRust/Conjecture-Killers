@@ -1,0 +1,6 @@
+n=1 nodes=1 valid=1 maximum weighted=0 maximizers=1 example=[]
+n=2 nodes=2 valid=2 maximum weighted=1 maximizers=1 example=[(0, 1)]
+n=3 nodes=9 valid=9 maximum weighted=3 maximizers=1 example=[(0, 1), (0, 2), (1, 2)]
+n=4 nodes=86 valid=86 maximum weighted=5 maximizers=4 example=[(0, 1), (0, 2), (0, 3), (1, 2, 3)]
+n=5 nodes=1403 valid=1403 maximum weighted=6 maximizers=215 example=[(0, 1), (0, 2), (0, 3), (0, 4), (1, 2), (3, 4)]
+n=6 nodes=33504 valid=33504 maximum weighted=8 maximizers=1080 example=[(0, 1), (0, 2), (0, 3), (0, 4), (0, 5), (1, 2), (3, 4, 5)]

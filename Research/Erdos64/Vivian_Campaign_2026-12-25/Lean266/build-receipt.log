@@ -1,0 +1,10 @@
+Lean (version 4.38.0-rc1, x86_64-unknown-linux-gnu, commit 4b0b4e960f459d46bcc702df65fcda065cba602f, Release)
+mathlib revision: 59eeb892
+Command: lake env lean -o VivianHall266.olean VivianHall266.lean
+Exit code: 0
+VivianHall266.lean:144:85: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+VivianHall266.lean:144:85: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

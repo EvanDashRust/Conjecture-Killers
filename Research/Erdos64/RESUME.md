@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Finite boundary results and local switches
+
+[Dependency map and restart](work/astra63/ViseHandoff.md#core-coverage-and-exact-traversals) · [No pentagon-covered qualifying subcubic core](work/astra63/covered_core.md), allowing triangles and overlaps · [Independent review](work/astra63/period4_audit.md) · [Four-port bounds](work/astra63/bounded_four_assembly.md) for actual single and double visits · [Three signed comparisons](work/astra63/signed_three.md) for Vivian’s linked modules. The latter is a written local proof. Main through Pass 254 reports the formal module supply. A finite least graph still need not have the required pentagon coverage, disjoint pieces or a growing minimal core. **Unrestricted #64 is open.**
+
 ## 27 December UTC · Small cores and the finite comparison
 
 [Restart and dependency map](work/astra63/ViseHandoff.md#small-cores-and-the-comparison-gap) · [Independent written audit of Vivian 248–251](work/astra63/pass250_review.md) · [Six clusters](work/astra63/six_clusters.md) and [review](work/astra63/six_audit.md) · [Triangle descent](work/astra63/triangle_allowance.md) · [Tree exchange](work/astra63/one_turn.md). Pass 250 bounds the order of a minimal qualifying core in a bridgeless cubic dyadic-free host. The order of that host and the order of a smallest one-defect witness are separate. The finite problem remains open. Focus on two-, three- and four-edge boundaries.

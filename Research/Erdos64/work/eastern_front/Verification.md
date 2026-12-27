@@ -237,3 +237,7 @@ The primary researcher replayed [the acyclic induction](incidence/check_acyclic.
 ### Kernel proofs for variable lengths
 
 The exported [85 theorems](Lean/Check.lean) now include both menu rules, the physical lifting induction, the incidence forest and the seventeen-site application on a simple graph with the indicated disjoint local copies. The [fresh replay](Lean/Replay.log) checked 17,518 transitive constants. The finite witness list in [Seventeen.lean](Lean/Eastern/Seventeen.lean) is verified by kernel reduction, with no external enumeration as a hypothesis. The general density proof at $71/38$ remains written with finite certificates.
+
+### Dimer interval checks
+
+The primary researcher reviewed the geometric packing bound and re-ran [check_dimer_cover.py](review/check_dimer_cover.py) and [check_dimer_arithmetic.sh](review/check_dimer_arithmetic.sh). The [44,658-node enumeration](review/check_dimer_cover.txt) and the [eight Lean arithmetic checks](review/check_dimer_arithmetic.txt) matched. The interval expansions and random projection are written proofs.

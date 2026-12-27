@@ -60,6 +60,8 @@ The [marked triple proof](projection/MarkedTriples.md) improves the estimate to 
 
 * [An additional protected contact in mixed groups and the short deficits](incidence/ShortDeficits.md) give $38e+6\le71n$. This is the last local charging calculation of the first phase. [Supplier colors](projection/SupplierColors.md) strengthens the slack terms and proves a forest theorem on the two outside suppliers of a long path.
 
+* [A finite high-vertex gap](review/DimerGap.md) yields $(3+2^{-10000000})h\le n$ by giving projected cycles intervals of realizable lengths. This is a separate bound on the population of high vertices.
+
 Earlier independent routes and supplementary estimates are in [AllOwners](incidence/AllOwners.md), [DirectedAvailability](review/DirectedAvailability.md), [FortySeven](review/FortySeven.md) and [TightSpokes](projection/TightSpokes.md). They are research notes outside the dependency chain of the strongest estimate.
 
 ## New projection tools

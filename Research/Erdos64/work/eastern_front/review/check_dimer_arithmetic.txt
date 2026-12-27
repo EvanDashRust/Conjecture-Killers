@@ -1,0 +1,8 @@
+'Eastern.Review.Dimers.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Dimers.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Dimers.pairGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Dimers.longClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Dimers.longCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Dimers.runCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Dimers.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Dimers.exponents' does not depend on any axioms

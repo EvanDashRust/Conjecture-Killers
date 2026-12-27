@@ -89,3 +89,7 @@ I also considered forcing a dyadic weight using the binary cycle space and delet
 ## Variable passages
 
 [Passage](menus/Passage.md) uses only the seventeen-site word and the disjoint regions for the incidence result. The two budget improvements additionally use unrestricted order minimality, the high-vertex count and the argument of [Configurations](parity/Configurations.md) allowing one exceptional terminal. They preserve all older comparisons using the old $f,g$ definitions. The three quantities $6N,F,B$ cannot be summed as if they used a single projection.
+
+### Explicit gap for the number of highs
+
+[The dimer argument](review/DimerGap.md) uses the local restrictions from elementary minimality and dyadic-free projection of a simple graph of order below the unrestricted minimum. Its last projection is a new use of that minimum. It is independent of the analytic argument in [shore_push](../shore_push/DimerDensityGap.md). The result concerns the high-vertex fraction and does not bound edge density by itself.

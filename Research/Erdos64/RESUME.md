@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Both high-site demands
+
+[The new argument](work/astra63/nested_success.md) forces linear ordinary linkage to distinct high sites **and** two repeated exterior labels per private block at fixed true-slot parameters. The support blocks have smaller 3-connected completions, giving arbitrarily large fixed nesting depths in the growing case. [Dependencies](work/astra63/ViseClosure.md#both-high-degree-requirements-hold-simultaneously) and [restart notes](work/astra63/ViseHandoff.md). No unrestricted proof or counterexample.
+
 ## 27 December UTC · A successful single block
 
 The [selected-block proof](work/astra63/successful_block.md) now passes the original failed-fold alternative. At fixed circuit and interval parameters the remaining alternatives are long logical access or smaller violating bodies. These are not order reductions at N. Read [the revised dependencies](work/astra63/ViseClosure.md#a-successful-single-block-is-compulsory) and [restart notes](work/astra63/ViseHandoff.md). Unrestricted #64 remains open.

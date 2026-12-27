@@ -1,0 +1,7 @@
+all price combinations 11404
+avoiding combinations 1979
+excess test 4170
+new dyadic created 906
+opened p,q routes 9136
+three-connected completions 1004
+PASS finite completion and length checks only

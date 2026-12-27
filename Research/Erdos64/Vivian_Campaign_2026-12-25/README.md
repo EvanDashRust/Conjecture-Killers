@@ -2,6 +2,7 @@
 
 **Status: OPEN.** No unrestricted proof or counterexample. Pass 259 closes the large-cubic minimum-cardinality truncated-degree core ceiling in Lean: an absolute N exists such that a finite simple two-edge-connected cubic host with a minimal qualifying core of size at least N has a power-of-two cycle. No girth assumption. Fresh kernel replay: 24,645 declarations. N bounds the qualifying core, not the order of every cubic host; small cores, bridges, arbitrary degrees and unrestricted #64 remain open.
 
+- [Pass 259 addendum: explicit 2222 low-cut alternative and cubic expander host ceiling](Pass-259-Addendum.md), [Lean source and replay](Lean259-Addendum/).
 - [Pass 259 large-cubic minimal-core ceiling (Lean-verified theorem)](Pass-259.md), [Lean source and replay](Lean259/).
 - [Pass 258 actual three-route assembly and length-scale alignment](Pass-258.md), [Lean source and replay](Lean258/).
 - [Pass 257 addendum: exact triple indexing and protected reserve budget](Pass-257-Addendum.md).

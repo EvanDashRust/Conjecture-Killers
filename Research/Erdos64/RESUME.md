@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Smaller folded failures are forced
+
+Use [the folded interval argument](work/astra63/folded_interval_reduction.md) and [the restart map](work/astra63/ViseHandoff.md). At fixed slot parameters the path-scale alternative now forces smaller failures of interval coverage, even allowing long accesses. This is an asymptotic result subject to the written inputs. No finite one-defect contradiction is asserted.
+
 ## 27 December UTC · Bare accesses and finite incidence
 
 See [the new reduction](work/astra63/ViseClosure.md#only-bare-steps-on-accesses-without-smaller-violations), [the cubic seven-site argument](work/astra63/closed_poles.md) and [restart](work/astra63/ViseHandoff.md). Long approaches using nonbare steps force smaller violations under the stated parameters. The nested-success review led to corrections to the color selection and price constant. Unrestricted #64 is open.

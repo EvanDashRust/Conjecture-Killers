@@ -1,0 +1,7 @@
+carrier bridge tests 12167
+interior intervals 133
+oriented cycle tests 10020
+tree covers 16960
+tree edge tests 60458
+weighted controls 30
+PASS local covering, bridge and price controls only

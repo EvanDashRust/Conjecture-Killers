@@ -1,0 +1,48 @@
+# Many smaller failures of proportional interval coverage
+
+This is a **written structural implication** under the previously stated routing, stationary and finite detour inputs. It replaces the earlier alternative of long access alone. No upper threshold for the unrestricted problem is claimed.
+
+## Result
+
+Use [the precise hypotheses](folded_rank_cut.md#setup). In particular the simple logical skeletons grow, their private physical expansions are full bodies below the one-defect comparison N, and there is a uniform threshold J and a positive fraction \(\delta\) such that every real slot of maximum p above J supplies a whole integer interval of excess at least \(\delta p\). Excess means upper endpoint minus twice the lower one. Let m be the **physical path order** after opening the chosen longest projecting cycle at a least-price slot.
+
+Fix **any** positive \(\xi\). Along a subsequence there is a positive constant a and a family of at least am private logical blocks in each opened skeleton with all the following properties.
+
+* Each B is a single 2-connected block side with an entry v and just two exit edges from the open side to actual distinct labels y,z. Its entry has two physical incidences in that block. Both exits have a single physical incidence each at their outside ends. The whole side including its private slots coalesces the two labels to one new site r without introducing a duplicate or any dyadic. This is a terminal block in the cited setup.
+* The folded body is 2-connected. Its logical skeleton has a simple 3-connected completion with the edge vr as virtual marker. The order of the body decreases strictly. The inherited slots have exactly their original prices and keep the same J and \(\delta\).
+* Write M for the real v,r maximum. These maxima tend uniformly to infinity. **No** integer interval of the actual v,r spectrum has excess at least \(\xi M\).
+* The blocks including their entries are vertex-disjoint and miss all their labels. Label reuse is allowed. Different physical interiors are disjoint, with one private new folded vertex in each separate comparison.
+* The labels are actual sites of P in a set of size \(o(m)\). One can require diverging multiplicity at every used label. There are disjoint approaches from distinct A sites outside this label set to the block entries. They miss A after the start and all selected blocks except for their own entry. The blocks meet A only possibly at their entries. After giving every folded r its own copy, the sum of physical orders of k selected bodies is at most the parent order minus \(m-2k\). One may thin to \(k\le m/4\) while retaining linearity.
+
+The density is for a fixed \(\xi\) on a subsequence. No common density for \(\xi\downarrow0\) is inferred. All statements concern simultaneous access, with no required upper bound on its length.
+
+## Proof
+
+Otherwise [hypothesis (H)](folded_rank_cut.md#setup) holds. There are three steps.
+
+1. [The rank proof](folded_rank_cut.md) rules out a linear number of jointly linked pairs of poles at qualifying slots in a sparse cut. It uses a price change on a prefix to an interior hanging component. A failure below that change has a last failing block, with successful children. A disproportionately large child gives a smaller bad terminal block. Otherwise its opening has polynomially many possible prices in the sense that its price is polynomially bounded in the main scale, hence logarithmically many dyadic values. This gives the summable orientation count. The carrier and slot cuts can be made at a **fixed** circumference threshold when a small fixed budget is allocated. The remaining qualifying hanging blocks fold successfully. Remove their open parts as private attachments.
+2. [The spacing proof](folded_spacing.md) retains one common base of order n with \(n/m\to\infty\). It first captures both labels of sufficiently large attachments into sets of prescribed small fractional sizes. For each fixed k, two large terminal intervals joined by a k-step route give an actual power opening. A common access to such a pair is either short enough for the median test or long enough to control the power class of both endpoints. The latter case uses the orientation count again. After the summable cuts the sizes of attachments are tight at a uniform base site.
+3. [The marked-law proof](folded_marked_law.md) samples those sites, restoring the attachments with their marks. The only extra integrability issue is the price on bridges. Ordinary logical turns have finite expected duration. Between repeated occurrences of bounded routes to flags, the common-apex interval test bounds the whole sum of bridge prices. This proves the required physical integrability on the infinite-direction core. The previous stationary and bare block arguments give a qualifying patch **on the base**, contradicting the fixed rank cut.
+
+Thus (H) is impossible. This yields the stated packing along a subsequence. Prune any labels of multiplicity below a sufficiently slowly increasing threshold, deleting their incident records until stable. A label is paid for at most once, so the loss is sublinear. The order bill follows since only the entries and the new private folded sites can cost additional sites relative to the part of the parent off P.
+
+
+## When the parent is a lowest route violation
+
+Fix A in [the route criterion](maximizing_routes.md), now using A as the additive control parameter, not the set of path sites. Assume each parent is lowest for A, meaning its actual child subtrees are controlled and its own root is not. The slot hypothesis holds with constants depending on A. Take \(\xi=\gamma/4\) for the common margin in that theorem.
+
+The smaller completions are again opened simple rigid nodes with their **actual inherited slot subtrees**, including the two slots newly ending at the folded site. In particular they have the same controls on all proper child nodes. To verify that this is an allowed rigid description, observe that the marker is between two bivalent poles of the new body and the logical completion is simple and 3-connected. The physical graph after deleting both ports is connected by logical 3-connectivity and the surviving ends of incident slots. The ports are nonadjacent. A proper physical interior behind at most two sites, disjoint from the two ports, cannot contain a logical site while missing another nonport logical site. Lift three disjoint paths toward outside logical sites and stop at first exits. No path needs to traverse the marker before exiting since its ends are outside. If the interior contains **all** nonport logical sites, the two slots to each port together already need at least one boundary site per port. Equality requires the two first exits toward each port to be at the port itself, by privacy. Then any omitted slot-interior vertex forces a third boundary site by a passage using it. Thus a proper two-neighbor interior contains no logical vertex. Each of its components has at least two external neighbors and different slots share at most one site. The maximal such interiors are exactly the whole nonempty slot interiors of this completion. This checks [the canonical rigid construction](rigid_connector_budget.md#direct-construction-in-the-rigid-case).
+
+For any fixed \(A'\ge A\), if even one maximizing route at the new root were controlled at \(A'\), the whole chosen tree would be controlled at \(A'\). The [uniform interval theorem](maximizing_routes.md#a-uniform-proportional-choice-of-the-allowed-cost) would give a charged interval of excess at least \(\gamma(M+1)/2\) for sufficiently large M. Removing the charge increases excess by one. This contradicts the selected interval failure. Thus the smaller roots are themselves lowest violations at A. One may even take \(A'\) growing sufficiently slowly on the chosen family.
+
+In particular for **fixed** A the order of a body of smallest physical order among lowest violations, whenever such a body exists, cannot grow unboundedly under these hypotheses. On the contrary sequence even one of the new bodies is strictly smaller. This is a statement about auxiliary minimization. It does not establish that a minimum one-defect graph is a smallest violating pole, or bound all the other larger bodies by the order of that smallest one.
+
+## Review
+
+The [independent audit](folded_interval_audit.md) checks the rank, private-link, separation, marked-law and finite-mean steps under their stated earlier inputs. Its two precision points have been incorporated. The newly completed **logical** graph is 3-connected, and the final cut also tests trivial approaches. The audit includes a separate finite tree estimate, with [a principal version and finite controls](path_forest_cost.md) available for the packing extension.
+
+## Remaining quantifiers
+
+Applying the result repeatedly gives every fixed depth along subsequences of growing systems. It cannot be applied at every stage inside a single finite graph. In a growing family below N all fixed comparison sizes are eventually legal. At an actual finite N only strictly smaller one-defect comparisons and justified tie-breaks are available. The smaller body has **two** bivalent ports. Its completion edge is virtual. These differences leave the original finite problem unresolved.
+
+A further issue is the simultaneous control of both scales. The theorem excludes merely long access with no smaller interval failure **at fixed J and \(\delta\)**. It does not say that a large parent can be selected with these constants unchanged as the comparison threshold tends to infinity. Even the full conclusion does not certify an upper bound covering N.

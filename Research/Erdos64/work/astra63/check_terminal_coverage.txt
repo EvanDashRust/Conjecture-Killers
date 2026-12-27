@@ -1,0 +1,8 @@
+alignment tests 594
+apex tests 2432
+entry deletion budgets 150
+new apex cycles 37942
+new edge cycles 57771
+new edge tests 4032
+strict square decreases 666
+PASS local degree and path identities only

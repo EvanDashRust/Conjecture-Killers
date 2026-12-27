@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Exact terminal coverage in the actual minimum
+
+[The finite comparison](work/astra63/terminal_coverage.md) supplies exact power-minus-two paths to auxiliary sites from one of the two terminals, with specified avoidances. [The proof map](work/astra63/ViseClosure.md#exact-hits-to-auxiliary-sites-at-the-finite-minimum) distinguishes that statement from an s,t hit. [Restart](work/astra63/ViseHandoff.md). No unrestricted resolution.
+
 ## 27 December UTC · Both high-site demands
 
 [The new argument](work/astra63/nested_success.md) forces linear ordinary linkage to distinct high sites **and** two repeated exterior labels per private block at fixed true-slot parameters. The support blocks have smaller 3-connected completions, giving arbitrarily large fixed nesting depths in the growing case. [Dependencies](work/astra63/ViseClosure.md#both-high-degree-requirements-hold-simultaneously) and [restart notes](work/astra63/ViseHandoff.md). No unrestricted proof or counterexample.

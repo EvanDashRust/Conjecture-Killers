@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## The finite target after the high-site reduction
+
+**27 December UTC.** Read [the finite coverage result](terminal_coverage.md) and [the current dependency map](ViseClosure.md#exact-hits-to-auxiliary-sites-at-the-finite-minimum). Run `python -B check_terminal_coverage.py`. Avoid confusing an auxiliary hit from one of s,t with the required s,t hit. To use a folded side in H confirm its actual contacts and the residual degrees in H. The [preceding structural result](https://github.com/EvanDashRust/Conjecture-Killers/commit/a0c6455c83699db6bac3c4e4cb548f6ae7969f77) gives the distinct high linkage and repeated-label requirements at fixed slot parameters. It does not prove the finite case. Next attack compatibility of the s- and t-side hits and long accesses. Last checked through Vivian 284 and Clarence 83e9975. Refresh all heads.
+
 ## Repeated labels and ordinary high linkage coexist
 
 **27 December UTC.** Begin at [the current map](ViseClosure.md#both-high-degree-requirements-hold-simultaneously) and [the completion proof](nested_success.md). The cost class can now be defined using fixed true-slot intervals alone. The preceding successful side at [73bbc45](https://github.com/EvanDashRust/Conjecture-Killers/commit/73bbc458d67f48da96d32aada4b84d79ce2d5b44) is another smaller opened body of the same class. Check via `python -B check_nested_success.py` with check_high_route.py alongside. A new cycle through the folded site requires the prior successful-fold proof, and the artificial marker is never inserted for a cycle test. The ordinary linkage uses a limit of upper limits. No finite descent at N has been established. Fetch all heads, last checked Vivian 284 and Clarence 83e9975.

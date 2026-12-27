@@ -13,6 +13,10 @@ These two alternatives cover all orders. See [terminal comparison](terminal_comp
 
 An alternative complete proof would produce from every H a strictly earlier graph in this same order, or an unconditional contradiction in an equivalent well-founded minimization. A new graph with fewer vertices and two bivalents does not by itself accomplish this.
 
+### Exact hits to auxiliary sites at the finite minimum
+
+[Terminal coverage](terminal_coverage.md) uses the edge, defect and degree-square tie-breaks at N. If H has a site h of degree at least five, every cubic site outside the terminal pair in B is reached from s **or** t at length \(D-2\) avoiding any one prescribed edge at h. A missed site requires \(m=N\) and the high-site separation described there. Deleting an actual private side that leaves just one further defect gives the same exact reachability to **every** remaining nonterminal in its exterior. Two disjoint such sides give full auxiliary coverage. A simultaneous three-side deletion under the stated degree checks also forces an exact hit among the three exposed sites. [Local tests](check_terminal_coverage.txt) verify the budget and opening identities. A compatible disjoint pair of paths from opposite terminals with a common power and two-edge joining path would solve the defect case. Their existence does not follow from the separate hits.
+
 ### What a successful finite replacement must use
 
 [Tree rigidity](tree_rigidity.md) shows that every smaller patch with the one-defect budget for a forest of trivalent trees, allowing a single bivalent, shortens some distance between distinct exterior contacts. This allows arbitrary degree and multiple incidences at a retained contact. [One simultaneous exterior](simultaneous_exterior.md) makes **every** such shortening fatal. In particular every pair of first and last edges at the deleted defect can have an arbitrarily large interval around a single power with just the required offset \(-2\) missing. The power may depend on the prescribed pair. The globally avoiding control has extra bivalents. The degree-restored control necessarily has a larger dyadic. Neither is a minimum.

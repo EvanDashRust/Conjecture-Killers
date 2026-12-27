@@ -2,7 +2,13 @@
 
 **Open.** Suppose that a nonempty finite simple graph of minimum degree at least three with no power-of-two simple cycle exists. Minimize its order $n$ first and its size $e$ second, over all such graphs.
 
-**Written result.** [Alice's argument, reviewed and completed](review/AliceAudit.md) gives
+**Main written theorem.** The [whole-component count](WholeComponents.md) proves
+$$
+ 15n-8e\ge2\rho,
+$$
+where $\rho$ is the cycle rank of the subgraph on the cubic vertices. In particular $e/n\le15/8$. This is a graph-level written proof. It is independent of any finite search. The Lean checks have narrower scope as specified in [the verification record](Verification.md).
+
+**First checkpoint.** [Alice's argument, reviewed and completed](review/AliceAudit.md) gives
 $$
  3n/2\le e\le 17n/9.
 $$

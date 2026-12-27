@@ -12,3 +12,13 @@ import Eastern
 #print axioms Eastern.Assignment.jobs_bound
 #print axioms Eastern.Assignment.twins_card
 #print axioms Eastern.Assignment.localize
+#print axioms Eastern.packPiece
+#print axioms Eastern.twoBudget
+#print axioms Eastern.fourBudget
+#print axioms Eastern.Grouped.rank
+#print axioms Eastern.Grouped.doubleCost
+#print axioms Eastern.Grouped.spokeGain
+#print axioms Eastern.Grouped.marks
+#print axioms Eastern.Grouped.localCost
+#print axioms Eastern.Grouped.twoRemainder
+#print axioms Eastern.Grouped.density

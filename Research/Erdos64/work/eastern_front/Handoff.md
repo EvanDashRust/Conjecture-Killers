@@ -9,3 +9,5 @@ Next work is to quantify the simultaneous restrictions, challenge the resulting 
 The marked-triple argument gives $285/151$. Alternative approaches can also reuse the free $L_2$ vertices left after an interior packing of a path of order two modulo three. Check that no new star at a removed high consumes a vertex already used in the retained projection.
 
 Next refinement uses the flexible-label theorem. Assign witnesses to all components after deleting the high vertices, including components meeting the zero layer. The two components of a double witness must be counted in the same group when the owner is internal to a route. Use cycle rank of the entire cubic subgraph to relate the group count to $b-a$.
+
+The [whole-component proof](WholeComponents.md) gives the $15/8$ bound plus twice the cubic cycle rank. Two independent checks found no defect. The next refinement can change the coefficient of $g_i$ from 3/2 to 1 with extra eight-edge choices on a fully marked path. Keep the base count on all terminals distinct from the marks on free terminals.

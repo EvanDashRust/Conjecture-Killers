@@ -38,3 +38,7 @@ c++ -std=c++17 -Wall -Wextra -Werror -O2 projection/check_routes.cpp -o check_ro
 The [flexible projection refinement](projection/FlexibleProjection.md) is an analytic proof of $17e\le32n$. It uses the binary count on a label admitting all three pairs. This improvement is independent of the finite check above.
 
 The Lean project now also covers the layer partition, degree identity, decomposition into components, witness assignment, its multiplicity bound, and localization at double witnesses. See [Minimum.lean](Lean/Eastern/Minimum.lean) for the current comparison assumptions. The first six arithmetic checks and the additional roots can all be rerun using the Lean commands above.
+
+## Whole components
+
+[WholeComponents.md](WholeComponents.md) is a self-contained written proof of $15/8$. Independent adversarial reviews covered the owner grouping, two-component losses, single-path exception and physical privacy. The count in [Grouped.lean](Lean/Eastern/Grouped.lean) checks the double-owner cases, the two local bounds and the final summation from their graph inputs. It makes no claim that the existence of those inputs has been formalized. The Lean commands above also now check [protected packings on arbitrary connected sets](Lean/Eastern/Piece.lean) and [two- and four-edge projections](Lean/Eastern/Routes.lean) as graph theorems. All listed roots passed the axiom check with propext, Classical.choice and Quot.sound only.

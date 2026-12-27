@@ -1,0 +1,8 @@
+scope cap=7 defect_ports=0 nodes=3494 rejected_edge_tests=527811 chords=492 complete=0 exhausted=1
+scope cap=8 defect_ports=0 nodes=7843 rejected_edge_tests=1600688 chords=1135 complete=0 exhausted=1
+scope cap=9 defect_ports=0 nodes=16954 rejected_edge_tests=4649406 chords=2472 complete=0 exhausted=1
+TIME_LIMIT cap=10 goal=0
+TIME_LIMIT cap=7 goal=2
+TIME_LIMIT cap=8 goal=2
+TIME_LIMIT cap=9 goal=2
+TIME_LIMIT cap=10 goal=2

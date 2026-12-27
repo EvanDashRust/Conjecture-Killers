@@ -1,0 +1,7 @@
+Audited root theorems: [Vivian268.menu_gap_four, Vivian268.turn_hi_ge_lo, Vivian268.add_interval_gap, Vivian268.sum_comm, Vivian268.sum_assoc, Vivian268.sum_add_list, Vivian268.neutral_full_interval, Vivian268.three_a_interval, Vivian268.three_a_plus_list, Vivian268.dyadic_interval, Vivian268.filled_neutral_hits, Vivian268.paired_H_slack, Vivian268.h1_choices, Vivian268.h2_choices, Vivian268.h_even_choices, Vivian268.h_parity_interval, Vivian268.mixed_turn_inner, Vivian268.mixed_slack_hit, Vivian268.a_slack_hit, Vivian268.four_physical_cycle, Vivian268.four_physical_cycle_length, Vivian268.equal_seam_prices_close, Vivian268.no_power_between, Vivian268.seam_offered_power_rigidity, Vivian268.paired_H_mixed_hits, Vivian268.sharpened_mixed_box]
+Total transitive constants in proof cone (types + proof bodies): 4595
+Axioms in transitive closure (3): #[propext, Classical.choice, Quot.sound]
+Unsafe/partial constants in transitive closure (0): #[]
+Opaque constants in transitive closure (2): #[Lean.opaqueId, String.Internal.append]
+Project modules used in transitive closure (0 modules):
+KERNEL REPLAY SUCCEEDED: all 4595 transitive constants (Init+Std+Batteries+Mathlib+Vivian268) verified by fresh Lean 4 kernel!

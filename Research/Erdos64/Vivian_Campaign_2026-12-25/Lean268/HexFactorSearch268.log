@@ -1,0 +1,12 @@
+scope cap=1 defect_ports=0 nodes=3 rejected_edge_tests=24 chords=2 complete=0 exhausted=1
+scope cap=2 defect_ports=0 nodes=12 rejected_edge_tests=134 chords=3 complete=0 exhausted=1
+scope cap=3 defect_ports=0 nodes=61 rejected_edge_tests=1784 chords=8 complete=0 exhausted=1
+scope cap=4 defect_ports=0 nodes=215 rejected_edge_tests=8468 chords=42 complete=0 exhausted=1
+scope cap=5 defect_ports=0 nodes=614 rejected_edge_tests=40583 chords=103 complete=0 exhausted=1
+scope cap=6 defect_ports=0 nodes=1435 rejected_edge_tests=145526 chords=220 complete=0 exhausted=1
+scope cap=1 defect_ports=2 nodes=11 rejected_edge_tests=50 chords=3 complete=0 exhausted=1
+scope cap=2 defect_ports=2 nodes=119 rejected_edge_tests=1133 chords=28 complete=0 exhausted=1
+scope cap=3 defect_ports=2 nodes=1097 rejected_edge_tests=20575 chords=137 complete=0 exhausted=1
+scope cap=4 defect_ports=2 nodes=5291 rejected_edge_tests=186417 chords=850 complete=0 exhausted=1
+scope cap=5 defect_ports=2 nodes=19744 rejected_edge_tests=1177473 chords=3013 complete=0 exhausted=1
+scope cap=6 defect_ports=2 nodes=65560 rejected_edge_tests=6145676 chords=9046 complete=0 exhausted=1

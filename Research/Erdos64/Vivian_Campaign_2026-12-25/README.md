@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof or counterexample. Pass 267 verifies strict minimal deficit-two and three physical completions, arbitrary separating-pair degree at most four (adjacent separator sites cubic), exact three-port paid caps and pointwise zero-slack physical port assignments. Fresh Lean kernel checked 5,838 declarations. The resulting physical two-side connector decomposition is written; exact cycle-scale closure remains open. Pass 266's Hall allocation and small incidence census remain archived.
+**Status: OPEN.** No unrestricted proof or counterexample. Principal branch reports a computer-assisted theorem for every cubic hexagon factor including chords. Pass 268 verifies the mixed price interval and sharper triangular finite box, independently exhausts cubic hexagon factors through 54 vertices and the restricted two-defect factor class through 48 vertices, and checks exact physical seam-cycle assembly (4,595-declaration fresh Lean replay). The unrestricted factor and cycle-scale forcing problems remain open.
 
+- [Pass 268 chorded hexagon audit, exact seam cycles and restricted two-defect census](Pass-268.md), [Lean and finite controls](Lean268/).
 - [Pass 267 physical two-vertex separator caps and exact seam ports](Pass-267.md), [Lean and finite controls](Lean267/).
 - [Pass 266 physical Hall reserve, exact small shadows and Clarence audit](Pass-266.md), [Lean and finite replay](Lean266/).
 - [Pass 265 separator-cap descent and robust Hall routing lead](Pass-265.md), [Lean source and replay](Lean265/).

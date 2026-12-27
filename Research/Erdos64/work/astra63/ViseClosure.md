@@ -103,6 +103,12 @@ At a [lowest violation for fixed A](lowest_route.md) every physical circuit in t
 
 Consequently for **each fixed** A and S, in a growing bounded-degree skeleton a positive fraction of slots must contain children of order above S with further violations of the [route criterion](maximizing_routes.md). At a lowest violation at fixed A and bounded logical degree the skeleton itself has bounded order. This is neither a bound uniform in A nor a proof excluding successively larger violating nodes. For the unrestricted problem we still need to control the high logical degrees and the recurrence across thresholds, or derive a direct finite comparison.
 
+### What unbounded logical degrees would need to do
+
+[High-degree access at fixed circuit cost](high_route_access.md) removes the logical degree bound from the **access** argument. In a growing family obeying that fixed inequality, open a longest projecting cycle at a least-price slot. A positive fraction of the length must be available in simultaneous approaches to sites of diverging degree along a subsequence. The terminal site may be reused. Either ordinary linkage is already linear, or a sparse target set supports linear access with diverging multiplicities. In the latter case (7) in that note bounds the prices after thinning. [The cut tests](check_high_route.txt) include a control where distinct-end linkage would be too small for the separator argument.
+
+To exclude this scenario both alternatives need an upper argument, or a direct contradiction handling them together. Ordinary linkage vanishing alone would still leave the repeated sites. The result is at fixed circuit cost, not a passage from the growing-order statement to every least finite example.
+
 ### The leading implication now needs only one large rigid skeleton
 
 [The arbitrary-degree theorem](general_pole_bound.md) handles arbitrary numbers of high-degree vertices, arbitrary numbers of identifications at serial joins and unbounded depth. Fix B. There is a computable, unevaluated order cutoff \(J_B\) for 2-connected full poles of order below N whose **individual** rigid skeletons all have order at most B. The [physical argument](general_pole_geometry.md) retains actual charges, and [near equality in the price count](general_pole_price.md#what-near-equality-would-require-in-both-parities) supplies both parities where needed. This replaces the cubic even-advance test. The proof still uses the earlier written and computer-assisted detour estimates. [Synthetic checks](check_general_pole.txt) test the nested prices.

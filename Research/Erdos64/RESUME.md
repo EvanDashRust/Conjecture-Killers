@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Distinct high targets or concentrated repeated labels
+
+Read [the fixed-cost access result](work/astra63/high_route_access.md), [proof obligations](work/astra63/ViseClosure.md#what-unbounded-logical-degrees-would-need-to-do) and [the restart handoff](work/astra63/ViseHandoff.md). The count permits repeated endpoints. Its two alternatives and the arbitrary finite minimum still need a contradiction.
+
 ## 27 December UTC · Circuit cost, weighted patches and repeated violations
 
 Read [the latest dependency map](work/astra63/ViseClosure.md#many-slots-must-pass-the-obstruction-down), [the controlled skeleton result](work/astra63/controlled_skeleton.md) and [the restart notes](work/astra63/ViseHandoff.md). A bounded-degree skeleton of growing order must have many slots carrying further failures of the maximizing-route criterion at any fixed threshold. Degree and threshold restrictions remain. No unrestricted resolution is claimed.

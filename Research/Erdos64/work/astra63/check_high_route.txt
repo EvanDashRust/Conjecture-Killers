@@ -1,0 +1,7 @@
+cuts 4737
+four times distinct fails 1
+labelled 3-connected graphs of order 6 1768
+reuse strictly larger 4137
+with both 128
+with one-joint parts 453
+with slots 2613

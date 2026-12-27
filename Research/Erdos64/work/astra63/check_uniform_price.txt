@@ -1,0 +1,52 @@
+H 3-connected cap and internal cycles [3, 5, 6, 7]
+F 3-connected cap and internal cycles [3, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15]
+F tripod (2, 2, 5) ((11, 9, 14), (11, 13, 7), (11, 10, 8, 1, 5, 0))
+F tripod (2, 5, 2) ((4, 2, 14), (4, 3, 1, 8, 12, 7), (4, 6, 0))
+F tripod (5, 2, 5) ((8, 10, 11, 13, 9, 14), (8, 12, 7), (8, 1, 3, 4, 6, 0))
+F tripod (5, 5, 2) ((1, 3, 4, 6, 2, 14), (1, 8, 10, 11, 13, 7), (1, 5, 0))
+Price 2 free F ((0, 0, 0),)
+Rows through cost 1 H/F [12, 6]
+30 base types, price 2 allowance 1 allocations 30 all zero by round 2
+20 base types, price 2 allowance 1 allocations 20 all zero by round 1
+Rows through cost 2 H/F [24, 22]
+30 base types, price 2 allowance 2 allocations 465 all zero by round 2
+20 base types, price 2 allowance 2 allocations 210 all zero by round 2
+Price 4 free F ((0, 0, 0), (1, 1, 3), (1, 1, 4), (1, 2, 2), (1, 3, 1), (1, 4, 1))
+Rows through cost 1 H/F [54, 69]
+30 base types, price 4 allowance 1 allocations 30 all zero by round 6
+20 base types, price 4 allowance 1 allocations 20 all zero by round 6
+Rows through cost 2 H/F [66, 107]
+30 base types, price 4 allowance 2 allocations 465 all zero by round 7
+20 base types, price 4 allowance 2 allocations 210 all zero by round 7
+H matched charge maxima -1 5 6
+F all-active six-type orientation checked
+370 sites, 3-connected base, minimum external cycle 33
+Physical cycle 64 through base sites [1, 22, 23, 6, 5, 18, 17, 0]
+8556 sites, 3-connected base, minimum external cycle 65
+Physical cycle 128 through base sites [1, 4, 11, 268, 263, 269, 477, 139, 135, 126, 134, 310, 9, 3, 0]
+370 price 8 branches 18 bivalents 0 logical edges 27 components 1 physical support 207
+  Lifted logical cycle 8 to physical length 64
+370 price 16 branches 8 bivalents 0 logical edges 12 components 1 physical support 188
+  Lifted logical cycle 4 to physical length 64
+370 price 32 branches 4 bivalents 0 logical edges 6 components 1 physical support 190
+  Lifted logical cycle 4 to physical length 128
+370 first impossible higher price by size for one defect 64
+8556 price 8 branches 620 bivalents 0 logical edges 930 components 1 physical support 7130
+  Lifted logical cycle 16 to physical length 128
+8556 price 16 branches 186 bivalents 0 logical edges 279 components 1 physical support 4371
+  Lifted logical cycle 8 to physical length 128
+8556 price 32 branches 62 bivalents 0 logical edges 93 components 1 physical support 2945
+  Lifted logical cycle 16 to physical length 512
+8556 price 64 branches 4 bivalents 0 logical edges 6 components 1 physical support 382
+  Lifted logical cycle 4 to physical length 256
+8556 price 128 branches 4 bivalents 0 logical edges 6 components 1 physical support 766
+  Lifted logical cycle 4 to physical length 512
+8556 price 256 branches 4 bivalents 0 logical edges 6 components 1 physical support 1534
+  Lifted logical cycle 4 to physical length 1024
+8556 price 512 branches 4 bivalents 0 logical edges 6 components 1 physical support 3070
+  Lifted logical cycle 4 to physical length 2048
+8556 price 1024 branches 4 bivalents 0 logical edges 6 components 1 physical support 6142
+  Lifted logical cycle 4 to physical length 4096
+8556 first impossible higher price by size for one defect 2048
+370 price 64 branches 4 bivalents 2 logical edges 5 components 1 physical support 319
+  Lifted logical cycle 4 to physical length 256

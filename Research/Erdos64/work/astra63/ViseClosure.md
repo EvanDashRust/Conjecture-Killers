@@ -71,6 +71,12 @@ The following updates supersede the earlier statements that only noneffective co
 
 A completed search excluding every M through the computed bound would prove the conjecture. A two-defect witness would still require resolving N. The present program is not practically sized. In parallel pursue an exact finite descent on the two-terminal regions, using real exterior prices and the possible defect.
 
+### Direct extraction and physical subdivisions
+
+The [full-star alternative](direct_star_cutoff.md) now permits an upper search for M without the inner linear programs. For each integer \(s\ge128\) test actual damaged regions through \(2^{s^{10}}\), using no one-defect comparison at or above the candidate's own order. An empty round at s would give \(M\le3s^5\) if M is finite. The proof guarantees eventual emptiness under the old embedded inputs. The [arithmetic checks](check_direct_star.txt) do not evaluate such a round.
+
+The [uniform subdivision tests](uniform_price.md) exclude price two and four as universal consequences of any fixed short-cycle cutoff, even for two allowed donor defects. At eight both published large examples have genuine uniform models. [Route certificates](uniform_routes.json) and [physical replay](check_uniform_price.txt) include actual longer dyadics. A general mechanism producing a uniform donor at some dyadic price is still missing.
+
 ## Recursive finite comparison through every two-terminal piece
 
 At the actual N with a bivalent q, [the connector theorem](rigid_connector_budget.md) starts with **all of \(H-q\)**. Each node splits in series or parallel or gives a simple 3-connected graph opened at one distinguished edge, with a finite series of real two-terminal children on each other edge. The signed comparison records the price of every join. All joins on a string incident to a terminal must be unit edges. The other strings where an identification is possible, together with the sites already high in the skeleton, induce a star forest. A subset retaining enough independent degree contributions would be a strict descent by the Hall test. The [layout controls](check_rigid_connector.txt) use small structural examples.

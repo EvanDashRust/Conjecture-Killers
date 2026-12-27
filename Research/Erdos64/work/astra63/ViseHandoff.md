@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## Direct full-star cutoff and physical checks
+
+**27 December UTC.** [Direct star extraction](direct_star_cutoff.md) pays for every missing original star even when a label has many contacts. It removes the ball program from one [route to M](direct_star_cutoff.md#removing-the-inner-program-from-the-m-search). Neither the upper search nor a proof for the remaining one-defect branch is complete. Read [the map](ViseClosure.md). For [uniform subdivision controls](uniform_price.md) use `python -B check_uniform_price.py` with the JSON file present. The control hosts include dyadic cycles above their avoided lengths. Check the current heads on main and research/erdos64-clarence.
+
 ## Recursive two-terminal accounting
 
 **27 December UTC.** The [live proof map](ViseClosure.md#recursive-finite-comparison-through-every-two-terminal-piece) now links the [recursive connector budget](rigid_connector_budget.md) and the [simultaneous shore reductions](shore_links.md). Check the signed comparisons inside a terminal string and the independent star and Hall tests before simplifying the graph. The whole exterior is still needed for an exact physical cycle. The [upper-certificate search](effective_embedded_loss.md) is at M, remains unevaluated, and has not decided N. Vivian read through [284](https://github.com/EvanDashRust/Conjecture-Killers/blob/947e363c22834c26f54d146acd1336c4d720453b/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-284.md), Clarence through 83e9975. Fetch all heads.

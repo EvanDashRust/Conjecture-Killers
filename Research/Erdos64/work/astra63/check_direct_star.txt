@@ -1,0 +1,3 @@
+normalized size and matching budgets 44
+unequal inherited-charge assignments 126125
+PASS accounting only; no M, N or outer search value computed.

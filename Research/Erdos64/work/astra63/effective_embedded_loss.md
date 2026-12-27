@@ -4,6 +4,8 @@
 
 Use dyadic-free finite simple nonempty graphs. Write N for the least order with minimum degree at least two and at most one bivalent, M for the corresponding order with at most two bivalents, allowing infinity. Then \(M\le N\). The one-defect class is equivalent to failure of the unrestricted conjecture by [doubling at the bivalent](terminal_comparison.md#exact-reduction).
 
+For a [shorter independent extraction](direct_star_cutoff.md#removing-the-inner-program-from-the-m-search) in the M application, one can now use a repeated-label charge for actual lost stars. This removes the linear programs from that application. The general [boundary certificates](boundary_certificate.md) still handle sparse vertex hitting sets.
+
 ## A bounded finite predicate
 
 For \(s=128,129,\ldots\) do the following, starting afresh for that s.

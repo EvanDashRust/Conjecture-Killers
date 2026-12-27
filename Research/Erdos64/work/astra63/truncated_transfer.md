@@ -2,6 +2,8 @@
 
 **Written reduction at main [e7e1c37](https://github.com/EvanDashRust/Conjecture-Killers/commit/e7e1c37b2148ca10e5896acec9bce9e3c7d84e0c), 27 December 2026 UTC.** This combines the induced-host viewpoint of [Vivian 260](https://github.com/EvanDashRust/Conjecture-Killers/blob/e7e1c37b2148ca10e5896acec9bce9e3c7d84e0c/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-260.md), the repeated-neighbor idea of [Fangtang §5](https://hexagonmath.org/pdf/2612.07229v1), and three earlier arguments here. It relies on the written [stable modulus theorem](stable_expander.md) including its [routing proof](prescribed_anchors.md), [two compatible slots](outside_residues.md#two-slots-and-an-actual-shared-label), and [power spokes](nested_power_spokes.md) including its finite check. The conclusion below is **not Lean certified**. The earlier [incidence core argument](incidence_core.md) uses a different definition of qualification.
 
+[Independent review and alternative proof](trunc_review.md), [two-round skeleton](trunc_skeleton.md) and [direct spoke proof](bounded_spoke.md) now give the same transfer without requiring the external sparse edge bound, the general SPQR reduction or a spoke matching table. The stable routing argument remains a written input.
+
 ## Statement
 
 In a finite simple graph G put

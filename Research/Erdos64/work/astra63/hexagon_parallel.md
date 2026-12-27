@@ -124,6 +124,10 @@ In A and B(1) the alternative socket \(2t_1\) is free of all recorded incidences
 
 Finally, if this alternative socket reaches \(x_j\) for \(j\ge24\), compare the circuits from w through v and \(x_2\), along the path to \(x_j\) and back to w. The two ways of going between w and v with different seam bits give opposite parities. Such two edges exist since the w,v contacts in either pattern include a pair of different distance parity on the two sides. The even choice hits by the long-gap calculation with \(g=j-2>21\) and four additional turns. For \(2\le j\le23\), test all choices of the old site, socket and compatible turn. Use the physical search above, now adding the proposed seam from w. The 543 checks in terminal_checks all give a physical dyadic. No alternative exit survives, a contradiction.
 
+## Independent replay
+
+The [independent audit](hexagon_audit.md) and [row comparison](compare_hexagon_checkers.txt) matched the 44,956 configurations by a second algorithm. The second physical search uses the cycle space of the seam graph and compatible socket arcs. The audit also gives an alternative ending, with separate [Lean arithmetic](HexagonAges.lean). The graph theorem remains a written proof with a finite calculation.
+
 ## Reproduction and limits
 
 ~~~sh

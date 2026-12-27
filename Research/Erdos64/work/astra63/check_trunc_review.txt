@@ -1,0 +1,5 @@
+threshold f(n)>6 from 8425; three equal pieces from 2809
+noncrossing maxima for M=1,...,256 powers [0, 0, 2, 9, 22, 46, 91, 180, 359]
+deficit-union controls 2000, equal-mask triples 363
+two-round skeleton controls 4
+finite controls passed

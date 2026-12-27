@@ -1,0 +1,5 @@
+Shapes agree. All physical tests agree row by row.
+five-direct placements 16446 remaining 0
+four-direct placements 22086 remaining 888
+fresh placements 6424 remaining 0
+Near alternate domains agree. All 543 have independent physical witnesses.

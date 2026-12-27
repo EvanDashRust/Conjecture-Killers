@@ -1,0 +1,15 @@
+Even direct ordinary misses (age, old twos, terminal angle, landing angle) [(1, 0, 1, 3), (2, 0, 1, 1), (2, 1, 2, 3)]
+Even x1-alternate misses (age, old twos, landing angle) [(2, 0, 3)]
+Joint even misses at positive gaps, extra count 4 [3, 9]
+Joint even misses at positive gaps, extra count 5 [2, 8]
+Fourfold links surviving two-edge test, all ruled out physically 288
+Fresh center types 36 groupings 111
+Fresh placements, all ruled out physically 6424
+Five-direct, all ruled out physically 16446
+Four-direct filters in preference-first order [('physical', 21198), ('preference', 822), ('remain', 32), ('replace', 4), ('reverse', 30)]
+Unoptimized terminal families [('consecutive', 664), ('short', 12), ('two apart', 212)]
+One-step terminal seam replacement blocks a w-v alternate in every row.
+Short-family old alternates, lifted checks 208
+Terminal rows through age cap, up to reflection 16
+Near family x1-to-old closures, all excluded 46
+All independent assertions passed.

@@ -21,6 +21,8 @@
 | [`check_chevalley_upgrades.py`](check_chevalley_upgrades.py) · [`.txt`](check_chevalley_upgrades.txt) | Standalone `1,260+`-case deterministic verifier for `CW-0`, `CW-1`, ASTRA comparison, linear pocket upgrades, and 2-core leaf-peeling |
 | [`certified_bounds.md`](certified_bounds.md) | Certified summary of exact `M >= 32`, `bin_tour` $K_{3,5}=0 \implies (1.3512+o(1))n^{5/3}$, `signed_graph_cover` 4-section audit + Block-Activation Theorem, NB-16 6-topology classification, and exact `Fraction`-certified girth-$g$ spectral bounds |
 | [`check_spectral_girth.py`](check_spectral_girth.py) · [`nb16_meta.json`](nb16_meta.json) · [`.txt`](check_spectral_girth.txt) | Exact `Fraction` Chebyshev + degree-3 Taylor branch-and-bound verifier for General Girth-$g$ Nonbacktracking Spectral Bounds |
+| [`small_core_closures.md`](small_core_closures.md) | **Track 1 (Option B):** effective-contact identity, linear/uncapped pocket upgrades, pure-$M_{\ge 3}$ closure, universal 2-core $b\le k$ 2-connectivity, anti-absorption, $b=2,3$ qualifying cut-vertex classifications, edge-minimal $H/C$ bounds, complement qualification, Hub-or-Macroscopic-Packing Dichotomy, **`CW-2`** ($7 \le \|U\| \le M-1 \implies m_2+2m_{\ge 3}\le 2\|U\|-4$, closing all $a_1+a_2\le 2$ pockets through $u=16$), and ring obstruction analysis |
+| [`check_small_core_closures.py`](check_small_core_closures.py) · [`.txt`](check_small_core_closures.txt) | Deterministic adversarial checker for all Track 1 theorems (`0`-byte diff replay, seed `20261227`) |
 | [`astra_replays.txt`](astra_replays.txt) | Deterministic replay verification receipt for all 9 active-frontier `astra63/` Python checkers |
 
 ## Reproducing All Receipts (Zero `__pycache__/`, Exact 0-Byte Diff)
@@ -30,10 +32,10 @@ cd Research/Erdos64/work/clarence
 PYTHONDONTWRITEBYTECODE=1 python3 -B audit_truncated_transfer.py | diff -u audit_truncated_transfer.txt -
 PYTHONDONTWRITEBYTECODE=1 python3 -B check_chevalley_upgrades.py | diff -u check_chevalley_upgrades.txt -
 PYTHONDONTWRITEBYTECODE=1 python3 -B check_spectral_girth.py | diff -u check_spectral_girth.txt -
+PYTHONDONTWRITEBYTECODE=1 python3 -B check_small_core_closures.py | diff -u check_small_core_closures.txt -
 ```
 
 ## Scope & Status
-- Checkpoint 1 (Option A) delivers reproducible Python/exact-`Fraction` audits, proofs, and receipts — **not** Lean 4 certification of the full campaign.
-- Follow-up work on this branch (`research/erdos64-clarence`) is targeting:
-  - **Track 1 (Option B):** small-core / large-host loophole closures using `CW-1` linear pocket bounds and `CW-0`.
-  - **Track 2 (Lean 4):** Lean `v4.38.0-rc1` + Mathlib `59eeb892` formalization and fresh kernel replay of `CW-0`, `CW-1`, linear pocket upgrades, and modular lemmas from `truncated_transfer.md` / `stable_expander.md` / `nested_power_spokes.md` / `bounded_spoke.md`.
+- **Checkpoint 1 (Option A):** reproducible audits, `CW-0`/`CW-1` upgrades, and certified bounds.
+- **Checkpoint 2 (Track 1 / Option B):** small-core / large-host closures, **`CW-2`**, and Hub-or-Macroscopic-Packing Dichotomy (written proofs + adversarial Python controls).
+- **In progress (Track 2 / Lean 4):** Lean `v4.38.0-rc1` + Mathlib `59eeb892` formalization and fresh kernel replay of `CW-0`, `CW-1`, linear pocket upgrades, edge-minimal bounds, minimal $b\le 2$ 2-connectivity, and modular lemmas from `truncated_transfer.md` / `stable_expander.md` / `nested_power_spokes.md` / `bounded_spoke.md`.

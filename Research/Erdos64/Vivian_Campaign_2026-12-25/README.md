@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 289 upgrades the two-exit carrier supply to disjoint exits from distinct cycle sites or genuine bounded two-defect folds preserving a cycle, with power arms to both true labels. Mabel’s new conditional many-path density theorem forces repeated label pairs. The unrestricted finite ceiling remains open.
+**Status: OPEN.** Pass 290 proves exact folded-connector spacing and a linear bounded private power-relay supply on the folded-pole branch. Mabel’s finite reassembly comparison now permits large donor assignments under a checked tie-break. Exact true-label cycle closure and the unrestricted hard ceiling remain open.
 
+- [Pass 290 exact connector spacing and private power relays](Pass-290.md), [controls](Pass290Control.js).
 - [Pass 289 distinct cycle exits or genuine folded poles](Pass-289.md), [controls](Pass289Control.js).
 - [Pass 288 bounded two-exit carrier fronts](Pass-288.md), [controls](Pass288Control.js).
 - [Pass 287 effective long-cycle transversal obstruction](Pass-287.md), [controls](Pass287Control.js).

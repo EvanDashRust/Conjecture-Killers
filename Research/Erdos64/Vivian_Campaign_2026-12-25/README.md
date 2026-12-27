@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 292 gives two incidence quotients preserving the one-defect exclusion and a numerical fixed-child bound for the saturated root ladder. Nonsaturated quotients and the unrestricted ceiling remain open.
+**Status: OPEN.** Pass 293 classifies the saturated simple quotient as a triangle strip, restricts all triangle clusters, and gives an explicit fixed-child ceiling for the all-nonbare saturated branch using real path flips. Mixed and nonsaturated cases remain open.
 
+- [Pass 293 triangle strips, physical flip intervals and all-nonbare ceiling](Pass-293.md), [controls](Pass293Control.js).
 - [Pass 292 two incidence quotients and saturated ladder ceiling](Pass-292.md), [controls](Pass292Control.js).
 - [Pass 291 exact tree budget and power arms at every relay outlet](Pass-291.md), [controls](Pass291Control.js).
 - [Pass 290 exact connector spacing and private power relays](Pass-290.md), [controls](Pass290Control.js).

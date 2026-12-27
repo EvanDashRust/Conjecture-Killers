@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 297 localizes the density-deficit bound to arbitrary marker-free regions, removing expensive bridge-slot costs by O(boundary) group deletions. A local hereditary density gap follows at fixed circuit mean; the unrestricted cyclic case remains open.
+**Status: OPEN.** Pass 298 supplies the companion left density gap in actual true rigid nodes: bounded-degree retained regions with sparse damage force excess degree linear in size at fixed circuit constants, even with unbounded exterior degree. No universal ceiling.
 
+- [Pass 298 bounded-degree frame and conditional left density gap](Pass-298.md), [controls](Pass298Control.js).
 - [Pass 297 hereditary local density gap and bridge-price clipping](Pass-297.md), [controls](Pass297Control.js).
 - [Pass 296 uniform gap below edge saturation](Pass-296.md), [controls](Pass296Control.js).
 - [Pass 295 linear contraction bound and power-sized strip hub](Pass-295.md), [controls](Pass295Control.js).

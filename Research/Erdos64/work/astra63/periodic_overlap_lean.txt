@@ -1,0 +1,9 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+PeriodicOverlap.lean
+'Erdos64.PeriodicOverlap.phaseBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.PeriodicOverlap.manyDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.PeriodicOverlap.largeMenu' depends on axioms: [propext, Quot.sound]
+'Erdos64.PeriodicOverlap.finiteBox' depends on axioms: [propext, Quot.sound]
+'Erdos64.PeriodicOverlap.accounting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.PeriodicOverlap.noCore' depends on axioms: [propext, Quot.sound]
+'Erdos64.PeriodicOverlap.remainder' depends on axioms: [propext, Quot.sound]

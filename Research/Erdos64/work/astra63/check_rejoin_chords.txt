@@ -1,0 +1,5 @@
+Both physical crossing menus [5, 6]
+Interlacing changes 8
+Short circuit misses 2199 exceptional types 1
+Worst-bound star trials 15460
+Exact progress and rounding checks through 4095

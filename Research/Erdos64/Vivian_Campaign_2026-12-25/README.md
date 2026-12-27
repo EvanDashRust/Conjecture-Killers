@@ -4,6 +4,7 @@
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
 - [Pass 247 written argument](Pass-247.md), [finite replay](ClusterCoverage247.js), [receipts](ClusterCoverage247Results.json).
+- [Pass 247 addendum: adjacent triangle runs](Pass-247-Addendum.md), [finite replay](AdjacentTriangles247.js), [receipts](AdjacentTriangles247Results.json).
 - [Pass 246 written argument](Pass-246.md), [finite replay](GappedMenus246.js), [receipts](GappedMenus246Results.json).
 - [Pass 245 written argument](Pass-245.md), [finite replay](BridgeColor245.js), [receipts](BridgeColor245Results.json).
 - [Pass 244 written argument](Pass-244.md), [finite replay](EulerCarrier244.js), [receipts](EulerCarrier244Results.json).

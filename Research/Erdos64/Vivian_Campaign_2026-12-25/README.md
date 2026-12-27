@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof or counterexample. Pass 271 locates an integral-factor obstruction in a strict subcubic two-defect region: incompatible residual edges expose genuine defect-free cyclic 3/5-edge shores. At the actual subcubic two-defect minimum a fixed r-edge matching including its marked cap edge extends unless there is a cyclic shore of boundary ≤4r−3, or the order is at most 2^(2r−1)−2r. The r=3 threshold is 26; the principal numerical lower bound is M3≥36. Written graph proofs, Lean-checked exact arithmetic and independent matching/physical projection controls. Dyadic-length closure remains open.
+**Status: OPEN.** No unrestricted proof or counterexample. Pass 272 establishes that strict two-defect regions of arbitrary degree have at most three components after three-site deletion and at most four after four-site deletion. Equality forces rigid physical three-port caps. At actual least order two free caps on three separator labels must share a port-pair with exact dyadic shift tests 2 and 3 while shift 4 is forbidden; a four-site triple-free cap permits at most one double payment at its full label. Lean-checked count/price combinatorics and independent synthetic controls. Global cycle-length alignment remains open.
 
+- [Pass 272 three-/four-vertex separator bounds and exact connector tests](Pass-272.md), [Lean and finite controls](Lean272/).
 - [Pass 271 integral cycle-cover compatibility and bounded physical shore obstructions](Pass-271.md), [Lean and finite controls](Lean271/).
 - [Pass 270 strict cubic CW capacity and two-defect mixed cut reserve](Pass-270.md), [Lean and finite controls](Lean270/).
 - [Pass 269 mixed directed factor prescriptions and exact two-defect tight cuts](Pass-269.md), [Lean and finite controls](Lean269/).

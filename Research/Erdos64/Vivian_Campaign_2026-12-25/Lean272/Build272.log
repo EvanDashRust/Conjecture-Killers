@@ -1,0 +1,14 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+VivianSeparator272.lean:163:16: warning: unused variable `hb`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+VivianSeparator272.lean:163:27: warning: unused variable `hc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+VivianSeparator272.lean:165:20: warning: unused variable `h4`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'Vivian272.four_free_charge' depends on axioms: [propext, Quot.sound]
+'Vivian272.three_free_no_leaf_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vivian272.two_charged_union' depends on axioms: [propext, Quot.sound]
+'Vivian272.subcubic_component_bound' depends on axioms: [propext, Quot.sound]
+'Vivian272.four_rows_gate' depends on axioms: [propext, Quot.sound]
+'Vivian272.pair_hit_intersection' depends on axioms: [propext]
+Lean exit: 0

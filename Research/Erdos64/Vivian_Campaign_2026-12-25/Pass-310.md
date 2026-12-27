@@ -111,3 +111,15 @@ Consequently the uncounted W-midpoints in Pass 309 can, for each fixed R, be res
 * 12,000 seed-generated capped graphs, 1,282 passing literal 3-connectivity test, 537,903 complete s,t paths enumerated. Selected maximum-weight shortest tie paths gave 1,551 off-path components; 79 all-contact single-interval cases, 261 positive attachments of which 43 narrow and 218 broad; 271 positive chords between distinct exact intervals. The exact/non-anchor assertions pass. These controls contain arbitrary integer weights and positive surrogate lengths; no simulated expanded physical host is claimed.
 
 [Mabel 69297e8](https://github.com/EvanDashRust/Conjecture-Killers/tree/69297e84f5cc786c83a8a959975ac6d35f89bef2/Research/Erdos64/work/astra63) remains the two-shift length-three proof. [Eastern 55ced8d](https://github.com/EvanDashRust/Conjecture-Killers/tree/55ced8de339b97fe1ba9069918c8357455269cb4/Research/Erdos64/work/eastern_front) keeps written 1448/775 and full Lean 17/9; 28/15 remains conditional on the high-arity loss. [Clarence 83e9975](https://github.com/EvanDashRust/Conjecture-Killers/tree/83e99751b8085c296490ca4aa04f5306bbf27ccf/Research/Erdos64/work/clarence) unchanged at the start and mid-pass checks. No new unrestricted numerical jaw is asserted. The one-ended untagged case still requires actual linear overhead for modulus four or another global transfer, and the tagged finite-block case remains independent.
+
+## Addendum — Retain the exact local Eastern menu constant
+
+A supplementary campaign audit, independently checked against Eastern's [Separated, §§2–4](https://github.com/EvanDashRust/Conjecture-Killers/blob/55ced8de339b97fe1ba9069918c8357455269cb4/Research/Erdos64/work/eastern_front/menus/Separated.md), preserves the existing graph steps and sharpens a rounded local coefficient. In that theorem the independent menus all contain a common dyadic factor times {5,6,7,8}. In the nonempty 2-core let u,e_0 be order and size, m≥u/3 the maximum matching size, and b the independence number of its triangle-free conflict graph J. Eastern has e_0≤2u−2−b. Consequently the same conflict count gives |E(J)|≤e_0−2(u−2m)−m≤3m−b−2. Keep the affine Shearer slope s=f(5)−f(6)=1941/81770 and f(6)=2000/8177 exactly. Then b≥m f(6)+s(2b+4), so
+
+    b ≥ (625/2434)m + 1941/19472.
+
+It follows that e_0≤(13979/7302)u−2−1941/19472. Adding back each noncore site at a cost of at most one edge and using 13979/7302>1 gives, for v terminals and a nonempty core,
+
+    |E(A)| ≤ (13979/7302)v − 2 − 1941/19472.
+
+A forest separately satisfies |E(A)|≤v−1 for v>0. The coefficient 13979/7302=1.9144 improves 23/12=1.9167 in the original restricted menu theorem and its six-row application. Fractions recomputed exactly; no altered structural premise, Lean replay, or transfer to the high-arity loss is claimed. This is not a new global density jaw.

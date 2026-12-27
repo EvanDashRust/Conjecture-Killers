@@ -89,7 +89,7 @@ At every exceptional clean single with $r>0,X>0$, designate one X and put $\eta_
 
 ## 3. Deletions with two requests
 
-An exterior $L_1$ contact of a single owner lies at an X site of some other group. Call it eligible if it supplies a target, or if it is designated in Section 2. Any such site is on a clean component of positive remainder, so one request there to avoid the site at triple ends preserves the entire base count. Two eligible sites of the same group can occur only on a target in $N$ with distinct suppliers. Designation at an $L_2$ site makes no request possible there, and still removes one X from the count of ineligible $L_1$ contacts.
+An exterior $L_1$ contact of a single owner lies at an X site of some other group. Call it eligible if it lies outside $\mathcal R$, or if it is designated in Section 2. In particular this includes a single X of a five-site group in $L_*$ as well as the X sites of the targets. Any such site is on a clean component of positive remainder, so one request there to avoid the site at triple ends preserves the entire base count. By the table in [Transfer](Transfer.md#2-the-groups-at-equality) and its word list, two eligible sites of the same group can occur only on a target in $N$ with distinct suppliers. Designation at an $L_2$ site makes no request possible there, and still removes one X from the count of ineligible $L_1$ contacts.
 
 Use the following candidates.
 

@@ -1,0 +1,7 @@
+R2 sizes at deficit three [1, 1, 1, 1, 1, 1, 3]
+R4 sizes at deficit three [1, 1, 1, 1, 1, 1, 1, 3, 3, 7]
+R5 sizes at deficit three [1, 1, 1, 1, 1, 1, 1, 3, 7]
+Reversed double switches 8
+Local returns and last triangle checked
+Central track changes to a different L 6
+Sample coefficient margin 177530

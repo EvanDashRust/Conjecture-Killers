@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Finite sides and grouped entrances
+
+[Single-site condition](work/astra63/finite_side_entry.md), [grouped paths](work/astra63/grouped_entrances.md), and [finite-block calculation](work/astra63/finite_cells.md). [Map](work/astra63/ViseClosure.md#what-is-now-known-in-finite-blocks) and [restart](work/astra63/ViseHandoff.md). The all-block application needs the additional hypotheses listed there.
+
 ## 27 December UTC · Tagged infinite blocks eliminated under the written inputs
 
 [The exclusion](work/astra63/tagged_infinite_block.md) and [audit](work/astra63/later_root_audit.md). [Live map](work/astra63/ViseClosure.md#a-large-successful-side-rules-out-every-infinite-block) distinguishes the two remaining events and the finite minimum. [Restart](work/astra63/ViseHandoff.md). Open.

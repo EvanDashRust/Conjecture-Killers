@@ -360,6 +360,10 @@ Next prove the contradiction in the retained law, accounting for large successfu
 
 In the resulting reached logical law there are two surviving events. One has a large success visible somewhere and **all** blocks finite. The other has **no** visible success whose physical maximum tends to infinity. Finite maxima in the latter law need not have a common bound or a finite mean. The tag is an assertion about the original reference attachments, not a size bound on an arbitrary later component. The proof uses the changing tests, not the full arbitrary-access size result. A contradiction for both events would still be a growing fixed-slot theorem and would not alone decide a finite minimum.
 
+### What is now known in finite blocks
+
+The [single-site test](finite_side_entry.md) gives a successful joint fold at sites with no exact mate or with one unavailable as an exterior entry. The [grouped-entrance argument](grouped_entrances.md) recovers physically disjoint variable passages from disjoint paths in the grouped graph at a factor of the footprint bound. The reverse implication fails for two hexagons. [Signed images on finite cells](finite_cells.md) give a contradiction for a stationary two-ended exact string under the listed decoration and compatibility tests. Those hypotheses are still necessary for this application. In particular an arbitrary finite pendant at a site with an available exact mate has not been classified by the single-site test. Higher branching and varying turns require further work.
+
 ## The smallest remaining implications in this approach
 
 | Input now available | Needed to turn it into a contradiction | Status or adverse example |

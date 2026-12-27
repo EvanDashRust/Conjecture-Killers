@@ -1,0 +1,26 @@
+length 3 words 13 pair tests 42 remaining 4
+  2 VR VW
+  2 VW RW
+  2 RV WV
+  2 WV WR
+length 5 words 62 pair tests 297 remaining 2
+  1 RVWR RVWR
+  1 RWVR RWVR
+length 6 words 182 pair tests 1920 remaining 5
+  2 VVVDW VVVDW
+  2 VVVDW VWVDW
+  2 WDVVV WDVVV
+  2 WDVVV WDVWV
+  2 WVRVW WVRVW
+length 7 words 160 pair tests 1071 remaining 1
+  1 WVRRVW WVRRVW
+length 9 words 168 pair tests 460 remaining 0
+length 10 words 617 pair tests 2609 remaining 0
+length 11 words 79 pair tests 42 remaining 0
+length 12 words 583 pair tests 1543 remaining 5
+  2 RWVRWVRWRVW RWVRWVRWRVW
+  2 WDVRWDVWVDW WDVRWDVWVDW
+  2 WDVWVDVWVDW WDVWVDVWVDW
+  2 WDVWVDWRVDW WDVWVDWRVDW
+  2 WVRWRVWRVWR WVRWRVWRVWR
+length 14 words 188 pair tests 247 remaining 0

@@ -1,0 +1,6 @@
+multiple required 2523
+self-return families 477
+terminal routes 224218
+walk families 5266
+All recoveries verified
+Two-hexagon cycles [5, 6, 9, 13] terminal lengths [5, 5, 8, 12] grouped [2]

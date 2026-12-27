@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## Possible entrances in finite blocks
+
+**27 December UTC.** [Scope and gaps](ViseClosure.md#what-is-now-known-in-finite-blocks), [site test](finite_side_entry.md), [packing and countermodel](grouped_entrances.md) and [conditional exact-string test](finite_cells.md). Use `python -B check_grouped_entrances.py` and `python -B check_finite_cells.py`. See also the [tagged-block checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/2dc80c2876a838dc774677588875e0a1bb4b2171) and [audit](later_root_audit_extra.md). For the separation of existing unweighted results from length-restricted turns see [the Williams reference](moving_roots.md#relation-to-prescriptions-without-a-length-requirement). Open.
+
 ## Tagged infinite blocks excluded
 
 **27 December UTC.** [The claim](tagged_infinite_block.md), [two contractions at a prescribed site](later_root_cut.md), [audit](later_root_audit.md) and [live map](ViseClosure.md#a-large-successful-side-rules-out-every-infinite-block). For local controls use the five checks in [the access checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/598044b0dc348bdcd8f97784008b88517318dcf1). There is no formal proof of the limiting statements. Next attack the all-finite-block law with a tag, and the untagged law without assuming a deterministic arm bound. The independent [finite direction](https://github.com/EvanDashRust/Conjecture-Killers/commit/465ba06f98aedfafb4bc53d0822783abb2265ca7) remains open.

@@ -16,6 +16,10 @@ More generally allow \(G[S]\) to be a matching plus isolated vertices, with ever
 
 The proof first gives a coefficient one in the nonuniform word test. A parity in a scalar alphabet, or the final simplicity repair keeping every exceptional length fixed, is not asserted. The [two-star control](two_stars.md) distinguishes the scalar obstruction with extra leaves.
 
+### Relation to prescriptions without a length requirement
+
+Justin Williams's [*Separating marked vertices in minimum path decompositions*](https://gallaiatlas.com/papers/odd-shores/) gives an unweighted simultaneous prescription for centers at distance at least three when all other sites are odd. The result here concerns the indicated power-related length list and its exception budget at the stated spacing. No priority claim is made for prescribing turns alone.
+
 ## The path sum with designated roots
 
 For a graph K and a subset R of its sites of degree at most two, let

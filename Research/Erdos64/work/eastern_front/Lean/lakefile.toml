@@ -1,0 +1,10 @@
+name = "eastern_front"
+defaultTargets = ["Eastern"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "59eeb892afd065d2c2235b764388c2ea2f47e00b"
+
+[[lean_lib]]
+name = "Eastern"

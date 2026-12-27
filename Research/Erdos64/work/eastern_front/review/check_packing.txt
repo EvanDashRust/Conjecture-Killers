@@ -1,0 +1,7 @@
+path contact: 10800
+reserved path endpoint: 240
+cycle contact: 10797
+remainder vector: 15
+feasible witness count: 195
+C11 possible attachment pattern: 89
+PASS for positive remainders through s=180

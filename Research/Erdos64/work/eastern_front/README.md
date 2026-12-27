@@ -1,0 +1,15 @@
+# Eastern Front · Erdős–Gyárfás
+
+**Open.** Suppose that a nonempty finite simple graph of minimum degree at least three with no power-of-two simple cycle exists. Minimize its order $n$ first and its size $e$ second, over all such graphs.
+
+**Written result.** [Alice's argument, reviewed and completed](review/AliceAudit.md) gives
+$$
+ 3n/2\le e\le 17n/9.
+$$
+If there are at least two vertices of degree at least four, the stronger integer bound $9e+23\le17n$ holds. The exact identity in that file describes how much slack each of seven quantities contributes. The coefficient improves the [earlier $19/10$ proof](../reviewer/least_density.md), independently checked in the last section. The argument leaves the cubic case open.
+
+* [Dependencies and comparison classes](Dependencies.md)
+* [Reproduction and scope of verification](Verification.md)
+* [Restart notes](Handoff.md)
+
+Credit for the proposed $17/9$ argument goes to Alice. The underlying two-edge projection is also in Ducoffe–Dumitru, Lemma 3.5. The earlier campaign proof uses a second projection with three consecutive cubic vertices. The new choices assign witnesses to positive remainders, protect a contact at a double witness, and route through unused cubic vertices with no high neighbor.

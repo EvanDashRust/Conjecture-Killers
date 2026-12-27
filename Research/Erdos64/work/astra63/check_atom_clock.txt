@@ -1,0 +1,5 @@
+normalized labelled atoms 4 cubic 1 3-connected 1 even pair tests 15 third cut tests 12 physical step tests 12
+normalized labelled atoms 6 cubic 7 3-connected 7 even pair tests 252 third cut tests 144 physical step tests 54
+normalized labelled atoms 8 cubic 553 3-connected 480 even pair tests 31680 third cut tests 13536 physical step tests 4608
+three-center color controls 80 reflection overlaps 28741 integer holes 8010
+cap identities with two fixed contacts 200704

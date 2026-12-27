@@ -87,6 +87,20 @@ For the original minimum, [the forest of shores](shore_forest.md) uses a further
 
 ## Current finite forcing and the outstanding alternatives
 
+### Rank is no longer the controlling condition
+
+Use [the order theorem for bounded atoms](atom_bound.md). For **any** prescribed \(B\ge4\), there is a computable, unevaluated \(F_B\) such that at either finite order minimum
+\[
+                         n\le F_B(1+k+v_B).
+\]
+Here k counts distinct high-degree vertices in that host. The term \(v_B\) counts disjoint bounded physical 2-connected two-port bodies, all sites cubic in the host. Each has a simple root atom of more than B vertices, and all its proper descendant atoms have order at most B. The atoms belong to the marker decomposition. There is no rank bound anywhere in this result.
+
+The proof first gets [asymptotic half-density of terminal prices](atom_density.md), uses [three reflections](atom_rail.md) and [the layer clock](atom_clock.md) to exclude linear height on a maximizing route, then uses [a multiplicative detour margin](ordinary_margin.md) with its [audit](ordinary_review.md) to close an actual top-atom cycle. The [bounded tests](check_atom_clock.txt) cover the arithmetic and small marked graphs. The termination argument uses all listed written and computer-assisted dependencies.
+
+**Remaining implications.** Even in the cubic case this does not bound the orders of the simple atoms. The skeleton alone can have virtual edges, and its actual cycles use the orders and prices of their respective expansions. In the other alternative k itself can be large. A proof through this coverage theorem still needs control of these alternatives and a finite conclusion at the original minimum. The preceding results on rank and the series/parallel calculation at arbitrary degree remain useful for those two tasks respectively.
+
+### Earlier rank bounds
+
 For either the [one-defect minimum N](anchored_application.md) or the [unrestricted minimum m](unrestricted_anchor.md), and for each specified integer rank \(r\ge0\), write n for the chosen order. There is now a computable, unevaluated \(F_r\) with
 \[
                         n\le F_r(1+k+u_r).

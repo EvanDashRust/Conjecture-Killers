@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Arbitrary branching with bounded cubic atom order
+
+Use [the new finite bound](work/astra63/atom_bound.md) and [remaining obligations](work/astra63/ViseClosure.md#rank-is-no-longer-the-controlling-condition). Large rank by itself no longer pays for a large example. The tests still permit many high-degree sites or large simple skeletons with expanded slots. The constants are unevaluated and the unrestricted question is open. See [the restart record](work/astra63/ViseHandoff.md) and fetch all three heads.
+
 ## 27 December UTC · All adjacent dipoles can be contracted for the rank test
 
 Read [series and parallel coverage](work/astra63/series_rank.md), [current proof obligations](work/astra63/ViseClosure.md#removing-arbitrary-series-and-parallel-combinations) and [restart notes](work/astra63/ViseHandoff.md). The bound uses a written termination proof with no numerical exhaustion. In the genuine-defect branch with arbitrary degrees the next bottleneck is at the first rigid pieces, including their entire expansions. No unrestricted proof or counterexample yet.

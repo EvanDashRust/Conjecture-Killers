@@ -1,0 +1,8022 @@
+{
+  "leaf": {
+    "records": [
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 12,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 2,
+        "shortenings": 0,
+        "D": 16,
+        "low": 13,
+        "high": 31,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 13,
+        "high": 30,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 13,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 12,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 12,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 15,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 2,
+        "shortenings": 0,
+        "D": 16,
+        "low": 12,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 13,
+        "high": 30,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 11,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 13,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 2,
+        "shortenings": 0,
+        "D": 16,
+        "low": 13,
+        "high": 31,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 14,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 11,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 11,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 11,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 2,
+        "shortenings": 0,
+        "D": 16,
+        "low": 11,
+        "high": 30,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 12,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 14,
+        "high": 33,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 2,
+        "shortenings": 0,
+        "D": 16,
+        "low": 13,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 12,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 12,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 2,
+        "shortenings": 0,
+        "D": 16,
+        "low": 11,
+        "high": 30,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 13,
+        "high": 33,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 12,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 2,
+        "shortenings": 0,
+        "D": 16,
+        "low": 13,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 14,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 13,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 11,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 14,
+        "high": 30,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 11,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 13,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 13,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 11,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 2,
+        "shortenings": 0,
+        "D": 16,
+        "low": 12,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 14,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 15,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 2,
+        "shortenings": 0,
+        "D": 16,
+        "low": 14,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 2,
+        "shortenings": 0,
+        "D": 16,
+        "low": 13,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "fixture": "three separating groups",
+        "kind": "detached",
+        "N": 7,
+        "aux": 28,
+        "bridgeCount": 3,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 21,
+          "internal": 21,
+          "positives": 3,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 13,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "central leaf",
+        "kind": "central",
+        "N": 5,
+        "aux": 20,
+        "bridgeCount": 1,
+        "leafOrder": 11,
+        "removed": 1,
+        "partial": 0,
+        "tutteChecks": 1024,
+        "certificate": {
+          "external": 15,
+          "internal": 15,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 1,
+        "D": 16,
+        "low": 13,
+        "high": 33,
+        "modules": 2
+      },
+      {
+        "fixture": "central leaf",
+        "kind": "central",
+        "N": 5,
+        "aux": 20,
+        "bridgeCount": 1,
+        "leafOrder": 11,
+        "removed": 1,
+        "partial": 0,
+        "tutteChecks": 1024,
+        "certificate": {
+          "external": 15,
+          "internal": 15,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 1,
+        "D": 16,
+        "low": 12,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "central leaf",
+        "kind": "central",
+        "N": 5,
+        "aux": 20,
+        "bridgeCount": 1,
+        "leafOrder": 11,
+        "removed": 1,
+        "partial": 0,
+        "tutteChecks": 1024,
+        "certificate": {
+          "external": 15,
+          "internal": 15,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 1,
+        "D": 16,
+        "low": 14,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "fixture": "central leaf",
+        "kind": "central",
+        "N": 5,
+        "aux": 20,
+        "bridgeCount": 1,
+        "leafOrder": 11,
+        "removed": 1,
+        "partial": 0,
+        "tutteChecks": 1024,
+        "certificate": {
+          "external": 15,
+          "internal": 15,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 5,
+        "initialTrail": 3,
+        "shortenings": 0,
+        "D": 32,
+        "low": 18,
+        "high": 47,
+        "modules": 3
+      },
+      {
+        "fixture": "central leaf",
+        "kind": "central",
+        "N": 5,
+        "aux": 20,
+        "bridgeCount": 1,
+        "leafOrder": 11,
+        "removed": 1,
+        "partial": 0,
+        "tutteChecks": 1024,
+        "certificate": {
+          "external": 15,
+          "internal": 15,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 1,
+        "D": 16,
+        "low": 12,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "fixture": "central leaf",
+        "kind": "central",
+        "N": 5,
+        "aux": 20,
+        "bridgeCount": 1,
+        "leafOrder": 11,
+        "removed": 1,
+        "partial": 0,
+        "tutteChecks": 1024,
+        "certificate": {
+          "external": 15,
+          "internal": 15,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 1,
+        "D": 16,
+        "low": 11,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "central leaf",
+        "kind": "central",
+        "N": 5,
+        "aux": 20,
+        "bridgeCount": 1,
+        "leafOrder": 11,
+        "removed": 1,
+        "partial": 0,
+        "tutteChecks": 1024,
+        "certificate": {
+          "external": 15,
+          "internal": 15,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 5,
+        "initialTrail": 3,
+        "shortenings": 0,
+        "D": 32,
+        "low": 17,
+        "high": 47,
+        "modules": 3
+      },
+      {
+        "fixture": "central leaf",
+        "kind": "central",
+        "N": 5,
+        "aux": 20,
+        "bridgeCount": 1,
+        "leafOrder": 11,
+        "removed": 1,
+        "partial": 0,
+        "tutteChecks": 1024,
+        "certificate": {
+          "external": 15,
+          "internal": 15,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 1,
+        "D": 16,
+        "low": 14,
+        "high": 33,
+        "modules": 2
+      },
+      {
+        "fixture": "central leaf",
+        "kind": "central",
+        "N": 5,
+        "aux": 20,
+        "bridgeCount": 1,
+        "leafOrder": 11,
+        "removed": 1,
+        "partial": 0,
+        "tutteChecks": 1024,
+        "certificate": {
+          "external": 15,
+          "internal": 15,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 5,
+        "initialTrail": 3,
+        "shortenings": 0,
+        "D": 32,
+        "low": 19,
+        "high": 50,
+        "modules": 3
+      },
+      {
+        "fixture": "central leaf",
+        "kind": "central",
+        "N": 5,
+        "aux": 20,
+        "bridgeCount": 1,
+        "leafOrder": 11,
+        "removed": 1,
+        "partial": 0,
+        "tutteChecks": 1024,
+        "certificate": {
+          "external": 15,
+          "internal": 15,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 1,
+        "D": 16,
+        "low": 12,
+        "high": 30,
+        "modules": 2
+      },
+      {
+        "fixture": "central leaf",
+        "kind": "central",
+        "N": 5,
+        "aux": 20,
+        "bridgeCount": 1,
+        "leafOrder": 11,
+        "removed": 1,
+        "partial": 0,
+        "tutteChecks": 1024,
+        "certificate": {
+          "external": 15,
+          "internal": 15,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 1,
+        "D": 16,
+        "low": 13,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "central leaf",
+        "kind": "central",
+        "N": 5,
+        "aux": 20,
+        "bridgeCount": 1,
+        "leafOrder": 11,
+        "removed": 1,
+        "partial": 0,
+        "tutteChecks": 1024,
+        "certificate": {
+          "external": 15,
+          "internal": 15,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 1,
+        "D": 16,
+        "low": 12,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "central leaf",
+        "kind": "central",
+        "N": 5,
+        "aux": 20,
+        "bridgeCount": 1,
+        "leafOrder": 11,
+        "removed": 1,
+        "partial": 0,
+        "tutteChecks": 1024,
+        "certificate": {
+          "external": 15,
+          "internal": 15,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 5,
+        "initialTrail": 3,
+        "shortenings": 0,
+        "D": 32,
+        "low": 19,
+        "high": 51,
+        "modules": 3
+      },
+      {
+        "fixture": "central leaf",
+        "kind": "central",
+        "N": 5,
+        "aux": 20,
+        "bridgeCount": 1,
+        "leafOrder": 11,
+        "removed": 1,
+        "partial": 0,
+        "tutteChecks": 1024,
+        "certificate": {
+          "external": 15,
+          "internal": 15,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 5,
+        "initialTrail": 3,
+        "shortenings": 0,
+        "D": 32,
+        "low": 19,
+        "high": 50,
+        "modules": 3
+      },
+      {
+        "fixture": "central leaf",
+        "kind": "central",
+        "N": 5,
+        "aux": 20,
+        "bridgeCount": 1,
+        "leafOrder": 11,
+        "removed": 1,
+        "partial": 0,
+        "tutteChecks": 1024,
+        "certificate": {
+          "external": 15,
+          "internal": 15,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 1,
+        "D": 16,
+        "low": 14,
+        "high": 33,
+        "modules": 2
+      },
+      {
+        "fixture": "central leaf",
+        "kind": "central",
+        "N": 5,
+        "aux": 20,
+        "bridgeCount": 1,
+        "leafOrder": 11,
+        "removed": 1,
+        "partial": 0,
+        "tutteChecks": 1024,
+        "certificate": {
+          "external": 15,
+          "internal": 15,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 5,
+        "initialTrail": 3,
+        "shortenings": 0,
+        "D": 32,
+        "low": 21,
+        "high": 50,
+        "modules": 3
+      },
+      {
+        "fixture": "central leaf",
+        "kind": "central",
+        "N": 5,
+        "aux": 20,
+        "bridgeCount": 1,
+        "leafOrder": 11,
+        "removed": 1,
+        "partial": 0,
+        "tutteChecks": 1024,
+        "certificate": {
+          "external": 15,
+          "internal": 15,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 1,
+        "D": 16,
+        "low": 11,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "central leaf",
+        "kind": "central",
+        "N": 5,
+        "aux": 20,
+        "bridgeCount": 1,
+        "leafOrder": 11,
+        "removed": 1,
+        "partial": 0,
+        "tutteChecks": 1024,
+        "certificate": {
+          "external": 15,
+          "internal": 15,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 5,
+        "initialTrail": 3,
+        "shortenings": 0,
+        "D": 32,
+        "low": 19,
+        "high": 49,
+        "modules": 3
+      },
+      {
+        "fixture": "central leaf",
+        "kind": "central",
+        "N": 5,
+        "aux": 20,
+        "bridgeCount": 1,
+        "leafOrder": 11,
+        "removed": 1,
+        "partial": 0,
+        "tutteChecks": 1024,
+        "certificate": {
+          "external": 15,
+          "internal": 15,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 1,
+        "D": 16,
+        "low": 14,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "central leaf",
+        "kind": "central",
+        "N": 5,
+        "aux": 20,
+        "bridgeCount": 1,
+        "leafOrder": 11,
+        "removed": 1,
+        "partial": 0,
+        "tutteChecks": 1024,
+        "certificate": {
+          "external": 15,
+          "internal": 15,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 5,
+        "initialTrail": 3,
+        "shortenings": 0,
+        "D": 32,
+        "low": 21,
+        "high": 48,
+        "modules": 3
+      },
+      {
+        "fixture": "external bridge",
+        "kind": "external",
+        "N": 10,
+        "aux": 10,
+        "bridgeCount": 1,
+        "leafOrder": 5,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 16,
+        "certificate": {
+          "external": 15,
+          "internal": 0,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 0,
+        "D": 16,
+        "low": 15,
+        "high": 35,
+        "modules": 5
+      },
+      {
+        "fixture": "external bridge",
+        "kind": "external",
+        "N": 10,
+        "aux": 10,
+        "bridgeCount": 1,
+        "leafOrder": 5,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 16,
+        "certificate": {
+          "external": 15,
+          "internal": 0,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 0,
+        "D": 32,
+        "low": 24,
+        "high": 75,
+        "modules": 5
+      },
+      {
+        "fixture": "external bridge",
+        "kind": "external",
+        "N": 10,
+        "aux": 10,
+        "bridgeCount": 1,
+        "leafOrder": 5,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 16,
+        "certificate": {
+          "external": 15,
+          "internal": 0,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 0,
+        "D": 32,
+        "low": 20,
+        "high": 75,
+        "modules": 5
+      },
+      {
+        "fixture": "external bridge",
+        "kind": "external",
+        "N": 10,
+        "aux": 10,
+        "bridgeCount": 1,
+        "leafOrder": 5,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 16,
+        "certificate": {
+          "external": 15,
+          "internal": 0,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 0,
+        "D": 32,
+        "low": 23,
+        "high": 67,
+        "modules": 5
+      },
+      {
+        "fixture": "external bridge",
+        "kind": "external",
+        "N": 10,
+        "aux": 10,
+        "bridgeCount": 1,
+        "leafOrder": 5,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 16,
+        "certificate": {
+          "external": 15,
+          "internal": 0,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 0,
+        "D": 32,
+        "low": 25,
+        "high": 67,
+        "modules": 5
+      },
+      {
+        "fixture": "external bridge",
+        "kind": "external",
+        "N": 10,
+        "aux": 10,
+        "bridgeCount": 1,
+        "leafOrder": 5,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 16,
+        "certificate": {
+          "external": 15,
+          "internal": 0,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 0,
+        "D": 32,
+        "low": 22,
+        "high": 75,
+        "modules": 5
+      },
+      {
+        "fixture": "external bridge",
+        "kind": "external",
+        "N": 10,
+        "aux": 10,
+        "bridgeCount": 1,
+        "leafOrder": 5,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 16,
+        "certificate": {
+          "external": 15,
+          "internal": 0,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 0,
+        "D": 32,
+        "low": 17,
+        "high": 51,
+        "modules": 5
+      },
+      {
+        "fixture": "external bridge",
+        "kind": "external",
+        "N": 10,
+        "aux": 10,
+        "bridgeCount": 1,
+        "leafOrder": 5,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 16,
+        "certificate": {
+          "external": 15,
+          "internal": 0,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 0,
+        "D": 32,
+        "low": 20,
+        "high": 59,
+        "modules": 5
+      },
+      {
+        "fixture": "external bridge",
+        "kind": "external",
+        "N": 10,
+        "aux": 10,
+        "bridgeCount": 1,
+        "leafOrder": 5,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 16,
+        "certificate": {
+          "external": 15,
+          "internal": 0,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 0,
+        "D": 32,
+        "low": 24,
+        "high": 59,
+        "modules": 5
+      },
+      {
+        "fixture": "external bridge",
+        "kind": "external",
+        "N": 10,
+        "aux": 10,
+        "bridgeCount": 1,
+        "leafOrder": 5,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 16,
+        "certificate": {
+          "external": 15,
+          "internal": 0,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 0,
+        "D": 32,
+        "low": 20,
+        "high": 59,
+        "modules": 5
+      },
+      {
+        "fixture": "external bridge",
+        "kind": "external",
+        "N": 10,
+        "aux": 10,
+        "bridgeCount": 1,
+        "leafOrder": 5,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 16,
+        "certificate": {
+          "external": 15,
+          "internal": 0,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 0,
+        "D": 32,
+        "low": 21,
+        "high": 67,
+        "modules": 5
+      },
+      {
+        "fixture": "external bridge",
+        "kind": "external",
+        "N": 10,
+        "aux": 10,
+        "bridgeCount": 1,
+        "leafOrder": 5,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 16,
+        "certificate": {
+          "external": 15,
+          "internal": 0,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 0,
+        "D": 32,
+        "low": 24,
+        "high": 75,
+        "modules": 5
+      },
+      {
+        "fixture": "external bridge",
+        "kind": "external",
+        "N": 10,
+        "aux": 10,
+        "bridgeCount": 1,
+        "leafOrder": 5,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 16,
+        "certificate": {
+          "external": 15,
+          "internal": 0,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 0,
+        "D": 32,
+        "low": 19,
+        "high": 67,
+        "modules": 5
+      },
+      {
+        "fixture": "external bridge",
+        "kind": "external",
+        "N": 10,
+        "aux": 10,
+        "bridgeCount": 1,
+        "leafOrder": 5,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 16,
+        "certificate": {
+          "external": 15,
+          "internal": 0,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 0,
+        "D": 32,
+        "low": 21,
+        "high": 67,
+        "modules": 5
+      },
+      {
+        "fixture": "external bridge",
+        "kind": "external",
+        "N": 10,
+        "aux": 10,
+        "bridgeCount": 1,
+        "leafOrder": 5,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 16,
+        "certificate": {
+          "external": 15,
+          "internal": 0,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 0,
+        "D": 32,
+        "low": 20,
+        "high": 59,
+        "modules": 5
+      },
+      {
+        "fixture": "external bridge",
+        "kind": "external",
+        "N": 10,
+        "aux": 10,
+        "bridgeCount": 1,
+        "leafOrder": 5,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 16,
+        "certificate": {
+          "external": 15,
+          "internal": 0,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 0,
+        "D": 32,
+        "low": 17,
+        "high": 51,
+        "modules": 5
+      },
+      {
+        "fixture": "external bridge",
+        "kind": "external",
+        "N": 10,
+        "aux": 10,
+        "bridgeCount": 1,
+        "leafOrder": 5,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 16,
+        "certificate": {
+          "external": 15,
+          "internal": 0,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 0,
+        "D": 32,
+        "low": 19,
+        "high": 51,
+        "modules": 5
+      },
+      {
+        "fixture": "external bridge",
+        "kind": "external",
+        "N": 10,
+        "aux": 10,
+        "bridgeCount": 1,
+        "leafOrder": 5,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 16,
+        "certificate": {
+          "external": 15,
+          "internal": 0,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 0,
+        "D": 32,
+        "low": 20,
+        "high": 59,
+        "modules": 5
+      },
+      {
+        "fixture": "external bridge",
+        "kind": "external",
+        "N": 10,
+        "aux": 10,
+        "bridgeCount": 1,
+        "leafOrder": 5,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 16,
+        "certificate": {
+          "external": 15,
+          "internal": 0,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 0,
+        "D": 32,
+        "low": 17,
+        "high": 51,
+        "modules": 5
+      },
+      {
+        "fixture": "external bridge",
+        "kind": "external",
+        "N": 10,
+        "aux": 10,
+        "bridgeCount": 1,
+        "leafOrder": 5,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 16,
+        "certificate": {
+          "external": 15,
+          "internal": 0,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 0,
+        "D": 32,
+        "low": 18,
+        "high": 59,
+        "modules": 5
+      },
+      {
+        "fixture": "quotient cut two only",
+        "kind": "bridge-free",
+        "N": 14,
+        "aux": 56,
+        "bridgeCount": 0,
+        "leafOrder": 56,
+        "removed": 0,
+        "partial": null,
+        "tutteChecks": 0,
+        "certificate": {
+          "external": 42,
+          "internal": 42,
+          "positives": 0,
+          "quotientBridges": 0
+        },
+        "active": 28,
+        "initialTrail": 18,
+        "shortenings": 1,
+        "D": 64,
+        "low": 53,
+        "high": 130,
+        "modules": 8
+      },
+      {
+        "fixture": "quotient cut two only",
+        "kind": "bridge-free",
+        "N": 14,
+        "aux": 56,
+        "bridgeCount": 0,
+        "leafOrder": 56,
+        "removed": 0,
+        "partial": null,
+        "tutteChecks": 0,
+        "certificate": {
+          "external": 42,
+          "internal": 42,
+          "positives": 0,
+          "quotientBridges": 0
+        },
+        "active": 28,
+        "initialTrail": 20,
+        "shortenings": 1,
+        "D": 64,
+        "low": 44,
+        "high": 118,
+        "modules": 7
+      },
+      {
+        "fixture": "quotient cut two only",
+        "kind": "bridge-free",
+        "N": 14,
+        "aux": 56,
+        "bridgeCount": 0,
+        "leafOrder": 56,
+        "removed": 0,
+        "partial": null,
+        "tutteChecks": 0,
+        "certificate": {
+          "external": 42,
+          "internal": 42,
+          "positives": 0,
+          "quotientBridges": 0
+        },
+        "active": 28,
+        "initialTrail": 24,
+        "shortenings": 2,
+        "D": 32,
+        "low": 18,
+        "high": 52,
+        "modules": 3
+      },
+      {
+        "fixture": "quotient cut two only",
+        "kind": "bridge-free",
+        "N": 14,
+        "aux": 56,
+        "bridgeCount": 0,
+        "leafOrder": 56,
+        "removed": 0,
+        "partial": null,
+        "tutteChecks": 0,
+        "certificate": {
+          "external": 42,
+          "internal": 42,
+          "positives": 0,
+          "quotientBridges": 0
+        },
+        "active": 28,
+        "initialTrail": 24,
+        "shortenings": 2,
+        "D": 32,
+        "low": 19,
+        "high": 49,
+        "modules": 3
+      },
+      {
+        "fixture": "quotient cut two only",
+        "kind": "bridge-free",
+        "N": 14,
+        "aux": 56,
+        "bridgeCount": 0,
+        "leafOrder": 56,
+        "removed": 0,
+        "partial": null,
+        "tutteChecks": 0,
+        "certificate": {
+          "external": 42,
+          "internal": 42,
+          "positives": 0,
+          "quotientBridges": 0
+        },
+        "active": 28,
+        "initialTrail": 28,
+        "shortenings": 1,
+        "D": 64,
+        "low": 33,
+        "high": 83,
+        "modules": 5
+      },
+      {
+        "fixture": "quotient cut two only",
+        "kind": "bridge-free",
+        "N": 14,
+        "aux": 56,
+        "bridgeCount": 0,
+        "leafOrder": 56,
+        "removed": 0,
+        "partial": null,
+        "tutteChecks": 0,
+        "certificate": {
+          "external": 42,
+          "internal": 42,
+          "positives": 0,
+          "quotientBridges": 0
+        },
+        "active": 28,
+        "initialTrail": 13,
+        "shortenings": 1,
+        "D": 32,
+        "low": 27,
+        "high": 66,
+        "modules": 4
+      },
+      {
+        "fixture": "quotient cut two only",
+        "kind": "bridge-free",
+        "N": 14,
+        "aux": 56,
+        "bridgeCount": 0,
+        "leafOrder": 56,
+        "removed": 0,
+        "partial": null,
+        "tutteChecks": 0,
+        "certificate": {
+          "external": 42,
+          "internal": 42,
+          "positives": 0,
+          "quotientBridges": 0
+        },
+        "active": 28,
+        "initialTrail": 28,
+        "shortenings": 3,
+        "D": 64,
+        "low": 33,
+        "high": 82,
+        "modules": 5
+      },
+      {
+        "fixture": "quotient cut two only",
+        "kind": "bridge-free",
+        "N": 14,
+        "aux": 56,
+        "bridgeCount": 0,
+        "leafOrder": 56,
+        "removed": 0,
+        "partial": null,
+        "tutteChecks": 0,
+        "certificate": {
+          "external": 42,
+          "internal": 42,
+          "positives": 0,
+          "quotientBridges": 0
+        },
+        "active": 28,
+        "initialTrail": 20,
+        "shortenings": 2,
+        "D": 32,
+        "low": 27,
+        "high": 65,
+        "modules": 4
+      },
+      {
+        "fixture": "quotient cut two only",
+        "kind": "bridge-free",
+        "N": 14,
+        "aux": 56,
+        "bridgeCount": 0,
+        "leafOrder": 56,
+        "removed": 0,
+        "partial": null,
+        "tutteChecks": 0,
+        "certificate": {
+          "external": 42,
+          "internal": 42,
+          "positives": 0,
+          "quotientBridges": 0
+        },
+        "active": 28,
+        "initialTrail": 28,
+        "shortenings": 1,
+        "D": 32,
+        "low": 26,
+        "high": 65,
+        "modules": 4
+      },
+      {
+        "fixture": "quotient cut two only",
+        "kind": "bridge-free",
+        "N": 14,
+        "aux": 56,
+        "bridgeCount": 0,
+        "leafOrder": 56,
+        "removed": 0,
+        "partial": null,
+        "tutteChecks": 0,
+        "certificate": {
+          "external": 42,
+          "internal": 42,
+          "positives": 0,
+          "quotientBridges": 0
+        },
+        "active": 28,
+        "initialTrail": 19,
+        "shortenings": 1,
+        "D": 64,
+        "low": 56,
+        "high": 151,
+        "modules": 9
+      },
+      {
+        "fixture": "quotient cut two only",
+        "kind": "bridge-free",
+        "N": 14,
+        "aux": 56,
+        "bridgeCount": 0,
+        "leafOrder": 56,
+        "removed": 0,
+        "partial": null,
+        "tutteChecks": 0,
+        "certificate": {
+          "external": 42,
+          "internal": 42,
+          "positives": 0,
+          "quotientBridges": 0
+        },
+        "active": 28,
+        "initialTrail": 28,
+        "shortenings": 3,
+        "D": 32,
+        "low": 19,
+        "high": 51,
+        "modules": 3
+      },
+      {
+        "fixture": "quotient cut two only",
+        "kind": "bridge-free",
+        "N": 14,
+        "aux": 56,
+        "bridgeCount": 0,
+        "leafOrder": 56,
+        "removed": 0,
+        "partial": null,
+        "tutteChecks": 0,
+        "certificate": {
+          "external": 42,
+          "internal": 42,
+          "positives": 0,
+          "quotientBridges": 0
+        },
+        "active": 28,
+        "initialTrail": 22,
+        "shortenings": 1,
+        "D": 32,
+        "low": 19,
+        "high": 49,
+        "modules": 3
+      },
+      {
+        "fixture": "quotient cut two only",
+        "kind": "bridge-free",
+        "N": 14,
+        "aux": 56,
+        "bridgeCount": 0,
+        "leafOrder": 56,
+        "removed": 0,
+        "partial": null,
+        "tutteChecks": 0,
+        "certificate": {
+          "external": 42,
+          "internal": 42,
+          "positives": 0,
+          "quotientBridges": 0
+        },
+        "active": 28,
+        "initialTrail": 16,
+        "shortenings": 1,
+        "D": 64,
+        "low": 42,
+        "high": 98,
+        "modules": 6
+      },
+      {
+        "fixture": "quotient cut two only",
+        "kind": "bridge-free",
+        "N": 14,
+        "aux": 56,
+        "bridgeCount": 0,
+        "leafOrder": 56,
+        "removed": 0,
+        "partial": null,
+        "tutteChecks": 0,
+        "certificate": {
+          "external": 42,
+          "internal": 42,
+          "positives": 0,
+          "quotientBridges": 0
+        },
+        "active": 28,
+        "initialTrail": 17,
+        "shortenings": 2,
+        "D": 32,
+        "low": 27,
+        "high": 65,
+        "modules": 4
+      },
+      {
+        "fixture": "quotient cut two only",
+        "kind": "bridge-free",
+        "N": 14,
+        "aux": 56,
+        "bridgeCount": 0,
+        "leafOrder": 56,
+        "removed": 0,
+        "partial": null,
+        "tutteChecks": 0,
+        "certificate": {
+          "external": 42,
+          "internal": 42,
+          "positives": 0,
+          "quotientBridges": 0
+        },
+        "active": 28,
+        "initialTrail": 15,
+        "shortenings": 2,
+        "D": 32,
+        "low": 21,
+        "high": 51,
+        "modules": 3
+      },
+      {
+        "fixture": "quotient cut two only",
+        "kind": "bridge-free",
+        "N": 14,
+        "aux": 56,
+        "bridgeCount": 0,
+        "leafOrder": 56,
+        "removed": 0,
+        "partial": null,
+        "tutteChecks": 0,
+        "certificate": {
+          "external": 42,
+          "internal": 42,
+          "positives": 0,
+          "quotientBridges": 0
+        },
+        "active": 28,
+        "initialTrail": 14,
+        "shortenings": 1,
+        "D": 64,
+        "low": 37,
+        "high": 101,
+        "modules": 6
+      },
+      {
+        "fixture": "quotient cut two only",
+        "kind": "bridge-free",
+        "N": 14,
+        "aux": 56,
+        "bridgeCount": 0,
+        "leafOrder": 56,
+        "removed": 0,
+        "partial": null,
+        "tutteChecks": 0,
+        "certificate": {
+          "external": 42,
+          "internal": 42,
+          "positives": 0,
+          "quotientBridges": 0
+        },
+        "active": 28,
+        "initialTrail": 19,
+        "shortenings": 2,
+        "D": 32,
+        "low": 18,
+        "high": 49,
+        "modules": 3
+      },
+      {
+        "fixture": "quotient cut two only",
+        "kind": "bridge-free",
+        "N": 14,
+        "aux": 56,
+        "bridgeCount": 0,
+        "leafOrder": 56,
+        "removed": 0,
+        "partial": null,
+        "tutteChecks": 0,
+        "certificate": {
+          "external": 42,
+          "internal": 42,
+          "positives": 0,
+          "quotientBridges": 0
+        },
+        "active": 28,
+        "initialTrail": 15,
+        "shortenings": 2,
+        "D": 32,
+        "low": 19,
+        "high": 52,
+        "modules": 3
+      },
+      {
+        "fixture": "quotient cut two only",
+        "kind": "bridge-free",
+        "N": 14,
+        "aux": 56,
+        "bridgeCount": 0,
+        "leafOrder": 56,
+        "removed": 0,
+        "partial": null,
+        "tutteChecks": 0,
+        "certificate": {
+          "external": 42,
+          "internal": 42,
+          "positives": 0,
+          "quotientBridges": 0
+        },
+        "active": 28,
+        "initialTrail": 28,
+        "shortenings": 2,
+        "D": 32,
+        "low": 31,
+        "high": 83,
+        "modules": 5
+      },
+      {
+        "fixture": "quotient cut two only",
+        "kind": "bridge-free",
+        "N": 14,
+        "aux": 56,
+        "bridgeCount": 0,
+        "leafOrder": 56,
+        "removed": 0,
+        "partial": null,
+        "tutteChecks": 0,
+        "certificate": {
+          "external": 42,
+          "internal": 42,
+          "positives": 0,
+          "quotientBridges": 0
+        },
+        "active": 28,
+        "initialTrail": 18,
+        "shortenings": 1,
+        "D": 32,
+        "low": 26,
+        "high": 64,
+        "modules": 4
+      },
+      {
+        "fixture": "external bridge at four/six group",
+        "kind": "external",
+        "N": 6,
+        "aux": 14,
+        "bridgeCount": 1,
+        "leafOrder": 7,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 13,
+          "internal": 8,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 1,
+        "D": 16,
+        "low": 13,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "fixture": "external bridge at four/six group",
+        "kind": "external",
+        "N": 6,
+        "aux": 14,
+        "bridgeCount": 1,
+        "leafOrder": 7,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 13,
+          "internal": 8,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 13,
+        "high": 30,
+        "modules": 2
+      },
+      {
+        "fixture": "external bridge at four/six group",
+        "kind": "external",
+        "N": 6,
+        "aux": 14,
+        "bridgeCount": 1,
+        "leafOrder": 7,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 13,
+          "internal": 8,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 1,
+        "D": 32,
+        "low": 18,
+        "high": 49,
+        "modules": 3
+      },
+      {
+        "fixture": "external bridge at four/six group",
+        "kind": "external",
+        "N": 6,
+        "aux": 14,
+        "bridgeCount": 1,
+        "leafOrder": 7,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 13,
+          "internal": 8,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 10,
+        "high": 24,
+        "modules": 2
+      },
+      {
+        "fixture": "external bridge at four/six group",
+        "kind": "external",
+        "N": 6,
+        "aux": 14,
+        "bridgeCount": 1,
+        "leafOrder": 7,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 13,
+          "internal": 8,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 1,
+        "D": 16,
+        "low": 16,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "fixture": "external bridge at four/six group",
+        "kind": "external",
+        "N": 6,
+        "aux": 14,
+        "bridgeCount": 1,
+        "leafOrder": 7,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 13,
+          "internal": 8,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 4,
+        "initialTrail": 2,
+        "shortenings": 0,
+        "D": 16,
+        "low": 15,
+        "high": 33,
+        "modules": 2
+      },
+      {
+        "fixture": "external bridge at four/six group",
+        "kind": "external",
+        "N": 6,
+        "aux": 14,
+        "bridgeCount": 1,
+        "leafOrder": 7,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 13,
+          "internal": 8,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 4,
+        "initialTrail": 2,
+        "shortenings": 0,
+        "D": 16,
+        "low": 10,
+        "high": 24,
+        "modules": 2
+      },
+      {
+        "fixture": "external bridge at four/six group",
+        "kind": "external",
+        "N": 6,
+        "aux": 14,
+        "bridgeCount": 1,
+        "leafOrder": 7,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 13,
+          "internal": 8,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 4,
+        "initialTrail": 2,
+        "shortenings": 0,
+        "D": 16,
+        "low": 12,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "external bridge at four/six group",
+        "kind": "external",
+        "N": 6,
+        "aux": 14,
+        "bridgeCount": 1,
+        "leafOrder": 7,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 13,
+          "internal": 8,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 1,
+        "D": 32,
+        "low": 17,
+        "high": 38,
+        "modules": 3
+      },
+      {
+        "fixture": "external bridge at four/six group",
+        "kind": "external",
+        "N": 6,
+        "aux": 14,
+        "bridgeCount": 1,
+        "leafOrder": 7,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 13,
+          "internal": 8,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 4,
+        "initialTrail": 2,
+        "shortenings": 0,
+        "D": 16,
+        "low": 14,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "external bridge at four/six group",
+        "kind": "external",
+        "N": 6,
+        "aux": 14,
+        "bridgeCount": 1,
+        "leafOrder": 7,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 13,
+          "internal": 8,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 1,
+        "D": 32,
+        "low": 18,
+        "high": 48,
+        "modules": 3
+      },
+      {
+        "fixture": "external bridge at four/six group",
+        "kind": "external",
+        "N": 6,
+        "aux": 14,
+        "bridgeCount": 1,
+        "leafOrder": 7,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 13,
+          "internal": 8,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 4,
+        "initialTrail": 2,
+        "shortenings": 0,
+        "D": 16,
+        "low": 13,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "external bridge at four/six group",
+        "kind": "external",
+        "N": 6,
+        "aux": 14,
+        "bridgeCount": 1,
+        "leafOrder": 7,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 13,
+          "internal": 8,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 1,
+        "D": 32,
+        "low": 19,
+        "high": 49,
+        "modules": 3
+      },
+      {
+        "fixture": "external bridge at four/six group",
+        "kind": "external",
+        "N": 6,
+        "aux": 14,
+        "bridgeCount": 1,
+        "leafOrder": 7,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 13,
+          "internal": 8,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 4,
+        "initialTrail": 2,
+        "shortenings": 0,
+        "D": 16,
+        "low": 14,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "fixture": "external bridge at four/six group",
+        "kind": "external",
+        "N": 6,
+        "aux": 14,
+        "bridgeCount": 1,
+        "leafOrder": 7,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 13,
+          "internal": 8,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 1,
+        "D": 16,
+        "low": 16,
+        "high": 49,
+        "modules": 3
+      },
+      {
+        "fixture": "external bridge at four/six group",
+        "kind": "external",
+        "N": 6,
+        "aux": 14,
+        "bridgeCount": 1,
+        "leafOrder": 7,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 13,
+          "internal": 8,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 4,
+        "initialTrail": 2,
+        "shortenings": 0,
+        "D": 16,
+        "low": 12,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "external bridge at four/six group",
+        "kind": "external",
+        "N": 6,
+        "aux": 14,
+        "bridgeCount": 1,
+        "leafOrder": 7,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 13,
+          "internal": 8,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 11,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "fixture": "external bridge at four/six group",
+        "kind": "external",
+        "N": 6,
+        "aux": 14,
+        "bridgeCount": 1,
+        "leafOrder": 7,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 13,
+          "internal": 8,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 4,
+        "initialTrail": 2,
+        "shortenings": 0,
+        "D": 16,
+        "low": 14,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "fixture": "external bridge at four/six group",
+        "kind": "external",
+        "N": 6,
+        "aux": 14,
+        "bridgeCount": 1,
+        "leafOrder": 7,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 13,
+          "internal": 8,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 5,
+        "initialTrail": 5,
+        "shortenings": 1,
+        "D": 32,
+        "low": 19,
+        "high": 47,
+        "modules": 3
+      },
+      {
+        "fixture": "external bridge at four/six group",
+        "kind": "external",
+        "N": 6,
+        "aux": 14,
+        "bridgeCount": 1,
+        "leafOrder": 7,
+        "removed": 1,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 13,
+          "internal": 8,
+          "positives": 0,
+          "quotientBridges": 1
+        },
+        "active": 4,
+        "initialTrail": 2,
+        "shortenings": 0,
+        "D": 16,
+        "low": 11,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "fixture": "four-port group bridge",
+        "kind": "detached",
+        "N": 5,
+        "aux": 18,
+        "bridgeCount": 1,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 14,
+          "internal": 13,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 2,
+        "shortenings": 0,
+        "D": 16,
+        "low": 12,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "fixture": "four-port group bridge",
+        "kind": "detached",
+        "N": 5,
+        "aux": 18,
+        "bridgeCount": 1,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 14,
+          "internal": 13,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 2,
+        "shortenings": 0,
+        "D": 16,
+        "low": 12,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "fixture": "four-port group bridge",
+        "kind": "detached",
+        "N": 5,
+        "aux": 18,
+        "bridgeCount": 1,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 14,
+          "internal": 13,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 12,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "four-port group bridge",
+        "kind": "detached",
+        "N": 5,
+        "aux": 18,
+        "bridgeCount": 1,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 14,
+          "internal": 13,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 15,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "fixture": "four-port group bridge",
+        "kind": "detached",
+        "N": 5,
+        "aux": 18,
+        "bridgeCount": 1,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 14,
+          "internal": 13,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 2,
+        "shortenings": 0,
+        "D": 16,
+        "low": 13,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "fixture": "four-port group bridge",
+        "kind": "detached",
+        "N": 5,
+        "aux": 18,
+        "bridgeCount": 1,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 14,
+          "internal": 13,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 12,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "four-port group bridge",
+        "kind": "detached",
+        "N": 5,
+        "aux": 18,
+        "bridgeCount": 1,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 14,
+          "internal": 13,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 12,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "fixture": "four-port group bridge",
+        "kind": "detached",
+        "N": 5,
+        "aux": 18,
+        "bridgeCount": 1,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 14,
+          "internal": 13,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 13,
+        "high": 31,
+        "modules": 2
+      },
+      {
+        "fixture": "four-port group bridge",
+        "kind": "detached",
+        "N": 5,
+        "aux": 18,
+        "bridgeCount": 1,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 14,
+          "internal": 13,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 13,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "four-port group bridge",
+        "kind": "detached",
+        "N": 5,
+        "aux": 18,
+        "bridgeCount": 1,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 14,
+          "internal": 13,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 2,
+        "shortenings": 0,
+        "D": 16,
+        "low": 13,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "four-port group bridge",
+        "kind": "detached",
+        "N": 5,
+        "aux": 18,
+        "bridgeCount": 1,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 14,
+          "internal": 13,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 12,
+        "high": 30,
+        "modules": 2
+      },
+      {
+        "fixture": "four-port group bridge",
+        "kind": "detached",
+        "N": 5,
+        "aux": 18,
+        "bridgeCount": 1,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 14,
+          "internal": 13,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 12,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "fixture": "four-port group bridge",
+        "kind": "detached",
+        "N": 5,
+        "aux": 18,
+        "bridgeCount": 1,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 14,
+          "internal": 13,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 2,
+        "shortenings": 0,
+        "D": 16,
+        "low": 12,
+        "high": 30,
+        "modules": 2
+      },
+      {
+        "fixture": "four-port group bridge",
+        "kind": "detached",
+        "N": 5,
+        "aux": 18,
+        "bridgeCount": 1,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 14,
+          "internal": 13,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 13,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "fixture": "four-port group bridge",
+        "kind": "detached",
+        "N": 5,
+        "aux": 18,
+        "bridgeCount": 1,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 14,
+          "internal": 13,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 12,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "fixture": "four-port group bridge",
+        "kind": "detached",
+        "N": 5,
+        "aux": 18,
+        "bridgeCount": 1,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 14,
+          "internal": 13,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 2,
+        "shortenings": 0,
+        "D": 16,
+        "low": 13,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "fixture": "four-port group bridge",
+        "kind": "detached",
+        "N": 5,
+        "aux": 18,
+        "bridgeCount": 1,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 14,
+          "internal": 13,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 11,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "fixture": "four-port group bridge",
+        "kind": "detached",
+        "N": 5,
+        "aux": 18,
+        "bridgeCount": 1,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 14,
+          "internal": 13,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 13,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "fixture": "four-port group bridge",
+        "kind": "detached",
+        "N": 5,
+        "aux": 18,
+        "bridgeCount": 1,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 14,
+          "internal": 13,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 4,
+        "shortenings": 1,
+        "D": 16,
+        "low": 14,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "fixture": "four-port group bridge",
+        "kind": "detached",
+        "N": 5,
+        "aux": 18,
+        "bridgeCount": 1,
+        "leafOrder": 9,
+        "removed": 3,
+        "partial": null,
+        "tutteChecks": 64,
+        "certificate": {
+          "external": 14,
+          "internal": 13,
+          "positives": 1,
+          "quotientBridges": 0
+        },
+        "active": 4,
+        "initialTrail": 2,
+        "shortenings": 0,
+        "D": 16,
+        "low": 12,
+        "high": 32,
+        "modules": 2
+      }
+    ],
+    "branches": {
+      "detached": 60,
+      "central": 20,
+      "external": 40,
+      "bridge-free": 20
+    },
+    "shortenings": 98
+  },
+  "color": {
+    "hist": {
+      "higher": {
+        "6": 12,
+        "4,2": 9,
+        "3,1,1,1": 10,
+        "2,2,1,1": 23,
+        "5,1": 11,
+        "4,1,1": 2,
+        "3,2,1": 37,
+        "2,2,2": 22,
+        "1,1,1,1,1,1": 2,
+        "3,3": 2,
+        "2,1,1,1,1": 4
+      },
+      "cubic": {
+        "6": 2,
+        "4,2": 3,
+        "2,2,2": 11,
+        "3,2,1": 8,
+        "5,1": 2
+      }
+    },
+    "fourHist": {
+      "higher": {
+        "cap2": 1448,
+        "multigroup": 1780,
+        "total": 2010
+      },
+      "cubic": {
+        "cap2": 284,
+        "multigroup": 352,
+        "total": 390
+      }
+    },
+    "classes": [
+      {
+        "id": "631",
+        "n": 10,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "1355",
+        "n": 9,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "2237",
+        "n": 13,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "id": "2370",
+        "n": 14,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "2512",
+        "n": 12,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ]
+      },
+      {
+        "id": "3225",
+        "n": 14,
+        "cubic": true,
+        "groups": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "7876",
+        "n": 14,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "8149",
+        "n": 14,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      {
+        "id": "8199",
+        "n": 14,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1,
+            4,
+            5
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      {
+        "id": "8321",
+        "n": 14,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "8348",
+        "n": 13,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      {
+        "id": "8445",
+        "n": 13,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "8468",
+        "n": 13,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "9174",
+        "n": 13,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "9221",
+        "n": 13,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "9222",
+        "n": 13,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "9230",
+        "n": 14,
+        "cubic": true,
+        "groups": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "17177",
+        "n": 16,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      {
+        "id": "17178",
+        "n": 16,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "18502",
+        "n": 16,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "22167",
+        "n": 16,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "id": "22402",
+        "n": 15,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "22410",
+        "n": 15,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "22491",
+        "n": 16,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "23121",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "id": "23126",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "24449",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "id": "24695",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "id": "25028",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "25029",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "25076",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "25320",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "id": "25332",
+        "n": 16,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      },
+      {
+        "id": "25334",
+        "n": 16,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "25395",
+        "n": 16,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "26072",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            2
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "id": "26404",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "27018",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "27019",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "27178",
+        "n": 16,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      {
+        "id": "27193",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "id": "27252",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "id": "27275",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "27278",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "27401",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            4
+          ]
+        ]
+      },
+      {
+        "id": "27991",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      {
+        "id": "28178",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "id": "28254",
+        "n": 15,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "28255",
+        "n": 16,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      {
+        "id": "28335",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "28382",
+        "n": 18,
+        "cubic": true,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "28425",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "id": "29154",
+        "n": 16,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "29426",
+        "n": 15,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "29429",
+        "n": 15,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "29685",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "29793",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "id": "29806",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "id": "29807",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      {
+        "id": "30005",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "id": "30024",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "30026",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "30176",
+        "n": 16,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      {
+        "id": "30179",
+        "n": 16,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "30432",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "id": "30459",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "id": "30529",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "id": "31385",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "31390",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "31404",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "31405",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "31701",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      {
+        "id": "31718",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "id": "31732",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "31733",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "31805",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "31928",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "31951",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "32222",
+        "n": 16,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "32270",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "32321",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            4,
+            5
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      {
+        "id": "32412",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "id": "32413",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "32417",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            4
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "id": "32421",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "id": "32432",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      {
+        "id": "32452",
+        "n": 16,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            2
+          ],
+          [
+            1
+          ],
+          [
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "32573",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      },
+      {
+        "id": "32576",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "id": "32627",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "id": "32669",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "32699",
+        "n": 16,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "32722",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "32798",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "id": "32858",
+        "n": 15,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "32964",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "33052",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "33069",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "33113",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "33218",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "id": "33392",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "33777",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "id": "33858",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "33912",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "33929",
+        "n": 16,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "34513",
+        "n": 18,
+        "cubic": true,
+        "groups": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "34603",
+        "n": 18,
+        "cubic": true,
+        "groups": [
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "id": "34608",
+        "n": 18,
+        "cubic": true,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "34618",
+        "n": 18,
+        "cubic": true,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "id": "34657",
+        "n": 18,
+        "cubic": true,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "id": "35015",
+        "n": 18,
+        "cubic": true,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "35019",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      {
+        "id": "35024",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "35025",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "35062",
+        "n": 18,
+        "cubic": true,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      },
+      {
+        "id": "35072",
+        "n": 18,
+        "cubic": true,
+        "groups": [
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "35151",
+        "n": 19,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      {
+        "id": "35460",
+        "n": 18,
+        "cubic": true,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "35466",
+        "n": 18,
+        "cubic": true,
+        "groups": [
+          [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      {
+        "id": "35508",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      },
+      {
+        "id": "35558",
+        "n": 18,
+        "cubic": true,
+        "groups": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "35616",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "36102",
+        "n": 18,
+        "cubic": true,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "36121",
+        "n": 18,
+        "cubic": true,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "id": "36123",
+        "n": 18,
+        "cubic": true,
+        "groups": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "36351",
+        "n": 18,
+        "cubic": true,
+        "groups": [
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "36972",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "37074",
+        "n": 19,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      {
+        "id": "37173",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "id": "37197",
+        "n": 18,
+        "cubic": true,
+        "groups": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "id": "37222",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      {
+        "id": "37849",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "37880",
+        "n": 18,
+        "cubic": true,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "38004",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      {
+        "id": "38273",
+        "n": 18,
+        "cubic": true,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "38299",
+        "n": 18,
+        "cubic": true,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "38620",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "38626",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "39352",
+        "n": 15,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "39416",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "id": "39484",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "id": "39552",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "id": "39639",
+        "n": 15,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "39830",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "id": "40531",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "40563",
+        "n": 15,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "40615",
+        "n": 17,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "40617",
+        "n": 18,
+        "cubic": true,
+        "groups": [
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "id": "40619",
+        "n": 18,
+        "cubic": true,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "41092",
+        "n": 18,
+        "cubic": true,
+        "groups": [
+          [
+            0,
+            1,
+            4,
+            5
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "id": "41096",
+        "n": 18,
+        "cubic": true,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "41904",
+        "n": 16,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "id": "44816",
+        "n": 16,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "45777",
+        "n": 19,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "id": "45796",
+        "n": 19,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "id": "46254",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "id": "46261",
+        "n": 18,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "47553",
+        "n": 16,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      {
+        "id": "47946",
+        "n": 19,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "id": "49954",
+        "n": 19,
+        "cubic": false,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ]
+      }
+    ],
+    "certs": [
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 16,
+        "high": 33,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 0,
+        "D": 16,
+        "low": 12,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 12,
+        "high": 30,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 16,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 13,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 12,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 14,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 0,
+        "D": 16,
+        "low": 13,
+        "high": 31,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 15,
+        "high": 33,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 13,
+        "high": 31,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 13,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 0,
+        "D": 16,
+        "low": 11,
+        "high": 31,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 10,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 11,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 12,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 15,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 1,
+        "D": 16,
+        "low": 12,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 13,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 15,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 0,
+        "D": 16,
+        "low": 12,
+        "high": 31,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 12,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 0,
+        "D": 16,
+        "low": 12,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 13,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 14,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 15,
+        "high": 33,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 16,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 14,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 14,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 13,
+        "high": 30,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 12,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 12,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 13,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 12,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 14,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 14,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 0,
+        "D": 16,
+        "low": 13,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 13,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 0,
+        "D": 16,
+        "low": 11,
+        "high": 31,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 3,
+        "D": 16,
+        "low": 15,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "kind": "six-port density on cut lobes",
+        "N": 7,
+        "aux": 56,
+        "baseBridges": 0,
+        "D": 16,
+        "low": 12,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 5,
+        "aux": 38,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 32,
+        "high": 68,
+        "modules": 4
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 7,
+        "aux": 50,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 29,
+        "high": 69,
+        "modules": 4
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 7,
+        "aux": 54,
+        "baseBridges": 0,
+        "D": 64,
+        "low": 36,
+        "high": 86,
+        "modules": 5
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 8,
+        "aux": 60,
+        "baseBridges": 0,
+        "D": 64,
+        "low": 34,
+        "high": 82,
+        "modules": 5
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 9,
+        "aux": 68,
+        "baseBridges": 0,
+        "D": 64,
+        "low": 40,
+        "high": 120,
+        "modules": 7
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 5,
+        "aux": 40,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 26,
+        "high": 63,
+        "modules": 4
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 8,
+        "aux": 60,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 22,
+        "high": 67,
+        "modules": 4
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 8,
+        "aux": 60,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 19,
+        "high": 46,
+        "modules": 3
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 8,
+        "aux": 62,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 31,
+        "high": 78,
+        "modules": 5
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 8,
+        "aux": 62,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 24,
+        "high": 64,
+        "modules": 4
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 5,
+        "aux": 38,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 21,
+        "high": 50,
+        "modules": 3
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 9,
+        "aux": 68,
+        "baseBridges": 0,
+        "D": 64,
+        "low": 33,
+        "high": 85,
+        "modules": 5
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 8,
+        "aux": 58,
+        "baseBridges": 0,
+        "D": 64,
+        "low": 33,
+        "high": 83,
+        "modules": 5
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 9,
+        "aux": 62,
+        "baseBridges": 0,
+        "D": 64,
+        "low": 39,
+        "high": 98,
+        "modules": 6
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 5,
+        "aux": 40,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 25,
+        "high": 64,
+        "modules": 4
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 6,
+        "aux": 44,
+        "baseBridges": 0,
+        "D": 64,
+        "low": 39,
+        "high": 99,
+        "modules": 6
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 5,
+        "aux": 40,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 29,
+        "high": 68,
+        "modules": 4
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 6,
+        "aux": 44,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 24,
+        "high": 66,
+        "modules": 4
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 9,
+        "aux": 64,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 26,
+        "high": 66,
+        "modules": 4
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 8,
+        "aux": 64,
+        "baseBridges": 0,
+        "D": 64,
+        "low": 44,
+        "high": 113,
+        "modules": 7
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 9,
+        "aux": 66,
+        "baseBridges": 0,
+        "D": 64,
+        "low": 38,
+        "high": 83,
+        "modules": 5
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 8,
+        "aux": 64,
+        "baseBridges": 0,
+        "D": 64,
+        "low": 33,
+        "high": 85,
+        "modules": 5
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 7,
+        "aux": 54,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 24,
+        "high": 68,
+        "modules": 4
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 8,
+        "aux": 58,
+        "baseBridges": 0,
+        "D": 16,
+        "low": 16,
+        "high": 48,
+        "modules": 3
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 6,
+        "aux": 42,
+        "baseBridges": 0,
+        "D": 16,
+        "low": 16,
+        "high": 42,
+        "modules": 3
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 9,
+        "aux": 66,
+        "baseBridges": 0,
+        "D": 64,
+        "low": 33,
+        "high": 84,
+        "modules": 5
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 8,
+        "aux": 64,
+        "baseBridges": 0,
+        "D": 16,
+        "low": 14,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 7,
+        "aux": 52,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 22,
+        "high": 62,
+        "modules": 4
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 8,
+        "aux": 62,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 24,
+        "high": 61,
+        "modules": 4
+      },
+      {
+        "kind": "any nontrivial groups, 2-vertex-connected",
+        "N": 8,
+        "aux": 56,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 21,
+        "high": 66,
+        "modules": 4
+      },
+      {
+        "kind": "higher-degree six-port density",
+        "N": 8,
+        "aux": 74,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 30,
+        "high": 81,
+        "modules": 5
+      },
+      {
+        "kind": "higher-degree six-port density",
+        "N": 9,
+        "aux": 90,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 20,
+        "high": 50,
+        "modules": 3
+      },
+      {
+        "kind": "higher-degree six-port density",
+        "N": 7,
+        "aux": 64,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 27,
+        "high": 66,
+        "modules": 4
+      },
+      {
+        "kind": "higher-degree six-port density",
+        "N": 6,
+        "aux": 62,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 25,
+        "high": 62,
+        "modules": 4
+      },
+      {
+        "kind": "higher-degree six-port density",
+        "N": 7,
+        "aux": 66,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 17,
+        "high": 39,
+        "modules": 3
+      },
+      {
+        "kind": "higher-degree six-port density",
+        "N": 8,
+        "aux": 74,
+        "baseBridges": 0,
+        "D": 64,
+        "low": 40,
+        "high": 99,
+        "modules": 6
+      },
+      {
+        "kind": "higher-degree six-port density",
+        "N": 9,
+        "aux": 84,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 24,
+        "high": 71,
+        "modules": 4
+      },
+      {
+        "kind": "higher-degree six-port density",
+        "N": 7,
+        "aux": 66,
+        "baseBridges": 0,
+        "D": 16,
+        "low": 16,
+        "high": 36,
+        "modules": 2
+      },
+      {
+        "kind": "higher-degree six-port density",
+        "N": 5,
+        "aux": 44,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 20,
+        "high": 47,
+        "modules": 3
+      },
+      {
+        "kind": "higher-degree six-port density",
+        "N": 5,
+        "aux": 52,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 20,
+        "high": 49,
+        "modules": 3
+      },
+      {
+        "kind": "higher-degree six-port density",
+        "N": 6,
+        "aux": 58,
+        "baseBridges": 0,
+        "D": 16,
+        "low": 15,
+        "high": 36,
+        "modules": 2
+      },
+      {
+        "kind": "higher-degree six-port density",
+        "N": 8,
+        "aux": 72,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 18,
+        "high": 49,
+        "modules": 3
+      },
+      {
+        "kind": "higher-degree six-port density",
+        "N": 8,
+        "aux": 78,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 23,
+        "high": 72,
+        "modules": 5
+      },
+      {
+        "kind": "higher-degree six-port density",
+        "N": 7,
+        "aux": 74,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 17,
+        "high": 51,
+        "modules": 3
+      },
+      {
+        "kind": "higher-degree six-port density",
+        "N": 5,
+        "aux": 48,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 20,
+        "high": 52,
+        "modules": 3
+      },
+      {
+        "kind": "higher-degree six-port density",
+        "N": 5,
+        "aux": 46,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 24,
+        "high": 64,
+        "modules": 4
+      },
+      {
+        "kind": "higher-degree six-port density",
+        "N": 7,
+        "aux": 68,
+        "baseBridges": 0,
+        "D": 64,
+        "low": 37,
+        "high": 93,
+        "modules": 6
+      },
+      {
+        "kind": "higher-degree six-port density",
+        "N": 6,
+        "aux": 54,
+        "baseBridges": 0,
+        "D": 16,
+        "low": 14,
+        "high": 46,
+        "modules": 3
+      },
+      {
+        "kind": "higher-degree six-port density",
+        "N": 8,
+        "aux": 72,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 28,
+        "high": 80,
+        "modules": 5
+      },
+      {
+        "kind": "higher-degree six-port density",
+        "N": 9,
+        "aux": 90,
+        "baseBridges": 0,
+        "D": 64,
+        "low": 39,
+        "high": 107,
+        "modules": 7
+      },
+      {
+        "kind": "three-port one bad turn allowed",
+        "N": 8,
+        "aux": 58,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 19,
+        "high": 51,
+        "modules": 5
+      },
+      {
+        "kind": "three-port one bad turn allowed",
+        "N": 8,
+        "aux": 58,
+        "baseBridges": 0,
+        "D": 16,
+        "low": 13,
+        "high": 36,
+        "modules": 4
+      },
+      {
+        "kind": "three-port one bad turn allowed",
+        "N": 8,
+        "aux": 58,
+        "baseBridges": 0,
+        "D": 16,
+        "low": 15,
+        "high": 36,
+        "modules": 4
+      },
+      {
+        "kind": "three-port one bad turn allowed",
+        "N": 8,
+        "aux": 58,
+        "baseBridges": 0,
+        "D": 16,
+        "low": 13,
+        "high": 36,
+        "modules": 4
+      },
+      {
+        "kind": "three-port one bad turn allowed",
+        "N": 8,
+        "aux": 58,
+        "baseBridges": 0,
+        "D": 16,
+        "low": 16,
+        "high": 44,
+        "modules": 4
+      },
+      {
+        "kind": "three-port one bad turn allowed",
+        "N": 8,
+        "aux": 58,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 17,
+        "high": 51,
+        "modules": 5
+      },
+      {
+        "kind": "three-port one bad turn allowed",
+        "N": 8,
+        "aux": 58,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 23,
+        "high": 65,
+        "modules": 7
+      },
+      {
+        "kind": "three-port one bad turn allowed",
+        "N": 8,
+        "aux": 58,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 20,
+        "high": 59,
+        "modules": 5
+      },
+      {
+        "kind": "three-port one bad turn allowed",
+        "N": 8,
+        "aux": 58,
+        "baseBridges": 0,
+        "D": 16,
+        "low": 15,
+        "high": 35,
+        "modules": 5
+      },
+      {
+        "kind": "three-port one bad turn allowed",
+        "N": 8,
+        "aux": 58,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 18,
+        "high": 43,
+        "modules": 5
+      },
+      {
+        "kind": "three-port one bad turn allowed",
+        "N": 8,
+        "aux": 58,
+        "baseBridges": 0,
+        "D": 16,
+        "low": 13,
+        "high": 36,
+        "modules": 4
+      },
+      {
+        "kind": "three-port one bad turn allowed",
+        "N": 8,
+        "aux": 58,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 17,
+        "high": 51,
+        "modules": 5
+      },
+      {
+        "kind": "three-port one bad turn allowed",
+        "N": 8,
+        "aux": 58,
+        "baseBridges": 0,
+        "D": 16,
+        "low": 14,
+        "high": 44,
+        "modules": 4
+      },
+      {
+        "kind": "three-port one bad turn allowed",
+        "N": 8,
+        "aux": 58,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 23,
+        "high": 65,
+        "modules": 7
+      },
+      {
+        "kind": "three-port one bad turn allowed",
+        "N": 8,
+        "aux": 58,
+        "baseBridges": 0,
+        "D": 16,
+        "low": 12,
+        "high": 28,
+        "modules": 4
+      },
+      {
+        "kind": "three-port one bad turn allowed",
+        "N": 8,
+        "aux": 58,
+        "baseBridges": 0,
+        "D": 16,
+        "low": 13,
+        "high": 36,
+        "modules": 4
+      },
+      {
+        "kind": "three-port one bad turn allowed",
+        "N": 8,
+        "aux": 58,
+        "baseBridges": 0,
+        "D": 16,
+        "low": 15,
+        "high": 36,
+        "modules": 4
+      },
+      {
+        "kind": "three-port one bad turn allowed",
+        "N": 8,
+        "aux": 58,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 23,
+        "high": 66,
+        "modules": 6
+      },
+      {
+        "kind": "three-port one bad turn allowed",
+        "N": 8,
+        "aux": 58,
+        "baseBridges": 0,
+        "D": 16,
+        "low": 15,
+        "high": 36,
+        "modules": 4
+      },
+      {
+        "kind": "three-port one bad turn allowed",
+        "N": 8,
+        "aux": 58,
+        "baseBridges": 0,
+        "D": 16,
+        "low": 13,
+        "high": 36,
+        "modules": 4
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 34,
+        "baseBridges": 1,
+        "D": 16,
+        "low": 12,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 34,
+        "baseBridges": 2,
+        "D": 16,
+        "low": 12,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 38,
+        "baseBridges": 1,
+        "D": 16,
+        "low": 13,
+        "high": 32,
+        "modules": 2
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 38,
+        "baseBridges": 1,
+        "D": 16,
+        "low": 14,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 38,
+        "baseBridges": 1,
+        "D": 16,
+        "low": 13,
+        "high": 30,
+        "modules": 2
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 36,
+        "baseBridges": 2,
+        "D": 16,
+        "low": 15,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 40,
+        "baseBridges": 1,
+        "D": 16,
+        "low": 13,
+        "high": 31,
+        "modules": 2
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 38,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 17,
+        "high": 44,
+        "modules": 3
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 38,
+        "baseBridges": 2,
+        "D": 16,
+        "low": 14,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 38,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 19,
+        "high": 52,
+        "modules": 3
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 38,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 20,
+        "high": 49,
+        "modules": 3
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 40,
+        "baseBridges": 1,
+        "D": 16,
+        "low": 14,
+        "high": 33,
+        "modules": 2
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 36,
+        "baseBridges": 2,
+        "D": 16,
+        "low": 11,
+        "high": 31,
+        "modules": 2
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 38,
+        "baseBridges": 2,
+        "D": 16,
+        "low": 12,
+        "high": 29,
+        "modules": 2
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 38,
+        "baseBridges": 2,
+        "D": 16,
+        "low": 14,
+        "high": 33,
+        "modules": 2
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 38,
+        "baseBridges": 1,
+        "D": 32,
+        "low": 19,
+        "high": 45,
+        "modules": 3
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 36,
+        "baseBridges": 2,
+        "D": 16,
+        "low": 14,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 40,
+        "baseBridges": 1,
+        "D": 16,
+        "low": 13,
+        "high": 33,
+        "modules": 2
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 40,
+        "baseBridges": 1,
+        "D": 16,
+        "low": 16,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 38,
+        "baseBridges": 1,
+        "D": 16,
+        "low": 14,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 40,
+        "baseBridges": 1,
+        "D": 16,
+        "low": 15,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 40,
+        "baseBridges": 1,
+        "D": 32,
+        "low": 21,
+        "high": 52,
+        "modules": 3
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 36,
+        "baseBridges": 2,
+        "D": 16,
+        "low": 15,
+        "high": 35,
+        "modules": 2
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 36,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 21,
+        "high": 52,
+        "modules": 3
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 40,
+        "baseBridges": 1,
+        "D": 16,
+        "low": 14,
+        "high": 34,
+        "modules": 2
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 38,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 20,
+        "high": 50,
+        "modules": 3
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 38,
+        "baseBridges": 2,
+        "D": 32,
+        "low": 17,
+        "high": 36,
+        "modules": 2
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 40,
+        "baseBridges": 1,
+        "D": 32,
+        "low": 21,
+        "high": 51,
+        "modules": 3
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 40,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 20,
+        "high": 50,
+        "modules": 3
+      },
+      {
+        "kind": "four-port density on cut lobes",
+        "N": 5,
+        "aux": 38,
+        "baseBridges": 0,
+        "D": 32,
+        "low": 21,
+        "high": 47,
+        "modules": 3
+      }
+    ]
+  },
+  "abstract": {
+    "cases": 395,
+    "yes": 133,
+    "no": 262,
+    "dense": 40,
+    "Kotzig": 0,
+    "split": 0
+  },
+  "controls": [
+    {
+      "kind": "tight bundled tree",
+      "n": 2,
+      "c": 1,
+      "m": 1
+    },
+    {
+      "kind": "tight bundled tree",
+      "n": 3,
+      "c": 1,
+      "m": 2
+    },
+    {
+      "kind": "tight bundled tree",
+      "n": 4,
+      "c": 1,
+      "m": 3
+    },
+    {
+      "kind": "tight bundled tree",
+      "n": 5,
+      "c": 1,
+      "m": 4
+    },
+    {
+      "kind": "tight bundled tree",
+      "n": 6,
+      "c": 1,
+      "m": 5
+    },
+    {
+      "kind": "tight bundled tree",
+      "n": 7,
+      "c": 1,
+      "m": 6
+    },
+    {
+      "kind": "tight bundled tree",
+      "n": 8,
+      "c": 1,
+      "m": 7
+    },
+    {
+      "kind": "tight bundled tree",
+      "n": 2,
+      "c": 2,
+      "m": 2
+    },
+    {
+      "kind": "tight bundled tree",
+      "n": 3,
+      "c": 2,
+      "m": 4
+    },
+    {
+      "kind": "tight bundled tree",
+      "n": 4,
+      "c": 2,
+      "m": 6
+    },
+    {
+      "kind": "tight bundled tree",
+      "n": 5,
+      "c": 2,
+      "m": 8
+    },
+    {
+      "kind": "tight bundled tree",
+      "n": 6,
+      "c": 2,
+      "m": 10
+    },
+    {
+      "kind": "tight bundled tree",
+      "n": 7,
+      "c": 2,
+      "m": 12
+    },
+    {
+      "kind": "tight bundled tree",
+      "n": 8,
+      "c": 2,
+      "m": 14
+    },
+    {
+      "kind": "tight bundled tree",
+      "n": 2,
+      "c": 3,
+      "m": 3
+    },
+    {
+      "kind": "tight bundled tree",
+      "n": 3,
+      "c": 3,
+      "m": 6
+    },
+    {
+      "kind": "tight bundled tree",
+      "n": 4,
+      "c": 3,
+      "m": 9
+    },
+    {
+      "kind": "tight bundled tree",
+      "n": 5,
+      "c": 3,
+      "m": 12
+    },
+    {
+      "kind": "tight bundled tree",
+      "n": 6,
+      "c": 3,
+      "m": 15
+    },
+    {
+      "kind": "tight bundled tree",
+      "n": 7,
+      "c": 3,
+      "m": 18
+    },
+    {
+      "kind": "tight bundled tree",
+      "n": 8,
+      "c": 3,
+      "m": 21
+    },
+    {
+      "kind": "tight bundled tree",
+      "n": 2,
+      "c": 4,
+      "m": 4
+    },
+    {
+      "kind": "tight bundled tree",
+      "n": 3,
+      "c": 4,
+      "m": 8
+    },
+    {
+      "kind": "tight bundled tree",
+      "n": 4,
+      "c": 4,
+      "m": 12
+    },
+    {
+      "kind": "tight bundled tree",
+      "n": 5,
+      "c": 4,
+      "m": 16
+    },
+    {
+      "kind": "tight bundled tree",
+      "n": 6,
+      "c": 4,
+      "m": 20
+    },
+    {
+      "kind": "tight bundled tree",
+      "n": 7,
+      "c": 4,
+      "m": 24
+    },
+    {
+      "kind": "tight bundled tree",
+      "n": 8,
+      "c": 4,
+      "m": 28
+    },
+    {
+      "kind": "color-separating cut, all vertices multicolor",
+      "n": 5,
+      "c": 4,
+      "m": 12,
+      "matchingBridges": 2
+    }
+  ]
+}

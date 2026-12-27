@@ -1,0 +1,7 @@
+capped triples 2141
+four-site control paths 294
+independent substitutions 25692
+outer pairs sharing 0 labels 1923
+outer pairs sharing 1 labels 3682
+outer pairs sharing 2 labels 818
+PASS topology and independent substitutions only

@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Simultaneously usable turns
+
+[Two repeated children](work/astra63/two_child_routes.md) can be used in one parent passage. [Iteration](work/astra63/binary_transits.md) forces many bounded cycle supports with exponentially many independent leaves at every fixed depth. The connector cost still prevents a general hit. [Map](work/astra63/ViseClosure.md#simultaneous-turns-inside-nested-blocks) · [Restart](work/astra63/ViseHandoff.md). Unrestricted #64 remains open.
+
 ## 27 December UTC · Finite reassembly and actual labels
 
 [The new application](work/astra63/ViseClosure.md#reassembling-the-repeated-blocks-at-one-finite-minimum) uses [the robust-count vector](work/astra63/finite_reassembly_index.md) and [the reviewed batch selection](work/astra63/finite_retarget_audit.md). The comparison forces physical price sums after reassignment. Lifting one through the original labels remains open. [Restart](work/astra63/ViseHandoff.md).

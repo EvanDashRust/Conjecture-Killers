@@ -1,0 +1,11 @@
+logical completion cubic 3-connected on ten sites
+literal series controls 25
+rail cycle types (accesses, direct label turns, outer rail arcs, middle rail arcs)
+[((0, 1, 2, 0), 1), ((0, 2, 0, 0), 1), ((1, 0, 1, 0), 2), ((1, 1, 1, 0), 2), ((1, 1, 1, 1), 2), ((2, 0, 0, 1), 2), ((2, 0, 2, 0), 1), ((2, 1, 0, 1), 4), ((2, 1, 0, 2), 2), ((3, 0, 1, 1), 4), ((4, 0, 0, 2), 4)]
+h 64 q 65536 T 4294967296 local branch comparisons 86
+extrema (196672, 5368709309) (196672, 5368709309) (196731, 4294967295) (196672, 5368709309) access 4096 records 4194304 rail edges 21474852864
+h 128 q 131072 T 17179869184 local branch comparisons 86
+extrema (393344, 21474836861) (393344, 21474836861) (393467, 17179869183) (393344, 21474836861) access 8192 records 16777216 rail edges 85899378688
+h 512 q 524288 T 274877906944 local branch comparisons 86
+extrema (1573376, 343597385213) (1573376, 343597385213) (1573883, 274877906943) (1573376, 343597385213) access 32768 records 268435456 rail edges 1374389665792
+OK

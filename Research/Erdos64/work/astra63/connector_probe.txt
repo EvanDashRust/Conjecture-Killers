@@ -1,0 +1,1 @@
+small connector controls by number of copies [(1, 54), (2, 1020), (3, 8212)]

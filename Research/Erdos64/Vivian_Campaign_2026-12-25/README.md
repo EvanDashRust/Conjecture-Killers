@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 302 gives a finite branching certificate for deep failed bare bridge trees: height at most 11k+10 with k exceptional sites. It does not bound the exceptional supply or the unrestricted order.
+**Status: OPEN.** Pass 303 bounds distinct actual label pairs of adjacent two-lead contacts at fixed true-slot data; repeated-pair multiplicity remains open. No new unrestricted order ceiling.
 
+- [Pass 303 exceptional contact distinct-pair projection](Pass-303.md), [controls](Pass303Control.js).
 - [Pass 302 bounded clean stretches in failed bridge trees](Pass-302.md), [controls](Pass302Control.js).
 - [Pass 301 neutral lines, direct-slot tightness and three-arm descent](Pass-301.md), [controls](Pass301Control.js).
 - [Pass 300 bridge-pruned physical return-core localization and bare-island test](Pass-300.md), [controls](Pass300Control.js).

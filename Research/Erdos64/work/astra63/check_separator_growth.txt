@@ -1,0 +1,8 @@
+Charges by touched components [(0, 3), (1, 19), (2, 80), (3, 320)]
+k n parts subsets 5 11 6 2046
+k n parts subsets 6 13 7 8190
+k n parts subsets 7 16 9 65534
+k n parts subsets 8 18 10 262142
+k n parts subsets 9 21 12 2097150
+k n parts subsets 5 15 6 32766
+k n parts subsets 6 17 7 131070

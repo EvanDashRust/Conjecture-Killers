@@ -1,0 +1,8 @@
+'Eastern.SupplierShift.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.SupplierShift.estimateZeroDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.SupplierShift.oneClean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.SupplierShift.smallPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.SupplierShift.singlePrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.SupplierShift.doublePrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.SupplierShift.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.SupplierShift.density' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -188,3 +188,18 @@ The following replays passed. I checked the assignment tie-break, the two contac
 (cd incidence && g++ -O3 -std=c++20 -Wall -Wextra -pedantic -DEASTERN_NEAR check_equality.cpp -o /tmp/check_near && /tmp/check_near) | diff -u incidence/check_near.txt -
 (cd Lean && lean ../incidence/NearTree.lean)
 ~~~
+
+## Separate packings and the supplying owners
+
+The following replays passed. In addition to the arithmetic Lean scripts they cover 101,200 transitions with simultaneous information on separate packings, the interval hitting tests and 10,511,669 and 29,532,179 refined transition checks at deficit six. I checked the covering order in the separate-packing table, the distance-six pairs of second sites in the mixed-double cases and the choices preserving the charge of deleted owners in SupplierShift. In particular a request for two protections has distinct targets.
+
+~~~sh
+(cd incidence && g++ -O3 -std=c++20 -Wall -Wextra -pedantic check_separate.cpp -o /tmp/check_separate && /tmp/check_separate) | diff -u incidence/check_separate.txt -
+(cd Lean && lean ../incidence/SeparatePacking.lean)
+(cd review && python3 -B check_intervals.py) | diff -u review/check_intervals.txt -
+(cd review && bash check_depth_six.sh) | diff -u review/check_depth_six.txt -
+(cd review && bash check_intervals.sh) | diff -u review/check_intervals_lean.txt -
+(cd Lean && lean ../projection/SupplierShift.lean) | diff -u projection/SupplierShift.log -
+~~~
+
+The interval and exposure proof uses the [independent checks on clean words](parity/Clean.md) and the comparison in [SecondWitness](review/SecondWitness.md). The 157/84 estimate is independent of the latter comparison.

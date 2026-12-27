@@ -2,11 +2,11 @@
 
 **Open.** Suppose that a nonempty finite simple graph of minimum degree at least three with no power-of-two simple cycle exists. Minimize its order $n$ first and its size $e$ second, over all such graphs.
 
-**Main written theorem.** [A second witness](review/SecondWitness.md) and [the next three units of tree score](incidence/NearTree.md) give
+**Main written theorem.** [Changing the supplying owner](projection/SupplierShift.md) proves
 $$
- 337e\le630n,\qquad e/n\le630/337 .
+ 6(157n-84e)\ge106\rho+678\varepsilon,\qquad e/n\le157/84 ,
 $$
-The argument uses another assignment tie-break, simultaneous changes at two path lengths and a finite inductive certificate for trees of arbitrary height. The independent [transfer estimate](parity/Transfer.md) retains the explicit correction $6(501n-268e)\ge379\rho+2622\varepsilon$, where $\rho$ is the cycle rank of the subgraph on cubic vertices and $\varepsilon$ records a free high vertex. The Lean checks of these stronger results have narrower scope as specified in [the verification record](Verification.md).
+where $\rho$ is the cycle rank of the subgraph on cubic vertices and $\varepsilon$ records a free high vertex. Independently, [the interval calculation](review/IntervalCuts.md) reaches $176e\le329n$ using a tie-break on witness assignments. The proofs use local checks and inductive certificates over arbitrary trees. The Lean checks of these stronger results have narrower scope as specified in [the verification record](Verification.md).
 
 **Complete Lean theorem.** [Alice's argument, reviewed and completed](review/AliceAudit.md) gives
 $$
@@ -47,6 +47,8 @@ The [marked triple proof](projection/MarkedTriples.md) improves the estimate to 
 * [Excluding local equality in each mixed single](incidence/EqualityTree.md) allows a [two-edge cut](projection/CutClosure.md) to reach $6607/3534$. [Comparing two choices of terminal set](parity/Transfer.md) gives $501/268$. Both improvements charge some groups which contributed zero to the first tree estimate. [Transfer audit](review/TransferAudit.md) reviews the simultaneous choices.
 
 * [Removing both components and the owner](review/SecondWitness.md) gives $613e\le1146n$ and controls the number of double owners. [Refining the induction](incidence/NearTree.md) gives $337e\le630n$ by an incidence identity and a new obstruction for chains of 21 positions.
+
+* [Separate packings at the two lengths](incidence/SeparatePacking.md) excludes cost one at every single group meeting the zero layer. [Intervals between arm sites](review/IntervalCuts.md) then reaches $329/176$. [Restoring the suppliers](projection/SupplierShift.md) extends the transfer argument to $157/84$ without this last exclusion.
 
 Earlier independent routes and supplementary estimates are in [AllOwners](incidence/AllOwners.md), [DirectedAvailability](review/DirectedAvailability.md), [FortySeven](review/FortySeven.md) and [TightSpokes](projection/TightSpokes.md). They are research notes outside the dependency chain of the strongest estimate.
 

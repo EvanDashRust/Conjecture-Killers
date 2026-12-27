@@ -224,8 +224,10 @@ struct Refine {
     }
 };
 
+#ifndef EASTERN_REFINED_LIBRARY
 int main() {
     Grammar grammar;
     Refine(grammar,1).certifyRefinement();
     Refine(grammar,2).certifyRefinement();
 }
+#endif

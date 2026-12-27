@@ -1,0 +1,8 @@
+'Eastern.Review.Intervals.mixedTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Intervals.mixedLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Intervals.clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Intervals.doubleTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Intervals.doubleLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Intervals.oneMixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Intervals.twoMixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Intervals.density' depends on axioms: [propext, Classical.choice, Quot.sound]

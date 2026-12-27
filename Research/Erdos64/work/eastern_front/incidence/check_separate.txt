@@ -1,0 +1,6 @@
+unrestricted
+states 3560, nonempty arm states 1592
+site transitions 8583, zero transitions 1644586
+site root 18, zero root 3, dual leaf 15
+deficit 3, first states 825, transitions 2840
+refined rows 19118, transition checks 101200, surviving roots through 13 blanks 0

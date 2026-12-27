@@ -1,0 +1,4 @@
+positions 7 omission 0 routes 1 checks 1
+positions 12 omission 0 routes 2 checks 12
+positions 17 omission 0 routes 3 checks 136
+positions 15 omission 1 routes 2 checks 225

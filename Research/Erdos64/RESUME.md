@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Positive density of smaller failures at fixed requirements
+
+[The new density argument](work/astra63/folded_density.md) counts actual disjoint sides on the scale of the entire skeleton and requires repeated *pairs* of labels. The density and physical upper size depend on the required lower price, multiplicity and interval fraction. Read [the map](work/astra63/ViseClosure.md#a-positive-density-of-smaller-failures-at-every-fixed-requested-scale) and [the handoff](work/astra63/ViseHandoff.md). Unrestricted problem open.
+
 ## 27 December UTC · Smaller folded failures are forced
 
 Use [the folded interval argument](work/astra63/folded_interval_reduction.md) and [the restart map](work/astra63/ViseHandoff.md). At fixed slot parameters the path-scale alternative now forces smaller failures of interval coverage, even allowing long accesses. This is an asymptotic result subject to the written inputs. No finite one-defect contradiction is asserted.

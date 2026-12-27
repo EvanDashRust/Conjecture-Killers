@@ -1,0 +1,6 @@
+concatenations 12462
+contained-flank comparisons 4343
+maximizing supports 186
+nonspanning optima 19
+packing objectives 120
+PASS finite path checks, no limit assertions

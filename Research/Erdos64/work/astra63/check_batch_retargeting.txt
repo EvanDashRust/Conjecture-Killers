@@ -1,0 +1,3 @@
+robust-vector controls {'systems': 148, 'several_sides': 76, 'new_junctions': 64, 'serial_cases': 74, 'marker_pair_deletions': 5700}
+physical opening controls 49 logical circuits 1615 using both added links 166
+serial ring controls 28

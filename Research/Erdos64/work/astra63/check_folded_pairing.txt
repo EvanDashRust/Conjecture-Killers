@@ -1,0 +1,2 @@
+vector at equal order, degree arithmetic at all orders {'all': 407, 'same_order': 222, 'parallel': 11, 'marker_target': 198}
+independent physical cycle pricing {'all': 407, 'same_order': 222, 'parallel': 11, 'marker_target': 198}

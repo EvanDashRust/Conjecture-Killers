@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Finite reassembly and actual labels
+
+[The new application](work/astra63/ViseClosure.md#reassembling-the-repeated-blocks-at-one-finite-minimum) uses [the robust-count vector](work/astra63/finite_reassembly_index.md) and [the reviewed batch selection](work/astra63/finite_retarget_audit.md). The comparison forces physical price sums after reassignment. Lifting one through the original labels remains open. [Restart](work/astra63/ViseHandoff.md).
+
 ## 27 December UTC · All-root controls and four-port incidences
 
 The [local completion](work/astra63/petersen_ball.md) permits arbitrary depth, with extra bivalents outside. [Simultaneous return prices](work/astra63/joined_triangles.md) exclude a ten-site piece in the cubic branch. See [restart](work/astra63/ViseHandoff.md). Unrestricted #64 remains open.

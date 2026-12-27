@@ -1,0 +1,6 @@
+b=6 r=9 h=5 order=80 marked-low-sites=66
+  before [1, 9, 36, 84, 126, 127]
+  after  [0, 2, 16, 56, 112, 140]
+b=6 r=9 h=6 order=85 marked-low-sites=70
+  before [1, 9, 36, 84, 126, 127]
+  after  [1, 10, 44, 112, 182, 196]

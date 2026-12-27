@@ -1,0 +1,11 @@
+seven macro order 7 distinct cycle intervals 4 largest physical cross cycle 7
+triangle macro order 3 distinct cycle intervals 1 largest physical cross cycle 3
+host macro order 65 distinct cycle intervals 57 largest physical cross cycle 28143
+block macro order 10 distinct cycle intervals 6 largest physical cross cycle 28143
+marker cap 8 cubic sites, connected under every two deletions
+fold macro order 11 distinct cycle intervals 10 largest physical cross cycle 28143
+through [min,max], sizes of private price differences (228, 27673) 36 36
+forced opposite-label example 30 (28, 1, 483, 512)
+forced opposite-label example 46 (12, 1, 243, 256)
+all two-root all-target comparisons, shifts 0/1/2 324
+four prescribed incidence choices, shifts 0/1/2 48

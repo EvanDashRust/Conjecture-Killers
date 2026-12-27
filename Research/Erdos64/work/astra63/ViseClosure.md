@@ -31,6 +31,12 @@ An alternative complete proof would produce from every H a strictly earlier grap
 
 For a general cyclic patch use [the linked pairing test](universal_exterior.md). One exterior suffices to test every replacement of bounded order for universal validity over arbitrary exteriors. Any proposed comparison failing that test must use specific exterior information, such as the degree conditions together with **all** dyadic exclusions. The finite replay at the three-site patch covers [18,569 labeled candidates](check_simultaneous_exterior.txt), with [source](check_simultaneous_exterior.py). It tests the construction, with no restriction on the order of a hypothetical minimum.
 
+## Reassembling the repeated blocks at one finite minimum
+
+[The finite comparisons](finite_reassembly_index.md) give a way to act on the density conclusion **when it occurs in an actual rigid presentation**. Choose the robust-count vector after order, edge count and the preference for a bivalent at N. The [four-site argument](four_site_potential.md) and [vector extension](batch_retargeting.md) give a strict improvement by separating a rigid skeleton into smaller parts even at equality of order and edge count. In particular at one successful side with both labels high the two actual menus are incomparable, both internally and externally. The vector priority differs from putting degree squares first. The [independent review](finite_retarget_audit.md) includes counterexamples to replacing the vector by its fourth coordinate and to allowing equality in the exposure bound.
+
+A [simultaneous batch](finite_retarget_audit.md#from-a-real-folded-density-family-to-one-large-admissible-batch) retains at least \(s/6-1\) of s original records with multiplicity k when the original multiplicity is at least \(6k\). It supports [arbitrary pairing](folded_pairing.md) at the stated total lead budget. [Common targets](folded_rectangles.md) allow a two-donor hit or force a rectangle of complementary prices. Each comparison still needs exact routing at the **old** contacts. A branch created only in an auxiliary folded graph does not automatically have that physical exterior. At the unrestricted minimum even one eligible removal costs at most \(m-N\) sites. A [separate high-separator test](high_separator_gap.md) gives \(m-N\ge M-k\) at a separator of at most three sites all of degree at least five.
+
 ## Comparison licenses
 
 | Symbol | Class and available comparison | Restriction |

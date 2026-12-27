@@ -1,0 +1,5 @@
+topological checks {'systems': 120, 'pairs': 18852, 'losses': 390, 'gains': 630, 'marker_touch': 5162, 'marker_both': 456, 'loss_at_p': 105}
+safe transfer 4 4 n 43 old 965 new 969 equal menus [9, 10] loss 3 gain 7
+safe transfer 4 6 n 47 old 1161 new 1165 equal menus [11, 12] loss 5 gain 9
+safe transfer 5 4 n 50 old 1296 new 1300 equal menus [9, 10] loss 3 gain 7
+safe transfer 5 6 n 54 old 1520 new 1524 equal menus [11, 12] loss 5 gain 9

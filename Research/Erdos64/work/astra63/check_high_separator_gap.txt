@@ -1,0 +1,3 @@
+high contact splits checked 135303
+hitting matrices 265 of 512 checked
+checked 1728 triple layouts, 368 duplicate cases including 32 double losses

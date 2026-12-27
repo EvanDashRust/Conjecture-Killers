@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 280 establishes an explicit cubic radius-three upper bound, via the elimination of deeper singleton/paired gadgets, and a bounded-component decomposition in every fixed distance layer. Restricted host ceilings follow with compressed core ports. Cross-layer reassembly and the universal order bound remain open; lower enumeration paused.
+**Status: OPEN.** Pass 281 gives a terminating exact rational certificate search for every fixed cubic radius, conditional on the written marked-law inputs, joint distance-tail inequalities, and simultaneous physical cross-layer price separation. The unrestricted ceiling, quantitative uniform deficit rate and unbounded high-site case remain open; lower enumeration paused.
 
+- [Pass 281 computable radius certificates, joint tails and cross-layer return separation](Pass-281.md), [controls](Pass281Control.js).
 - [Pass 280 effective radius-three and annular decomposition](Pass-280.md), [controls](Pass280Control.js).
 - [Pass 279 arbitrary deficit coefficient, compressed port coverage, radius two](Pass-279.md), [controls](Pass279Control.js).
 - [Pass 278 effective homogeneous-tree closure and marked-spine ceiling](Pass-278.md), [controls](Pass278Control.js).

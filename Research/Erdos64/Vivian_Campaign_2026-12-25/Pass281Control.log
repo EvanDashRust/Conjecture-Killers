@@ -1,0 +1,12 @@
+{
+  "radiusOne": {
+    "labelledBalls": 150,
+    "degreeOK": 72,
+    "allMarksDegreeOK": 2,
+    "goodBalls": 0,
+    "markTransportTypes": 36
+  },
+  "annularWindows": 1024,
+  "twoGapConnected": 768,
+  "exactDual": "132*sigma >= 1"
+}

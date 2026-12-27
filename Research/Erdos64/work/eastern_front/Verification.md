@@ -103,3 +103,19 @@ The [endpoint selection proof](Lean/Eastern/Parity.lean) permits different pairi
 
 [LayerZero](Lean/Eastern/LayerZero.lean) checks the length-two bound after adjoining a subset of vertices with no high neighbors, including the exact weight identity, boundary inequality, Hall condition and near matching. The latter is an injection into neighbors plus unused slots. It need not pair vertices symmetrically. The [receipt](Lean/Replay.log) at this checkpoint covers 65 roots and 16,594 constants, with the same three standard axioms.
 
+
+## Endpoints and equality in the forest cover
+
+The two $144/77$ arguments rely on different estimates for the number of unmarked vertices. [EndpointDeficit](review/EndpointDeficit.md) first exposes marked ends on paths with positive packing deficit. [ForestChains](projection/ForestChains.md) deletes only zero vertices on cycles before taking a forest hitting set. This avoids an additional charge for losses of marked endpoints. The eligible routes at the end of the two arguments use exactly six edges between sites and two more high contacts.
+
+[CoverEquality](projection/CoverEquality.md) retains the deficits in the hitting count. I checked the gap argument, the order of the runs, the single path exceptions, and the final three simultaneous choices of a pair using the short clean path. The three are alternatives in one label. In particular the six-edge route from site 5 to the clean end goes through site 4 and the owner, and then through the whole clean path starting at its opposite end. Two coinciding assigned high ends would already yield an octagon.
+
+~~~sh
+(cd review && python3 -B check_endpoints.py) | diff -u review/check_endpoints.txt -
+(cd review && bash check_deficit.sh) | diff -u review/check_deficit.txt -
+(cd Lean && lean ../projection/ForestChains.lean) | diff -u projection/ForestChains.log -
+(cd Lean && lean ../projection/CoverEquality.lean) | diff -u projection/CoverEquality.log -
+~~~
+
+These replays matched, including all 524,286 nonempty marked words up to length 18. The word experiment tests the exposure lemmas proved on paper for arbitrary paths. The Lean proofs verify arithmetic under the graph hypotheses, and are separate from the full graph theorem in the main replay.
+

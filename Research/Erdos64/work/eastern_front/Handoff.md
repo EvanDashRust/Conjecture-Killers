@@ -22,3 +22,6 @@ The [graph-level Lean proof](Lean/Eastern/Density.lean) of Alice's $17/9$ is com
 
 The [binary endpoint theorem](parity/Configurations.md) and the [zero-layer Hall theorem](Lean/Eastern/LayerZero.lean) are in the 65-root replay. The former is useful for odd cycles of local choices and four-terminal labels with one simultaneous perfect matching. The latter charges isolated zeros and, more generally, deficiencies in a bipartite copy of the zero layer against $x$. Consider these as additional independent projection budgets.
 
+
+The $144/77$ proofs use sharper endpoint losses or a forest hitting set. [CoverEquality](projection/CoverEquality.md) combines the two into $187/100$ by analyzing the near equality cases of the hitting set. Its last pair argument handles a singleton zero with two unmarked adjacent sites, even when the two owner contacts lie on a single long arm. Next, count all unmarked vertices and all zeros together on a spanning tree.
+

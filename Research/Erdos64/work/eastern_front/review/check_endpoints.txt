@@ -1,0 +1,3 @@
+orders 1 to 18, 524286 words
+remainder zero, offers required 0/1/2 299441 135 16
+positive remainders, endpoint loss 0/1/2 177121 359577 62486

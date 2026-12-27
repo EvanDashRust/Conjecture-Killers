@@ -1,0 +1,8 @@
+'Eastern.ForestChains.unmarkedSites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.ForestChains.clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.ForestChains.mixedSingle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.ForestChains.bothMixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.ForestChains.lastPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.ForestChains.mixedClean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.ForestChains.share' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.ForestChains.summation' depends on axioms: [propext, Classical.choice, Quot.sound]

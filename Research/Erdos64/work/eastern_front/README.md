@@ -2,11 +2,11 @@
 
 **Open.** Suppose that a nonempty finite simple graph of minimum degree at least three with no power-of-two simple cycle exists. Minimize its order $n$ first and its size $e$ second, over all such graphs.
 
-**Main written theorem.** [Chains of cubic vertices without high neighbors](review/ZeroChains.md) proves
+**Main written theorem.** [Equality in the forest cover](projection/CoverEquality.md) proves
 $$
- 101n-54e\ge11\rho+x/2,
+ 187n-100e\ge21\rho+186\varepsilon+x/2,
 $$
-where $\rho$ is the cycle rank of the subgraph on the cubic vertices and $x=2h-|L_2|$ is the slack of the length-two projection. In particular $e/n\le101/54$. The written proof uses a small finite local check. The Lean checks have narrower scope as specified in [the verification record](Verification.md).
+where $\rho$ is the cycle rank of the subgraph on the cubic vertices, $\varepsilon$ records whether any high vertex is free after assigning owners, and $x=2h-|L_2|$ is the slack of the length-two projection. In particular $e/n\le187/100$. The written proof uses a small finite local check. The Lean checks have narrower scope as specified in [the verification record](Verification.md).
 
 **Complete Lean theorem.** [Alice's argument, reviewed and completed](review/AliceAudit.md) gives
 $$
@@ -36,6 +36,8 @@ The [marked triple proof](projection/MarkedTriples.md) improves the estimate to 
 * Two routes reach $58/31$. [Tree cover](projection/TreeCover.md) uses a packing and a hitting set in a forest. [Endpoint exposure](incidence/EndpointExposure.md) counts the unmarked sites by changing a tiling. Both rely on a small local enumeration. The finite statements have independent replays.
 
 * A [projection through the zero layer](ZeroLayer.md) gives $85e\le159n$ by applying the forest argument to the zero vertices. [Direct chains](review/ZeroChains.md) instead retain marked packets while producing extra eight-edge routes, obtaining $54e\le101n$.
+
+* [Endpoint losses](review/EndpointDeficit.md) and [a forest cover on the mixed components](projection/ForestChains.md) independently give $77e\le144n$, with different local counts. Combining them with the gap structure of a tight hitting set gives [the $187/100$ bound](projection/CoverEquality.md).
 
 ## New projection tools
 

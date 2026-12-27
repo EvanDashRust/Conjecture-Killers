@@ -119,3 +119,26 @@ The two $144/77$ arguments rely on different estimates for the number of unmarke
 
 These replays matched, including all 524,286 nonempty marked words up to length 18. The word experiment tests the exposure lemmas proved on paper for arbitrary paths. The Lean proofs verify arithmetic under the graph hypotheses, and are separate from the full graph theorem in the main replay.
 
+
+## Packing on arbitrary trees
+
+[TraversableArms](review/TraversableArms.md) has a Python check of the residual tuples and the last three-terminal label, and a separate Lean arithmetic proof.
+
+~~~sh
+(cd review && python3 -B check_traversable.py) | diff -u review/check_traversable.txt -
+(cd review && bash check_traversable.sh) | diff -u review/check_traversable_lean.txt -
+~~~
+
+Both matched. The independent [VirtualZeros](incidence/VirtualZeros.md) and [DualRoot](incidence/DualRoot.md) arguments use a finite verification of an inductive claim. I checked the passage from child states to the parent against the packing definition. The exposure mask describes what some optimal packing can leave unused, with different optima allowed for different paths. Two exposures from different children can therefore be combined. Costing the three central vertices of a possible star uses the gain at the center and at its two children. For an additional dual root the bonus is available exactly when that vertex is itself an end of an ordinary marked packet or star in the exhibited packing. A direct seven-vertex path gets no such bonus.
+
+~~~sh
+g++ -std=c++20 -O3 -Wall -Wextra -pedantic incidence/check_virtual.cpp -o /tmp/check_virtual
+/tmp/check_virtual | diff -u incidence/check_virtual.txt -
+/tmp/check_virtual --dual | diff -u incidence/check_dual_root.txt -
+(cd Lean && lean ../incidence/VirtualZeros.lean && lean ../incidence/DualRoot.lean)
+~~~
+
+All matched or passed, including 432,968 unrestricted and 856,718 restricted transitions in the dual run. The proof of the recurrence and its interpretation are written. The C++ checker verifies the final score inequalities on the finite transition table for the induction over arbitrary heights. The two Lean files verify conditional arithmetic using the graph estimates. They are independent of the complete proof of Alice's coefficient. The two-edge inequality used to handle isolated vertices of the zero layer is in the main kernel replay.
+
+Supplementary checks for [AllOwners](incidence/AllOwners.md) and [FortySeven](review/FortySeven.md) also passed with the pinned toolchain.
+

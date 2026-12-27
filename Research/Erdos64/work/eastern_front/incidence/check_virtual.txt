@@ -1,0 +1,6 @@
+unrestricted
+states 986, transitions checked 282984
+maxima by capped count of unmarked vertices 100 96
+at most two owner-only marks
+states 2152, transitions checked 534285
+maxima by capped count of unmarked vertices 100 18 36 51 66 28

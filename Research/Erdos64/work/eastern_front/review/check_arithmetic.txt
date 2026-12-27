@@ -1,0 +1,5 @@
+'Eastern.Review.localCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.localAddedPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.localBothPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.sumBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.density' depends on axioms: [propext, Classical.choice, Quot.sound]

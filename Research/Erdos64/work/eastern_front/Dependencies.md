@@ -42,3 +42,8 @@ The precise order and size comparison is `Eastern.Standard`. Its conversion to `
 
 The independent endpoint-configuration theorem uses the uniform route lift and the one-bivalent gluing argument. The Hall argument on the zero layer uses the full-size version of the uniform projection theorem. This permits changing the terminal set even when it grows above half the graph's order.
 
+
+## Tree estimates
+
+[EndpointExposure](incidence/EndpointExposure.md) supplies the exact accounting and the local inequality on groups with no zero vertices. Its short path check is retained. [VirtualZeros](incidence/VirtualZeros.md) uses the simultaneous packet and eight-edge calculation of [ZeroChains](review/ZeroChains.md), the length-two [zero-layer bound](Lean/Eastern/LayerZero.lean), and an inductive packing argument covering every spanning tree. [DualRoot](incidence/DualRoot.md) improves the latter by one special root operation. The two forest-cover arguments and [TraversableArms](review/TraversableArms.md) provide separate bounds, including an alternative elimination of the exceptional isolated-zero configuration.
+

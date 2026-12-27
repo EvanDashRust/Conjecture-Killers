@@ -1,0 +1,4 @@
+single parameter tuples requiring the chain arguments 15
+double exceptions (tau,r,d,C,P) [(1, 1, 2, 0, 0), (1, 1, 2, 1, 0), (2, 0, 1, 0, 0), (2, 0, 1, 0, 1), (2, 0, 1, 1, 0), (2, 0, 2, 0, 0)]
+clean path triad, second contact 4 verified
+clean path triad, second contact 6 verified

@@ -1,0 +1,6 @@
+'Eastern.Review.Traversable.forest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Traversable.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Traversable.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Traversable.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Traversable.clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Traversable.global' depends on axioms: [propext, Classical.choice, Quot.sound]

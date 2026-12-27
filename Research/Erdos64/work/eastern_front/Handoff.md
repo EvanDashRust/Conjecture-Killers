@@ -25,3 +25,6 @@ The [binary endpoint theorem](parity/Configurations.md) and the [zero-layer Hall
 
 The $144/77$ proofs use sharper endpoint losses or a forest hitting set. [CoverEquality](projection/CoverEquality.md) combines the two into $187/100$ by analyzing the near equality cases of the hitting set. Its last pair argument handles a singleton zero with two unmarked adjacent sites, even when the two owner contacts lie on a single long arm. Next, count all unmarked vertices and all zeros together on a spanning tree.
 
+
+[VirtualZeros](incidence/VirtualZeros.md) and [DualRoot](incidence/DualRoot.md) give $273/146$ and then $359/192$ via a finite packing calculation for arbitrary trees. Try approaching $43/23$ with the score $8P-13A-24W$ and its dual-leaf refinement. To break past it, look for extra costs on clean paths using the full set of terminals, or disjoint collections of eight-edge routes that also allow changing one owner into a terminal. Do not add disjointness requirements across independent physical lengths.
+

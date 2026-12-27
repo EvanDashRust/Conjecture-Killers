@@ -1,0 +1,8 @@
+unrestricted
+states 1176, transitions checked 432968
+maxima by capped count of unmarked vertices 132 132
+dual leaf upper bound 84
+at most two owner-only marks
+states 2645, transitions checked 856718
+maxima by capped count of unmarked vertices 132 24 48 69 90 42
+dual leaf upper bound 69

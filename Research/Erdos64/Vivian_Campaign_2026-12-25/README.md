@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof or counterexample. Pass 257 closes the full 2/3/4-port signed-three local theorem in Lean, supplies 900D disjoint uniformly signed modules in the large cubic minimal-core alternative, and verifies protected serial connector banks and actual signed chain gluing. Fresh kernel replay: 24,429 declarations. Combining the bank into three independently adjustable, scale-aligned routes with parity closure, finite cores and unrestricted #64 remain open.
+**Status: OPEN.** No unrestricted proof or counterexample. Pass 258 verifies three physically disjoint adjustable routes at every target scale from D³−30D to 2D³ in the sufficiently large cubic minimal-core alternative. Fresh kernel replay: 24,591 declarations. Only terminal attachment/parity and exact dyadic closure remain for this large-cubic ceiling; finite cores, arbitrary degree and unrestricted #64 remain open.
 
+- [Pass 258 actual three-route assembly and length-scale alignment](Pass-258.md), [Lean source and replay](Lean258/).
 - [Pass 257 addendum: exact triple indexing and protected reserve budget](Pass-257-Addendum.md).
 - [Pass 257 all-port signed-three theorem, uniform signed bank and protected serial connectors](Pass-257.md), [Lean source and replay](Lean257/).
 - [Pass 256 full 3/4-port signed-three theorem and two-port reduction](Pass-256.md), [Lean source and replay](Lean256/).

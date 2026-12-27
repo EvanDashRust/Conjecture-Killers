@@ -11,9 +11,9 @@ Here $\rho$ is the cycle rank of the subgraph on cubic vertices, $j$ counts cert
 
 **Complete Lean theorem.** [Alice's argument, reviewed and completed](review/AliceAudit.md) gives
 $$
- 3n/2\le e\le 17n/9.
+ 3n+h\le 2e,\qquad 9e+23\le 17n,\qquad 4e+7h\le6n+nh.
 $$
-The [proof from standard minimality](Lean/Eastern/Density.lean) passed a [fresh-kernel replay](Lean/Replay.log). In the written proof, if there are at least two vertices of degree at least four, the stronger integer bound $9e+23\le17n$ holds. The exact identity in that file describes how much slack each of seven quantities contributes. The coefficient improves the [earlier $19/10$ proof](../reviewer/least_density.md), independently checked in the last section. The argument leaves the cubic case open.
+The [proof from standard minimality](Lean/Eastern/Density.lean) passed a [fresh-kernel replay](Lean/Replay.log). The [finite saving](Lean/Eastern/Terminal.lean) is now proved for every number of high vertices. Here $h$ counts the vertices of degree at least four. The replay covers all three inequalities from the graph assumptions. The exact identity in that file describes how much slack each of seven quantities contributes. The coefficient improves the [earlier $19/10$ proof](../reviewer/least_density.md), independently checked in the last section. The argument leaves the cubic case open.
 
 * [Dependencies and comparison classes](Dependencies.md)
 * [Reproduction and scope of verification](Verification.md)

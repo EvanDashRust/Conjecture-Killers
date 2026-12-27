@@ -26,27 +26,34 @@ theorem Packed.sub {D C : Finset V} (pt : Packed G D C T) {U : Finset (Triple V)
     (inc : U ⊆ T) : Packed G D C U :=
   ⟨fun t ht => pt.1 t (inc ht),fun t ht u hu => pt.2 t (inc ht) u (inc hu)⟩
 
-theorem Least.two_high (g : Least G) : (both G).card ≤ 2*(high G).card :=
-  twoBudget g _ _ g.high_lt
+theorem Least.two_high_sharp (g : Least G) : (both G).card + terminalSaving (high G).card ≤ 2*(high G).card :=
+  twoBudgetSharp g _ _ g.high_lt
     (Disjoint.mono_right ((both_layer G).trans (layer_low G)) (sepHL G))
     (fun _ x => (mem_both.mp x).2)
 
-theorem Least.four_high (g : Least G) (pt : Packed G (layer G) (low G) T) :
-    T.card ≤ 2*(high G).card := by
-  apply fourBudget g _ _ _ g.high_lt (sepHL G) pt.low
+theorem Least.two_high (g : Least G) : (both G).card ≤ 2*(high G).card :=
+  (Nat.le_add_right _ _).trans (g.two_high_sharp)
+
+theorem Least.four_high_sharp (g : Least G) (pt : Packed G (layer G) (low G) T) :
+    T.card + terminalSaving (high G).card ≤ 2*(high G).card := by
+  apply fourBudgetSharp g _ _ _ g.high_lt (sepHL G) pt.low
   intro t ht
   obtain ⟨hl,hr,_⟩ := pt.1 _ ht
   exact ⟨(mem_layer.mp hl).2,(mem_layer.mp hr).2⟩
 
-theorem Least.two_after (g : Least G) (f : Finset V → V) :
-    (both G).card ≤ 2*(rest G f).card + ((layer G).filter (lost G f)).card := by
+theorem Least.four_high (g : Least G) (pt : Packed G (layer G) (low G) T) :
+    T.card ≤ 2*(high G).card :=
+  (Nat.le_add_right _ _).trans (g.four_high_sharp pt)
+
+theorem Least.two_after_sharp (g : Least G) (f : Finset V → V) :
+    (both G).card + terminalSaving (rest G f).card ≤ 2*(rest G f).card + ((layer G).filter (lost G f)).card := by
   let retained := (both G).filter (fun x => ¬lost G f x)
   have sep := Disjoint.mono (rest_sub G f)
     ((filter_subset (fun x => ¬lost G f x) (both G)).trans
       ((both_layer G).trans (layer_low G))) (sepHL G)
   have lt := (card_le_card (rest_sub G f)).trans_lt g.high_lt
-  have two : retained.card ≤ 2*(rest G f).card := by
-    apply twoBudget g _ _ lt sep
+  have two : retained.card + terminalSaving (rest G f).card ≤ 2*(rest G f).card := by
+    apply twoBudgetSharp g _ _ lt sep
     intro v hv
     obtain ⟨vb,h⟩ := mem_filter.mp hv
     exact Nat.le_of_not_lt (fun hn => h ⟨vb,hn⟩)
@@ -56,14 +63,18 @@ theorem Least.two_after (g : Least G) (f : Finset V → V) :
   unfold retained at two
   omega
 
-theorem Least.four_after (g : Least G) (f : Finset V → V)
+theorem Least.two_after (g : Least G) (f : Finset V → V) :
+    (both G).card ≤ 2*(rest G f).card + ((layer G).filter (lost G f)).card :=
+  (Nat.le_add_right _ _).trans (g.two_after_sharp f)
+
+theorem Least.four_after_sharp (g : Least G) (f : Finset V → V)
     (pt : Packed G (layer G) (low G) T) :
-    T.card ≤ 2*(rest G f).card + (T.filter (bad G f)).card := by
+    T.card + terminalSaving (rest G f).card ≤ 2*(rest G f).card + (T.filter (bad G f)).card := by
   let retained := T.filter (fun t => ¬bad G f t)
   have sep := Disjoint.mono_left (rest_sub G f) (sepHL G)
   have lt := (card_le_card (rest_sub G f)).trans_lt g.high_lt
-  have four : retained.card ≤ 2*(rest G f).card := by
-    apply fourBudget g _ _ _ lt sep (pt.low.sub (filter_subset _ _))
+  have four : retained.card + terminalSaving (rest G f).card ≤ 2*(rest G f).card := by
+    apply fourBudgetSharp g _ _ _ lt sep (pt.low.sub (filter_subset _ _))
     intro t ht
     have keep := (mem_filter.mp ht).2
     exact ⟨Nat.pos_of_ne_zero (fun b => keep (.inl b)),
@@ -71,6 +82,11 @@ theorem Least.four_after (g : Least G) (f : Finset V → V)
   have eq := card_filter_add_card_filter_not (s := T) (bad G f)
   unfold retained at four
   omega
+
+theorem Least.four_after (g : Least G) (f : Finset V → V)
+    (pt : Packed G (layer G) (low G) T) :
+    T.card ≤ 2*(rest G f).card + (T.filter (bad G f)).card :=
+  (Nat.le_add_right _ _).trans (g.four_after_sharp f pt)
 
 
 /-- All sites in the second projection can be retained except the blocked

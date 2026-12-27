@@ -29,6 +29,13 @@ structure Pairs {V : Type} (G : SimpleGraph V) (H : Finset V) (ι : Type) where
   fst : ∀ i, G.Adj (left i) (site i)
   snd : ∀ i, G.Adj (site i) (right i)
 
+/-- Savings from the final two vertices of a 2-degeneracy order. -/
+def terminalSaving (m : ℕ) : ℕ := min 3 (min (m+1) (2*m))
+
+theorem terminalSaving_of_two {m : ℕ} (hm : 2≤m) : terminalSaving m = 3 := by
+  unfold terminalSaving
+  omega
+
 namespace Pairs
 
 variable {V ι : Type} {G : SimpleGraph V} {H : Finset V} (P : Pairs G H ι)
@@ -186,16 +193,23 @@ theorem incident (h : ¬ Dyadic G) (S : Finset V) (J : Finset ι) (v : V)
 
 /-- The graph containing the physical routes may itself have arisen from
     earlier projections. The ambient minimum is that of G₀ throughout. -/
-theorem peel [Fintype V] {G₀ : SimpleGraph V} (g : Least G₀) (h : ¬ Dyadic G)
+theorem peelSharp [Fintype V] {G₀ : SimpleGraph V} (g : Least G₀) (h : ¬ Dyadic G)
     (S : Finset V) (lt : S.card < Fintype.card V) (J : Finset ι)
     (ends : ∀ i ∈ J, P.left i ∈ S ∧ P.right i ∈ S) :
-    J.card ≤ 2*S.card := by
+    J.card + terminalSaving S.card ≤ 2*S.card := by
   induction S using Finset.strongInductionOn generalizing J with
   | _ S ih =>
     by_cases hs : S.Nonempty
     · obtain ⟨v, hv, hvsmall⟩ := g.small P.graph (P.clean h) S hs lt
       let hit : ι → Prop := fun i => P.left i = v ∨ P.right i = v
       have hhit : (J.filter hit).card ≤ 2 := (P.incident h S J v ends).trans hvsmall
+      have small : cnt P.graph S v ≤ (S.erase v).card := by
+        apply Finset.card_le_card
+        intro u hu
+        obtain ⟨us,vu⟩ := Finset.mem_filter.mp hu
+        exact Finset.mem_erase.mpr ⟨vu.ne.symm,us⟩
+      have finalHit : (J.filter hit).card ≤ (S.erase v).card := (P.incident h S J v ends).trans small
+      rw [Finset.card_erase_of_mem hv] at finalHit
       have ht := Finset.erase_ssubset hv
       have hlt := (Finset.card_lt_card ht).trans lt
       have hrem := ih (S.erase v) ht hlt (J.filter (fun i => ¬ hit i)) (by
@@ -206,12 +220,26 @@ theorem peel [Fintype V] {G₀ : SimpleGraph V} (g : Least G₀) (h : ¬ Dyadic 
       have splitCard := Finset.card_filter_add_card_filter_not (s := J) hit
       rw [Finset.card_erase_of_mem hv] at hrem
       have hp := Finset.card_pos.mpr hs
+      unfold terminalSaving at *
       omega
     · have hJ : J = ∅ := by
         apply Finset.eq_empty_of_forall_notMem
         intro i hi
         exact hs ⟨P.left i, (ends i hi).1⟩
-      simp [hJ]
+      rw [Finset.not_nonempty_iff_eq_empty.mp hs,hJ]
+      simp [terminalSaving]
+
+theorem peel [Fintype V] {G₀ : SimpleGraph V} (g : Least G₀) (h : ¬ Dyadic G)
+    (S : Finset V) (lt : S.card < Fintype.card V) (J : Finset ι)
+    (ends : ∀ i ∈ J, P.left i ∈ S ∧ P.right i ∈ S) :
+    J.card ≤ 2*S.card := by
+  exact (Nat.le_add_right _ _).trans (P.peelSharp g h S lt J ends)
+
+include P in
+theorem budgetSharp [Fintype V] [Fintype ι] {G₀ : SimpleGraph V}
+    (g : Least G₀) (h : ¬ Dyadic G) (lt : H.card < Fintype.card V) :
+    Fintype.card ι + terminalSaving H.card ≤ 2*H.card := by
+  simpa using P.peelSharp g h H lt Finset.univ (fun i _ => ⟨P.left_in i, P.right_in i⟩)
 
 include P in
 theorem budget [Fintype V] [Fintype ι] {G₀ : SimpleGraph V}
@@ -224,9 +252,9 @@ end Pairs
 variable {V : Type} {G : SimpleGraph V}
 
 /-- One private two-edge route for each member of B. -/
-theorem twoBudget [Fintype V] (g : Least G) (H B : Finset V)
+theorem twoBudgetSharp [Fintype V] (g : Least G) (H B : Finset V)
     (lt : H.card < Fintype.card V) (sep : Disjoint H B)
-    (ends : ∀ v ∈ B, 2 ≤ cnt G H v) : B.card ≤ 2*H.card := by
+    (ends : ∀ v ∈ B, 2 ≤ cnt G H v) : B.card + terminalSaving H.card ≤ 2*H.card := by
   have hex : ∀ i : ↥B, ∃ a b, a ∈ H ∧ b ∈ H ∧ a ≠ b ∧ G.Adj a i.val ∧ G.Adj i.val b := by
     intro i
     obtain ⟨a, ha, b, hb, hab⟩ := Finset.one_lt_card.mp (ends i.val i.property)
@@ -245,7 +273,12 @@ theorem twoBudget [Fintype V] (g : Least G) (H B : Finset V)
       privateSite := Subtype.val_injective
       fst := fun i => (h i).2.2.2.1
       snd := fun i => (h i).2.2.2.2 }
-  simpa using P.budget g g.clean lt
+  simpa using P.budgetSharp g g.clean lt
+
+theorem twoBudget [Fintype V] (g : Least G) (H B : Finset V)
+    (lt : H.card < Fintype.card V) (sep : Disjoint H B)
+    (ends : ∀ v ∈ B, 2 ≤ cnt G H v) : B.card ≤ 2*H.card := by
+  exact (Nat.le_add_right _ _).trans (twoBudgetSharp g H B lt sep ends)
 
 /-- A choice of all terminals for private four-edge routes. The two
     terminal functions may initially agree on an index. Square avoidance
@@ -378,6 +411,11 @@ theorem clean (h : ¬ Dyadic G) : ¬ Dyadic (P.whole h).graph :=
   (P.whole h).clean (P.halves.clean h)
 
 include P in
+theorem budgetSharp [Fintype ι] {G₀ : SimpleGraph V} (g : Least G₀) (h : ¬ Dyadic G)
+    (lt : H.card < Fintype.card V) : Fintype.card ι + terminalSaving H.card ≤ 2*H.card :=
+  (P.whole h).budgetSharp g (P.halves.clean h) lt
+
+include P in
 theorem budget [Fintype ι] {G₀ : SimpleGraph V} (g : Least G₀) (h : ¬ Dyadic G)
     (lt : H.card < Fintype.card V) : Fintype.card ι ≤ 2*H.card :=
   (P.whole h).budget g (P.halves.clean h) lt
@@ -386,10 +424,10 @@ end Fours
 
 /-- One private four-edge route for every packed triple. Neighbors at
     the two ends are chosen independently. -/
-theorem fourBudget [Fintype V] (g : Least G) (H C : Finset V) (T : Finset (Triple V))
+theorem fourBudgetSharp [Fintype V] (g : Least G) (H C : Finset V) (T : Finset (Triple V))
     (lt : H.card < Fintype.card V) (sep : Disjoint H C) (hp : Packed G C C T)
     (ends : ∀ t ∈ T, 1 ≤ cnt G H t.l ∧ 1 ≤ cnt G H t.r) :
-    T.card ≤ 2*H.card := by
+    T.card + terminalSaving H.card ≤ 2*H.card := by
   have hex : ∀ i : ↥T, ∃ a b, a ∈ H ∧ b ∈ H ∧ G.Adj a i.val.l ∧ G.Adj i.val.r b := by
     intro i
     obtain ⟨ha, hb⟩ := ends i.val i.property
@@ -414,7 +452,13 @@ theorem fourBudget [Fintype V] (g : Least G) (H C : Finset V) (T : Finset (Tripl
       second := fun i => (good i).2.2.2.1
       third := fun i => (good i).2.2.2.2.1
       last := fun i => (h i).2.2.2 }
-  simpa using P.budget g g.clean lt
+  simpa using P.budgetSharp g g.clean lt
+
+theorem fourBudget [Fintype V] (g : Least G) (H C : Finset V) (T : Finset (Triple V))
+    (lt : H.card < Fintype.card V) (sep : Disjoint H C) (hp : Packed G C C T)
+    (ends : ∀ t ∈ T, 1 ≤ cnt G H t.l ∧ 1 ≤ cnt G H t.r) :
+    T.card ≤ 2*H.card := by
+  exact (Nat.le_add_right _ _).trans (fourBudgetSharp g H C T lt sep hp ends)
 
 end
 end Eastern

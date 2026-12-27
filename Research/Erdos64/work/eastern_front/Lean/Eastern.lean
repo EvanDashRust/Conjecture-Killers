@@ -10,3 +10,4 @@ import Eastern.ZeroCount
 import Eastern.Density
 import Eastern.Parity
 import Eastern.LayerZero
+import Eastern.Terminal

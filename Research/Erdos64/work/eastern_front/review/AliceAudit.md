@@ -68,3 +68,9 @@ $$
 \end{aligned}
 $$
 These checks establish the earlier coefficient independently.
+
+## Removing the two-high restriction
+
+The [kernel-checked extension](../Lean/Eastern/Terminal.lean) gives $9e+23\le17n$ for **all** numbers of high vertices. For any vertex $v$ of degree $d$, each neighbor has at least two neighbors other than $v$. These sets are pairwise disjoint, since a common vertex would give a square. Thus $n\ge2d+1$. With no highs the raw difference $17n-9e=7n/2$ suffices since $n\ge7$. With one high of degree $d\ge4$, $2e=3(n-1)+d$, so $2(17n-9e)=7n+27-9d\ge5d+34$.
+
+For the surviving-terminal lemma the Lean proof uses a local square argument. Suppose there is a component assigned to a double witness $v$ and at most one nondouble high. Every site in this component can only see $v$ and that possible second high. A site meeting both would have just one cubic neighbor. If this neighbor has another cubic neighbor, that further site shares a high with the first one, giving a square. Otherwise the two adjacent sites meet both highs, again a square. So every site has two cubic neighbors in the component. One of these neighbors meets $v$, since otherwise they both meet the same other high. Write $a,b$ for the two contacts of $v$. In particular $a$ meets $b$. Choose a neighbor $u\ne b$ of $a$ in the component, and a neighbor $z\ne a$ of $u$ there. We cannot have $z=b$ by the square through $v$. Then $z$ cannot meet $a$, whose two cubic neighbors are already $u,b$. Thus it meets $b$, completing the square $a,u,z,b$.

@@ -1,14 +1,14 @@
-Audited root theorems (65): [Eastern.aliceIdentity, Eastern.aliceBound, Eastern.finiteSaving, Eastern.doubleBudget, Eastern.witnessCapacity, Eastern.loadBudget, Eastern.markedBound, Eastern.Least.independent, Eastern.Least.degree_count, Eastern.Least.assign, Eastern.Assignment.jobs_bound, Eastern.Assignment.twins_card, Eastern.Assignment.localize, Eastern.packPiece, Eastern.twoBudget, Eastern.fourBudget, Eastern.Grouped.rank, Eastern.Grouped.doubleCost, Eastern.Grouped.spokeGain, Eastern.Grouped.marks, Eastern.Grouped.localCost, Eastern.Grouped.twoRemainder, Eastern.Grouped.density, Eastern.Strict.doubleCap, Eastern.Strict.packets, Eastern.Strict.positive, Eastern.Strict.density, Eastern.Standard.toLeast, Eastern.Standard.exists_of_counterexample, Eastern.RouteWedge.oneException, Eastern.RouteBinary.select, Eastern.RouteBinary.selectPairs, Eastern.RouteBinary.chooseEndpoints, Eastern.RouteBinary.labelBudget, Eastern.RouteUniform.System.liftNodup, Eastern.RouteUniform.System.exclude, Eastern.RouteUniform.budget, Eastern.ZeroCount.exposure, Eastern.ZeroCount.forest, Eastern.ZeroCount.mixed, Eastern.ZeroCount.mixedSign, Eastern.ZeroCount.special, Eastern.ZeroCount.final, Eastern.Assignment.local_budget, Eastern.Base.all_packed, Eastern.Base.losses, Eastern.Base.Chosen.pack, Eastern.Base.Chosen.order, Eastern.Base.Chosen.weighted, Eastern.Least.alice_data, Eastern.Standard.alice, Eastern.Counterexample.minimum_with_bound, Eastern.Parity.Moments.combine, Eastern.Parity.Moments.cancel, Eastern.Parity.Moments.bound, Eastern.Parity.budget, Eastern.Parity.pentagon_two, Eastern.Parity.quartet_three, Eastern.Parity.two_regions, Eastern.Least.twoFlexible, Eastern.Least.zeroWeight, Eastern.Least.zeroBudget, Eastern.Least.zeroSlackPlus, Eastern.Least.zeroHall, Eastern.Least.zeroMatching]
-Total transitive constants in proof cone (types + proof bodies): 16594
+Audited root theorems (74): [Eastern.aliceIdentity, Eastern.aliceBound, Eastern.finiteSaving, Eastern.doubleBudget, Eastern.witnessCapacity, Eastern.loadBudget, Eastern.markedBound, Eastern.Least.independent, Eastern.Least.degree_count, Eastern.Least.assign, Eastern.Assignment.jobs_bound, Eastern.Assignment.twins_card, Eastern.Assignment.localize, Eastern.packPiece, Eastern.twoBudget, Eastern.fourBudget, Eastern.Grouped.rank, Eastern.Grouped.doubleCost, Eastern.Grouped.spokeGain, Eastern.Grouped.marks, Eastern.Grouped.localCost, Eastern.Grouped.twoRemainder, Eastern.Grouped.density, Eastern.Strict.doubleCap, Eastern.Strict.packets, Eastern.Strict.positive, Eastern.Strict.density, Eastern.Standard.toLeast, Eastern.Standard.exists_of_counterexample, Eastern.RouteWedge.oneException, Eastern.RouteBinary.select, Eastern.RouteBinary.selectPairs, Eastern.RouteBinary.chooseEndpoints, Eastern.RouteBinary.labelBudget, Eastern.RouteUniform.System.liftNodup, Eastern.RouteUniform.System.exclude, Eastern.RouteUniform.budget, Eastern.ZeroCount.exposure, Eastern.ZeroCount.forest, Eastern.ZeroCount.mixed, Eastern.ZeroCount.mixedSign, Eastern.ZeroCount.special, Eastern.ZeroCount.final, Eastern.Assignment.local_budget, Eastern.Base.all_packed, Eastern.Base.losses, Eastern.Base.Chosen.pack, Eastern.Base.Chosen.order, Eastern.Base.Chosen.weighted, Eastern.Least.alice_data, Eastern.Standard.alice, Eastern.Counterexample.minimum_with_bound, Eastern.Parity.Moments.combine, Eastern.Parity.Moments.cancel, Eastern.Parity.Moments.bound, Eastern.Parity.budget, Eastern.Parity.pentagon_two, Eastern.Parity.quartet_three, Eastern.Parity.two_regions, Eastern.Least.twoFlexible, Eastern.Least.zeroWeight, Eastern.Least.zeroBudget, Eastern.Least.zeroSlackPlus, Eastern.Least.zeroHall, Eastern.Least.zeroMatching, Eastern.Pairs.peelSharp, Eastern.twoBudgetSharp, Eastern.fourBudgetSharp, Eastern.Assignment.twin_terminals, Eastern.Assignment.surviving, Eastern.Least.degree_cap, Eastern.Least.alice_finite, Eastern.Standard.alice_strong, Eastern.Standard.edge_band]
+Total transitive constants in proof cone (types + proof bodies): 16668
 Axioms in transitive closure (3): #[propext, Classical.choice, Quot.sound]
 Unsafe/partial constants in transitive closure (0): #[]
 Opaque constants in transitive closure (2): #[Lean.opaqueId, String.Internal.append]
-Project modules used in transitive closure (20 modules):
+Project modules used in transitive closure (21 modules):
   Eastern.Accounting: 19 constants
   Eastern.BasePacking: 51 constants
   Eastern.Components: 22 constants
   Eastern.Core: 10 constants
-  Eastern.Density: 15 constants
+  Eastern.Density: 19 constants
   Eastern.Grouped: 22 constants
   Eastern.LayerZero: 28 constants
   Eastern.Layers: 50 constants
@@ -19,9 +19,10 @@ Project modules used in transitive closure (20 modules):
   Eastern.RouteBinary: 33 constants
   Eastern.RouteUniform: 52 constants
   Eastern.RouteWedge: 51 constants
-  Eastern.Routes: 78 constants
+  Eastern.Routes: 83 constants
   Eastern.Standard: 17 constants
   Eastern.Strict: 15 constants
+  Eastern.Terminal: 31 constants
   Eastern.Witnesses: 30 constants
   Eastern.ZeroCount: 13 constants
-Fresh-kernel replay passed for all 16594 constants.
+Fresh-kernel replay passed for all 16668 constants.

@@ -211,3 +211,9 @@ Two independent reviews of [Blend](parity/Blend.md) found no defect. Both checke
 ~~~sh
 (cd Lean && lean ../parity/Blend.lean) | diff -u parity/Blend.log -
 ~~~
+
+## Finite saving verified from the graph hypotheses
+
+The graph-level extension in [Terminal.lean](Lean/Eastern/Terminal.lean) uses simple projected graphs, keeps the final two vertices of the peeling order, and proves that there are still two terminals after deleting double witnesses whenever the high set has size at least two. For the smaller high sets it uses the disjoint second neighborhoods. This proves $9e+23\le17n$ unconditionally at an unrestricted order and size minimum. I ran the full [verification script](Lean/verify.sh). The 74-root [kernel replay](Lean/Replay.log) passed for 16,668 transitive constants with no unsafe or partial constants and only propext, Classical.choice and Quot.sound. The graph-level proof of the strengthened coefficient $114/61$ has separate written dependencies.
+
+The same replay includes `Standard.edge_band`, which adds the handshaking lower bound $3n+h\le2e$ and the degree-cap bound $4e+7h\le6n+nh$.

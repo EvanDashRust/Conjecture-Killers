@@ -64,3 +64,12 @@ import Eastern
 #print axioms Eastern.Least.zeroSlackPlus
 #print axioms Eastern.Least.zeroHall
 #print axioms Eastern.Least.zeroMatching
+#print axioms Eastern.Pairs.peelSharp
+#print axioms Eastern.twoBudgetSharp
+#print axioms Eastern.fourBudgetSharp
+#print axioms Eastern.Assignment.twin_terminals
+#print axioms Eastern.Assignment.surviving
+#print axioms Eastern.Least.degree_cap
+#print axioms Eastern.Least.alice_finite
+#print axioms Eastern.Standard.alice_strong
+#print axioms Eastern.Standard.edge_band

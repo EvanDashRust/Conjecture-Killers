@@ -1,0 +1,14 @@
+Long chain {'allowed directed steps': 12, 'oriented three-edge paths': 14, 'physical survivors': 1, 'quotient survivors': 1}
+Two overlapping fives {'oriented three-edge paths': 8, 'physical survivors': 2, 'quotient survivors': 2}
+Periodic first returns through 1024 [(3, 0), (5, 1)]
+All misses at 3 [0, 3]
+All misses at 4 []
+All misses at 5 [1]
+All misses at 6 [0, 5, 6]
+All misses at 8 []
+Cross-pairings and closing costs 80
+Quotient order 1 {'assignments after square filter': 1, 'oriented three-edge paths': 0, 'physical survivors': 1, 'quotient survivors': 1}
+Quotient order 2 {'assignments after square filter': 2, 'oriented three-edge paths': 0, 'physical survivors': 2, 'quotient survivors': 2}
+Quotient order 3 {'assignments after square filter': 18, 'oriented three-edge paths': 0, 'physical survivors': 12, 'quotient survivors': 12}
+Quotient order 4 {'assignments after square filter': 426, 'oriented three-edge paths': 30, 'physical survivors': 186, 'quotient survivors': 186}
+Quotient order 5 {'assignments after square filter': 15270, 'oriented three-edge paths': 2044, 'physical survivors': 4386, 'quotient survivors': 4506}

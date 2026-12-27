@@ -1,0 +1,7 @@
+2-connected graphs 330
+nontrivial enlargement 401
+pairs to prescribed edge 36179
+pairs to target sets 242105
+positive batch 401
+rank trials 540
+PASS local geometry and separator checks only

@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## Removing the separate high-linkage case
+
+**27 December UTC.** Start at [the current map](ViseClosure.md#ordinary-high-linkage-no-longer-gives-a-separate-escape), [the weighted carrier proof](weighted_carrier_cut.md) and [the previous median checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/4c94e18ca712882cf6bfe20ff54e895c516b8e39). Keep the entire logical block when cutting rank but charge only chosen routes, and retain the joint in the hanging-component comparison. Use `python -B check_weighted_carrier.py` alongside check_high_route.py. The counting step assumes the earlier stationary and ladder inputs. Next attack failed folds and the length of access to successful ones. The order descent is in a subsidiary obstruction and the finite gap is open. Last checked Vivian 284 and Clarence 83e9975. Refresh branches.
+
 ## Exact recovery at the median
 
 **27 December UTC.** Read [the current dependencies](ViseClosure.md#the-middle-source-supplies-an-exact-dyadic) and [the exact reflection proof](median_reflection.md). Start at [1934557](https://github.com/EvanDashRust/Conjecture-Killers/commit/19345574b6088e1ada4f798f578ee5788e9e37aa) for the two actual labels per approach. Use a single power scale before counting triples, and handle reuse at separated powers by compensating the smaller power and gap inside the larger arm. Run `python -B check_median_reflection.py`. The descent for a successful fold is in **violating body order**. The physical order is strictly smaller but the new pole can have two bivalents. Check failed folds and long approaches, as well as ordinary linkage. The unrestricted theorem remains open. Fetch all heads. Last read through Vivian 284 and Clarence 83e9975.

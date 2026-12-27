@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Repeated contacts forced even with ordinary high linkage
+
+[The current map](work/astra63/ViseClosure.md#ordinary-high-linkage-no-longer-gives-a-separate-escape) uses [a cut on weighted blocks](work/astra63/weighted_carrier_cut.md) and [exact median prices](work/astra63/median_reflection.md). The distinct-target alternative alone is insufficient at fixed circuit costs with large-slot intervals. No unrestricted resolution yet. [Restart notes](work/astra63/ViseHandoff.md).
+
 ## 27 December UTC · Exact median reflection
 
 [The new implication](work/astra63/ViseClosure.md#the-middle-source-supplies-an-exact-dyadic) uses [a physical median hit](work/astra63/median_reflection.md) plus the three-contact count. Successful interval folds at short access no longer suffice for the repeated case. The available strict descent is for route violations, not the least one-defect graph. [Restart notes](work/astra63/ViseHandoff.md). Unrestricted #64 is open.

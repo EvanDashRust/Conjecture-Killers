@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 286 proves linear expanded physical order at a fixed child bound, a computable feedback-set obstruction (conditional on the marked-law inputs), and sparse-label long-slot incidence bounds. Arbitrary large cyclic backbones remain; unrestricted ceiling open.
+**Status: OPEN.** Pass 287 strengthens feedback-set bounds to any fixed long-cycle transversal, with explicit physical fragmentation and a computable conditional certificate. A separate line-law argument forces a linear packing of bounded logical cycles at fixed child bound. Unrestricted ceiling remains open.
 
+- [Pass 287 effective long-cycle transversal obstruction](Pass-287.md), [controls](Pass287Control.js).
 - [Pass 286 linear volume and feedback-set obstruction](Pass-286.md), [controls](Pass286Control.js).
 - [Pass 285 pair-and-power charging and expanded-cover bound](Pass-285.md).
 - [Pass 284 q-free slot normalization and duplicate three-branch descent](Pass-284.md), [controls](Pass284Control.js).

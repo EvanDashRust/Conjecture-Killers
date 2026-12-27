@@ -2,11 +2,12 @@
 
 **Open.** Suppose that a nonempty finite simple graph of minimum degree at least three with no power-of-two simple cycle exists. Minimize its order $n$ first and its size $e$ second, over all such graphs.
 
-**Main written theorem.** [Changing the supplying owner](projection/SupplierShift.md) proves
+**Main written theorem.** [A joint charge for supplying owners and second witnesses](parity/Blend.md) gives
 $$
- 6(157n-84e)\ge106\rho+678\varepsilon,\qquad e/n\le157/84 ,
+ 8(114n-61e)\ge106\rho+82j+624\varepsilon,\qquad
+ 61e+14\le114n .
 $$
-where $\rho$ is the cycle rank of the subgraph on cubic vertices and $\varepsilon$ records a free high vertex. Independently, [the interval calculation](review/IntervalCuts.md) reaches $176e\le329n$ using a tie-break on witness assignments. The proofs use local checks and inductive certificates over arbitrary trees. The Lean checks of these stronger results have narrower scope as specified in [the verification record](Verification.md).
+Here $\rho$ is the cycle rank of the subgraph on cubic vertices, $j$ counts certain double owners with an extra deletion saving and $\varepsilon$ records a free high vertex. Use the witness tie-break in [SecondWitness](review/SecondWitness.md). The proof combines local graph arguments, short path checks and finite inductive certificates over arbitrary trees. The Lean checks of these stronger results have narrower scope as specified in [the verification record](Verification.md).
 
 **Complete Lean theorem.** [Alice's argument, reviewed and completed](review/AliceAudit.md) gives
 $$
@@ -49,6 +50,8 @@ The [marked triple proof](projection/MarkedTriples.md) improves the estimate to 
 * [Removing both components and the owner](review/SecondWitness.md) gives $613e\le1146n$ and controls the number of double owners. [Refining the induction](incidence/NearTree.md) gives $337e\le630n$ by an incidence identity and a new obstruction for chains of 21 positions.
 
 * [Separate packings at the two lengths](incidence/SeparatePacking.md) excludes cost one at every single group meeting the zero layer. [Intervals between arm sites](review/IntervalCuts.md) then reaches $329/176$. [Restoring the suppliers](projection/SupplierShift.md) extends the transfer argument to $157/84$ without this last exclusion.
+
+* [A parity restriction on the unmarked sites](parity/Blend.md#3-parity-in-the-exposure-estimate) sharpens the tree argument. Together with a count of the exterior contacts used up by blocked requests and a second witness, this gives $114/61$.
 
 Earlier independent routes and supplementary estimates are in [AllOwners](incidence/AllOwners.md), [DirectedAvailability](review/DirectedAvailability.md), [FortySeven](review/FortySeven.md) and [TightSpokes](projection/TightSpokes.md). They are research notes outside the dependency chain of the strongest estimate.
 

@@ -1,0 +1,8 @@
+'Eastern.Blend.depthSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Blend.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Blend.double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Blend.atZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Blend.changes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Blend.accounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Blend.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Blend.density' depends on axioms: [propext, Classical.choice, Quot.sound]

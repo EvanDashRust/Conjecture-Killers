@@ -203,3 +203,11 @@ The following replays passed. In addition to the arithmetic Lean scripts they co
 ~~~
 
 The interval and exposure proof uses the [independent checks on clean words](parity/Clean.md) and the comparison in [SecondWitness](review/SecondWitness.md). The 157/84 estimate is independent of the latter comparison.
+
+## Joint estimate
+
+Two independent reviews of [Blend](parity/Blend.md) found no defect. Both checked the overlap of the two deletion accounts, the blocked contact count and parity at equality in the forest exposure estimate. I replayed all eight conditional integer arithmetic theorems including the case of a positive-rank group. No graph classification is inferred from these arithmetic statements alone.
+
+~~~sh
+(cd Lean && lean ../parity/Blend.lean) | diff -u parity/Blend.log -
+~~~

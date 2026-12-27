@@ -36,3 +36,5 @@ The $144/77$ proofs use sharper endpoint losses or a forest hitting set. [CoverE
 
 
 [NearTree](incidence/NearTree.md) gives $\Lambda\le15\Gamma$, with $\Lambda=15n-8e$, $\Gamma=43n-23e$. Use the identity for $2\Lambda$ in its Section 2. A small number of exceptional configurations drives most of the local cost. Further options are to control their physical co-occurrence by changing terminals, or to eliminate them by testing the unused arms. The second-witness comparison includes a cost $J_i=(b_v-2)_+$ at doubles which must be retained even when changing the accounting.
+
+[Blend](parity/Blend.md) gives $\Lambda\le3\Gamma$ and $61e+14\le114n$. The largest remaining terms in its local cost occur on positive-remainder clean singles of cost one and two, and mixed singles of cost two with $C=1$. Reclassify these by whether the four-edge count permits promoting an owner at no net cost. Near the new threshold the available slack at $E_y$ is relatively small, so if changing the weights, check the number of conflict colors as well as the local calculation.

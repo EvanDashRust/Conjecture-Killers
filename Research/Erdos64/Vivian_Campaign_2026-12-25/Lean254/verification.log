@@ -1,0 +1,46 @@
+Lean 4.38.0-rc1 (4b0b4e9), Mathlib 59eeb892afd065d2c2235b764388c2ea2f47e00b, Fangtang 96e26f1f10ba1de172888af933c39a299ab52c5a
+d21e8f4c7bbab4db3a155fa752f25f71bde0b3376de448e2d0f0e77a8569a875  VivianParametricFlow.lean
+231caf7b37d0dcdf01ea863096161db7c9613985e3ef196333a3d03bbb3c86a7  VivianParametricLinkage.lean
+41b9bcc3cbd90bd1d9c72677f8cf7e855a444c99c50f55a0787bd7262bb512e6  VivianPortStall.lean
+dc9ce6fba4922c662eacf2236fc18668f5fa713c5bdf2a9f278de86d0a0c68ac  VivianPortPhysical.lean
+764e5dbdba43a322404f6f39d4bcfbdda1f9c9fa49a4b63c58182f3fe251767a  VivianEligibleShore.lean
+68e962ebf464d1d2d41caa0ac9e825712957c8cdd01b4a21ac28ebef30faadab  VivianGlobalPortSupply.lean
+7800e3df876d00a37fac37b91b8c8b2895122a7fae2cc7ad016a7d87523b21e9  VivianEligiblePorts.lean
+7fb5796d380feacacfce55a9d5d2e7b95b70e6ff3e8a87319b96acc4b78f2ae0  VivianLinkedModule.lean
+bfd91490c04e70438520d7f4ec8675d3462a996e410b32485cf24ef3ef77df3d  VivianModuleSupply.lean
+477338472d5d13d93c267b57fac35ae5651a1530baebfe290a975f33179c8f74  VivianEligibleSubcuts.lean
+4d659f3a87aa9819eb2336cc9811ac6cb29969b4b8e1e1a2b37bbab9f40a59ba  VivianModulePrices.lean
+245ff98d7d48bc8e3e0570156209fa1ce46e607e42d8d45739b1937b35203b95  VivianSignedSwitch.lean
+8ddbd0e5475c7dc69fd71305c8d6963152232870bab9129854dcf34ef48859f2  VivianKernelReplay254.lean
+Audited root theorems: [theorem_C_minimal, theorem_core_even_cycles, Erdos64Vivian.stalled_multi_source_forces_small_cyclic_shore, Erdos64Vivian.multi_source_exception_bound, Erdos64Vivian.append_adjustable_families, Erdos64Vivian.adjustable_path_exact_cycle, Erdos64Vivian.clean_physical_five_stems_or_shore, Erdos64Vivian.arbitrary_degree_deficit_pocket, Erdos64Vivian.cubic_path_exits_or_small_boundary, Erdos64Vivian.choose_five_dummy_labels, Erdos64Vivian.stalled_arbitrary_degree_deficit_pocket, Erdos64Vivian.reservoir_forward_pruning_with_loss, Erdos64Vivian.reservoir_clean_path_stems, Erdos64Vivian.clean_cubic_center_supply, Erdos64Vivian.cubic_exit_center_permutation, Erdos64Vivian.clean_center_piece_or_shore, Erdos64VivianAssembly.piece_from_five_stems, Erdos64VivianAssembly.core_even_cycles, Erdos64Vivian.cubic_core_near_coverage_at_radius, Erdos64Vivian.cubic_core_connected_near_coverage_at_radius, Erdos64Vivian.rootedConnected_induce_connected, VivianPortFlow.Flow01.extract_graph_paths, VivianPortFlow.Flow01.reversal_exceptions, VivianPortFlow.reservoir_connected_port_stems, VivianPortFlow.eligible_reservoir_all_ports, VivianPortFlow.eligible_cut_distinct_ports, VivianPortFlow.eligible_subcut_ge_ports, VivianPortFlow.eventually_linked_module_bank, VivianPortFlow.uniform_signed_two_budget, VivianPortFlow.price_menu_repetition, VivianPortFlow.LinkedModule.physical_switch, VivianPortFlow.append_signed_switches, VivianPortFlow.signed_two_is_adjustable, VivianPortFlow.fan_gaps_force_cycle_divisibility, VivianPortFlow.chord_cycle_divisibility_two]
+Total transitive constants in proof cone (types + proof bodies): 23745
+Axioms in transitive closure (3): #[propext, Classical.choice, Quot.sound]
+Unsafe/partial constants in transitive closure (0): #[]
+Opaque constants in transitive closure (2): #[Lean.opaqueId, String.Internal.append]
+Project modules used in transitive closure (12 modules):
+  Main: 7 constants
+  TheoremC.Assembly: 203 constants
+  TheoremC.Asymptotics: 127 constants
+  TheoremC.CorePruning: 19 constants
+  TheoremC.Defs: 27 constants
+  TheoremC.Extraction: 73 constants
+  TheoremC.Linkage: 82 constants
+  TheoremC.LocalTree: 317 constants
+  TheoremC.Reservoirs: 73 constants
+  TheoremC.ResidualFlow: 254 constants
+  TheoremC.SmallSet: 109 constants
+  TheoremC.WalkHelpers: 13 constants
+Key proof-chain milestones present in transitive closure:
+  TheoremC.core_even_cycles: true
+  TheoremC.exists_minimalCore: true
+  TheoremC.minimalCore_girth_le_card: true
+  TheoremC.minimalCore_expansion: true
+  TheoremC.exists_N0_paramsOk: true
+  TheoremC.pruneE: true
+  TheoremC.small_set_lemma: true
+  TheoremC.exists_localSeedTree: true
+  TheoremC.exists_reservoirSystem: true
+  TheoremC.connection_rule: true
+  TheoremC.five_branch_linkage: true
+  TheoremC.build_piece: true
+KERNEL REPLAY SUCCEEDED: all 23745 transitive constants (Init+Std+Batteries+Mathlib+TheoremC+Main) verified by fresh Lean 4 kernel!

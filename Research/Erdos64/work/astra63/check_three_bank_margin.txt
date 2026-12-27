@@ -1,0 +1,7 @@
+order 3 distance and excess [(1, 0), (1, 0), (1, 0)]
+order 7 distance and excess [(2, 2), (2, 2), (2, 2)]
+order 7 distance and excess [(2, 2), (2, 2), (3, 0)]
+order 15 distance and excess [(3, 8), (3, 8), (5, 4)]
+two tight charts, overlays 228 partial before filling 2
+low-charge arithmetic, internal 43 longitudinal 2952
+PASS. Local controls, no new order census.

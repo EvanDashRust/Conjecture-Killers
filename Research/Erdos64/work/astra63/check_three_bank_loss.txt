@@ -1,0 +1,3 @@
+ring model sites 39 parts 12 rings 6 two-cuts 17 compressed tests 256
+strip layers 151 logical visits 302 simple physical lift 2048
+PASS. Structural examples only.

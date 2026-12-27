@@ -1,0 +1,7 @@
+order 4 minimum edge cut 3 assignments 81 two-cut sides 612 restorations 117 deletion counts [0, 45, 36]
+order 6 minimum edge cut 3 assignments 729 two-cut sides 12996 restorations 1684 deletion counts [0, 18, 467, 244]
+order 8 minimum edge cut 3 assignments 6561 two-cut sides 167994 restorations 18914 deletion counts [0, 0, 1745, 3840, 976]
+order 8 minimum edge cut 2 assignments 6561 two-cut sides 182088 restorations 17658 deletion counts [0, 0, 2809, 2968, 784]
+prism, bad horizontal prices 36..63, different simple physical cycle 16
+same-price smaller caps for order 7 with equal distances and for order 15
+PASS. Finite controls only.

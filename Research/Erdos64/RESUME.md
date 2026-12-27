@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Bare accesses and finite incidence
+
+See [the new reduction](work/astra63/ViseClosure.md#only-bare-steps-on-accesses-without-smaller-violations), [the cubic seven-site argument](work/astra63/closed_poles.md) and [restart](work/astra63/ViseHandoff.md). Long approaches using nonbare steps force smaller violations under the stated parameters. The nested-success review led to corrections to the color selection and price constant. Unrestricted #64 is open.
+
 ## 27 December UTC · Both finite branches
 
 [Finite rotations](work/astra63/finite_rotations.md) give two starts at every auxiliary site in the cubic branch and a distance test in the genuine-defect branch. See [the remaining compatibility issue](work/astra63/ViseClosure.md#exact-hits-to-auxiliary-sites-at-the-finite-minimum) and [restart notes](work/astra63/ViseHandoff.md). Unrestricted #64 is open.

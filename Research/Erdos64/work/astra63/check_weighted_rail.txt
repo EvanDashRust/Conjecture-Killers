@@ -1,0 +1,6 @@
+constrained edge tests 938205
+longer than through maximum 846
+new path misses rail edge 115649
+prefix restorations 127212
+suffix exit tests 19296
+PASS finite rail geometry and new-exit checks only

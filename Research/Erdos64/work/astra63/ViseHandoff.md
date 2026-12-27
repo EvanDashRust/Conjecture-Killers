@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## Bare approaches and the seven-site obstruction
+
+**27 December UTC.** Read [the access step](weighted_rail.md) and [its cost argument](weighted_failed_descent.md). Trim to a single surviving packing site per approach before testing nonbare usage. Optimize retaining one designated nonbare edge. The [independent review of nested success](nested_success_audit.md) and [review of this step](weighted_rail_audit.md) delimit the proof. Use [the finite cubic exclusion](closed_poles.md) alongside [the live map](ViseClosure.md#only-bare-steps-on-accesses-without-smaller-violations). Run `python -B check_weighted_rail.py` and `python -B check_closed_poles.py` with assertions. The remaining issues include long bare access and growth at fixed thresholds. The finite defect comparison still needs compatible terminal hits. Open. Last checked Vivian 285 and Clarence 83e9975. Fetch all heads.
+
 ## Both finite branches
 
 **27 December UTC.** Begin with [the finite rotations](finite_rotations.md) and [terminal coverage](terminal_coverage.md) at the actual N. The cubic comparison works at precisely the same order and size because of the bivalent tie-break. The defect rotation uses the final **minimum** distance tie-break after the square sum. The sole-high case uses the square after forcing distance two. Run `python -B check_finite_rotations.py`. The earlier [binary collision checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/86c5654cf897688192f750a235793eb6a745d209) still needs an occurrence argument. See [the map](ViseClosure.md#exact-hits-to-auxiliary-sites-at-the-finite-minimum). Open. Last checked through Vivian 284 and Clarence 83e9975, fetch before resuming.

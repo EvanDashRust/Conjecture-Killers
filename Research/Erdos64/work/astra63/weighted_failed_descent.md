@@ -1,0 +1,72 @@
+# Nonbare slots on a failed branch
+
+Use the fixed true-slot setting of [the nesting result](nested_success.md), with X the logical graph after the two omissions, P its fixed-end maximizing physical path, A the original sites on P and m the order of P. Fix separately the parameters of [route control](maximizing_routes.md). We give a weighted, conditional counterpart of [the change test](full_difference_gate.md). It uses the preceding written estimates and the physical detour inputs.
+
+## Statement
+
+Use any cut C of \(o(m)\) logical sites including the omission ends. Take disjoint private approaches from distinct sources a of \(A-C\) to distinct joints x, missing A except at a. At each x take an open connected W off A and C, with outside neighbors only x and C and all original incidences counted. Approaches avoid C. The supports including W and x are disjoint outside C. An approach meets its own side just at x.
+
+Root the logical block tree of \(W+x\) at x. Count bridges as blocks of cost one and other blocks at their logical circumference c. The side of a block includes its entry u, that block and everything descending through it, with exits to C **only from the open part** off u. Use complete slots. A fold identifies all C ends on this side to one fresh site. Failure means a duplicate or a dyadic. Every ancestor of a failure fails, by keeping the same opening.
+
+Suppose linearly many records have one of the following properties.
+
+* A nonbare slot on the approach to x and failure of the original side.
+* A block containing a nonbare slot, possibly just one nonbare bridge, whose side fails.
+
+Then on a subsequence linearly many different records give successful descendant folds with uniformly diverging pole maxima and strictly smaller bodies violating route control. The folded sites are new and private. The physical sides are disjoint away from C. This is an order decrease for route violations and does not claim to decrease N.
+
+Thus without those smaller violations all but \(o(m)\) of the approaches to failing sides are bare, and on all but \(o(m)\) of the records **the entire part consisting of failing blocks** has bare slots. This does not constrain terminal edges going directly to C. It holds after any sparse recut with its own private approaches. Longestness is always tested before deletions.
+
+The same proof works for a private approach of \(\ell\) logical edges offering a fixed-width translated menu of difference gcd one or two via at most \(O(\ell+1)\) logical edges per option. Keep the original route for its long option. In the block version one can instead require such choices from the entry to **every** other site of the block, on \(O(c)\) logical edges. Width bounds are fixed first. Use only simple routes with independent actual slots. A single arbitrarily prescribed pair in a block does not suffice.
+
+## A successful child too large for its access
+
+Every open descendant side has at least two distinct C contacts by 3-connectivity in the original skeleton. Its entry is the only other possible exit and many original path sites remain outside. By [the fold comparison](median_reflection.md#application-to-the-hanging-components), success implies exactly two edges at C to distinct labels and at most two physical incidences at the entry. Otherwise the fold, pruning a possible leaf entry, contradicts N. All other stars are intact. Trim an entry of physical degree one. The resulting connected pole has bivalent ports since a larger degree at either again contradicts N. Let M be its maximum. The price maximum from the untrimmed entry is M or \(M+1\).
+
+Consider a linear family of successful children with private accesses of logical length s, disjoint from the children apart from their entries. If
+\[
+                      M/(1+s)\ \longrightarrow\ \infty             \tag{1}
+\]
+uniformly, a linear subfamily gives the asserted smaller violations.
+
+Here are the geometry checks for (1). A nonbridge initial block of a successful side has no child. A child at w would require both label exits, so deleting w and the entry would isolate the other block sites. If the first block is a bridge, its far end has at most one child for the same two-label count. A second bridge would leave an internal site of logical degree two. Hence there is just a single nonbridge block, possibly after one bridge, or one bridge to a site with both exits.
+
+Bounded central circumference, including this last case, permits only bounded logical length inside the side by the [simple path bound](vine_triples.md). A maximum arm then uses a slot of diverging price there and has a unit change. If its terminal is off P, apply [the off-path estimate](on_path_labels.md#long-adjustable-approaches-to-a-cut). On P, [positive-part charging](nested_success.md#a-circuit-test-that-survives-a-fold) applied to the whole route with \(s+O(1)\) logical steps excludes (1) on a linear subfamily. Thus the nonbridge circumference may be taken to diverge.
+
+The two logical exits of that block are at distinct sites other than its entrance. A coincidence would leave a nonempty set behind the entrance and the common site, and an exit at the entrance leaves just the entrance and one label to separate the rest. Both are impossible. Thus both label maxima diverge by disjoint access to a longest cycle. The spare and the two inward physical ends are distinct by slot privacy, including when an ordinary first bridge is pruned. The graph before adding the folded site is connected and stays connected on dropping an unpruned entry since the slots incident with that entry stay attached at their other ends. The [spare lemma](spare_unit.md) gives unit changes to each label. Thus off-P exits cost \(o(m)\) records. Apply [variable-access median reflection](successful_block.md#paying-for-the-access-separately) to the on-path choices. The extra edge for a pruned lead costs at most one. Condition (1) makes the logical access negligible compared with the combined maximum, even if the access slots have large prices. If all block decompositions in the folded pole are controlled, it has a fixed positive proportional interval by [the serial calculation](median_reflection.md#application-to-the-hanging-components). This is impossible on a linear family. Hence a linear subfamily yields smaller violating bodies, as claimed. Strict decrease follows already from keeping two or more actual labels as only one new vertex.
+
+### The smaller violation can be taken in one central completion
+
+In (1) drop any single initial logical bridge and fold just the central block with its exit slots. Its fold succeeds by restriction. Call its new maximum \(M_0\) and its circumference c measured on the central logical block. We have \(c\le2M_0\) and \(M_0\to\infty\). Its entrance is bivalent since it already has two incidences and any more contradict N after folding. The smaller body is exactly [the single-block completion](nested_success.md#finite-completion-of-a-successful-block).
+
+If there is an initial bridge of physical maximum p, prescribe it at maximum and then a common-cycle route in the central block from its entrance to an exit, followed by that slot. Together with the access this gives an a-to-label route of at most \(s+c+2\) logical edges. Both labels have been retained on P. The positive-part charge, with excess cutoff the minimum \(M_0\) of the retained system, gives \(p=O(s+M_0+1)\) outside \(o(m)\) exceptions. With no bridge put \(p=0\). Since \(M\le p+M_0\), condition (1) implies \(M_0/(1+s)\to\infty\). Apply the variable-access test directly to the central completion, including the possible bridge in the access. On a linear subfamily its menu has no interval with excess \(\gamma M_0/4\), where \(\gamma\) is the [common charged margin](maximizing_routes.md). Otherwise that test with this fixed fraction gives a contradiction. The uniform interval theorem for the charged menu uses \(\gamma/2\) independently of the fixed control threshold. Removing the charge increases the excess by one. Thus for any fixed larger control threshold the same central completions eventually contain a violation. One may choose a slowly increasing threshold and hence obtain violating nodes of diverging logical order. The latter selection does not guarantee that those nodes are lowest for a single fixed threshold.
+
+If the parent was a lowest violation and the original slot subtrees are therefore controlled at the fixed parameters, the child completion has exactly the old subtrees at its own slots. Use the decomposition with the new simple skeleton as root. The new root itself must violate at those fixed parameters, and it too is lowest. The parent need not have the smallest order among violations. A smaller actual lowest node still has two defects.
+
+In the application to failed B's below, each central completion comes from a strict descendant of B, whose true sites outside the merged label miss P. In the direct successful application on [a marked rail](weighted_rail.md), its entry is already off P. For k such records the physical orders of the completions therefore sum to at most the original body order minus \(m-k\). Indeed only one fresh site per record has been added, and every retained slot has an end off A. One can thin to \(k\le m/2\) while keeping a linear number. This is aggregate slack in physical order, without identifying the copied labels with each other.
+
+## Choosing a failure with no failed child
+
+In each tested record fix the original failed root in the approach case, or the indicated failed block in the block case. Among failed blocks **at or below** this choice take B maximizing
+\[
+              E=1+\ell+\sum_{L\preceq B} c(L),
+\]
+where the sum counts every ancestor, even above the specified block, and includes B. Every immediate child of B is successful. Each child's entry can be reached from a in \(O(E)\) logical steps by the original approach and passages along common cycles between successive contacts, using the actual bridge when necessary.
+
+If on linearly many records some such child has \(M/E\to\infty\), (1) finishes the proof. Otherwise on a linear subfamily all immediate children have \(M\le K_0 E\) for a fixed constant. Indeed take the maximum ratio per record, zero if there are no children. If no fixed bound holds on a linear subfamily, the maxima tend to infinity after discarding a sublinear number by diagonalization.
+
+Every exit of B's side now has an a-to-label route offering the fixed menu and an option of length at least \((E-1)/2\). Every ancestor and B itself must be traversed from its entrance to a **different** site. For long choices use [links to a longest cycle](weighted_carrier_cut.md#the-cost-of-a-single-turn) and its longer arc or the bridge. If the change is inside one nonbare block, use links to the ends of that slot and vary it, or use the slot directly for a bridge. This proves the required price choices with \(O(E)\) logical steps before leaving B. Then append one exit slot or a passage through an immediate child of physical length at most \(K_0 E+1\). The same continuation can be used for the whole menu.
+
+## Charging the openings
+
+Choose a power opening Q between different actual labels for each failed B, allowing two for a duplicate. Same-label ends are excluded by original simplicity and dyadic avoidance. At fixed Q the [pair projection](successful_block.md#why-the-chosen-side-folds) gives at most \(2|C|\) records. The openings are disjoint outside C, so repetitions of a pair at that price and projected dyadics lift exactly. Discarding \(o(m)\) records we have \(Q\to\infty\).
+
+On a linear subfamily the maximum actual price among the preceding chosen a-to-label options over **all** exits is \(O(E)\). Otherwise choose one offending option per record with price divided by E diverging. It dominates its menu after taking a largest option. Off P this contradicts the private-arm estimate. For ends on P it contradicts positive-part charging on the \(O(E)\) logical steps. Include maximum realizations of every direct exit slot in these choices. This use of the worst option avoids a multiplicity cost.
+
+An opening uses two terminal portions and at most one intervening path in B. It cannot use the same successful child to supply both ends because leaving and reentering through its joint is impossible for a simple path. An opening contained in that child would contradict its success. The two terminal portions therefore cost \(O(E)\). The middle uses at most \(c(B)^2\) logical edges. For a nonbridge each slot costs \(O(c(B))\) by a common cycle and the circuit estimate. For a bridge the middle is trivial since the exits are all on its far side. Thus \(Q=O(E^3)\), enough to give \(E\to\infty\). Now every exit is on P outside \(o(m)\) records, by the diverging long options and fixed menu. Applying the positive-part charge to the actual opening, splitting it at the entry if on P, would also give \(Q=O(E^2)\) after thinning.
+
+Orient the projected pairs at each Q with outdegree at most two and use the tail y as the main label. Its chosen main price b dominates the menu and is \(\Theta(E)\). The companion z has span from a at least \((E-1)/2\) by the long option. Approach the main path from z up to first hit strictly after B's entrance. Indeed the two exit branches are direct or in different children. In B connect their attachment sites on a common cycle by an arc avoiding the entrance, or stay at their common site. The arc has physical cost \(O(c(B))\). This also works at a bridge. The resulting z-to-a and z-to-y prices sum to at least b and are \(O(E)\). These are alternatives with interiors off P, not simultaneous uses of the branch.
+
+At the dyadic floor D of b there are \(O(\log(2D))\) possible Q. The [oriented count](successful_block.md#why-the-chosen-side-folds) now applies. In particular take bins small enough that z misses the a bin. The logarithmic tail multiplicity costs only a logarithmic factor on summable outside-bin and light-pair counts. For z in the y bin the source a is private across scales and one global individual-site overlay charges \(|C|\) just once. This gives \(o(m)\), a contradiction.
+
+The proof controls a failed part only in the presence of the tested price change. A long bare approach with no such options is still possible in this argument. The auxiliary decrease concerns a folded two-defect pole. No assertion that this is an earlier one-defect graph is needed.

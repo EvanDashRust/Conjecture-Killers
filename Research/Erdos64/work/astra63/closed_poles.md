@@ -1,0 +1,33 @@
+# Exact incidence exclusions at cubic shores
+
+Assume H is the **cubic** branch of the least one-defect graph, minimizing order, then edge count, then preferring a bivalent. All graphs and paths are simple. A dyadic D is a power of two at least four. The incidence test of [finite rotations](finite_rotations.md) says that for any nonedge xy, the paths of length D−1 between its ends avoid each prescribed edge at either end, one prescription at a time. Indeed H−xu+xy is an earlier comparison. Vertex u becomes bivalent, x stays cubic and y becomes quartic. Opening the forced dyadic at xy gives the path. This part of the proof uses the tie-break. It does not follow solely from cubicity and absence of dyadic cycles.
+
+## The distance-three seven-site piece
+
+There is **no copy**, even as a noninduced subgraph, of a pentagon with triangles on two vertex-disjoint sides. In labels 0 through 6 use pentagon 5,0,6,4,3 in cyclic order and triangles 5,3,1 and 6,4,2. A triangle tip on the pentagon would give a chord, hence a square on the opposite three-edge arc. The tips are distinct since a shared tip would have degree at least four. This is mask 439472 in [the three-port classification](spare.md). Only 0,1,2 have an incidence left. Each of the two port pairs involving 0 has every internal path length 2 through 6, and pair 1,2 has every length 3 through 6. There are no edges between ports in H, since an added such edge closes a path of length three to a square. Their outside neighbors are distinct because a common neighbor closes a path of length six to an octagon.
+
+Work first in **any** dyadic-free cubic host with this piece. The only path from 5 to 6 of length D−1 is 5,3,4,6. Indeed all internal paths are 5,0,6 or pass through 3,4 in that order with independent optional insertions of 1 and 2, one in each triangle. The latter lengths are 3,4,4,5. An external path crosses exactly twice since only three edges leave the piece. Its two internal arms have total length c with 2 ≤ c ≤ 5, since they are vertex-disjoint on seven sites and neither endpoint is a port. The two used ports have an internal passage of length c+1. Combine that passage with the unchanged exterior, including both crossing edges. This is a simple cycle of length D, impossible. The argument has no cutoff in D.
+
+At the finite minimum, forbidding edge 5,3 at the first end gives the contradiction. Equivalently add 5,6 and delete 5,3. The only dyadic created by adding the edge was the square just destroyed. Site 3 becomes the sole bivalent and 6 becomes quartic. This edit uses seven sites, so it does not conflict with a no-smaller-donor result. The internal pair menus after editing are [2,6], [2,6], [3,5] in order 01,02,12.
+
+## General tests on three ports
+
+Let A be a proper induced piece attached at three distinct ports, with one exterior edge per port and no other joining edges. Write M(i,j) for the simple internal path lengths from i to j and include M(i,i)={0}.
+
+* For internal nonadjacent x,y, list the first and last incidences of every internal path of length D−1. Augment that list by the incidence pairs of any two vertex-disjoint paths inside A from x to i and from y to j, with i,j distinct ports, whenever their total c satisfies c+1 outside M(i,j). A zero-length arm uses its port's exterior incidence. Each of the two coordinates in the resulting list must have at least two values. Any actual exterior witness crosses twice, and otherwise the preceding relinking argument works verbatim.
+* Fix a port i and let I be its outside neighbor. Every x inside distinct from i and nonadjacent to I has M(x,j) not contained in M(i,j) for at least one other port j. Take the x,I path of length D−1 avoiding iI. It crosses exactly once since only two crossing edges remain and a crossing requires odd parity. If its internal price could be repeated from i to the used port j, close with iI to obtain a physical dyadic.
+* When each M(i,j) is the interval from the distance d(i,j) to |A|−1, the first test permits an exterior witness only if c+1 < d(i,j), since c≤|A|−2. The second test requires d(x,j)<d(i,j) for some j≠i. In particular when the outside neighbors are distinct, the two open balls about the other ports with these radii cover all of A except i. At a neighbor x of i this forces the chosen incidence onto a shortest route from i to a different port.
+
+These are **necessary** tests. Permitting linked arms is only an upper bound on the true incidence list. No exterior length or compatibility is assumed. For more ports, group all exterior returns by the matching of their boundary incidences. For a path x to y using those returns and an internal total c, any system of internal pairings that forms **one** cycle with the unchanged returns and has internal total c+1 rules out that path. Disconnected cycles of dyadic total length do not suffice.
+
+## Other seven-site piece and fifteen-site piece
+
+Mask 380208 has triangle 3,4,5, vertex 6 adjacent to all three ports 0,1,2, and edges 0,5 and 1,4 and 2,3. Every pair menu is [2,6]. The exterior neighbors are distinct by the same octagon test. For i=0 and x=5 the two other ports are both at distance two from x, violating the open-ball test. This gives another proof of the earlier smaller-donor exclusion. For the fifteen-site control of check_uniform_price.py take two copies of mask 439472, the second shifted by seven, and add edges 1,8 and 2,14 and 9,14. It contains the first excluded piece twice. The linked test also fails at 2,9.
+
+Consequently the only possible three-port shore in the scope of the [finite classification through order 31](apex_order.md) is a triangle. This appeal is conditional on that separate computation, and the local exclusions themselves do not rely on it. An isolated triangle passes the two necessary tests. Applying these exclusions to the cubic high-cutoff controls only shows that they cannot meet the full incidence test together with dyadic-freeness. Their actual larger dyadics can invalidate the relinking exclusion.
+
+## Replay and scope
+
+Run [the check](check_closed_poles.py) with `python -B check_closed_poles.py` and assertions enabled. The [receipt](check_closed_poles.txt) records masks by canonical degree-block permutations, exact internal paths, closing totals, direct edits and both necessary tests. The proof for the exceptional 439472 piece is independent of computation.
+
+The earlier-comparison step uses an available bivalent. If H already has a bivalent outside this patch, the same edit leaves two and is not an earlier comparison. Nothing here excludes all three-poles of unbounded order, or arbitrary cubic hosts without the minimum hypothesis.

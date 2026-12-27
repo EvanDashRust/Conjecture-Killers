@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof or counterexample. Latest Pass 253: Lean verifies near-coverage of sufficiently large minimal qualifying cores in dyadic-free cubic graphs by physical cyclic sets of order ≤5354 and edge cut ≤4. Fresh replay 22,529 declarations, standard axioms only. Formal witness-strengthening, small-shore module assembly, finite cores and unrestricted #64 remain open.
+**Status: OPEN.** No unrestricted proof or counterexample. Latest Pass 253: Lean verifies near-coverage of sufficiently large minimal qualifying cores in dyadic-free cubic graphs by physical cyclic sets of order ≤5354 and edge cut ≤4. Connected addendum verifies actual connected K⊆W; fresh replay 22,591 declarations, standard axioms only. Small-shore module assembly, finite cores and unrestricted #64 remain open.
 
+- [Pass 253 connected-shore addendum](Pass-253-Connected-Addendum.md), [Lean result](Lean253/VivianConnectedShore.lean).
 - [Pass 253 Lean-verified large cubic near-coverage](Pass-253.md), [Lean source and replay](Lean253/).
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
 - [Pass 252 conditional physical linkage and arbitrary-degree pockets](Pass-252.md), [Lean source and replay](Lean252/).

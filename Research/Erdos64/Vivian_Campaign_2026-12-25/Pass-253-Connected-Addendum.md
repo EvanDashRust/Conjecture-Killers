@@ -1,0 +1,7 @@
+# Pass 253 addendum — connected physical shore coverage
+
+**The scope warning in the original Pass 253 is now discharged.** Lean proves the stronger theorem `Erdos64Vivian.cubic_core_connected_near_coverage_at_radius`: for every r ≥ s₀+1 and ε>0, sufficiently large minimum qualifying cores W in any dyadic-free cubic host have fewer than ε|W| vertices not covered by a **connected cyclic shore K⊆W**, of order at most 5354 and physical edge cut at most four. Rooted connectivity is explicitly converted into Mathlib's induced-graph Connected by `rootedConnected_induce_connected`. No assumption on girth other than the consequence of no four-cycle.
+
+The actual forward growth adds only vertices having a physical neighbor in the previous set; absorbing the exterior multi-contact vertices preserves connectedness. The original failure certificate is strengthened through the entire real reservoir/physical-stem/piece-supply chain, giving the connected witness inside the pruned region and thus inside W. This is not the all-port/gcd closure yet. The written Pass 250 large-minimal-core ceiling still requires the separate module linkage and synchronization in Lean, and the general finite problem is open.
+
+Fresh kernel replay of 22,591 transitive declarations passed, standard axioms only, zero unsafe/partial. Files: [connected theorem](Lean253/VivianConnectedShore.lean), [replay](Lean253/VivianKernelReplay253Connected.lean), [receipt](Lean253/connected-verification.log). Build on top of Lean253 in the pinned project. No user compute usage.

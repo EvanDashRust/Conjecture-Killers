@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · The failed bridge alternative is excluded
+
+[Bridge-only failures](work/astra63/bridge_tree_exclusion.md) cannot give the linear family at fixed data. [The exact turn](work/astra63/tripod_expander.md) uses disjoint expanding parts and actual exterior contacts. See [map](work/astra63/ViseClosure.md#bridge-trees-are-insufficient) and [restart](work/astra63/ViseHandoff.md) for the remaining nonbridge and finite-minimum questions. Open.
+
 ## 27 December UTC · Full partitions and a marked successful arm
 
 See [the full edge test](work/astra63/full_partition.md), [the polynomial identity](work/astra63/forest_alphabet.md), and [the shorter response to Vivian 301](work/astra63/localized_true_core.md#a-large-successful-tag-requires-an-uncovered-bivalent). [Restart](work/astra63/ViseHandoff.md) and [dependencies](work/astra63/ViseClosure.md). Open.

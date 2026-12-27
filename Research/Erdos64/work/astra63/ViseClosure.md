@@ -316,7 +316,13 @@ With fixed data, [Vivian 300](https://github.com/EvanDashRust/Conjecture-Killers
 
 The key finite comparison is [the two-site tree](exact_two_sites.md), which excludes even a single W on an exact parallel hexagon. The remaining steps use [nonneutral ears and joint folds](true_slot_patterns.md). For deep failures [two adjustable contacts](true_slot_mixed_entry.md) and [direct contact pairs](true_slot_contacts.md) are already constrained. A rigid end paired with a large W still requires care. The [six-site word](failed_contact_word.md) defeats particular price tests only with the degree condition relaxed. It is no physical obstruction to a proof.
 
-Excluding both large failed bare blocks and long failed bridge trees would therefore rule out localization at these fixed data. This use of sparse recuts depends on an unbounded comparison regime. It supplies neither a uniform degree bound nor a finite threshold for N.
+### Bridge trees are insufficient
+
+[The exclusion](bridge_tree_exclusion.md) removes **every bridge-only tree of failures**, including arbitrarily many exceptional true contacts, under the bounded-access growing hypotheses. The [rate control](localization_audit.md) illustrates why a logarithmically smaller cut was not assumed. Instead, [leaf pricing](failed_depth_projection.md), [partial folding](retained_labels.md), [equal distances](retained_distances.md) and [binary extraction](cluster_threshold.md) force five different labels. Three cannot lie [on P](cluster_labels.md). Three off P would give [private tripods](bridge_tree_exclusion.md#no-three-distinct-off-path-points-in-a-high-cluster).
+
+The key new steps are [cleaning through lower scales](all_scale_cleaning.md), [splitting into disjoint expanding parts](tripod_partition.md) and [constructing exact integer intervals through them](tripod_expander.md). A cycle in the resulting incidence graph lifts to an actual dyadic, so the incidence graph is a forest. See the [cut check](core_split_audit.md) and [routing audit](tripod_turn_audit.md).
+
+The remaining localized alternative has a nonbridge failed block on linearly many records, with the [area restriction](failed_area.md). Eliminating these would exclude localization. This use of sparse recuts depends on an unbounded comparison regime. It supplies neither a uniform degree bound nor a finite threshold for N.
 
 ## The smallest remaining implications in this approach
 

@@ -1,0 +1,7 @@
+boundary inequalities 40003
+connector residues 46170
+distance comparisons 190980
+physical thetas 570
+signed contact triples 6840
+unused tripods 63660
+All finite tripod checks passed

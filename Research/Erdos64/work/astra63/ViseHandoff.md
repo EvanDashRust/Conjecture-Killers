@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## Failed bridge trees excluded at fixed true slots
+
+**27 December UTC.** Start at [the statement](bridge_tree_exclusion.md), [the dense-part proof](tripod_partition.md), [the physical interval lemma](tripod_expander.md) and [the dependency map](ViseClosure.md#bridge-trees-are-insufficient). Use `python -B` with check_failed_depth.py and check_tripod_partition.py. The [audits](tripod_turn_audit.md) are written, not Lean. Focus next on large failed nonbridges, bounded exact transitions, and transfer out of localization. In parallel the [finite path-partition checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/0b3db012ee88614587d98f343076b663b288a5b3) has no growing assumption. No proof or counterexample to the unrestricted problem.
+
 ## Full path partitions and a shorter local proof
 
 **27 December UTC.** [All edges](full_partition.md), [the free order series](forest_alphabet.md) and [the single marked arm](localized_true_core.md#a-large-successful-tag-requires-an-uncovered-bivalent). Replay `python -B` with check_full_partition.py, check_forest_alphabet.py and check_neutral_interval.py. See the [map](ViseClosure.md#collaborator-interfaces) for Vivian through 302. Clarence remains 83e9975, Eastern Front ac356e4. The next geometric question is whether even three different off-path labels can survive in a bounded cluster of failed branches. The parity nonvanishing step at one finite witness remains open.

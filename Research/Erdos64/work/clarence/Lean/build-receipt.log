@@ -1,0 +1,244 @@
+⚠ [2468/2758] Replayed ClarenceLean.ClarenceCoreDefs
+warning: ClarenceLean/ClarenceCoreDefs.lean: imports `Mathlib.Combinatorics.SimpleGraph.DegreeSum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ClarenceLean/ClarenceCoreDefs.lean: imports `Mathlib.Combinatorics.SimpleGraph.Paths` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ClarenceLean/ClarenceCoreDefs.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ClarenceLean/ClarenceCoreDefs.lean: imports `Mathlib.Data.Fintype.Option` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ClarenceLean/ClarenceCoreDefs.lean: imports `Mathlib.Data.Fintype.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ClarenceLean/ClarenceCoreDefs.lean:42:0: automatically included section variable(s) unused in theorem `Clarence.dIn_le`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ClarenceLean/ClarenceCoreDefs.lean:68:0: automatically included section variable(s) unused in theorem `Clarence.cross_comm`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ClarenceLean/ClarenceCoreDefs.lean:147:0: automatically included section variable(s) unused in theorem `Clarence.no_four_common_pairs`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ClarenceLean/ClarenceCoreDefs.lean:301:0: automatically included section variable(s) unused in theorem `Clarence.wedge_proj_none_iff`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ClarenceLean/ClarenceCoreDefs.lean:317:0: automatically included section variable(s) unused in theorem `Clarence.wedge_walk_same_side`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ClarenceLean/ClarenceCoreDefs.lean:336:0: automatically included section variable(s) unused in theorem `Clarence.wedge_path_to_apex`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ClarenceLean/ClarenceCoreDefs.lean:420:8: automatically included section variable(s) unused in theorem `Clarence.sideMap_proj`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ClarenceLean/ClarenceCoreDefs.lean:527:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ClarenceLean/ClarenceCoreDefs.lean:547:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ClarenceLean/ClarenceCoreDefs.lean:562:0: automatically included section variable(s) unused in theorem `Clarence.induced_degree_eq`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ClarenceLean/ClarenceCoreDefs.lean:577:0: automatically included section variable(s) unused in theorem `Clarence.noDyadic_induced`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ClarenceLean/ClarenceCoreDefs.lean:639:0: automatically included section variable(s) unused in theorem `Clarence.dIn_erase`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ClarenceLean/ClarenceCoreDefs.lean:655:0: automatically included section variable(s) unused in theorem `Clarence.low_term_le_deficit`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2536/2758] Replayed ClarenceLean.ClarenceChevalleyF2
+warning: ClarenceLean/ClarenceChevalleyF2.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ClarenceLean/ClarenceChevalleyF2.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ClarenceLean/ClarenceChevalleyF2.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ClarenceLean/ClarenceChevalleyF2.lean: imports `Mathlib.Data.Nat.Choose.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ClarenceLean/ClarenceChevalleyF2.lean: imports `Mathlib.Data.Fintype.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ClarenceLean/ClarenceChevalleyF2.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: ClarenceLean/ClarenceChevalleyF2.lean:426:0: 'Clarence.chevalley_warning_f2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceChevalleyF2.lean:427:0: 'Clarence.quad_deg_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceChevalleyF2.lean:428:0: 'Clarence.evalPoly_polyE1AddE2' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2538/2758] Replayed ClarenceLean.ClarenceCWUpgrades
+warning: ClarenceLean/ClarenceCWUpgrades.lean:57:8: automatically included section variable(s) unused in theorem `_private.ClarenceLean.ClarenceCWUpgrades.0.Clarence.dIn_univ_eq_degree`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ClarenceLean/ClarenceCWUpgrades.lean:62:8: automatically included section variable(s) unused in theorem `_private.ClarenceLean.ClarenceCWUpgrades.0.Clarence.no4_of_noDyadic`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ClarenceLean/ClarenceCWUpgrades.lean:237:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ClarenceLean/ClarenceCWUpgrades.lean:238:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ClarenceLean/ClarenceCWUpgrades.lean:257:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ClarenceLean/ClarenceCWUpgrades.lean:264:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ClarenceLean/ClarenceCWUpgrades.lean:267:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ClarenceLean/ClarenceCWUpgrades.lean:274:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ClarenceLean/ClarenceCWUpgrades.lean:277:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ClarenceLean/ClarenceCWUpgrades.lean:284:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ClarenceLean/ClarenceCWUpgrades.lean:325:10: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ClarenceLean/ClarenceCWUpgrades.lean:325:30: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ClarenceLean/ClarenceCWUpgrades.lean:334:12: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ClarenceLean/ClarenceCWUpgrades.lean:334:25: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ClarenceLean/ClarenceCWUpgrades.lean:334:45: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ClarenceLean/ClarenceCWUpgrades.lean:339:12: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ClarenceLean/ClarenceCWUpgrades.lean:339:25: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ClarenceLean/ClarenceCWUpgrades.lean:339:45: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ClarenceLean/ClarenceCWUpgrades.lean:339:57: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+info: ClarenceLean/ClarenceCWUpgrades.lean:963:0: 'Clarence.cw0_weighted_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceCWUpgrades.lean:964:0: 'Clarence.cw1_weighted_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceCWUpgrades.lean:965:0: 'Clarence.cw1_paid_linear_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceCWUpgrades.lean:966:0: 'Clarence.linear_minimum_requires_two_weak_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceCWUpgrades.lean:967:0: 'Clarence.linear_minimum_two_weak_pocket' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceCWUpgrades.lean:968:0: 'Clarence.edge_minimal_high_degree_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceCWUpgrades.lean:969:0: 'Clarence.minimal_two_defect_no_cut_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4335/4339] Built ClarenceLean.ClarenceTruncatedLemmas (8.6s)
+warning: ClarenceLean/ClarenceTruncatedLemmas.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ClarenceLean/ClarenceTruncatedLemmas.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Base` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ClarenceLean/ClarenceTruncatedLemmas.lean: imports `Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ClarenceLean/ClarenceTruncatedLemmas.lean: imports `Mathlib.Data.Nat.Log` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ClarenceLean/ClarenceTruncatedLemmas.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ClarenceLean/ClarenceTruncatedLemmas.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ClarenceLean/ClarenceTruncatedLemmas.lean: imports `Mathlib.Data.ZMod.Units` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ClarenceLean/ClarenceTruncatedLemmas.lean: imports `Mathlib.GroupTheory.OrderOfElement` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ClarenceLean/ClarenceTruncatedLemmas.lean: imports `Mathlib.NumberTheory.Padics.PadicVal.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ClarenceLean/ClarenceTruncatedLemmas.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ClarenceLean/ClarenceTruncatedLemmas.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ClarenceLean/ClarenceTruncatedLemmas.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ClarenceLean/ClarenceTruncatedLemmas.lean:913:41: exponent 2800 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1029:0: 'Clarence.pruning_boundary_subadd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1030:0: 'Clarence.pruning_seq_boundary_subadd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1031:0: 'Clarence.pruning_union_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1032:0: 'Clarence.pruning_union_bound_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1033:0: 'Clarence.pruning_union_bound_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1034:0: 'Clarence.pruning_total_charge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1035:0: 'Clarence.pruning_seq_union_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1036:0: 'Clarence.pruning_next_set_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1037:0: 'Clarence.doubling_rounds_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1038:0: 'Clarence.doubling_rounds_le_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1039:0: 'Clarence.two_mul_phi_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1040:0: 'Clarence.anchorPhi_indep_of_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1041:0: 'Clarence.anchorPhi_root_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1042:0: 'Clarence.walk_length_mod_eq_phi_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1043:0: 'Clarence.modulus_divides_subgraph' depends on axioms: [propext]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1044:0: 'Clarence.odd_part_modulus_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1045:0: 'Clarence.gcd_period_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1046:0: 'Clarence.max_period_divides_subgraph' depends on axioms: [propext]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1047:0: 'Clarence.small_interval_slack_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1048:0: 'Clarence.small_forest_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1049:0: 'Clarence.large_pair_count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1050:0: 'Clarence.spoke_noncrossing_collision_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1051:0: 'Clarence.large_interval_three_p_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1052:0: 'Clarence.spoke_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1053:0: 'Clarence.nested_power_spokes_large_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1054:0: 'Clarence.spoke_collision_pigeonhole' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1055:0: 'Clarence.dyadic_residue_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1056:0: 'Clarence.threshold_8424' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1057:0: 'Clarence.threshold_8425' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1058:0: 'Clarence.threshold_8427' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1059:0: 'Clarence.budget_5621' depends on axioms: [propext]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1060:0: 'Clarence.spoke_M_le_256' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1061:0: 'Clarence.modulus_H_le_5618' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1062:0: 'Clarence.f_gt_six_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1063:0: 'Clarence.f_lt_six_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1064:0: 'Clarence.f_ratio_three_2809' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1065:0: 'Clarence.f_ratio_8425_gt_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClarenceLean/ClarenceTruncatedLemmas.lean:1066:0: 'Clarence.f_ratio_8424_lt_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4337/4339] Built ClarenceLean (835ms)
+Build completed successfully (4339 jobs).

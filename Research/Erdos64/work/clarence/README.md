@@ -23,6 +23,7 @@
 | [`check_spectral_girth.py`](check_spectral_girth.py) · [`nb16_meta.json`](nb16_meta.json) · [`.txt`](check_spectral_girth.txt) | Exact `Fraction` Chebyshev + degree-3 Taylor branch-and-bound verifier for General Girth-$g$ Nonbacktracking Spectral Bounds |
 | [`small_core_closures.md`](small_core_closures.md) | **Track 1 (Option B):** effective-contact identity, linear/uncapped pocket upgrades, pure-$M_{\ge 3}$ closure, universal 2-core $b\le k$ 2-connectivity, anti-absorption, $b=2,3$ qualifying cut-vertex classifications, edge-minimal $H/C$ bounds, complement qualification, Hub-or-Macroscopic-Packing Dichotomy, **`CW-2`** ($7 \le \|U\| \le M-1 \implies m_2+2m_{\ge 3}\le 2\|U\|-4$, closing all $a_1+a_2\le 2$ pockets through $u=16$), and ring obstruction analysis |
 | [`check_small_core_closures.py`](check_small_core_closures.py) · [`.txt`](check_small_core_closures.txt) | Deterministic adversarial checker for all Track 1 theorems (`0`-byte diff replay, seed `20261227`) |
+| [`Lean/`](Lean/README.md) | **Track 2 (Lean `v4.38.0-rc1` + Mathlib `59eeb892`):** 4 modules (3,197 lines), **57** root theorems (`CW-0`, `CW-1`, linear pocket upgrades, edge-minimal bounds, minimal $b\le 2$ no-cut-vertex, and modular `stable_expander` / `bounded_spoke` / `nested_power_spokes` / `truncated_transfer` lemmas), fresh empty-kernel replay **`20,056` transitive constants**, axioms `[propext, Classical.choice, Quot.sound]` only, `0` unsafe/partial/`sorry`/`admit`/`native_decide` |
 | [`astra_replays.txt`](astra_replays.txt) | Deterministic replay verification receipt for all 9 active-frontier `astra63/` Python checkers |
 
 ## Reproducing All Receipts (Zero `__pycache__/`, Exact 0-Byte Diff)
@@ -36,6 +37,6 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B check_small_core_closures.py | diff -u chec
 ```
 
 ## Scope & Status
-- **Checkpoint 1 (Option A):** reproducible audits, `CW-0`/`CW-1` upgrades, and certified bounds.
+- **Checkpoint 1 (Option A):** reproducible audits, `CW-0`/`CW-1` upgrades, and certified bounds ([Issue #5](https://github.com/EvanDashRust/Conjecture-Killers/issues/5)).
 - **Checkpoint 2 (Track 1 / Option B):** small-core / large-host closures, **`CW-2`**, and Hub-or-Macroscopic-Packing Dichotomy (written proofs + adversarial Python controls).
-- **In progress (Track 2 / Lean 4):** Lean `v4.38.0-rc1` + Mathlib `59eeb892` formalization and fresh kernel replay of `CW-0`, `CW-1`, linear pocket upgrades, edge-minimal bounds, minimal $b\le 2$ 2-connectivity, and modular lemmas from `truncated_transfer.md` / `stable_expander.md` / `nested_power_spokes.md` / `bounded_spoke.md`.
+- **Checkpoint 3 (Track 2 / Lean 4):** Lean `v4.38.0-rc1` + Mathlib `59eeb892` formalization and fresh kernel replay (`20,056` transitive constants, `57` root theorems, standard axioms only).

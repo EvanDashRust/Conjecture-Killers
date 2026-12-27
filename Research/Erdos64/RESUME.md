@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Distinct high sites or fixed-rank bodies
+
+Read [the live dependencies](work/astra63/ViseClosure.md#current-finite-forcing-and-the-outstanding-alternatives), [coverage at N](work/astra63/anchored_application.md), [transfer to m](work/astra63/unrestricted_anchor.md) and [restart notes](work/astra63/ViseHandoff.md). The long-string term has been removed in the written argument. The high-site and branching terms remain, the constants depend on rank, and the unrestricted problem is still open. Preserve local work and fetch all heads.
+
 ## 27 December UTC · Exact reallocation and the three remaining terms
 
 Read [the updated proof map](work/astra63/ViseClosure.md#current-finite-forcing-and-the-outstanding-alternatives), [scale alternative](work/astra63/rank_or_exterior.md) and [restart notes](work/astra63/ViseHandoff.md). A computed bound on M is still absent. The new conditional finite alternatives at N have not eliminated its genuine-defect branch. Preserve all uncommitted work while fetching all three heads.

@@ -1,0 +1,4 @@
+K=2 eta=1/2 C=None cap=12 height=5 accepted merges including repeats=47 states=25 max A among nontrivial trees=4 max min-depth=2
+K=3 eta=1/3 C=None cap=21 height=4 accepted merges including repeats=67 states=43 max A among nontrivial trees=4 max min-depth=2
+K=2 eta=0 C=2 cap=14 height=4 accepted merges including repeats=69 states=38 max A among nontrivial trees=6 max min-depth=2
+K=5 eta=1/2 C=None cap=26 height=4 accepted merges including repeats=5717 states=430 max A among nontrivial trees=9 max min-depth=4

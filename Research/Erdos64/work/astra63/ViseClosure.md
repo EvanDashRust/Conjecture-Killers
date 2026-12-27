@@ -87,7 +87,19 @@ For the original minimum, [the forest of shores](shore_forest.md) uses a further
 
 ## Current finite forcing and the outstanding alternatives
 
-The [scale alternative](rank_or_exterior.md) now fits the actual one-defect minimum into a single test with two freely specified integer parameters. Fix a rank r in the cubic two-edge-cut decomposition and a required exterior gap g. Under the stated written and computer-assisted inputs there is a computable C with
+For either the [one-defect minimum N](anchored_application.md) or the [unrestricted minimum m](unrestricted_anchor.md), and for each specified integer rank \(r\ge0\), write n for the chosen order. There is now a computable, unevaluated \(F_r\) with
+\[
+                        n\le F_r(1+k+u_r).
+\]
+Here k counts distinct vertices of degree at least four in **that graph**, and \(u_r\) counts disjoint physical 2-connected cubic-except-two-port subgraphs of order at most \(P_r\), with every vertex cubic in the host and rank exactly r rooted at the marker. This removes the long-string term. At m the [padding argument](unrestricted_anchor.md#padding-to-hit-all-large-sides-at-small-vertex-boundary) licenses comparisons by doubling and treats the cutvertex case separately.
+
+The written chain uses [anchor counting and a finite ball program](anchored_application.md#the-finite-reduction), [actual mark-to-mark paths and a single separator](marked_path_localization.md#two-start-bound), [trimming with the anchors fixed](anchored_geometry.md#trimming-with-the-anchors-fixed), and [the change-gcd argument](interval_gcd.md). The latter uses [a binary tree lemma](interval_first_leaf.md) for independently realizable intervals. The [tree](check_interval_first_leaf.txt) and [padding](check_anchor_padding.txt) computations are finite consistency checks only. The previous marked-block, projection and effective string inputs remain written dependencies.
+
+At a fixed rank the two remaining ways to support large order are a large population of actual high sites or bounded bodies with that much branching. There is no uniformity as r increases. Eliminating all bounded-rank cases would still require either a rank bound, or an argument using the increasingly branched bodies themselves. Long chains of bounded blocks can still occur. They no longer supply a separate term in this test.
+
+### Earlier exterior-sensitive alternative
+
+The [scale alternative](rank_or_exterior.md) fits the actual one-defect minimum into a single test with two freely specified integer parameters. Fix a rank r in the cubic two-edge-cut decomposition and a required exterior gap g. Under the stated written and computer-assisted inputs there is a computable C with
 \[
                         N\le C(1+k+u_r+t_g).
 \]
@@ -103,6 +115,7 @@ An actual upper bound on the genuine-defect branch would require a contradiction
 
 | Input now available | Needed to turn it into a contradiction | Status or adverse example |
 |---|---|---|
+| The fixed-rank inequality at both m and N | Turn many high sites or many bodies at a specified rank into a strict reduction or a physically priced cycle | The coefficient is allowed to depend on rank. No estimate yet compares the survival of density through successive rank levels with that coefficient. |
 | A bounded qualifying core, with only two or three true deficits in the favorable case | A smaller completion whose every new dyadic has an exact physical lift, or a complementary pair of old terminal prices | [Directional seam tests](directional_seams.md) distinguish shift and physical contacts. One set of charged values alone admits separated scales. |
 | Disjoint physical low-deficit regions | An exact replacement or physically compatible exterior returns | [One exterior](universal_exterior.md) can defeat every bounded replacement failing the linked price test when extra bivalents are allowed. |
 | Matched full shores, with unit changes and detour surplus | Force an actual cycle with enough independent turns or complete a strictly smaller admissible assembly | Ordinary edges can separate the turns. A large matching in the graph is not a density result on a particular cycle. |

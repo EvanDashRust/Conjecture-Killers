@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Exact median reflection
+
+[The new implication](work/astra63/ViseClosure.md#the-middle-source-supplies-an-exact-dyadic) uses [a physical median hit](work/astra63/median_reflection.md) plus the three-contact count. Successful interval folds at short access no longer suffice for the repeated case. The available strict descent is for route violations, not the least one-defect graph. [Restart notes](work/astra63/ViseHandoff.md). Unrestricted #64 is open.
+
 ## 27 December UTC · Two distinct repeated labels at a time
 
 Use [the live map](work/astra63/ViseClosure.md#two-repeated-path-sites-at-once) and [restart notes](work/astra63/ViseHandoff.md). A new [written reduction](work/astra63/two_path_targets.md) at fixed cost eliminates the need to allow a lone repeated contact per approach. The two labels of an approach are different, but their pair need not recur. Ordinary high linkage and the finite targets are still open.

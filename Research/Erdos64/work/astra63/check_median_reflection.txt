@@ -1,0 +1,5 @@
+all binary choices on three sources 84384
+two-source price obstructions 120
+tree median cases 13552
+distant-scale hits 804
+PASS finite prices only

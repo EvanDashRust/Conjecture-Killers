@@ -1,0 +1,71 @@
+BEGIN TheoremC/Defs 01:48:38
+PASSED TheoremC/Defs 01:48:39
+BEGIN TheoremC/WalkHelpers 01:48:39
+PASSED TheoremC/WalkHelpers 01:48:40
+BEGIN TheoremC/Asymptotics 01:48:40
+PASSED TheoremC/Asymptotics 01:48:51
+BEGIN TheoremC/Extraction 01:48:51
+PASSED TheoremC/Extraction 01:48:56
+BEGIN TheoremC/CorePruning 01:48:56
+PASSED TheoremC/CorePruning 01:49:00
+BEGIN TheoremC/SmallSet 01:49:00
+PASSED TheoremC/SmallSet 01:49:20
+BEGIN TheoremC/Reservoirs 01:49:20
+PASSED TheoremC/Reservoirs 01:49:27
+BEGIN TheoremC/ResidualFlow 01:49:27
+PASSED TheoremC/ResidualFlow 01:49:36
+BEGIN TheoremC/LocalTree 01:49:36
+PASSED TheoremC/LocalTree 01:49:43
+BEGIN TheoremC/Linkage 01:49:43
+PASSED TheoremC/Linkage 01:49:48
+BEGIN TheoremC/Assembly 01:49:48
+PASSED TheoremC/Assembly 01:50:06
+BEGIN Main 01:50:06
+PASSED Main 01:50:07
+theorem_C_minimal : ∃ g₀,
+  ∀ {V : Type u_1} [inst : Fintype V] [Nonempty V] (G : SimpleGraph V),
+    (∀ (v : V), 3 ≤ G.degree v) →
+      (∀ ⦃v : V⦄ (p : G.Walk v v), p.IsCycle → g₀ ≤ p.length) → ∃ k, 2 ≤ k ∧ ∃ v p, p.IsCycle ∧ p.length = 2 ^ k
+theorem_C_decidable : ∃ g₀,
+  ∀ {V : Type u_1} [inst : Fintype V] [Nonempty V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj],
+    (∀ (v : V), 3 ≤ G.degree v) →
+      (∀ ⦃v : V⦄ (p : G.Walk v v), p.IsCycle → g₀ ≤ p.length) → ∃ k, 2 ≤ k ∧ ∃ v p, p.IsCycle ∧ p.length = 2 ^ k
+theorem_core_even_cycles : ∃ N₀,
+  487 ≤ N₀ ∧
+    ∀ {V : Type u_1} (G : SimpleGraph V) {W : Finset V},
+      TheoremC.MinimalCore G W →
+        N₀ ≤ W.card →
+          TheoremC.HasGirthAtLeast (TheoremC.subG G W) 487 →
+            ∀ (p : ℕ),
+              Even p →
+                2 * TheoremC.D W.card ^ 3 ≤ p →
+                  p ≤ 4 * TheoremC.D W.card ^ 3 → TheoremC.HasSimpleCycleOfLen (TheoremC.subG G W) p
+TheoremC.theorem_C : ∃ g₀,
+  ∀ {V : Type u_1} [inst : Fintype V] [DecidableEq V] [Nonempty V] (G : SimpleGraph V),
+    (∀ (v : V), 3 ≤ G.degree v) → TheoremC.HasGirthAtLeast G g₀ → ∃ k, 2 ≤ k ∧ TheoremC.HasSimpleCycleOfLen G (2 ^ k)
+@TheoremC.core_even_cycles : ∀ {V : Type u_1} [DecidableEq V] (G : SimpleGraph V) {W : Finset V},
+  TheoremC.MinimalCore G W →
+    TheoremC.ParamsOk W.card →
+      TheoremC.HasGirthAtLeast G 487 →
+        ∀ (p : ℕ),
+          Even p →
+            2 * TheoremC.D W.card ^ 3 ≤ p →
+              p ≤ 4 * TheoremC.D W.card ^ 3 → TheoremC.HasSimpleCycleOfLen (TheoremC.subG G W) p
+'theorem_C_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'theorem_C_decidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'theorem_core_even_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoremC.theorem_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoremC.core_even_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoremC.exists_minimalCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoremC.small_set_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoremC.exists_R_and_localSeedTree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoremC.exists_reservoirSystem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TheoremC.five_branch_linkage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'independent_theorem_C_decidable_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'independent_theorem_C_decidable_Type0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'independent_theorem_C_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'independent_theorem_C_no_DecidableEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'independent_theorem_C_classical_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'independent_theorem_C_classical_Type0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'independent_theorem_C_classical_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'independent_theorem_core_even_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,32 @@
+Audited root theorems: [theorem_C_minimal, theorem_C_decidable, theorem_core_even_cycles, TheoremC.theorem_C]
+Total transitive constants in proof cone (types + proof bodies): 20480
+Axioms in transitive closure (3): #[propext, Classical.choice, Quot.sound]
+Unsafe/partial constants in transitive closure (0): #[]
+Opaque constants in transitive closure (2): #[Lean.opaqueId, String.Internal.append]
+Project modules used in transitive closure (12 modules):
+  Main: 8 constants
+  TheoremC.Assembly: 203 constants
+  TheoremC.Asymptotics: 126 constants
+  TheoremC.CorePruning: 19 constants
+  TheoremC.Defs: 27 constants
+  TheoremC.Extraction: 73 constants
+  TheoremC.Linkage: 82 constants
+  TheoremC.LocalTree: 317 constants
+  TheoremC.Reservoirs: 73 constants
+  TheoremC.ResidualFlow: 253 constants
+  TheoremC.SmallSet: 109 constants
+  TheoremC.WalkHelpers: 13 constants
+Key proof-chain milestones present in transitive closure:
+  TheoremC.core_even_cycles: true
+  TheoremC.exists_minimalCore: true
+  TheoremC.minimalCore_girth_le_card: true
+  TheoremC.minimalCore_expansion: true
+  TheoremC.exists_N0_paramsOk: true
+  TheoremC.pruneE: true
+  TheoremC.small_set_lemma: true
+  TheoremC.exists_localSeedTree: true
+  TheoremC.exists_reservoirSystem: true
+  TheoremC.connection_rule: true
+  TheoremC.five_branch_linkage: true
+  TheoremC.build_piece: true
+KERNEL REPLAY SUCCEEDED: all 20480 transitive constants (Init+Std+Batteries+Mathlib+TheoremC+Main) verified by fresh Lean 4 kernel!

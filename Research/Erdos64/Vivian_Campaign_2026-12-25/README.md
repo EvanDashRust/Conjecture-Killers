@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 250: large minimal cores of 2-edge-connected cubic hosts are excluded; arbitrary-degree cores must have high-degree host vertices within a fixed distance of almost every vertex. Lean 4.19 kernel checks 13 arithmetic lemmas (not the full graph theorem). Small cores and unrestricted #64 remain open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 251: independently replayed Fangtang's source theorem (20,480 declarations) and formalized the actual small-shore residual obstruction, exact 5,354 threshold and adjustable-path closure. Fresh combined kernel replay: 22,035 declarations, standard axioms only. Full large-core theorem remains unverified; unrestricted #64 open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 251 Lean verification and remaining proof obligations](Pass-251.md), [new Lean source and replay logs](Lean251/).
 - [Pass 250 written argument](Pass-250.md), [two-port and apex diagnostic](RootedApex250.js), [receipts](RootedApex250Results.json).
 - [Lean arithmetic verification](VivianShoreArithmetic.lean), [Lean build receipt](VivianShoreArithmeticReceipt.json). These are arithmetic obligations only, not the full graph proof.
 - [Pass 249 addendum: large 3-edge-connected cubic cores](Pass-249-Addendum.md), [small four-pole check](SmallFourPoleGcd249.js), [receipts](SmallFourPoleGcd249Results.json).

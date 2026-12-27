@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Genuine vertex packing
+
+Start at [ViseClosure](work/astra63/ViseClosure.md) and [ViseHandoff](work/astra63/ViseHandoff.md) on research/erdos64-astra63. New [boundary proof](work/astra63/physical_gap_boundary.md), [physical core packing](work/astra63/physical_core_packing.md) and [matched full shores](work/astra63/matched_shores.md). The packing theorem handles unbounded degree. Its coefficient remains unevaluated. A matching of bounded two-terminal graphs does not yet yield a forbidden cycle. Check the [finite tests of all smaller tree replacements](work/astra63/simultaneous_exterior.md), Vivian through Pass 281 and Clarence through 83e9975 before continuing. Unrestricted #64 remains open.
+
 ## 27 December UTC · Universal coverage
 
 [Live proof dependencies](work/astra63/ViseClosure.md) · [Uniform deficit and linear edge packing](work/astra63/uniform_core_gap.md) · [Review and distance bound](work/astra63/uniform_core_review.md) · [Restart](work/astra63/ViseHandoff.md#universal-coverage-and-the-finite-target). Full [arbitrary-degree M32 replay](work/astra63/clarence_m32.md) and [overlap exclusion](work/astra63/chorded_qualification.md). **Unrestricted #64 is open.** Work from the finite one-defect equivalence and the physical exterior of the bounded cores. Keep the order of a qualifying core separate from the order of its host.

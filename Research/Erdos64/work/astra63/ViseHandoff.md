@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## Physical packing and matched full shores
+
+**27 December UTC.** Start at [the live proof map](ViseClosure.md). The [boundary theorem](physical_gap_boundary.md) and [actual packing](physical_core_packing.md) close the sparse high-vertex hitting-set loophole at N and m under their stated comparisons. The [matching](matched_shores.md) uses the earlier order-limited embedded result. It gives disjoint closed two-terminal pieces with no repeated poles above an unevaluated threshold at N. The [explicit cutoff](explicit_core_cutoff.md) applies to individual ordinary cores only. Review the [simultaneous exterior obstruction](simultaneous_exterior.md) before proposing another local comparison. Vivian reviewed through [281](https://github.com/EvanDashRust/Conjecture-Killers/blob/0ed783dfc3651b185f9e30b8e7db5a1d419b3b80/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-281.md), Clarence through 83e9975. Fetch all three branches again. Next test effective boundary certificates across degree cutoffs and seek an exact contradiction using the matching. No unrestricted solution.
+
 ## Universal coverage and the finite target
 
 **27 December UTC. Start with [ViseClosure](ViseClosure.md).** This is the live list of proof obligations, comparison classes and known limitations. The unrestricted conjecture remains open. Focus on a universal forcing implication, the small-core exterior and the exact finite target after deleting one site.

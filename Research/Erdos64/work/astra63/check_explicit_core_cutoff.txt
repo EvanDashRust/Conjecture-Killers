@@ -1,0 +1,5 @@
+PASS slope, core charge, light exceptions, anchors, records, power interval
+PASS skeleton, stabilization and all flow costs
+PASS protected endpoints, reserves, changes and short layout
+PASS large trees, separate pruning and final exact correction
+Arithmetic only. K=2^(2^64), epsilon=2^-72, no enumeration of graphs.

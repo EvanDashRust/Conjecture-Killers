@@ -1,0 +1,4 @@
+Six-site slots 6274 longest traversal and access tests 2016 with a possible two-pole-only fan 384
+Common recut tests for allowances 1 and 2 [637632, 869632] including nonempty extensions with start/target overlap 848320
+Surviving slot rank checks 7996
+Repeated-label control 56 distinct cycle lengths, opening prices (16, 32, 64) common label span 3, longest central passage 224259

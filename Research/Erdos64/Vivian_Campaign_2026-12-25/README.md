@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof or counterexample. Pass 270 strictly strengthens CW-1 for subcubic incidence relations by analyzing equality via parity and a physical three-colour descent. It excludes bipartite subcubic deficiency-four/five carriers with both parts ≥2, implies at least four bipartizing edges at a cubic order minimum, and characterizes the exact two-defect tight-cut obstruction (the two bivalents share a neighbour). The main parity/descent theorem is written; the cut/allocation consequences and arithmetic are Lean-checked with explicit strict-capacity premises. Fresh replay: 6,680 declarations. Integral cycle closure remains open.
+**Status: OPEN.** No unrestricted proof or counterexample. Pass 271 locates an integral-factor obstruction in a strict subcubic two-defect region: incompatible residual edges expose genuine defect-free cyclic 3/5-edge shores. At the actual subcubic two-defect minimum a fixed r-edge matching including its marked cap edge extends unless there is a cyclic shore of boundary ≤4r−3, or the order is at most 2^(2r−1)−2r. The r=3 threshold is 26; the principal numerical lower bound is M3≥36. Written graph proofs, Lean-checked exact arithmetic and independent matching/physical projection controls. Dyadic-length closure remains open.
 
+- [Pass 271 integral cycle-cover compatibility and bounded physical shore obstructions](Pass-271.md), [Lean and finite controls](Lean271/).
 - [Pass 270 strict cubic CW capacity and two-defect mixed cut reserve](Pass-270.md), [Lean and finite controls](Lean270/).
 - [Pass 269 mixed directed factor prescriptions and exact two-defect tight cuts](Pass-269.md), [Lean and finite controls](Lean269/).
 - [Pass 268 chorded hexagon audit, exact seam cycles and restricted two-defect census](Pass-268.md), [Lean and finite controls](Lean268/).

@@ -1,0 +1,12 @@
+a=3 carriers=926 subsets=6482 low=0 zero=0 one=0 two=0 leaves_pruned=0 independent=926 distinct_labels=926 collisions=0 failures=0
+a=4 carriers=1114 subsets=16710 low=417 zero=186 one=0 two=231 leaves_pruned=0 independent=928 distinct_labels=883 collisions=231 failures=0
+a=5 carriers=1116 subsets=34596 low=1168 zero=87 one=179 two=902 leaves_pruned=0 independent=1029 distinct_labels=584 collisions=532 failures=0
+a=6 carriers=1209 subsets=76167 low=2376 zero=299 one=283 two=1794 leaves_pruned=37 independent=1036 distinct_labels=475 collisions=734 failures=0
+a=7 carriers=1349 subsets=171323 low=5797 zero=630 one=794 two=4373 leaves_pruned=117 independent=1059 distinct_labels=387 collisions=962 failures=0
+a=8 carriers=1347 subsets=343485 low=9417 zero=228 one=1661 two=7528 leaves_pruned=427 independent=1133 distinct_labels=244 collisions=1103 failures=0
+a=9 carriers=1361 subsets=695471 low=11477 zero=234 one=1758 two=9485 leaves_pruned=784 independent=1173 distinct_labels=195 collisions=1166 failures=0
+a=10 carriers=1365 subsets=1396395 low=15130 zero=268 one=2330 two=12532 leaves_pruned=1073 independent=1145 distinct_labels=132 collisions=1233 failures=0
+a=11 carriers=1352 subsets=2767544 low=18558 zero=263 one=2582 two=15713 leaves_pruned=1337 independent=1139 distinct_labels=89 collisions=1263 failures=0
+a=12 carriers=1327 subsets=5434065 low=21955 zero=234 one=2854 two=18867 leaves_pruned=1617 independent=1115 distinct_labels=70 collisions=1257 failures=0
+a=13 carriers=1329 subsets=10885839 low=25695 zero=242 one=3063 two=22390 leaves_pruned=1827 independent=1117 distinct_labels=50 collisions=1279 failures=0
+a=14 carriers=1354 subsets=22182582 low=28817 zero=267 one=3354 two=25196 leaves_pruned=2130 independent=1119 distinct_labels=32 collisions=1322 failures=0

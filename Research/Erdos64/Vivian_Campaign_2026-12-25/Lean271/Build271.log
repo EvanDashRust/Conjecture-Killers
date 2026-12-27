@@ -1,0 +1,18 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+VivianIntegral271.lean:51:25: warning: unused variable `n3`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+VivianIntegral271.lean:73:5: warning: unused variable `hn`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'Vivian271.residual_small_shore_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vivian271.five_complement_link' depends on axioms: [propext]
+'Vivian271.singleton_barrier_impossible' depends on axioms: [propext, Quot.sound]
+'Vivian271.path_three_barrier_impossible' depends on axioms: [propext, Quot.sound]
+'Vivian271.general_matching_order_bound' depends on axioms: [propext, Quot.sound]
+'Vivian271.three_fixed_bound' depends on axioms: [propext, Quot.sound]
+'Vivian271.parity_loss_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vivian271.power_room' depends on axioms: [propext, Quot.sound]
+'Vivian271.label_bound_mono' depends on axioms: [propext, Quot.sound]
+'Vivian271.general_odd_component_cut' depends on axioms: [propext, Quot.sound]
+'Vivian271.general_even_component_cut' depends on axioms: [propext, Quot.sound]
+'Vivian271.forest_partition_deficit' depends on axioms: [propext, Quot.sound]
+Lean exit: 0

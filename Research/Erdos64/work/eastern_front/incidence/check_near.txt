@@ -1,0 +1,10 @@
+unrestricted
+states 3560, nonempty arm states 1592
+site transitions 8583, zero transitions 1644586
+site root 18, zero root 3, dual leaf 15
+d=1, root choices 3, reachable states 928, transitions 3767
+refined rows 59845, transition checks 2483512
+upper bounds on A-8p at A=0,1,...,22,>=23: absent absent absent absent absent absent absent absent absent absent absent absent -20 absent absent absent absent absent absent absent absent absent absent -60
+d=2, root choices 6, reachable states 825, transitions 2840
+refined rows 118790, transition checks 6726589
+upper bounds on A-8p at A=0,1,...,22,>=23: absent absent absent absent absent -11 absent absent absent absent absent absent absent -19 absent absent absent absent absent absent absent -27 absent -51

@@ -34,3 +34,5 @@ The $144/77$ proofs use sharper endpoint losses or a forest hitting set. [CoverE
 
 [Transfer](parity/Transfer.md) bounds $q$ by $35\Gamma$ with $\Gamma=43n-23e$. To lower the multiplier, charge both holes of the 17-site clean word when owners are promoted. The pseudoforest of promotion requests with at most one entering a target can be colored with three colors. A separate method is to delete both components of a double owner together with that owner, and control the exterior contacts of the new witness in two projections. Always check the assignment tie-break for that method. The $501/268$ proof does not need it.
 
+
+[NearTree](incidence/NearTree.md) gives $\Lambda\le15\Gamma$, with $\Lambda=15n-8e$, $\Gamma=43n-23e$. Use the identity for $2\Lambda$ in its Section 2. A small number of exceptional configurations drives most of the local cost. Further options are to control their physical co-occurrence by changing terminals, or to eliminate them by testing the unused arms. The second-witness comparison includes a cost $J_i=(b_v-2)_+$ at doubles which must be retained even when changing the accounting.

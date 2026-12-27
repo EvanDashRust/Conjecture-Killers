@@ -1,0 +1,6 @@
+'Eastern.Review.Witness.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Witness.double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Witness.smallDouble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Witness.clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Witness.deletions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Review.Witness.density' depends on axioms: [propext, Classical.choice, Quot.sound]

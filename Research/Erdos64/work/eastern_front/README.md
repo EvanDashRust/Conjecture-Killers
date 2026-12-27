@@ -2,11 +2,11 @@
 
 **Open.** Suppose that a nonempty finite simple graph of minimum degree at least three with no power-of-two simple cycle exists. Minimize its order $n$ first and its size $e$ second, over all such graphs.
 
-**Main written theorem.** [Transferring the four-edge count between owners](parity/Transfer.md) proves
+**Main written theorem.** [A second witness](review/SecondWitness.md) and [the next three units of tree score](incidence/NearTree.md) give
 $$
- 6(501n-268e)\ge379\rho+2622\varepsilon,\qquad e/n\le501/268,
+ 337e\le630n,\qquad e/n\le630/337 .
 $$
-where $\rho$ is the cycle rank of the subgraph on the cubic vertices and $\varepsilon$ records whether any high vertex is free after assigning owners. The proof combines a short path check, a finite inductive certificate covering arbitrary trees and simultaneous changes of the projected terminal set. The Lean checks have narrower scope as specified in [the verification record](Verification.md).
+The argument uses another assignment tie-break, simultaneous changes at two path lengths and a finite inductive certificate for trees of arbitrary height. The independent [transfer estimate](parity/Transfer.md) retains the explicit correction $6(501n-268e)\ge379\rho+2622\varepsilon$, where $\rho$ is the cycle rank of the subgraph on cubic vertices and $\varepsilon$ records a free high vertex. The Lean checks of these stronger results have narrower scope as specified in [the verification record](Verification.md).
 
 **Complete Lean theorem.** [Alice's argument, reviewed and completed](review/AliceAudit.md) gives
 $$
@@ -45,6 +45,8 @@ The [marked triple proof](projection/MarkedTriples.md) improves the estimate to 
 * [The clean paths at the threshold](parity/Clean.md) restricts each acyclic clean single group attaining local equality to 12 words. In the double groups only one pair of words escapes a new charge against the four-edge projection. The four-terminal parity configurations eliminate both residual single words of length thirteen.
 
 * [Excluding local equality in each mixed single](incidence/EqualityTree.md) allows a [two-edge cut](projection/CutClosure.md) to reach $6607/3534$. [Comparing two choices of terminal set](parity/Transfer.md) gives $501/268$. Both improvements charge some groups which contributed zero to the first tree estimate. [Transfer audit](review/TransferAudit.md) reviews the simultaneous choices.
+
+* [Removing both components and the owner](review/SecondWitness.md) gives $613e\le1146n$ and controls the number of double owners. [Refining the induction](incidence/NearTree.md) gives $337e\le630n$ by an incidence identity and a new obstruction for chains of 21 positions.
 
 Earlier independent routes and supplementary estimates are in [AllOwners](incidence/AllOwners.md), [DirectedAvailability](review/DirectedAvailability.md), [FortySeven](review/FortySeven.md) and [TightSpokes](projection/TightSpokes.md). They are research notes outside the dependency chain of the strongest estimate.
 

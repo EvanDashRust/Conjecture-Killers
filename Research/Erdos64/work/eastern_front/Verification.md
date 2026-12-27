@@ -177,3 +177,14 @@ The replay matched. The short list describes necessary conditions for equality a
 
 Two independent reviews found no defect in Transfer. See [the audit](review/TransferAudit.md) for a detailed account of the checks of the protected paths and sites. The simultaneous deletion argument uses only one color class at a time. The promotion argument uses a separate projection. The estimates require no independence across these two tests.
 
+
+## Second witnesses and the next tree score
+
+The following replays passed. I checked the assignment tie-break, the two contacts on a shared witness, the possible extra loss of a spoke at a second deleted terminal and the separate role of the four-terminal parity gain. The local replay uses 79 ordinary patterns and one exceptional configuration after symmetry and distance exclusions. The next tree certificate has 2,483,512 and 6,726,589 transition checks. The graph proofs in [SecondWitness](review/SecondWitness.md) and [NearTree](incidence/NearTree.md) remain separate from the arithmetic Lean proofs.
+
+~~~sh
+(cd review && python3 -B check_witness.py) | diff -u review/check_witness.txt -
+(cd review && bash check_witness.sh) | diff -u review/check_witness_lean.txt -
+(cd incidence && g++ -O3 -std=c++20 -Wall -Wextra -pedantic -DEASTERN_NEAR check_equality.cpp -o /tmp/check_near && /tmp/check_near) | diff -u incidence/check_near.txt -
+(cd Lean && lean ../incidence/NearTree.lean)
+~~~

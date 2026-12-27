@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 291 proves exact physical order accounting for terminal-tree comparisons and private two-layer relays with a genuine adjusted power arm at every outlet. Mabel’s independent binary transit families sharpen the remaining ordinary-connector budget. The unrestricted finite ceiling remains open.
+**Status: OPEN.** Pass 292 gives two incidence quotients preserving the one-defect exclusion and a numerical fixed-child bound for the saturated root ladder. Nonsaturated quotients and the unrestricted ceiling remain open.
 
+- [Pass 292 two incidence quotients and saturated ladder ceiling](Pass-292.md), [controls](Pass292Control.js).
 - [Pass 291 exact tree budget and power arms at every relay outlet](Pass-291.md), [controls](Pass291Control.js).
 - [Pass 290 exact connector spacing and private power relays](Pass-290.md), [controls](Pass290Control.js).
 - [Pass 289 distinct cycle exits or genuine folded poles](Pass-289.md), [controls](Pass289Control.js).

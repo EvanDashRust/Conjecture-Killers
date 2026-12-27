@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## A strict loss on three-edge links
+
+**27 December UTC.** [The two-shift proof](two_shift_three.md) gives density at most 4/9 up to a bounded additive error on sites away from the zero residue modulo three, excluding saturation on pure three-edge links carrying the specified bounded power arms. [The route gap](strip_frontier.md) remains for arbitrary mixed links. Open.
+
 ## Live restart after the strip audit
 
 **27 December UTC.** Begin with [the audit](strip_frontier.md), [current map](ViseClosure.md#last-audit-before-continuing-the-strip-proof) and [bounded-width strips](untagged_strips.md). Check the overhead of a maximum-count route in a band with many unused varying links. The other active route needs the contact hypotheses of [finite cells](finite_cells.md) at a live antipode and a treatment of branching. [The previous verified tree](https://github.com/EvanDashRust/Conjecture-Killers/commit/f559341ba6429c06fb1b48279fa1cc42f8a7cdc4) includes the normal-cap and bridge estimates. For the cap replay include check_moving_roots.py and check_restore_stars.py. All these graph extensions are written. No unrestricted resolution, finite threshold or new end-to-end Lean proof.

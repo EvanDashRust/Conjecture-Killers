@@ -374,6 +374,8 @@ At a **single finite minimum**, [the normal cap](normal_cap.md) has order at mos
 
 The [bounded-width strip draft](untagged_strips.md) uses earlier fixed captures in the auxiliary limit. The [audit](strip_frontier.md) distinguishes the endpoint-cost correction from a still missing bound on the cost outside the selected varying children. It would be premature to use the strip proof as a full contradiction. The retained tagged event with finite blocks also requires [more than the signed calculation](finite_cells.md).
 
+[Two shifts modulo three](two_shift_three.md) rule out the tight alternating run of three-edge links with bounded compatible powers. This is a special case of the missing route estimate, with no transfer to arbitrary link lengths.
+
 ## The smallest remaining implications in this approach
 
 | Input now available | Needed to turn it into a contradiction | Status or adverse example |

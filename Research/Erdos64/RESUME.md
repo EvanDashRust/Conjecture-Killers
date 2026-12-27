@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Exact cuts and integral obstructions
+
+[Dependency map and restart](work/astra63/ViseHandoff.md#exact-cuts-and-hexagon-families) · [Tight two-free cuts](work/astra63/tight_two.md) · [Exact half-weight test](work/astra63/defect_flexibility.md) · [Seven integral obstructions](work/astra63/fano_obstructions.md) · [Arbitrary vertex separators](work/astra63/separator_growth.md) · [Hexagon losses](work/astra63/hexagon_loss.md). Checked Vivian through 274 and its addendum, Clarence through 83e9975. **Unrestricted #64 remains open.**
+
 ## 27 December UTC · Fractional degrees and separator caps
 
 [Current restart](work/astra63/ViseHandoff.md#fractional-degrees-and-finite-separator-tests) · [Lean-checked fractional factors](work/astra63/half_factor.md) and [sharp rounding obstruction](work/astra63/factor_barrier.md) · [All cubic hexagon factors](work/astra63/chorded_hexagons.md) · [Two-defect caps](work/astra63/minimal_cap.md) · [High-degree restrictions at tight incidence](work/astra63/capacity_shores.md). Reviewed Vivian through 267 and Clarence through 2ebffb5. Fetch both collaborators’ branches at restart. **The unrestricted problem is open.**

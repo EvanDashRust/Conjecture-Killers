@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 279 extends the written uniform-core transfer to arbitrary fixed logarithmic deficit coefficients, compresses the hitting set to true ports and hubs, gives a localized ordinary feedback/treewidth bound, and proves an effective radius-two bound in cubic interiors (638,872 per exterior label). A global radius/coverage rate remains unresolved. Lower enumeration paused.
+**Status: OPEN.** Pass 280 establishes an explicit cubic radius-three upper bound, via the elimination of deeper singleton/paired gadgets, and a bounded-component decomposition in every fixed distance layer. Restricted host ceilings follow with compressed core ports. Cross-layer reassembly and the universal order bound remain open; lower enumeration paused.
 
+- [Pass 280 effective radius-three and annular decomposition](Pass-280.md), [controls](Pass280Control.js).
 - [Pass 279 arbitrary deficit coefficient, compressed port coverage, radius two](Pass-279.md), [controls](Pass279Control.js).
 - [Pass 278 effective homogeneous-tree closure and marked-spine ceiling](Pass-278.md), [controls](Pass278Control.js).
 - [Pass 277 rare-label rank and repeated-pair cap return theorem](Pass-277.md), [controls](Pass277Control.js).

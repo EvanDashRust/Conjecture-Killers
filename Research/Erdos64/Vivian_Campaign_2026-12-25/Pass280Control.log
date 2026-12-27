@@ -1,0 +1,14 @@
+{
+  "B-path:path6": 189,
+  "B-path:cycle4": 50,
+  "B-path:cycle8": 121,
+  "B-cycle:path6": 156,
+  "B-cycle:cycle4": 30,
+  "B-cycle:cycle8": 174,
+  "B-singletons:cycle4": 363,
+  "B-singletons:path6": 7,
+  "B-singletons:cycle8": 130,
+  "B-pairs:cycle8": 209,
+  "B-pairs:cycle4": 291
+}
+annular power gaps checked for d=1..128

@@ -16,7 +16,16 @@ struct Rows {
 
 // The first table's index i becomes i*step+loss, recording an exact
 // deficit below its bound. State 0 is the empty child with loss zero.
-#ifdef EASTERN_NEAR
+#if defined(EASTERN_ACYCLIC)
+constexpr int lim = 3*EASTERN_ACYCLIC;
+static_assert(lim == 9 || lim == 12 || lim == 15);
+constexpr int cap = lim == 9 ? 20 : lim == 12 ? 27 : 26;
+constexpr int pathLimit = lim == 12 ? 5 : 4;
+#elif defined(EASTERN_THIRD)
+constexpr int lim = 9, cap = 20;
+#elif defined(EASTERN_PROMOTION)
+constexpr int lim = 6, cap = 13;
+#elif defined(EASTERN_NEAR)
 constexpr int lim = 3, cap = 23;
 #else
 constexpr int lim = 0, cap = 7;
@@ -156,18 +165,43 @@ struct Refine {
         changed = false;
         const auto old = tab;
         for (int i : used) for (auto [t,x,y] : g.edges[i]) {
+#ifdef EASTERN_THIRD
+            // The cost-three test is only for k=0, C=2. No closed
+            // piece of residue one, and exactly one offer per zero.
+            if (t == zero) {
+                const auto& l = g.keys[x/step];
+                const auto& r = g.keys[y/step];
+                if (l.kind == 1 || r.kind == 1) continue;
+                int hits = (l.kind == 2 && !l.down) + (r.kind == 2 && !r.down)
+                          + g.keys[i/step].down;
+                if (hits != 1) continue;
+            }
+#endif
             bool marked = t == freeMark || t == ownerOnly;
-            // Fewer than two children at a zero are allowed. Rank is unrestricted.
+#ifdef EASTERN_ACYCLIC
+            // At rank zero, each true zero has two children when rooted at a dual leaf.
+            if (t == zero && !y) continue;
+#endif
             for (const auto& [a,L] : old[x]) for (const auto& [b,R] : old[y]) {
                 if (a.dual + b.dual >= d) continue;
                 bool gain = across6(a.exposed,b.exposed) ||
                     (marked && ((a.exposed | b.exposed) & 32));
                 int exposed = gain ? 0 : ((((a.exposed | b.exposed)<<1) | marked) & 63);
                 int blanks = min(cap,a.blanks + b.blanks + !marked);
+#ifdef EASTERN_THIRD
+                if (blanks > 17+d) continue;
+#elif defined(EASTERN_ACYCLIC)
+                if (blanks == cap) continue;
+#endif
                 for (auto l : L) for (auto r : R) {
                     if (forbidden[l.owners] & r.owners) continue;
                     int contacts = l.owners | r.owners;
                     int value = l.value + r.value + !marked - 8*gain;
+#ifdef EASTERN_THIRD
+                    if (value < blanks - 8*(4+d)) continue;
+#elif defined(EASTERN_ACYCLIC)
+                    if (value < blanks - 8*pathLimit) continue;
+#endif
                     for (int extra = 0; extra <= 1; ++extra) {
                         if (extra && (t != freeMark || x)) continue;
                         int count = a.dual + b.dual + extra;
@@ -198,6 +232,9 @@ struct Refine {
         best.fill(-100000);
         for (int i : g.roots[d]) for (const auto& [s,v] : tab[i]) {
             if (s.dual != d-1) continue;
+#ifdef EASTERN_THIRD
+            if (g.keys[i/step].kind % 3 == 0) continue; // root would close residue one
+#endif
             for (auto r : v) {
                 if (r.owners & below) continue;
                 int score = r.value - 8*bool(s.exposed & 32);
@@ -219,6 +256,19 @@ struct Refine {
                 if (d == 2 && best[a] >= -27 && !(a == 5 || (a == 13 && best[a] <= -19) ||
                                                   (a == 21 && best[a] <= -27)))
                     throw logic_error("unexpected case at two duals");
+#ifdef EASTERN_ACYCLIC
+            } else if (lim == 9 && (a == 13+d || a == 15+d) && best[a] >= a-32) {
+                throw logic_error("need five paths at cost three");
+            } else if (lim == 12 && (a == 24 || a == 26) && best[a] >= a-40) {
+                throw logic_error("need six paths at cost four");
+            } else if (lim == 12 && a == 18 && best[a] > a-32) {
+                throw logic_error("need four paths at eighteen blanks");
+            } else if (lim == 15 && a == 25 && best[a] >= a-32) {
+                throw logic_error("need five paths at cost five");
+#else
+            } else if (lim == 9 && a == 17+d && best[a] > a-32) {
+                throw logic_error("fewer than four marked seven-paths");
+#endif
             }
         }
     }
@@ -227,7 +277,9 @@ struct Refine {
 #ifndef EASTERN_REFINED_LIBRARY
 int main() {
     Grammar grammar;
+#if !defined(EASTERN_ACYCLIC) || EASTERN_ACYCLIC == 3
     Refine(grammar,1).certifyRefinement();
+#endif
     Refine(grammar,2).certifyRefinement();
 }
 #endif

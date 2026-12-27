@@ -1,0 +1,10 @@
+'Eastern.SevenGamma.singleClean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.SevenGamma.double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.SevenGamma.opposite' does not depend on any axioms
+'Eastern.SevenGamma.twoPromotes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.SevenGamma.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.SevenGamma.zeroCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.SevenGamma.blockers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.SevenGamma.accounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.SevenGamma.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.SevenGamma.density' depends on axioms: [propext, Classical.choice, Quot.sound]

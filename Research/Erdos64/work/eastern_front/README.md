@@ -53,6 +53,8 @@ The [marked triple proof](projection/MarkedTriples.md) improves the estimate to 
 
 * [A parity restriction on the unmarked sites](parity/Blend.md#3-parity-in-the-exposure-estimate) sharpens the tree argument. Together with a count of the exterior contacts used up by blocked requests and a second witness, this gives $114/61$.
 
+* [Promoting the owners of mixed groups](incidence/MixedPromotion.md) and [protecting outer contacts](incidence/SevenGamma.md) give $160e+29\le299n$. The proof includes a rigidity argument for eleven consecutive positions on a path.
+
 Earlier independent routes and supplementary estimates are in [AllOwners](incidence/AllOwners.md), [DirectedAvailability](review/DirectedAvailability.md), [FortySeven](review/FortySeven.md) and [TightSpokes](projection/TightSpokes.md). They are research notes outside the dependency chain of the strongest estimate.
 
 ## New projection tools

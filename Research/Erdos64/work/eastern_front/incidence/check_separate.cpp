@@ -1,39 +1,51 @@
 // Resolving the simultaneous four- and eight-edge budgets at cost one.
 // g++ -O3 -std=c++20 -Wall -Wextra -pedantic check_separate.cpp -o /tmp/check_separate
+#ifdef EASTERN_NINETEEN
+#define EASTERN_THIRD
+#endif
 #define EASTERN_NEAR
 #define EASTERN_REFINED_LIBRARY
 #include "check_equality.cpp"
 
 namespace Separate {
+// -DEASTERN_PROMOTION uses the same proof with a budget of one,
+// deficit six, and at most three disjoint marked seven-paths.
+#ifdef EASTERN_PROMOTION
+constexpr int budget = 1, blankLimit = 12;
+#elif defined(EASTERN_NINETEEN)
+constexpr int budget = 2, blankLimit = 19;
+#else
+constexpr int budget = 2, blankLimit = 13;
+#endif
 
 // One direct path has seven cubic vertices and free ends. One leg has
 // three cubic vertices, an owner contact at one end and a free contact
 // at the other. Internally use vertex-disjoint packings of both.
-// Rows use exact direct counts 0..2. An entry is zero for impossible,
+// Rows use exact direct counts 0..budget. An entry is zero for impossible,
 // otherwise one plus the best leg count clipped to three. Columns:
 // 0 unrestricted, 1..6 free path to a free mark at depths 0..5,
 // 7..8 free path to an owner contact at depths 0..1.
 struct Legs {
-    array<array<int,9>,3> v{};
+    array<array<int,9>,budget+1> v{};
     bool weaker(const Legs& b) const {
-        for (int i = 0; i < 3; ++i) for (int j = 0; j < 9; ++j)
+        for (int i = 0; i <= budget; ++i) for (int j = 0; j < 9; ++j)
             if (v[i][j] > b.v[i][j]) return false;
         return true;
     }
 };
 
-// Return false only when a disjoint packing already forces g >= 3.
+// Return false only when a disjoint packing already forces g > budget.
 bool combine(const Legs& a, const Legs& b, bool free, bool owner, Legs& dest) {
     auto add = [](int x, int y, int extra = 0) {
         return x && y ? min(4,x+y-1+extra) : 0;
     };
-    for (int i = 0; i <= 2; ++i) for (int j = 0; j <= 2; ++j) {
+    for (int i = 0; i <= budget; ++i) for (int j = 0; j <= budget; ++j) {
         const auto& x = a.v[i];
         const auto& y = b.v[j];
         int h = i+j;
         int w = add(x[0],y[0]);
         if (!w) continue;
-        if (h > 2) return false;
+        if (h > budget) return false;
         auto& r = dest.v[h];
 
         // Nothing uses the new root.
@@ -53,12 +65,12 @@ bool combine(const Legs& a, const Legs& b, bool free, bool owner, Legs& dest) {
         int path = free ? max(add(x[6],y[0]),add(x[0],y[6])) : 0;
         for (int k = 1; k <= 5; ++k) path = max(path,add(x[k],y[6-k]));
         if (path) {
-            if (h >= 2) return false;
+            if (h >= budget) return false;
             dest.v[h+1][0] = max(dest.v[h+1][0],path);
         }
     }
-    // Two directs plus two legs, or one direct plus three legs.
-    return dest.v[2][0] < 3 && dest.v[1][0] < 4;
+    // Full direct count plus two legs, or one fewer direct plus three legs.
+    return dest.v[budget][0] < 3 && dest.v[budget-1][0] < 4;
 }
 
 struct Sig {
@@ -66,8 +78,10 @@ struct Sig {
     // Exposed free marks at depth 0 or 1 for disjoint free triples.
     int exposed = 0;
     // W_0 - m_F. Here -1 means that no further test on the difference
-    // is needed, as it reached at least three in a descendant.
+    // is needed, as it exceeded budget in a descendant.
     int diff = 0;
+    // Promotion test only. Independent marked seven-path optimum.
+    int paths = 0, seven = 0;
     auto operator<=>(const Sig&) const = default;
 };
 
@@ -77,7 +91,7 @@ Sig packet(const Sig& a, const Sig& b, bool free, int gain, int blanks, int dual
     bool triple = ((a.exposed & 1) && (b.exposed & 1)) || (free && (both & 2));
     int diff = a.diff+b.diff+gain-triple;
     if (diff < 0) throw logic_error("negative packing difference");
-    if (diff >= 3) return {dual,blanks,0,-1};
+    if (diff > budget) return {dual,blanks,0,-1};
     int exposed = triple ? 0 : (((both<<1) | free) & 3);
     return {dual,blanks,exposed,diff};
 }
@@ -99,7 +113,7 @@ struct Test {
     Row empty;
 
     explicit Test(const Grammar& gram) : g(gram), tab(g.edges.size()) {
-        static_assert(lim == 3);
+        static_assert(((lim == 3 || lim == 9) && budget == 2) || (lim == 6 && budget == 1));
         for (int i : g.roots[2]) g.visit(i,used);
         empty.legs.v[0][0] = 1;
         tab[0][{}].push_back(empty);
@@ -119,16 +133,36 @@ struct Test {
         changed = false;
         const auto old = tab;
         for (int i : used) for (auto [t,x,y] : g.edges[i]) {
+#ifdef EASTERN_NINETEEN
+            // Cost three, C=2, k=0 and an acyclic component.
+            if (t == zero) {
+                if (!y) continue;
+                const auto& l = g.keys[x/step];
+                const auto& r = g.keys[y/step];
+                if (l.kind == 1 || r.kind == 1) continue;
+                int hits = (l.kind == 2 && !l.down) + (r.kind == 2 && !r.down)
+                          + g.keys[i/step].down;
+                if (hits != 1) continue;
+            }
+#endif
             bool free = t == freeMark;
             for (const auto& [a,L] : old[x]) for (const auto& [b,R] : old[y]) {
                 int blanks = a.blanks+b.blanks+(t == zero || t == hole);
-                if (blanks > 13 || a.dual+b.dual > 1) continue;
+                if (blanks > blankLimit || a.dual+b.dual > 1) continue;
                 for (int extra = 0; extra <= 1; ++extra) {
                     if (extra && (!free || x)) continue;
                     int dual = a.dual+b.dual+extra;
                     if (dual > 1) continue;
                     bool owner = t == ownerOnly || extra;
                     auto s = packet(a,b,free,g.keys[i/step].pack.gain,blanks,dual);
+                    if constexpr (lim != 3) {
+                        bool mark = free || owner;
+                        bool gain = across6(a.seven,b.seven) ||
+                            (mark && ((a.seven | b.seven) & 32));
+                        s.paths = a.paths+b.paths+gain;
+                        if (s.paths > budget+2) continue;
+                        s.seven = gain ? 0 : ((((a.seven | b.seven)<<1) | mark) & 63);
+                    }
                     for (const auto& l : L) for (const auto& r : R) {
                         if ((l.contacts & r.contacts & 1) || across6(l.contacts,r.contacts))
                             continue;
@@ -154,11 +188,16 @@ struct Test {
         }
         for (int i : g.roots[2]) for (const auto& [s,v] : tab[i]) {
             if (s.dual != 1) continue;
+#ifdef EASTERN_NINETEEN
+            if (s.blanks != 19 || g.keys[i/step].kind % 3 == 0) continue;
+#endif
             const auto& p = g.keys[i/step].pack;
             Packing root;
             if (!g.physical(freeMark,p,{},root)) throw logic_error("missing root");
             int diff = packet(s,{},true,root.gain,s.blanks,2).diff;
-            if (diff >= 0 && diff < 2) continue;
+            if (diff >= 0 && diff < budget) continue;
+            if constexpr (lim != 3)
+                if (s.paths + bool(s.seven & 32) > budget+2) continue;
             for (const auto& r : v) {
                 if (r.contacts & 34) continue;
                 Legs finalLegs;
@@ -168,7 +207,11 @@ struct Test {
         cout << "deficit " << lim << ", first states " << used.size()
              << ", transitions " << transitions << '\n';
         cout << "refined rows " << rows << ", transition checks " << checks
-             << ", surviving roots through 13 blanks " << roots << '\n';
+#ifdef EASTERN_NINETEEN
+             << ", surviving roots at 19 blanks " << roots << '\n';
+#else
+             << ", surviving roots through " << blankLimit << " blanks " << roots << '\n';
+#endif
         if (roots) throw logic_error("surviving root");
     }
 };

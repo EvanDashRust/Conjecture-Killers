@@ -69,3 +69,7 @@ I also considered forcing a dyadic weight using the binary cycle space and delet
 ## Joint estimate
 
 [Blend](parity/Blend.md) uses [SecondWitness](review/SecondWitness.md) through the count **before** its final addition of $E_y$ in Section 7. The acyclic double groups already charged against $E_y$ are handled separately. [SupplierShift](projection/SupplierShift.md) supplies the simultaneous changes at one length and the promotion test in a separate projection. [SeparatePacking](incidence/SeparatePacking.md) supplies strictness at one unit in mixed singles, and [IntervalCuts](review/IntervalCuts.md) the acyclic double estimates and the cost-two table of Section 2. The second-witness assignment is fixed throughout both projection comparisons.
+
+### Mixed groups at costs two and three
+
+[MixedPromotion](incidence/MixedPromotion.md) uses [SeparatePacking](incidence/SeparatePacking.md), [EqualityTree](incidence/EqualityTree.md), [IntervalCuts](review/IntervalCuts.md), and two refinements of the finite tree checks. [SevenGamma](incidence/SevenGamma.md) adds the consecutive-position test and the all-high choice at charged doubles to [Blend](parity/Blend.md). Its proof can be used independently of the later changes to the deletion candidates.

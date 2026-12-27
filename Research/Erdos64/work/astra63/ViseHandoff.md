@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## Full path partitions and a shorter local proof
+
+**27 December UTC.** [All edges](full_partition.md), [the free order series](forest_alphabet.md) and [the single marked arm](localized_true_core.md#a-large-successful-tag-requires-an-uncovered-bivalent). Replay `python -B` with check_full_partition.py, check_forest_alphabet.py and check_neutral_interval.py. See the [map](ViseClosure.md#collaborator-interfaces) for Vivian through 302. Clarence remains 83e9975, Eastern Front ac356e4. The next geometric question is whether even three different off-path labels can survive in a bounded cluster of failed branches. The parity nonvanishing step at one finite witness remains open.
+
 ## Exact terminal and closed parity tests
 
 **27 December UTC.** See [the map](ViseClosure.md#a-finite-parity-route-to-either-target), [the all-degree identity](forest_turns.md), [the alternate power paths](marked_distances.md) and [the finite exchanges](forest_exchange.md). From this folder run `python -B` separately on check_forest_turns.py, check_induced_forest.py, check_marked_distances.py, check_forest_exchange.py, check_support_quota.py and check_port_response.py. Keep the scripts together. These tests use actual graph orders. For the separate growing regime see [the localization checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/bd0c08a1f4f035c82b0fa65c629ae5c34e6e1873). The unrestricted question remains open.

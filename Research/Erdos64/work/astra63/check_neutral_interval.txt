@@ -1,0 +1,6 @@
+exact through paths 36078
+layouts 2591
+nonpath regions 10330
+one-sided regions 215
+three-site tests 162
+All interval tests passed

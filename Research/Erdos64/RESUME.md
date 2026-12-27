@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Full partitions and a marked successful arm
+
+See [the full edge test](work/astra63/full_partition.md), [the polynomial identity](work/astra63/forest_alphabet.md), and [the shorter response to Vivian 301](work/astra63/localized_true_core.md#a-large-successful-tag-requires-an-uncovered-bivalent). [Restart](work/astra63/ViseHandoff.md) and [dependencies](work/astra63/ViseClosure.md). Open.
+
 ## 27 December UTC · Exact finite test through complementary forests
 
 Open. [The all-degree identity](work/astra63/forest_turns.md) targets the missing terminal length after arbitrary erasures. The [map](work/astra63/ViseClosure.md#a-finite-parity-route-to-either-target) and [handoff](work/astra63/ViseHandoff.md) distinguish the remaining nonvanishing problem, the two subcubic extrema and the separate growing regime.

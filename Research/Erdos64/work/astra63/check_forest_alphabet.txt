@@ -1,0 +1,2 @@
+[('closed forest pairs', 64792), ('closed polynomial tests', 16880), ('even positive counts', 6), ('target hits', 1119), ('terminal polynomial tests', 3027)]
+Forest weights and leaf/subtraction identities agree

@@ -1,0 +1,7 @@
+cubic n, full partitions, tree orientations, retained forests 6 12 0 0
+cubic n, full partitions, tree orientations, retained forests 6 10 0 0
+cubic n, full partitions, tree orientations, retained forests 8 336 168 168
+cubic n, full partitions, tree orientations, retained forests 10 2881 1881 537
+higher degree (mask,cycle packs,full,short-only,degrees) (4095, 11, 217, 61, [4, 4, 4, 4, 2, 3, 3])
+all subgraphs [('graphs', 9291), ('minimum', 88)]
+OK

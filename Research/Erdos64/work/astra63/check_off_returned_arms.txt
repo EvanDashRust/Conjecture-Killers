@@ -1,0 +1,10 @@
+laminar families 514 charged gaps 48942
+tips 1 systems 2 two-sided cuts 0
+tips 2 systems 4 two-sided cuts 2
+tips 3 systems 10 two-sided cuts 8
+tips 4 systems 30 two-sided cuts 30
+tips 5 systems 104 two-sided cuts 128
+tips 6 systems 406 two-sided cuts 556
+tips 7 systems 1754 two-sided cuts 2680
+tips 8 systems 8280 two-sided cuts 13474
+OK

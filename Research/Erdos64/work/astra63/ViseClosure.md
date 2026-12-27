@@ -220,7 +220,9 @@ Under the preceding fixed-slot assumptions, with a genuine exterior return and *
 1. [Every long portion has a short ear](uniform_gap_ears.md), even after blocking earlier choices. [Rotations](rotation.md) would contradict a sparse set of all destinations. The [control with extra bivalents](rotation.md#a-dyadic-free-obstruction-to-eliminating-the-last-bin-by-order-alone) explains why ordering and dyadic exclusion by themselves do not eliminate reversed contacts.
 2. [Two aligned intervals](matched_rectangle.md), with [four individual outside returns](matched_rectangle.md#forcing-a-genuine-return-across-the-paired-section), have polynomially sparse losses and minimize the total physical length of a vertex-disjoint pair in either through matching. [Their mutual linkage rank](rectangle_rank.md) is polynomially smaller than B. In particular a sparse separator is available even though one label can still have many arrivals.
 
-The next task is a length estimate for **compatible pairs** with repeated labels. Four separate short paths need not contain an admissible pair. Even a proof excluding all these large physical gaps would concern the stated class and still require the later comparisons and a finite bridge.
+Four separate short paths need not contain an admissible pair. Use [the ordered-window and signed-growth result](paired_signed_index.md) instead. For \(k=\lfloor B^a\rfloor\) independent sections of scale h, their paired price sets \(E_i\) have signed size \(|rE_i-rE_i|\gtrsim h/\log^{202}(2B)\) at a fixed r. The [two actual labels](paired_two_label_count.md) and [restored choices](off_returned_arms.md) are treated separately. The [independent review](paired_section_audit.md) checks these steps.
+
+The next issue is a bounded common step and an appropriate closing residue. A large signed set need not itself be a true passage. Even an exclusion of all these large physical gaps would concern the stated class and still require the later comparisons and a finite bridge.
 
 ### The leading implication now needs only one large rigid skeleton
 

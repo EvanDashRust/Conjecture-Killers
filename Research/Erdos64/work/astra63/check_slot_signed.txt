@@ -1,0 +1,7 @@
+interval, lead, and exact-core costs OK
+charged S menus [[64, 72], [126, 126], [192, 200]] [[1024, 1152], [1792, 1792], [1856, 1856], [1916, 1916], [1919, 1919], [1984, 1984], [2046, 2046], [3072, 3200]]
+small,small pair shifts hitting through +9 [-4, -3, -2, -1, 0, 4]
+large,large pair shifts hitting through +9 [-4, -3, -2, -1, 0, 4]
+small,large pair shifts hitting through +9 [-4, -3, -2, -1, 0, 3, 6]
+decorated opposite poles 3 6404 2174 all shifts 0..5 hit
+finite part of mixed ring checks 2173 multisets and 205624 offsets

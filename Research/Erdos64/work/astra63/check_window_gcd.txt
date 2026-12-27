@@ -1,0 +1,13 @@
+local windows and residue steps 729
+power residue thresholds for gcd 1 through 96 OK
+grid gcd 1 advances 1 2 step tested 2 after doubling
+grid gcd 2 advances 2 4 step tested 4 after doubling
+grid gcd 3 advances 3 6 step tested 6 after doubling
+grid gcd 4 advances 4 8 step tested 8 after doubling
+grid gcd 8 advances 8 16 step tested 16 after doubling
+grid gcd 12 advances 12 24 step tested 24 after doubling
+grid gcd 16 advances 16 32 step tested 32 after doubling
+exceptional collision checks 280
+physical nested approach checks 230
+shift threshold arithmetic OK
+OK

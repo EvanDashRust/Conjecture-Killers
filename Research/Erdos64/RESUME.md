@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Signed growth for actual paired prices
+
+Open. [The index](work/astra63/paired_signed_index.md) links the ordered windows, the signed-sets proof and its finite checks. [The restart notes](work/astra63/ViseHandoff.md) distinguish the two physical contact counts from ordinary interpolation.
+
 ## 27 December UTC · Sparse rank between two usable rails
 
 Open. [The gap extraction](work/astra63/ViseClosure.md#a-pair-of-actual-rails-forced-by-a-large-price-gap) supplies a minimum pair with genuine physical returns and a small vertex separator. [The handoff](work/astra63/ViseHandoff.md) lists the price and compatibility issues. Do not combine the separate short routes without a disjointness argument.

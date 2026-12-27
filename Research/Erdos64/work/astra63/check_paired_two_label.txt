@@ -1,0 +1,3 @@
+compatible four-rung arithmetic trials 243
+unequal exit trials 10000
+sorting traversals 750 [('4', 10869), ('misplaced', 2451), ('y', 12321), ('z', 10660)]

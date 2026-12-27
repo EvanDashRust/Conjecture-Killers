@@ -1,0 +1,3 @@
+three-contact classifications by order and entry count [((1, 1), 1), ((2, 2), 2), ((3, 1), 6), ((3, 2), 12), ((4, 1), 96), ((4, 2), 360), ((5, 1), 4920), ((5, 2), 19440)]
+through-pair and J-only substitutions 450 cases 9
+OK

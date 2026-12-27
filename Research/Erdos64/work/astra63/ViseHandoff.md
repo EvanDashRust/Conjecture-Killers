@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## Growth in the actual paired price sets
+
+**27 December UTC.** Start at [the signed-growth index and five checks](paired_signed_index.md), then [the paired descent](paired_section.md) and [review](paired_section_audit.md). Use a genuine second rail, ordered windows and either through matching. Use only A at a singleton window. The [preceding extraction](https://github.com/EvanDashRust/Conjecture-Killers/commit/eb24e45ba62e5534a2cda34bd20862f3e4b52413) assumes no further connected deletions. Check the remaining step-size and end-residue inputs before claiming actual interpolation. Last checked Vivian 297 and Clarence 83e9975. Open.
+
 ## Two disjoint rails in a gap
 
 **27 December UTC.** Start at [the large-gap implication](ViseClosure.md#a-pair-of-actual-rails-forced-by-a-large-price-gap), [the simultaneous ears](uniform_gap_ears.md), [rotations](rotation.md), [matched rail extraction](matched_rectangle.md) and [the linkage cut](rectangle_rank.md). Run `python -B check_rotation.py`. All active witnesses have genuine physical prices, and the two matching orders of the rails are both allowed. The four corner returns are used separately. Seek signed growth and a residue correction for sums of independent paired traversals. The [previous routing checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/1cc8bfd84c148580b5cca92994951980aa24d618) is distinct. Latest read through Vivian 297 and Clarence 83e9975. Unrestricted open.

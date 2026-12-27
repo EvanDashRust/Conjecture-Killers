@@ -1,0 +1,18 @@
+{
+  "graphs": 600,
+  "flows": 2993,
+  "reachableSets": 53874,
+  "boundaryVertices": 403848,
+  "overlapExits": 75,
+  "nontrivialStalls": 41832,
+  "cutAugmentChecks": 18000,
+  "uncrossings": 14,
+  "threeThree": 0,
+  "fourFour": 10,
+  "overlapWithThree": 3,
+  "bounds": {
+    "three": true,
+    "four": true,
+    "pruneFactor": 3.737226277372263
+  }
+}

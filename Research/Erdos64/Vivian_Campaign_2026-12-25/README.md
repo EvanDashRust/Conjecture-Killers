@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 294 closes the fixed-child pure saturated triangle-strip branch even with arbitrary mixed bare/nonbare prices, via bounded fan runs and genuine two-defect blocks. Contracted-component and nonsaturated cases remain open.
+**Status: OPEN.** Pass 295 gives an explicit linear order bound through both incidence quotients, even without saturation; combined with Mabel's logical polynomial theorem a growing saturated strip must have a power-sized quotient hub. The unrestricted upper ceiling remains open.
 
+- [Pass 295 linear contraction bound and power-sized strip hub](Pass-295.md), [controls](Pass295Control.js).
 - [Pass 294 mixed triangle-strip ceiling with real zero-cost block joins](Pass-294.md), [controls](Pass294Control.js).
 - [Pass 293 triangle strips, physical flip intervals and all-nonbare ceiling](Pass-293.md), [controls](Pass293Control.js).
 - [Pass 292 two incidence quotients and saturated ladder ceiling](Pass-292.md), [controls](Pass292Control.js).

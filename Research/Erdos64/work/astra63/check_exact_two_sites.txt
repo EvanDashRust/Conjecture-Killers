@@ -1,0 +1,5 @@
+lead and terminal-incidence assignments 1372
+no bivalent 784 one bivalent 588
+largest ladder order 29
+crossing cycles compared in each realization 139944
+all six arm pairs, lengths and multiplicities agree

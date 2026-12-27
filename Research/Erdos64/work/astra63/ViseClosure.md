@@ -302,6 +302,14 @@ The branch is the genuine bivalent case. Here k counts **distinct** high sites, 
 
 An actual upper bound on the genuine-defect branch would require a contradiction or uniform control of every surviving term, with numbers that permit closure below the threshold. The tests so far allow the high-site and branching alternatives and allow long strings to have sufficiently long ordinary returns.
 
+## Localized return cores with physical slots
+
+With fixed data, [Vivian 300](https://github.com/EvanDashRust/Conjecture-Killers/blob/1fac276d756d51e85ad6ef4f20dad640f182f633/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-300.md) gives a physical local law for a localized logical return core. [The transfer](localized_true_core.md) now forces a sparse recut and linearly many private bounded approaches to individually failed attachments. Every failed block is bare, and every route to a terminal failure has diverging total logical circumference counting bridges as one. Bounded successful sides are paid by restoring their actual order. Even a visible unbounded successful side needs a bivalent with no successful or direct decoration somewhere in that connected law.
+
+The key finite comparison is [the two-site tree](exact_two_sites.md), which excludes even a single W on an exact parallel hexagon. The remaining steps use [nonneutral ears and joint folds](true_slot_patterns.md). For deep failures [two adjustable contacts](true_slot_mixed_entry.md) and [direct contact pairs](true_slot_contacts.md) are already constrained. A rigid end paired with a large W still requires care. The [six-site word](failed_contact_word.md) defeats particular price tests only with the degree condition relaxed. It is no physical obstruction to a proof.
+
+Excluding both large failed bare blocks and long failed bridge trees would therefore rule out localization at these fixed data. This use of sparse recuts depends on an unbounded comparison regime. It supplies neither a uniform degree bound nor a finite threshold for N.
+
 ## The smallest remaining implications in this approach
 
 | Input now available | Needed to turn it into a contradiction | Status or adverse example |

@@ -1,0 +1,19 @@
+length, #words, least excess, example
+1 1 -1 -
+2 3 -2 W
+3 8 -1 WD
+4 16 -2 WDW
+5 30 -1 WDWV
+6 56 0 WDWVD
+7 108 -1 WDWVDW
+8 195 0 WDWVDWV
+9 320 1 WDWVDDWV
+10 523 2 WDWVDDWVD
+11 927 1 WDWVDDWVDW
+12 1653 2 WDWVDDWVDWV
+13 2787 3 WDWVDDWVDDWV
+14 4731 2 WDWVDVWVDWVDW
+15 8452 3 WDWVDDWVDDWVDW
+16 14463 4 WDWVDDWVDDWVDWV
+The 15-letter gain and each remainder were checked.
+g=16 survivors after local words, physical powers, repeated equal arms, repeated arbitrary arms: [2764, 57, 12, 0]

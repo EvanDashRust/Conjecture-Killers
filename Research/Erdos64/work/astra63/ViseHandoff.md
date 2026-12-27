@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## What a localized return core now forces
+
+**27 December UTC.** Start with [the new implication](localized_true_core.md#statement), [the map](ViseClosure.md#localized-return-cores-with-physical-slots) and [the exact comparison](exact_two_sites.md). Run `python -B` on check_exact_two_sites.py, check_true_slot_contacts.py and check_failed_contact_word.py. The last has a deliberate degree relaxation. The application of Vivian 300 requires core localization. The remaining failure search concerns bare blocks and deep bridge trees, including true slots at terminal exits. Last fetched Vivian 1fac276, Clarence 83e9975 and Eastern Front 9997402. Preserve the different minima in applying their bounds. The [finite reassembly checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/a88a3a07d6869b4ec5ecda0fccc0228ea1facd23) remains independent.
+
 ## Finite reassembly with remote split positions
 
 **27 December UTC.** Use [the interface map](ViseClosure.md#exact-reassembly-in-a-proper-support), [construction](series_interfaces.md), [changes in price](series_prices.md), [rank obstruction](intact_rank.md) and [decision procedure](profile_decision.md). The assumed intact pieces and every-cycle preservation are decisive restrictions. Use `python -B` on check_series_interfaces.py, check_series_prices.py, check_physical_turn_limit.py, check_intact_rank.py and check_class_switch.py from this directory. The [earlier gate checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/5620519cad6256aac10451109c034244b1b9e6c6) and Vivian 300 direct the parallel attack on actual contacts. Last checked Clarence 83e9975 and Eastern Front 34692a0. Open.

@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · A necessary failure after localization
+
+Under fixed true-slot data, [the new theorem](work/astra63/localized_true_core.md) applies Vivian 300 and [a new two-site comparison](work/astra63/exact_two_sites.md). The [map](work/astra63/ViseClosure.md#localized-return-cores-with-physical-slots) and [handoff](work/astra63/ViseHandoff.md) distinguish the asymptotic condition from finite N. Open.
+
 ## 27 December UTC · Extra positions for finite reductions
 
 Open. [The series calculation](work/astra63/series_interfaces.md) gives an exact bivalent budget on every selected support of the stated type. [The map](work/astra63/ViseClosure.md#exact-reassembly-in-a-proper-support) and [the handoff](work/astra63/ViseHandoff.md) include a new proper-support test, obstruction and verification instructions.

@@ -1,0 +1,30 @@
+=== PART 1: ZERO-FREE-COLUMN F2 CHEVALLEY-WARNING AT N_EG (420 TIGHT GRAPHS) ===
+  PASSED 420/420! nU_hist={6: 146, 7: 139, 8: 135}, max_raw_d_U(w)=5, max_deg(K0)=4, all_bivalents_0=420/420
+
+=== PART 2: ONE-FREE-COLUMN F2 CHEVALLEY-WARNING AT |U|<=N_EG/2 (200 TIGHT GRAPHS) ===
+  PASSED 200/200! biv_hist={0: 139, 1: 61}, pruned_u1_count=20
+
+=== PART 3: EXACT COMPARISON & UPGRADE VS ASTRA 47aaf14 branch_thinning.md eq. (1) ===
+  Algebraic check PASSED:
+    ASTRA (branch_thinning eq.1, d_B<=3): m_2 + 2 m_3 <= 3|A| - 6
+    CW-1  (|A| <= N_EG/2, ANY d_B):       m_2 + 2 m_{>=3} <= 2|A| - 2  (beats ASTRA for ALL |A|>=5; 1.5x tighter asymp!)
+    CW-0  (ALL proper A, ANY d_B):        m_2 + 2 m_{>=3} <= 2|A|      (beats ASTRA for ALL |A|>=7 with NO |A|<=N/2 cap!)
+  PASSED 320/320 algebraic/combinatorial comparison tests (m_2+m_3 strictly tighter than 2|A|-3 in 305; m1+m3>=4+excess checked in 320).
+
+=== PART 4: QUADRATIC-TO-LINEAR UPGRADE OF VIVIAN PASS 262 §3 (small_weak_contact_pocket) ===
+  4A PASSED: 400/400 exact checks of |V| = u + a2 + a3 <= 2u - 1 + floor(a2 / 2).
+  4B PASSED: 320/320 2-core leaf-peeling checks (forced-leaf cases peeled=120).
+  4C PASSED: Certified M >= 32 + CW-1 + 2-core peeling => 1 <= u <= 15 forces a_1 + a_2 >= 3!
+
+  4D: Max pocket size u with forced >=2 weak exterior labels (a_1 + a_2 >= 2):
+      N_EG |  Vivian 262 (quad) |  Our CW-1 (linear) | Gain Factor
+        41 |                  8 |                 10 |       1.25x
+       100 |                 15 |                 25 |       1.67x
+      1000 |                 52 |                250 |       4.81x
+      2222 |                 79 |                556 |       7.04x
+      5621 |                127 |               1405 |      11.06x
+
+  Also Corollary A (a_1 + a_2 >= 1): ALL 1 <= u <= floor(N_EG/2) (e.g. u <= 2810 at N_EG=5621).
+  Also Corollary C (a_1 + a_2 >= 3): ALL 1 <= u <= 15 (using certified M >= 32; 2u <= 30 < 32).
+
+ALL ASSERTIONS PASSED!

@@ -1,0 +1,71 @@
+=== PHASE 11 STEP 3B (REVISED): CERTIFIED GENERAL GIRTH-g NONBACKTRACKING SPECTRAL THEOREM ===
+Elementary Lemma (3 lines): In any simple graph of girth g, every closed NB walk of
+  length L < 2g is a simple cycle. (Cutting at a repeated vertex splits W into two
+  internally NB closed walks, one of length < g spanning a tree -> internal backtrack.)
+Eigenvalue bounds (connected subcubic delta>=2, |V|=n, d2 deg-2 vertices, d2 < n):
+  - Trivial eigenvalues: (n-d2)/2 of +1 and (n-d2)/2 of -1.
+  - Perron root rho in [2 - d2/n, 2] (since 1^T(mu^2 I - mu A + D - I)1 = n(mu-1)(mu-(2-d2/n)));
+    bipartite also has -rho.
+  - All remaining 2(n-1) [bip] or 2n-1 [gen] Ihara-Bass roots lie in {|z|<=sqrt(2)} U [-2,-sqrt(2)] U [sqrt(2),2].
+  - Certified by exact Fraction Chebyshev T_{2m}(cos theta) + degree-3 Taylor branch-and-bound.
+
+=== 1. CERTIFIED C16-FORCING BOUNDS (exact Fraction) ===
+
+[Girth>=10 bip 3-reg (d2=0)]
+  Baseline Q(z)=z^16:             range=256, M_ub=256.0190, Q(1)=1.00, lb_rho=65536.00
+  Optimized Q=z^16+(6)z^8+(0)z^6+(0)z^4+(0)z^2:
+    CERTIFIED valid range=260 (float est=262.49), M_ub=260.5096, Q(1)=7.0000, Q(2)=67072.00, lb_rho=67072.00
+    lb_circ=-260.5096, lb_real=306.3354, subdiv_pops=(623, 10), LHS(n_max+2)=-7.99
+
+[Girth>=10 bip k2_1_1 (d2=4)]
+  Baseline Q(z)=z^16:             range=(12, 222), M_ub=256.0190, Q(1)=1.00, lb_rho=56701.58
+  Optimized Q=z^16+(6)z^8+(0)z^6+(0)z^4+(0)z^2:
+    CERTIFIED valid range=(12, 226) (float est=225.73), M_ub=260.5096, Q(1)=7.0000, Q(2)=67072.00, lb_rho=58278.30
+    lb_circ=-260.5096, lb_real=306.3354, subdiv_pops=(623, 10), LHS(n_max+2)=-2.39
+
+[Girth>=10 bip k3 (d2=6)]
+  Baseline Q(z)=z^16:             range=(20, 202), M_ub=256.0190, Q(1)=1.00, lb_rho=51583.07
+  Optimized Q=z^16+(6)z^8+(0)z^6+(0)z^4+(0)z^2:
+    CERTIFIED valid range=(20, 208) (float est=204.26), M_ub=260.5096, Q(1)=7.0000, Q(2)=67072.00, lb_rho=53310.62
+    lb_circ=-260.5096, lb_real=306.3354, subdiv_pops=(623, 10), LHS(n_max+2)=-608.81
+
+[Girth>=10 bip apex44 (d2=8)]
+  Baseline Q(z)=z^16:             range=(34, 180), M_ub=256.0190, Q(1)=1.00, lb_rho=45742.77
+  Optimized Q=z^16+(6)z^8+(0)z^6+(0)z^4+(0)z^2:
+    CERTIFIED valid range=(32, 186) (float est=180.41), M_ub=260.5096, Q(1)=7.0000, Q(2)=67072.00, lb_rho=47573.11
+    lb_circ=-260.5096, lb_real=306.3354, subdiv_pops=(623, 10), LHS(n_max+2)=-672.64
+
+[Girth>=9  gen 3-reg (d2=0)]
+  Baseline Q(z)=z^16:             range=128, M_ub=256.0190, Q(1)=1.00, lb_rho=65536.00
+  Optimized Q=z^16+(6)z^8+(0)z^6+(0)z^4+(0)z^2:
+    CERTIFIED valid range=130 (float est=131.25), M_ub=260.5096, Q(1)=7.0000, Q(2)=67072.00, lb_rho=67072.00
+    lb_circ=-260.5096, lb_real=306.3354, subdiv_pops=(623, 10), LHS(n_max+2)=-518.02
+
+[Girth>=9  gen 2-def (d2=2)]
+  Baseline Q(z)=z^16:             range=(6, 110), M_ub=256.0190, Q(1)=1.00, lb_rho=56626.65
+  Optimized Q=z^16+(6)z^8+(0)z^6+(0)z^4+(0)z^2:
+    CERTIFIED valid range=(6, 112) (float est=113.64), M_ub=260.5096, Q(1)=7.0000, Q(2)=67072.00, lb_rho=58204.92
+    lb_circ=-260.5096, lb_real=306.3354, subdiv_pops=(623, 10), LHS(n_max+2)=-1.19
+
+[Girth>=9  gen d2=4]
+  Baseline Q(z)=z^16:             range=(18, 90), M_ub=256.0190, Q(1)=1.00, lb_rho=45742.77
+  Optimized Q=z^16+(6)z^8+(0)z^6+(0)z^4+(0)z^2:
+    CERTIFIED valid range=(16, 92) (float est=93.86), M_ub=260.5096, Q(1)=7.0000, Q(2)=67072.00, lb_rho=47394.06
+    lb_circ=-260.5096, lb_real=306.3354, subdiv_pops=(623, 10), LHS(n_max+2)=-336.32
+
+=== 2. HIGHER DYADIC SCALES: EXACT Q(z) = z^{2^k} (d2 = 0, ZERO non-simple NB walks for g >= 2^{k-1}+1) ===
+  C_16: gen (g>= 9) N_max =          128 (lim=128.7515) | bip (g>=10) N_max =          256 (lim=257.5029)
+  C_32: gen (g>=17) N_max =        32768 (lim=32768.7500) | bip (g>=18) N_max =        65536 (lim=65537.5000)
+  C_64: gen (g>=33) N_max =   2147483648 (lim=2147483648.7500) | bip (g>=34) N_max =   4294967296 (lim=4294967297.5000)
+
+=== 3. ARBITRARY-GIRTH (>=6) REAL-GRAPH CHECK & OBSTRUCTION NOTE ===
+  Loaded 7 real {C4,C8}-free cubic bip graphs from nb16_meta.json.
+  OK cubic_bip_n42_0   : n=42 #C6=21 tr16=130368 >= lb= 113076.2 | ns/n= 1312.0 (2Q(2)/(ns/n+2M-Q1)= 73.5)
+  OK cubic_bip_n42_1   : n=42 #C6=21 tr16=131040 >= lb= 113076.2 | ns/n= 1152.0 (2Q(2)/(ns/n+2M-Q1)= 80.5)
+  OK cubic_bip_n42_2   : n=42 #C6=21 tr16=131040 >= lb= 113076.2 | ns/n= 1152.0 (2Q(2)/(ns/n+2M-Q1)= 80.5)
+  OK cubic_bip_n42_3   : n=42 #C6=21 tr16=131040 >= lb= 113076.2 | ns/n= 1152.0 (2Q(2)/(ns/n+2M-Q1)= 80.5)
+  OK cubic_bip_n48_0   : n=48 #C6=24 tr16=128736 >= lb= 109992.1 | ns/n=  992.0 (2Q(2)/(ns/n+2M-Q1)= 89.1)
+  OK cubic_bip_n60_0   : n=60 #C6=22 tr16=132128 >= lb= 103823.9 | ns/n=  628.8 (2Q(2)/(ns/n+2M-Q1)=117.4)
+  OK cubic_bip_n60_1   : n=60 #C6=25 tr16=132736 >= lb= 103823.9 | ns/n=  731.2 (2Q(2)/(ns/n+2M-Q1)=107.7)
+
+ALL ASSERTIONS PASSED!

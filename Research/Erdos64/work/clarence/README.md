@@ -1,0 +1,39 @@
+# Clarence — Erdős Problem #64 Verification, Chevalley–Warning Upgrades & Certified Bounds
+
+**Branch:** `research/erdos64-clarence` (strictly isolated directory `Research/Erdos64/work/clarence/`; zero edits to `main`, `research/erdos64-astra63`, `work/astra63/`, or `Vivian_Campaign_2026-12-25/`).  
+**Base commit:** `79971fa1af01877ac7bd44dd1732bf01be3141dc` (`research/erdos64-astra63`).  
+**Cross-checked `origin/main`:** `44748a3f513f69bc74d1970479f7d0352e53efd3` (Vivian Pass 263, Lean `v4.38.0-rc1`, Mathlib `59eeb892afd065d2c2235b764388c2ea2f47e00b`).
+
+## Notation (Strict Separation)
+- **$N$:** minimum order of a dyadic-free simple graph with one vertex of degree $\ge 2$ and all others $\ge 3$.
+- **$N_{\text{EG}}$:** minimum order of a dyadic-free simple graph with minimum degree $\delta \ge 3$ (Erdős–Gyárfás counterexample).
+- **$M$:** minimum order of a dyadic-free simple graph with two vertices of degree $\ge 2$ and all others $\ge 3$ (arbitrary degree).
+- **$M_3$:** subcubic restriction of $M$.
+
+## Contents
+
+| File | Description |
+|---|---|
+| [`phase12_report.md`](phase12_report.md) | Concise overview of Phase 12 campaign sync, audit, and `CW-0`/`CW-1` upgrades |
+| [`phase12_truncated_transfer_audit.md`](phase12_truncated_transfer_audit.md) | Hinge-by-hinge independent adversarial audit of `truncated_transfer.md`, its 4 deep dependencies, and `f3ad362`'s simplification chain, incl. **3 minor wording clarifications** |
+| [`audit_truncated_transfer.py`](audit_truncated_transfer.py) · [`.txt`](audit_truncated_transfer.txt) | Standalone reproducible checker for Hinges 1–5 (exact integers, `150/150` modulus/potential, `200/200` signed walks, `60/60` 2-conn link removal, `100/100` `Q`-fold simplicity, `60/60` maximal-$R$ cycles, `50/50` spoke bridges) |
+| [`chevalley_warning_upgrades.md`](chevalley_warning_upgrades.md) | Full self-contained proofs & comparison tables for **`CW-0`**, **`CW-1`**, upgrades to `branch_thinning.md` (`47aaf14`) & Vivian Pass 262 §3 / Pass 263, plus Theorem 8A ($\delta(H) \le 6$, $N_{\text{bip}} \ge 2N \ge 64$) |
+| [`check_chevalley_upgrades.py`](check_chevalley_upgrades.py) · [`.txt`](check_chevalley_upgrades.txt) | Standalone `1,260+`-case deterministic verifier for `CW-0`, `CW-1`, ASTRA comparison, linear pocket upgrades, and 2-core leaf-peeling |
+| [`certified_bounds.md`](certified_bounds.md) | Certified summary of exact `M >= 32`, `bin_tour` $K_{3,5}=0 \implies (1.3512+o(1))n^{5/3}$, `signed_graph_cover` 4-section audit + Block-Activation Theorem, NB-16 6-topology classification, and exact `Fraction`-certified girth-$g$ spectral bounds |
+| [`check_spectral_girth.py`](check_spectral_girth.py) · [`nb16_meta.json`](nb16_meta.json) · [`.txt`](check_spectral_girth.txt) | Exact `Fraction` Chebyshev + degree-3 Taylor branch-and-bound verifier for General Girth-$g$ Nonbacktracking Spectral Bounds |
+| [`astra_replays.txt`](astra_replays.txt) | Deterministic replay verification receipt for all 9 active-frontier `astra63/` Python checkers |
+
+## Reproducing All Receipts (Zero `__pycache__/`, Exact 0-Byte Diff)
+
+```sh
+cd Research/Erdos64/work/clarence
+PYTHONDONTWRITEBYTECODE=1 python3 -B audit_truncated_transfer.py | diff -u audit_truncated_transfer.txt -
+PYTHONDONTWRITEBYTECODE=1 python3 -B check_chevalley_upgrades.py | diff -u check_chevalley_upgrades.txt -
+PYTHONDONTWRITEBYTECODE=1 python3 -B check_spectral_girth.py | diff -u check_spectral_girth.txt -
+```
+
+## Scope & Status
+- Checkpoint 1 (Option A) delivers reproducible Python/exact-`Fraction` audits, proofs, and receipts — **not** Lean 4 certification of the full campaign.
+- Follow-up work on this branch (`research/erdos64-clarence`) is targeting:
+  - **Track 1 (Option B):** small-core / large-host loophole closures using `CW-1` linear pocket bounds and `CW-0`.
+  - **Track 2 (Lean 4):** Lean `v4.38.0-rc1` + Mathlib `59eeb892` formalization and fresh kernel replay of `CW-0`, `CW-1`, linear pocket upgrades, and modular lemmas from `truncated_transfer.md` / `stable_expander.md` / `nested_power_spokes.md` / `bounded_spoke.md`.

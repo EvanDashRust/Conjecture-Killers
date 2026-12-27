@@ -1,0 +1,22 @@
+ASTRA 6.3 active-frontier checker replays (PYTHONDONTWRITEBYTECODE=1 python3 -B)
+Base HEAD: 79971fa1af01877ac7bd44dd1732bf01be3141dc
+
+1. check_branch_thinning.py      EXIT=0  DIFF=EXACT (0-byte)
+2. check_truncated_transfer.py   EXIT=0  DIFF=EXACT (0-byte)
+3. check_stable_expander.py      EXIT=0  IDENTICAL COUNTS (only header Python 3.14.7 vs 3.12.16)
+   K4 slot systems 4496 physical paths 185280 lifted cycle totals 213504
+   nested skeleton tests 20000 strict increases 236
+   three-connected labelled graphs 1795 edge pairs 99180 independent pairs robust 42378 one-site failures 1650
+4. nested_spoke_check.py         EXIT=0  DIFF=EXACT (0-byte)
+5. check_three_bank_margin.py    EXIT=0  DIFF=EXACT (0-byte)
+6. check_three_bank_width.py     EXIT=0  DIFF=EXACT (0-byte)
+7. check_three_bank_loss.py      EXIT=0  DIFF=EXACT (0-byte)
+8. check_trunc_review.py         EXIT=0  DIFF=EXACT (0-byte)
+9. check_modular_blocks.py       EXIT=0  DIFF=EXACT (0-byte) [79971fa]
+   3 square-free 2-connected fixtures 1 forbidden-target tests 6
+   4 square-free 2-connected fixtures 0 forbidden-target tests 0
+   5 square-free 2-connected fixtures 12 forbidden-target tests 240
+   6 square-free 2-connected fixtures 420 forbidden-target tests 6120
+   Lift through the joint [2, 3, 5, 6] outside 3 whole [5, 6, 7, 8, 9, 10, 11, 12, 13]
+
+Result: 9/9 passed (8/9 exact 0-byte diff, 1/9 Python version header diff only).

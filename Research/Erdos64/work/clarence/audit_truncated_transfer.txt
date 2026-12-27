@@ -1,0 +1,19 @@
+=== HINGE 1: truncated_transfer.md & trunc_review.md ARITHMETIC ===
+  PASSED: All exact arithmetic thresholds, monotonicity, L^330/334, H<=5618, M<=256, 11 powers!
+
+=== HINGE 2: stable_expander.md MODULUS H & POTENTIAL 2*phi=0 ===
+  PASSED 150/150 bipartite & non-bipartite 3-connected skeletons (2*phi=0, rep-indep, path telescoping)!
+
+=== HINGE 3: prescribed_anchors.md EXPONENT & BUDGET AUDIT ===
+  PASSED: All exponent hierarchy checks + 200/200 signed-walk <= 2*max_v + 2 checks!
+
+=== HINGE 4: outside_residues.md TWO-LINK 2-CONNECTIVITY TEST ===
+  PASSED 60/60 3-connected skeletons (incl. 30 prism necklaces with 3-vertex cuts): max bad f per e = 3!
+  Confirmed: 3-connectivity of T is essential (removing 2 edges from C6 disconnects it).
+
+=== HINGE 5: nested_power_spokes.md & bounded_spoke.md AUDIT ===
+  PASSED 100/100 Q-fold simplicity & doubled-cycle vertex-simplicity tests!
+  PASSED 60/60 bounded_spoke.md line 17 maximal-R cycle checks (all C sites see R, 2w=0 mod H, w>=g)!
+  PASSED 50/50 spoke-bridged x1->y2 path simplicity & exact length |P|+2a checks!
+
+ALL HINGE 1-5 CHECKS PASSED!

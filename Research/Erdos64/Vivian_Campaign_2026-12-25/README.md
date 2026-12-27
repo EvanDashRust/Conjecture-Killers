@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof or counterexample. Pass 259 closes the large-cubic minimum-cardinality truncated-degree core ceiling in Lean: an absolute N exists such that a finite simple two-edge-connected cubic host with a minimal qualifying core of size at least N has a power-of-two cycle. No girth assumption. Fresh kernel replay: 24,645 declarations. N bounds the qualifying core, not the order of every cubic host; small cores, bridges, arbitrary degrees and unrestricted #64 remain open.
+**Status: OPEN.** No unrestricted proof or counterexample. Pass 260 extends the large-core proof to arbitrary-degree hosts containing a fixed positive density of deep cubic vertices (under the stated local low-cut exclusion). In an order-minimum unrestricted counterexample above 2222, sufficiently large minimum cores must have linearly many high INTERNAL-degree incidences; in particular they cannot be subcubic. Fresh kernel replay: 25,367 declarations. High-degree-rich and small-core cases remain open.
 
+- [Pass 260 arbitrary-degree deep cubic ceiling and internal high-degree obstruction](Pass-260.md), [Lean source and replay](Lean260/).
 - [Pass 259 numerical addendum: sparse threshold 2452 and expansion 1/1225](Pass-259-Numerical-Addendum.md).
 - [Pass 259 addendum: explicit 2222 low-cut alternative and cubic expander host ceiling](Pass-259-Addendum.md), [Lean source and replay](Lean259-Addendum/).
 - [Pass 259 large-cubic minimal-core ceiling (Lean-verified theorem)](Pass-259.md), [Lean source and replay](Lean259/).

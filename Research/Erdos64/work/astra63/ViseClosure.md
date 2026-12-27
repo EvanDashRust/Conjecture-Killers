@@ -71,6 +71,14 @@ The following updates supersede the earlier statements that only noneffective co
 
 A completed search excluding every M through the computed bound would prove the conjecture. A two-defect witness would still require resolving N. The present program is not practically sized. In parallel pursue an exact finite descent on the two-terminal regions, using real exterior prices and the possible defect.
 
+## Recursive finite comparison through every two-terminal piece
+
+At the actual N with a bivalent q, [the connector theorem](rigid_connector_budget.md) starts with **all of \(H-q\)**. Each node splits in series or parallel or gives a simple 3-connected graph opened at one distinguished edge, with a finite series of real two-terminal children on each other edge. The signed comparison records the price of every join. All joins on a string incident to a terminal must be unit edges. The other strings where an identification is possible, together with the sites already high in the skeleton, induce a star forest. A subset retaining enough independent degree contributions would be a strict descent by the Hall test. The [layout controls](check_rigid_connector.txt) use small structural examples.
+
+[Pass 284](https://github.com/EvanDashRust/Conjecture-Killers/blob/947e363c22834c26f54d146acd1336c4d720453b/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-284.md) independently normalizes whole slots and proves a ring inequality. Counting all internal joins extends that test. At N the [distinct-anchor cost](rigid_connector_budget.md#distinct-anchor-costs-without-a-bound-on-the-slot-orders) gives at most two common neighbors at a triple, even with different menus and no slot-order bound. [Pass 283](https://github.com/EvanDashRust/Conjecture-Killers/blob/a4c3323e4aea36e48238e7338bfb3b672f11a190/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-283.md) gives sparse recursive separators, allowing the matched pieces to be balanced between true separated regions.
+
+For the original minimum, [the forest of shores](shore_forest.md) uses a further degree-square tie-break to normalize the high sites. See [the central block](shore_centre.md), [simultaneous contractions](shore_contraction.md), [the full family of links](shore_links.md), and [repeated identical chambers](identical_shores.md). Their [finite control](check_shore_identities.txt) tests the need for a single visit to each identified class. In the signed comparisons the forced dyadic can still occur on different circuits for different choices. The separate series, parallel and unbounded-depth obstacles remain. These are written results.
+
 ## The smallest remaining implications in this approach
 
 | Input now available | Needed to turn it into a contradiction | Status or adverse example |

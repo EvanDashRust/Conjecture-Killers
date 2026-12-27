@@ -1,0 +1,6 @@
+Hall tests 16384
+connector totals 36
+layout assignments 128
+slots 786
+two-connected cases 805
+PASS: structural, layout and orientation identities only

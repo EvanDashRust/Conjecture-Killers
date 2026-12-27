@@ -1,0 +1,2 @@
+all 27 star assignments matched; ignoring privacy changes 19
+small integer sumset and fringe tests 25428

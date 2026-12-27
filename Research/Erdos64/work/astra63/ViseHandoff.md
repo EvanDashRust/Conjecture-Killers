@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## Recursive two-terminal accounting
+
+**27 December UTC.** The [live proof map](ViseClosure.md#recursive-finite-comparison-through-every-two-terminal-piece) now links the [recursive connector budget](rigid_connector_budget.md) and the [simultaneous shore reductions](shore_links.md). Check the signed comparisons inside a terminal string and the independent star and Hall tests before simplifying the graph. The whole exterior is still needed for an exact physical cycle. The [upper-certificate search](effective_embedded_loss.md) is at M, remains unevaluated, and has not decided N. Vivian read through [284](https://github.com/EvanDashRust/Conjecture-Killers/blob/947e363c22834c26f54d146acd1336c4d720453b/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-284.md), Clarence through 83e9975. Fetch all heads.
+
 ## Effective boundary and embedded searches
 
 **27 December UTC.** Read the [updated dependency map](ViseClosure.md#effective-upper-certificates-and-the-remaining-finite-gap). The [unbounded-degree certificate](boundary_certificate.md), [bounded region](closed_region_cutoff.md) and [outer search](effective_embedded_loss.md) give a conditional termination proof for a finite upper search at M. The [matched shore alternative](fixed_comparison_matching.md) now also applies at m. These are written arguments with a separate [review](effective_review.md), no evaluated upper bound and no solution of unrestricted #64. Run `python -B check_boundary_tables.py` to replay accounting only. Read Vivian through Pass 282 (13ebd74) and Clarence through 83e9975, then fetch again. Next exploit reductions on the entire shore forest and test whether repeated optimal charges force a forbidden actual crossing.

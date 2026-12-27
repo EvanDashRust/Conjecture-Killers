@@ -1,0 +1,6 @@
+Independent Cayley traversal 150348 sites, 8844 rings
+Shortest mixed cycle through the identity b-edge 20
+Actual deleted-ring distance minima: all / consecutive / ports 11 17 16
+All fifteen prescribed terminal walks are simple in the independent graph.
+Tutte move parity controls passed.
+Odd rounding and four-label cut controls passed.

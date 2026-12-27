@@ -144,4 +144,12 @@ These examples and the controls of Sections 3 and 4 test local inferences only. 
 python3 check_seventeen.py | diff -u check_seventeen.txt -
 ~~~
 
-The script checks the literal entries of both tables, compares depth-first enumeration with the interval-pair formula and enumerates all cycle lengths in the controls. The infinite arguments in this note are written proofs. The automaton test is a general decidability argument. The actual seven-site proof uses just the arithmetic of Section 2.
+The script checks the literal entries of both tables, compares depth-first enumeration with the interval-pair formula and enumerates all cycle lengths in the controls. The automaton test is a general decidability argument. The actual seven-site proof uses just the arithmetic of Section 2.
+
+## Lean verification
+
+[Menu](../Lean/Eastern/Menu.lean) proves the common two-length and mixed progression lemmas. [MenuForest](../Lean/Eastern/MenuForest.lean) constructs the bipartite incidence graph from private physical regions. The walk induction realizes every sum by a physical walk with no repeated vertices in the tail of its support. From this it proves acyclicity and the incidence budget.
+
+[Seventeen](../Lean/Eastern/Seventeen.lean) contains explicit witnesses, checked by kernel reduction, for both tables. The hypotheses of its family structure are just the seventeen path sites and owner, the specified edges, the seven chosen contacts and disjointness of private regions from one another and from the terminal set. Contacts may initially coincide. The theorem `Family.different` proves distinctness from the absence of a dyadic cycle. `Family.five` realizes both requested lengths at every pair of the indicated five terminals. `Family.seven` then proves $6N+1\le t$ directly from this graph setup. No minimum-order assumption is needed.
+
+Use [the pinned Lean replay](../Lean/verify.sh). The virtual-star substitutions and automaton criterion are written arguments. The script checking the countermodels is independent of the kernel certificate.

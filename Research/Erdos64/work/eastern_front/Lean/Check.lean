@@ -73,3 +73,14 @@ import Eastern
 #print axioms Eastern.Least.alice_finite
 #print axioms Eastern.Standard.alice_strong
 #print axioms Eastern.Standard.edge_band
+#print axioms Eastern.Menu.doubled_sums
+#print axioms Eastern.Menu.universal_double
+#print axioms Eastern.Menu.universal_mixed
+#print axioms Eastern.Menu.Regions.lift
+#print axioms Eastern.Menu.Regions.forest
+#print axioms Eastern.Menu.Regions.budget
+#print axioms Eastern.Seventeen.certificate
+#print axioms Eastern.Seventeen.Family.different
+#print axioms Eastern.Seventeen.Family.five
+#print axioms Eastern.Seventeen.Family.forest
+#print axioms Eastern.Seventeen.Family.seven

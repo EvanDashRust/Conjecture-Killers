@@ -232,4 +232,8 @@ The primary researcher replayed [the acyclic induction](incidence/check_acyclic.
 
 ### Variable passages
 
-[The literal route tables](menus/Passage.md#3-the-seventeen-site-certificate) and the [enumeration receipt](menus/check_seventeen.txt) match on rerun. The checker compares direct interval pairs with an independent depth-first search on all pairs among the nine free sites, and checks every simple cycle length in four obstruction examples. The incidence theorem and the two star substitutions are written proofs. For the preceding phase, see also the independent [short-deficit audit](review/ShortDeficitsAudit.md).
+[The literal route tables](menus/Passage.md#3-the-seventeen-site-certificate) and the [enumeration receipt](menus/check_seventeen.txt) match on rerun. The checker compares direct interval pairs with an independent depth-first search on all pairs among the nine free sites, and checks every simple cycle length in four obstruction examples. The two star substitutions are written proofs. For the preceding phase, see also the independent [short-deficit audit](review/ShortDeficitsAudit.md).
+
+### Kernel proofs for variable lengths
+
+The exported [85 theorems](Lean/Check.lean) now include both menu rules, the physical lifting induction, the incidence forest and the seventeen-site application on a simple graph with the indicated disjoint local copies. The [fresh replay](Lean/Replay.log) checked 17,518 transitive constants. The finite witness list in [Seventeen.lean](Lean/Eastern/Seventeen.lean) is verified by kernel reduction, with no external enumeration as a hypothesis. The general density proof at $71/38$ remains written with finite certificates.

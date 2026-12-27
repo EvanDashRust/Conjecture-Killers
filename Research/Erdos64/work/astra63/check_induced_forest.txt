@@ -1,0 +1,6 @@
+fixture 7 9 closed counts 1 21 max I 5 long choices 0 blocked 0
+fixture 7 9 closed counts 1 33 max I 5 long choices 7 blocked 0
+fixture 8 12 closed counts 16 192 max I -1 long choices 0 blocked 0
+fixture 12 13 closed counts 1 157 max I 10 long choices 53 blocked 1
+[('blocked long incidences', 1), ('maximality graphs', 566), ('raw induced choices', 24781), ('terminal tests', 7375)]
+OK

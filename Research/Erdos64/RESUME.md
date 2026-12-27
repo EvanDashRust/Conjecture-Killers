@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Exact finite test through complementary forests
+
+Open. [The all-degree identity](work/astra63/forest_turns.md) targets the missing terminal length after arbitrary erasures. The [map](work/astra63/ViseClosure.md#a-finite-parity-route-to-either-target) and [handoff](work/astra63/ViseHandoff.md) distinguish the remaining nonvanishing problem, the two subcubic extrema and the separate growing regime.
+
 ## 27 December UTC · A necessary failure after localization
 
 Under fixed true-slot data, [the new theorem](work/astra63/localized_true_core.md) applies Vivian 300 and [a new two-site comparison](work/astra63/exact_two_sites.md). The [map](work/astra63/ViseClosure.md#localized-return-cores-with-physical-slots) and [handoff](work/astra63/ViseHandoff.md) distinguish the asymptotic condition from finite N. Open.

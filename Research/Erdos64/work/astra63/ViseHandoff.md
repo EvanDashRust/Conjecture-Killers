@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## Exact terminal and closed parity tests
+
+**27 December UTC.** See [the map](ViseClosure.md#a-finite-parity-route-to-either-target), [the all-degree identity](forest_turns.md), [the alternate power paths](marked_distances.md) and [the finite exchanges](forest_exchange.md). From this folder run `python -B` separately on check_forest_turns.py, check_induced_forest.py, check_marked_distances.py, check_forest_exchange.py, check_support_quota.py and check_port_response.py. Keep the scripts together. These tests use actual graph orders. For the separate growing regime see [the localization checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/bd0c08a1f4f035c82b0fa65c629ae5c34e6e1873). The unrestricted question remains open.
+
 ## What a localized return core now forces
 
 **27 December UTC.** Start with [the new implication](localized_true_core.md#statement), [the map](ViseClosure.md#localized-return-cores-with-physical-slots) and [the exact comparison](exact_two_sites.md). Run `python -B` on check_exact_two_sites.py, check_true_slot_contacts.py and check_failed_contact_word.py. The last has a deliberate degree relaxation. The application of Vivian 300 requires core localization. The remaining failure search concerns bare blocks and deep bridge trees, including true slots at terminal exits. Last fetched Vivian 1fac276, Clarence 83e9975 and Eastern Front 9997402. Preserve the different minima in applying their bounds. The [finite reassembly checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/a88a3a07d6869b4ec5ecda0fccc0228ea1facd23) remains independent.

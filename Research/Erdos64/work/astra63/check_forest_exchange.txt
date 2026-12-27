@@ -1,0 +1,6 @@
+cyclic composition 4
+occupied-edge exchange 1844
+odd detached trees 1208
+split composition 10660
+triangle exchanges 28
+All exchanges checked

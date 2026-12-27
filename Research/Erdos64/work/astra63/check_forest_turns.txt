@@ -1,0 +1,8 @@
+fixture n,m,closed, terminals 0-1 7 6 (1, 1) (1, 31)
+fixture n,m,closed, terminals 0-1 8 12 (16, 144) (0, 220)
+fixture n,m,closed, terminals 0-1 9 13 (8, 216) (8, 420)
+fixture n,m,closed, terminals 0-1 8 11 (8, 128) (0, 104)
+fixture n,m,closed, terminals 0-1 7 9 (1, 199) (1, 111)
+fixture n,m,closed, terminals 0-1 12 12 (1, 925) (2, 60)
+Totals [('compressed layouts', 59613), ('compressed terminal tests', 1080), ('graph and terminal set', 19620), ('raw left choices', 20920), ('raw right choices', 682970)]
+OK

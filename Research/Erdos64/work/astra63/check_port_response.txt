@@ -1,0 +1,2 @@
+[('disjoint assignments', 1463997), ('four-port graphs', 36), ('matching comparisons', 248260), ('odd path pairs', 84), ('odd three-port', 62), ('three-port graphs', 85)]
+OK

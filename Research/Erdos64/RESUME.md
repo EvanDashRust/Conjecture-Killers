@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Fractional degrees and separator caps
+
+[Current restart](work/astra63/ViseHandoff.md#fractional-degrees-and-finite-separator-tests) · [Lean-checked fractional factors](work/astra63/half_factor.md) and [sharp rounding obstruction](work/astra63/factor_barrier.md) · [All cubic hexagon factors](work/astra63/chorded_hexagons.md) · [Two-defect caps](work/astra63/minimal_cap.md) · [High-degree restrictions at tight incidence](work/astra63/capacity_shores.md). Reviewed Vivian through 267 and Clarence through 2ebffb5. Fetch both collaborators’ branches at restart. **The unrestricted problem is open.**
+
 ## 27 December UTC · Finite incidence and arbitrary-degree transfer
 
 [Current dependency map](work/astra63/ViseHandoff.md#finite-incidence-descent-and-core-transfer) · [Lean-checked capacity and two-contact test at every order minimum](work/astra63/linear_pocket.md) · [Reproduction](work/astra63/IncidenceReplay.md) · [Written large-core transfer](work/astra63/truncated_transfer.md) and [review](work/astra63/trunc_review.md) · [Modular end blocks](work/astra63/modular_blocks.md) · [Parallel hexagon seams](work/astra63/hexagon_audit.md). Checked Vivian through Pass 264. Refresh main and check Clarence’s section on each restart. **Unrestricted #64 remains open.** A sufficiently large minimal core is a separate hypothesis from a large host.

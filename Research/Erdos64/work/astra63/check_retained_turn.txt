@@ -1,0 +1,6 @@
+decreasing 16200
+deferred to separated groups 20
+increasing 16200
+reflected 16200
+tested arrangements 143260
+two independent triangle choices 573040

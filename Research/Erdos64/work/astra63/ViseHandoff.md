@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## Two opposite exits in one long traversal
+
+**27 December UTC.** Use [the prescribed-end result](retained_turn.md) with [the triple packing](ordered_cover.md#linear-packing-when-three-turns-are-available) and [the independent audit](binary_transits_audit.md). Run `python -B check_retained_turn.py` and `python -B check_ordered_cover.py`. Do not sum overlapping placements or move the density constant past varying height. The [preceding finite checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/378cd241a4243f41d98b0cb676c89acd430789a8) treats actual second quotients. Continue the [physical gap problem](ViseClosure.md#total-route-cost-and-arbitrary-outside-returns) on the other branch of the argument. Open. Last checked through Vivian 295 and Clarence 83e9975.
+
 ## Two incidence quotients at the actual witness
 
 **27 December UTC.** See [the map](ViseClosure.md#active-groups-in-a-genuine-two-terminal-decomposition), [finite criticality](weighted_second_quotient.md), [forest and fan bounds](low_forest_cost.md) and [paths inside groups](inside_hubs.md). Run `python -B check_low_forest_cost.py`. These use the actual minimum with defect, with distinct requirements on total price and circuit price. Work on the unsaturated cyclic part and do not transfer the deletion rights to auxiliary folds. The [previous sweep](https://github.com/EvanDashRust/Conjecture-Killers/commit/f02d1e95db5b54674128083d358506517ec00349) uses a separate asymptotic argument. Latest read through Vivian 295 and Clarence 83e9975. Open.

@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Entry turns and the remaining length
+
+Open. [Two entry turns](work/astra63/retained_turn.md) can occur through opposite exits on a long prescribed traversal. Check [the map](work/astra63/ViseClosure.md#simultaneous-turns-inside-nested-blocks) and [the handoff](work/astra63/ViseHandoff.md) for the new scope, the actual quotient result and the unresolved physical length problem.
+
 ## 27 December UTC · Two actual incidence quotients
 
 Open. Read [the finite comparison](work/astra63/weighted_second_quotient.md), [the current gap](work/astra63/ViseClosure.md#active-groups-in-a-genuine-two-terminal-decomposition) and [the restart handoff](work/astra63/ViseHandoff.md). At the actual defect minimum the marker-preserving rule strengthens the quotient results. The unsaturated cyclic case remains open.

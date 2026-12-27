@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 298 supplies the companion left density gap in actual true rigid nodes: bounded-degree retained regions with sparse damage force excess degree linear in size at fixed circuit constants, even with unbounded exterior degree. No universal ceiling.
+**Status: OPEN.** Pass 299 proves a conditional ordinary-price amplification and shared-modulus lemma without fixed individual gcds; no new unrestricted vertex or density jaw. Mabel's fixed-slot actual-gap closure is separate and conditional.
 
+- [Pass 299 heterogeneous-gcd ordinary price amplification](Pass-299.md), [controls](Pass299Control.js).
 - [Pass 298 bounded-degree frame and conditional left density gap](Pass-298.md), [controls](Pass298Control.js).
 - [Pass 297 hereditary local density gap and bridge-price clipping](Pass-297.md), [controls](Pass297Control.js).
 - [Pass 296 uniform gap below edge saturation](Pass-296.md), [controls](Pass296Control.js).

@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## First crossings of successive powers
+
+**27 December UTC.** Start at [the live map](ViseClosure.md#total-route-cost-and-arbitrary-outside-returns). The order is [the preceding polynomial checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/048d3dd7f4de8e7aad1758f031ca18044f4772fb), the logical part of [the section proof](logical_gap_sections.md), [the sweep](dyadic_sweep.md), [the arbitrary-return result](logical_arbitrary_return.md), then [occupation of all gap cells](logical_gap_sections.md#every-interior-cell-of-a-large-physical-gap-is-occupied). The scan does not depend on the last assertion. Run `python -B check_dyadic_sweep.py`. Seek signed price growth or a different source of switches in the occupied cells. Keep the finite one-defect target live separately. Last checked Vivian 294 and Clarence 83e9975. Open.
+
 ## A return paid in logical steps
 
 **27 December UTC.** Read [the new implication](ViseClosure.md#a-polynomial-detour-or-a-physically-usable-interval), [local section changes](logical_section_change.md) and [polynomial comparison](logical_polynomial_interval.md). Use the [underlying ratio result](https://github.com/EvanDashRust/Conjecture-Killers/commit/75d5a849d9f67e4fe4a742a94b730ad6064f8a14). In summing fixed logical routes charge their slots by interval excess, never equate them with bare logical lengths. Run `python -B check_logical_polynomial.py`. Next handle whole short routes, ordinary prices with sparse outside labels, and the finite branch separately. Last checked through Vivian 294 and Clarence 83e9975. Open.

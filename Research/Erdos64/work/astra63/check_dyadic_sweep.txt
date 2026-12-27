@@ -1,0 +1,8 @@
+backward_pairs 3812
+block_pairs 10120
+certified_steps_on_misses 27
+coincident_roots 811
+exponent_assignments 73
+hit_sweeps 71
+hits_after_skip 10
+target_misses_all_scales 19

@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Successive powers and long returns
+
+Open. See [the current map](work/astra63/ViseClosure.md#total-route-cost-and-arbitrary-outside-returns) for a bound on total route cost and a power saving on minimum price with a genuine arbitrary return. The [handoff](work/astra63/ViseHandoff.md) records the order of the implications, dependence on fixed true-slot data and remaining higher gaps.
+
 ## 27 December UTC · Absorbing a real return
 
 Open. [Polynomial interval excess](work/astra63/logical_polynomial_interval.md) suffices for returns with comparable logical length at a growing distance under fixed assumptions. It bounds a single nonbridge price in terms of physical circumference. Continue from [the proof map](work/astra63/ViseClosure.md#a-polynomial-detour-or-a-physically-usable-interval) and [the handoff](work/astra63/ViseHandoff.md).

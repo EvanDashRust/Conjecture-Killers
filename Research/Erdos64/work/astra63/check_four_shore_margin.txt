@@ -1,0 +1,18 @@
+feet 2 local price tables 3
+feet 3 local price tables 16
+feet 4 local price tables 63
+feet 5 local price tables 540
+longest records calls cycle longer survivors
+2 1 1 0 0 0
+3 4 4 0 0 0
+4 10 10 0 0 0
+5 18 22 0 0 0
+6 31 62 2 0 0
+7 56 150 0 0 0
+8 97 410 16 0 0
+9 164 1093 12 1 0
+10 278 3068 80 12 0
+11 471 8884 156 21 0
+12 772 28077 499 72 0
+expanded checks after two-record filters 871
+PASS. Finite portion of the four-port margin.

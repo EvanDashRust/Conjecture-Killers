@@ -1,0 +1,17 @@
+g 3 initial extensions 0, leaf words [('BB', 2), ('BXB', 2)]
+g 4 initial extensions 0, leaf words [('BB', 2)]
+g 5 initial extensions 0, leaf words [('BB', 2)]
+g 6 initial extensions 0, leaf words [('BB', 2)]
+g 7 initial extensions 0, leaf words [('BB', 2)]
+g 8 initial extensions 0, leaf words [('BB', 2)]
+g 9 initial extensions 0, leaf words [('BB', 2)]
+g 10 initial extensions 0, leaf words [('BB', 2)]
+g 11 initial extensions 0, leaf words [('BB', 2)]
+g 12 initial extensions 0, leaf words [('BB', 2)]
+g 13 initial extensions 0, leaf words [('BB', 2)]
+g 14 initial extensions 0, leaf words [('BB', 2)]
+g 15 initial extensions 0, leaf words [('BB', 2)]
+g 16 initial extensions 0, leaf words [('BB', 2)]
+g 17 initial extensions 0, leaf words [('BB', 2)]
+bipartite control, physical orders 126 paired totals 10 12
+PASS. Local words and explicit example.

@@ -1,0 +1,4 @@
+three physical pieces of orders 8,6,6, four seam choices
+dyadic lengths on one or two pieces none, on three pieces 16
+increment systems 32 three endpoint trials 16
+PASS. Examples and arithmetic controls only.

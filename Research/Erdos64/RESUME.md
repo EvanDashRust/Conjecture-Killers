@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Concentrated labels on the maximizing path
+
+Read [the strengthened obstruction](work/astra63/on_path_labels.md), [live map](work/astra63/ViseClosure.md#narrowing-the-repeated-label-case) and [restart record](work/astra63/ViseHandoff.md). The new transfer uses the additional true interval hypothesis. The distinct high targets or on-path repetition remain unexcluded. There is no complete proof or certified counterexample.
+
 ## 27 December UTC · Distinct high targets or concentrated repeated labels
 
 Read [the fixed-cost access result](work/astra63/high_route_access.md), [proof obligations](work/astra63/ViseClosure.md#what-unbounded-logical-degrees-would-need-to-do) and [the restart handoff](work/astra63/ViseHandoff.md). The count permits repeated endpoints. Its two alternatives and the arbitrary finite minimum still need a contradiction.

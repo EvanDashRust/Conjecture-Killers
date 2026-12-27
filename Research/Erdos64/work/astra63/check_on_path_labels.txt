@@ -1,0 +1,5 @@
+avoiding other pole 99108
+connected sides 1698
+one joint 42378
+prescribed pole a target 57010
+PASS prescribed-pole links only

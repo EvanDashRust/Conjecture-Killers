@@ -109,6 +109,12 @@ Consequently for **each fixed** A and S, in a growing bounded-degree skeleton a 
 
 To exclude this scenario both alternatives need an upper argument, or a direct contradiction handling them together. Ordinary linkage vanishing alone would still leave the repeated sites. The result is at fixed circuit cost, not a passage from the growing-order statement to every least finite example.
 
+### Narrowing the repeated-label case
+
+[The on-path argument](on_path_labels.md) adds the actual interval condition on large slots supplied by a lowest violation at fixed A. Then the two alternatives are linear **ordinary** access to distinct high sites or concentrated repeated access with the targets themselves **on the same maximizing path**. Repetition only at off-path hubs no longer suffices. This uses [the disjoint marked patch transfer](disjoint_weighted_patches.md), [circumference with menu control](priced_envelopes.md), and the earlier one-defect, detour and stationary inputs. [Exit checks](check_on_path_labels.txt) concern only the local disjoint-link step. These are written arguments.
+
+The two obstructions still have to be eliminated. The controlled hypotheses are at fixed costs and do not justify varying the additive threshold with a host. No asymptotic conclusion here pays for the residual finite orders.
+
 ### The leading implication now needs only one large rigid skeleton
 
 [The arbitrary-degree theorem](general_pole_bound.md) handles arbitrary numbers of high-degree vertices, arbitrary numbers of identifications at serial joins and unbounded depth. Fix B. There is a computable, unevaluated order cutoff \(J_B\) for 2-connected full poles of order below N whose **individual** rigid skeletons all have order at most B. The [physical argument](general_pole_geometry.md) retains actual charges, and [near equality in the price count](general_pole_price.md#what-near-equality-would-require-in-both-parities) supplies both parities where needed. This replaces the cubic even-advance test. The proof still uses the earlier written and computer-assisted detour estimates. [Synthetic checks](check_general_pole.txt) test the nested prices.

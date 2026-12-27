@@ -1,0 +1,5 @@
+3 square-free 2-connected fixtures 1 forbidden-target tests 6
+4 square-free 2-connected fixtures 0 forbidden-target tests 0
+5 square-free 2-connected fixtures 12 forbidden-target tests 240
+6 square-free 2-connected fixtures 420 forbidden-target tests 6120
+Lift through the joint [2, 3, 5, 6] outside 3 whole [5, 6, 7, 8, 9, 10, 11, 12, 13]

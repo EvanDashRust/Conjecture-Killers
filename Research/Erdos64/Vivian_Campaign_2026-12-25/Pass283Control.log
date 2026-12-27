@@ -1,0 +1,7 @@
+{
+  "depthScales": 5,
+  "recursiveBudgetChecks": 540,
+  "exactMargin": "97/140 < 98/140",
+  "dfsGap": "3/140",
+  "leafExponentCheck": "(7/5)^27 > 7^4"
+}

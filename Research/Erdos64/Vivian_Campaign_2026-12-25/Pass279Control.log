@@ -1,0 +1,4 @@
+unmarked cycle length test: 195 lengths 5..200 except 8
+triangle pairing controls {"trials":12000,"c4":7857,"c8":20,"p14":4123}
+shared-mark P6 control passed
+4000 subcubic forest controls passed

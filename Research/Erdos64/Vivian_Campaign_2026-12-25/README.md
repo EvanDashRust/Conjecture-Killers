@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 278 establishes an explicit linear interface bound for homogeneous repeated-cap trees and a finite mixed marked-spine ceiling under the written line-root theorem. With fixed hub count, bounded residual block orders and bounded unmarked runs this yields a finite ceiling at the one-defect minimum. The universal order bound remains open; lower enumeration paused.
+**Status: OPEN.** Pass 279 extends the written uniform-core transfer to arbitrary fixed logarithmic deficit coefficients, compresses the hitting set to true ports and hubs, gives a localized ordinary feedback/treewidth bound, and proves an effective radius-two bound in cubic interiors (638,872 per exterior label). A global radius/coverage rate remains unresolved. Lower enumeration paused.
 
+- [Pass 279 arbitrary deficit coefficient, compressed port coverage, radius two](Pass-279.md), [controls](Pass279Control.js).
 - [Pass 278 effective homogeneous-tree closure and marked-spine ceiling](Pass-278.md), [controls](Pass278Control.js).
 - [Pass 277 rare-label rank and repeated-pair cap return theorem](Pass-277.md), [controls](Pass277Control.js).
 - [Pass 276 high-degree density, residual cut marking and three-port alternative](Pass-276.md), [Lean arithmetic and physical controls](Lean276/).

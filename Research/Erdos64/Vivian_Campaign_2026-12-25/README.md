@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 306 gives explicit circumference ≤4B(B+1)² and conditional cubic 3-connected order ≤3·2^[2B(B+1)²]−2 at a cap B on physical cycle odd cores; no uniform B proved. Spectrum-tailored weighted induced forest theorem. Eastern written density ceiling 71/38; full Lean 17/9 with finite saving 23. Unrestricted vertex ceiling remains open.
+**Status: OPEN.** Pass 307 gives cofinal laminar exact pieces, one-endedness, a bivalent majority and positive-density completion damage in the tagged infinite-block regime. Pass 306 odd-core conditional cubic ceiling remains; no uniform B or universal order ceiling. Eastern written 71/38; complete Lean 17/9.
 
+- [Pass 307 cofinal exact pieces and positive decoration damage](Pass-307.md), [controls](Pass307Control.js).
 - [Pass 306 odd-core conditional ceiling and spectral forest transfer](Pass-306.md), [theta controls](Pass306ThetaControl.js), [forest controls](Pass306ForestControl.js).
 - [Pass 305 bounded multipole fragmentation and finite recut budget](Pass-305.md), [controls](Pass305Control.js).
 - [Pass 304 addendum: one rigid nonentry outlet in a bounded-circumference block](Pass-304-Addendum.md), [controls](Pass304BlockControl.js).

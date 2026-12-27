@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 299 proves a conditional ordinary-price amplification and shared-modulus lemma without fixed individual gcds; no new unrestricted vertex or density jaw. Mabel's fixed-slot actual-gap closure is separate and conditional.
+**Status: OPEN.** Pass 300 transfers logical return-core localization to a physical local law despite unbounded degrees and bridge counts. Large successful attachments off the path force their visible return components to be bare. Conditional; no new unrestricted vertex or density jaw.
 
+- [Pass 300 bridge-pruned physical return-core localization and bare-island test](Pass-300.md), [controls](Pass300Control.js).
 - [Pass 299 heterogeneous-gcd ordinary price amplification](Pass-299.md), [controls](Pass299Control.js).
 - [Pass 298 bounded-degree frame and conditional left density gap](Pass-298.md), [controls](Pass298Control.js).
 - [Pass 297 hereditary local density gap and bridge-price clipping](Pass-297.md), [controls](Pass297Control.js).

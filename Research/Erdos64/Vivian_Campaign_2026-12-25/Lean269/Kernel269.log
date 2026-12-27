@@ -1,0 +1,7 @@
+Audited root theorems: [Vivian269.box_sum_out, Vivian269.box_sum_in, Vivian269.side_hall, Vivian269.claim_slots, Vivian269.directed_choices, Vivian269.directed_quota_general, Vivian269.residual_box_count, Vivian269.residual_cut_ok, Vivian269.prescribed_quota_general, Vivian269.box_symmetric_card, Vivian269.nested_cut_identity, Vivian269.cubic_gate_no_two_sides, Vivian269.two_prescription_cut, Vivian269.mixed_two_arcs, Vivian269.box_sum_into, Vivian269.capacity_disjoint_reserve, Vivian269.overlap_cut, Vivian269.capacity_all_reserve, Vivian269.capacity_two_prescriptions, Vivian269.half_of_directed, Vivian269.orientation_pair_out_le_one, Vivian269.orientation_pair_in_le_one, Vivian269.each_edge_all_three, Vivian269.row_pay_lower, Vivian269.row_pay_tight, Vivian269.tight_two_defect_cut]
+Total transitive constants in proof cone (types + proof bodies): 6636
+Axioms in transitive closure (3): #[propext, Classical.choice, Quot.sound]
+Unsafe/partial constants in transitive closure (0): #[]
+Opaque constants in transitive closure (2): #[Lean.opaqueId, String.Internal.append]
+Project modules used in transitive closure (0 modules):
+KERNEL REPLAY SUCCEEDED: all 6636 transitive constants (Init+Std+Batteries+Mathlib+Vivian269) verified by fresh Lean 4 kernel!

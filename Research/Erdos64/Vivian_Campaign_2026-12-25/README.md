@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof or counterexample. Principal branch reports a computer-assisted theorem for every cubic hexagon factor including chords. Pass 268 verifies the mixed price interval and sharper triangular finite box, independently exhausts cubic hexagon factors through 54 vertices and the restricted two-defect factor class through 48 vertices, and checks exact physical seam-cycle assembly (4,595-declaration fresh Lean replay). The unrestricted factor and cycle-scale forcing problems remain open.
+**Status: OPEN.** No unrestricted proof or counterexample. Pass 269 establishes mixed two-arc prescribed/forbidden fractional-factor flexibility at the hypothetical order minimum (each physical edge independently takes any of weights 0, 1/2, 1), and exact row-by-row tight-cut structure when two genuine deficits consume the reserve. Fresh Lean replay: 6,636 transitive declarations; 92,557 independent feasible control tests. Integral cycle packing and unrestricted dyadic closure remain open.
 
+- [Pass 269 mixed directed factor prescriptions and exact two-defect tight cuts](Pass-269.md), [Lean and finite controls](Lean269/).
 - [Pass 268 chorded hexagon audit, exact seam cycles and restricted two-defect census](Pass-268.md), [Lean and finite controls](Lean268/).
 - [Pass 267 physical two-vertex separator caps and exact seam ports](Pass-267.md), [Lean and finite controls](Lean267/).
 - [Pass 266 physical Hall reserve, exact small shadows and Clarence audit](Pass-266.md), [Lean and finite replay](Lean266/).

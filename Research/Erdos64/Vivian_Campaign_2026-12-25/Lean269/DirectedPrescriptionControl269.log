@@ -1,0 +1,4 @@
+n=4 carriers=1 feasible_local_tests=265 mixed=132 invalid_local=24 failures=0
+n=5 carriers=0 feasible_local_tests=0 mixed=0 invalid_local=0 failures=0
+n=6 carriers=132 feasible_local_tests=92292 mixed=45720 invalid_local=4320 failures=0
+bridge control min3=1 CW1=0 cut2=0 require 4->9 forbid 9->4 result=0 (0 means impossible despite local degree capacity)

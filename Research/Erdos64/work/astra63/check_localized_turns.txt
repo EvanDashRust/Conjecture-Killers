@@ -1,0 +1,3 @@
+Simultaneous controls {1: [1, 2], 2: [2, 3, 4], 4: [4, 6, 7, 8]} through prescribed length 2048
+[('defect star probes', 9), ('directed length checks', 12800), ('higher stars', 2), ('marked paths', 12960), ('star choices', 69)]
+OK

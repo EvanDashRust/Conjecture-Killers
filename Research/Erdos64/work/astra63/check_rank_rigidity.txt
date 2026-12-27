@@ -1,0 +1,6 @@
+all splits obstructed at rank equality 486
+link feasibility 135870
+one-per-batch cuts 33867
+rank equality candidates 26433
+two-batch alternatives 4
+All checks passed

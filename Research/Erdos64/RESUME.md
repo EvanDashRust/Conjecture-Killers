@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Prescribed stars and rigidity at the protected rank threshold
+
+[The local prescriptions](work/astra63/localized_turns.md) follow from [the all-degree transfer](work/astra63/path_series.md). The separate [exchange and rank result](work/astra63/rank_rigidity.md) uses Vivian 304. [Map](work/astra63/ViseClosure.md#prescribed-turns-and-simultaneous-splits) and [restart](work/astra63/ViseHandoff.md). Open.
+
 ## 27 December UTC · No localized return core with fixed true slots
 
 [The combined result](work/astra63/true_nonlocalization.md) excludes a linear family of failures at bounded access and forces superlinear matching relative to the designated path. [Map](work/astra63/ViseClosure.md#no-localization-even-with-cyclic-failures) and [restart](work/astra63/ViseHandoff.md). All-order comparisons still required. The finite conjecture is open.

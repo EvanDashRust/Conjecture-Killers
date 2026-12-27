@@ -1,0 +1,5 @@
+Cubic n, full partitions, odd long families 6 12 0
+Cubic n, full partitions, odd long families 8 336 120
+Cubic n, full partitions, odd long families 10 2881 383
+[('all shore tests', 422409), ('odd response', 776), ('short comparison graphs', 1606), ('three-port equalities', 45)]
+OK

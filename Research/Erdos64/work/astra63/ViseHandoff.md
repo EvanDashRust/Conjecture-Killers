@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## Finite transfer with one prescribed star
+
+**27 December UTC.** [Path series](path_series.md), [turns](localized_turns.md), [stronger exchange and rank rigidity](rank_rigidity.md) and [map](ViseClosure.md#prescribed-turns-and-simultaneous-splits). The last builds on Vivian 304, a finite result without asymptotic assumptions. Replay `python -B` on check_path_series.py, check_localized_turns.py, check_normal_transfer.py, check_singleton_pair.py, check_short_completion.py and check_rank_rigidity.py. Keep all scripts together. [The separate growing result](https://github.com/EvanDashRust/Conjecture-Killers/commit/53d4e16660584a898ae3675252da005c743c7eea) requires the original fixed-slot hypotheses. Neither branch closes the unrestricted problem.
+
 ## Nonlocalization and superlinear matching at fixed true slots
 
 **27 December UTC.** [Read the theorem](true_nonlocalization.md) with [the dependency map](ViseClosure.md#no-localization-even-with-cyclic-failures). The [bridge checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/a8e79dc3d611e7de2fab6fa228bd53a5c57a22be) is now used after [the whole-tree gate](all_t_gate.md) and [actual restoration](exact_cluster_closure.md). Use `python -B` on check_failed_forks.py, check_centered.py, check_pooled_slot_growth.py, check_all_t_gate.py, check_exact_cluster.py and check_tripod_physical.py. These are local consistency tests. The formal arithmetic and earlier graph results retain their own scopes. The new deduction is written. The finite nonvanishing problem is independent and unresolved.

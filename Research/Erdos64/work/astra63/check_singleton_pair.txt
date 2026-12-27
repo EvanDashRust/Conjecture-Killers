@@ -1,0 +1,8 @@
+D, sites, joint parities 4 46 [0, 0, 0]
+D, sites, joint parities 8 94 [0, 0, 0]
+D, sites, joint parities 16 190 [0, 0, 0]
+D, sites, joint parities 32 382 [0, 0, 0]
+D, sites, joint parities 64 766 [0, 0, 0]
+D, sites, joint parities 128 1534 [0, 0, 0]
+[('active two-arm terms', 294), ('equation checks', 698), ('pair choices', 490)]
+OK

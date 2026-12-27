@@ -1,0 +1,7 @@
+polynomial host n, m, monomials 2 1 [(0,)]
+polynomial host n, m, monomials 4 6 []
+polynomial host n, m, monomials 6 9 []
+polynomial host n, m, monomials 9 12 []
+polynomial host n, m, monomials 10 15 [(0, 0, 0, 0, 0)]
+[('monomial updates', 238475), ('nonbinary values', 2870), ('series evaluations', 35609)]
+OK

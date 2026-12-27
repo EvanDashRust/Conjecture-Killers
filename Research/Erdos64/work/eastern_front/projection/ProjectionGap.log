@@ -1,0 +1,5 @@
+'Eastern.ProjectionGap.OrderedArcs.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.ProjectionGap.owner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.ProjectionGap.conversionBlend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.ProjectionGap.conversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.ProjectionGap.conversionColors' depends on axioms: [propext, Classical.choice, Quot.sound]

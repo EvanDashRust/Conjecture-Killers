@@ -225,3 +225,7 @@ The primary researcher recompiled and compared the [separate](incidence/check_se
 ### $327/175$
 
 The [supplier check](parity/check_suppliers.py) enumerates owner sets and letters for both dual counts through the full finite length range in the proof. The [output](parity/check_suppliers.txt) leaves precisely DAAVVAAV and DAAVVXAD under the necessary filters. The [arithmetic file](parity/ProtectedSupply.lean) passed all [twelve checks](parity/ProtectedSupply.log) including the exceptional cost bounds and the summation. Use [the replay](parity/ProtectedSupply.md#replay-and-scope). The graph classifications, tree certificates and simultaneous changes of terminals are written hypotheses at this strength.
+
+### Short deficits and supplier comparisons
+
+The primary researcher replayed [the acyclic induction](incidence/check_acyclic.txt), the eleven-blank test and the optional nineteen-blank test with C++20, and compared the output of [ShortDeficits.lean](incidence/ShortDeficits.lean), [ProjectionGap.lean](projection/ProjectionGap.lean) and [SupplierColors.lean](projection/SupplierColors.lean) to their logs. All matched. See [the test commands](incidence/ShortDeficits.md#4-replay-and-scope). A separate reviewer reproduced the protected-supplier list by independent path searches and packing recursion. The written proof of ProtectedSupply now includes the single eligible hole of any five-site path explicitly.

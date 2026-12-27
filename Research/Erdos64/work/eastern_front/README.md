@@ -2,11 +2,11 @@
 
 **Open.** Suppose that a nonempty finite simple graph of minimum degree at least three with no power-of-two simple cycle exists. Minimize its order $n$ first and its size $e$ second, over all such graphs.
 
-**Main written theorem.** [Protecting both exterior contacts](parity/ProtectedSupply.md) gives
+**Main written theorem.** [Short deficits](incidence/ShortDeficits.md) gives
 $$
- 2(327n-175e)\ge70\rho+52j+414\varepsilon,\qquad 175e+35\le327n .
+ 3(71n-38e)\ge17\rho+17j+129\varepsilon,\qquad 38e+6\le71n .
 $$
-Here $\rho$ is the cycle rank of the subgraph on cubic vertices, $j$ counts certain double owners with an extra deletion saving and $\varepsilon$ records a free high vertex. Use the witness tie-break in [SecondWitness](review/SecondWitness.md). The proof combines local graph arguments, short path checks and finite inductive certificates over arbitrary trees. The Lean checks of these stronger results have narrower scope as specified in [the verification record](Verification.md).
+Here $\rho$ is the cycle rank of the subgraph on cubic vertices, $j$ counts certain double owners with an extra deletion saving and $\varepsilon$ records a free high vertex. Use the witness tie-break in [SecondWitness](review/SecondWitness.md). This final refinement of the first phase and the earlier [bound of $327/175$](parity/ProtectedSupply.md) use local graph arguments, short path checks and finite inductive certificates over arbitrary trees. The Lean checks of these stronger results have narrower scope as specified in [the verification record](Verification.md).
 
 **Complete Lean theorem.** [Alice's argument, reviewed and completed](review/AliceAudit.md) gives
 $$
@@ -55,6 +55,8 @@ The [marked triple proof](projection/MarkedTriples.md) improves the estimate to 
 * [Promoting the owners of mixed groups](incidence/MixedPromotion.md) and [protecting outer contacts](incidence/SevenGamma.md) give $160e+29\le299n$. The proof includes a rigidity argument for eleven consecutive positions on a path.
 
 * [Protecting both exterior contacts](parity/ProtectedSupply.md) gives $175e+35\le327n$. A supplier at two targets can gain two units on deletion. One extra terminal can restore a triple in each of two groups.
+
+* [An additional protected contact in mixed groups and the short deficits](incidence/ShortDeficits.md) give $38e+6\le71n$. This is the last local charging calculation of the first phase. [Supplier colors](projection/SupplierColors.md) strengthens the slack terms and proves a forest theorem on the two outside suppliers of a long path.
 
 Earlier independent routes and supplementary estimates are in [AllOwners](incidence/AllOwners.md), [DirectedAvailability](review/DirectedAvailability.md), [FortySeven](review/FortySeven.md) and [TightSpokes](projection/TightSpokes.md). They are research notes outside the dependency chain of the strongest estimate.
 

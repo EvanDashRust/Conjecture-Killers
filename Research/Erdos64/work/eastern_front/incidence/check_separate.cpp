@@ -1,6 +1,6 @@
 // Resolving the simultaneous four- and eight-edge budgets at cost one.
 // g++ -O3 -std=c++20 -Wall -Wextra -pedantic check_separate.cpp -o /tmp/check_separate
-#ifdef EASTERN_NINETEEN
+#if defined(EASTERN_NINETEEN) || defined(EASTERN_ELEVEN)
 #define EASTERN_THIRD
 #endif
 #define EASTERN_NEAR
@@ -14,6 +14,8 @@ namespace Separate {
 constexpr int budget = 1, blankLimit = 12;
 #elif defined(EASTERN_NINETEEN)
 constexpr int budget = 2, blankLimit = 19;
+#elif defined(EASTERN_ELEVEN)
+constexpr int budget = 0, blankLimit = 11;
 #else
 constexpr int budget = 2, blankLimit = 13;
 #endif
@@ -70,7 +72,8 @@ bool combine(const Legs& a, const Legs& b, bool free, bool owner, Legs& dest) {
         }
     }
     // Full direct count plus two legs, or one fewer direct plus three legs.
-    return dest.v[budget][0] < 3 && dest.v[budget-1][0] < 4;
+    if constexpr (budget == 0) return dest.v[0][0] < 3;
+    else return dest.v[budget][0] < 3 && dest.v[budget-1][0] < 4;
 }
 
 struct Sig {
@@ -113,7 +116,8 @@ struct Test {
     Row empty;
 
     explicit Test(const Grammar& gram) : g(gram), tab(g.edges.size()) {
-        static_assert(((lim == 3 || lim == 9) && budget == 2) || (lim == 6 && budget == 1));
+        static_assert((lim == 9 && (budget == 0 || budget == 2)) ||
+                      (lim == 3 && budget == 2) || (lim == 6 && budget == 1));
         for (int i : g.roots[2]) g.visit(i,used);
         empty.legs.v[0][0] = 1;
         tab[0][{}].push_back(empty);
@@ -133,8 +137,8 @@ struct Test {
         changed = false;
         const auto old = tab;
         for (int i : used) for (auto [t,x,y] : g.edges[i]) {
-#ifdef EASTERN_NINETEEN
-            // Cost three, C=2, k=0 and an acyclic component.
+#if defined(EASTERN_NINETEEN) || defined(EASTERN_ELEVEN)
+            // Cost three, k=0 and an acyclic component.
             if (t == zero) {
                 if (!y) continue;
                 const auto& l = g.keys[x/step];
@@ -188,8 +192,8 @@ struct Test {
         }
         for (int i : g.roots[2]) for (const auto& [s,v] : tab[i]) {
             if (s.dual != 1) continue;
-#ifdef EASTERN_NINETEEN
-            if (s.blanks != 19 || g.keys[i/step].kind % 3 == 0) continue;
+#if defined(EASTERN_NINETEEN) || defined(EASTERN_ELEVEN)
+            if (s.blanks != blankLimit || g.keys[i/step].kind % 3 == 0) continue;
 #endif
             const auto& p = g.keys[i/step].pack;
             Packing root;
@@ -207,8 +211,8 @@ struct Test {
         cout << "deficit " << lim << ", first states " << used.size()
              << ", transitions " << transitions << '\n';
         cout << "refined rows " << rows << ", transition checks " << checks
-#ifdef EASTERN_NINETEEN
-             << ", surviving roots at 19 blanks " << roots << '\n';
+#if defined(EASTERN_NINETEEN) || defined(EASTERN_ELEVEN)
+             << ", surviving roots at " << blankLimit << " blanks " << roots << '\n';
 #else
              << ", surviving roots through " << blankLimit << " blanks " << roots << '\n';
 #endif

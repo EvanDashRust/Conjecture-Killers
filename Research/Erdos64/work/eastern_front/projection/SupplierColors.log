@@ -1,0 +1,6 @@
+'Eastern.SupplierColors.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.SupplierColors.discard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.SupplierColors.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.SupplierColors.changes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.SupplierColors.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.SupplierColors.density' depends on axioms: [propext, Classical.choice, Quot.sound]

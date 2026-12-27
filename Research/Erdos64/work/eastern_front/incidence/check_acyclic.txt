@@ -1,0 +1,27 @@
+cost 3
+unrestricted
+states 3560, nonempty arm states 1592
+site transitions 8583, zero transitions 1644586
+site root 18, zero root 3, dual leaf 15
+d=1, root choices 33, reachable states 5153, transitions 68590
+refined rows 61229, transition checks 271452
+upper bounds on A-8p at A=0,1,...,19,>=20: absent absent 2 absent absent absent absent absent absent absent -6 absent absent absent absent absent absent absent -14 absent absent
+d=2, root choices 14, reachable states 4728, transitions 52088
+refined rows 139021, transition checks 795868
+upper bounds on A-8p at A=0,1,...,19,>=20: absent absent absent -5 absent absent absent absent absent absent absent -5 absent absent absent absent absent -23 absent -13 absent
+cost 4
+unrestricted
+states 3560, nonempty arm states 1592
+site transitions 8583, zero transitions 1644586
+site root 18, zero root 3, dual leaf 15
+d=2, root choices 40, reachable states 8092, transitions 154207
+refined rows 418140, transition checks 5304419
+upper bounds on A-8p at A=0,1,...,26,>=27: absent absent 2 absent absent absent absent absent absent absent -6 absent absent absent absent absent -16 absent -14 absent absent absent absent absent absent absent absent absent
+cost 5
+unrestricted
+states 3560, nonempty arm states 1592
+site transitions 8583, zero transitions 1644586
+site root 18, zero root 3, dual leaf 15
+d=2, root choices 70, reachable states 12405, transitions 381780
+refined rows 486747, transition checks 4582705
+upper bounds on A-8p at A=0,1,...,25,>=26: absent 1 absent absent absent absent absent -9 absent -7 absent absent absent absent absent -9 absent -7 absent absent absent absent absent absent absent absent absent

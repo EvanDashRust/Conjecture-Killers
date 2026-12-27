@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 247: closes the complete seven-type triangle/pentagon overlap partition and establishes mixed rich/overlap cluster exclusions. Unrestricted #64 open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 248: bounded-degree local-tree adaptation of Fangtang's assembly forces linear short-cycle packing and nearly full radius-20 coverage in large subcubic minimal cores. Unrestricted #64 open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 248 written argument](Pass-248.md), [local supply replay](LocalTreeSupply248.js), [receipts](LocalTreeSupply248Results.json).
 - [Pass 247 written argument](Pass-247.md), [finite replay](ClusterCoverage247.js), [receipts](ClusterCoverage247Results.json).
 - [Pass 247 addendum: adjacent triangle runs](Pass-247-Addendum.md), [finite replay](AdjacentTriangles247.js), [receipts](AdjacentTriangles247Results.json).
 - [Pass 246 written argument](Pass-246.md), [finite replay](GappedMenus246.js), [receipts](GappedMenus246Results.json).

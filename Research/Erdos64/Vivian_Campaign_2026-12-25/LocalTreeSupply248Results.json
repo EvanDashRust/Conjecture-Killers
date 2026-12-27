@@ -1,0 +1,167 @@
+{
+  "params": {
+    "cubic": {
+      "threshold": 262144,
+      "K": 21,
+      "seed": 7,
+      "rounds": 16,
+      "depth": 20,
+      "f0": 137.97052631578947,
+      "bound": 3145726
+    },
+    "general": {
+      "threshold": 268435456,
+      "seed": 15,
+      "rounds": 25,
+      "depth": 30
+    },
+    "D": [
+      {
+        "d": 3,
+        "K": 21,
+        "a": 18,
+        "modifiedRadius": 20,
+        "chosenRadius": 20,
+        "ball": "3145726",
+        "maxCycle": 41
+      },
+      {
+        "d": 4,
+        "K": 35,
+        "a": 20,
+        "modifiedRadius": 22,
+        "chosenRadius": 22,
+        "ball": "62762119217",
+        "maxCycle": 45
+      },
+      {
+        "d": 5,
+        "K": 35,
+        "a": 20,
+        "modifiedRadius": 22,
+        "chosenRadius": 22,
+        "ball": "29320310074026",
+        "maxCycle": 45
+      },
+      {
+        "d": 6,
+        "K": 35,
+        "a": 20,
+        "modifiedRadius": 22,
+        "chosenRadius": 22,
+        "ball": "3576278686523437",
+        "maxCycle": 45
+      },
+      {
+        "d": 8,
+        "K": 35,
+        "a": 21,
+        "modifiedRadius": 23,
+        "chosenRadius": 23,
+        "ball": "36491663120107888457",
+        "maxCycle": 47
+      },
+      {
+        "d": 10,
+        "K": 35,
+        "a": 21,
+        "modifiedRadius": 23,
+        "chosenRadius": 23,
+        "ball": "11078672649565626369911",
+        "maxCycle": 47
+      },
+      {
+        "d": 16,
+        "K": 35,
+        "a": 22,
+        "modifiedRadius": 24,
+        "chosenRadius": 24,
+        "ball": "19238985366889408656529017857",
+        "maxCycle": 49
+      },
+      {
+        "d": 32,
+        "K": 35,
+        "a": 23,
+        "modifiedRadius": 25,
+        "chosenRadius": 25,
+        "ball": "20514978655926782222759801598685728801",
+        "maxCycle": 51
+      },
+      {
+        "d": 64,
+        "K": 35,
+        "a": 24,
+        "modifiedRadius": 26,
+        "chosenRadius": 26,
+        "ball": "62609836588436027192306258972041537013733707777",
+        "maxCycle": 53
+      },
+      {
+        "d": 100,
+        "K": 35,
+        "a": 25,
+        "modifiedRadius": 27,
+        "chosenRadius": 27,
+        "ball": "777900728925616072699760791510190013018158722368870101",
+        "maxCycle": 55
+      },
+      {
+        "d": 256,
+        "K": 35,
+        "a": 26,
+        "modifiedRadius": 28,
+        "chosenRadius": 28,
+        "ball": "24351813040932654925031852794769971397575588541744262214720718503937",
+        "maxCycle": 57
+      },
+      {
+        "d": 1000,
+        "K": 35,
+        "a": 28,
+        "modifiedRadius": 30,
+        "chosenRadius": 30,
+        "ball": "972375718700486718475599038551175962342387558117824276283280261412618870261924790015000001",
+        "maxCycle": 61
+      },
+      {
+        "d": 10000,
+        "K": 35,
+        "a": 32,
+        "modifiedRadius": 34,
+        "chosenRadius": 30,
+        "ball": "997203786700079091351841846884322718499013283907250521751371344256839130396515146464565055604881726019249790001500000001",
+        "maxCycle": 61
+      }
+    ],
+    "conditionalCubicPackingCoefficient": "1/257949532"
+  },
+  "explicitBoundary": {
+    "L": "1099511627776",
+    "H": "106338239663276840160151120179751813440000",
+    "checks": {
+      "scales": true,
+      "alpha": true,
+      "backward": true,
+      "q": true,
+      "growth": true,
+      "rounding": true,
+      "linkage": true,
+      "pairs": true,
+      "reservoirs": true,
+      "exclusion": true,
+      "base": true
+    },
+    "nLowerBound": "4 L^158 < n; remaining monotonic estimates in proof"
+  },
+  "controls": {
+    "graphs": 200,
+    "balls": 18776,
+    "cyclicBalls": 13426,
+    "trees": 5350,
+    "fullCubicTrees": 3871,
+    "packingChecks": 13426,
+    "pruningIdentities": 200,
+    "nonemptyPockets": 190
+  }
+}

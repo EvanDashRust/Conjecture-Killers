@@ -1,0 +1,7 @@
+Audited root theorems: [Vivian263.two_small_deficit_shores, Vivian263.one_defect_wedge, Vivian263.wedge_cycle, Vivian263.wedge_apex_degree, Vivian263.small_deficit_comparison, Vivian263.minimum_requires_two_weak_contacts, Vivian263.leaf_prune_deficit, Vivian263.minimum_two_deficit_classification, Vivian263.minimum_two_weak_pocket, VivianPortFlow.minimal_branch_restriction, VivianPortFlow.four_branch_thinning, VivianPortFlow.minimum_forbids_four_three_incidence, VivianPortFlow.sharedWeight_sum_bound, VivianPortFlow.minimum_weighted_shared_bound, VivianPortFlow.minimum_shared_count_bound, VivianPortFlow.minimum_physical_shared_bound, VivianPortFlow.minimum_physical_weighted_bound, Vivian262.crossing_not_dyadic, Vivian262.optimized_deficit_union, Vivian262.small_weak_contact_pocket]
+Total transitive constants in proof cone (types + proof bodies): 8155
+Axioms in transitive closure (3): #[propext, Classical.choice, Quot.sound]
+Unsafe/partial constants in transitive closure (0): #[]
+Opaque constants in transitive closure (2): #[Lean.opaqueId, String.Internal.append]
+Project modules used in transitive closure (0 modules):
+KERNEL REPLAY SUCCEEDED: all 8155 transitive constants (Init+Std+Batteries+Mathlib+Vivian263) verified by fresh Lean 4 kernel!

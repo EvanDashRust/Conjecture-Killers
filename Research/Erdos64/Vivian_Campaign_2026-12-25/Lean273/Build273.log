@@ -1,0 +1,15 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'Vivian273.add_positive_interval' depends on axioms: [propext, Quot.sound]
+'Vivian273.power_window' depends on axioms: [propext, Quot.sound]
+'Vivian273.all_positive_hit' depends on axioms: [propext, Quot.sound]
+'Vivian273.single_s_hit' depends on axioms: [propext, Quot.sound]
+'Vivian273.full_interval_price_bound' depends on axioms: [propext, Quot.sound]
+'Vivian273.mark_expected_penalty' depends on axioms: [propext, Quot.sound]
+'Vivian273.sampled_linear_74' depends on axioms: [propext, Quot.sound]
+'Vivian273.cubic_packing_fraction' depends on axioms: [propext, Quot.sound]
+'Vivian273.event_weight_exact' depends on axioms: [propext, Quot.sound]
+'Vivian273.cylinder_bound' depends on axioms: [propext, Quot.sound]
+'Vivian273.normalized_cylinder' depends on axioms: [propext, Quot.sound]
+'Vivian273.deep_cylinder' depends on axioms: [propext, Quot.sound]
+'Vivian273.aggregate_sampled_linear_74' depends on axioms: [propext, Quot.sound]
+Lean exit: 0

@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof or counterexample. Pass 272 establishes that strict two-defect regions of arbitrary degree have at most three components after three-site deletion and at most four after four-site deletion. Equality forces rigid physical three-port caps. At actual least order two free caps on three separator labels must share a port-pair with exact dyadic shift tests 2 and 3 while shift 4 is forbidden; a four-site triple-free cap permits at most one double payment at its full label. Lean-checked count/price combinatorics and independent synthetic controls. Global cycle-length alignment remains open.
+**Status: OPEN.** Pass 273 improves the explicit general chorded-hexagon loss bound from n≤33,024 B to n≤74 B, using a sharper physical turn penalty, socket-pair marginal charge, and two-sided deep-position sampling. Thus every cubic dyadic-free graph would leave at least a 1/1333 fraction outside any disjoint chorded-hexagon packing. Exact menu, dyadic-window, Bernoulli cylinder and rational expectation arithmetic verified in Lean 4.19, with independent finite track controls. The corresponding effective plain-hexagon bound and unrestricted dyadic-cycle theorem remain open.
 
+- [Pass 273 chorded-hexagon linear-loss constant 74 (from 33,024)](Pass-273.md), [Lean and finite controls](Lean273/).
 - [Pass 272 three-/four-vertex separator bounds and exact connector tests](Pass-272.md), [Lean and finite controls](Lean272/).
 - [Pass 271 integral cycle-cover compatibility and bounded physical shore obstructions](Pass-271.md), [Lean and finite controls](Lean271/).
 - [Pass 270 strict cubic CW capacity and two-defect mixed cut reserve](Pass-270.md), [Lean and finite controls](Lean270/).

@@ -1,0 +1,4 @@
+record tests 6330 ties 1586 interval witnesses 961
+formal-edge positions retained 4 on four-ear route 3
+signed advance tests 11880 negative translations 3942
+weighted subtree cuts 70956 largest nonleading sum 39

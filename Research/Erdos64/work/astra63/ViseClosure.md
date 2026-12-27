@@ -87,6 +87,16 @@ For the original minimum, [the forest of shores](shore_forest.md) uses a further
 
 ## Current finite forcing and the outstanding alternatives
 
+### The route that now has to occur
+
+[The maximizing-route criterion](maximizing_routes.md) allows unbounded skeletons at all levels. With \(\gamma\) from the ordinary detour result, fix a sufficiently small absolute \(\tau>0\) as in that proof. For each fixed A, a sufficiently large minimum in the genuine-defect case needs some node where **every** maximizing route obeys
+\[
+       1+\ell-z>A+\tau\sum_{i\ne i_*}m_i .
+\]
+Here \(\ell\) counts slots, z counts actual identifications on those slots, \(m_i\) are the selected child maxima with one added, and only a largest child is exempted. Thus after setting aside at most one child there is a maximum pair of tracks, or a maximum path, with a positive fraction of skeletal vertices in its physical length. This fraction is independent of A. The existence threshold is qualitative. The [prior size cutoff](general_pole_bound.md) remains the effective one for a fixed bound on skeleton orders.
+
+At a [lowest violation for fixed A](lowest_route.md) every physical circuit in the opened skeleton also has bounded mean slot price, with a constant depending on A. The [disjoint return count](majority_ears.md) controls large off-track slots with both ends on the maximizing system. What is missing is control of the rest of the exterior, including large three-contact regions and the ordinary portions of the tracks. It would be invalid to choose A large relative to a constant already depending on A. The [small tests](check_maximizing_routes.txt) concern the arithmetic and path orders only.
+
 ### The leading implication now needs only one large rigid skeleton
 
 [The arbitrary-degree theorem](general_pole_bound.md) handles arbitrary numbers of high-degree vertices, arbitrary numbers of identifications at serial joins and unbounded depth. Fix B. There is a computable, unevaluated order cutoff \(J_B\) for 2-connected full poles of order below N whose **individual** rigid skeletons all have order at most B. The [physical argument](general_pole_geometry.md) retains actual charges, and [near equality in the price count](general_pole_price.md#what-near-equality-would-require-in-both-parities) supplies both parities where needed. This replaces the cubic even-advance test. The proof still uses the earlier written and computer-assisted detour estimates. [Synthetic checks](check_general_pole.txt) test the nested prices.

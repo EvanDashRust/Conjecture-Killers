@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · A maximizing path or two tracks of bounded mean price
+
+Use [the current implication](work/astra63/ViseClosure.md#the-route-that-now-has-to-occur), [maximizing routes](work/astra63/maximizing_routes.md) and [the restart notes](work/astra63/ViseHandoff.md). The physical length outside at most one child is now comparable with the number of traversed skeleton edges at a forced node. The unexplored exterior and the single finite target remain open.
+
 ## 27 December UTC · Arbitrary degrees force an individual large skeleton
 
 Use [the new finite implication](work/astra63/general_pole_bound.md) and [the proof map](work/astra63/ViseClosure.md#the-leading-implication-now-needs-only-one-large-rigid-skeleton). For a specified skeleton order B, a large minimum must exceed it in an individual rigid skeleton even with high vertices and arbitrary depth. The remaining skeleton may have expanded slots, and none of the finite cutoffs have been evaluated. The conjecture is open. See [the handoff](work/astra63/ViseHandoff.md) before resuming.

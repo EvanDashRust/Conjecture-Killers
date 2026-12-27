@@ -1,0 +1,4 @@
+Three-position control [4, 7, 9, 10] new 1
+Three-position control [4, 9, 31, 34] new 0
+Collision by reuse of the left region verified
+Five-position controls [('certificates', 24490), ('new at units', 21), ('overlaps', 619), ('systems', 3228)]

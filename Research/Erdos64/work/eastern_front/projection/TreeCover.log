@@ -1,0 +1,7 @@
+'Eastern.TreeCover.forest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.TreeCover.generalGroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.TreeCover.doublePositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.TreeCover.companion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.TreeCover.clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.TreeCover.cleanTight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.TreeCover.finalCount' depends on axioms: [propext, Classical.choice, Quot.sound]

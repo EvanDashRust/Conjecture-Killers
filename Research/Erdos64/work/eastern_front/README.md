@@ -2,11 +2,11 @@
 
 **Open.** Suppose that a nonempty finite simple graph of minimum degree at least three with no power-of-two simple cycle exists. Minimize its order $n$ first and its size $e$ second, over all such graphs.
 
-**Main written theorem.** [Counting positive remainders twice](StrictGap.md) proves
+**Main written theorem.** [Exposing unused endpoints](incidence/EndpointExposure.md) proves
 $$
- 88n-47e\ge11\rho,
+ 58n-31e\ge7\rho+x/2,
 $$
-where $\rho$ is the cycle rank of the subgraph on the cubic vertices. In particular $e/n\le88/47$. This is a graph-level written proof. It is independent of any finite search. The Lean checks have narrower scope as specified in [the verification record](Verification.md).
+where $\rho$ is the cycle rank of the subgraph on the cubic vertices and $x=2h-|L_2|$ is the slack of the length-two projection. In particular $e/n\le58/31$. The written proof uses a small finite local check. The Lean checks have narrower scope as specified in [the verification record](Verification.md).
 
 **First checkpoint.** [Alice's argument, reviewed and completed](review/AliceAudit.md) gives
 $$
@@ -32,3 +32,5 @@ The [marked triple proof](projection/MarkedTriples.md) improves the estimate to 
 
 * [Whole cubic components](WholeComponents.md) give $15n-8e\ge 2\rho$. An [independent proof](projection/FifteenEighths.md) pays for the two-edge projection slack and includes a seven-site path argument.
 * [Counting positive remainders twice](StrictGap.md) uses these two results to pass $15/8$. Its four-edge labels allow three outer sites at a center in $L_0$.
+
+* Two routes reach $58/31$. [Tree cover](projection/TreeCover.md) uses a packing and a hitting set in a forest. [Endpoint exposure](incidence/EndpointExposure.md) counts the unmarked sites by changing a tiling. Both rely on a small local enumeration. The finite statements have independent replays.

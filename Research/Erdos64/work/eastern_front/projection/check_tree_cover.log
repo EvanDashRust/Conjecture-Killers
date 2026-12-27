@@ -1,0 +1,16 @@
+word            triad         ij ik jk (contact positions or direct)
+!XXAVVAAVVA     (4, 7, 8)    1/6 1/9 5/10
+!XXVVAAVVAA     (1, 6, 7)    4/5 direct 4/9
+!AXXVAAVVAA     (2, 6, 11)   1/9 1/8 5/8
+!AXXVVAAVVA     (1, 2, 7)    1/6 direct 1/10
+!VXXVVAAVVA     (1, 7, 8)    direct 2/5 5/10
+!XXAAAAAVVAAVV  (4, 8, 11)   1/9 1/10 9/14
+!XXVVAAVVAAAAA  (1, 6, 7)    4/5 direct 4/9
+!AXXAAAAAVVAAV  (2, 7, 13)   1/10 1/10 direct
+!AXXAAAAVVAAVV  (2, 6, 11)   1/9 1/14 9/10
+!AXXVAAVVAAAAA  (1, 7, 12)   direct 1/8 8/9
+!AXXVVAAVVAAAA  (1, 2, 7)    1/6 direct 1/10
+!VXXAAAAAVVAAV  (1, 7, 13)   direct 2/10 direct
+!VXXAAAAVVAAVV  (1, 5, 11)   1/9 2/14 direct
+!VXXVVAAVVAAAA  (1, 7, 8)    direct 2/5 5/10
+All 14 words support an eight-edge triad.

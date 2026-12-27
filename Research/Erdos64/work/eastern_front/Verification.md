@@ -48,3 +48,17 @@ The Lean project now also covers the layer partition, degree identity, decomposi
 [StrictGap.md](StrictGap.md) checks the first and last seven positions of the fully marked path, treating orders 14 and 17 separately. Every route through two owner contacts in the exceptional seven-site word has interval lengths summing to four, two more edges at the owner and two at the free terminals. Every label of weight two allows all three endpoint choices.
 
 [Strict.lean](Lean/Eastern/Strict.lean) checks the local arithmetic and both sums including the integer saving and cycle-rank terms. The regular build and axiom commands now check 27 roots. They do not formalize the path argument at length eight or the binary projection choice.
+
+## Two routes to 58/31
+
+The forest-cover proof uses the tree intersection property on a family of three-site paths. The counted degree of a deleted marked site is at most two in the cubic subgraph. A deleted unmarked site may have degree three. For the two-hole exception the original checker constructs the routes from two intervals and a possible owner. A separate [DFS](projection/independent_tree.py) generates the full interior graph and explores all simple paths of length six. All five order-11 words and all nine order-14 words admit at least two different suitable triples of sites. The [other proof](incidence/EndpointExposure.md) has a further suffix filter, leaving seven words, and uses its own verifier. These computations test local words only.
+
+~~~sh
+python3 -B projection/check_tree_cover.py | diff -u projection/check_tree_cover.log -
+python3 -B projection/independent_tree.py | diff -u projection/independent_tree.log -
+python3 -B incidence/check_tight.py | diff -u incidence/check_tight.txt -
+(cd Lean && lean ../projection/TreeCover.lean) | diff -u projection/TreeCover.log -
+(cd Lean && lean ../incidence/EndpointExposure.lean)
+~~~
+
+All passed. These last two Lean files verify arithmetic from hypotheses. The graph arguments and enumeration are separate.

@@ -1,0 +1,13 @@
+literal Q=6 n=6 legal=1 n+1 legal=0
+literal Q=8 n=10 legal=1 n+1 legal=0
+literal Q=10 n=14 legal=1 n+1 legal=0
+period Q=6 n=6 legal=1 n+1 legal=0
+period Q=8 n=10 legal=1 n+1 legal=0
+period Q=10 n=14 legal=1 n+1 legal=0
+period Q=12 n=18 legal=1 n+1 legal=0
+period Q=14 n=22 legal=1 n+1 legal=0
+period Q=16 n=26 legal=1 n+1 legal=0
+period Q=18 n=30 legal=1 n+1 legal=0
+period Q=20 n=34 legal=1 n+1 legal=0
+sharp alternating odd periods Q=22..1024 checked
+abstract mixed adjacent-menu period 16 T=0,1,8,9,13,14,15 S=2,3,5,6,7,10,11,12 disjoint; all dyadic targets excluded

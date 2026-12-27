@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 277 bounds Strahler branching rank of small-adhesion regions in terms of the number of high labels at the appropriate auxiliary minima, forces bounded caps to concentrate on repeated identical hub pairs, and proves exact return-price exclusions at shifts 0,1,2. No universal order bound yet. Upper-ceiling priority; lower search paused.
+**Status: OPEN.** Pass 278 establishes an explicit linear interface bound for homogeneous repeated-cap trees and a finite mixed marked-spine ceiling under the written line-root theorem. With fixed hub count, bounded residual block orders and bounded unmarked runs this yields a finite ceiling at the one-defect minimum. The universal order bound remains open; lower enumeration paused.
 
+- [Pass 278 effective homogeneous-tree closure and marked-spine ceiling](Pass-278.md), [controls](Pass278Control.js).
 - [Pass 277 rare-label rank and repeated-pair cap return theorem](Pass-277.md), [controls](Pass277Control.js).
 - [Pass 276 high-degree density, residual cut marking and three-port alternative](Pass-276.md), [Lean arithmetic and physical controls](Lean276/).
 - [Pass 275 order-32 rows 28–30 closed and one-high equality skeleton](Pass-275.md), [Lean and finite controls](Lean275/).

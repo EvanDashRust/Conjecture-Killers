@@ -2,6 +2,25 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## Small cores and the comparison gap
+
+**27 December 2026 UTC. The unrestricted conjecture is open.** Start with [the principal review of Vivian 248–251](pass250_review.md) at [main 23b66f3](https://github.com/EvanDashRust/Conjecture-Killers/commit/23b66f38ba98925a542cf486609db957cef715ff). The review checks pruning, physical cuts, eligibility, path prices and assembly. It supplies a missing short uncrossing step in 250 §3 and an alternative end of §4. The ungirthed statement is written, with only named components checked in Lean by Vivian. Refresh main before resuming.
+
+| Quantity | Available implication | Open dependency |
+|---|---|---|
+| Host order m | In a connected cubic host the full set qualifies. A proper qualifying shore can be much smaller. | A large m alone does not activate the core theorem. |
+| Inclusion-minimal qualifying W, of order n | Pass 250 gives an absolute ceiling on n in a bridgeless dyadic-free cubic host. The earlier [incidence version](fresh_core_closure.md) uses a different test and a fixed small comparison assumption. | Need a finite descent, forbidden configuration or effective coverage. In arbitrary degree even the stated large-core conclusion of 250 is weaker. |
+| Proper trapped full-cubic S inside W | Cut at most four forces order at most 5354. A qualifying four-cut in a cubic host instead needs at least 5356 sites. | The stall proof needs clean sites and the asymptotic reservoir budgets. It does not give a cover of an arbitrary small W. |
+| Least order N with at most one defect | In the no-defect branch of [this minimization](terminal_comparison.md) the graph is [3-connected cubic](serial_reassembly.md), excluding two-edge shores. | If there is a bivalent the host need not be cubic. Adding a missing marker may itself create a dyadic. An order or rank comparison needs its own strictness check. |
+
+Active objective is a finite obstruction for two, three and four boundary edges, including interaction between the core and its exterior. The earlier growing contradiction below does not bridge this gap. Do not extend numerical frontiers without a proof dependency.
+
+**Finite results since the previous handoff.**
+
+* [9e4585b](https://github.com/EvanDashRust/Conjecture-Killers/commit/9e4585bc58d82a72bdaed664dd55afe4067acfbb) · [Six clusters](six_clusters.md) and [independent audit](six_audit.md) at [657be90](https://github.com/EvanDashRust/Conjecture-Killers/commit/657be908eac15b36ad7b1326dfd4d1aa29c01bfc). Every cubic graph covered by pentagons and triangles that meet pentagons has a dyadic. This allows all overlaps. It leaves isolated triangles and uncovered vertices. [ClusterReturns.lean](ClusterReturns.lean) checks seven arithmetic consequences on 4.34.1, 4.33.1 and 4.36.0. The graph proof and two finite classifications are separate.
+* [8176676](https://github.com/EvanDashRust/Conjecture-Killers/commit/8176676688b12e8138596ceadaa591dafd547da5) · [Triangle allowances](triangle_allowance.md) permit an exact doubling descent including adjacent triangles under explicit compatible socket inequalities. They are not yet universal. Check simultaneous passages through a surrogate triangle.
+* [aff90f7](https://github.com/EvanDashRust/Conjecture-Killers/commit/aff90f781a3e126598da0bdafffeeb5d7285ae5a) · [One nongood turn](one_turn.md) uses tree exchange to handle independent pentagons with missing sockets in a bipartite incidence subgraph. The finite test needs the indicated occupied corners and degree sum. It allows unbounded degree on the other side. The receipts for check_six_clusters, check_six_audit, check_triangle_allowance and check_one_turn matched Python replays with assertions after extraction from this commit.
+
 ## Spaced turns and finite price tests · 27 December 2026 UTC
 
 **The unrestricted problem remains open.** The new proofs work on actual finite graphs, without an order threshold or a limiting law. None establishes that an arbitrary finite minimum must have the required coverage, factor or system of routes. Keep the growing contradiction below separate.

@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Small cores and the finite comparison
+
+[Restart and dependency map](work/astra63/ViseHandoff.md#small-cores-and-the-comparison-gap) · [Independent written audit of Vivian 248–251](work/astra63/pass250_review.md) · [Six clusters](work/astra63/six_clusters.md) and [review](work/astra63/six_audit.md) · [Triangle descent](work/astra63/triangle_allowance.md) · [Tree exchange](work/astra63/one_turn.md). Pass 250 bounds the order of a minimal qualifying core in a bridgeless cubic dyadic-free host. The order of that host and the order of a smallest one-defect witness are separate. The finite problem remains open. Focus on two-, three- and four-edge boundaries.
+
 ## 27 December UTC · Operation Vise · finite pentagon theorems
 
 **[Updated dependency map and restart](work/astra63/ViseHandoff.md#spaced-turns-and-finite-price-tests--27-december-2026-utc)**. Written proofs for the [cubic pentagon factor](work/astra63/pentagon_factor.md), [triangle-free overlapping coverage](work/astra63/pentagon_coverage.md), [one arbitrary outside neighbor](work/astra63/pentagon_boundary.md) and [mixed factors with independent triangles](work/astra63/independent_repeats.md), including repeated seams. Two Lean files check specific arithmetic and endpoint consequences. [Pairing orders](work/astra63/pairing_orders.md) and [connected switch spectra](work/astra63/turn_switches.md) give other exact-hit criteria. The **arbitrary finite minimum is unresolved**. The new factor and coverage assumptions have not been forced there.

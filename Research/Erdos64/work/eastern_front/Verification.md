@@ -79,3 +79,16 @@ python3 -B review/check_blocks.py | diff -u review/check_blocks.txt -
 ~~~
 
 These hand proofs still depend on the earlier finite single-path verification. Lean has not verified all their graph inputs.
+
+## Alice's complete graph theorem
+
+**End-to-end Lean proof, 27 December 2026.** [Density.lean](Lean/Eastern/Density.lean) now proves `Eastern.Standard.alice` with the single mathematical hypothesis `Standard G` on an arbitrary finite simple graph. The conclusion is $9|E(G)|\le17|V(G)|$. The comparison quantifies over every other finite simple graph, regardless of degree cap. The witness, packing and projection data are constructed in the proof. The stronger local conclusion `Eastern.Least.alice_data` records both projection slacks and the number of vertices with zero high neighbors. The existence implication `Eastern.Counterexample.minimum_with_bound` begins with an arbitrary counterexample and produces a standard minimum with the bound.
+
+[BasePacking](Lean/Eastern/BasePacking.lean) distinguishes a lost length-two site from a blocked triple endpoint. A double witness accounts for exactly two contacts in each of its pieces. The packing protects one blocked site when present, then injects the unusable triples into the remaining blocked sites. [Reserve](Lean/Eastern/Reserve.lean) chooses the centers and proves the new triples disjoint, unblocked and correctly counted.
+
+~~~sh
+cd Lean
+./verify.sh
+~~~
+
+The [axiom log](Lean/Check.log) covers 52 theorem roots at this checkpoint. The [replay](Lean/Replay.lean), adapted from Clarence and Vivian, traverses types and proof bodies and submits the dependency map to an empty kernel. The [receipt](Lean/Replay.log) shows 16,415 constants, no unsafe or partial declarations, and only propext, Classical.choice and Quot.sound as axioms. This result formalizes the multiplicative $17/9$ bound, independently of the additional finite saving and later written improvements.

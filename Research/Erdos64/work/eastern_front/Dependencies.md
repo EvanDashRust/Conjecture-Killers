@@ -31,3 +31,7 @@ For the right axis the chain is the binary projection on high vertices, then the
 ## Lean route theorem
 
 The precise order and size comparison is `Eastern.Standard`. Its conversion to `Eastern.Least` and the half-order and arbitrary-size versions of the projection argument belong to the same Lean project. The theorem `Eastern.RouteUniform.budget` works at any single length $2^{d+1}$ and any finite terminal set. When the terminal set is too large to glue the exceptional vertex safely, a violation would already require more disjoint nonempty interior sets than there are vertices outside the terminals.
+
+## Complete Alice proof in Lean
+
+`Standard.exists_of_counterexample` → `Standard.toLeast` → layer counts and components → `Least.assign` → `Assignment.base` and `Base.choose_extra` → `Base.Chosen.weighted` using twoBudget and fourBudget → `Least.alice_data` → `Standard.alice`. The binary projection modules are not needed for this original bound. The finite word checks, the literature, and all files outside the pinned Lean project are absent from the theorem's proof dependencies.

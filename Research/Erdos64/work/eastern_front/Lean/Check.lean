@@ -42,3 +42,12 @@ import Eastern
 #print axioms Eastern.ZeroCount.mixedSign
 #print axioms Eastern.ZeroCount.special
 #print axioms Eastern.ZeroCount.final
+#print axioms Eastern.Assignment.local_budget
+#print axioms Eastern.Base.all_packed
+#print axioms Eastern.Base.losses
+#print axioms Eastern.Base.Chosen.pack
+#print axioms Eastern.Base.Chosen.order
+#print axioms Eastern.Base.Chosen.weighted
+#print axioms Eastern.Least.alice_data
+#print axioms Eastern.Standard.alice
+#print axioms Eastern.Counterexample.minimum_with_bound

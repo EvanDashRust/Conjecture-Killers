@@ -8,11 +8,11 @@ $$
 $$
 where $\rho$ is the cycle rank of the subgraph on the cubic vertices and $x=2h-|L_2|$ is the slack of the length-two projection. In particular $e/n\le101/54$. The written proof uses a small finite local check. The Lean checks have narrower scope as specified in [the verification record](Verification.md).
 
-**First checkpoint.** [Alice's argument, reviewed and completed](review/AliceAudit.md) gives
+**Complete Lean theorem.** [Alice's argument, reviewed and completed](review/AliceAudit.md) gives
 $$
  3n/2\le e\le 17n/9.
 $$
-If there are at least two vertices of degree at least four, the stronger integer bound $9e+23\le17n$ holds. The exact identity in that file describes how much slack each of seven quantities contributes. The coefficient improves the [earlier $19/10$ proof](../reviewer/least_density.md), independently checked in the last section. The argument leaves the cubic case open.
+The [proof from standard minimality](Lean/Eastern/Density.lean) passed a [fresh-kernel replay](Lean/Replay.log). In the written proof, if there are at least two vertices of degree at least four, the stronger integer bound $9e+23\le17n$ holds. The exact identity in that file describes how much slack each of seven quantities contributes. The coefficient improves the [earlier $19/10$ proof](../reviewer/least_density.md), independently checked in the last section. The argument leaves the cubic case open.
 
 * [Dependencies and comparison classes](Dependencies.md)
 * [Reproduction and scope of verification](Verification.md)

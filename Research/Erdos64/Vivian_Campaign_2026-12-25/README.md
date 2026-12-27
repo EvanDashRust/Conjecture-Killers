@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 283 gives recursive polynomial fragmentation and sublinear treewidth at actual minima (conditional on the written expander path-deletion input), polynomially growing strict cores, and incorporates the principal effective upper-certificate search for auxiliary M. The unrestricted ceiling remains open; lower enumeration paused.
+**Status: OPEN.** Pass 284 normalizes arbitrary q-free torso slots, extends exact weighted cycle constraints to all child links, and excludes duplicate three-branch menus at concentrated anchors by a smaller physical comparison. Genuine-defect host ceiling remains open; lower enumeration paused.
 
+- [Pass 284 q-free slot normalization and duplicate three-branch descent](Pass-284.md), [controls](Pass284Control.js).
 - [Pass 283 recursive fragmentation and growing strict cores](Pass-283.md), [controls](Pass283Control.js).
 - [Pass 282 balanced sparse separators and quantitative adjustable core coverage](Pass-282.md), [controls](Pass282Control.js).
 - [Pass 281 computable radius certificates, joint tails and cross-layer return separation](Pass-281.md), [controls](Pass281Control.js).

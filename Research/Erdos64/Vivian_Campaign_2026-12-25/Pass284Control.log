@@ -1,0 +1,4 @@
+{
+  "ringOrderAndSeamChecks": 512,
+  "threeBranchContactControls": 200
+}

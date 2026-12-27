@@ -1,6 +1,6 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 307 gives cofinal laminar exact pieces, one-endedness, a bivalent majority and positive-density completion damage in the tagged infinite-block regime. Pass 306 odd-core conditional cubic ceiling remains; no uniform B or universal order ceiling. Eastern written 71/38; complete Lean 17/9.
+**Status: OPEN.** Pass 307 gives cofinal laminar exact pieces, one-endedness, a bivalent majority and positive-density completion damage in the tagged infinite-block regime; Mabel's late theorem excludes the tagged infinite-block event under the growing inputs. Remaining events: tagged all-finite blocks or no visible large success. Pass 306 odd-core conditional cubic ceiling remains; no uniform B or universal order ceiling. Eastern written 71/38; complete Lean 17/9.
 
 - [Pass 307 cofinal exact pieces and positive decoration damage](Pass-307.md), [controls](Pass307Control.js).
 - [Pass 306 odd-core conditional ceiling and spectral forest transfer](Pass-306.md), [theta controls](Pass306ThetaControl.js), [forest controls](Pass306ForestControl.js).

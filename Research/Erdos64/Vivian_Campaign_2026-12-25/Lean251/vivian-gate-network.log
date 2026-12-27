@@ -1,0 +1,25 @@
+VivianGateNetwork.lean:29:0: warning: automatically included section variable(s) unused in theorem `Erdos64Vivian.dedicated_ordinary_edge`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+VivianGateNetwork.lean:35:0: warning: automatically included section variable(s) unused in theorem `Erdos64Vivian.dedicated_gate_unique`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+VivianGateNetwork.lean:58:0: warning: automatically included section variable(s) unused in theorem `Erdos64Vivian.dedicated_gate_exit`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Erdos64Vivian.dedicated_gate_stall_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64Vivian.dedicated_gate_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64Vivian.dedicated_gate_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64Vivian.physical_host_stall_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]

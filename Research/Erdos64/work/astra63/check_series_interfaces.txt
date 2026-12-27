@@ -1,0 +1,12 @@
+cycle_tables 37581
+direct_splits 180
+displayed_descent 1
+fixture_descent 1
+fixture_supports 1459
+layouts 2910
+long_split_examples 8
+quotient_tests 40958
+simultaneous_splits 34
+splits 393
+strict_saves 359
+witnesses 664

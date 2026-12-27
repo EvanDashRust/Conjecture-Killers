@@ -1,0 +1,12 @@
+block_forests 120
+block_tree_assignments 1831
+cycles_on_trials 67596
+dormant_examples 6
+even_sets 800
+nested_blocks 80
+qualified_trials 5906
+small_blocks 433
+small_equal_pairs 180
+tight_block_assignments 400
+triangle_trials 28
+variable_rejections 8091

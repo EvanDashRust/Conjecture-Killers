@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Extra positions for finite reductions
+
+Open. [The series calculation](work/astra63/series_interfaces.md) gives an exact bivalent budget on every selected support of the stated type. [The map](work/astra63/ViseClosure.md#exact-reassembly-in-a-proper-support) and [the handoff](work/astra63/ViseHandoff.md) include a new proper-support test, obstruction and verification instructions.
+
 ## 27 December UTC · Applying the price gaps at a smaller scale
 
 Open. See [the partner and rank conclusion](work/astra63/ViseClosure.md#where-the-new-gaps-give-physical-returns) for the application to failed folds and to successful sides with two private tips. The [handoff](work/astra63/ViseHandoff.md) specifies which weighted and growth assumptions remain.

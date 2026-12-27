@@ -1,0 +1,13 @@
+compatible_bridges 18
+cube_signed 26
+cyclic_rejections 20317
+fixed_path_blocks 75
+internal_point_pairs 44096
+protected_profiles 15
+protected_sums 8503055
+rank_tests 4866
+residue_ranges 4
+signed_changes 80
+target_tests 100
+terminal_classes 54
+two_tree_cycles 56

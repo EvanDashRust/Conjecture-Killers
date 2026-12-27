@@ -1,0 +1,9 @@
+admissible_supports 316
+coordinate_deletions 1169
+double_switches 10128
+low_contact_counts 1119
+noncrossing_diagrams 64
+omitted_parities 44
+parity_tests 83
+six_contact_pairs 10
+strict_mergers 290

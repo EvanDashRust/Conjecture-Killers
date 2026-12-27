@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## Finite reassembly with remote split positions
+
+**27 December UTC.** Use [the interface map](ViseClosure.md#exact-reassembly-in-a-proper-support), [construction](series_interfaces.md), [changes in price](series_prices.md), [rank obstruction](intact_rank.md) and [decision procedure](profile_decision.md). The assumed intact pieces and every-cycle preservation are decisive restrictions. Use `python -B` on check_series_interfaces.py, check_series_prices.py, check_physical_turn_limit.py, check_intact_rank.py and check_class_switch.py from this directory. The [earlier gate checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/5620519cad6256aac10451109c034244b1b9e6c6) and Vivian 300 direct the parallel attack on actual contacts. Last checked Clarence 83e9975 and Eastern Front 34692a0. Open.
+
 ## Unconditional rank cuts at fixed slot data
 
 **27 December UTC.** Start at [the current frontier](ViseClosure.md#where-the-new-gaps-give-physical-returns), [the partner](true_slot_partner.md), [the gate](true_slot_gate.md), [the two-tip case](successful_two_tips.md) and [the cut](unconditional_rank_cut.md). Use `python -B check_true_slot_gate.py`. The [previous checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/b1c9739ddd3f15b198a996f3ec754f05d8286408) includes the final exponent checks. The path for this next use is unweighted with ends fixed. Work on bounded patterns and the analogue of [bare localization](bare_localization.md). The controlled slot premises are retained. Last checked through Vivian 298, Clarence 83e9975, Eastern Front 4b21700. Unrestricted problem open.

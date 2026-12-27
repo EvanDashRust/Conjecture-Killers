@@ -1,0 +1,5 @@
+boxes 2106
+boxes_using_remote_splits 492
+digon 6219
+dyadic 10768
+vectors 4579

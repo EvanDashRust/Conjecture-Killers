@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Power saving on actual price gaps
+
+Open. Start at [the written gap theorem](work/astra63/paired_gap_rate.md) with fixed true-slot data and a genuine return, [the reviews and finite checks](work/astra63/paired_gap_rate.md#review-and-reproduction), and [the handoff](work/astra63/ViseHandoff.md). The unrestricted conjecture and the finite bridge are not settled.
+
 ## 27 December UTC · Signed growth for actual paired prices
 
 Open. [The index](work/astra63/paired_signed_index.md) links the ordered windows, the signed-sets proof and its finite checks. [The restart notes](work/astra63/ViseHandoff.md) distinguish the two physical contact counts from ordinary interpolation.

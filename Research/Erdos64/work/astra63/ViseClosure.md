@@ -222,7 +222,11 @@ Under the preceding fixed-slot assumptions, with a genuine exterior return and *
 
 Four separate short paths need not contain an admissible pair. Use [the ordered-window and signed-growth result](paired_signed_index.md) instead. For \(k=\lfloor B^a\rfloor\) independent sections of scale h, their paired price sets \(E_i\) have signed size \(|rE_i-rE_i|\gtrsim h/\log^{202}(2B)\) at a fixed r. The [two actual labels](paired_two_label_count.md) and [restored choices](off_returned_arms.md) are treated separately. The [independent review](paired_section_audit.md) checks these steps.
 
-The next issue is a bounded common step and an appropriate closing residue. A large signed set need not itself be a true passage. Even an exclusion of all these large physical gaps would concern the stated class and still require the later comparisons and a finite bridge.
+### A power saving for every physical price gap
+
+[The complete implication for this class](paired_gap_rate.md) uses [bounded moduli and an end arm](paired_gcd.md) and [independent-pair interpolation](pair_interval_sweep.md). For some \(\zeta>0\), all gaps between consecutive actual prices, including the artificial initial zero, are eventually below \(B^{1-\zeta}\). The large-gap contradiction uses a dyadic cycle with the actual end corrections and compatible intervening choices. See [the verification scope](paired_gap_rate.md#review-and-reproduction).
+
+This assumes fixed true-slot data, the sparse original-site damage in both graphs, and a genuine outside return. There is no extra connected deletion. The next test is to apply this at a long three-contact return with another nearby occurrence supplying the ambient comparison. Even a contradiction for all growing rigid bodies at a fixed slot threshold would leave the simultaneous dependence on that threshold and the coverage of one finite minimum.
 
 ### The leading implication now needs only one large rigid skeleton
 

@@ -1,0 +1,7 @@
+eligible_arm_prices 1217
+endpoint_pairs 61200
+exact_representation_hits 6479
+packet_steps 5120
+periodic_exponents 5054
+small_step_arbitrary_prices 1024
+subcell_extremes 29952

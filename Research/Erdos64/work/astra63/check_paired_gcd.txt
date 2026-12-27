@@ -1,0 +1,8 @@
+Bare U by (order, entries) [((1, 1), 1), ((2, 2), 2), ((3, 1), 6), ((3, 2), 12), ((4, 2), 48), ((5, 2), 120)]
+After bypass and duplicate tests [((2, 2), 2)]
+Nonunit gcd-one bypass slots 1346
+Retained true-slot intervals 653712
+Two-image cycle positions 201734
+Physical closures 167832 all-J-point 1296 interior swaps 156816
+Corrected residue progressions 3713
+OK

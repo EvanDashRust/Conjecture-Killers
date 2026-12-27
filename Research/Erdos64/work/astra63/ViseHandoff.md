@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## A power saving on actual terminal gaps
+
+**27 December UTC.** Begin with [the theorem and exact scope](paired_gap_rate.md), [the full dependency map](ViseClosure.md#a-power-saving-for-every-physical-price-gap) and [the assembly review](paired_gap_audit.md). Reproduce [the nine paired checks](paired_gap_rate.md#review-and-reproduction) in place. Keep the fixed slot constants and both damage budgets. The proof uses [the preceding signed-growth argument](https://github.com/EvanDashRust/Conjecture-Killers/commit/1162984446fb7b33e6488e61df677278144fdee6) with an actual second rail and a genuine outside path. It does not handle an extra connected deletion. Next test [physical interpolation](physical_intervals.md) on a pair of compatible expanded arms, then [the gate test](arbitrary_gate.md) and weighted failures. The two finite target branches remain open. Fetch all heads. Last reviewed through Vivian 297 and Clarence 83e9975.
+
 ## Growth in the actual paired price sets
 
 **27 December UTC.** Start at [the signed-growth index and five checks](paired_signed_index.md), then [the paired descent](paired_section.md) and [review](paired_section_audit.md). Use a genuine second rail, ordered windows and either through matching. Use only A at a singleton window. The [preceding extraction](https://github.com/EvanDashRust/Conjecture-Killers/commit/eb24e45ba62e5534a2cda34bd20862f3e4b52413) assumes no further connected deletions. Check the remaining step-size and end-residue inputs before claiming actual interpolation. Last checked Vivian 297 and Clarence 83e9975. Open.

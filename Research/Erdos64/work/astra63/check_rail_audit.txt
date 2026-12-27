@@ -1,0 +1,6 @@
+stub systems, closures, changing secondary, equal contacts [2756, 8282, 3306, 4250]
+guarded window choices by (collapsed J, crossing parity) [((0, 0), 9387), ((0, 1), 9268), ((1, 0), 5)]
+rank discrepancy samples 4368
+eight-source four-target rows, active profiles, forced interlaces (389120, 5, 21)
+four-reversal possible closure gaps 4
+OK

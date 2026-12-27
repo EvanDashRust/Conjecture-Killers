@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Common-label price conflicts
+
+[The finite criterion](work/astra63/two_label_conflicts.md) extends the median test to unequal scales and gives an exact obstruction for the abstract two-label problem. Forcing it on real supports and closing the original finite target remain open. [Proof map](work/astra63/ViseClosure.md#finite-conflicts-without-requiring-intervals) · [Handoff](work/astra63/ViseHandoff.md).
+
 ## 27 December UTC · The missing compatibility condition
 
 [Current proof map](work/astra63/ViseClosure.md#exact-hits-to-auxiliary-sites-at-the-finite-minimum) and [handoff](work/astra63/ViseHandoff.md). The [finite control](work/astra63/terminal_coverage.md#a-physical-control-for-the-compatibility-gap) has both starting directions at every auxiliary site and misses precisely 6 and 14 in the terminal range from 3 through 17. It has eight additional bivalents. No unrestricted proof or counterexample.

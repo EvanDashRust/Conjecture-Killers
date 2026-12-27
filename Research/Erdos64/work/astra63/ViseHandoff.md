@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## A finite test for common labels
+
+**27 December UTC.** Start with [the updated proof map](ViseClosure.md#finite-conflicts-without-requiring-intervals) and [the binary price criterion](two_label_conflicts.md). The prices used in the forest include all access and connector costs. Two adjusted occurrences at a power suffice if they are connected after suppressing equal-price conflicts. Test via `python -B check_two_label_conflicts.py`. The previous [finite target control](https://github.com/EvanDashRust/Conjecture-Killers/commit/7e5f7d66a800ae0a17106784493d5e25518d6b52) shows why a compatible physical pairing is needed. Still open. Check the three branch heads before resuming, last checked Vivian 284 and Clarence 83e9975.
+
 ## Exact hits and their compatibility
 
 **27 December UTC.** Use [the proof map](ViseClosure.md#exact-hits-to-auxiliary-sites-at-the-finite-minimum). After [6e8b50e](https://github.com/EvanDashRust/Conjecture-Killers/commit/6e8b50e1d80eeee78ac8ccd73c662a673f44d2a8), include the second root and [the compatibility control](terminal_coverage.md#a-physical-control-for-the-compatibility-gap). Reproduce with `python -B check_coverage_control.py`. Even an almost complete spectrum plus two-sided auxiliary coverage and some disjoint pairs can fail. Use the true degree obligations. Eight extra low sites are present in this control. Keep the finite problem separate from the [fixed-parameter implication](nested_success.md). Last checked Vivian 284 and Clarence 83e9975, refresh all heads before resuming.

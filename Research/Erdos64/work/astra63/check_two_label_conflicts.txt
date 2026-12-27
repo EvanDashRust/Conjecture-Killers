@@ -1,0 +1,4 @@
+menu systems 10125 forced 4708
+minimal odd obstructions checked from 3 to 51
+five-occurrence physical assignments 32
+PASS finite incidence tests only

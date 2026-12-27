@@ -1,0 +1,9 @@
+Eligible labelled line families [(2, 21), (3, 28), (4, 28)]
+(2, 1, 3, 2, 4) labelled tests 84
+(3, 0, 3, 4, 5) labelled tests 168
+(3, 0, 4, 3, 5) labelled tests 84
+(3, 3, 4, 1, 5) labelled tests 84
+(4, 1, 4, 5, 6) labelled tests 84
+(4, 1, 5, 4, 6) labelled tests 168
+(4, 4, 5, 1, 6) labelled tests 168
+All seven shapes verified

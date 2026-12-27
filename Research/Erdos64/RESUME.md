@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Sparse rank between two usable rails
+
+Open. [The gap extraction](work/astra63/ViseClosure.md#a-pair-of-actual-rails-forced-by-a-large-price-gap) supplies a minimum pair with genuine physical returns and a small vertex separator. [The handoff](work/astra63/ViseHandoff.md) lists the price and compatibility issues. Do not combine the separate short routes without a disjointness argument.
+
 ## 27 December UTC · Entry turns and the remaining length
 
 Open. [Two entry turns](work/astra63/retained_turn.md) can occur through opposite exits on a long prescribed traversal. Check [the map](work/astra63/ViseClosure.md#simultaneous-turns-inside-nested-blocks) and [the handoff](work/astra63/ViseHandoff.md) for the new scope, the actual quotient result and the unresolved physical length problem.

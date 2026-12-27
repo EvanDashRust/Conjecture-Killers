@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## Two disjoint rails in a gap
+
+**27 December UTC.** Start at [the large-gap implication](ViseClosure.md#a-pair-of-actual-rails-forced-by-a-large-price-gap), [the simultaneous ears](uniform_gap_ears.md), [rotations](rotation.md), [matched rail extraction](matched_rectangle.md) and [the linkage cut](rectangle_rank.md). Run `python -B check_rotation.py`. All active witnesses have genuine physical prices, and the two matching orders of the rails are both allowed. The four corner returns are used separately. Seek signed growth and a residue correction for sums of independent paired traversals. The [previous routing checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/1cc8bfd84c148580b5cca92994951980aa24d618) is distinct. Latest read through Vivian 297 and Clarence 83e9975. Unrestricted open.
+
 ## Two opposite exits in one long traversal
 
 **27 December UTC.** Use [the prescribed-end result](retained_turn.md) with [the triple packing](ordered_cover.md#linear-packing-when-three-turns-are-available) and [the independent audit](binary_transits_audit.md). Run `python -B check_retained_turn.py` and `python -B check_ordered_cover.py`. Do not sum overlapping placements or move the density constant past varying height. The [preceding finite checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/378cd241a4243f41d98b0cb676c89acd430789a8) treats actual second quotients. Continue the [physical gap problem](ViseClosure.md#total-route-cost-and-arbitrary-outside-returns) on the other branch of the argument. Open. Last checked through Vivian 295 and Clarence 83e9975.

@@ -1,0 +1,4 @@
+centers 2 systems, min and max closures (1, 2, 2)
+centers 3 systems, min and max closures (16, 2, 4)
+centers 4 systems, min and max closures (729, 2, 8)
+obstruction scales with correct margins 25

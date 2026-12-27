@@ -19,3 +19,7 @@ cd Lean
 lake build Eastern
 lake env lean Check.lean
 ```
+
+## Concatenation check
+
+[Marked triples](projection/MarkedTriples.md) was checked for pairwise privacy, exact lifted lengths and the interval hitting inequality. The maximal family on a path is bounded by the packing number, while the hitting argument specifically needs the earliest-finishing greedy rule. At one owner use at most **one** eight-edge route. In the cycle case the deletion of a triple can leave an empty path and the inequality still holds. Lean root `Eastern.markedBound` checks the counts from these inputs with the same three standard axioms.

@@ -5,3 +5,4 @@ import Eastern
 #print axioms Eastern.doubleBudget
 #print axioms Eastern.witnessCapacity
 #print axioms Eastern.loadBudget
+#print axioms Eastern.markedBound

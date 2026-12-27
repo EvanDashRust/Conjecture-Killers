@@ -13,3 +13,7 @@ If there are at least two vertices of degree at least four, the stronger integer
 * [Restart notes](Handoff.md)
 
 Credit for the proposed $17/9$ argument goes to Alice. The underlying two-edge projection is also in Ducoffe–Dumitru, Lemma 3.5. The earlier campaign proof uses a second projection with three consecutive cubic vertices. The new choices assign witnesses to positive remainders, protect a contact at a double witness, and route through unused cubic vertices with no high neighbor.
+
+## Private paths of length eight
+
+The [marked triple proof](projection/MarkedTriples.md) improves the estimate to $151e\le285n$. A near-equality graph for Alice's count needs almost every high vertex to witness a different cubic component. This gives few outside contacts at each witness. Joining two four-edge routes at their common witness forces too many disjoint eight-edge routes on the remaining high vertices. The three uniform path lengths are tested separately.

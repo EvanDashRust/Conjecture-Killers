@@ -1,0 +1,7 @@
+Audited root theorems: [Vivian262.crossing_not_dyadic, Vivian262.no_parallel_zero_pairs, Vivian262.no_zero_pair_loop, Vivian262.no_shared_neighbor_zero_pair, Vivian262.no_duplicate_unit_connector, Vivian262.optimized_site_cost, Vivian262.optimized_site_cost_min, Vivian262.truncated_loss_le, Vivian262.optimized_deficit_union, Vivian262.exterior_pair_budget, Vivian262.paid_weighted_size_bound, Vivian262.small_weak_contact_pocket]
+Total transitive constants in proof cone (types + proof bodies): 6842
+Axioms in transitive closure (3): #[propext, Classical.choice, Quot.sound]
+Unsafe/partial constants in transitive closure (0): #[]
+Opaque constants in transitive closure (2): #[Lean.opaqueId, String.Internal.append]
+Project modules used in transitive closure (0 modules):
+KERNEL REPLAY SUCCEEDED: all 6842 transitive constants (Init+Std+Batteries+Mathlib+Vivian262) verified by fresh Lean 4 kernel!

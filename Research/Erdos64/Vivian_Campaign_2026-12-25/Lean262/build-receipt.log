@@ -1,0 +1,31 @@
+'Vivian262.crossing_not_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vivian262.no_parallel_zero_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vivian262.no_zero_pair_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vivian262.no_shared_neighbor_zero_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vivian262.no_duplicate_unit_connector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vivian262.optimized_site_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vivian262.optimized_site_cost_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vivian262.truncated_loss_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+VivianTruncatedPocket262.lean:15:0: warning: automatically included section variable(s) unused in theorem `Vivian262.dIn_le`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+VivianTruncatedPocket262.lean:39:0: warning: automatically included section variable(s) unused in theorem `Vivian262.cross_comm`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Vivian262.optimized_deficit_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+VivianTruncatedPocket262.lean:126:0: warning: automatically included section variable(s) unused in theorem `Vivian262.no_four_common_pairs`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Vivian262.exterior_pair_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vivian262.paid_weighted_size_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vivian262.small_weak_contact_pocket' depends on axioms: [propext, Classical.choice, Quot.sound]

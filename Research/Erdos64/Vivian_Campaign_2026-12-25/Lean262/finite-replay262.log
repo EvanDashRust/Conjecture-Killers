@@ -1,0 +1,9 @@
+modulus 3 multisets 165
+modulus 5 multisets 1287
+modulus 7 multisets 6435
+modulus 9 multisets 24310
+modulus 11 multisets 75582
+total multiset tests 107779 cross feasible 6596 single feasible 3591 double-only 3005
+physical builds 81 one copy 19 two copy 62 identifications 118
+enumerated internal cycles 8127 crossing cycles 272
+optimized deficit controls 12000 strict 2121 threshold verified

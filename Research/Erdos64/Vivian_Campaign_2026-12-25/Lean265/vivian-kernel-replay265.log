@@ -1,0 +1,7 @@
+Audited root theorems: [Vivian265.first_pole, Vivian265.cap_connected_after_delete, Vivian265.cap_interior_adj, Vivian265.cap_physical_paths, Vivian265.root_edge_absent, Vivian265.cap_path_transfer, Vivian265.approach_misses_shore, Vivian265.cap_private_approaches, Vivian265.cap_extend_weighted, Vivian265.cap_inherits_rigidity, Vivian265.capCore_paths, Vivian265.cap_order_decreases, Vivian265.capCore_interior_degree, Vivian265.root_free_shore, Vivian265.capCore_oneDeletion, Vivian265.cap_order_lower, Vivian265.common_root_links, Vivian265.links_avoid_old_root_edge, Vivian265.cap_descent, Vivian265.cap_preserves_gap, Vivian265.capCore_inherits_rigidity, Vivian265.weighted_cap_descent, Vivian265.capCore_root_edge, Vivian265.capCore_nonroot_minDegree]
+Total transitive constants in proof cone (types + proof bodies): 7222
+Axioms in transitive closure (3): #[propext, Classical.choice, Quot.sound]
+Unsafe/partial constants in transitive closure (0): #[]
+Opaque constants in transitive closure (2): #[Lean.opaqueId, String.Internal.append]
+Project modules used in transitive closure (0 modules):
+KERNEL REPLAY SUCCEEDED: all 7222 transitive constants (Init+Std+Batteries+Mathlib+Vivian265) verified by fresh Lean 4 kernel!

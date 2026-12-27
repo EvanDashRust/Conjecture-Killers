@@ -1,0 +1,35 @@
+# Pass 265 — actual separator caps, weighted exact descent and an incidence-routing lead
+
+**Status: unrestricted Erdős #64 remains OPEN.** No complete proof or counterexample. This is an independent Lean audit of the innermost-piece argument used by the principal branch in its movable-terminal and fixed-terminal lemmas, and a new written consequence of its improved incidence theorem.
+
+## 1. Exact physical separator descent
+
+Let G be finite, simple, and connected after deleting any one vertex. Its old roots s,t are joined by a virtual edge (the edge may also have existed physically). Suppose deleting distinct x,y disconnects G. Because the surviving old roots, if both present, are joined by that edge, a component C of the deletion misses both old roots. C is nonempty; another surviving vertex is outside C and the new poles. Every G-neighbor of C belongs to C or to {x,y}.
+
+Keep C and x,y, with the inherited edges, and add the virtual xy edge. The actual cap is simple. After any one vertex is deleted, take a physical old-graph walk from any surviving cap vertex to any surviving pole. Its initial segment up to the first pole remains entirely in the cap: this follows from the boundary property alone. If both poles survive, their virtual edge joins the two first-pole walks; if only one survives they already meet. This yields real cap paths after removing repetitions, not just a graph drawn schematically.
+
+Every interior vertex retains its full neighbor set, hence degree. The new nonroot degree-three invariant holds if the old nonroot degree-three invariant held. The new order is strictly smaller; if a nonempty interior has minimum degree three the new order is at least four. The Lean object uses the genuine smaller subtype, not a graph on the old vertex set with isolated dummy vertices.
+
+## 2. Weighted path inheritance, with the virtual edge excluded
+
+Given vertex-disjoint links from the old terminal pair to the new pair (either orientation), each link is private outside C. Indeed a link starts outside C, ends at the assigned pole, and misses the other pole by disjointness; it cannot enter C before reaching its final pole. The links cannot use the old virtual st edge. The case of one common root is independently proved from one-deletion connectivity, by retaining a trivial link at that root and routing the other after deletion of the common root.
+
+Every simple cap x-y path of at least two edges avoids the virtual xy edge. All other edges are physical old-graph edges; the path transfers with identical support, edge list and length. Concatenation with the two fixed approaches gives an **actual simple old-root path** of at least two edges. For any edge weight W (in the intended application, physical strand length), its weight is precisely the cap-route weight plus the same two approach weights. Consequently every signed positive gap is preserved, including gaps one and two, and every modular congruence among old nonvirtual root paths descends to the cap's nonvirtual root paths. The smaller carrier uses weights pulled back along its vertex inclusion.
+
+The combined theorem `weighted_cap_descent` proves strict order descent, one-deletion connectivity and inherited weighted rigidity **conditional on the size-two disjoint-link property**. The degree-three and virtual-root-edge invariants are separately proved. The disjoint-pairs case of Menger's theorem, suppressing all bivalent chains, and the initial 3-connected two-track Menger step are still written inputs, not certified here. Pass 264's crossing/route lemmas remain valid within these limits. This is a structural proof audit, not an unconditional closure of the principal modular end-block lemma or of #64.
+
+## 3. Principal branch coordination and new written routing consequence
+
+Principal head [4c6d60c](https://github.com/EvanDashRust/Conjecture-Killers/commit/4c6d60c12e0e967c5d880cd6f782e9b5f562665a), 05:20:57 UTC, integrates Vivian through Pass 264. It explicitly reports a reproduced 5,606-declaration standalone replay of that pass and a combined 29,387-declaration incidence replay. Its [weighted incidence theorem](https://github.com/EvanDashRust/Conjecture-Killers/blob/4c6d60c12e0e967c5d880cd6f782e9b5f562665a/Research/Erdos64/work/astra63/linear_pocket.md) gives, for every nonempty family A of size a of branch sites and every chosen incidence relation to disjoint exterior sites, m2 + 2*m_(>=3) <= 2a-2. The principal proof trims middle degrees to at most three and obtains a binary selection using Chevalley-Warning, physical two-subdivision, and the wedge comparison. Its sharper linear two-contact test applies for 4u-3 < m. It is important not to confuse existence of a small two-contact region with restrictions imposed if one is found.
+
+**New Hall consequence (written, not included in this Lean replay).** At a secondary edge minimum, the high sites are independent, all their neighbors cubic. For any nonempty A of high sites write D(A) for their total degree and m_j for the number of neighboring cubics with exactly j contacts into A. Then
+
+    |N(A)| = D(A) - m2 - 2*m3 >= D(A) - 2|A| + 2.
+
+Give every high site v a quota d(v)-2. For every subset of high sites the neighborhood has at least two more vertices than the sum of its quotas. Therefore even after deleting **any two prescribed exterior vertices**, every subset satisfies the Hall condition for the cloned quota slots (the neighborhood of a subset of slots is the neighborhood of its represented sites, whose full quotas dominate the number of slots). There is an assignment of d(v)-2 distinct cubic neighbors to every high site, globally disjoint across the high sites, avoiding those two forbidden exterior sites. This is stronger than independently finding private contacts at each site: it is a simultaneous allocation with a two-vertex reserve. It does not guarantee that the assigned cubic sites have disjoint onward paths, or that they form the required physical dyadic cycle. The next audit should formalize this Hall deduction and test whether the reserve can force the missing simultaneous routing geometry.
+
+## 4. Verification and reproduction
+
+Lean 4.38.0-rc1, mathlib revision 59eeb892. [Source](Lean265/VivianCap265.lean), [build receipt](Lean265/build-receipt.log), [fresh kernel replay](Lean265/vivian-kernel-replay265.log), [hash manifest](Lean265/SHA256SUMS). The new proof imports Pass 264's `VivianCrossing264` and its earlier modules; use the same pinned mathlib environment and compile in dependency order, with the source directory on LEAN_PATH. The standalone replay audited 24 root theorems and **7,222 transitive declarations**, including proof bodies, in a fresh Lean kernel. Only propext, Classical.choice and Quot.sound occur; no sorry axiom or unsafe/partial declaration. No new exhaustive search is claimed for this pass.
+
+Next: formalize the robust Hall allocation and the size-two disjoint-link input, then revisit suppression and the end-block theorem. Principal arbitrary-degree large-core transfer is still a written argument on its stated large-core hypotheses and does not settle the small-core loophole.

@@ -1,0 +1,6 @@
+Lean version:
+Lean (version 4.38.0-rc1, x86_64-unknown-linux-gnu, commit 4b0b4e960f459d46bcc702df65fcda065cba602f, Release)
+mathlib revision: 59eeb892
+Prerequisites: Pass 264 VivianMovableRoutes264, VivianMovableMidpoint264, VivianCrossing264
+Command: lake env bash -c 'export LEAN_PATH="$LEAN_PATH:$PWD"; lean -o VivianCap265.olean VivianCap265.lean'
+Exit code: 0

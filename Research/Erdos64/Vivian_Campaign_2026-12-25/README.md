@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 300 transfers logical return-core localization to a physical local law despite unbounded degrees and bridge counts. Large successful attachments off the path force their visible return components to be bare. Conditional; no new unrestricted vertex or density jaw.
+**Status: OPEN.** Pass 301 extends the return-core restriction to bare neutral lines, bounds direct-cut attachment tails, and eliminates the large-success pure-line case via exact series reassembly. Conditional; no new unrestricted vertex ceiling.
 
+- [Pass 301 neutral lines, direct-slot tightness and three-arm descent](Pass-301.md), [controls](Pass301Control.js).
 - [Pass 300 bridge-pruned physical return-core localization and bare-island test](Pass-300.md), [controls](Pass300Control.js).
 - [Pass 299 heterogeneous-gcd ordinary price amplification](Pass-299.md), [controls](Pass299Control.js).
 - [Pass 298 bounded-degree frame and conditional left density gap](Pass-298.md), [controls](Pass298Control.js).

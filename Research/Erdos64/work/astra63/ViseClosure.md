@@ -354,6 +354,12 @@ Next prove the contradiction in the retained law, accounting for large successfu
 
 [The two-tip test](variable_two_tips.md) now needs only a fixed positive difference, with no opening required. [The patch cut](variable_patch_cut.md) excludes any finite all-pair variable patch with two separate large attachments in the reached law. [An infinite block on the tagged event](infinite_variable.md) must therefore have arbitrarily long finite exact pieces with all their internal block incidences retained. The problem is to complete the incidences outside the block at the actual costs. The variable-patch argument uses only the changing tests, not the further total-order result.
 
+### A large successful side rules out every infinite block
+
+[The root cut](later_root_cut.md) contracts the remainder of a variable patch while keeping one site exposed. Three different exits protect the patch on recomputing the core. [The tagged-block theorem](tagged_infinite_block.md) then moves every visible later contact into an earlier paid deletion on the infinite-block event. Two large openings at different projections give a variable access from any first hit. This forces a valid common fold on each fixed test. The exact length bound now contradicts the enclosing pieces. See [the independent review](later_root_audit.md).
+
+In the resulting reached logical law there are two surviving events. One has a large success visible somewhere and **all** blocks finite. The other has **no** visible success whose physical maximum tends to infinity. Finite maxima in the latter law need not have a common bound or a finite mean. The tag is an assertion about the original reference attachments, not a size bound on an arbitrary later component. The proof uses the changing tests, not the full arbitrary-access size result. A contradiction for both events would still be a growing fixed-slot theorem and would not alone decide a finite minimum.
+
 ## The smallest remaining implications in this approach
 
 | Input now available | Needed to turn it into a contradiction | Status or adverse example |

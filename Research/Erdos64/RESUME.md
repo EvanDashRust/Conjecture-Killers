@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Tagged infinite blocks eliminated under the written inputs
+
+[The exclusion](work/astra63/tagged_infinite_block.md) and [audit](work/astra63/later_root_audit.md). [Live map](work/astra63/ViseClosure.md#a-large-successful-side-rules-out-every-infinite-block) distinguishes the two remaining events and the finite minimum. [Restart](work/astra63/ViseHandoff.md). Open.
+
 ## 27 December UTC · Multiple prescribed turns and individual terminal coefficients
 
 [Cubic stars](work/astra63/moving_roots.md), [independent roots](work/astra63/independent_roots.md) and [the comparison at N](work/astra63/pair_projection.md). [Map](work/astra63/ViseClosure.md#distinguishing-paths-instead-of-only-counting-lengths) and [restart](work/astra63/ViseHandoff.md). The finite nonvanishing problem remains.

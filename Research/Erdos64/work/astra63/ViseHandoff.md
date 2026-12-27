@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## Tagged infinite blocks excluded
+
+**27 December UTC.** [The claim](tagged_infinite_block.md), [two contractions at a prescribed site](later_root_cut.md), [audit](later_root_audit.md) and [live map](ViseClosure.md#a-large-successful-side-rules-out-every-infinite-block). For local controls use the five checks in [the access checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/598044b0dc348bdcd8f97784008b88517318dcf1). There is no formal proof of the limiting statements. Next attack the all-finite-block law with a tag, and the untagged law without assuming a deterministic arm bound. The independent [finite direction](https://github.com/EvanDashRust/Conjecture-Killers/commit/465ba06f98aedfafb4bc53d0822783abb2265ca7) remains open.
+
 ## Several prescribed turns and ordered roots
 
 **27 December UTC.** See [the finite map](ViseClosure.md#distinguishing-paths-instead-of-only-counting-lengths), [cubic stars](moving_roots.md) and [arbitrary-degree trail interpolation](independent_roots.md). Run `python -B` on check_colored_forests.py, check_two_stars.py, check_restore_stars.py, check_moving_roots.py, check_pair_projection.py, check_independent_roots.py and check_independent_trails.py in one directory. The forest and trail tests are separate from [the arbitrary-access checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/598044b0dc348bdcd8f97784008b88517318dcf1). No unrestricted proof or certified counterexample.

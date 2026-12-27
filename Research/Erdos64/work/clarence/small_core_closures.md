@@ -36,9 +36,9 @@ with sizes $a_i = |A_i(U)|$ (also written $m_2(U) = a_2$), $a_3 = m_{\ge 3}(U) =
 | Result | Status | Scope / Sharp Condition |
 |---|---|---|
 | **Closure 1** (Thms 1.1–1.5) | **Proved & verified** (`2,100` checks) | Linearized Pass 263 pockets; exact $b(X) = a_1^{\text{eff}} + a_2^{\text{eff}}$; arbitrary-$a_1$ and uncapped-$(a_1,a_2)$ pockets; pure-$M_{\ge 3}$ closure $\|Y\| \le 2\|U\| - 1$; closes $a_1 + a_2 \le 2$ for $1 \le u \le 15$ (with $u = 16$ isolated to $(a_1,a_2,a_3)=(0,2,14)$ under `CW-1`) |
-| **Closure 2** (Thms 2.1–2.4) | **Proved & verified** (`577+` graph/cut checks + exact big-int + exhaustive splits) | Universal 2-connectivity of minimal 2-core $b \le k$ sets (catches $k \ge 3$ singleton trap!); 2-edge-cut 6-vertex separation on minimal $b \le 2$; exterior anti-absorption (i)–(iv) (catches $A_2$ $b=1$ vs $b=0$ and exact $2\|W\|+1 < N_{\text{EG}}$ boundary!); exact cut-vertex classifications for minimal qualifying $b=2$ (`2` families) and $b=3$ (`6` families) |
+| **Closure 2** (Thms 2.1–2.4) | **Proved & verified** (`577+` graph/cut checks + exact big-int + exhaustive splits) | Universal 2-core $b \le k$ 2-connectivity; **nontrivial** 2-edge-cut 6-vertex separation & no adjacent bivalents on minimal $b \le 2$; exterior anti-absorption (i)–(iv); cut-vertex classifications for minimal qualifying $b=2$ (`2` families, $\le 3877$) and $b=3$ (`6` families, $\le 5355$; no erroneous $b=3$ lower bound `32`) |
 | **Closure 3** (Thms 3.1–3.3) | **Proved & verified** (`1,072+` checks + exact constants) | Edge-minimal $H/C$ bounds ($m_1(S)$, $\|C\|$, $\|H\| \le \lfloor(N_{\text{EG}}-2)/3\rfloor$, $\|E(G)\| \le 2N_{\text{EG}}-\|H\|-1-\lceil m_0/2\rceil$ for $H \neq \emptyset$); complement qualification via `CW-1` (incl. $-m_{\ge 3}(U)$); Hub-or-Macroscopic-Packing Dichotomy (closes bounded $t$ when $\Delta = o(N_{\text{EG}}/(n_*\log N_{\text{EG}}))$, low-hub cores, and all $\Delta \le 7$ stops) |
-| **Stretch A: `CW-2`** (Thm 4.1) | **Kept, proved & verified** (`160/160` $\mathbb{F}_2$ solves + controls) | $7 \le \|U\| \le M - 1 \implies m_2(U) + 2 m_{\ge 3}(U) \le 2\|U\| - 4$ (refutes naive $N_{\text{EG}}$ version, covered-pair $K_2$, and $u \le 3$ dyadic-free / $u \le 6$ $C_4$-free). Combined with $M \ge 32$, **closes $u = 16$ completely** in Closure 1! |
+| **Stretch A: `CW-2`** (Thm 4.1) | **Kept, upgraded & Lean-tracked** (`5 \le \|U\|`, `160/160` solves + $u=4$ dyadic-free witness) | For $5 \le \|U\|$: either $m_2 + 2 m_{\ge 3} \le 2\|U\| - 4$ or 2-defect comparison on $\le \min(\|U\|, \lfloor(2c+2)/3\rfloor)$ sites (corrects $u=4$ via 8-vertex dyadic-free `w=5>4` witness). Combined with `M32_cert` ($M \ge 32$), closes all $a_1+a_2\le 2$ pockets through $u=16$ |
 | **Stretch B: Rings of $b=2$ cores** | **Honest obstruction** (verified spectra) | `fixed_two_spare_step.md` closes special cases (e.g. $\ell_i = 1, r = 2^m$ or $\ell_i = 1$, all $\delta_i = 2$) but **cannot** close general rings ($L_0 \gg 2r$ or odd $L_0$ with all $\delta_i = 2$) |
 
 ---
@@ -138,15 +138,17 @@ Now exhaust all cases of $(d_1, d_2)$:
 
 Thus $G[W]$ is 2-connected (and hence bridgeless). For $k = 2$ with $2|W| - 1 < N_{\text{EG}}$, `small_deficit_comparison` excludes $b(W) \le 1$, so $b(W) = 2$, exact two bivalents, and $|W| \ge M \ge 32$. $\square$
 
-### Corollary 2.2 (2-Edge-Cut Structure of Inclusion-Minimal $b \le 2$ Cores)
-Let $W$ be an inclusion-minimal nonempty $b \le 2$ set with $2|W| - 1 < N_{\text{EG}}$ (bivalents $z_1, z_2$). For **every** 2-edge cut $E_{G[W]}(C_1, C_2) = \{x_1 y_1, x_2 y_2\}$ ($x_1, x_2 \in C_1$; $y_1, y_2 \in C_2$):
-1. $x_1, x_2, y_1, y_2, z_1, z_2$ are **six distinct vertices**,
-2. the cut separates $z_1$ and $z_2$ (after relabeling, $z_1 \in C_1$ and $z_2 \in C_2$),
-3. $d_{G[W]}(x_1) = d_{G[W]}(x_2) = d_{G[W]}(y_1) = d_{G[W]}(y_2) = 3$.
+### Corollary 2.2 (Nontrivial 2-Edge-Cut Structure of Inclusion-Minimal $b \le 2$ Cores)
+*(Erratum fixed per ASTRA [`clarence_review.md`](https://github.com/EvanDashRust/Conjecture-Killers/blob/b5c93633d288561fd00a406fdab0d7c16c18794f/Research/Erdos64/work/astra63/clarence_review.md#core-and-cut-scope) and Vivian [`Pass-266.md`](https://github.com/EvanDashRust/Conjecture-Killers/blob/4bb6c96dbdddaffabb68f992bd802900b4f7fb4b/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-266.md): a trivial 2-edge cut can isolate either bivalent, so ordinary 3-edge-connectivity never holds.)*
 
-In particular, **if $z_1 z_2 \in E(G[W])$, then $G[W]$ is 3-edge-connected**.
+Let $W$ be an inclusion-minimal nonempty $b \le 2$ set with $2|W| - 1 < N_{\text{EG}}$ (bivalents $z_1, z_2$).
+1. **Adjacent bivalents are impossible:** $z_1 z_2 \notin E(G[W])$ (deleting $\{z_1, z_2\}$ from $W$ removes at most $2$ edges leaving $W \setminus \{z_1, z_2\}$ nonempty — since $|W| \ge 3$ — with deficit $\le 2$, contradicting minimality).
+2. For **every nontrivial** 2-edge cut $E_{G[W]}(C_1, C_2) = \{x_1 y_1, x_2 y_2\}$ (i.e., $|C_1| \ge 2$ and $|C_2| \ge 2$, with $x_1, x_2 \in C_1$ and $y_1, y_2 \in C_2$):
+   - $x_1, x_2, y_1, y_2, z_1, z_2$ are **six distinct vertices**,
+   - the cut separates $z_1$ and $z_2$ (after relabeling, $z_1 \in C_1$ and $z_2 \in C_2$),
+   - $d_{G[W]}(x_1) = d_{G[W]}(x_2) = d_{G[W]}(y_1) = d_{G[W]}(y_2) = 3$.
 
-**Proof.** By Theorem 2.1, $G[W]$ is 2-connected, so $x_1 \neq x_2$ and $y_1 \neq y_2$ (otherwise the repeated vertex would be a cut vertex). Let $s_i = \sum_{u \in C_i} (3 - d_{G[W]}(u))_+$, with $s_1 + s_2 = 2$. Since $b(C_i) \le s_i + 2$, minimality ($b(C_i) \ge 3$) forces $s_1 = s_2 = 1$ (so $z_1 \in C_1, z_2 \in C_2$). If any cut endpoint, say $x_1$, had $d_{G[W]}(x_1) \ge 4$, removing $x_1 y_1$ would cost $0$ deficit at $x_1$, giving $b(C_1) \le s_1 + 1 = 2$, contradiction. If $x_1 = z_1$ (so $d_{G[W]}(x_1) = 2$), then $d_{C_1}(x_1) = 1$ (deficit $2$), $x_2 \in C_1 \setminus \{x_1\}$ has deficit $\le 1$, and all other vertices of $C_1$ have deficit $0$, so deleting $x_1$ from $C_1$ leaves nonempty $C_1 \setminus \{x_1\}$ with $b(C_1 \setminus \{x_1\}) \le 1 + 1 = 2$, contradiction! By symmetry, all four cut endpoints have degree $3$ and are distinct from $z_1, z_2$. $\square$
+**Proof.** (1) If $z_1 z_2 \in E(G[W])$, each bivalent has only one neighbor in $W' = W \setminus \{z_1, z_2\}$, so $b(W') \le 2$ with $W' \neq \emptyset$, contradicting minimality. (2) By Theorem 2.1, $G[W]$ is 2-connected; since $|C_1|, |C_2| \ge 2$, we have $x_1 \neq x_2$ and $y_1 \neq y_2$ (otherwise the repeated vertex would be a cut vertex). Let $s_i = \sum_{u \in C_i} (3 - d_{G[W]}(u))_+$, with $s_1 + s_2 = 2$. Since $b(C_i) \le s_i + 2$, minimality ($b(C_i) \ge 3$) forces $s_1 = s_2 = 1$ (so $z_1 \in C_1, z_2 \in C_2$). If any cut endpoint, say $x_1$, had $d_{G[W]}(x_1) \ge 4$, removing $x_1 y_1$ would cost $0$ deficit at $x_1$, giving $b(C_1) \le s_1 + 1 = 2$, contradiction. If $x_1 = z_1$ (so $d_{G[W]}(x_1) = 2$), then $d_{C_1}(x_1) = 1$ (deficit $2$), $x_2 \in C_1 \setminus \{x_1\}$ has deficit $\le 1$, and all other vertices of $C_1$ have deficit $0$, so deleting $x_1$ from $C_1$ leaves nonempty $C_1 \setminus \{x_1\}$ (as $|C_1| \ge 2$) with $b(C_1 \setminus \{x_1\}) \le 1 + 1 = 2$, contradiction! By symmetry, all four cut endpoints have degree $3$ and are distinct from $z_1, z_2$. *(Full 3-connected completions of $W + z_1 z_2$ and the apex completions of $C_1, C_2$ are formalized in `Lean/ClarenceLean/ClarenceMinimalCap.lean`.)* $\square$
 
 ### Theorem 2.3 (Exterior Anti-Absorption for Inclusion-Minimal $b \le 2$ Cores)
 Let $G$ be a minimum-order dyadic-free graph with $\delta(G) \ge 3$ (order $N_{\text{EG}}$), and let $W \subseteq V(G)$ be an inclusion-minimal nonempty $b \le 2$ set with $2|W| - 1 < N_{\text{EG}}$ (so $b(W) = 2$, exact bivalents $z_1, z_2$, $|W| \ge M \ge 32$). Then:
@@ -162,32 +164,34 @@ Let $G$ be a minimum-order dyadic-free graph with $\delta(G) \ge 3$ (order $N_{\
 **Proof.** Every item follows directly by computing $(3 - d_{G[W \cup S]}(v))_+$ on $v \in W \cup S$ and applying `small_deficit_comparison` / minimality of $N_{\text{EG}}$ (and $N$). $\square$
 
 ### Theorem 2.4 (Complete Cut-Vertex Classification for Minimal Qualifying $b = 2$ and $b = 3$ Cores)
-Let $G$ be a minimum-order dyadic-free graph with $\delta(G) \ge 3$ (order $N_{\text{EG}}$), and let $W \subseteq V(G)$ be an **inclusion-minimal qualifying core** for $f(s) = s/(100\log_2(2s))$ with $2|W| - 1 < N_{\text{EG}}$. Then $\delta(G[W]) \ge 2$, $G[W]$ is connected, no proper nonempty $S \subsetneq W$ has $b(S) \le 1$ (by `small_deficit_comparison`), every proper $S \subsetneq W$ with $b(S) = 2$ satisfies $|S| \in [32, 2451]$, and every proper $S \subsetneq W$ with $b(S) = 3$ satisfies $|S| \in [32, 3876]$ (using certified $M \ge 32$ and the exact thresholds above).
+*(Erratum fixed per ASTRA [`clarence_review.md`](https://github.com/EvanDashRust/Conjecture-Killers/blob/b5c93633d288561fd00a406fdab0d7c16c18794f/Research/Erdos64/work/astra63/clarence_review.md#core-and-cut-scope) and Vivian [`Pass-266.md`](https://github.com/EvanDashRust/Conjecture-Killers/blob/4bb6c96dbdddaffabb68f992bd802900b4f7fb4b/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-266.md): the two-defect lower bound $M \ge 32$ applies only to $b \le 2$ sets with $\delta \ge 2$ — **NOT** to arbitrary $b = 3$ subsets, since even a singleton or a triangle has $b = 3$! Also, removing one bivalent from any inclusion-minimal qualifying core $W$ of positive deficit $b$ and $\delta(G[W]) \ge 2$ removes $1$ deficit unit and adds at most $2$ to its neighbors, forcing $f(|W| - 1) < b + 1$: hence $|W| \le 3877$ for $b = 2$, $|W| \le 5355$ for $b = 3$, and $|W| \le 2453$ if the two bivalents of a $b = 2$ core are adjacent (`f(|W|-2) < 2`).)*
+
+Let $G$ be a minimum-order dyadic-free graph with $\delta(G) \ge 3$ (order $N_{\text{EG}}$), and let $W \subseteq V(G)$ be an **inclusion-minimal qualifying core** for $f(s) = s/(100\log_2(2s))$ with $2|W| - 1 < N_{\text{EG}}$. Then $\delta(G[W]) \ge 2$, $G[W]$ is connected, no proper nonempty $S \subsetneq W$ has $b(S) \le 1$ (by `small_deficit_comparison`), every proper $S \subsetneq W$ with $b(S) = 2$ satisfies $|S| \le 2451$ (and $|S| \ge M \ge 32$ if $\delta(G[S]) \ge 2$, or after leaf-pruning to a $b \le 1$ contradiction otherwise), and every proper $S \subsetneq W$ with $b(S) = 3$ satisfies $|S| \le 3876$ (no lower bound of $32$ claimed for general $b = 3$ subsets!).
 
 Suppose $v \in W$ is a cut vertex of $G[W]$ separating $W \setminus \{v\} = C_1 \sqcup C_2$ (nonempty, no cross-edges), with $d_i = d_{C_i}(v) \ge 1$, $s_i = \sum_{x \in C_i}(3 - d_{G[W]}(x))_+$, $s_v = (3 - d_1 - d_2)_+ \in \{0, 1\}$, and $s_1 + s_2 + s_v = b(W)$. Order sides so $d_1 < d_2$, or ($d_1 = d_2$ and $s_1 \le s_2$). Since $b(C_i) \le s_i + d_i$ and $b(C_i^+) = s_i + (3 - d_i)_+$:
 
-**A. Case $b(W) = 2$ ($|W| \ge 2452$; floor-tier band $[2452, 3876]$):** Exactly **2** split families survive:
+**A. Case $b(W) = 2$ ($2452 \le |W| \le 3877$; floor-tier band $[2452, 3876]$):** Exactly **2** split families survive:
 
-| # | $(d_1, d_2)$ | $(s_1, s_2, s_v)$ | Forced proper subsets | Max $\|W\|$ |
+| # | $(d_1, d_2)$ | $(s_1, s_2, s_v)$ | Forced proper subsets | Max $\|W\|$ (cut bound) |
 |---:|:---:|:---:|---|---:|
-| 1 | $(1, 2)$ | $(1, 1, 0)$ | $b(C_1) = 2,\; b(C_2^+) = 2$ (bridge between two $b=2$ sets) | $4902$ |
-| 2 | $(2, 2)$ | $(1, 1, 0)$ | $b(C_1^+) = 2,\; b(C_2^+) = 2$ (wedge of two $b=2$ sets at bivalent $v$) | $4901$ |
+| 1 | $(1, 2)$ | $(1, 1, 0)$ | $b(C_1) = 2,\; b(C_2^+) = 2$ (bridge between two $b=2$ sets) | $4902$ (already $\le 3877$) |
+| 2 | $(2, 2)$ | $(1, 1, 0)$ | $b(C_1^+) = 2,\; b(C_2^+) = 2$ (wedge of two $b=2$ sets at bivalent $v$) | $4901$ (already $\le 3877$) |
 
-Hence any minimal qualifying $b(W) = 2$ core with $|W| \ge 4903$ (and $2|W|-1 < N_{\text{EG}}$) is **2-connected**; and for any $|W|$ with a cut vertex, $W$ contains two inclusion-minimal 2-connected $b = 2$ cores (sharing at most $v$), each of order $\in [32, 2451]$ and satisfying Corollary 2.2 and Theorem 2.3!
+In both families, $W$ contains two inclusion-minimal 2-connected $b = 2$ cores (sharing at most $v$), each of order $\in [32, 2451]$ and satisfying Corollary 2.2 and Theorem 2.3.
 
-**B. Case $b(W) = 3$ ($|W| \ge 3877$; floor-tier band $[3877, 5354]$):** Exactly **6** split families survive (all other tuples, including all $d_1, d_2 \ge 3$, force $b \le 1$ on one of $C_1, C_2, C_1^+, C_2^+$):
+**B. Case $b(W) = 3$ ($3877 \le |W| \le 5355$; floor-tier band $[3877, 5354]$):** Exactly **6** split families survive (all other tuples, including all $d_1, d_2 \ge 3$, force $b \le 1$ on one of $C_1, C_2, C_1^+, C_2^+$):
 
-| # | $(d_1, d_2)$ | $(s_1, s_2, s_v)$ | Forced proper subsets | Max $\|W\|$ | Status on $[4904, 5354]$ |
+| # | $(d_1, d_2)$ | $(s_1, s_2, s_v)$ | Forced proper subsets | Max $\|W\|$ (cut bound) | Status on $[4904, 5354]$ |
 |---:|:---:|:---:|---|---:|:---:|
 | 1 | $(1, 1)$ | $(1, 1, 1)$ | $b(C_1) = 2,\; b(C_2) = 2$ (bivalent $v$ subdividing a bridge) | $4903$ | **Closed** |
-| 2 | $(1, 2)$ | $(1, 2, 0)$ | $b(C_1) = 2,\; b(C_2^+) = 3$ | $6327$ | Open ($b_2 \le 3876$) |
-| 3 | $(1, 2)$ | $(2, 1, 0)$ | $b(C_1) \in \{2, 3\},\; b(C_2^+) = 2$ ($\le 4902$ if $d_{G[W]}(u_1) \ge 4$) | $6327$ | Open only if $d_{G[W]}(u_1) \le 3$ |
+| 2 | $(1, 2)$ | $(1, 2, 0)$ | $b(C_1) = 2,\; b(C_2^+) = 3$ | $6327$ ($\le 5355$) | Open ($b_2 \le 3876$) |
+| 3 | $(1, 2)$ | $(2, 1, 0)$ | $b(C_1) \in \{2, 3\},\; b(C_2^+) = 2$ ($\le 4902$ if $d_{G[W]}(u_1) \ge 4$) | $6327$ ($\le 5355$) | Open only if $d_{G[W]}(u_1) \le 3$ |
 | 4 | $(1, \ge 3)$ | $(1, 2, 0)$ | $b(C_1) = 2,\; b(C_2^+) = 2$ | $4902$ | **Closed** |
-| 5 | $(2, 2)$ | $(1, 2, 0)$ | $b(C_1^+) = 2,\; b(C_2^+) = 3$ | $6326$ | Open ($b_2 \le 3876$) |
+| 5 | $(2, 2)$ | $(1, 2, 0)$ | $b(C_1^+) = 2,\; b(C_2^+) = 3$ | $6326$ ($\le 5355$) | Open ($b_2 \le 3876$) |
 | 6 | $(2, \ge 3)$ | $(1, 2, 0)$ | $b(C_1^+) = 2,\; b(C_2^+) = 2$ | $4901$ | **Closed** |
 
 *(In family 3, $u_1$ denotes the unique neighbor of $v$ in $C_1$: if $d_{G[W]}(u_1) = 2$, deleting $u_1$ from $C_1$ leaves $b \le 2$; if $d_{G[W]}(u_1) \ge 4$, $b(C_1) = 2 \implies |W| \le 4902$; if $d_{G[W]}(u_1) = 3$, $b(C_1) = 3 \implies |C_1| \le 3876$.)*  
-In **all 6 surviving families**, at least one side yields a proper $b = 2$ set of order $\in [32, 2451]$, hence an inclusion-minimal, 2-connected $b = 2$ core $W_0 \subsetneq W$ of order $\in [32, 2451]$.
+In **all 6 surviving families**, at least one side yields a proper $b = 2$ set of order $\le 2451$, hence an inclusion-minimal, 2-connected $b = 2$ core $W_0 \subsetneq W$ of order $\in [32, 2451]$ (using certified $M \ge 32$ only on the $b = 2$ minimal core $W_0$).
 
 **Proof.** Exhaustive case check over $d_1 \le d_2$ (replacing $d_i \ge 3$ by canonical representative $3$, since $(3 - d_i)_+ = 0$ and $d_1 + d_2 \ge 3 \implies s_v = 0$) and $(s_1, s_2)$ with $s_1 + s_2 + s_v = k$, rejecting any tuple with $\min(s_1 + d_1, s_2 + d_2, s_1 + (3-d_1)_+, s_2 + (3-d_2)_+) \le 1$, and bounding $|W|$ via $|C_1| + |C_2^+| = |W|$, $|C_1^+| + |C_2^+| = |W| + 1$, or $|C_1| + |C_2| = |W| - 1$. Verified exhaustively in `check_small_core_closures.py` §2E. $\square$
 
@@ -255,38 +259,36 @@ Subtracting $|U_t| \le \frac{100}{100000} \frac{N_{\text{EG}}}{\log_2(2 N_{\text
 
 ## 4. Stretch Investigation — Adversarial Audit
 
-### 4.1 Kept & Proved: Theorem `CW-2` (Two-Free-Column Bound for $7 \le |U| \le M - 1$)
+### 4.1 Kept & Proved: Theorem `CW-2` (Sharp Two-Free-Column Bound for $5 \le |U| \le M - 1$)
 
-> **First, three refutations of naive `CW-2` statements:**
-> 1. **Fails at $N_{\text{EG}}$ / for $|U| \ge M$:** A dyadic-free 2-bivalent graph $K$ of order $M$ whose other $M - 2$ vertices have degree $4$ has $|E(K)| = (4(M - 2) + 4)/2 = 2M - 2 > 2M - 4$; embedding its 2-subdivision gives $U = V(K)$ with $m_2(U) = 2|U| - 2$ (still obeying `CW-1`, violating $2|U| - 4$).
+*(Upgraded from $7 \le |U| \le M - 1$ to sharp **$5 \le |U| \le M - 1$** with the $\lfloor(2c+2)/3\rfloor$ middle-count refinement and the corrected 8-vertex $u = 4$ dyadic-free witness, per ASTRA [`clarence_review.md`](https://github.com/EvanDashRust/Conjecture-Killers/blob/b5c93633d288561fd00a406fdab0d7c16c18794f/Research/Erdos64/work/astra63/clarence_review.md#two-free-vertices-down-to-five) and Vivian [`Pass-266.md`](https://github.com/EvanDashRust/Conjecture-Killers/blob/4bb6c96dbdddaffabb68f992bd802900b4f7fb4b/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-266.md). Fully formalized in `Lean/ClarenceLean/ClarenceCW2.lean`.)*
+
+> **First, sharp boundary & refutations of naive `CW-2` statements:**
+> 1. **Fails for $u \le 4$ even under full dyadic avoidance:** $u = 1$ ($0 > -2$), $u = 2$ ($P_3$, $m_2 = 1 > 0$), $u = 3$ ($C_6$, $m_2 = 3 > 2$), and **$u = 4$** (8-vertex bipartite graph on $\{0,1,2,3\} \sqcup \{4,5,6,7\}$ with triple $4 \sim \{1,2,3\}$ and pairs $5 \sim \{0,1\}, 6 \sim \{0,2\}, 7 \sim \{0,3\}$: all simple cycles have length $6$, so fully dyadic-free, yet $m_2 + 2 m_3 = 3 + 2 = 5 > 2\cdot 4 - 4 = 4$!). This corrects our earlier Track 1 note that claimed max $4$ at $u = 4$.
 > 2. **Fails if the omitted pair $\{u_1, u_2\}$ is covered by $M_2(U)$ (or a triple $T_w$):** If $w \in M_2(U)$ joins $u_1, u_2$, then setting $x_w = 1$ and all other variables $0$ satisfies every $Q_v = 0$ ($v \notin \{u_1, u_2\}$), yielding $K_0 = K_2$ ($b = 4$, not $\le 2$).
-> 3. **Fails for small $|U|$:** $u = 1$ ($0 > -2$), $u = 2$ ($P_3$, $m_2 = 1 > 0$), and $u = 3$ ($C_6$, $m_2 = 3 > 2$) are dyadic-free counterexamples; $u = 4$ ($K_4$-subdivided, $m_2 = 6 > 4$), $u = 5$ ($2$ triples + $4$ pairs, $m_2 + 2m_3 = 8 > 6$), and $u = 6$ ($2$ triples + $5$ pairs, $m_2 + 2m_3 = 9 > 8$) are $C_4$-free counterexamples (though those $u = 4, 5, 6$ examples contain $C_8$; exhaustive check at $u = 4$ and sampled check at $u = 5$ gave max dyadic-free values $4$ and $6$ respectively).
+> 3. **Size cap:** the general theorem yields a two-defect comparison graph on at most $\min(|U|, \lfloor(2c+2)/3\rfloor)$ vertices, where $c = |\mathrm{paid}(U)|$ (hence requiring $|U| < M$ or $\lfloor(2c+2)/3\rfloor < M$ for contradiction; it does **not** follow from $N_{\text{EG}}$ alone without that comparison).
 
-**Theorem 4.1 (`CW-2` — Two-Free-Column Bound for $7 \le |U| \le M - 1$):**  
-Let $G$ be **any** finite simple dyadic-free graph (not required to be order-minimum or satisfy $|U| \le \lfloor N_{\text{EG}}/2 \rfloor$). For every $U \subseteq V(G)$ with $7 \le |U| \le M - 1$ (and **no** upper bound on $d_U(w)$):
+**Theorem 4.1 (`CW-2` — Sharp Two-Free-Column Bound for $5 \le |U|$):**  
+Let $G$ be **any** finite simple dyadic-free graph, $U \subseteq V(G)$ with $|U| \ge 5$, and $c = |\mathrm{paid}(U)| = m_2(U) + m_{\ge 3}(U)$. Either
+$$m_2(U) + 2 m_{\ge 3}(U) \;\le\; 2|U| - 4$$
+or $G$ contains an exact 2-subdivision of a nonempty simple dyadic-free graph $K^*$ with $\delta(K^*) \ge 2$, $b(K^*) \le 2$, and
+$$|V(K^*)| \;\le\; \min\!\Big(|U|,\, \left\lfloor \frac{2c + 2}{3} \right\rfloor\Big).$$
+In particular, for every $5 \le |U| \le M - 1$ (with **no** upper bound on $d_U(w)$ and no $|U| \le \lfloor N_{\text{EG}}/2 \rfloor$ restriction),
 $$m_2(U) + 2 m_{\ge 3}(U) \;\le\; 2|U| - 4.$$
-*(The same proof yields $m_2(U) + 2 m_{\ge 3}(U) \le 2|U| - 2$ for all $1 \le |U| \le N - 1$, without needing $|U| \le \lfloor N_{\text{EG}}/2 \rfloor$.)*
 
-**Proof.** First, $m_2(U) + 2 m_{\ge 3}(U) \le 2|U| - 2$: otherwise, omit a single $Q_{u_1} = 0$ and apply Chevalley–Warning over $\mathbb{F}_2$ (as in [`chevalley_warning_upgrades.md`](chevalley_warning_upgrades.md) §1) to obtain a nonempty simple dyadic-free 2-subdivision $K_0$ on $A_0 \subseteq U$ with $d_{K_0}(v) \ge 3$ for all $v \in A_0 \setminus \{u_1\}$. Pruning $u_1$ if $d_{K_0}(u_1) = 1$ (nonempty since $|E(K_0)| \ge 1$) yields a nonempty simple dyadic-free graph of order $\le |U| \le M - 1 < N$ with $b \le 1$ (hence $\delta \ge 2$), contradicting $N$.
+**Proof.** For each $w \in M_2(U)$, put $T_w = N_G(w) \cap U$; for each $w \in M_{\ge 3}(U)$, choose an arbitrary 3-subset $T_w \subseteq N_G(w) \cap U$. Pick any 5-subset $F \subseteq U$. By $C_4$-exclusion, distinct $w_1 \neq w_2$ share at most one element of $T_{w_1} \cap T_{w_2}$. Thus $F$ contains **at most two** chosen triples (three triples in $5$ vertices would require at least $3\cdot 3 - 3 = 6 > 5$ vertices). Each triple inside $F$ lies in exactly $2$ of the $5$ four-subsets of $F$, so at least $5 - 4 = 1$ four-subset $Q \subseteq F$ contains **no** chosen triple. If all $6$ pairs of $Q$ were covered by some $T_w$, the $4$ edges of a 4-cycle on $Q$ would be covered by $4$ pairwise-distinct middles (none covers $3$ vertices of $Q$, and distinct pairs have distinct middles by $C_4$-exclusion), yielding a physical simple $C_8$ in $G$, contradiction! Hence some pair $\{u_1, u_2\} \subseteq Q \subseteq U$ is **not** contained in any $T_w$.
 
-For each $w \in M_2(U)$, put $T_w = N_G(w) \cap U$; for each $w \in M_{\ge 3}(U)$, pick an arbitrary 3-subset $T_w \subseteq N_G(w) \cap U$. The number of unordered pairs in $U$ contained in some $T_w$ is at most:
-$$m_2(U) + 3 m_{\ge 3}(U) \;\le\; \frac{3}{2}\big(m_2(U) + 2 m_{\ge 3}(U)\big) \;\le\; 3|U| - 3.$$
-Since $|U| \ge 7$, $\binom{|U|}{2} = \frac{|U|(|U|-1)}{2} > 3(|U| - 1)$, so there exists a pair $\{u_1, u_2\} \subseteq U$ with $\{u_1, u_2\} \not\subseteq T_w$ for **every** $w \in M_2(U) \cup M_{\ge 3}(U)$.
+Now suppose $m_2(U) + 2 m_{\ge 3}(U) > 2|U| - 4 = 2(|U| - 2)$. Assign $\mathbb{F}_2$ variables using the chosen sets $T_w$ and drop both $Q_{u_1} = 0$ and $Q_{u_2} = 0$. By Chevalley–Warning over $\mathbb{F}_2$, there is a nonzero solution giving a nonempty simple dyadic-free 2-subdivision $K_0 = (A_0, E_0)$ on $A_0 \subseteq U$ with $d_{K_0}(v) \ge 3$ for all $v \in A_0 \setminus \{u_1, u_2\}$, $|E_0| \le c$, and **$u_1 u_2 \notin E_0$**. Let $D_1 = \{v \in A_0 : d_{K_0}(v) = 1\} \subseteq \{u_1, u_2\}$, $D_2 = \{v \in A_0 : d_{K_0}(v) = 2\} \subseteq \{u_1, u_2\}$, and $K_1 = K_0 - D_1$.
+- $K_1$ is nonempty (any edge of $E_0$ differs from $u_1 u_2$, so has an endpoint outside $D_1$).
+- Because no edge joins two vertices of $D_1$, deleting $D_1$ removes $|D_1|$ incidences into $V(K_1)$, giving $b(K_1) \le |D_2| + |D_1| \le 2$.
+- If $\delta(K_1) \ge 2$, put $K^* = K_1$. Otherwise, $K_1$ has a degree-$1$ vertex $v$ (degree $0$ costs $3 > 2$), all other vertices have degree $\ge 3$, and $K^* = K_1 - \{v\}$ is nonempty with $b(K^*) \le 1$ (hence $\delta(K^*) \ge 2$).
 
-Now suppose for contradiction $m_2(U) + 2 m_{\ge 3}(U) > 2|U| - 4 = 2(|U| - 2)$. Assign $\mathbb{F}_2$ variables using the chosen sets $T_w$ and drop **both** equations $Q_{u_1} = 0$ and $Q_{u_2} = 0$. The remaining $|U| - 2$ quadratic equations in strictly more than $2(|U| - 2)$ variables admit a nonzero solution $x \neq 0$ by Chevalley–Warning over $\mathbb{F}_2$. Form the induced 2-subdivision graph $K_0 = (A_0, E_0)$ on $A_0 \subseteq U$ (simple by $C_4$-freeness, dyadic-free since every $\ell$-cycle lifts to a $2\ell$-cycle in $G$, $|E_0| \ge 1$, and $d_{K_0}(v) \ge 3$ for all $v \in A_0 \setminus \{u_1, u_2\}$).
+Finally, $K^*$ is a subgraph of $K_0$, so $|V(K^*)| \le |U|$ and $3|V(K^*)| - 2 \le \sum_{v \in V(K^*)} d_{K^*}(v) = 2|E(K^*)| \le 2c$, giving $|V(K^*)| \le \lfloor(2c + 2)/3\rfloor$. $\square$
 
-By choice of $\{u_1, u_2\}$, **$u_1 u_2 \notin E_0$** (killing $K_0 = K_2$ and ensuring no edge lies inside $\{u_1, u_2\}$). Put $D_1 = \{v \in A_0 : d_{K_0}(v) = 1\} \subseteq \{u_1, u_2\}$, $D_2 = \{v \in A_0 : d_{K_0}(v) = 2\} \subseteq \{u_1, u_2\}$, and $K_1 = K_0 - D_1$.
-- $K_1$ is **nonempty** (take any edge $ab \in E_0$; since $ab \neq u_1 u_2$, at least one endpoint lies outside $D_1$).
-- Because no edge joins two vertices of $D_1$, removing $D_1$ deletes exactly $|D_1|$ edges incident to $V(K_1)$, so
-  $$b(K_1) \;\le\; |D_2| + |D_1| \;\le\; |\{u_1, u_2\}| = 2.$$
-- If $\delta(K_1) \ge 2$, set $K^* = K_1$. Otherwise, since $b(K_1) \le 2$, there is a degree-$1$ vertex $v \in V(K_1)$ (degree $0$ costs $3 > 2$), all other vertices of $K_1$ have degree $\ge 3$, and $K^* = K_1 - \{v\}$ is nonempty with $b(K^*) \le 1$ (hence automatically $\delta(K^*) \ge 2$).
-
-In every case, $K^*$ is a nonempty simple dyadic-free graph with $\delta(K^*) \ge 2$, $b(K^*) \le 2$, and $|V(K^*)| \le |A_0| \le |U| \le M - 1 < M$, contradicting $\min(M, N, N_{\text{EG}}) = M$. $\square$
-
-*(Verified via exact Gray-code $\mathbb{F}_2$ solver on `160/160` tight $C_4$-free graphs with $u \in \{7, 8, 9, 10\}$, raw $d_U(w) \le 6$, `bstar_hist = {0: 26, 1: 48, 2: 86}`, `d1_hist = {0: 79, 1: 70, 2: 11}`, `lifted_2L_cycles = 160`, plus a synthetic control exercising the extra-leaf pruning branch.)*
+*(Verified via exact Gray-code $\mathbb{F}_2$ solver on `160/160` tight $C_4$-free graphs with $u \in \{7,8,9,10\}$, raw $d_U(w) \le 6$, plus explicit 8-vertex $u = 4$ dyadic-free witness verification in `check_small_core_closures.py` §4A, and **fully formalized in Lean 4.38.0-rc1** as `Clarence.cw2_comparison_bound`, `Clarence.cw2_weighted_bound`, and `Clarence.cw2_u4_sharp_witness`!)*
 
 **Corollary 4.2 (Closing $u = 16$ in Closure 1 via `CW-2` + Certified $M \ge 32$):**  
-For $7 \le u \le 31$ in any dyadic-free graph with $\delta \ge 3$ (assuming certified $M \ge 32$), `CW-2` sharpens $|X|$ to $|X| \le 2u - 2 + \lfloor a_2(U)/2 \rfloor$. In particular, at $u = 16$ with $a_2(U) \le 3$ (and **arbitrary $a_1(U)$**), $|X| \le 30 + 1 = 31 < 32 \le M$, so $a_1^{\text{eff}}(U) + a_2^{\text{eff}}(U) \ge 3$ — **closing all $a_1 + a_2 \le 2$ pockets for $1 \le u \le 16$** (leaving $u = 17, a_2 \le 1$ as the next boundary at $|X| \le 32$).
+For $5 \le u \le 31$ in any dyadic-free graph with $\delta \ge 3$ (conditional on certified $M \ge 32$; full arbitrary-degree code & logs published in [`M32_cert/`](M32_cert/README.md)), `CW-2` sharpens $|X|$ to $|X| \le 2u - 2 + \lfloor a_2(U)/2 \rfloor$. In particular, at $u = 16$ with $a_2(U) \le 3$ (and **arbitrary $a_1(U)$**), $|X| \le 30 + 1 = 31 < 32 \le M$, so $a_1^{\text{eff}}(U) + a_2^{\text{eff}}(U) \ge 3$ — **closing all $a_1 + a_2 \le 2$ pockets for $1 \le u \le 16$** (leaving $u = 17, a_2 \le 1$ as the next boundary at $|X| \le 32$).
 
 ### 4.2 Honest Obstruction: Rings & 2-Edge-Cut Chains of 2-Connected $b = 2$ Cores
 

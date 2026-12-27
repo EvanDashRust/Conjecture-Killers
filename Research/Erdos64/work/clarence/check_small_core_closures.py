@@ -1360,10 +1360,22 @@ def part4_stretch(rng):
     # u=2: K2 subdivided = P3 (m2=1 > 0): DYADIC-FREE!
     p3 = [{2}, {2}, {0, 1}]
     assert is_dyadic_free(p3) and 1 > 2 * 2 - 4
-    # u=1: singleton (0 > -2): DYADIC-FREE!
-    print(f"  4A PASSED: CW-2 FAILS for u=1,2,3 (dyadic-free P3, C6) and u=4 (C4-free K4-subdiv); "
+    # u=4 sharp dyadic-free witness (ASTRA clarence_review.md / Vivian Pass-266):
+    # branches {0,1,2,3}, triple 4~{1,2,3}, pairs 5~{0,1}, 6~{0,2}, 7~{0,3} => w=5>4, ALL cycles C6!
+    u4_adj = [set() for _ in range(8)]
+    for idx, s in enumerate([{1, 2, 3}, {0, 1}, {0, 2}, {0, 3}]):
+        w = 4 + idx
+        for u in s:
+            u4_adj[u].add(w); u4_adj[w].add(u)
+    assert not has_c4(u4_adj) and is_dyadic_free(u4_adj)
+    assert 3 + 2 * 1 == 5 > 2 * 4 - 4
+    # Exact bivalent-deletion qualifying thresholds: f(|W|-1) < b+1 => b=2:|W|<=3877, b=3:|W|<=5355, adj b=2:|W|<=2453
+    assert 2 ** 3876 < (2 * 3876) ** 300 and 2 ** 3877 >= (2 * 3877) ** 300
+    assert 2 ** 5354 < (2 * 5354) ** 400 and 2 ** 5355 >= (2 * 5355) ** 400
+    assert 2 ** 2451 < (2 * 2451) ** 200 and 2 ** 2452 >= (2 * 2452) ** 200
+    print(f"  4A PASSED: CW-2 FAILS for u=1,2,3 (dyadic-free P3, C6) and u=4 (8-vtx dyadic-free w=5>4!); "
           f"u=5 lhs=8 C4-free (has C8); u=5 lhs=6 dyadic_free={u5_df_ok}; u=5 lhs=7 dyadic_free={u5_7_df}; "
-          f"u=6 lhs=9 C4-free (dyadic_free={u6_df}).")
+          f"u=6 lhs=9 C4-free (dyadic_free={u6_df}); bivalent-del bounds (2453, 3877, 5355) exact.")
 
     # 4B: Explicit K_0 = K_2 counterexample when omitting a covered pair {u1, u2}
     # Take u=7, m2=11 (lhs = 11 = 2*7 - 3), containing pair (0,1) via w=7.

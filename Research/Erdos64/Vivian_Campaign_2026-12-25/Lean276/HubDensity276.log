@@ -1,0 +1,4 @@
+'leaf_mark_absorption' depends on axioms: [propext, Quot.sound]
+'counted_small_marks' depends on axioms: [propext, Quot.sound]
+'fold_deficit' depends on axioms: [propext, Quot.sound]
+'damaged_marks' depends on axioms: [propext, Quot.sound]

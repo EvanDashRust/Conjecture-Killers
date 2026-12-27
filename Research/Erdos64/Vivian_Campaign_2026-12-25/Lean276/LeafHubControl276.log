@@ -1,0 +1,9 @@
+n graphs leaf_pieces cut_sites tested_masks 1 1 1 0 0
+n graphs leaf_pieces cut_sites tested_masks 2 2 3 0 0
+n graphs leaf_pieces cut_sites tested_masks 3 8 16 3 4
+n graphs leaf_pieces cut_sites tested_masks 4 64 142 52 122
+n graphs leaf_pieces cut_sites tested_masks 5 1024 2208 1050 5316
+n graphs leaf_pieces cut_sites tested_masks 6 32768 63260 31236 410012
+Totals exhaustive graphs, leaf pieces, cut sites, masks [33867, 65630, 32341, 415454]
+Totals sample graphs, leaf pieces, cut sites, deletion components [2250, 6973, 3374, 69828]
+Fold trials, eligible, dyadic cycle traversals, distinct-label lifts, same-label lifts (7000, 491, 120690, 81470, 39220)

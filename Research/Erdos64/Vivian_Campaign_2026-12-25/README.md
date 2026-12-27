@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof or counterexample. Pass 266 proves robust Hall quota allocation and disjoint physical stars (6,010-declaration fresh kernel replay), independently exhausts small 2/3-contact shadows through six branches, analytically extends Clarence's conditional CW-2 to sizes five and six, and corrects the singleton 2-edge-cut and deficit-three scope. All unrestricted small-core and onward-linkage gaps remain. Pass 265 checked the weighted cap descent conditional on disjoint links.
+**Status: OPEN.** No unrestricted proof or counterexample. Pass 267 verifies strict minimal deficit-two and three physical completions, arbitrary separating-pair degree at most four (adjacent separator sites cubic), exact three-port paid caps and pointwise zero-slack physical port assignments. Fresh Lean kernel checked 5,838 declarations. The resulting physical two-side connector decomposition is written; exact cycle-scale closure remains open. Pass 266's Hall allocation and small incidence census remain archived.
 
+- [Pass 267 physical two-vertex separator caps and exact seam ports](Pass-267.md), [Lean and finite controls](Lean267/).
 - [Pass 266 physical Hall reserve, exact small shadows and Clarence audit](Pass-266.md), [Lean and finite replay](Lean266/).
 - [Pass 265 separator-cap descent and robust Hall routing lead](Pass-265.md), [Lean source and replay](Lean265/).
 - [Pass 264 physical movable-end and crossing lemmas, exhaustive nine-vertex audit](Pass-264.md), [Lean source and replay](Lean264/).

@@ -1,0 +1,15 @@
+Lean (version 4.38.0-rc1, x86_64-unknown-linux-gnu, commit 4b0b4e960f459d46bcc702df65fcda065cba602f, Release)
+mathlib revision: 59eeb892
+Prerequisite: Lean262/VivianTruncatedPocket262.lean at c5cfad475a7b90d1e4f661f074c6eff17165cab9
+Build: compile VivianTruncatedPocket262 then VivianMinimalCap267
+Exit code: 0
+VivianMinimalCap267.lean:751:36: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+VivianMinimalCap267.lean:1020:58: warning: Variable name `hUW` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hUW
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

@@ -1,0 +1,7 @@
+n=2 candidates=0 strict=0 splits=0 nontrivial_edgecuts=0 mismatches=0 degree_hist= contacts=
+n=3 candidates=0 strict=0 splits=0 nontrivial_edgecuts=0 mismatches=0 degree_hist= contacts=
+n=4 candidates=6 strict=6 splits=6 nontrivial_edgecuts=0 mismatches=0 degree_hist=3:12, contacts=1/1:12,
+n=5 candidates=80 strict=0 splits=0 nontrivial_edgecuts=0 mismatches=0 degree_hist= contacts=
+n=6 candidates=4440 strict=630 splits=1620 nontrivial_edgecuts=180 mismatches=0 degree_hist=3:3240, contacts=1/1:720,1/2:810,2/1:1710,
+n=7 candidates=361536 strict=1260 splits=2520 nontrivial_edgecuts=0 mismatches=0 degree_hist=3:5040, contacts=1/2:1008,2/1:4032,
+n=8 candidates=51339260 strict=201600 splits=604800 nontrivial_edgecuts=70560 mismatches=0 degree_hist=3:1209600, contacts=1/1:161280,1/2:302400,2/1:745920,

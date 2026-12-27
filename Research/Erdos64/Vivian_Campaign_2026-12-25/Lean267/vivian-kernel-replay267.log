@@ -1,0 +1,7 @@
+Audited root theorems: [Vivian267.separator_weak_charge, Vivian267.separator_charge, Vivian267.split_charge_exact, Vivian267.minDef_no_one_cut, Vivian267.no_port_free_shore, Vivian267.two_cut_charges, Vivian267.portClique_no_two_cut, Vivian267.reach_failure_split, Vivian267.minDef_oneDeletionRoutes, Vivian267.portClique_twoDeletionRoutes, Vivian267.apex_old_split, Vivian267.apex_no_two_cut, Vivian267.apex_twoDeletionRoutes, Vivian267.exact_two_cut_contacts, Vivian267.strict_two_cut_degree_bound, Vivian267.deletion_charge, Vivian267.strict_two_minDegree, Vivian267.strict_two_ports, Vivian267.strict_two_ports_nonadjacent, Vivian267.effective_paid_identity, Vivian267.bivalent_delete_bound, Vivian267.bivalent_neighbor_degree_three, Vivian267.strict_two_completion, Vivian267.side_plus_boundary_charge, Vivian267.adjacent_separator_contacts, Vivian267.strict_two_cut_degree_four, Vivian267.strict_three_minDegree, Vivian267.strict_three_ports, Vivian267.two_cut_paid_cap, Vivian267.raw_paid_cost, Vivian267.paid_zero_slack, Vivian267.paid_cap_port_exact]
+Total transitive constants in proof cone (types + proof bodies): 5838
+Axioms in transitive closure (3): #[propext, Classical.choice, Quot.sound]
+Unsafe/partial constants in transitive closure (0): #[]
+Opaque constants in transitive closure (2): #[Lean.opaqueId, String.Internal.append]
+Project modules used in transitive closure (0 modules):
+KERNEL REPLAY SUCCEEDED: all 5838 transitive constants (Init+Std+Batteries+Mathlib+Vivian267) verified by fresh Lean 4 kernel!

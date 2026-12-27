@@ -1,0 +1,2 @@
+ladders 2 distinct exterior orders 24 checked 1536 smallest witnessed gain 24
+ladders 3 distinct exterior orders 720 checked 5760 smallest witnessed gain 21

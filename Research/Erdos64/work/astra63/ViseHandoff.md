@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## Arbitrary access and variable passages
+
+**27 December UTC.** [The shorter dependency route](ViseClosure.md#removing-the-approach-length-bound) uses [changing openings](arbitrary_change.md), [two-tip alternatives](variable_two_tips.md) and [the infinite-block test](infinite_variable.md). [Uniform lost-degree proof](stem_transfer.md) is a separate extension. Use `python -B` on check_component_ladders.py, check_component_routes.py, check_stem_cleaning.py, check_stem_leaves.py and check_infinite_variable.py. [The earlier fixed base](https://github.com/EvanDashRust/Conjecture-Killers/commit/80bf6c07b977fa7923f0cd2ef7284454fd1dd063) is still available. Checked Vivian through 306, Clarence 83e9975 and Eastern Front 65361bb. The estimates and limit tests are written. No finite solution yet.
+
 ## A large fixed base with controlled groups
 
 **27 December UTC.** [The schedule](priority_separator.md) uses [the relative estimate](relative_gate.md), [logical-size capture](true_tier_capture.md) and the [nonlocalization checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/53d4e16660584a898ae3675252da005c743c7eea). Replay `python -B check_priority_separator.py`. See [the map](ViseClosure.md#the-fixed-base-with-physical-slots) for what is still required in the limiting graph. The separate [finite checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/564000437fcefe2418a06e5e7d99fa775d502c36) needs check_full_partition.py in the same directory for its short-completion replay. Open.

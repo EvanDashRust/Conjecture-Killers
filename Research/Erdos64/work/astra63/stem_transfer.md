@@ -1,0 +1,25 @@
+# Initial failed pieces with no bound on the approach
+
+These files give a conditional reduction at the growing fixed-slot hypotheses of [the whole-tree gate](all_t_gate.md). They use unbounded private approaches from distinct logical sites on a real longest path with its two ends fixed. The output is a uniform bound on the total order in **logical sites** of the failed blocks at each of a jointly linked family of return-core sites, outside \(o(m)\) original records, where m is the physical path order. The successful children beyond the initial tree may still be unbounded.
+
+## Reading order
+
+1. [Component separation](component_ladders.md). An incidence cycle between matched ladders and connected components off the packing would resolve by the two-spare switch. The local bins and a global sparse set then isolate middle sections of the rungs simultaneously at different price scales.
+2. [Arbitrary-access changing tests](arbitrary_change.md). These sections have negligible terminal width. If an off-core component is too large for the pooled logarithm, it either gives an auxiliary successful donor for the original fixed difference or meets the earlier moderate theorem with a relatively small initial charge. Thus the [pooled estimate](pooled_slot_growth.md) applies. The conclusion is the exact transition structure of [all t gate](all_t_gate.md). It uses neither a volume bound in an arbitrary original stem nor a change at an unrelated entrance.
+3. [Promotion](stem_promotion.md) and [cleaning](stem_cleaning.md). Use the local W maximum as scale, excluding the initial stem. Off-path references are allowed to be arbitrarily expensive. The two-sided fine-bin estimate is at the local scale. In the last regime charge all later owners in a surviving off-path incidence component once. This gives the partition test after subtracting the common stem.
+4. [Total order](stem_leaf_count.md). With [bounded unary runs](exact_transition_runs.md) a deepest root with sufficiently many descendant leaves supplies a bounded footprint, with the same uniform threshold even at a vertex of arbitrary degree. The proof needs no equality of distances from repeated on-path d sites to an off-path e site. It uses the earlier [tripod partition](tripod_partition.md), [actual turns](tripod_expander.md), [on-path test](cluster_labels.md) and [partial common fold](retained_labels.md) with the indicated different scale.
+
+## A privacy variant for private two-tip applications
+
+The clipping proof is also usable if auxiliary through options on the original tips have disjoint interiors from their **own** chosen rung. Assume all x sources globally private, and the used support from another rank avoids this rung, including the two clipped tails. If such a support touches the middle section, take a path in it back to its own x avoiding A until that last hit. This gives a path from the middle to the other x, entirely off A and missing the original rung after the middle. The component containing the original rung therefore has that other x as a contact. Since every remaining x avoids the global sparse set, it is within the bracket width of one of the first rung's tips. The new ear starting at that tip already traverses at least twice the bracket width before leaving the middle. This contradicts longestness. Thus a common initial edge on the two options is sufficient, but connectivity to the other x off A suffices in its place. All these arguments require avoiding the original off-A omission ends when those have been deleted in the component test.
+
+## Reproduction
+
+Run each script with assertions enabled.
+
+* The [local ladder test](check_component_ladders.py) checks the exterior pairings, all assignments of two split rung prices through total 20, spare-color overlaps and weak bracketing including ties. [Output](check_component_ladders.txt).
+* The [route test](check_component_routes.py) builds actual weighted outside graphs on two and three ladders. It checks all rail orders and both port assignments, with extreme cost choices in the two-ladder case and seeded choices in the three-ladder case. Each reported witness is connected, has the original two ends and gains length. [Output](check_component_routes.txt).
+* The [cleaning test](check_stem_cleaning.py) checks 500 abstract incidence systems at successive scales. In the two shared-color controls, keeping 19 or 199 earlier helpers costs the same one later deletion. [Output](check_stem_cleaning.txt).
+* The [leaf test](check_stem_leaves.py) considers 418,616 rooted-tree assignments through seven leaves, using terminal costs one or two through four leaves and one thereafter. It tests the directed equalities and the monochromatic restriction, not the existence of a host. An admitted example has different on-to-off distances 5 and 7. [Output](check_stem_leaves.txt).
+
+These are controls on the combinatorial steps, not verification of the analytic estimates, a formal proof, or a finite-order threshold. In particular no unconditional exclusion of a single finite counterexample is asserted.

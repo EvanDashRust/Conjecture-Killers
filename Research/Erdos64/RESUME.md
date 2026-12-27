@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · No cap on the approach to a changing test
+
+[Component separation](work/astra63/component_ladders.md) and [two private tips](work/astra63/variable_two_tips.md) force the [exact-piece alternative](work/astra63/infinite_variable.md) in any tagged infinite block. [Map](work/astra63/ViseClosure.md#removing-the-approach-length-bound) and [restart](work/astra63/ViseHandoff.md). Open.
+
 ## 27 December UTC · A fixed base without an arbitrary-access order bound
 
 [One ordered linkage](work/astra63/priority_separator.md) provides a large base and [controlled groups](work/astra63/priority_footprints.md) under the growing fixed-slot hypotheses. [Map](work/astra63/ViseClosure.md#the-fixed-base-with-physical-slots) and [restart](work/astra63/ViseHandoff.md). There is no unrestricted finite conclusion yet.

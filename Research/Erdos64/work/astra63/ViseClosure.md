@@ -340,6 +340,12 @@ Consequently, after subselection one fixed positive tolerance forces unbounded o
 
 Next prove the contradiction in the retained law, accounting for large successful attachments and contacts to later high sites. The earlier unweighted [one-end](trunk_one.md) and [two-end](trunk_two.md) arguments use stronger restrictions on the missing incidences. One cannot assume that a true two-lead slot is a bare edge or that a change at one actual label is available at another.
 
+### Removing the approach-length bound
+
+[Isolating the middle sections](component_ladders.md) permits [the two changing tests](arbitrary_change.md) for arbitrary initial lengths. This yields the bounded exact nonbridge conclusion. The further [stem argument](stem_transfer.md) bounds the total number of failed sites and lost incidences along arbitrary linkages, leaving the successful sides unrestricted. The [independent audit](ladder_transfer_audit.md) concerns the component and price transfer, not all of that further argument.
+
+[The two-tip test](variable_two_tips.md) now needs only a fixed positive difference, with no opening required. [The patch cut](variable_patch_cut.md) excludes any finite all-pair variable patch with two separate large attachments in the reached law. [An infinite block on the tagged event](infinite_variable.md) must therefore have arbitrarily long finite exact pieces with all their internal block incidences retained. The problem is to complete the incidences outside the block at the actual costs. The variable-patch argument uses only the changing tests, not the further total-order result.
+
 ## The smallest remaining implications in this approach
 
 | Input now available | Needed to turn it into a contradiction | Status or adverse example |

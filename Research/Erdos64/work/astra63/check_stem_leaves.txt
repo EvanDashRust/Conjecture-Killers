@@ -1,0 +1,2 @@
+abstract trees and assignments 418616 admitted 5988 largest off/on multiplicities [2, 5]
+on-A to off-A distances need not agree 5 7

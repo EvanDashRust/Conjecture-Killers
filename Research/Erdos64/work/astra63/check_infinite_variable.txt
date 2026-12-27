@@ -1,0 +1,5 @@
+blocks 11631
+enclosed cycles 372
+exact-root blocks 102
+three last-hit checks 114114
+Finite enclosure checks passed

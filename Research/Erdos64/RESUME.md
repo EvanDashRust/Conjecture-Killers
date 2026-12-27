@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Applying the price gaps at a smaller scale
+
+Open. See [the partner and rank conclusion](work/astra63/ViseClosure.md#where-the-new-gaps-give-physical-returns) for the application to failed folds and to successful sides with two private tips. The [handoff](work/astra63/ViseHandoff.md) specifies which weighted and growth assumptions remain.
+
 ## 27 December UTC · Power saving on actual price gaps
 
 Open. Start at [the written gap theorem](work/astra63/paired_gap_rate.md) with fixed true-slot data and a genuine return, [the reviews and finite checks](work/astra63/paired_gap_rate.md#review-and-reproduction), and [the handoff](work/astra63/ViseHandoff.md). The unrestricted conjecture and the finite bridge are not settled.

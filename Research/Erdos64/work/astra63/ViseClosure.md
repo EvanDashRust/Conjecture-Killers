@@ -228,6 +228,14 @@ Four separate short paths need not contain an admissible pair. Use [the ordered-
 
 This assumes fixed true-slot data, the sparse original-site damage in both graphs, and a genuine outside return. There is no extra connected deletion. The next test is to apply this at a long three-contact return with another nearby occurrence supplying the ambient comparison. Even a contradiction for all growing rigid bodies at a fixed slot threshold would leave the simultaneous dependence on that threshold and the coverage of one finite minimum.
 
+### Where the new gaps give physical returns
+
+Use the longest physical path obtained by opening a longest projecting cycle at a cheapest slot. There is no auxiliary weight on its edges. [A nearby partner](true_slot_partner.md) keeps the entire designated label exit and possible leading slot, so that the damage count and circuit price bound hold at the arm's own scale. [The failing-fold test](true_slot_gate.md) now rules out a linear number of failed sides reached through an adjustable approach, or with an adjustable failing block, **without prior exclusion of a smaller route violation**.
+
+[Successful sides with two private tips](successful_two_tips.md) also have sublinear count when the price of the side grows and an adjustable ear has the stated short accesses to its joint. [The resulting rank cut](unconditional_rank_cut.md) covers nonbare access and qualifying slots behind two poles for each fixed menu width. It no longer assumes the absence of smaller failures of interval coverage. The fixed-slot assumptions and growing-order comparison regime still apply. [Finite controls](check_true_slot_gate.txt) concern the local models and numerical parameters.
+
+The case of a large successful attachment reached on a bare approach without a second private tip is different. To transfer [the old localization argument](bare_localization.md), one needs control of these attachments in the presence of direct nonbare links to deleted sites. These may have two paid leads despite contributing only one incidence at the deleted label.
+
 ### The leading implication now needs only one large rigid skeleton
 
 [The arbitrary-degree theorem](general_pole_bound.md) handles arbitrary numbers of high-degree vertices, arbitrary numbers of identifications at serial joins and unbounded depth. Fix B. There is a computable, unevaluated order cutoff \(J_B\) for 2-connected full poles of order below N whose **individual** rigid skeletons all have order at most B. The [physical argument](general_pole_geometry.md) retains actual charges, and [near equality in the price count](general_pole_price.md#what-near-equality-would-require-in-both-parities) supplies both parities where needed. This replaces the cubic even-advance test. The proof still uses the earlier written and computer-assisted detour estimates. [Synthetic checks](check_general_pole.txt) test the nested prices.

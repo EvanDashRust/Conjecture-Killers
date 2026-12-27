@@ -1,0 +1,8 @@
+open order 1 surviving shapes {'single site': 1}
+open order 2 surviving shapes {'block': 2}
+open order 3 surviving shapes {'bridge+block': 6, 'block': 12}
+open order 4 surviving shapes {'block': 360, 'bridge+block': 96}
+open order 5 surviving shapes {'block': 19440, 'bridge+block': 4920}
+two-arm ambient topologies 32
+strict exponent checks 100
+degree-loss wheels 127

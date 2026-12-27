@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 246: absorbing interval seeds and binary price orders broaden arbitrary wiring to 21 cubic and 112 higher-degree six-port types, and permit independent triangle tiles. Unrestricted #64 open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 247: closes the complete seven-type triangle/pentagon overlap partition and establishes mixed rich/overlap cluster exclusions. Unrestricted #64 open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 247 written argument](Pass-247.md), [finite replay](ClusterCoverage247.js), [receipts](ClusterCoverage247Results.json).
 - [Pass 246 written argument](Pass-246.md), [finite replay](GappedMenus246.js), [receipts](GappedMenus246Results.json).
 - [Pass 245 written argument](Pass-245.md), [finite replay](BridgeColor245.js), [receipts](BridgeColor245Results.json).
 - [Pass 244 written argument](Pass-244.md), [finite replay](EulerCarrier244.js), [receipts](EulerCarrier244Results.json).

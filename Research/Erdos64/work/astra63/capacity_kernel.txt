@@ -1,0 +1,55 @@
+Lean 4b0b4e960f459d46bcc702df65fcda065cba602f
+Mathlib 59eeb892afd065d2c2235b764388c2ea2f47e00b
+Fangtang 96e26f1f10ba1de172888af933c39a299ab52c5a
+Vivian through 261 008f7e3564681ba7a68a0846868b0821b83eb0ec
+Vivian 262 c5cfad475a7b90d1e4f661f074c6eff17165cab9
+Lean calls 152
+SHA256 of ordered module name and digest records 4201831916e208a0bd0cfbf4fb8c9722126aa2d6157af8f404070a19f1b384b2
+Vivian 263 additions 44748a3f513f69bc74d1970479f7d0352e53efd3
+AstraBranchChoice 3c3bab0fd9ca7acb210d2323ea4c9cd90d2507d54ade1a289a827f370bf4c1c4
+'Erdos64.branchBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.branchSubset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.restrictedCard' depends on axioms: [propext, Classical.choice, Quot.sound]
+AstraFourThree 41f41d6b0f422f2572b7888c71a39d6be9275987d739413892172e73cea258eb
+'Erdos64.thinFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.minimum_forbids_four_three_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+AstraShared 398e1310943e17d90b30794e4ac636c27c4d658d1abe2429d7d2ed12f1f4da1c
+'Erdos64.sharedAtCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.twoChoices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.internalSharedBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+AstraBinary a20154b6a978d070199995acd63c5753335b2c3a7349347fb80978524898709b
+'Erdos64.BinaryIncidence.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+AstraSelectPairs 05cf9122ac9924073ccb047896c23df510756aeb4ba3092989d7f38747131884
+'Erdos64.BinaryIncidence.selectPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+AstraCapacity 4b26e707016990ae138696bbb217e64a1b0670d30844119799cc2910c1eb0506
+'Erdos64.BinaryIncidence.singleExceptionImpossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.BinaryIncidence.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+AstraLinearPocket ec7805e01571373d81812e0edf088b00f9070a7fc270e6af526548bbfa862da7
+'Erdos64.BinaryIncidence.physicalCapacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.BinaryIncidence.paidBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.BinaryIncidence.weakAtLeastTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.BinaryIncidence.twoWeak' depends on axioms: [propext, Classical.choice, Quot.sound]
+audit.KernelReplay
+Axioms in transitive closure (3): #[propext, Classical.choice, Quot.sound]
+Unsafe/partial constants in transitive closure (0): #[]
+KERNEL REPLAY SUCCEEDED: all 20480 transitive constants (Init+Std+Batteries+Mathlib+TheoremC+Main) verified by fresh Lean 4 kernel!
+VivianKernelReplay261
+Axioms in transitive closure (3): #[propext, Classical.choice, Quot.sound]
+Unsafe/partial constants in transitive closure (0): #[]
+KERNEL REPLAY SUCCEEDED: all 25608 transitive constants (Init+Std+Batteries+Mathlib+TheoremC+Main) verified by fresh Lean 4 kernel!
+VivianKernelReplay262
+Axioms in transitive closure (3): #[propext, Classical.choice, Quot.sound]
+Unsafe/partial constants in transitive closure (0): #[]
+KERNEL REPLAY SUCCEEDED: all 6842 transitive constants (Init+Std+Batteries+Mathlib+Vivian262) verified by fresh Lean 4 kernel!
+AstraKernelReplay
+Axioms in transitive closure (3): #[propext, Classical.choice, Quot.sound]
+Unsafe/partial constants in transitive closure (0): #[]
+KERNEL REPLAY SUCCEEDED: all 25779 transitive constants (Init+Std+Batteries+Mathlib+Fangtang+Vivian+Astra) verified by fresh Lean 4 kernel!
+VivianKernelReplay263
+Axioms in transitive closure (3): #[propext, Classical.choice, Quot.sound]
+Unsafe/partial constants in transitive closure (0): #[]
+KERNEL REPLAY SUCCEEDED: all 8155 transitive constants (Init+Std+Batteries+Mathlib+Vivian263) verified by fresh Lean 4 kernel!
+AstraAllKernelReplay
+Axioms in transitive closure (3): #[propext, Classical.choice, Quot.sound]
+Unsafe/partial constants in transitive closure (0): #[]
+KERNEL REPLAY SUCCEEDED: all 29387 transitive constants (Init+Std+Batteries+Mathlib+Fangtang+Vivian+Astra) verified by fresh Lean 4 kernel!

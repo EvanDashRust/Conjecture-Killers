@@ -50,7 +50,7 @@ using the fixed deep radius r and the trivial small-order versions of (1). The f
 
 ## Verification scope
 
-The preliminary restriction to a smaller branch set, the nonuniform extension and the estimates (1) are written arguments here. The earlier Lean graph reductions on main apply to the resulting pair system. [Finite checker](check_branch_thinning.py) and [receipt](check_branch_thinning.txt) exercise the choice of branches, the physical pairs and a failure of the initial Hall test. These are independent diagnostics.
+The [independent replay package](IncidenceReplay.md) now checks the preliminary branch restriction, the physical degree-four contradiction and the unweighted bound of (1) in Lean, including the application to the induced-core contact inequality. The general nonuniform integral flow extension remains written. The two estimates in (1) were also formalized on main in [Vivian 263](https://github.com/EvanDashRust/Conjecture-Killers/blob/44748a3f513f69bc74d1970479f7d0352e53efd3/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-263.md). [Finite checker](check_branch_thinning.py) and [receipt](check_branch_thinning.txt) exercise the choice of branches, the physical pairs and a failure of the initial Hall test. These are independent diagnostics.
 
 ~~~sh
 python -B check_branch_thinning.py

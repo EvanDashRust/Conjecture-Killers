@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Bypasses at repeated targets
+
+Read [the current dependency map](work/astra63/ViseClosure.md#when-a-repeated-terminal-can-be-bypassed) and [the restart notes](work/astra63/ViseHandoff.md). In the fixed-cost repeated case one can force private approaches through large adjustable patches and exclude short bypasses at their targets after a common sparse off-path deletion. [A longest-cycle example](work/astra63/bypass_labels.md#limit-of-a-path-only-test) with extra bivalents tests the path argument. The unrestricted conjecture remains open.
+
 ## 27 December UTC · Concentrated labels on the maximizing path
 
 Read [the strengthened obstruction](work/astra63/on_path_labels.md), [live map](work/astra63/ViseClosure.md#narrowing-the-repeated-label-case) and [restart record](work/astra63/ViseHandoff.md). The new transfer uses the additional true interval hypothesis. The distinct high targets or on-path repetition remain unexcluded. There is no complete proof or certified counterexample.

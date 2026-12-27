@@ -1,0 +1,7 @@
+restoration comparisons 2062
+physical DFS 164 vertices 203 cycles
+D 16 distinct lengths 25 maximum 112
+D 32 distinct lengths 47 maximum 224
+D 64 distinct lengths 91 maximum 448
+D 128 distinct lengths 179 maximum 896
+D 256 distinct lengths 355 maximum 1792

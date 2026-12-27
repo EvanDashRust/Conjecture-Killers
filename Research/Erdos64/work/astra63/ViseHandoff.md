@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## Avoiding short bypasses
+
+**27 December UTC.** Begin at [the live map](ViseClosure.md#when-a-repeated-terminal-can-be-bypassed) and [the bypass proof](bypass_labels.md). The rank cut in [6d08ba6](https://github.com/EvanDashRust/Conjecture-Killers/commit/6d08ba63fac8f20d35cd247ca582111a0b4ae7ab) yields long adjustable approaches when ordinary linkage fails. The loss per comparison is bounded by the number of chosen ears times the bypass span. Keep original gap coordinates. Run `python -B check_bypass_labels.py`. The control has extra bivalents. Next use actual third exits and full degrees, keeping the distinct-target alternative and both finite targets in view. Still open. Last read through Vivian 284 and Clarence 83e9975. Fetch all heads.
+
 ## Repeated terminals on the physical path
 
 **27 December UTC.** At the lowest violation with fixed parameters use [the on-path dichotomy](on_path_labels.md) and [the current proof map](ViseClosure.md#narrowing-the-repeated-label-case). The extra interval assumption on genuinely large slots matters in [the marked transfer](disjoint_weighted_patches.md). The [patch size](priced_envelopes.md) can depend on its circumference requirement. Check with `python -B check_on_path_labels.py` with check_high_route.py alongside. Do not import the private-arm result for off-system targets directly to sites on the maximizing path. The ordinary distinct linkage and precisely these on-path repetitions remain, as does the threshold and finite-order bridge. [bc1dbbc](https://github.com/EvanDashRust/Conjecture-Killers/commit/bc1dbbc939c1ef20b0f4eb64c89894fd05904eae) is the earlier weaker access statement. Fetch all heads. Last read through Vivian 284 and Clarence 83e9975.

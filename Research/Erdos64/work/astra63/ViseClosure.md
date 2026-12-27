@@ -115,6 +115,10 @@ To exclude this scenario both alternatives need an upper argument, or a direct c
 
 The two obstructions still have to be eliminated. The controlled hypotheses are at fixed costs and do not justify varying the additive threshold with a host. No asymptotic conclusion here pays for the residual finite orders.
 
+### When a repeated terminal can be bypassed
+
+[The detour test](bypass_labels.md) shows that the repeated arms can be required to be private with real diverging prices, traversing large adjustable patches, and that **one** sublinear set of deletions off the path and the retained supports kills all bounded-span bypasses at their targets. Otherwise the private-arm estimate applies by paying only for the at most four bypasses used in any route comparison. The [2-connected control](bypass_labels.md#limit-of-a-path-only-test) meets these requirements, even with adjacent prices on every pair of each patch. It has extra bivalent sites. [Finite checks](check_bypass_labels.txt) cover the comparison patterns and the control, with exhaustive physical cycles only at D equal to 16. The missing step is to use the intact stars and the third exits of the actual skeleton, or to turn the separated labels directly into an exact comparison. Linear linkage to distinct high sites is still an alternative.
+
 ### The leading implication now needs only one large rigid skeleton
 
 [The arbitrary-degree theorem](general_pole_bound.md) handles arbitrary numbers of high-degree vertices, arbitrary numbers of identifications at serial joins and unbounded depth. Fix B. There is a computable, unevaluated order cutoff \(J_B\) for 2-connected full poles of order below N whose **individual** rigid skeletons all have order at most B. The [physical argument](general_pole_geometry.md) retains actual charges, and [near equality in the price count](general_pole_price.md#what-near-equality-would-require-in-both-parities) supplies both parities where needed. This replaces the cubic even-advance test. The proof still uses the earlier written and computer-assisted detour estimates. [Synthetic checks](check_general_pole.txt) test the nested prices.

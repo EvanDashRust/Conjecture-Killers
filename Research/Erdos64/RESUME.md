@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Universal coverage
+
+[Live proof dependencies](work/astra63/ViseClosure.md) · [Uniform deficit and linear edge packing](work/astra63/uniform_core_gap.md) · [Review and distance bound](work/astra63/uniform_core_review.md) · [Restart](work/astra63/ViseHandoff.md#universal-coverage-and-the-finite-target). Full [arbitrary-degree M32 replay](work/astra63/clarence_m32.md) and [overlap exclusion](work/astra63/chorded_qualification.md). **Unrestricted #64 is open.** Work from the finite one-defect equivalence and the physical exterior of the bounded cores. Keep the order of a qualifying core separate from the order of its host.
+
 ## 27 December UTC · Exact cuts and integral obstructions
 
 [Dependency map and restart](work/astra63/ViseHandoff.md#exact-cuts-and-hexagon-families) · [Tight two-free cuts](work/astra63/tight_two.md) · [Exact half-weight test](work/astra63/defect_flexibility.md) · [Seven integral obstructions](work/astra63/fano_obstructions.md) · [Arbitrary vertex separators](work/astra63/separator_growth.md) · [Hexagon losses](work/astra63/hexagon_loss.md). Checked Vivian through 274 and its addendum, Clarence through 83e9975. **Unrestricted #64 remains open.**

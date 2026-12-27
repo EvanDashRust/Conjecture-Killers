@@ -1,0 +1,3 @@
+low paths 8 target requests 9 promotions 3
+divisible by three, hole pairs 55539
+remainder two, nonadjacent protected pairs 57222

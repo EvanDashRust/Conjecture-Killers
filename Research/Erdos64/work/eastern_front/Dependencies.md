@@ -54,3 +54,8 @@ The independent endpoint-configuration theorem uses the uniform route lift and t
 
 I also considered forcing a dyadic weight using the binary cycle space and deleting a connected prefix to lower the weight cap. [Astra's even-support theorem](https://github.com/EvanDashRust/Conjecture-Killers/blob/bd0c08a/Research/Erdos64/work/astra63/dyadic_support.md) already proves that existence result even with two bivalent vertices. [Vivian 241](../../Vivian_Campaign_2026-12-25/Pass-241.md) and [244](../../Vivian_Campaign_2026-12-25/Pass-244.md) study the parity and merger problem. Disjoint cycles can have dyadic total length with none having that length individually, so no such support is counted as a solution.
 
+
+## Transferring the count
+
+[EqualityTree](incidence/EqualityTree.md) refines [PhaseTree](incidence/PhaseTree.md) for equality. The [transfer estimate](parity/Transfer.md) uses this strictness, the short clean words with parity choices in [Clean](parity/Clean.md), the mixed-double structure of [CutClosure Section 2](projection/CutClosure.md#2-tight-doubles-in-a-forest), the exposure estimate in [ForestChains](projection/ForestChains.md) and the all-marked bound in [TwoScores](review/TwoScores.md). It is independent of the two-edge cut in the rest of CutClosure and of any additional tie-break in assigning witnesses. The simultaneous deletions and promotions are made on the original graph at its unrestricted order minimum.
+

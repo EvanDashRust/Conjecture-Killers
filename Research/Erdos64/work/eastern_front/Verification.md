@@ -162,3 +162,18 @@ Both sets of finite certificates and both conditional Lean arithmetic proofs pas
 
 The replay matched. The short list describes necessary conditions for equality and includes no existence claim.
 
+
+## Passing $43/23$
+
+[EqualityTree](incidence/EqualityTree.md) filters the inductive table by equality and adds owner distance and seven-site path information. There are 105,541 and 300,479 refined transition checks at one and two duals respectively. Reviewed the path exclusion on the remaining six blanks. [CutClosure](projection/CutClosure.md) and [Transfer](parity/Transfer.md) both use that strictness. The following replays all passed. The standalone Lean modules concern conditional arithmetic. The finite computations certify local facts only, alongside the written graph proofs.
+
+~~~sh
+(cd incidence && g++ -std=c++20 -O3 -Wall -Wextra -pedantic check_equality.cpp -o /tmp/check_equality && /tmp/check_equality) | diff -u incidence/check_equality.txt -
+(cd Lean && lean ../incidence/EqualityTree.lean)
+(cd Lean && lean ../projection/CutClosure.lean) | diff -u projection/CutClosure.log -
+(cd Lean && lean ../parity/Transfer.lean) | diff -u parity/Transfer.log -
+(cd review && python3 -B check_transfer.py) | diff -u review/check_transfer.txt -
+~~~
+
+Two independent reviews found no defect in Transfer. See [the audit](review/TransferAudit.md) for a detailed account of the checks of the protected paths and sites. The simultaneous deletion argument uses only one color class at a time. The promotion argument uses a separate projection. The estimates require no independence across these two tests.
+

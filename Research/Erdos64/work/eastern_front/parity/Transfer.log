@@ -1,0 +1,5 @@
+'Eastern.Transfer.localEstimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Transfer.localCharge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Transfer.identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Transfer.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eastern.Transfer.density' depends on axioms: [propext, Classical.choice, Quot.sound]

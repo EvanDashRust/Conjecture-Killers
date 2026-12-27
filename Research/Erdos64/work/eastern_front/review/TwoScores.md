@@ -106,7 +106,7 @@ The program discovers the finite transition system from the absent state by adjo
 
 * For $A\le22$, record an upper bound for each state and exact blank count. Binary transitions have one more blank than the child counts combined, and unary transitions preserve the count. Iterate unary transitions to closure at each count. Finally rerun every transition on the table, including every split of counts at a blank root. All 42,808,604 checks pass.
 * For $S$ no count is needed. Use just the free color. The table closes with 72 non-absent states and 2,774 checks.
-* For the last two lines of (5), record the owner-only count up to two, rejecting larger counts, and the blank count capped at six. The table closes with 3,705 non-absent entries and 1,612,539 checks.
+* For the last three lines of (5), record the owner-only count up to two, rejecting larger counts, and the blank count capped at six. The table closes with 3,705 non-absent entries and 1,612,539 checks.
 
 Each check demands a recorded parent score at least the sum of the child bounds plus the specified increment. In particular, an absent entry cannot be reached from recorded entries in a checked transition. Induction from the absent state gives the claims without any cutoff on height or marked count. The check is finite C++ arithmetic, separate from the Lean calculations.
 

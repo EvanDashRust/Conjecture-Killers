@@ -31,3 +31,6 @@ The $144/77$ proofs use sharper endpoint losses or a forest hitting set. [CoverE
 
 [PhaseTree](incidence/PhaseTree.md) proves the nonnegative local term $T$ and gives $43n-23e\ge6\rho+43\varepsilon$. [Clean](parity/Clean.md) adds the formalized binary projection method to the clean equality analysis. The main obstacle is now the joint realization of tight groups. Keep the exact identity $\sum(g-C-2w+\delta)=U+F-E$. A deficit at a length-five group has to be paid elsewhere. Its owner can often be removed at the cost of one four-edge label because its exterior contacts can be reassigned or protected. A group with $f=M-2$ can promote its owner at zero net cost. That owner may fill a hole in another group, forcing higher weight.
 
+
+[Transfer](parity/Transfer.md) bounds $q$ by $35\Gamma$ with $\Gamma=43n-23e$. To lower the multiplier, charge both holes of the 17-site clean word when owners are promoted. The pseudoforest of promotion requests with at most one entering a target can be colored with three colors. A separate method is to delete both components of a double owner together with that owner, and control the exterior contacts of the new witness in two projections. Always check the assignment tie-break for that method. The $501/268$ proof does not need it.
+

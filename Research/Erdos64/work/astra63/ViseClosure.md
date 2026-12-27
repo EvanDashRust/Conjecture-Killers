@@ -85,6 +85,20 @@ At the actual N with a bivalent q, [the connector theorem](rigid_connector_budge
 
 For the original minimum, [the forest of shores](shore_forest.md) uses a further degree-square tie-break to normalize the high sites. See [the central block](shore_centre.md), [simultaneous contractions](shore_contraction.md), [the full family of links](shore_links.md), and [repeated identical chambers](identical_shores.md). Their [finite control](check_shore_identities.txt) tests the need for a single visit to each identified class. In the signed comparisons the forced dyadic can still occur on different circuits for different choices. The separate series, parallel and unbounded-depth obstacles remain. These are written results.
 
+## Current finite forcing and the outstanding alternatives
+
+The [scale alternative](rank_or_exterior.md) now fits the actual one-defect minimum into a single test with two freely specified integer parameters. Fix a rank r in the cubic two-edge-cut decomposition and a required exterior gap g. Under the stated written and computer-assisted inputs there is a computable C with
+\[
+                        N\le C(1+k+u_r+t_g).
+\]
+The branch is the genuine bivalent case. Here k counts **distinct** high sites, \(u_r\) counts disjoint bounded ambient-cubic two-port bodies of exact rank r, and \(t_g\) counts disjoint strings of lower-rank blocks forcing gaps larger than g in their real exterior. The latter strings can be replaced simultaneously with unit or zero links at strict decrease, but their forced dyadics must pay a long ordinary cost and may not lift. The proof uses [prescribed size thresholds for true cubic shores](cubic_shore_scale.md) and [the effective rank recursion](effective_strings.md). No estimate uniform in either parameter is asserted.
+
+* [Reallocating joins](reallocated_joins.md) permits an exact deletion of a block whenever a proper serial passage has sufficiently few exposed ordinary edges. It gives a signed distance inequality in every child skeleton and limits the number of zero joins even when the exterior is arbitrarily long.
+* [String trade](string_trade.md) gives a strict descent for fully paid strings too if two frequent types do not minimize the same weighted cost. Ratios use the order and maximum terminal length per unit minimum transit. [Checks](check_string_descent.txt) cover the operations and the rational alternatives. A string of a single undominated type is still possible by these tests.
+* [Metric controls](metric_gap.md) show why short ambient distances do not fill the missing interval. The surviving cycle is isometric only after deletion of the common terminal tails. The negative examples allow further degree losses. The 55-vertex test and two families have [a physical replay](check_metric_gap.txt).
+
+An actual upper bound on the genuine-defect branch would require a contradiction or uniform control of every surviving term, with numbers that permit closure below the threshold. The tests so far allow the high-site and branching alternatives and allow long strings to have sufficiently long ordinary returns.
+
 ## The smallest remaining implications in this approach
 
 | Input now available | Needed to turn it into a contradiction | Status or adverse example |

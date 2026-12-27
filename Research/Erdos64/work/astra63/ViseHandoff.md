@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## Selectable scale, rank and actual exterior gaps
+
+**27 December UTC.** [Start here in the live map](ViseClosure.md#current-finite-forcing-and-the-outstanding-alternatives). The [scale alternative](rank_or_exterior.md) uses [the arbitrary-scale two-edge result](cubic_shore_scale.md) and [effective rank thresholds](effective_strings.md). It counts distinct high sites and retains a long-string alternative. [Exact reallocation](reallocated_joins.md), [the price and order test](string_trade.md) and [metric countermodels](metric_gap.md) separate the prospects for exact descent. Checks use `python -B check_string_descent.py` and `python -B check_metric_gap.py`. They do not decide N. Keep the M algorithm and the 2811/5621 comparison separate. Check both collaborator heads. Last read here through Vivian 284 and Clarence 83e9975. The next problem is eliminating the remaining alternatives, especially simultaneous interaction of the external returns or control of the unbounded rank.
+
 ## Direct full-star cutoff and physical checks
 
 **27 December UTC.** [Direct star extraction](direct_star_cutoff.md) pays for every missing original star even when a label has many contacts. It removes the ball program from one [route to M](direct_star_cutoff.md#removing-the-inner-program-from-the-m-search). Neither the upper search nor a proof for the remaining one-defect branch is complete. Read [the map](ViseClosure.md). For [uniform subdivision controls](uniform_price.md) use `python -B check_uniform_price.py` with the JSON file present. The control hosts include dyadic cycles above their avoided lengths. Check the current heads on main and research/erdos64-clarence.

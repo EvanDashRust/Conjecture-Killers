@@ -1,0 +1,5 @@
+dual 181
+internal 31
+trade 411
+with endpoints 744
+PASS layouts and synthetic ratio tests only

@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Exact reallocation and the three remaining terms
+
+Read [the updated proof map](work/astra63/ViseClosure.md#current-finite-forcing-and-the-outstanding-alternatives), [scale alternative](work/astra63/rank_or_exterior.md) and [restart notes](work/astra63/ViseHandoff.md). A computed bound on M is still absent. The new conditional finite alternatives at N have not eliminated its genuine-defect branch. Preserve all uncommitted work while fetching all three heads.
+
 ## 27 December UTC · Computable upper search for M
 
 Start with [the current proof dependencies](work/astra63/ViseClosure.md#effective-upper-certificates-and-the-remaining-finite-gap). See [effective embedded loss](work/astra63/effective_embedded_loss.md) and [fixed comparisons at arbitrary host orders](work/astra63/fixed_comparison_matching.md). This is a conditional termination proof, with no evaluated numerical upper certificate and no conclusion that M or N is infinite. The whole conjecture is open. Preserve the order distinction in the proof map.

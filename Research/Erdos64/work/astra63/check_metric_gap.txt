@@ -1,0 +1,8 @@
+Order 55 diameter 11 maximum gap 24
+Terminal lengths [1, 10, 11, 12, 19, 20, 21, 28, 29, 30, 54]
+Simple cycles [11, 12, 13, 20, 21, 22, 28, 29, 30, 31, 37, 38, 39, 46, 47, 55]
+Induced cycles [11, 12, 13, 20, 21, 28, 29]
+Isometric cycles [11, 12, 13]
+Four stations, coprime variant, top terminal prices [310, 338]
+Mixed core girth at least 4 order 257 switches [246]
+Mixed core girth at least 5 order 1025 switches [1009, 1]

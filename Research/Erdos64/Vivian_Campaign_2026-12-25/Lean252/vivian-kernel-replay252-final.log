@@ -1,0 +1,32 @@
+Audited root theorems: [theorem_C_minimal, theorem_core_even_cycles, Erdos64Vivian.stalled_multi_source_forces_small_cyclic_shore, Erdos64Vivian.multi_source_exception_bound, Erdos64Vivian.append_adjustable_families, Erdos64Vivian.adjustable_path_exact_cycle, Erdos64Vivian.clean_physical_five_stems_or_shore, Erdos64Vivian.arbitrary_degree_deficit_pocket, Erdos64Vivian.cubic_path_exits_or_small_boundary, Erdos64Vivian.choose_five_dummy_labels, Erdos64Vivian.stalled_arbitrary_degree_deficit_pocket]
+Total transitive constants in proof cone (types + proof bodies): 22223
+Axioms in transitive closure (3): #[propext, Classical.choice, Quot.sound]
+Unsafe/partial constants in transitive closure (0): #[]
+Opaque constants in transitive closure (2): #[Lean.opaqueId, String.Internal.append]
+Project modules used in transitive closure (12 modules):
+  Main: 7 constants
+  TheoremC.Assembly: 203 constants
+  TheoremC.Asymptotics: 126 constants
+  TheoremC.CorePruning: 19 constants
+  TheoremC.Defs: 27 constants
+  TheoremC.Extraction: 73 constants
+  TheoremC.Linkage: 82 constants
+  TheoremC.LocalTree: 317 constants
+  TheoremC.Reservoirs: 73 constants
+  TheoremC.ResidualFlow: 254 constants
+  TheoremC.SmallSet: 109 constants
+  TheoremC.WalkHelpers: 13 constants
+Key proof-chain milestones present in transitive closure:
+  TheoremC.core_even_cycles: true
+  TheoremC.exists_minimalCore: true
+  TheoremC.minimalCore_girth_le_card: true
+  TheoremC.minimalCore_expansion: true
+  TheoremC.exists_N0_paramsOk: true
+  TheoremC.pruneE: true
+  TheoremC.small_set_lemma: true
+  TheoremC.exists_localSeedTree: true
+  TheoremC.exists_reservoirSystem: true
+  TheoremC.connection_rule: true
+  TheoremC.five_branch_linkage: true
+  TheoremC.build_piece: true
+KERNEL REPLAY SUCCEEDED: all 22223 transitive constants (Init+Std+Batteries+Mathlib+TheoremC+Main) verified by fresh Lean 4 kernel!

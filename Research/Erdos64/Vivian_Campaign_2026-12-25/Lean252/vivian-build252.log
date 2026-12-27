@@ -1,0 +1,167 @@
+Lean (version 4.38.0-rc1, x86_64-unknown-linux-gnu, commit 4b0b4e960f459d46bcc702df65fcda065cba602f, Release)
+BEGIN VivianDeficitPocket
+VivianDeficitPocket.lean:132:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+VivianDeficitPocket.lean:150:0: warning: automatically included section variable(s) unused in theorem `Erdos64Vivian.deficit_subG_eq`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Erdos64Vivian.absorbed_deficit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64Vivian.small_deficit_has_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64Vivian.arbitrary_degree_deficit_pocket' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASSED VivianDeficitPocket
+BEGIN VivianFiveExits
+VivianFiveExits.lean:23:0: warning: automatically included section variable(s) unused in theorem `Erdos64Vivian.three_path_center_degrees`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+VivianFiveExits.lean:130:0: warning: automatically included section variable(s) unused in theorem `Erdos64Vivian.choose_five_dummy_labels`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Erdos64Vivian.cubic_path_five_cut_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64Vivian.cubic_path_exits_or_small_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64Vivian.choose_five_dummy_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASSED VivianFiveExits
+BEGIN VivianForwardPhases
+VivianForwardPhases.lean:12:0: warning: automatically included section variable(s) unused in theorem `Erdos64Vivian.multiReach_mono`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+VivianForwardPhases.lean:32:0: warning: automatically included section variable(s) unused in theorem `Erdos64Vivian.ambient_multi_source_growth`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+VivianForwardPhases.lean:63:0: warning: automatically included section variable(s) unused in theorem `Erdos64Vivian.forwardSeq_mono`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+VivianForwardPhases.lean:74:0: warning: automatically included section variable(s) unused in theorem `Erdos64Vivian.forwardSeq_subset`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+VivianForwardPhases.lean:95:0: warning: automatically included section variable(s) unused in theorem `Erdos64Vivian.finite_growth_dichotomy`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+VivianForwardPhases.lean:114:0: warning: automatically included section variable(s) unused in theorem `Erdos64Vivian.forwardSeq_stall_disjoint`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Erdos64Vivian.ambient_multi_source_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64Vivian.initial_forward_phase_or_small_shore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64Vivian.second_forward_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASSED VivianForwardPhases
+BEGIN VivianCleanBall
+VivianCleanBall.lean:11:0: warning: automatically included section variable(s) unused in theorem `Erdos64Vivian.forwardSeq_physical_radius`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Erdos64Vivian.forwardSeq_physical_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64Vivian.initial_forward_clean_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASSED VivianCleanBall
+BEGIN VivianLatePhases
+VivianLatePhases.lean:8:0: warning: automatically included section variable(s) unused in theorem `Erdos64Vivian.usedT_card_le_val_public`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+VivianLatePhases.lean:72:0: warning: automatically included section variable(s) unused in theorem `Erdos64Vivian.resWalk_to_vin_of_unused_public`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+VivianLatePhases.lean:115:0: warning: automatically included section variable(s) unused in theorem `Erdos64Vivian.residual_growth_exceeds_half_public`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+VivianLatePhases.lean:277:0: warning: automatically included section variable(s) unused in theorem `Erdos64Vivian.backReach_mono`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+VivianLatePhases.lean:286:0: warning: automatically included section variable(s) unused in theorem `Erdos64Vivian.physical_back_growth`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+VivianLatePhases.lean:423:31: warning: Variable name `hcf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hcf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos64Vivian.third_forward_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64Vivian.large_backward_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64Vivian.augment_from_large_reached_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASSED VivianLatePhases
+BEGIN VivianCleanFiveLinkage
+'Erdos64Vivian.clean_five_linkage_augment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64Vivian.clean_five_linkage_or_shore' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASSED VivianCleanFiveLinkage
+BEGIN VivianPhysicalStems
+VivianPhysicalStems.lean:9:0: warning: automatically included section variable(s) unused in theorem `Erdos64Vivian.dedicated_edge_to_physical`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Erdos64Vivian.lift_dedicated_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64Vivian.replace_dummy_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+VivianPhysicalStems.lean:91:0: warning: automatically included section variable(s) unused in theorem `Erdos64Vivian.tail_mem_support_not_start`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Erdos64Vivian.physical_five_paths_from_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64Vivian.clean_physical_five_stems_or_shore' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASSED VivianPhysicalStems
+BEGIN VivianArbitraryStall
+'Erdos64Vivian.stalled_arbitrary_degree_deficit_pocket' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASSED VivianArbitraryStall
+45f084e33bd929299e87efa6ede5fed344c62fed7f124f59442cfb8c4c4bfd5b  VivianDeficitPocket.lean
+8a98c2aeb65f43140899cbde14d680d5e846115c3b395ea4702b32ccd320b51a  VivianFiveExits.lean
+7d6c6c94dec73b6b68a682019fded43bebcc8d92377399a7c6536f69060b10b3  VivianForwardPhases.lean
+c4a7247217c793aacc400ae96bf287e867c353e9548dec5ed5ed5fa66aa43c9d  VivianCleanBall.lean
+ed7fa75bbf40f1e531444eec5bd5eb15ecf5b5f60f711bb5a2e48bd3386697bd  VivianLatePhases.lean
+df555d9a0703151bd746ef48d6170174e339e2223a8b39d747e99cf98edb70f0  VivianCleanFiveLinkage.lean
+465f352219bcad01a832bf652ad497857672a805bc4d0f8ca4b2be3556c6e400  VivianPhysicalStems.lean
+219d9d4322ab1ef3ad398719f85290d8c646c092b8ff11a1856ce0ce62ed78c6  VivianArbitraryStall.lean
+df4c02ad9d5e6972a41c42ce4aad9f22b0615cd5f1bd5b85090e349dfcb28972  VivianKernelReplay252.lean

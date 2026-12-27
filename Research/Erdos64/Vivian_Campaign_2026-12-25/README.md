@@ -1,8 +1,9 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 251: independently replayed Fangtang's source theorem (20,480 declarations) and formalized the actual small-shore residual obstruction, exact 5,354 threshold and adjustable-path closure. Fresh combined kernel replay: 22,035 declarations, standard axioms only. Full large-core theorem remains unverified; unrestricted #64 open.
+**Status: OPEN.** No unrestricted proof, counterexample, or Lean graph certification. Latest Pass 252: Lean verifies conditional five-stem linkage end-to-end under clean source and reservoir premises, and a separate arbitrary-degree cyclic deficit-pocket lemma. Fresh kernel replay 22,223 declarations, standard axioms only. Global large-core theorem and unrestricted #64 remain open.
 
 - [Complete chronological index through Pass 198](Index-Through-198.md) (all earlier proofs, corrections, and source links preserved).
+- [Pass 252 conditional physical linkage and arbitrary-degree pockets](Pass-252.md), [Lean source and replay](Lean252/).
 - [Pass 251 Lean verification and remaining proof obligations](Pass-251.md), [new Lean source and replay logs](Lean251/).
 - [Pass 250 written argument](Pass-250.md), [two-port and apex diagnostic](RootedApex250.js), [receipts](RootedApex250Results.json).
 - [Lean arithmetic verification](VivianShoreArithmetic.lean), [Lean build receipt](VivianShoreArithmeticReceipt.json). These are arithmetic obligations only, not the full graph proof.

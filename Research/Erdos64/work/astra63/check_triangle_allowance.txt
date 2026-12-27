@@ -1,0 +1,5 @@
+physical order 66 smaller order 30 cycles by (smaller length, repeated sites) [((8, 0), 19), ((16, 0), 421)]
+short contacts 4 final minus 10 plus 5
+physical order 64 smaller order 28 cycles by (smaller length, repeated sites) [((8, 0), 21), ((16, 0), 387)]
+short contacts 0 final minus 0 plus 0
+physical order 40 smaller order 16 cycles by (smaller length, repeated sites) [((8, 0), 43), ((8, 1), 2), ((16, 0), 15), ((16, 2), 12)]

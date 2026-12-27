@@ -139,7 +139,7 @@ Late Eastern check [65361bb](https://github.com/EvanDashRust/Conjecture-Killers/
 ## 7. An uncapped exact two-contact menu
 
 The same exterior fan has an additional price fact that does **not** assume an odd-core cap. Between the opposite contacts x,y there are four actual simple routes through the surrounding tripod and u:
-[
+\[
      \alpha+\beta,\quad p+q,\quad p+1+\beta,\quad \alpha+1+q .
-]
+\]
 Here the two mixed turns use the actual unit edge uv, once each, in separate alternatives. Differences from the first price are precisely the three detours in Section 2, with their relation delta_xy=delta_x+delta_y-2. Thus the gcd of all differences divides two, and it is nonzero. The maximum minus minimum is at most the largest of the pairwise price differences, bounded by the total size of these five actual branches. This supplies an unweighted translated gcd-one-or-two menu at the two opposite contacts in **every** such physical fan, even where the odd core is large. It does not prove the all-pairs property required for the existing carrier criterion (other terminal pairs can have different gcds), or simultaneously traversable arbitrary pairs. Extracting this specified pair with independent external accesses is a separate target.

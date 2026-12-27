@@ -2,6 +2,10 @@
 
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
+## A large fixed base with controlled groups
+
+**27 December UTC.** [The schedule](priority_separator.md) uses [the relative estimate](relative_gate.md), [logical-size capture](true_tier_capture.md) and the [nonlocalization checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/53d4e16660584a898ae3675252da005c743c7eea). Replay `python -B check_priority_separator.py`. See [the map](ViseClosure.md#the-fixed-base-with-physical-slots) for what is still required in the limiting graph. The separate [finite checkpoint](https://github.com/EvanDashRust/Conjecture-Killers/commit/564000437fcefe2418a06e5e7d99fa775d502c36) needs check_full_partition.py in the same directory for its short-completion replay. Open.
+
 ## Finite transfer with one prescribed star
 
 **27 December UTC.** [Path series](path_series.md), [turns](localized_turns.md), [stronger exchange and rank rigidity](rank_rigidity.md) and [map](ViseClosure.md#prescribed-turns-and-simultaneous-splits). The last builds on Vivian 304, a finite result without asymptotic assumptions. Replay `python -B` on check_path_series.py, check_localized_turns.py, check_normal_transfer.py, check_singleton_pair.py, check_short_completion.py and check_rank_rigidity.py. Keep all scripts together. [The separate growing result](https://github.com/EvanDashRust/Conjecture-Killers/commit/53d4e16660584a898ae3675252da005c743c7eea) requires the original fixed-slot hypotheses. Neither branch closes the unrestricted problem.

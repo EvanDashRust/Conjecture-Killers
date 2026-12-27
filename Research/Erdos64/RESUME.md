@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · A fixed base without an arbitrary-access order bound
+
+[One ordered linkage](work/astra63/priority_separator.md) provides a large base and [controlled groups](work/astra63/priority_footprints.md) under the growing fixed-slot hypotheses. [Map](work/astra63/ViseClosure.md#the-fixed-base-with-physical-slots) and [restart](work/astra63/ViseHandoff.md). There is no unrestricted finite conclusion yet.
+
 ## 27 December UTC · Prescribed stars and rigidity at the protected rank threshold
 
 [The local prescriptions](work/astra63/localized_turns.md) follow from [the all-degree transfer](work/astra63/path_series.md). The separate [exchange and rank result](work/astra63/rank_rigidity.md) uses Vivian 304. [Map](work/astra63/ViseClosure.md#prescribed-turns-and-simultaneous-splits) and [restart](work/astra63/ViseHandoff.md). Open.

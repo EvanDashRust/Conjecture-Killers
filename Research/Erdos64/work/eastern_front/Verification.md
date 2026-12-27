@@ -23,3 +23,18 @@ lake env lean Check.lean
 ## Concatenation check
 
 [Marked triples](projection/MarkedTriples.md) was checked for pairwise privacy, exact lifted lengths and the interval hitting inequality. The maximal family on a path is bounded by the packing number, while the hitting argument specifically needs the earliest-finishing greedy rule. At one owner use at most **one** eight-edge route. In the cycle case the deletion of a triple can leave an empty path and the inequality still holds. Lean root `Eastern.markedBound` checks the counts from these inputs with the same three standard axioms.
+
+## Projection and witness checkpoints
+
+The direct four-edge changes in [Spokes](incidence/Spokes.md) and the independent [three-terminal choice](review/Flexible.md) both give $26e\le49n$. The former is accompanied by a Lean arithmetic check. The later [local argument](projection/LocalProjection.md) gives $43e\le81n$ by a written reduction and a finite calculation. In addition to running its Python verifier, the second replay builds an interior graph for each surviving word and looks for seven-vertex simple paths by depth-first search. Its vertices exclude the free contacts at both ends. Those contacts make the physical length eight. The two programs use different ordering and pruning, so their intermediate counts differ. Both exclude all 16 residual rows. The C++ replay also checks the numerical unowned cases. From this directory run
+
+```sh
+python3 -B projection/verify_local.py | diff -u projection/verify_local.log -
+c++ -std=c++17 -Wall -Wextra -Werror -O2 projection/check_routes.cpp -o check_routes
+./check_routes | diff -u projection/check_routes.log -
+(cd Lean && lean ../incidence/Spokes.lean)
+```
+
+The [flexible projection refinement](projection/FlexibleProjection.md) is an analytic proof of $17e\le32n$. It uses the binary count on a label admitting all three pairs. This improvement is independent of the finite check above.
+
+The Lean project now also covers the layer partition, degree identity, decomposition into components, witness assignment, its multiplicity bound, and localization at double witnesses. See [Minimum.lean](Lean/Eastern/Minimum.lean) for the current comparison assumptions. The first six arithmetic checks and the additional roots can all be rerun using the Lean commands above.

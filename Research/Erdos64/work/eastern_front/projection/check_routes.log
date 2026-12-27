@@ -1,0 +1,3 @@
+All unowned numerical cases excluded.
+16 owned rows, 14 with feasible mask sizes.
+2262595 DFS nodes, 10631 complete words after pruning, no violations.

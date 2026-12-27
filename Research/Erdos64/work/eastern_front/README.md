@@ -17,3 +17,9 @@ Credit for the proposed $17/9$ argument goes to Alice. The underlying two-edge p
 ## Private paths of length eight
 
 The [marked triple proof](projection/MarkedTriples.md) improves the estimate to $151e\le285n$. A near-equality graph for Alice's count needs almost every high vertex to witness a different cubic component. This gives few outside contacts at each witness. Joining two four-edge routes at their common witness forces too many disjoint eight-edge routes on the remaining high vertices. The three uniform path lengths are tested separately.
+
+## Later improvements
+
+* [Changing the projection](incidence/Spokes.md) first gives $61e\le115n$ then $26e\le49n$. [An alternative](review/Flexible.md) accounts for all three choices of a pair in a single label.
+* [A finite local check](projection/LocalProjection.md) gives $43e\le81n$. Two separate implementations exclude the residual cases.
+* [Flexible local projections](projection/FlexibleProjection.md) give $17e\le32n$ without enumeration. [A separate combination](review/SecondProjection.md) uses shared low-degree charges.

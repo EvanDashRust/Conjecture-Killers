@@ -1,0 +1,5 @@
+used_touching 80
+witness_bounds 112
+designated 86385
+short_paths 69329
+used_end 6

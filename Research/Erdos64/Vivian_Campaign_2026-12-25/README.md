@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 303 bounds distinct actual label pairs of adjacent two-lead contacts at fixed true-slot data; repeated-pair multiplicity remains open. No new unrestricted order ceiling.
+**Status: OPEN.** Pass 304 gives a finite simultaneous forest exchange and protected cycle-rank obstruction in the subcubic branch. Mabel excludes bridge-only failures under growing bounded-access hypotheses; Eastern Front reports written density ceiling 157/84. No unrestricted order ceiling.
 
+- [Pass 304 simultaneous forest exchanges and protected cycle-rank test](Pass-304.md), [controls](Pass304Control.js).
 - [Pass 303 exceptional contact distinct-pair projection](Pass-303.md), [controls](Pass303Control.js).
 - [Pass 302 bounded clean stretches in failed bridge trees](Pass-302.md), [controls](Pass302Control.js).
 - [Pass 301 neutral lines, direct-slot tightness and three-arm descent](Pass-301.md), [controls](Pass301Control.js).

@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Two-edge descents and finite routes
+
+[Current restart](work/astra63/ViseHandoff.md#two-edge-descents-and-finite-route-tests) · [Small-core transfer](work/astra63/small_core_transfer.md), [explicit amplifications and comparisons](work/astra63/pocket_amplification.md), [chain audit](work/astra63/chain_audit.md), [opposite shores around one unit](work/astra63/reverse_rungs.md) · [Hexagon turns](work/astra63/hexagon_fan.md). Main through Vivian 257 reports the signed module lemma on every port count from two to four in its Lean setting. **The finite minimum and unrestricted conjecture remain open.** Keep separate the explicit failure constructions, the qualitative branching argument and the hypotheses on the supply of physical pieces.
+
 ## 27 December UTC · Finite boundary results and local switches
 
 [Dependency map and restart](work/astra63/ViseHandoff.md#core-coverage-and-exact-traversals) · [No pentagon-covered qualifying subcubic core](work/astra63/covered_core.md), allowing triangles and overlaps · [Independent review](work/astra63/period4_audit.md) · [Four-port bounds](work/astra63/bounded_four_assembly.md) for actual single and double visits · [Three signed comparisons](work/astra63/signed_three.md) for Vivian’s linked modules. The latter is a written local proof. Main through Pass 254 reports the formal module supply. A finite least graph still need not have the required pentagon coverage, disjoint pieces or a growing minimal core. **Unrestricted #64 is open.**

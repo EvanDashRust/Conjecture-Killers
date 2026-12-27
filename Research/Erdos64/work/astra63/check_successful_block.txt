@@ -1,0 +1,7 @@
+combined access intervals 4242
+large child side without eligible block 2494
+nonempty remainder after two deletions 16468
+opening size controls 60082
+rooted choices 62576
+upper below actual maximum 4242
+PASS local rooted-tree and interval arithmetic only

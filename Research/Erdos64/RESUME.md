@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · A successful single block
+
+The [selected-block proof](work/astra63/successful_block.md) now passes the original failed-fold alternative. At fixed circuit and interval parameters the remaining alternatives are long logical access or smaller violating bodies. These are not order reductions at N. Read [the revised dependencies](work/astra63/ViseClosure.md#a-successful-single-block-is-compulsory) and [restart notes](work/astra63/ViseHandoff.md). Unrestricted #64 remains open.
+
 ## 27 December UTC · Repeated contacts forced even with ordinary high linkage
 
 [The current map](work/astra63/ViseClosure.md#ordinary-high-linkage-no-longer-gives-a-separate-escape) uses [a cut on weighted blocks](work/astra63/weighted_carrier_cut.md) and [exact median prices](work/astra63/median_reflection.md). The distinct-target alternative alone is insufficient at fixed circuit costs with large-slot intervals. No unrestricted resolution yet. [Restart notes](work/astra63/ViseHandoff.md).

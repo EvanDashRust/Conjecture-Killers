@@ -1,6 +1,6 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 305 excludes nonlocalized return cores fragmented by a linear pole set into bounded fully adjustable multipole or power-passage bodies (under the growing fixed-slot inputs); bare power-free bodies remain. Eastern Front written density ceiling 114/61, Lean finite saving 9e+23≤17n. No unrestricted order ceiling.
+**Status: OPEN.** Pass 305 excludes nonlocalized return cores fragmented by a linear pole set into bounded fully adjustable multipole or power-passage bodies (under the growing fixed-slot inputs); bare power-free bodies remain. Eastern Front written density ceiling 327/175, Lean finite saving 9e+23≤17n. No unrestricted order ceiling.
 
 - [Pass 305 bounded multipole fragmentation and finite recut budget](Pass-305.md), [controls](Pass305Control.js).
 - [Pass 304 addendum: one rigid nonentry outlet in a bounded-circumference block](Pass-304-Addendum.md), [controls](Pass304BlockControl.js).

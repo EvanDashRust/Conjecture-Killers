@@ -1,0 +1,23 @@
+'Vivian264.long_strand_forces_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vivian264.cross_strand_forces_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vivian264.midpoint_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Vivian264.long_strand_nonrigid_forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vivian264.short_cross_nonrigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vivian264.cycle_nonrigid_forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+VivianCrossing264.lean:106:45: warning: Variable name `hDisj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hDisj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Vivian264.reroute_either' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vivian264.shortest_between_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vivian264.improve_connector_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vivian264.crossing_edge_from_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vivian264.crossing_physical_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vivian264.crossing_physical_edge_from_two_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Vivian264.theta_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vivian264.theta_long' depends on axioms: [propext, Classical.choice, Quot.sound]

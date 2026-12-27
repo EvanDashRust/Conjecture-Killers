@@ -1,0 +1,7 @@
+Audited root theorems: [Vivian264.long_strand_forces_divisor, Vivian264.cross_strand_forces_divisor, Vivian264.midpoint_positions, Vivian264.long_strand_nonrigid_forbidden, Vivian264.short_cross_nonrigid, Vivian264.cycle_nonrigid_forbidden, Vivian264.reroute_either, Vivian264.shortest_between_sets, Vivian264.improve_connector_left, Vivian264.crossing_physical_edge_from_two_paths, Vivian264.theta_short, Vivian264.theta_long]
+Total transitive constants in proof cone (types + proof bodies): 5606
+Axioms in transitive closure (3): #[propext, Classical.choice, Quot.sound]
+Unsafe/partial constants in transitive closure (0): #[]
+Opaque constants in transitive closure (2): #[Lean.opaqueId, String.Internal.append]
+Project modules used in transitive closure (0 modules):
+KERNEL REPLAY SUCCEEDED: all 5606 transitive constants (Init+Std+Batteries+Mathlib+Vivian264) verified by fresh Lean 4 kernel!

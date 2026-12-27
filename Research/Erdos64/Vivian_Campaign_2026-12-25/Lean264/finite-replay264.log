@@ -1,0 +1,7 @@
+n=3 labeled C4-free min2 graphs=1 2conn=1 s tests=3 forbidden tests=6 gcd2 tests=3 fixed spare-step tests=3 seconds=3.2419e-05
+n=4 labeled C4-free min2 graphs=0 2conn=0 s tests=0 forbidden tests=0 gcd2 tests=0 fixed spare-step tests=0 seconds=2.634e-06
+n=5 labeled C4-free min2 graphs=27 2conn=12 s tests=60 forbidden tests=240 gcd2 tests=60 fixed spare-step tests=0 seconds=1.9039e-05
+n=6 labeled C4-free min2 graphs=520 2conn=420 s tests=1800 forbidden tests=6120 gcd2 tests=1800 fixed spare-step tests=2160 seconds=0.000629509
+n=7 labeled C4-free min2 graphs=12645 2conn=10020 s tests=41580 forbidden tests=141120 gcd2 tests=41580 fixed spare-step tests=65520 seconds=0.0166361
+n=8 labeled C4-free min2 graphs=423192 2conn=323400 s tests=1411200 forbidden tests=5120640 gcd2 tests=1411200 fixed spare-step tests=2066400 seconds=0.789634
+n=9 labeled C4-free min2 graphs=19410265 2conn=15563520 s tests=70428960 forbidden tests=271252800 gcd2 tests=70428960 fixed spare-step tests=101787840 seconds=53.8554

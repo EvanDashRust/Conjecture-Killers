@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** No unrestricted proof or counterexample. Pass 263 Lean-verifies the actual one-defect wedge and its sharp order 2s−1, the consequent two-weak-label small-pocket classification, and the principal branch's stronger four-branch thinning with physical shared-middle bounds m₂+2m₃≤3|A|−6 and m_shared≤2|A|−3. New standalone kernel replay: 8,155 declarations. Latest principal modular end-block descent has a formally verified closing order comparison; movable-end and stable-routing dependencies remain written. Pass 262 modular completion and Pass 261 cumulative replay remain archived.
+**Status: OPEN.** No unrestricted proof or counterexample. Pass 264 Lean-verifies the physical movable-midpoint, short-cross and shortest-connector crossing steps of the principal end-block argument (5,606-declaration fresh standalone replay). Independent complete labeled square-free audit through nine vertices: 15,897,373 two-connected graphs, 276,520,926 forbidden-target tests, all pass. Suppression, virtual-edge separator composition and initial Menger route pair remain structural written inputs. Pass 263's exact wedge, two-weak-contact classification and verified four-branch refinement remain archived.
 
+- [Pass 264 physical movable-end and crossing lemmas, exhaustive nine-vertex audit](Pass-264.md), [Lean source and replay](Lean264/).
 - [Pass 263 exact one-defect wedge, two-weak-contact pocket and independently verified four-branch refinement](Pass-263.md), [Lean source and replay](Lean263/).
 - [Pass 262 mixed edge/identification completion and optimized physical pocket charge](Pass-262.md), [Lean and finite replay](Lean262/).
 - [Pass 261 physical exact subdivision, Hall thinning, incidence peeling and clean-private-contact dichotomy](Pass-261.md), [Lean source and replay](Lean261/).

@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 27 December UTC · Arbitrary degrees force an individual large skeleton
+
+Use [the new finite implication](work/astra63/general_pole_bound.md) and [the proof map](work/astra63/ViseClosure.md#the-leading-implication-now-needs-only-one-large-rigid-skeleton). For a specified skeleton order B, a large minimum must exceed it in an individual rigid skeleton even with high vertices and arbitrary depth. The remaining skeleton may have expanded slots, and none of the finite cutoffs have been evaluated. The conjecture is open. See [the handoff](work/astra63/ViseHandoff.md) before resuming.
+
 ## 27 December UTC · Arbitrary branching with bounded cubic atom order
 
 Use [the new finite bound](work/astra63/atom_bound.md) and [remaining obligations](work/astra63/ViseClosure.md#rank-is-no-longer-the-controlling-condition). Large rank by itself no longer pays for a large example. The tests still permit many high-degree sites or large simple skeletons with expanded slots. The constants are unevaluated and the unrestricted question is open. See [the restart record](work/astra63/ViseHandoff.md) and fetch all three heads.

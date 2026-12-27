@@ -1,0 +1,7 @@
+depth 2 256
+depth 3 1024
+double identifications 896
+maximum degree above three 1273
+odd-only through layers 448
+two-end cycle prices across instances 9204
+PASS nested terminal and cycle formulas, synthetic graphs only

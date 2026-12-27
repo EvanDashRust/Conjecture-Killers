@@ -87,6 +87,14 @@ For the original minimum, [the forest of shores](shore_forest.md) uses a further
 
 ## Current finite forcing and the outstanding alternatives
 
+### The leading implication now needs only one large rigid skeleton
+
+[The arbitrary-degree theorem](general_pole_bound.md) handles arbitrary numbers of high-degree vertices, arbitrary numbers of identifications at serial joins and unbounded depth. Fix B. There is a computable, unevaluated order cutoff \(J_B\) for 2-connected full poles of order below N whose **individual** rigid skeletons all have order at most B. The [physical argument](general_pole_geometry.md) retains actual charges, and [near equality in the price count](general_pole_price.md#what-near-equality-would-require-in-both-parities) supplies both parities where needed. This replaces the cubic even-advance test. The proof still uses the earlier written and computer-assisted detour estimates. [Synthetic checks](check_general_pole.txt) test the nested prices.
+
+Hence at an actual N, outside an effective range depending on B, the genuine-defect case forces a simple 3-connected skeleton on **more than B sites**, with a virtual marker and every slot an ordinary edge or a series of bodies of order at most \(J_B\). The physical order of the slots may be much larger than the skeleton. No separate high-site or rank alternative remains for that conclusion. At m there is also a [direct version with explicit omissions](general_pole_bound.md#the-unrestricted-minimum).
+
+The smallest missing step on this route is to eliminate large simple skeletons with these actual slot prices, or find a descent inside them. An upper estimate depending on the constituent bound does not on its own compare favorably with B. A proof still needs a valid finite comparison or verification at the residual orders. Earlier packing results below continue to say **how many** bodies there must be in the more restricted settings.
+
 ### Rank is no longer the controlling condition
 
 Use [the order theorem for bounded atoms](atom_bound.md). For **any** prescribed \(B\ge4\), there is a computable, unevaluated \(F_B\) such that at either finite order minimum

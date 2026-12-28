@@ -1,0 +1,19 @@
+{
+  "cover": {
+    "families": 4000,
+    "intervals": 48344,
+    "integerSites": 245875,
+    "chosen": 4165
+  },
+  "optional": {
+    "banks": 15000,
+    "throughPrices": 4589164,
+    "weakBanks": 11956,
+    "nonweakBanks": 3044
+  },
+  "piercing": {
+    "families": 5000,
+    "intervals": 94526,
+    "selected": 12788
+  }
+}

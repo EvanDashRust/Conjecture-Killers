@@ -1,0 +1,10 @@
+{
+  "blocks": 58,
+  "variableTurns": 1505,
+  "entryChecks": 22763,
+  "exactTurnControls": 24,
+  "exactTurnFailures": 24,
+  "modularChecks": 9000,
+  "twoPoleCases": 3036,
+  "expandedRoutes": 6072
+}

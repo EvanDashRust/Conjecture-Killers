@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Mabel's linear sparse-label projection sharpens the low-region obstruction. Pass 369 builds the laminar excess tree and extracts genuine rails at tight cuts. Unrestricted ceiling remains open.
+**Status: OPEN.** Pass 370 localizes the excess-tree defect and forces clean trivalent switches with actual K4 subdivisions. Unrestricted ceiling remains open.
 
+- [Pass 370 local defect, clean switches and side branching](Pass-370.md), [controls](Pass370Control.js), [results](Pass370Control.json).
 - [Pass 369 laminar excess tree and real rail extraction](Pass-369.md), [controls](Pass369Control.js), [results](Pass369Control.json).
 - [Pass 368 parity-join child and descendant excess bounds](Pass-368.md), [controls](Pass368Control.js), [results](Pass368Control.json).
 - [Pass 367 maximal-width geodesic absorption and full-menu phase clock](Pass-367.md), [controls](Pass367Control.js), [results](Pass367Control.json).

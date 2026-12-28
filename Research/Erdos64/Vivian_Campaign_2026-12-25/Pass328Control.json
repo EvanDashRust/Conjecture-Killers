@@ -1,0 +1,15 @@
+{
+  "seed": 32820261228,
+  "counts": {
+    "graphs": 1100,
+    "blockExpansion": 3010,
+    "detours": 8895,
+    "centroids": 1100,
+    "paidBranches": 42,
+    "bridgeForests": 120,
+    "tokenTransitions": 20000,
+    "chargedPaths": 20000
+  },
+  "status": "PASS",
+  "scope": "finite block, detour, boundary and potential controls; not a Lean proof or numerical ceiling"
+}

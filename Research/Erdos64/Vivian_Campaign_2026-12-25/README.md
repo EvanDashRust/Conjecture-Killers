@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 390 proves polynomial signed local-shift compression, frequent increment residue conditions, and an arbitrary-width conditional ancestor horizon. The unrestricted ceiling is open.
+**Status: OPEN.** Pass 391 bounds the initial price component of every nonbare slot except one in an entire opened rigid atom, without a relative gap or degree bound. Escaped tails must jump beyond the largest designated weak width; the unrestricted ceiling remains open.
 
+- [Pass 391 one exceptional weak slot and absolute escape gaps](Pass-391.md), [controls](Pass391Control.js), [results](Pass391Control.json).
 - [Pass 390 signed local shift saturation and modular horizon](Pass-390.md), [controls](Pass390Control.js), [results](Pass390Control.json).
 - [Pass 389 thin exterior extremal signatures and ancestor horizon](Pass-389.md), [controls](Pass389Control.js), [results](Pass389Control.json).
 - [Pass 388 exterior context masks and thin-return obstructions](Pass-388.md), [controls](Pass388Control.js), [results](Pass388Control.json).

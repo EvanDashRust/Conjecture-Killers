@@ -12,26 +12,25 @@ By longest-cycle maximality the ear's price h is at most the shorter C distance 
 
 ## Degree-independent direct upper consequence
 
-Write s for the number of distinct odd cores of actual cycle lengths, ell=1+floor(log₂ c), D_c=s²ell² as in Pass 318. Its exact contact-image argument gives at most D_c+1 tips per carrier, and at most D_c+1 co-neighbor tips over all carriers touching any one fixed tip. Choose a maximal collection of carriers (excluding the one containing q) with disjoint boundary-tip sets; they all have power-price active ears by the lemma. Each selected ear is supported in its own physical component or is a chord. Thus all selected ears have disjoint interiors and distinct actual tips.
+Write s for the number of distinct odd cores, ell=1+floor(log₂ c), D_c=s²ell² as in Pass 318. Its exact contact-image argument gives at most D_c+1 co-neighbor tips over all carriers touching any one fixed tip.
 
-Group this bank by its power price. There are at most ell prices, and each equal-price group has at most
+An independent audit sharpens the contact cover: choose a maximal collection of power-price active ears with disjoint tips, with at most one ear per carrier. Their interiors are automatically pairwise disjoint because different components are disjoint. If k are chosen, every unused eligible carrier must meet one of the chosen 2k tips, otherwise its power ear could be added. A chosen carrier meets its own chosen tips. The bank need not have disjoint *full contact sets*. All contact tips of all eligible carriers therefore lie in the union of at most 2k co-neighborhoods of size D_c+1. Add the possible exceptional q-containing component (at most D_c+1 tips) and q itself if on C.
+
+Group the bank by power price. There are at most ell prices, and each equal-price group has at most
 
     F_0(s)=2s[1+(2s²+2s−1)²]
 
-members by [Pass 317, §2](Pass-317.md). The unrestricted variable-price bank bound K(s) of Pass 318 still applies to the full bank. Consequently its size is at most min(K(s), ell F_0(s)). The identical contact-cover argument of Pass 318 now gives the sharper scalar inequality
+members by [Pass 317, §2](Pass-317.md). The unrestricted variable-price bank bound K(s) of Pass 318 also applies. Thus k≤min(K(s),ell F_0(s)), and the sharper scalar inequality is
 
-    c ≤ 1 + (1+min(K(s),ell F_0(s))) (1+s²ell²)².          (A)
+    c ≤ 1+(2 min(K(s),ell F_0(s))+1)(1+s²ell²).          (A)
 
-A closed polynomial follows without using K(s). The inequality ell≤7 c^(1/10) follows by checking j=0,...,20 for (j+1)^10≤7^10·2^j and then multiplying by ((j+2)/(j+1))^10≤(22/21)^10<2. Therefore
+This improves the contact-square factor of Pass 318, and it is elementary to invert (A) directly for a fixed s. For a coarse explicit closed form, ell≤8c^(1/12): check j=0,...,24 for (j+1)^12≤8^12·2^j and then ((j+2)/(j+1))^12≤(26/25)^12<2. In particular (A) implies
 
-    1+s²ell² ≤ 50s² c^(1/5),
-    1+ell F_0(s) ≤ 7 (F_0(s)+1)c^(1/10).
+    c ≤ 1+2(2F_0(s)+1)s²ell³
+      ≤ 1+1024(2F_0(s)+1)s² c^(1/4),
+    c³ ≤ [1+1024(2F_0(s)+1)s²]^4.
 
-Using 1≤sqrt(c) in (A) gives
-
-    c ≤ [1+17500 (F_0(s)+1)s⁴]².
-
-This is degree eighteen in s, in place of the coarse degree-twenty-six cap in Pass 318. More importantly, the all-carrier power-price statement is unconditional at the actual minimum: it does not require an odd-core count bound. It also holds if the selected longest cycle leaves many small interior pieces. The unrestricted DFS branching formula of Pass 318 applies with this smaller conditional c cap. No claim of a uniform s, a dyadic scale hit, or unrestricted order ceiling follows yet.
+The corresponding polynomial-order bound c=O(s^(28/3)) is independent of the magnitude of the odd cores, degree, vertex connectivity beyond the actual minimum's 2-connectivity, and ear prices. More importantly, the all-carrier power-price statement is unconditional at the actual minimum: it does not require an odd-core count bound. The unrestricted DFS branching formula of Pass 318 applies with this smaller conditional c cap. No claim of a uniform s, a dyadic scale hit, or unrestricted order ceiling follows yet.
 
 ## Verification boundary
 

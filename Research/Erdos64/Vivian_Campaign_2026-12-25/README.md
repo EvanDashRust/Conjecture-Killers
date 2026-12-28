@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Mabel localizes large gaps to a large physical central block under the smaller noncentral chain tests. Pass 357 adds a single-pair deficit obstruction, excluding 128 further small triple-interface profiles under the stronger smaller-singleton tests and forcing odd socket cycles in 73 three-deficient records. Unrestricted ceiling remains open.
+**Status: OPEN.** Mabel localizes a large gap to distant actual central exits or a new interior gap with a real exterior witness. Pass 358 gives a cyclic repair comparison for arbitrarily many separated bivalent sockets and an exact narrow-local-menu obstruction. Unrestricted ceiling remains open.
 
+- [Pass 358 cyclic socket repair and local-menu obstruction](Pass-358.md), [controls](Pass358Control.js), [results](Pass358Control.json).
 - [Pass 357 single-pair deficit and forced odd socket cycles](Pass-357.md), [controls](Pass357Control.js), [results](Pass357Control.json).
 - [Pass 356 direct triple-socket connector comparisons and finite small-core catalogue](Pass-356.md), [controls](Pass356Control.js), [results](Pass356Control.json).
 - [Pass 355 actual terminal tree power reconstruction and signed-edge budget](Pass-355.md), [controls](Pass355Control.js), [results](Pass355Control.json).

@@ -1,0 +1,21 @@
+{
+  "graphs": {
+    "inputs": 33866,
+    "connected": 27475,
+    "squareFree": 5111,
+    "menus": 408081,
+    "gaps": 865917,
+    "siteDeficit": 74841,
+    "inducedFlips": 865917
+  },
+  "algebra": {
+    "cycles": 200,
+    "paths": 997,
+    "bandSums": 99,
+    "smoothed": 6537,
+    "unsmoothed": 1464,
+    "actualMisses": 596,
+    "largeGaps": 71,
+    "intervalContradictions": 4722
+  }
+}

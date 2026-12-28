@@ -1,0 +1,5 @@
+Four lower sums 21120 first three intervals miss 8910
+Independent rail traces 14000
+Positive scale margins [('first weave', '3/2000'), ('breaks', '997/2000'), ('arm payment', '31/125'), ('final projection', '3/2000'), ('final span', '497/1000'), ('grid', '181/80000'), ('reservation', '217/240'), ('endpoint', '39/80')]
+Opening-label split controls 39120
+Finite arithmetic and support tests, not a cutoff calculation.

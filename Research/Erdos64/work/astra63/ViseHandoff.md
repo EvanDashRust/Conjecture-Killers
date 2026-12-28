@@ -1,5 +1,17 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## 28 December UTC · Distinct high-degree targets survive a second cut
+
+Read [persistent linkage](persistent_linkage.md). This uses actual derivations with recursive weak intervals and the smaller-order test on **all ordinary bodies needed for fresh folds**. It applies structurally at a first failure but the large-M conclusion alone does not rule out one finite failure.
+
+* Without assuming bounded gaps, take any logical cycle C of largest opened circumference M over the derivation, in an atom attaining it. Put \(m=\lfloor M^{1/2000}\rfloor\). For any fixed degree cutoff, at sufficiently large M and after **any** deletion of at most m sites, the return core on the surviving C sites still has more than m vertex-disjoint paths from those sites to **distinct** targets of higher degree inside that core. Trivial starts are counted. The threshold here is **noneffective**.
+* With a fixed relative gap ratio, (2) and (3) in the same note give **computable** inequalities for ordinary linkage from any starting set and for linkage to residual high degree. They use the previously established one-apex procedure. No empty computational round has been run.
+* The proof uses [six rungs](gap_free_ladders.md), [an unpriced logical rim followed by a separate score optimization](fixed_labels_no_ratio.md), and [independent final closures in many bins](growing_labels_no_ratio.md). See [checks and reviews](persistent_linkage.md#checks-and-review). The two scripts exercise finite arithmetic and graph topology, without Lean certification.
+
+[Pass 383](https://github.com/EvanDashRust/Conjecture-Killers/blob/5b1b44bef709d795b336117a533fdd95dd4d8cc9/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-383.md) bounds the exact-power contact network in Vivian's tight one-active repeated-pair family. [Pass 380](https://github.com/EvanDashRust/Conjecture-Killers/blob/5b1b44bef709d795b336117a533fdd95dd4d8cc9/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-380.md) also gives an arithmetic countermodel to dropping the repeated power multiplicity solely by gap and margin. The new distinct-linkage conclusion gives a separate target not confined to that family. Clarence and Eastern were unchanged.
+
+The remaining logical issue is to exclude this simultaneous access, or supply an independent finite bound on M or a strict finite descent. [Polynomial true price](absolute_prices.md) is available without a gap hypothesis once M is bounded. Do not input the resulting M-dependent gap cap into a test requiring an independently fixed ratio.
+
 ## 28 December UTC · Physical price and order from circumference alone
 
 Start with [absolute prices](absolute_prices.md). Let M be the largest logical circumference, over the actual derivation of a least ordinary failure of the two-lead singleton condition (W) below N. The new written proof uses **no gap assumption or degree cap** for the following conclusions.

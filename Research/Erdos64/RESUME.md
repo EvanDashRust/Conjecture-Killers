@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Distinct high-degree access without a gap ratio
+
+[The current theorem and finite controls](work/astra63/persistent_linkage.md) require disjoint access to distinct high-degree sites even after a further deletion. The no-ratio threshold is noneffective. The bounded-gap statements have computable coefficients under their written inputs. See [the dependency and restart map](work/astra63/ViseHandoff.md). Reviewed through Vivian 383. The unrestricted proof and the independent uniform circumference ceiling remain open.
+
 ## 28 December UTC · Polynomial physical price without relative gaps
 
 Read [absolute prices](work/astra63/absolute_prices.md) and [the proof map](work/astra63/ViseClosure.md). At a least weak singleton failure the largest logical circumference M now controls the actual physical order whether or not the raw menus have a large relative gap. No cap on M itself is claimed. At fixed R, [the new application](work/astra63/circumference_exceptions.md) permits exceptional vertices at maximum circumference. The unrestricted problem remains open.

@@ -1,0 +1,4 @@
+Graph, rim, deletion and degree cases 16736
+Minimum separators in return core 16810 positive linkage cases 969
+Minimum separators for arbitrary starting set 20111
+Topology and trimming only. No comparison order or cycle claim.

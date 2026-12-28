@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Mabel's bounded-gap case needs a circumference cap. Pass 365 extends stationary local power-connector exclusion to sublinear repeated hub labels with bounded private approaches, including modular switch restrictions. Unrestricted ceiling remains open.
+**Status: OPEN.** Mabel's bounded-gap case needs a circumference cap. Pass 366 gives a price-independent quasi-linear hub-projection bound and controls logical order by high-site count and low cycle rank. Unrestricted ceiling remains open.
 
+- [Pass 366 price-independent hub projection and low-chain order bound](Pass-366.md), [controls](Pass366Control.js), [results](Pass366Control.json).
 - [Pass 365 sublinear hub labels and stationary power-connector exclusion](Pass-365.md), [controls](Pass365Control.js), [results](Pass365Control.json).
 - [Pass 364 logical irreducibility and owner merge hierarchy](Pass-364.md), [controls](Pass364Control.js), [results](Pass364Control.json).
 - [Pass 363 folded power ears and binary phase banks](Pass-363.md), [controls](Pass363Control.js), [results](Pass363Control.json).

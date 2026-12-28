@@ -1,0 +1,45 @@
+{
+  "proposed": 220,
+  "accepted": 220,
+  "failed": 0,
+  "uncrossings": 1,
+  "supportCuts": 236,
+  "cheapCuts": 3,
+  "goodCuts": 111,
+  "cutLayers": 0,
+  "laminarRegions": 111,
+  "pathChecks": 5446,
+  "maxCalibrations": 120,
+  "positiveCalibration": 6,
+  "scaledChecks": 220,
+  "scaledTight": 0,
+  "largestDenominator": 2,
+  "gapThreeChecks": 0,
+  "ladder": {
+    "k": 8,
+    "n": 18,
+    "markerCost": 0,
+    "support": 8,
+    "cheap": 0,
+    "good": 8,
+    "cutLayers": 6,
+    "laminarRegions": 8,
+    "pathChecks": 265,
+    "maxCalibrations": 0,
+    "positiveCalibration": 0,
+    "den": "1"
+  },
+  "ladderGap3": {
+    "heavy": 6,
+    "edges": 26,
+    "twiceAplus6": 18
+  },
+  "intervalArithmetic": {
+    "valuation": 23613,
+    "theta": 1065,
+    "tight": 0,
+    "targeted": 1953,
+    "thirdSafe": 284,
+    "sharedOneRejected": 141
+  }
+}

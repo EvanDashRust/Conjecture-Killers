@@ -1,0 +1,18 @@
+{
+  "P": 65536,
+  "phaseRows": 698880,
+  "avoidingRows": 59778,
+  "phaseCounts": {
+    "tiny": 2,
+    "opposite": 31808,
+    "same": 27968
+  },
+  "shortBad": 0,
+  "shortPowerRows": 6,
+  "chainChecks": 2,
+  "metricGraphs": 15600,
+  "metricCases": 31597,
+  "expensiveCases": 31597,
+  "parallelOffsetRows": 152096,
+  "circuitOffsetRows": 2352
+}

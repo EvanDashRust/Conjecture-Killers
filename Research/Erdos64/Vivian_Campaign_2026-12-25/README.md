@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 402 constructs genuine independently routable crossing tiles, a paid two-role reserve in increasing chord banks, and rigid-connectivity long-bypass or short-module alternatives for nested ladders. The unrestricted ceiling remains open.
+**Status: OPEN.** Pass 403 gives fixed-ratio-free nested-rail price trimming and a finite dyadic capture test for dense, genuinely compatible two-track step banks with cheap boundary closures. The unrestricted ceiling remains open.
 
+- [Pass 403 nested rail trimming and exact dense subband capture](Pass-403.md), [controls](Pass403Control.js), [results](Pass403Control.json).
 - [Pass 402 crossing tiles and nested-ladder bypass routing](Pass-402.md), [controls](Pass402Control.js), [results](Pass402Control.json).
 - [Pass 401 simultaneous lost-star folds and genuine high-centered ears](Pass-401.md), [controls](Pass401Control.js), [results](Pass401Control.json), [adaptive tip addendum](Pass-401-Addendum.md), [addendum controls](Pass401AddendumControl.js), [receipts](Pass401AddendumControl.json).
 - [Pass 400 quadratic return cuts and high-degree star banks](Pass-400.md), [controls](Pass400Control.js), [results](Pass400Control.json).

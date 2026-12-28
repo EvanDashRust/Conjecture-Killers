@@ -1,0 +1,19 @@
+{
+  "forcedHighFold": 100,
+  "graphs": 1500,
+  "groups": 1233,
+  "folds": 2827,
+  "duplicateOpen": 798,
+  "cycleOpen": 80,
+  "oldCycle": 100,
+  "largeFull": 0,
+  "loss": 2292,
+  "earRows": 1000,
+  "earKeep": 8621,
+  "tripodRows": 1000,
+  "tripodKeep": 5728,
+  "puncture": 2397,
+  "ledger": 1031,
+  "cover": 499,
+  "note": "Actual small unweighted return cores, synthetic support/cut/cover checks. No new Lean proof or unrestricted ceiling."
+}

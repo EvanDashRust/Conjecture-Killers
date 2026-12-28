@@ -1,0 +1,66 @@
+{
+  "seed": 33220261228,
+  "counts": {
+    "slotDP": 600,
+    "slotStates": 9662,
+    "projectionCases": 350,
+    "physicalPaths": 1145,
+    "physicalCycles": 1900,
+    "bareAtoms": 187,
+    "bareAdmissible": 0
+  },
+  "syntheticClosure": {
+    "pass": {
+      "L": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "J": 1,
+      "delta": "1/5",
+      "cap": 649,
+      "tested": 5214,
+      "firstFailure": null
+    },
+    "fail": {
+      "L": [
+        6,
+        7,
+        8,
+        14,
+        15,
+        16
+      ],
+      "J": 18,
+      "delta": "1/10",
+      "cap": 11353,
+      "tested": 4,
+      "firstFailure": {
+        "k": 2,
+        "unitJoins": 0,
+        "menu": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          20,
+          21,
+          22,
+          23,
+          24,
+          28,
+          29,
+          30,
+          31,
+          32
+        ]
+      }
+    }
+  },
+  "status": "PASS",
+  "scope": "finite arithmetic and projection controls; small bare atoms only; synthetic menu closure is not realizability or a global fixed-parameter certificate"
+}

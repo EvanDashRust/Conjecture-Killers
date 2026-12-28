@@ -1,0 +1,5 @@
+word comparisons, records, retained, synthetic rare (1812, 121, 37, 13)
+charged aggregate trials 800
+single-slot placements and survivors (147, 16)
+COVERED_AT_ASSUMED_PARTIAL_BOUND_ONLY {'assumed_B': 6, 'J': 1, 'delta': '1/8', 'initial_price_limit': 20, 'extended': False, 'cubic_templates': 5, 'menus': 0, 'H': 4, 'k0': 19, 'k1': 1070, 'records': 1, 'kept': 1, 'exceptional': 0, 'surviving_outputs': 0, 'conditional_one_defect_cap': 6}
+Rejected upstream premise partial B=6 fails on three bare triangle vertices with distinct marked leaves

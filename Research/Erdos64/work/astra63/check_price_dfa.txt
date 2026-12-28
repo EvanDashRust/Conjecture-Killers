@@ -1,0 +1,6 @@
+label 0 charged hit shifts 1..4 [1, 1, 0, 0] states 52
+label 1 charged hit shifts 1..4 [1, 1, 0, 1] states 61
+label 2 charged hit shifts 1..4 [1, 1, 1, 1] states 32
+all scaled pair and triple hull tests passed, projected states 373 177
+literal relaxation t 8 order 106 extra bivalents 89 price count 25 cycle count 24
+signed openings by number of unpaid edges [21008, 18768, 3936]

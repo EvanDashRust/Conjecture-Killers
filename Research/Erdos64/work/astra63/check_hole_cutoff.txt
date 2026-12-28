@@ -1,0 +1,5 @@
+spaced-hole lists 170 ordered pairs 28900
+ordered full pair tests by fringe width {1: 20164, 2: 9409, 3: 1156}
+order of quantifiers {'covered': 8848, 'mask obstructions': 1152}
+literal marked openings by smallest step {1: 1164, 2: 420}
+interval aggregation over counted words 2000

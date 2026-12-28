@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Audit and finite checking of the closing stage
+
+The [whole-slot criterion](work/astra63/slot_closure.md) treats joins before counting exceptional words and checks one remaining exception at full physical prices. The [dependency audit](work/astra63/dependency_audit.md) records the partial bound and the remaining successful data needed. The deliberately false small-bound control shows why the arithmetic alone cannot certify closure. Last synchronization through Vivian 370.
+
 ## 28 December UTC · Terminal prices and the two-slot cut test
 
 [Coverage or an early gap](work/astra63/double_cut_coverage.md) needs neither a prescribed proportional margin nor a missing terminal target. The [separate omission test](work/astra63/slot_omission.md) and linked comparisons cover individual edge choices. See the [live dependencies](work/astra63/ViseHandoff.md) for the stronger no-hit assumptions and open cases. Synchronized through Vivian 368.

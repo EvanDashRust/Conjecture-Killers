@@ -1,0 +1,4 @@
+Incidence checks {'central_cut': 4348, 'cut_nodes': 38729, 'links': 55088, 'loops': 27411, 'max_quotient_path': 7, 'shared_central_site': 3427, 'site_occurrences': 86095, 'trees': 2400}
+Full constants, feasible aggregate T with empty deletions 2383
+Uncut incidence comparison T <= 2700 B
+Weighted bridge checks 3998

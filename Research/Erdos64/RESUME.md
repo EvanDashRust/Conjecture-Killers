@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Central diameter transfer
+
+[The physical block estimate](work/astra63/central_diameter.md) now forces a central block of diameter proportional to the terminal gap when the gap is sufficiently large relative to its low cutoff, under the chain hypotheses. The [handoff](work/astra63/ViseHandoff.md) records the diameter-versus-exit issue, the incidence estimate and comparison scope. The unrestricted question remains open.
+
 ## 28 December UTC · Tree exteriors at all arities
 
 [Arbitrary terminal trees](work/astra63/all_terminal_trees.md) and [the contact budget](work/astra63/damaged_pair_cover.md) force a central nonbridge block in a wide-gap body whose smaller ordinary constituents pass the singleton test. This includes a least-order failure of that test if it has such a gap. The [handoff](work/astra63/ViseHandoff.md) records the two separate remaining implications and the [independent audit](work/astra63/damaged_pair_audit.md). The unrestricted problem remains open.

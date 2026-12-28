@@ -1,5 +1,15 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## Large physical diameter inside one central block
+
+[The central diameter theorem](central_diameter.md) gives \(G\le A\max(L,D)\) for an absolute explicit but very large A under the real chain interval hypotheses. Here D is the maximum diameter **within a single central nonbridge block**. Neither the number of intervening branches nor the upper prices hidden inside compressed chains count towards D. For \(G>AL\), the total of the contact-subtree degrees at central blocks of diameter at least \(G/A\) pays at least \(T/2700\) in the original graph, where T counts exterior contact occurrences. This uses [priced light bridges](priced_light_bridges.md) and the cut and layer checks in the [review](central_diameter_review.md).
+
+The next gap is to convert a large internal diameter into long usable contact passages or force an exact dyadic by different means. The diametrical sites need not be exits. The result is finite but assumes a wide gap and the chain prices. It cannot be applied at every finite minimum without those hypotheses.
+
+Run `python -B check_central_diameter.py` with [the receipt](check_central_diameter.txt). The auxiliary trees test the pruning, incidence and quotient accounting. They need not have a genuine full realization. For the pricing use only real unit blocks in the site-deficit test. Keep the prices of retained small chains distinct from their true maxima. The principal witness comparison minimizes an inherited configuration, without requiring an unchanged terminal gap at the smaller block.
+
+Checked through [Vivian 356](https://github.com/EvanDashRust/Conjecture-Killers/blob/a6eb0af00dd70d7e797020e369e29a79e0bfa829/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-356.md) on main at a6eb0af. Its three-socket connector test depends on whether a passage visits the third unstripped socket. Its small connector search has survivors. [Pass 355](https://github.com/EvanDashRust/Conjecture-Killers/blob/a6eb0af00dd70d7e797020e369e29a79e0bfa829/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-355.md) separately analyzes actual tree charges. Eastern 55ced8d and Clarence 83e9975 unchanged.
+
 ## Wide gaps require a genuine central block
 
 The [all-arity tree proof](all_terminal_trees.md) extends [Vivian 354](https://github.com/EvanDashRust/Conjecture-Killers/blob/a22c2f81b0b85655ca0e5a4aa5c86aa3a47fe92a/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-354.md) to any number of contacts, with no relative excess assumption. In a full body below N take any actual terminal gap of size \(G\ge2L\) above L. Either a smaller ordinary block fails the two-lead unit-surplus test or some exterior contact subtree has a **nonbridge block with at least three contact directions**. At a minimum-order first singleton failure the first alternative is unavailable. The second is now the precise supply problem on this route.

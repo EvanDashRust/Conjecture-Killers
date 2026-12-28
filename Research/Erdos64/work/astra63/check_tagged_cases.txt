@@ -1,0 +1,3 @@
+Two possible live sites among exact blocks {'exact_blocks': 12, 'live_pairs': 180}
+Exact mirror positions up to length 32 {'arithmetic_states': 130, 'nonempty': 104, 'number_with_multiple_cuts': 93}
+W facing the next or opposite paid interval 726

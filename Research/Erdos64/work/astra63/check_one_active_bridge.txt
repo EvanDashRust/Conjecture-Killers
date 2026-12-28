@@ -1,0 +1,4 @@
+Finite degree checks {'merge': 338, 'prune': 24}
+Single-exit visible path survivors (depth w, depth d) [(1, 1)]
+Ruler pairs passing the baseline test 130816
+Additional prices 1 mod 4 yield physical power hits 4096

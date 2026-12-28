@@ -1,0 +1,13 @@
+Principal circle {'admissible_position_pairs': 11140, 'near_pair': 22280, 'near_pole': 16966, 'oriented_arcs': 4456}
+Directed test alone permits adjacent sites 615 616 on arc 3366 of circle 4422 with odd part 1155
+Different alternatives, literal simple path spectra 2565
+Small chains with all gaps three [(3, 'DD'), (3, 'WD'), (3, 'DW'), (6, 'DDUWD'), (6, 'DWUDD'), (6, 'DWUWD'), (9, 'DWUDDUWD')]
+Q 16 maximum length at E <= 0, E <= 2 24 42
+Q 32 maximum length at E <= 0, E <= 2 40 74
+Q 64 maximum length at E <= 0, E <= 2 72 138
+Q 128 maximum length at E <= 0, E <= 2 136 266
+Q 256 maximum length at E <= 0, E <= 2 264 522
+Q 512 maximum length at E <= 0, E <= 2 520 1034
+Q 1024 maximum length at E <= 0, E <= 2 1032 2058
+Seven-step move in the saturated Q=16 case verified
+W facing a parallel piece, cycle histograms and degrees 48

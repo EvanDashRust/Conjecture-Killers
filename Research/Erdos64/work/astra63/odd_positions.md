@@ -1,0 +1,81 @@
+# Separating unpaid positions when the turn gcd has an odd factor
+
+Use [projected turns](projected_turns.md) in the fixed-slot tagged law, with the paid-fold tests of Vivian [Pass 311, §§1–4](https://github.com/EvanDashRust/Conjecture-Killers/blob/ee581415836925312d2aafe43ccf949eebf77b24/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-311.md) and the [finite-side preparations](finite_side_entry.md). Assume the connected component is infinite with all blocks finite and has a positive turn-difference gcd \(g>2\). Let
+\[
+             g=QO,\qquad Q=2^{v_2(g)},\qquad O\ge3\text{ odd},
+             \qquad s=g/\gcd(g,2).
+\]
+Thus the live core is bare. This note establishes the spacing needed for the [finite counts](odd_intervals.md) and [block reduction](odd_blocks.md). It does not claim that a typical later hub can be restored to an earlier cut free of cost.
+
+## The payment convention, including an exact mate
+
+At each fixed sparse reference, augment the earlier sparse deletion schedule by **successive** applications of the following test. In \(G-S_0\), for an earlier sparse deletion \(S_0\) already chosen, apply the later-root test of [finite side entry](finite_side_entry.md#the-two-extra-preparations). For a nonlive root x of the tested bounded block B, permit the no-mate case as before. If there is an exact mate v which is also nonlive, include the whole visible group of v when it has **no further edge of \(G-S_0\)** outside B and that group. An edge to \(S_0\) is allowed. The group has bounded visible order at each tested footprint. Require the three designated tag paths at different B sites as in that test.
+
+Here is why this version does not change the sparse estimate. All contractions and packings use the graph after the deletion \(S_0\), with surviving starts, but the initial return core G and the old hanging bodies and tags remain the reference data. Contract \(B-x\) together with the mate's group, excluding any arrival at the mate or that group by the displayed exit condition. An exact mate cannot be adjacent to x in a nonbridge block. A lifted tested arrival is at a different exact class. The two-tip bound uses accesses in the original G, and disjointness outside the original C. When the transversal gives Q', the uncontracted protection is applied at \(C\cup S_0\cup Q'\), using the **original** old returns and their exits to \(S_0\cup Q'\) and the three indicated tags disjoint from these cuts. In particular a site of a lost protected block still needs an exit to the combined cut in its hanging direction. The rest of the two-color proof and the later-label occurrence count use \(G-S_0\). This is the only modification of the [later-root proof](later_root_cut.md). The precise shift in eligibility is needed when a mate has a genuine G exit later taken into an earlier deletion.
+
+Include the projected-turn and ordinary eligibility preparations first. At accuracy j include j successive stages, through footprint bounds j, and the usual paid mixed-opening tests using the final earlier deletion as S. Any fixed finite combination costs \(o(m)\) at a sparse reference with all prescribed lower thresholds diverging. Hence the fixed-budget schedule and slow diagonal of [the tagged test](tagged_infinite_block.md#the-schedule) apply, using the entire combination at each j. No iteration after taking the limit is assumed. Mark each visible direct contact by the first stage its label has been deleted, with infinity allowed, by finite truncations. Direct C labels are paid from the start. In the limiting argument call a contact paid if its stage is finite. A finite set of paid contacts was already covered at a common fixed stage. A remaining contact survives each fixed stage, even if the first deletion index tended to infinity in the finite sequence.
+
+All [projected-turn tests](projected_turns.md) on remaining contacts use just the first stage. They require the actual endpoints to survive **that** stage. All [paid-fold tests](live_cap.md#local-inputs) on finite paid sets use the final earlier deletion. Thus these two uses are compatible. The reached visible groups at the final reference are reached at every earlier stage as well.
+
+Consider a finite nonbridge block B on the continuing core having a variable live turn between p and q. Each infinite direction has a disjoint tag path, as in [finite side entry](finite_side_entry.md#fixed-sites-of-a-finite-block). If B has at least three live corners, this gives three marked paths. With exactly two live corners, there must be a third tag projected to a nonlive site. Indeed if none exists, all the nonlive groups have finite prices and any common fold needed on them and B succeeds by the fixed-price projection. There are only finitely many such groups for this test. The W-free power argument of [live cap](live_cap.md#each-expansion-is-exact) then excludes variation at p,q. Thus in the two-live case as well the three tag paths are available in the remaining case.
+
+For any nonlive site v of B, its group contains v and the finite visible parts of J off B there. Call the site unpaid if it has some remaining contact in its group. Then
+
+* an unpaid v has an exact mate in B,
+* this mate is live, or its group also has a remaining contact.
+
+Otherwise the corresponding earlier-root test would have paid the contact. In the second assertion, a finite visible mate group with no remaining contact has all its G exits outside B and its own group already in some common fixed stage. The argument includes the trivial group and uses the actual G incidences. All these choices are finite local occurrences, so the standard disjoint-support and later-label count applies at that next stage. In particular a nonlive bivalent not unpaid has a usable paid D,V or W as in [live cap](live_cap.md#local-inputs). Its private decoration and the paid decorations of any fixed list of other such sites obey the same fold comparisons. We do not insert any decoration at an unpaid site for the counts below.
+
+## Comparing opposite access differences
+
+Fix one oriented live turn from p to q in B. For a nonlive unpaid site v fix a real remaining label y in its group and a finite access from v to y. Define the q-side differences at v by taking differences of lengths of simple q,v paths in B. Define the p-side differences likewise. Appending the same fixed v-to-y route does not alter any difference. This use of the group requires only finite physical price, supplied by [direct price transfer](live_cap_transfer.md#direct-price-transfer).
+
+Almost surely for **any** two such sites v,w on the same marked turn, including equality, and any q-side difference a at v and p-side difference b at w,
+\[
+                         \gcd(O,a,b)>1 .                        \tag{1}
+\]
+To see this, observe the fixed finite marked turn repeatedly in the stationary nonbacktracking walk of [projected turns](projected_turns.md#applying-the-test-on-the-stationary-incidence-tree). Choose occurrences of the same orientation at the two ends of a segment whose strictly intervening turn increments have gcd g. This is possible by ordinary stationary recurrence and the full-environment gcd assertion. On the first occurrence use an arm through v to q, on the last one an arm from p through w. These options stay in the end blocks and their appropriate finite groups. They may visit the unused corner of their own end block, since the connector ends at a label there and enters or leaves that block at just its one indicated corner. Choose any variable turn among the intermediate increments and two disjoint tag paths from its own entering and leaving sites. This supplies the protected record. The intervening path choices are independent. The finite connector menu has differences including a, b and the selected increments. Failure of (1) would give a menu with gcd a power of two, excluded by the projected menu test. This works even when the two indicated contact bits have no reason to use the same actual label in the two occurrences. Frequencies can be read from the countable union over all bounded witnesses, retaining the specified pair of arms and paths as part of the finite data.
+
+If the core incidence tree has a branching vertex, one may use a **q-side difference at both ends** of (1), by reversing the observed second turn. Here is the orientation check. For a fixed finite directed pattern the event of occurrence somewhere on the stationary path is, up to null events, determined by the past alone and the future alone by recurrence. The conditional probability given the full marked directed-edge state is zero or one by conditional independence. By stationarity and full support it agrees at successive directed edges, simultaneously for every possible transition in the environment by stationarity and reversal of the directed-edge law. At any vertex of degree at least three the equality connects all incoming and outgoing edge states, since every two incoming directions have a common allowed continuation. Propagating the equalities along the unique tree paths gives agreement between both orientations of every edge, even at a string of degree-two sites. Thus every admissible directed finite pattern present in this environment occurs recurrently in the future on almost every sampled trajectory. To justify presence, its prescribed transition sequence has positive conditional probability from its initial edge, and a zero occurrence probability there is impossible. Use the same null-set propagation as in [the gcd argument](apex_recurrence.md#seeing-the-gcd-of-the-full-environment). No such two-orientation assertion is used on a double ray.
+
+## A paid proper parallel interior
+
+If a site x has an exact partner in a finite 2-connected block B, all edges of B are bare and B has the exact two-terminal decomposition at those poles. Any internal vertex of a proper parallel constituent has no exact mate at all. This also holds for any exact parallel subnetwork H in B with private open interior and an exterior path between its poles avoiding its edges and open interior.
+
+Here are details for the latter formulation. Use poles a,b of H and common length h. To an exterior destination other than b one may first reach a from an internal site x with two prices. On an a,b traversal through x, go directly backwards or first to b and then by the unused whole alternative back to a. Continue from a to the destination outside H avoiding b, possible by 2-connectivity and the two-exit property. For b use the reverse argument. If a destination is on a common traversal with x inside H, the segment of length less than h and the complementary path through the other alternative differ. Otherwise descend to a parallel node whose different alternatives contain the two internal sites, of length l. The paths via its two poles have lengths summing to \(2l\). Two further paths use an exterior pole-to-pole passage in opposite directions and have lengths summing to \(2l+2e\) with e positive. An exterior passage exists for H by hypothesis, and for a proper descendant via an enclosing alternative. Thus exactness is impossible. This is the [proper-parallel argument](finite_cells.md#exact-pairs-inside-a-finite-block) in a form allowing a varying ambient block. Every nonlive site in that open interior is therefore paid.
+
+In the applications a parallel constituent has such an exterior passage when it is a proper constituent of a two-terminal opening in a 2-connected block. Indeed it has private interior and meets the remainder only at its poles. If there is a nonempty exterior, 2-connectivity gives an exterior path between them. At a skeleton link of the [live cap](live_cap.md#capping-the-live-corners) use an alternative route in the 2-connected graph T minus c. There is no claim about the interior of a parallel node equal to the entire ambient block.
+
+## Spacing in an avoidable exact link
+
+An exact two-terminal link X of length L within a variable B has private open interior without live corners. Suppose a real live turn passes through an end u and avoids the open link and all its edges. An analogous avoidance is available at its other end v, possibly with other live corners. Only **bivalent** unpaid internal sites need be retained as cuts. By the proper-parallel result all such sites are common to every u,v traversal. Their positions are well-defined by the exact series and parallel decomposition. Let I be their distances along a traversal from u.
+
+Fix an avoiding turn from p to q through u. In B with the open link removed, connect v to the turn at a site r different from u, missing the rest of that turn. This is possible since \(B-u\) is connected and the only exit of the open link other than u is v. If v already lies on the turn take r equal to v with a zero connector. Orient so u precedes r. Write h for the connector length and d for the u,r segment length. Replacing that segment by X and the connector gives
+\[
+                            d\equiv L+h\pmod g .
+\]
+For i in I the q-side accesses to the indicated site via r either along the segment to u or along the connector to v differ by
+\[
+                      d+i-(h+L-i)\equiv 2i\pmod g.              \tag{2}
+\]
+The p-side accesses via u either directly or via r and v differ by
+\[
+                      d+h+L-i-i\equiv 2(d-i)\pmod g.
+\]
+These are genuine paths on disjoint interiors. Thus in a branching core (1) and the opposite-orientation assertion give
+\[
+                            \gcd(O,i,j)>1\qquad(i,j\in I).
+\]
+In particular the distances of unpaid positions from u and all nonzero pairwise differences are at least three. Repeating from v gives the same end bound there. This **spacing at least three including both ends** suffices in the presence of a branching core.
+
+## Spacing on a whole exact circle cut by two live corners
+
+We give the variant needed even without the orientation assertion. Suppose a two-live variable block B also admits exact poles with a common length D and exactly two outer alternatives. Replace each maximal proper parallel constituent by a link of its exact length, leaving the two equal serial alternatives. Think of this as a circle of length \(2D\) with actual serial coordinates. An internal vertex or pole on that circle is a real site of B. Suppose the live corners p,q both lie on the circle, dividing it into arcs L and R. Then \(L+R=2D\), \(g\mid L-R\), and \(L\equiv R\equiv D\bmod O\). Any unpaid site lies on the circle by the proper-parallel result. Its only possible exact mate there is at the antipodal coordinate, by using the two arcs. Such a mate cannot be inside a proper parallel constituent.
+
+On the arc of length L measure i from p. At an unpaid site there, q-side differences include \(2(D-L+i)\), congruent to \(2i\bmod O\). The p-side differences include \(2(D-i)\). Applying (1) to the site twice excludes distances one and two from either p or q, and also distance one or two from coordinate D. The same computation works for the arc R in the opposite circular coordinate system, with the **same** ordering of the live turn p to q.
+
+For two unpaid sites with \(0<i,j<D\) on this arc, the mate of j has coordinate \(j+D\) on the circle measured in this orientation, and its p-side difference is \(-2j\). If that mate is nonlive it too has an unpaid contact, even if it is not bivalent. Apply (1) with the site at i and the mate of j to obtain \(\gcd(O,i,j)>1\). If the mate is live it is q, giving \(j=L-D\equiv0\bmod O\), and (1) at i alone gives the same conclusion. Thus i and j differ by at least three when distinct.
+
+If \(D<i,j<L\), use the mate of i at \(i-D\) on the q side and the site j on the p side. That mate cannot be live because it lies strictly between p and q on this arc. The two differences are congruent to \(2(i-D)\) and \(2(D-j)\) modulo O. Again distinct such sites differ by at least three. Sites across D or at D are handled by the distance exclusion about D itself. Hence the unpaid bivalent positions on either complete arc have spacing at least three including both ends.
+
+This argument uses directed occurrences in one order only. It does not require an invariant choice of an end or any reversal of the same marked block along a directed trajectory.

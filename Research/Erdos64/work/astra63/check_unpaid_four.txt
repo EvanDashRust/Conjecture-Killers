@@ -1,0 +1,6 @@
+sink {'admissible': 1, 'congruent': 122, 'square_free': 69, 'terminal_cores': 14410}
+rigid {'congruent': 40, 'overload_0_forbidden_(8,)': 6, 'overload_1_forbidden_(4, 8)': 4, 'overload_1_forbidden_(8,)': 30, 'rigid_caps': 1321, 'weight_words': 1852192}
+overloaded, forbidden cycle lengths (False, (8,)) example (6, ((0, 4, 1), (0, 5, 1), (1, 2, 1), (1, 3, 1), (2, 4, 2), (2, 5, 2), (3, 4, 2), (3, 5, 2)))
+overloaded, forbidden cycle lengths (True, (4, 8)) example (6, ((0, 3, 1), (0, 4, 1), (0, 5, 1), (1, 3, 1), (1, 4, 1), (1, 5, 1), (2, 3, 2), (2, 4, 2), (2, 5, 2)))
+overloaded, forbidden cycle lengths (True, (8,)) example (6, ((0, 3, 2), (0, 4, 2), (0, 5, 2), (1, 3, 1), (1, 4, 1), (1, 5, 1), (2, 3, 2), (2, 4, 2), (2, 5, 2)))
+Avoidable strands through length 13: edge or W midpoint

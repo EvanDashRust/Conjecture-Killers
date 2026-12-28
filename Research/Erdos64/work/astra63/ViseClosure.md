@@ -1,5 +1,9 @@
 # Operation Vise · live proof dependencies
 
+## Tagged variable passages
+
+In the same fixed-data growing law, [the tagged map](tagged_finite_map.md) excludes the positive turn gcd on infinite tagged components with a continuing core. This uses [real later labels](projected_turns.md), [finite capped blocks](live_cap.md), [the odd case](odd_blocks.md) and [the low gcd case](tagged_low_gcd.md) with the specified reference cuts. In the remaining exact case, [a cell surplus](exact_tagged_cell.md) and [one active arm](one_active_bridge.md) supply initial restrictions. These written implications are conditional on the upstream preparations. The exact, one-ended and finite components need a separate comparison.
+
 ## Untagged overhead and the finite transfer
 
 **28 December UTC.** In the prepared fixed-slot growing law, [the overhead proof](overhead_completion.md) excludes the untagged component under the named inputs. It charges all the unused passages over the selected tree, using an [initial polynomial estimate](packing_audit.md), a [bounded-weight matching argument](bounded_ear_density.md) and [large-weight counts](large_ear_bound.md). A proof of bounded length for each separate exact run is no longer required. The [controls](check_route_ears.txt) do not check the asymptotic dependencies. This supersedes the earlier strip status below.

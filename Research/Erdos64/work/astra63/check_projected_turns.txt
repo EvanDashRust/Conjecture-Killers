@@ -1,0 +1,5 @@
+Two-tag variable endpoints {'both_new': 988, 'extensions': 2223, 'variable_blocks': 247}
+Unrelated tags fail on C6. 0-1 varies but 0-3 is exact.
+Two records with two actual contacts {'exactly_one_color': 80, 'good_distinct': 2546, 'good_loop': 961}
+Actual gcd identities 50112
+Parallel copies need the separator. Actual cycle lengths [7, 10, 11, 12]

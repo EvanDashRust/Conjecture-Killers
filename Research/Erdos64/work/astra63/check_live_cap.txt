@@ -1,0 +1,6 @@
+3 {'graphs': 8, 'square_free_cores': 2}
+4 {'actual_pairs_of_turns': 6, 'caps': 1, 'graphs': 64, 'maximizing_cycles': 3, 'odd_divisor': 2, 'odd_divisor_nonpath': 0, 'splices_away_from_ring': 0, 'square_free_cores': 6, 'weighted_edges': 3}
+5 {'actual_pairs_of_turns': 336, 'caps': 26, 'graphs': 1024, 'maximizing_cycles': 168, 'splices_away_from_ring': 0, 'square_free_cores': 42, 'weighted_edges': 132}
+6 {'actual_pairs_of_turns': 37680, 'caps': 1768, 'graphs': 32768, 'maximizing_cycles': 18840, 'odd_divisor': 36, 'odd_divisor_nonpath': 12, 'splices_away_from_ring': 480, 'square_free_cores': 708, 'weighted_edges': 12980}
+total {'actual_pairs_of_turns': 38022, 'caps': 1795, 'graphs': 33864, 'maximizing_cycles': 19011, 'odd_divisor': 38, 'odd_divisor_nonpath': 12, 'splices_away_from_ring': 480, 'square_free_cores': 758, 'weighted_edges': 13115}
+C12 alternating cap: uncompressed test fails, six length-two skeleton links certified

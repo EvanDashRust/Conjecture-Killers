@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Tagged variable passages
+
+[Proof map](work/astra63/tagged_finite_map.md) · [restart](work/astra63/ViseHandoff.md#restart-at-the-tagged-finite-blocks). This conditional comparison concerns the fixed-slot law. The finite conjecture remains open.
+
 ## 28 December UTC · Cost of unused passages
 
 [Aggregate estimate](work/astra63/overhead_completion.md) · [map](work/astra63/ViseClosure.md#untagged-overhead-and-the-finite-transfer) · [restart](work/astra63/ViseHandoff.md#restart-at-the-aggregate-route-bound). This conditional exclusion uses the fixed-slot growing law. No order bound for an arbitrary finite minimum follows.

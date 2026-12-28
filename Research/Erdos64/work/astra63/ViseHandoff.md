@@ -1,5 +1,9 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## Restart at the tagged finite blocks
+
+[Tagged variable case](tagged_finite_map.md) · [untagged case](overhead_completion.md) · [map](ViseClosure.md#tagged-variable-passages). The six checks in the tagged index run in one directory, as some import the others. The infinite-success price is a mark, never the volume used for uniform sampling. Keep the old sparse label set separate from the later set small only at the base scale. The new finite comparison issues are the physical prices on a bounded suffix and the actual realizability of several repeated-label components together.
+
 ## Restart at the aggregate route bound
 
 Read the [new result](overhead_completion.md), [ear summation](ratio_closure.md), [map](ViseClosure.md#untagged-overhead-and-the-finite-transfer) and [historical warning](strip_frontier.md). Run python -B check_route_ears.py. In the growing comparison keep distinct the ambient physical length, base order and the count of minimal varying descendants in a finite piece. The repaired estimate is for the total path cost in terms of that last count.

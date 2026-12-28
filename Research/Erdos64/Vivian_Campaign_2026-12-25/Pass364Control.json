@@ -1,0 +1,13 @@
+{
+  "matrices": 12001,
+  "ownerSystems": 3136,
+  "threeBoundarySystems": 2135,
+  "merges": 4421,
+  "vertices": 4421,
+  "subsetChecks": 235305,
+  "graphTrials": 12000,
+  "fullDegreeGraphs": 6641,
+  "irreducibleGraphs": 252,
+  "logicalSubsetChecks": 9605,
+  "sharedProjectionControls": 0
+}

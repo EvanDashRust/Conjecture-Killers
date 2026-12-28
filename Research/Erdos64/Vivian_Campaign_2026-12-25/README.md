@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 350 excludes virtual three-contact stars with triangular weak pair intervals, even with overlapping pair paths. Mabel removes descendant degree assumptions in rim-price tightness. Unrestricted ceiling still open.
+**Status: OPEN.** Pass 351 extends Mabel's bounded-current-degree weak-recursive ceiling to sparse-damaged fragments and forces a linear high-hub approach charge at every maximum-scale rim. Unrestricted ceiling still open.
 
+- [Pass 351 robust circumference bound and high-hub separator charge](Pass-351.md), [controls](Pass351Control.js), [results](Pass351Control.json).
 - [Pass 350 virtual three-contact stars from true pair menus](Pass-350.md), [controls](Pass350Control.js), [results](Pass350Control.json).
 - [Pass 349 minimal gap body and private-star exclusion](Pass-349.md), [controls](Pass349Control.js), [results](Pass349Control.json).
 - [Pass 348 low-path core, separated exterior contacts and two-contact exclusion](Pass-348.md), [controls](Pass348Control.js), [results](Pass348Control.json).

@@ -1,0 +1,18 @@
+{
+  "compressionRows": 1424,
+  "compressionReduced": 1247,
+  "typeRows": 1424,
+  "zeroRows": 1200,
+  "zeroRemovals": 10255,
+  "mixedRows": 373,
+  "oneRows": 328,
+  "emptyRows": 723,
+  "residueTests": 6615,
+  "directionalTests": 903,
+  "genTests": 263,
+  "evenRows": 132,
+  "oddRareRows": 4,
+  "bankRows": 3,
+  "harmonicRows": 500,
+  "harmonicShifts": 9420
+}

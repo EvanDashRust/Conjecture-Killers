@@ -1,5 +1,15 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## 28 December UTC · Effective regional test for bounded gaps and degree
+
+Start at [the finite rounds](gap_region_search.md). At fixed integers \(\Delta,R\) they terminate under the cited written inputs, with **no** guessed slot cutoff, numerical detour slope or bound on descendant widths. A first failed two-lead singleton in the bounded-gap branch now has a computable order bound if **one** atom attaining maximum logical circumference has logical degree at most \(\Delta\). Apply [the order calculation](bounded_gap_cutoff.md) to the resulting cap, retaining its separate height dependencies. Bounding only the root still does not suffice. The all-bare cubic tie case has a separate bound in the same round. No empty round was executed.
+
+* [Extraction](weak_region_cutoff.md) gives an explicit size bound even for unbounded interval endpoints. [The extraction review](weak_region_review.md) checks pruning, clustering and the shallow clique.
+* [Marked loss](gap_marked_loss.md) moves the line argument to a maximum-score packing in partial graphs. True-price prefixes with escaping maxima are allowed because each fixed full tile eventually contains only genuine slots. [The line review](gap_marked_review.md) checks the flags and selection on a single rim.
+* [The round review](gap_search_review.md) checks the shared integer variables and the finite one-defect license. Run `python -B check_gap_regions.py` and compare [the receipt](check_gap_regions.txt). These are finite controls, with no new Lean proof.
+
+Current targets are removing the degree escape at maximum scale, finding a direct small-order descent, and forcing a large enough **relative** gap in the complementary case. [Vivian 374](https://github.com/EvanDashRust/Conjecture-Killers/blob/56c5a9e940f79f4469bc3fef838cd3adbc36af8e/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-374.md) localizes the stopped gap to an actual marked block and obtains an independent return. That conclusion alone gives neither a sufficiently large ratio nor a dyadic. Eastern 55ced8d and Clarence 83e9975 were unchanged at the last fetch. The unrestricted conjecture remains open here.
+
 ## Review correction for be214af
 
 Use the [four-contact review](four_contact_review.md) with the latest turn and cut proofs. [Positive crossing](positive_cross.md) now expressly allows both targets full. This is needed for two nonadjacent bivalents on the same side. The disconnected-deletion case is impossible for two full targets because both components would need another bivalent. [The one-active calculation](single_cut_coverage.md) counts four omitted logical directions and at most four units of truncated degree deficit. An identification can cost more physical edges. Neither correction changes the numerical conclusions. Reviewed [Vivian 373](https://github.com/EvanDashRust/Conjecture-Killers/blob/47b77668dca41f575ddf04e209096417f1fb3aff/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-373.md) on the independent marked-switch alternative.

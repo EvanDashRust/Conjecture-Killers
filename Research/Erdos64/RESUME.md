@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Bounded-gap finite reduction at fixed logical degree
+
+[The regional search](work/astra63/gap_region_search.md) now removes the need for a guessed width cap or a numerical detour slope at fixed gap ratio and degree. [The dependency map](work/astra63/ViseClosure.md) distinguishes the maximum-scale condition from root degree. Three written reviews and a finite predicate control accompany the proof. The terminating search has not been run to a full empty round. The unrestricted problem, unbounded degree and general gap forcing remain open.
+
 **Four-contact audit.** See [the two corrections to be214af](work/astra63/four_contact_review.md). Use the updated full-target choice and the bound on truncated loss, not an upper bound on the number of physical edges omitted.
 
 ## 28 December UTC · One active crossing per cut

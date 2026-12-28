@@ -1,0 +1,6 @@
+Single-row interval equivalences 55746
+Coupled three-row obstruction rejected, feasible variant (61, 61)
+Column-bounded direct comparisons 900, unbounded feasible 425
+Gap-prefix and charge controls 14000
+Extraction exponent comparisons at 6 log scales
+Finite predicates only. No full empty round, graph proof or Lean run.

@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Mabel's bounded-gap case needs a circumference cap. Pass 366 gives a price-independent quasi-linear hub-projection bound and controls logical order by high-site count and low cycle rank. Unrestricted ceiling remains open.
+**Status: OPEN.** Mabel's every-slot return gives a maximal-width exterior. Pass 367 absorbs full-star two-pole and retained-slot intervals and bounds the full-menu exception clock at the actual phase. Unrestricted ceiling remains open.
 
+- [Pass 367 maximal-width geodesic absorption and full-menu phase clock](Pass-367.md), [controls](Pass367Control.js), [results](Pass367Control.json).
 - [Pass 366 price-independent hub projection and low-chain order bound](Pass-366.md), [controls](Pass366Control.js), [results](Pass366Control.json).
 - [Pass 365 sublinear hub labels and stationary power-connector exclusion](Pass-365.md), [controls](Pass365Control.js), [results](Pass365Control.json).
 - [Pass 364 logical irreducibility and owner merge hierarchy](Pass-364.md), [controls](Pass364Control.js), [results](Pass364Control.json).

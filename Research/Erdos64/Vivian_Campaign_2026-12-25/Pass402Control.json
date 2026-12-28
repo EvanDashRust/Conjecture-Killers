@@ -1,0 +1,12 @@
+{
+  "crossing": 6000,
+  "triples": 6000,
+  "stitched": 2000,
+  "groupRows": 2000,
+  "gen": 3000,
+  "nestedLong": 2000,
+  "swaps": 3000,
+  "detours": 3000,
+  "cover": 5000,
+  "note": "Synthetic true-route identities, disjoint layouts and interval-cover tests; no new Lean proof or unrestricted ceiling."
+}

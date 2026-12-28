@@ -1,0 +1,3 @@
+Counts checked with R 1000000000 and margin 193563/400000
+Scale comparisons checked without expanding F^R
+Sample passing first pair 2246 both pairs 110 both pairs and triple 0

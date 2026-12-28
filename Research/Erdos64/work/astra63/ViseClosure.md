@@ -1,5 +1,11 @@
 # Operation Vise · live proof dependencies
 
+## Far real exits within two refinements
+
+[The two low-hull refinements](two_level_gates.md) and [the count](refined_exits.md) give a finite consequence of a sufficiently large gap relative to the low cutoff. Under the two-lead test for **each smaller ordinary block used at every level**, a central block with at least three genuine directions has two real exits at distance \(\ge G/A\) within that block, after at most two refinements. A is explicit and very large. The proof stops at this depth because two consecutive two-interval tests would force equal powers, incompatible with the three-interval test. The count also bounds total contact occurrences by the sum of arities on the exceptional blocks times an absolute constant.
+
+The new exits are relative to the real refined base. They need not be exits of the outermost region. The inherited boundary labels are never counted towards the final arity. This stronger transfer keeps the comparison threshold by using actual smaller blocks. It does not make those blocks 2-terminal bodies when they have additional deficiencies. It leaves two central tasks, extracting an exact hit or a smaller comparison from separated exits, and handling a finite first failure that supplies no large gap.
+
 ## An alternative at actual exits
 
 [Exit distance or an internal gap](central_exit_gap.md) uses the tree interpolation of [Vivian 355](https://github.com/EvanDashRust/Conjecture-Killers/blob/d50da1ba3b659ba8dc65a7d236dce7f1a86c67d7/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-355.md) inside changing spanning trees of physical central blocks. Set \(H=100000\) and \(h=12Hd\). When \(G>2L+3h\), central blocks accounting for at least \(T/2300\) incident directions either contain two exits more than d apart, or have an actual pair of exits with a gap of at least \(G-h+2\) above a price at most \(2d\). In the latter case the proof exhibits an independent exterior interval forcing the gap, with the numerical low cutoff distinguished from the last attained price. This also gives \(G\le2L+36H\max(1,\Delta)\) with \(\Delta\) the maximum physical central diameter.

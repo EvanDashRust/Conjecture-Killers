@@ -1,0 +1,2 @@
+{'trimmed branches': 21893, 'accessible centers': 28929, 'trees': 4000, 'real leaves': 150985, 'formal leaves': 55693, 'forced node deletions': 13807, 'off subtree marks': 19213}
+{'graphs': 771, 'hulls': 233290, 'flanks': 1578965, 'induced': 134203, 'anchor source': 541140, 'no common witness': 154501}

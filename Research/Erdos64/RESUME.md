@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Two refinements to actual far exits
+
+[The refinement proof](work/astra63/two_level_gates.md) and [the boundary count](work/astra63/refined_exits.md) force two distant exits at a genuine central block in at most three levels under the large-gap and smaller-singleton premises. This is an internal block distance. See the [map](work/astra63/ViseClosure.md) for the outstanding separated case and the missing finite bridge, and the [audit](work/astra63/two_level_audit.md) for scope.
+
 ## 28 December UTC · Actual exit alternative
 
 [The central exit theorem](work/astra63/central_exit_gap.md) locates either far exit sites or a new terminal gap at two actual exits with an exterior witness. The incidence count is on the given input. Other exits can be deficient, so the ordinary body argument cannot simply be repeated there. See the [handoff](work/astra63/ViseHandoff.md) for the pending transfer and verification scope.

@@ -1,0 +1,116 @@
+{
+  "rims": 838,
+  "evenSets": 8625,
+  "pureCycles": 6023,
+  "deleteTests": 13572,
+  "safeTests": 2306,
+  "improvements": 327,
+  "strictRankGain": {
+    "c": 15,
+    "ch": [
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        7
+      ],
+      [
+        5,
+        14
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        1,
+        8
+      ]
+    ],
+    "B": [
+      0,
+      3,
+      2,
+      4
+    ],
+    "T": [
+      12
+    ],
+    "beta": 4,
+    "rankBound": 3,
+    "min": 0,
+    "chosenR": 0
+  },
+  "newCounter": {
+    "c": 15,
+    "ch": [
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        7
+      ],
+      [
+        5,
+        14
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        1,
+        8
+      ]
+    ],
+    "B": [
+      0,
+      3,
+      2,
+      4
+    ],
+    "T": [
+      12
+    ],
+    "R": 1,
+    "fam": [
+      {
+        "S": 0,
+        "O": 0,
+        "missing": [],
+        "omit": []
+      },
+      {
+        "S": 10,
+        "O": 1,
+        "missing": [
+          6,
+          9,
+          10
+        ],
+        "omit": [
+          10
+        ]
+      }
+    ],
+    "old": [
+      {
+        "S": 0,
+        "O": 0,
+        "missing": [],
+        "omit": []
+      }
+    ]
+  },
+  "momentCases": 32768,
+  "flatCases": 67,
+  "menuCases": 7513,
+  "unitCases": 3670,
+  "evenCases": 3843,
+  "points": 131826,
+  "maxLoss": 142
+}

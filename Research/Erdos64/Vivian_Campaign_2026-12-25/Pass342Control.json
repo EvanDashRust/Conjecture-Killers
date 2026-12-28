@@ -1,0 +1,14 @@
+{
+  "stats": {
+    "graphs": 1463,
+    "quotientEvenSets": 3746,
+    "activeEdges": 3866,
+    "inactiveEdges": 4428,
+    "loopSeparated": 3676,
+    "componentTests": 8294,
+    "signedAverages": 1463
+  },
+  "arithmetic": {
+    "bounds": 183750
+  }
+}

@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 383 proves full-menu cross-ear price windows and bounds exact-power triangular contact components; Mabel supplies conditional physical price/order control from logical circumference. No unrestricted ceiling.
+**Status: OPEN.** Pass 384 bounds the path and cycle span of high-arm contact banks with bounded collars, even including internal opposite-end turns and multiple active collar slots. Mabel's circumference-to-order reduction remains the main target. No unrestricted ceiling.
 
+- [Pass 384 bounded logical span through general high-arm contact banks](Pass-384.md), [controls](Pass384Control.js), [results](Pass384Control.json).
 - [Pass 383 full-menu cross-ear windows and exact-power contact network](Pass-383.md), [controls](Pass383Control.js), [results](Pass383Control.json).
 - [Pass 382 private escape separation and exterior price-mass charge](Pass-382.md), [controls](Pass382Control.js), [results](Pass382Control.json).
 - [Pass 381 repeated-arm phase and five-slot escape](Pass-381.md), [controls](Pass381Control.js), [results](Pass381Control.json).

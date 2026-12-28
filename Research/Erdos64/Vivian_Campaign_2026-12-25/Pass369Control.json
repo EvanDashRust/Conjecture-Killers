@@ -1,0 +1,17 @@
+{
+  "sevenTests": 50000,
+  "sevenAllAvoid": 0,
+  "parallelPairs": 18578218,
+  "compatiblePairs": 235872,
+  "trianglesB2": 0,
+  "fourClique": 0,
+  "railFixtures": 194,
+  "cutCopies": 20176,
+  "selectedCuts": 6790,
+  "slabChecks": 6403,
+  "slabsWithBypass": 3266,
+  "allThreeSlabs": 3137,
+  "markerSlabs": 193,
+  "links": 6403,
+  "unusedCapacityCases": 194
+}

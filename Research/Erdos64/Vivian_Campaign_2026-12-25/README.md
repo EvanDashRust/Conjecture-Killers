@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 381 classifies cross-ear phases between high repeated pairs and forces escaping incidences from tight five-slot arms. No unrestricted ceiling.
+**Status: OPEN.** Pass 382 separates private escapes from tight repeated arms, excludes short cross ears and triangular chains, and charges expensive exterior price mass. No unrestricted ceiling.
 
+- [Pass 382 private escape separation and exterior price-mass charge](Pass-382.md), [controls](Pass382Control.js), [results](Pass382Control.json).
 - [Pass 381 repeated-arm phase and five-slot escape](Pass-381.md), [controls](Pass381Control.js), [results](Pass381Control.json).
 - [Pass 380 fixed-offset power-opening rank and weighted radius](Pass-380.md), [controls](Pass380Control.js), [results](Pass380Control.json).
 - [Pass 379 degree-free contact pairing and near-rank density](Pass-379.md), [controls](Pass379Control.js), [results](Pass379Control.json).

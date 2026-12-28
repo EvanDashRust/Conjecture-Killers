@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Arbitrary contact sets
+
+[The finite pair theorem](work/astra63/proper_pair_trees.md) rules out an exterior supplying proper integer doubling intervals on enough pairs across a terminal gap of size at least twice the low cutoff. This removes the arity, triangle and minimum-low-cutoff restrictions in that test. It leaves open the supply of those intervals. See [the dependency map](work/astra63/ViseClosure.md) for the finite and growing routes and their separate comparison assumptions.
+
 ## 28 December UTC · Access at weak recursive intervals
 
 [The growing implication](work/astra63/recursive_access.md) forces a positive successive upper limit for access from the chosen rim to high logical degree under the recursive unit-surplus assumption. Repetition at target sites is allowed. The [handoff](work/astra63/ViseHandoff.md) records the distinct-target and repeated-target gaps and the independent proper-pair direction. This is conditional written work, without a numerical threshold or unrestricted conclusion.

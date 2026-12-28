@@ -1,5 +1,11 @@
 # Operation Vise · live proof dependencies
 
+## A finite obstruction at the actual low core
+
+[Proper pair intervals](proper_pair_trees.md) extends the three-contact step to arbitrary contact sets using a tree of signed offsets from a cut-constrained linear program. On the actual body, a terminal gap of size \(G\ge2L\) above L forces a proper contact pair with **no** full integer interval \([\ell,2\ell]\). This holds for the given gap with no minimization of L. More strongly, even partial collections of mutually independent contact cliques with such prices cannot simultaneously cover the interior bivalents and reconnect the sides of every core articulation after its deletion.
+
+The outstanding implication is to supply enough such pairs in a multi-contact physical exterior. A full two-port passage may run through a third contact. Its interval cannot simply be entered as a proper pair interval. This is a finite criterion for the hidden-gap branch, not a claim that all singletons of the real hierarchy pass or that every failure has this gap.
+
 ## Access at the weak interval threshold
 
 [Recursive access](recursive_access.md) removes the fixed circuit-cost slope from the old high-degree access implication. On an eligible maximum-score rim with \(m=\Theta(M)\), vanishing access to high sites, **allowing reuse only at the final target**, would give tight neighborhoods, sparse cuts, and the same impossible tile surplus as in the [bounded-degree assembly](recursive_width_bound.md). This uses (W) below N throughout. A slowly growing score on the exceptional true maxima is allowed while retaining a linear score budget.

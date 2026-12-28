@@ -1,5 +1,13 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## Signed trees for every arity
+
+Start at [the proper pair theorem](proper_pair_trees.md). The usable hypothesis is a collection of contact sets with single-passage interval tests, including each tested pair with lower endpoint at least twice the core diameter parameter and upper endpoint at least twice its lower. Each region can be used once in a physical circuit. Disjoint regions and unused contacts may be chosen to fit this requirement. Core circumference must be at most twice the parameter and all core bridges must separate the two marks. The proof splits multiple tree visits before testing prices. No minimum-low-cutoff descent is needed in this version.
+
+Replay both `python -B check_proper_pair_trees.py` and `python -B check_pair_bridge_gaps.py`. The receipts check concrete primal and dual solutions, repeated visits, the partner count and the sharper band threshold. The power arithmetic and cut summation are written proofs under the cited site estimates.
+
+[Vivian 351](https://github.com/EvanDashRust/Conjecture-Killers/blob/a2ef918e89547ad05baebc2c66f367aead104cf0/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-351.md) extends the bounded-degree argument to damaged fragments with their own scale, giving a fixed-threshold lower bound on approaches from **every** comparable cycle. This agrees with the [access result](recursive_access.md) at fixed threshold. The latter gives positive successive upper limit at arbitrary thresholds on its particular optimizing cycle. The two quantifier orders and rim choices are different. On main this was read at a2ef918, with Eastern 55ced8d and Clarence 83e9975 unchanged.
+
 ## High sites at arbitrary current degree
 
 Read [the new implication](recursive_access.md) with the [assembly](recursive_width_bound.md). The key cut costs the number of independent approaches with repeated terminal sites allowed. It is charged before the degree cutoff affects the fragmentation constants. The proof now permits scoring a slot whose true maximum escapes the cutoff by a slowly diverging penalty. The remaining question is which high sites can receive a linear family of such approaches. Keep the distinction between logical length, comparison score and actual price.

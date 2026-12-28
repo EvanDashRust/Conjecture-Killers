@@ -1,0 +1,6 @@
+Nontriangular three-pair control, negative leaf -3/4
+Four contacts: degree-only optimum 25, cut-constrained 31
+Repeated-tree circuit: unit 40, old charge 25, split charge 37
+Oriented three-region repeated-visit words 3840
+Path-core systems {'admitted_systems': 89, 'admitted_two': 16, 'lower_ties': 186, 'passing_long_in_isolation': 11, 'systems_with_long_circuit': 1245, 'tested_circuits': 28504, 'zero_excess': 5780}
+Turn witnesses {'bridge_orders': 1520, 'fractional_x': 75, 'internal_cuts': 108, 'matrices': 76, 'negative_leaf': 55, 'repair_matchings': 3798, 'strict_charge_increase': 3074}

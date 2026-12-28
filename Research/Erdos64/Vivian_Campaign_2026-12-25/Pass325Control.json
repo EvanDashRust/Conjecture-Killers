@@ -1,0 +1,57 @@
+{
+  "chains": 3200,
+  "covered": 3151,
+  "dyadicHits": 3198,
+  "conditionalCases": 2985,
+  "largeCases": 526,
+  "exactPrices": 149852,
+  "heterogeneousGains": 2985,
+  "spectrumCases": 3000,
+  "pairChecks": 6151,
+  "cutoffCases": 20000,
+  "dfsCases": 20,
+  "examples": [
+    {
+      "s": 2,
+      "J": 22,
+      "singleBlockB": "4194304",
+      "multiBlockB": "1216"
+    },
+    {
+      "s": 3,
+      "J": 24,
+      "singleBlockB": "16777216",
+      "multiBlockB": "4726"
+    },
+    {
+      "s": 5,
+      "J": 26,
+      "singleBlockB": "67108864",
+      "multiBlockB": "24058"
+    },
+    {
+      "s": 10,
+      "J": 30,
+      "singleBlockB": "1073741824",
+      "multiBlockB": "204688"
+    },
+    {
+      "s": 50,
+      "J": 38,
+      "singleBlockB": "274877906944",
+      "multiBlockB": "26727328"
+    },
+    {
+      "s": 100,
+      "J": 41,
+      "singleBlockB": "2199023255552",
+      "multiBlockB": "214914628"
+    },
+    {
+      "s": 1000,
+      "J": 52,
+      "singleBlockB": "4503599627370496",
+      "multiBlockB": "215891946028"
+    }
+  ]
+}

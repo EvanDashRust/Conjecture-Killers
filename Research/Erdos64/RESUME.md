@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Sparse high labels and the remaining low region
+
+[Two-step domination](work/astra63/two_step_domination.md) forces linearly many sites beyond distance two from any sublinear set of hub labels covering the losses. [Rank](work/astra63/sparse_label_rank.md) and [private approaches](work/astra63/signed_arm_access.md) use a price-independent projection. See the [handoff](work/astra63/ViseHandoff.md) for dependencies and the open cutoff. Vivian 367 now uses the every-slot theorem.
+
 ## 28 December UTC · Removing the initial gap assumption for a nonbare slot
 
 [Every-slot theorem](work/astra63/every_slot_return.md) and [current dependencies](work/astra63/ViseHandoff.md). Any nonbare slot at an additive first failure gives a physical geodesic with a compatible outside interval retaining the slot width. The [two marked levels](work/astra63/wide_return_slot.md) are used if the straightforward exterior is too cheap. This leaves bounded qualifying widths, the phase and contact question at the new returns, and the unrestricted cutoff open. Synchronized through Vivian 363.

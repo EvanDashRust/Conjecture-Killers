@@ -1,0 +1,15 @@
+{
+  "seed": 32920261228,
+  "counts": {
+    "parameterChoices": 3000,
+    "mediumBad": 3000,
+    "largeBad": 3000,
+    "smallBad": 3000,
+    "subsetSplits": 3928,
+    "pairCharges": 3000,
+    "degreeCharges": 3928,
+    "recordBounds": 3000
+  },
+  "status": "PASS",
+  "scope": "synthetic finite inequalities and star/pair accounting only; not a replay of stable routing or a numerical search"
+}

@@ -1,5 +1,7 @@
 # Paired trees around a vacated center
 
+[The extension without shortestness](no_shortest_tracks.md) gives a bound of 34 branches when the original pair avoiding v need not minimize total logical length. The original 32-branch version under shortestness follows here.
+
 This supplies actual alternatives in a local two-track module of [vacated windows](vacated_windows.md). The high center v has already been avoided. None of the signed comparisons below requires a shortest route through v. The two tracks are allowed to change pairing, as in [Vivian 402](https://github.com/EvanDashRust/Conjecture-Killers/blob/49998a4ea101a40b73c445483b0a434514384318/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-402.md).
 
 ## Precise local input

@@ -1,5 +1,13 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## 28 December UTC · Forced change at every high vacated site and dense nested closure
+
+[The local degree theorem](vacated_degree.md) covers every clean off-track site of logical degree at least 163 under its actual layout and completion hypotheses, without shortest tracks. Its proof combines rerooting, the tree comparison, mixed trees, [internal bottlenecks](internal_bottleneck.md) and [the singleton component check](component_singleton.md). [Progression absorption](progression_absorption.md) gives a target test when the outside gaps fit.
+
+[Dense vacated bands](dense_vacated_band.md) combine this with Vivian 403. Selecting the largest layout low in each module before trimming pays for all roles at once. Polynomial slot prices suffice for asymptotic exclusion of a nested direct bank of at least M divided by a fixed power of log M with polylogarithmic resource spans and high ends. No assumption on a relative gap or individual bypass affordability is used here. This does not create the bank in an arbitrary finite failure.
+
+**Restart.** Continue from the sparse or long-resource case. [A high-center cycle](marker_free_centers.md) gives order √m high sites at persistence budget m, with no inverse-log density implication. Vivian 404 controls exclusive runs, leaving incidence across runs open. In parallel keep [finite departures](first_departure.md) and [complementary contraction](complementary_blocker.md) distinct from the growing argument. A lone full-rank obstruction or a linkage-only departure can escape. Last integrated main cfd3b02 through Pass 404. Eastern 55ced8d and Clarence 83e9975 unchanged. Written results and nine finite controls, no full cutoff computation, unrestricted proof, counterexample or new Lean certification.
+
 ## 28 December UTC · Two differences, rerooting and complementary obstructions
 
 [Two differences](two_differences.md) give an exact necessary and sufficient condition for an internal doubled edge. [Seam cancellation](seam_cancellation.md) removes the path-length factor from modular closure. Apply the two-difference identity throughout [the rooted test](rooted_track_test.md). [A linear progression](module_progression.md) then gives many exact physical steps at once from independent modules. [Rerooting a pentagon](singleton_rail.md), [mixed trees](mixed_vacated_tree.md) and [the removal of shortestness](no_shortest_tracks.md) settle the corresponding local high-degree branches. No completeness of that local list is implicit here.

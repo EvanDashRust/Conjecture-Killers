@@ -1,0 +1,1 @@
+All 4096 normalized menus through span 12. Even tests 592, mixed tests 179626.

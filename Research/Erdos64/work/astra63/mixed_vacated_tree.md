@@ -2,6 +2,8 @@
 
 This is a sufficient condition for finding a local signed change of two. It holds for a **single** finite vacated component. It does not invoke a comparison that depends on its size.
 
+**Extension.** With [the supplementary argument](no_shortest_tracks.md) the tracks need not minimize length among pairs avoiding v. In that version the 32 below is replaced by 34 and the bound 160 by 162. Shortestness enters this note only via the paired-tree bound.
+
 ## Setting
 
 Use the local two-track hypotheses in [paired vacated trees](paired_vacated_trees.md) and the [rooted block test](rooted_track_test.md), with the latter available at every root and body used below. In particular all tested changes stay inside the allowed window. P and Q are the two tracks, W is a connected clean component off them, and \(v\in W\) is avoided by the original pair. The original pair minimizes total logical length among systems avoiding v. A success is a length difference of one or two, or a bounded signed sum of layout-price differences equal to two. Use a bound at least that in the rooted block test and at least two. All equations proved directly below use at most two roles. Each layout is an actual two-track alternative. No simultaneous use of alternatives in the same module is assumed.
@@ -18,7 +20,7 @@ This degree is in the simple logical graph. The test applies whenever some compo
 
 For every component U of \(W-T^\circ\), and every site \(x\in T^\circ\) touching U, the graph on U and x is a tree. To see this, take the actual edge(s) from x into U as root edges. Each exit from U to a rail site admits a test against a different site of that rail reached through T from x, since T sees two sites on each rail. Each exit to some \(y\ne x\) in \(T^\circ\) admits a test by two disjoint tails in T from x and y to distinct sites of one rail. Indeed the two paths in T joining \(p_1,p_2\) and joining \(q_1,q_2\) together cover all its edges. An edge of the tree path between x and y therefore separates the ends of one of these two same-rail paths. In the two components on removing that edge, use the disjoint tails to those ends. Each test uses its own fixed tails, which need not work for a different exit. This verifies the testability hypothesis, and a nonbridge block would yield success. Connectedness gives the stated tree.
 
-Consequently U itself is a tree, and **each** site of \(T^\circ\) has at most one edge into U. Apply this to the component U containing v.
+In detail, the remaining condition of the rooted block test holds because every component of \((U+x)-c\) missing x must have an exit. Otherwise deleting c would isolate it in the logical completion, since every incidence of U is real and retained or counted as an exit. Thus U itself is a tree, and **each** site of \(T^\circ\) has at most one edge into U. Apply this to the component U containing v.
 
 ## The signed comparison
 
@@ -52,3 +54,5 @@ Adding gives \(16+32+2+20+10+80=160\). No attempt is made to optimize it.
 In a failed module above that degree, in **each** component of \(W-v\) the P-to-Q linkage number, counting rail endpoints as vertices, is at most one. For this statement keep the component and its incidence edges to its rail contacts, with no rail edges. Two paths with disjoint sites could be trimmed to distinct contacts with their interiors in the component, giving the forbidden mixed tree. Menger therefore gives a blocking site per component having both colors. The blocker can be a rail site if only a single label of that color occurs. With two distinct labels per color on a component, the blocker must be internal, because after deleting any one rail site the connected interior still joins the two colors.
 
 This conclusion concerns trees avoiding v. It does not rule out a mixed tree through v, or a monochrome separation after v and one further site are removed. It also says nothing about how cheaply the different layouts can be placed on a physical closing cycle.
+
+The case of an internal blocking site with two labels of each color is addressed in [the internal bottleneck argument](internal_bottleneck.md).

@@ -1,5 +1,9 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## Restart at literal closing
+
+Use [the finite closing argument](realized_grammar.md), [the trial routine](realized_grammar.py) and [the current proof dependencies](ViseClosure.md#a-finite-closing-test-including-the-small-orders). Run `python -B check_realized_grammar.py` in this directory. No B in the receipt is a proved regional cutoff. Check [Vivian 335](https://github.com/EvanDashRust/Conjecture-Killers/blob/60751a533b5f28470e72a6f07d4930303436081f/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-335.md) for unused-port occupancy in multiport comparisons. Keep the fixed arithmetic test separate from the [regional proof](marked_slot_loss.md) and the independent [ordinary spectrum](ordinary_log.md).
+
 ## Restart with the two finite predicates
 
 Read [the finite window](finite_window.md), [small-alphabet bound](explicit_slot_loss.md), [first failure](first_bad_slot.md) and [current dependencies](ViseClosure.md#individual-failures-in-a-finite-window). Use `python -B check_first_slot.py` for the synthetic arithmetic and physical checks. The 62-site example has additional bivalents. [Vivian 334](https://github.com/EvanDashRust/Conjecture-Killers/blob/74ba7afe120ab807222247eacfb2aae17e61d569/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-334.md) is the most recent external template comparison here. The earlier finite [ordinary log theorem](ordinary_log.md) is independent of the regional certificate procedure, with its own order hypotheses.

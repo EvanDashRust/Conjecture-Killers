@@ -1,5 +1,11 @@
 # Operation Vise · live proof dependencies
 
+## A finite closing test including the small orders
+
+**28 December UTC.** [The realization proof](realized_grammar.md) keeps physical derivations in the two-terminal grammar. An open slot may be replaced by a passing construction of no greater order with its price menu contained in the original. Each crossing cycle lifts with the same length. Closed words and the cubic edge closure are tested directly. Under a verified regional cutoff **and** successful transition and replacement coverage at those same data, this would prove the unrestricted statement, including the small orders, or could output an actual graph for independent checking. The partial-region cutoff variant removes the extra numerical slope comparison.
+
+[The reference implementation](realized_grammar.py) takes B as an input. [The controls](check_realized_grammar.txt) use hypothetical small values only. Neither a verified empty regional round nor a passing coverage run at its bound has been obtained. A catalogue with a missing replacement remains inconclusive. Keep [Vivian's multipole masks](https://github.com/EvanDashRust/Conjecture-Killers/blob/60751a533b5f28470e72a6f07d4930303436081f/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-335.md) distinct from single through prices.
+
 ## Individual failures in a finite window
 
 **28 December UTC.** Given the fixed regional result and the stated comparison inputs, [one finite price window](finite_window.md) decides whether any actual full body above a fixed s fails its individual test. This starts **below** the regional threshold J. The [single-body argument](singleton_test.md) gives the exact quantifiers and [a control](first_slot_control.md) explains why checking only above J can miss a word. The [ordinary count](ordinary_log.md) now supplies an [explicit logarithmic term](explicit_slot_loss.md). See also [the scale alternative](bad_scales.md). None of these windows has been enumerated here.

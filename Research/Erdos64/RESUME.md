@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Literal two-terminal grammar
+
+[Closing test](work/astra63/realized_grammar.md) · [Python module](work/astra63/realized_grammar.py) · [restart](work/astra63/ViseHandoff.md#restart-at-literal-closing). A successful coverage trial at a proved regional bound would include the finite closing step. Only small controls have run. The unrestricted conjecture remains unresolved.
+
 ## 28 December UTC · First failure at a fixed threshold
 
 [Finite window](work/astra63/finite_window.md) · [effective loss](work/astra63/explicit_slot_loss.md) · [control scope](work/astra63/first_slot_control.md) · [restart](work/astra63/ViseHandoff.md#restart-with-the-two-finite-predicates). This is a procedure under written inputs. No successful threshold or numerical order ceiling has been computed.

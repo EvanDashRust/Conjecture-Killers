@@ -1,0 +1,14 @@
+{
+  "rows": 6000,
+  "pressure": 4205,
+  "exact": 1200,
+  "graphs": 588,
+  "paths": 7462,
+  "gaps": 346,
+  "exchanges": 346,
+  "options": 9765,
+  "gates": 5000,
+  "cuts": 5000,
+  "children": 5000,
+  "note": "Synthetic menus/logical path exchanges and count arithmetic; not Lean or actual unrestricted graph proof."
+}

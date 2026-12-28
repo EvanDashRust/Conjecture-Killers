@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 398 localizes escaped relative gaps to actual damaged blocks, proves a width-growing absorption and simultaneous bridge/defect ledger for unbounded physical tiles, and extends the distant-exit count with a bounded-contact alternative for marked low cores. The unrestricted ceiling remains open.
+**Status: OPEN.** Pass 399 proves linear minimum-price pressure and whole-slot alignment at relative-gap origins, improves signed returns in aligned chambers, and reduces the bounded-contact marked-gap branch to finite topology or a large immediate ordinary child opening. The unrestricted ceiling remains open.
 
+- [Pass 399 linear minima, aligned gap chambers and marked-core descent](Pass-399.md), [controls](Pass399Control.js), [results](Pass399Control.json).
 - [Pass 398 marked gap localization and unbounded physical tile absorption](Pass-398.md), [controls](Pass398Control.js), [results](Pass398Control.json).
 - [Pass 397 logarithmic signed-three banks and paid reserves](Pass-397.md), [controls](Pass397Control.js), [results](Pass397Control.json).
 - [Pass 396 ordered-contact tripods and bounded central geodesic components](Pass-396.md), [controls](Pass396Control.js), [results](Pass396Control.json).

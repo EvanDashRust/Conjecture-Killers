@@ -1,0 +1,5 @@
+Sum and union gaps 16129 16129
+Frontier intervals 1800 raw excess below three 1097
+Synthetic levels 3250 large-frontier stops 633
+Price and projection checks 96
+Finite controls only. No graph-order search or Lean proof.

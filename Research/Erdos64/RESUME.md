@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Polynomial physical price without relative gaps
+
+Read [absolute prices](work/astra63/absolute_prices.md) and [the proof map](work/astra63/ViseClosure.md). At a least weak singleton failure the largest logical circumference M now controls the actual physical order whether or not the raw menus have a large relative gap. No cap on M itself is claimed. At fixed R, [the new application](work/astra63/circumference_exceptions.md) permits exceptional vertices at maximum circumference. The unrestricted problem remains open.
+
 ## 28 December UTC · Computable first-failure cutoff with exceptional degrees
 
 Read [the exceptional-degree result](work/astra63/exceptional_degree_cutoff.md) and [current dependencies](work/astra63/ViseClosure.md). The bounded-gap branch now permits any fixed number of unbounded degrees at one atom of largest logical order. One unbounded degree is allowed at maximum circumference. The computation is a termination proof with finite controls, with no evaluated empty round. The unrestricted problem remains open. Reviewed through Vivian 379.

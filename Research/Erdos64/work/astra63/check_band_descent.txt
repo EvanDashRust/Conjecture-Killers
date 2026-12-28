@@ -1,0 +1,4 @@
+three tips [('cycle', 8788), ('theta', 62500)]
+modular [('graphs', 21), ('interior', 2025), ('lumped', 2052), ('nonvacuous', 2052)]
+hybrid [('both markers', 135), ('exceptional', 7060), ('link choices', 5519), ('single link', 343), ('two exits', 1103)]
+descent [('avoiding routes', 82), ('single escapes', 383), ('valid sums', 512)]

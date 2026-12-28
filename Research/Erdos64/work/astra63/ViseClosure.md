@@ -1,5 +1,22 @@
 # Operation Vise · live proof dependencies
 
+## 28 December UTC · Physical price and order from circumference alone
+
+Start with [absolute prices](absolute_prices.md). Let M be the largest logical circumference, over the actual derivation of a least ordinary failure of the two-lead singleton condition (W) below N. The new written proof uses **no gap assumption or degree cap** for the following conclusions.
+\[
+ W\le 32\cdot10^8 M^{17},\qquad
+ \max\text{ absolute gap}\le M^2 W,\qquad
+ \max\text{ true price}\le 2^{139}M^{76}.
+\]
+Thus an independent bound on M now yields a numerical physical order bound in both gap regimes. This does not supply the bound on M.
+
+* [Directed terminal steps](directed_bands.md) give a quantitative detour estimate by strong connectivity within each band and a transverse turn on each side of a large seam. Use (4) there before the ratio assumption.
+* [Modular bands](modular_bands.md) eliminate inductive accumulation in the interior estimate. [Hybrid offsets](hybrid_offsets.md) require true maxima only on the light terminal paths, using the connection of the marker ends. [The widest-slot descent](width_without_gaps.md) chooses the deepest crossing of one fixed dyadic band and supplies precisely that connection.
+* [The frontier argument](absolute_prices.md#stop-at-the-first-large-level) needs only a common absolute gap and the earlier height clock. Read the [three independent reviews and controls](absolute_prices.md#scope-of-the-checks), including the negative controls in [the orientation check](directed_bands_scope.md). No new Lean claim.
+* With fixed R, [the circumference application](circumference_exceptions.md) now allows any fixed number of exceptional vertices, or a computably small multiple of \(n/\log n\), at one atom of maximum circumference. No residual connectivity is assumed. The earlier maximum-order version remains valid.
+
+Main missing implication for a general finite reduction is an effective uniform ceiling on M. The logical marked-loss proof and the one-apex search still require a **fixed** R. Taking \(R=M^2W\) as input would reintroduce feedback. The logarithm in the power count can now be priced without R, but the testing radius and degree escape cannot. A singleton failure itself need not be a counterexample, and low-order checks and the cubic tie case keep their separate status.
+
 ## 28 December UTC · A computable cutoff allowing finitely many unbounded degrees
 
 [The exceptional-degree theorem](exceptional_degree_cutoff.md) is the current finite entry point. At fixed R, degree cap \(\Delta\) and exception budget h, a least two-lead singleton failure in the bounded-gap regime has a computable physical order cap if **one atom of largest logical order** becomes degree-bounded after deleting at most h sites. There is no residual connectivity hypothesis. For a single exception, an atom of largest **circumference** also suffices. Those two scales must stay distinct.

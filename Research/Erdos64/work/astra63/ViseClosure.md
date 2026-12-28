@@ -1,5 +1,13 @@
 # Operation Vise · live proof dependencies
 
+## Circumference bound with no fixed proportional slope
+
+**28 December UTC.** Under the earlier comparison and graph inputs, [the recursive theorem](recursive_width_bound.md) now excludes an unbounded sequence of full private body derivations in the following case. Every nonbare slot throughout supplies an independent interval \([l,u]\) with \(u\ge2l+1\), and some atom with a fixed positive fraction of the maximum opened logical circumference has bounded logical degree. No bound is needed on degrees inside that atom's physical slots, or in the other logical atoms. The finite circumference bound in this class implies a bound on the root body's physical order by the separate bounded-skeleton theorem.
+
+[Uniqueness of a visible line](visible_line_transfer.md), [one end and the exterior components](score_line_closure.md) and [the exact tile sum](true_tiles.md) close the growing argument on the same scored rim. [The independent audit](bounded_assembly_audit.md) includes the all-bare parity branch. This is written mathematics with upstream computer-assisted dependencies. It has no new Lean certificate and the bound is unevaluated.
+
+The main unresolved case on this route requires **unbounded degrees at every comparable-circumference atom**. Removing that exception still leaves the finite question. A first failure at a fixed test need not authorize a comparison on an unverified substitute of larger order. The recursive interval hypothesis itself requires a licensed reduction, and no argument here rules out a single finite least graph.
+
 ## Actual maximum prices without any degree hypothesis
 
 **28 December UTC.** A [purely topological bound](terminal_few_lengths.md) now controls the longest path with a prescribed terminal pair and no interior terminals, when all pairwise length counts and the terminal count are bounded and nonterminal sets have at least three exterior neighbors. At a first price crossing the whole cheap reference path is the terminal set. [Two groups of independent options](degree_free_rim.md) bound every terminal spectrum there and remove the earlier integrability condition in the descendant. Under the recursive weak slot and true order assumptions, the number of edges with actual maxima above a growing cutoff is \(o(M)\) on **any** circuit of at most M links in the hierarchy bounded by opened circumference M. The normalization is M throughout.

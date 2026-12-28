@@ -1,0 +1,2 @@
+Tile arithmetic {'bare_even': 450, 'strict_hits': 855, 'parity_fill': 450, 'unit': 450}
+Restored rim cuts {'rim_touched': 75, 'nonrim_touched': 31, 'nonempty_families': 106, 'returns': 433}

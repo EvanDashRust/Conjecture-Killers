@@ -1,0 +1,3 @@
+step, bare, certified interval has nonnegative excess {(1, False, True): 394, (1, False, False): 6, (2, False, True): 395, (2, False, False): 5, (2, True, True): 396, (2, True, False): 4}
+damaged margin conversions 1569931
+offset checks 2516

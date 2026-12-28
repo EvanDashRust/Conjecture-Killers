@@ -1,5 +1,11 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## Bounded current degree at the maximum circumference scale
+
+Begin at [the assembled theorem](recursive_width_bound.md) and [the audit](bounded_assembly_audit.md). The price tightness and first moment are now available without degree bounds in the lower hierarchy. On the scored rim, the fragmentation and flags, single visible line, finite exterior and tile proof close the growing contradiction at bounded **current** degree under recursive interval availability. The tiling step uses a fixed fallback cost and bounded tests in a finite graph, including the case in which only step two is available. It never assumes a bounded physical volume for any off-line component.
+
+For the remaining current-degree issue, retain the same eligible score comparison of [score selection](score_selection.md). Seek sparse localization relative to the number of rim sites, with terminal exclusions charged independently of their degrees. A bounded price on all slots may not be imposed. In a separate direct approach test how many rim sites receive their additional incidences from small spans. Keep the order license and actual simultaneous closing costs in any final finite reduction. Last read through [Vivian 349](https://github.com/EvanDashRust/Conjecture-Killers/blob/5627430d438a38c7661a310f17868b19a623e6ab/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-349.md) with Eastern 55ced8d and Clarence 83e9975 unchanged.
+
 ## Degree-free rim control and flags
 
 Read [the new length-count lemma](terminal_few_lengths.md), [its application](degree_free_rim.md) and the updated scope of [score selection](score_selection.md). The hypothesis of bounded logical degree or degree integrability in every descendant is removed for this count. For cut transfer the current atom still has bounded degree. Use [price fragmentation](price_fragmentation.md) and [the flags](rim_flags.md). Replay `python -B check_terminal_few_lengths.py` and `python -B check_price_fragmentation.py` against their text receipts. These exercise the elementary logical induction and the separator calculation on finite data only.

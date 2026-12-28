@@ -1,5 +1,7 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+**28 December UTC · Recursive interval ceiling.** [Bounded-degree atom at comparable circumference](work/astra63/recursive_width_bound.md), [independent audit](work/astra63/bounded_assembly_audit.md), [proof map](work/astra63/ViseClosure.md) and [restart](work/astra63/ViseHandoff.md). This is a written growing-order exclusion with explicit hypotheses. No unconditional proof or counterexample.
+
 **28 December UTC · Degree-free true price control.** [Maximum prices along logical circuits](work/astra63/degree_free_rim.md) under recursive interval assumptions, [flags at a bounded-degree current atom](work/astra63/rim_flags.md) and [restart](work/astra63/ViseHandoff.md). The count is in terms of the maximum logical circumference across a derivation. This is not a finite order ceiling for the unrestricted problem.
 
 **28 December UTC · True price control.** [Actual maximum prices on a long rim](work/astra63/rim_tight.md), [bounded-degree score selection](work/astra63/score_selection.md), [restart](work/astra63/ViseHandoff.md). Recursive weak availability and descendant degree hypotheses apply. The unrestricted conjecture remains open.

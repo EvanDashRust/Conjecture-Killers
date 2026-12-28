@@ -1,5 +1,11 @@
 # Operation Vise · live proof dependencies
 
+## Single physical lengths and the marked region
+
+**28 December UTC.** [Two paths](power_rails.md) and [the grouped version](shared_power_rails.md) count actual terminal lengths across a cut. Unequal powers work because equality of certain routes would close a cycle at twice the larger power. The [order theorem](volume_spectrum.md) gives \(k-1=\Omega((m-1-3z)_+^2/n)\) for k lengths on a longest prescribed-end path of m edges in order \(n\le N\) with z low vertices. At fixed physical order per path edge and sparse damage this gives linear **ordinary** menus. It does not give an exact hit. When \(n/m\) is unbounded one needs a new localization or equivalent control of both the exterior components and their tree costs. [Finite controls](check_power_rails.txt) supplement the written proofs.
+
+[Vivian 328](https://github.com/EvanDashRust/Conjecture-Killers/blob/431f82fa9a5597dfc440845a8c021baf1e78f519/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-328.md) and [Vivian 329](https://github.com/EvanDashRust/Conjecture-Killers/blob/431f82fa9a5597dfc440845a8c021baf1e78f519/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-329.md) give a separate route to finite tests at fixed slot data. The latter asks for a degree-free theorem with sparse damage. The current [whole-atom theorem](fixed_slot_ceiling.md) opens one cycle. A marked region can have more damaged vertices than the length of any one reference path. The present test is to replace that path by a disjoint packing with a controlled total price and no use of artificial joins in cycles. Even a valid replacement would leave the simultaneous slot-catalogue test of Pass 329 and the final finite order exclusion.
+
 ## Fixed parameters and the remaining quantifier
 
 **28 December UTC.** [The integrated implication](fixed_slot_ceiling.md) combines [the untagged proof](overhead_completion.md) and [all tagged cases](tagged_closure.md) under the specified fixed-parameter growing preparations. It gives a bound \(B(J,\delta)\) for a rigid expansion with those data and the order-below-N license. This supersedes the pending cases in the older entries below.

@@ -1,0 +1,4 @@
+private systems, dropped, exchanges, neutral, signatures, triples
+1947 4614 8072 1808 2752 322
+shared trees, direct turns 1024 3072
+median sumsets, generating and other 169654 4406

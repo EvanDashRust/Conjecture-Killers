@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Actual terminal lengths
+
+[Single-menu theorem](work/astra63/volume_spectrum.md) · [two paths](work/astra63/power_rails.md) · [variable shared choices](work/astra63/shared_power_rails.md) · [restart and cuts](work/astra63/ViseClosure.md#single-physical-lengths-and-the-marked-region). The order ratio in the linear conclusion is physical. The marked arbitrary-degree problem in [Vivian 329](https://github.com/EvanDashRust/Conjecture-Killers/blob/431f82fa9a5597dfc440845a8c021baf1e78f519/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-329.md) is under review. The exact finite contradiction is open.
+
 ## 28 December UTC · Conditional fixed-slot ceiling
 
 [Integrated statement](work/astra63/fixed_slot_ceiling.md) · [finite gap](work/astra63/finite_scope.md) · [restart](work/astra63/ViseHandoff.md#restart-at-the-fixed-data-ceiling) · [map](work/astra63/ViseClosure.md#fixed-parameters-and-the-remaining-quantifier). The bound depends on the slot data and does not yet bound the order of an unrestricted least counterexample.

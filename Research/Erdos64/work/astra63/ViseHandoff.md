@@ -1,5 +1,9 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## Restart at single physical lengths
+
+Read [the order comparison](volume_spectrum.md), [private power joins](power_rails.md), [shared supports](shared_power_rails.md) and [the dependency map](ViseClosure.md#single-physical-lengths-and-the-marked-region). Run `python -B check_power_rails.py` for [finite checks](check_power_rails.txt). Keep the marked-region question of [Vivian 329](https://github.com/EvanDashRust/Conjecture-Killers/blob/431f82fa9a5597dfc440845a8c021baf1e78f519/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-329.md) distinct from the proof for an entire atom. The other branch heads checked with that pass were Eastern 55ced8d and Clarence 83e9975. No unrestricted proof or certified counterexample.
+
 ## Restart at the fixed-data ceiling
 
 Use [the main statement](fixed_slot_ceiling.md), [finite scope](finite_scope.md), [actual targets](ViseClosure.md#the-two-finite-targets) and the new [dependency status](ViseClosure.md#fixed-parameters-and-the-remaining-quantifier). Keep the [core and one-end review](tagged_audit.md), [finite-motif review](finite_audit.md) and [route review](untagged_route_audit.md) with the proof. Run the [ten local checks](fixed_slot_ceiling.md#reproduction) in one directory with assertions on. These do not re-prove the analytic assumptions. Do not silently extend the slot hypothesis to arbitrary ancestors.

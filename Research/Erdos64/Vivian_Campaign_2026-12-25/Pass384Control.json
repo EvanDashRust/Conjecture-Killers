@@ -1,0 +1,44 @@
+{
+  "fullRows": 1260000,
+  "fullForbidden": 809643,
+  "automatonStates": 9,
+  "table": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      4,
+      7
+    ]
+  ],
+  "bitWords": 174762,
+  "withThree": 174144,
+  "wideCornerRows": 72,
+  "fixedCornerRows": 18,
+  "cheapCornerRows": 6
+}

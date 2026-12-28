@@ -1,0 +1,13 @@
+{
+  "binaryFamilies": 2500,
+  "banks": 25436,
+  "spectrumTests": 297380,
+  "cycleTests": 2500,
+  "reservoirCases": 3937,
+  "reservoirProgressions": 3937,
+  "reservoirValues": 4078669,
+  "foldGraphs": 3000,
+  "foldedCycleWitnesses": 4038,
+  "properWitnesses": 2879,
+  "internalWitnesses": 1159
+}

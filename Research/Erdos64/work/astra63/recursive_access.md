@@ -1,0 +1,78 @@
+# High-degree access on a rim with no fixed slope
+
+This is a written consequence of the inputs of [the recursive ceiling](recursive_width_bound.md). The graph G here is the **opened logical** graph, with the incoming marker omitted. No maximum degree bound is made anywhere. Let the maximum logical circumference M in the whole actual derivation tend to infinity, require (W) throughout, and take any current atom with circumference at least \(\eta M\) for fixed \(\eta>0\). Its real body is below the [one-defect order](terminal_comparison.md#exact-reduction) N. Let A be the sites of one [maximum-score eligible rim](score_selection.md), \(m=|A|\).
+
+For a site set Y write \(\mu(A,Y)\) for the largest number of paths from different sites of A, ending upon first reaching Y, disjoint except for possible reuse of sites of Y as **last** vertices. Trivial starts count. Put \(H_D=\{v:\deg_G v>D\}\).
+
+**Claim.** Along every such growing sequence,
+\[
+                    \lim_{D\to\infty}\limsup_i
+                     \frac{\mu(A_i,H_D)}{m_i}>0 .                \tag{1}
+\]
+In particular along a subsequence one has either linear linkage to **distinct** sites of uniformly divergent degree, or linearly many approaches to \(o(m)\) sites with uniformly divergent multiplicity. No charge in (1) is for the physical volume of a private slot. No uniform numerical lower constant is claimed.
+
+The [old access result](high_route_access.md) used fixed circuit-cost parameters and the maximum projected physical cycle. Here the objective, scale and supplied prices are different. We reuse its finite cut lemmas. This extension does not assume a fixed proportional interval surplus or a bound on the ratio \(|G|/m\).
+
+## Reduction to vanishing access
+
+The [score estimate](score_selection.md#an-artificial-score-with-a-finite-uniform-bill) gives \(m=\Theta_\eta(M)\), total score \(S=O_\eta(m)\) without a degree hypothesis. A bare atom of this scale is impossible by [embedded loss](embedded_loss.md). Every comparison below also works with the following variant. Give each edge with actual maximum \(p>T=\lfloor M^{1/4}\rfloor\) a common positive integer score R, provided
+\[
+               R\max_Q |\{e\in E(Q):p_e>T\}|=o(M),               \tag{2}
+\]
+over all simple circuits Q, leaving other scores equal to p. One can take \(R\to\infty\) slowly by [degree-free rim control](degree_free_rim.md), choosing a worst Q at each index. For example in the notation \(b=\max_Q|\{e\in E(Q):p_e>T\}|\) take \(R=\max(1,\lfloor\sqrt{M/(1+b)}\rfloor)\). This changes the uniform upper bound on each circuit score by at most \(o(M)\) and keeps all bounded true prices exact eventually. It forces every divergent actual maximum to have divergent score.
+
+Suppose (1) fails. Then \(\mu(A,H_{D_i})=o(m)\) for **every** \(D_i\to\infty\), however slowly. For every C,
+\[
+                \mu(A,C)\le (D+1)|C|+\mu(A,H_D).                \tag{3}
+\]
+Indeed the nontrivial paths terminating at a low site consume distinct final neighbors there. Thus sets of \(o(m)\) sites have access \(o(m)\), and for \(|C|\le\alpha m+o(m)\) the normalized access has upper limit tending to zero with \(\alpha\).
+
+For every fixed r the maximum original degree in the r-ball about a uniform site of A is tight. The case \(r=0\) uses trivial paths. Inductively discard an arbitrarily small fraction of roots whose \((r-1)\)-balls contain a degree above a fixed L. If a positive fraction of the remaining roots see \(H_D\) at distance r for arbitrarily large D, take one shortest approach from each. Up to the last site they use only sites of degree at most L. Each such prefix meets only a bounded number of other prefixes, since their starts are at distance at most \(2r\) in the subgraph on degrees at most L. Greedy thinning contradicts vanishing access, using \(D>L\). This proves tightness of all fixed ball orders as well.
+
+## Remote-return test without a degree bound
+
+We prove that the maximum number of vertex-disjoint A-ears reaching distance at least r from A is \(o(m)\) whenever \(r\to\infty\). All distances count logical edges. Assume instead a family of at least \(\rho m\) such ears for fixed \(\rho>0\).
+
+For every fixed integer \(D\ge3\) there exist a positive \(\tau(D)\le1\), a threshold \(n(D)\) and a finite \(k(D)\) such that a subgraph with maximum degree at most D, order \(n\ge n(D)\), and at most \(\tau(D)n\) sites marked for lost incidences or marker ends contains a nonbare edge on a simple cycle of length at most \(k(D)\). Pad the marks to three. Otherwise take a sequence with \(n\to\infty\), damage \(o(n)\) and the shortest such cycle tending to infinity. The [local incidence theorem](polynomial_groups.md#consequences-for-sparse-damage) applies at fixed D. The [bare loss](embedded_loss.md) estimate on the subgraph of bare edges with every nonbare endpoint also marked forces a positive fraction of endpoints of nonbare edges. A typical one has at least three incidences in a single group generated by bounded cycles, so a short cycle through a nonbare edge exists. Here one takes the group cutoff making the exceptional fraction smaller than the endpoint fraction. All unmarked sets in these applications retain their full stars in G.
+
+At stage j take \(D=j+3,\ k=k(D)\), and use \(H=H_D\). A vertex-capacity cut off H of size at most \(\mu(A,H)\) separates all remaining starts outside H from H. Give unit capacity to sites outside H and unbounded capacity at the targets, using starts outside H. Add the two marker ends outside H to the cut \(C_0\). In \(G-(H\cup C_0)\) keep the components reaching surviving starts, obtaining F. No site of F has a neighbor in H. Only \(\mu(A,H)+|C_0|\) of the disjoint ears can be lost. Indeed every ear meeting H gives an approach to H. Every site of A still in F is a surviving start.
+
+Use as candidates in F all cycles of order at most k containing a nonbare edge and lying at F-distance at least b from its starts. For fixed k and \(b\to\infty\), the maximum number of disjoint such cycles jointly linked by three disjoint paths each to distinct starts is \(o(m)\), uniformly in the deletion just made. Use [private-link thinning](patch_fans.md#private-links-and-parity) with loss bounded in k. Trim at first A hits, then at last hits of the respective cycle. All the links have score at least b. On each cycle use the [choice of arcs](score_selection.md#remote-excursions-are-sparse) according to whether its score exceeds \(2k\). This gives the single-rim [tripod estimate](logical_fans.md#the-finite-counting-input) on the original G. Each improvement is eligible, since it uses a chosen path with a nonbare edge. The constant may depend on k, and the resulting normalized bound tends to zero with b. No degree bound on G enters this estimate.
+
+For each j first take b at least j large enough and the index sufficiently late that the maximum count times k is at most \(m/j\). Choose stages tending to infinity sufficiently slowly so
+\[
+  (D+1)^{b+4}/r=o(\tau(D)),\qquad mr\ge 10 n(D)/\rho .
+\]
+This is possible because for each fixed stage all required bounds are finite, the tripod bound has \(S=O_\eta(m)\), and \(r,m\to\infty\). Along this choice \(|C_0|=o(m)\) by the assumed vanishing limit. No prescribed rate of decrease of \(\mu(A,H_D)/m\) in D was needed.
+
+Take X to be the starts on patches in a maximum packing, three per patch. Every candidate P disjoint from the packing has ordinary linkage at most \(|X|+2\) from \(X\cup V(P)\) to the starts on A by [augmentation](patch_fans.md#what-a-maximal-packing-covers). The [simultaneous separator](r2.md#the-return-core-and-a-separator-lemma) with allowance two costs \(O(|X|)\) sites. Add it and all packed patches to \(C_0\) to give C of order \(o(m)\), always outside H. Every surviving whole candidate has ordinary linkage at most two to surviving A sites.
+
+Use the [cut around joints and two-contact sets](high_route_access.md#a-cut-around-joints-and-two-contact-sets), including both poles at each maximal two-contact set. Its proof needs only the intact three-neighbor condition away from the marker, the absence of contact with H and at least three remaining starts. Its bound (4) and (3) here give a further cut of \(o(m)\) sites in F. The union U of remaining components reaching A lies in the return core before this further cut and misses all open two-contact sets of that core. Hence U contains no whole candidate. Indeed, if it contained one, separate that candidate from the starts in the core by at most two vertices. At least one candidate vertex survives. The union of components meeting its surviving vertices lies off the starts, with at most two outside neighbors. It is contained in a maximal open two-contact set, impossible.
+
+All but \(o(m)\) of the ears still survive, so \(|U|\ge\rho mr/2\) eventually. Every outside neighbor lies in C or the further cut and has degree at most D in G. Delete also from U the F-ball of radius b around the original F starts. Counting losses and their immediate neighbors costs \(O((D+1)^{b+3}m)\), including incidence losses from the earlier cuts. The remaining order exceeds \(n(D)\) and the damage is below its \(\tau(D)\) allowance. The bounded-degree test therefore gives a candidate in U, a contradiction.
+
+## Localization and flags
+
+Fix a small \(\alpha>0\). The preceding conclusion gives a **fixed** r with at most \(\alpha m\) disjoint ears reaching distance r eventually. Otherwise choose offending indices with r increasing. Use [Thomas and Yoo, Corollary 2.1](https://arxiv.org/pdf/2009.12230v2#page=3), with the far set as the second color. At most \(2\alpha m\) sites meet all these ears. Also fix a D with \(\mu(A,H_D)\le 2\alpha m\) eventually.
+
+With \(H=H_D\) take the first cut to H again, adding the transversal and both marker ends outside H. This costs at most \(4\alpha m+2\) in total. Repeat the cut around joints, this time without requiring the poles. By (3) the [small-boundary calculation](high_route_access.md#small-boundary-sets-around-the-logical-path) gives a region U such that
+\[
+     |A-U|+|\partial_G U|\le\beta(\alpha)m+o(m),\qquad
+     |U|\le C_\alpha m,\qquad \beta(\alpha)\longrightarrow0.     \tag{4}
+\]
+Here the boundary is **outside** U. All sites of U and its boundary have degree at most D. For the order bound, every site in the return core before the last cut is a start or on an ear between surviving starts, missing all deleted rim sites. Thus its original distance to A is less than r. Follow an original shortest path until first hitting A or the first cut. No site of H can occur earlier or at that hit since the retained components had no adjacency to H. Counting bounded balls in the low-degree graph suffices.
+
+Take the graph on U and its outside boundary, marking that boundary and padding to three. All other stars are intact. Apply [price fragmentation](price_fragmentation.md) with the **absolute** coefficient \(6A_0+1\) from the embedded bare loss constant \(A_0\). Its piece bound may depend on D. For an error \(b'>0\) first choose \(\alpha\) so \((6A_0+4)\beta(\alpha)<b'/2\), then the fragmentation tolerance so its product with \(C_\alpha+2\) is below \(b'/3\). Flag in G the fragmentation deletions, the boundary, the padding and every omitted rim site. At most \(b'm\) flags suffice eventually. Every clear component reaching a clear rim site lies in a bounded piece because leaving U requires a flagged boundary site. This argument charges boundary **sites**, even if they have many incident edges.
+
+## Completing the contradiction
+
+These flags give all the conclusions of [rim flags](rim_flags.md#return-the-flags-to-the-original-graph) as follows.
+
+* Take joint marked local limits at uniform rim sites for countably many flag levels tending to zero, using the fixed-radius tightness above. The probability of seeing a flag at radius l when the doubled ball has order at most B is at most \(Bb'+o(1)\), by counting from a flag. Likewise original marker ends disappear, giving the finite-set three-neighbor property. A positive density of any fixed bounded witnesses can be thinned to a positive density with disjoint supports by imposing a doubled-ball cutoff first.
+* For mass transport between line sites truncate both endpoint balls at a fixed order for a fixed inspection radius, using the same symmetric restriction in both sums. Finite double counting transfers, and these restrictions exhaust a locally finite limit. Use the [two-level argument](fragment_m.md#the-two-level-use-at-a-line-root) for at most two ends and the normalized flag budget. It requires exactly this local tightness and finite count of flags.
+* The line price moment, lower sum apart from at most six edges, and finite chosen prices on all ears now follow as in [the recursive ceiling](recursive_width_bound.md#proof-of-the-circumference-bound). The thinning in [rim ears](rim_ears.md#conditional-local-conclusion) uses the doubled-ball cutoff. The [one-line transfer](visible_line_transfer.md) assumes local finiteness. For [rerouting to prove actual optimality](score_selection.md#local-prices-and-optimality) use the same cutoff again, imposing also the bound on the line span there before thinning. The argument giving [one end and finite exterior components](score_line_closure.md) uses the fixed-degree truncation in the sparse-feet selection.
+* In [true tiles](true_tiles.md#make-a-bounded-local-test-before-going-back), impose an order cutoff H on the entire inspected graph of retained components for each k and use the fallback if the cutoff fails. Take increasing H, using also the previous price and component cutoffs. One can equivalently accept any supported collection of whole components with total order at most H, taking the best permitted gain. Inspect all feet and all required incidences. Every limiting full tile is finite, hence the same pointwise limit and Fatou estimate apply. At fixed cutoffs the tests are bounded local functions, with route prices bounded, for example, by \(H(H+k+1)\) when each used price is at most H. The finite switches of positive probability can again be thinned using bounded doubled balls. The tiling, parity and physical realization argument then gives a simple dyadic cycle.
+
+This contradicts the comparison setting and proves (1). The stated alternatives follow by choosing increasing cutoffs with access at least a fixed positive fraction on a subsequence. For a nontrivial path start at its last A hit **strictly before** the terminal, keeping distinct starts. Keep trivial paths separately. If there are linearly many distinct targets take one per target. Otherwise discard targets with multiplicity below a sufficiently slowly divergent bound, losing \(o(m)\) approaches. This includes any trivial path if it is the only one at its target. One may discard **all** trivial paths in this second case.
+
+The original order hypothesis is essential for the cited comparisons. The conclusion concerns hypothetical growing derivations. Even on these it leaves a repeated-target alternative, and it gives no positive lower bound for ordinary disjoint linkage to distinct high sites on its own. It supplies no finite threshold at a single least counterexample.

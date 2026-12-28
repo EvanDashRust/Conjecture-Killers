@@ -1,5 +1,11 @@
 # Operation Vise · live proof dependencies
 
+## Access at the weak interval threshold
+
+[Recursive access](recursive_access.md) removes the fixed circuit-cost slope from the old high-degree access implication. On an eligible maximum-score rim with \(m=\Theta(M)\), vanishing access to high sites, **allowing reuse only at the final target**, would give tight neighborhoods, sparse cuts, and the same impossible tile surplus as in the [bounded-degree assembly](recursive_width_bound.md). This uses (W) below N throughout. A slowly growing score on the exceptional true maxima is allowed while retaining a linear score budget.
+
+To rule out the growing sequence by this route one must exclude **both** a linear linkage to distinct high sites and a linear number of approaches concentrated on a sublinear set. In the latter case a repeated target can itself be on the rim. Inserting two arms through that target while keeping a rim arc already containing it is invalid. The argument uses the successive upper limit and does not furnish a numerical constant uniform in the sequence. Neither growth nor a finite check of all smaller singletons follows from the structural result.
+
 ## Circumference bound with no fixed proportional slope
 
 **28 December UTC.** Under the earlier comparison and graph inputs, [the recursive theorem](recursive_width_bound.md) now excludes an unbounded sequence of full private body derivations in the following case. Every nonbare slot throughout supplies an independent interval \([l,u]\) with \(u\ge2l+1\), and some atom with a fixed positive fraction of the maximum opened logical circumference has bounded logical degree. No bound is needed on degrees inside that atom's physical slots, or in the other logical atoms. The finite circumference bound in this class implies a bound on the root body's physical order by the separate bounded-skeleton theorem.

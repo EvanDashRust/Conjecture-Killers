@@ -1,5 +1,13 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## High sites at arbitrary current degree
+
+Read [the new implication](recursive_access.md) with the [assembly](recursive_width_bound.md). The key cut costs the number of independent approaches with repeated terminal sites allowed. It is charged before the degree cutoff affects the fragmentation constants. The proof now permits scoring a slot whose true maximum escapes the cutoff by a slowly diverging penalty. The remaining question is which high sites can receive a linear family of such approaches. Keep the distinction between logical length, comparison score and actual price.
+
+For the finite separator and transfer checks use `python -B check_high_route.py`, `check_price_fragmentation.py`, `check_tile_flags.py` and `check_true_tiles.py` with their corresponding receipts. All four have been replayed. These verify specific finite steps. The argument on growing sequences remains a written proof under earlier inputs.
+
+Reviewed [Vivian 350](https://github.com/EvanDashRust/Conjecture-Killers/blob/0a6588eaf8554c1e160e403e456ed9fddaf27920/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-350.md) on main at 0a6588e, with Eastern 55ced8d and Clarence 83e9975 unchanged. Its virtual-star proof assumes genuine weak intervals on the proper pair menus and positive triangle coordinates. Investigate replacing lower-price coordinates by residuals on a tree, auditing paths that use more than one turn in the same region. No assumption on unspecified proper pair menus is licensed.
+
 ## Bounded current degree at the maximum circumference scale
 
 Begin at [the assembled theorem](recursive_width_bound.md) and [the audit](bounded_assembly_audit.md). The price tightness and first moment are now available without degree bounds in the lower hierarchy. On the scored rim, the fragmentation and flags, single visible line, finite exterior and tile proof close the growing contradiction at bounded **current** degree under recursive interval availability. The tiling step uses a fixed fallback cost and bounded tests in a finite graph, including the case in which only step two is available. It never assumes a bounded physical volume for any off-line component.

@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Access at weak recursive intervals
+
+[The growing implication](work/astra63/recursive_access.md) forces a positive successive upper limit for access from the chosen rim to high logical degree under the recursive unit-surplus assumption. Repetition at target sites is allowed. The [handoff](work/astra63/ViseHandoff.md) records the distinct-target and repeated-target gaps and the independent proper-pair direction. This is conditional written work, without a numerical threshold or unrestricted conclusion.
+
 **28 December UTC · Recursive interval ceiling.** [Bounded-degree atom at comparable circumference](work/astra63/recursive_width_bound.md), [independent audit](work/astra63/bounded_assembly_audit.md), [proof map](work/astra63/ViseClosure.md) and [restart](work/astra63/ViseHandoff.md). This is a written growing-order exclusion with explicit hypotheses. No unconditional proof or counterexample.
 
 **28 December UTC · Degree-free true price control.** [Maximum prices along logical circuits](work/astra63/degree_free_rim.md) under recursive interval assumptions, [flags at a bounded-degree current atom](work/astra63/rim_flags.md) and [restart](work/astra63/ViseHandoff.md). The count is in terms of the maximum logical circumference across a derivation. This is not a finite order ceiling for the unrestricted problem.

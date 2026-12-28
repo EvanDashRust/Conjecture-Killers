@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 340 gives uniform power compression by repairing missing-pair parity, closing the eligible ten-site four-pole partition and excluding a smaller core in its connector bank. Unrestricted ceiling still open.
+**Status: OPEN.** Pass 341 gives the disconnected-exterior deficit/induced-cycle law and effective upper order formulas for three-boundary bare-component bodies and a genuine four-boundary subclass. Unrestricted ceiling still open.
 
+- [Pass 341 disconnected exterior and bounded-boundary ceilings](Pass-341.md), [controls](Pass341Control.js), [results](Pass341Control.json).
 - [Pass 340 matching-deficit power compression and new multipole exclusion](Pass-340.md), [controls](Pass340Control.js), [results](Pass340Control.json).
 - [Pass 339 expensive-slot barriers and exact tight-cycle scales](Pass-339.md), [controls](Pass339Control.js), [results](Pass339Control.json).
 - [Pass 338 marker-independent dual budget and physical shore supply](Pass-338.md), [controls](Pass338Control.js), [results](Pass338Control.json).

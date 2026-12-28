@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 346 shows that a single wide outlier forces a different hidden large-radius slot and a giant missing price interval. Unrestricted ceiling still open.
+**Status: OPEN.** Pass 347 localizes a huge missing price interval to an actual minimum-price cycle switch within a bounded number of physical body levels. Mabel strengthens no-price-cutoff logical packing. Unrestricted ceiling still open.
 
+- [Pass 347 exact gap descent and shallow minimum-price cycle witness](Pass-347.md), [controls](Pass347Control.js), [results](Pass347Control.json).
 - [Pass 346 singleton outlier hidden-radius and forbidden-middle transfer](Pass-346.md), [controls](Pass346Control.js), [results](Pass346Control.json).
 - [Pass 345 marker-localized band obstruction and one-outlier bound](Pass-345.md), [controls](Pass345Control.js), [results](Pass345Control.json).
 - [Pass 344 intrinsic metric-volume and localized exterior tests](Pass-344.md), [controls](Pass344Control.js), [results](Pass344Control.json).

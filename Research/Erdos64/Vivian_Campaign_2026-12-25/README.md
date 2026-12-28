@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 310 localizes broad unused varying returns at finitely many exceptional contact sites/components; narrow returns are exact away from their single anchor, and fixed all-pairs-variable patches cap old W prices. Pass 309 handles exact-link overhead for d>2, d≠4; modulus-four linear overhead and tagged finite cells remain. Unrestricted vertex ceiling open. Eastern written 1448/775; full Lean 17/9.
+**Status: OPEN.** Pass 311 excludes paid-fold failures across variable turns in tagged finite-block laws; varying two-pole pieces require a live interior or unpaid contact, and paid variable cycle blocks at g>2 reduce to alternating unbounded W1 tags at modulus four. Passes 309–310 address untagged strip overhead except modulus four. Global transfer and unrestricted vertex ceiling open. Eastern written 1448/775; full Lean 17/9.
 
+- [Pass 311 paid folds across variable turns and the residual tagged cycle](Pass-311.md), [controls](Pass311Control.js), [results](Pass311Control.json).
 - [Pass 310 three-contact exchanges, exact returns and local W caps](Pass-310.md), [controls](Pass310Control.js), [results](Pass310Control.json).
 - [Pass 309 exact-link overhead outside the two-edge W obstruction](Pass-309.md), [controls](Pass309Control.js), [results](Pass309Control.json).
 - [Pass 308 finite-price marked core and stationary price budget](Pass-308.md), [controls](Pass308Control.js).

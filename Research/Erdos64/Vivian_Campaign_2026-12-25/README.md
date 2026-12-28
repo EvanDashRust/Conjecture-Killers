@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 343 strengthens Mabel’s new exterior theorem with polynomial circumference-only band additivity and simultaneous long-turn label obligations. Unrestricted ceiling still open.
+**Status: OPEN.** Pass 344 transfers Mabel’s unit-volume theorem to intrinsic logical metric support and localizes wide-link pressure to responsible components. Unrestricted ceiling still open.
 
+- [Pass 344 intrinsic metric-volume and localized exterior tests](Pass-344.md), [controls](Pass344Control.js), [results](Pass344Control.json).
 - [Pass 343 circumference-only band additivity and simultaneous obligations](Pass-343.md), [controls](Pass343Control.js), [results](Pass343Control.json).
 - [Pass 342 parity-active socket trees and degree-free ceiling](Pass-342.md), [controls](Pass342Control.js), [results](Pass342Control.json).
 - [Pass 341 disconnected exterior and bounded-boundary ceilings](Pass-341.md), [controls](Pass341Control.js), [results](Pass341Control.json).

@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Mabel's returned-exit theorem includes a real compatible outside interval of bounded signed cost. Pass 361 proves all-private-excursion span and offered-price tightness, logarithmic high-gap counts and high-arm tightness under that return budget. Unrestricted ceiling remains open.
+**Status: OPEN.** Mabel gives a compatible return at distant physical exits. Pass 362 computes the exact optional-return spectrum for every disjoint bank by interval scheduling and bounds clean tree contact mass by the actual next-power headroom. Unrestricted ceiling remains open.
 
+- [Pass 362 exact optional spectrum and phase-contact obstruction](Pass-362.md), [controls](Pass362Control.js), [results](Pass362Control.json).
 - [Pass 361 all-private geodesic span and price tightness](Pass-361.md), [controls](Pass361Control.js), [results](Pass361Control.json).
 - [Pass 360 unbounded-span banks, optional returns and physical price concentration](Pass-360.md), [controls](Pass360Control.js), [results](Pass360Control.json).
 - [Pass 359 far geodesic paired-power rule and proportional interval bank](Pass-359.md), [controls](Pass359Control.js), [results](Pass359Control.json).

@@ -1,5 +1,9 @@
 # Operation Vise · live proof dependencies
 
+## Review correction for be214af
+
+Use the [four-contact review](four_contact_review.md) with the latest turn and cut proofs. [Positive crossing](positive_cross.md) now expressly allows both targets full. This is needed for two nonadjacent bivalents on the same side. The disconnected-deletion case is impossible for two full targets because both components would need another bivalent. [The one-active calculation](single_cut_coverage.md) counts four omitted logical directions and at most four units of truncated degree deficit. An identification can cost more physical edges. Neither correction changes the numerical conclusions. Reviewed [Vivian 373](https://github.com/EvanDashRust/Conjecture-Killers/blob/47b77668dca41f575ddf04e209096417f1fb3aff/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-373.md) on the independent marked-switch alternative.
+
 ## From prescribed starts to cuts with one active crossing
 
 [Row gains](row_gain.md) and [prescribed starts](prescribed_turn.md) now force a nonnegative turn for every input at a four-contact region. They use two different terminal offsets for minimum and maximum calculations. [Positive crossing](positive_cross.md) gives a strict gain somewhere in the 2-connected case. See also the [earlier transport audit](four_start_audit.md) and the [classification at repeated contacts and cut vertices](any_double_cuts.md).

@@ -10,7 +10,7 @@ The input results include computer-assisted detour estimates. This proof does no
 
 Assume to the contrary that every crossing satisfies \(M\le2d\). Write \(x,x'\) on one side and \(y_0,y_1\) on the other. Throughout an individual argument x is bivalent. Call \(x'\) the spare only if it is bivalent. We can exchange sides. We run the fixed-start argument only when **at least one** of the following holds.
 * The other site \(x'\) is full.
-* Both targets are bivalent.
+* Both targets are bivalent or both are full.
 * \(x,x'\) are adjacent.
 
 These choices suffice for the final case split. This restriction keeps a possible high target from being used twice in the first deletion comparison.
@@ -21,7 +21,7 @@ Fix \(y=y_j\). Crossing distance one is impossible. Every vertex lies on an x,y 
 
 Suppose deleting x,y disconnects X. There are exactly two components, each meeting both ends and receiving exactly one x edge. With its edges to x,y each is a chain of blocks between them. Indeed a part off that chain has only one attachment in X. A chain with no interior bivalent has maximum at least twice its minimum plus one, by the [ordinary three-edge theorem](full_third.md) on each nonbridge block. There is at least one such block, and at most one more bridge than nonbridge blocks. Hence both components must contain a further bivalent, one in each.
 
-In particular \(x'\) is bivalent. If y is high we now have \(x,x'\) adjacent by the restriction above.
+In particular \(x'\) and the target other than y are bivalent. Thus the case of two full targets never reaches this branch. If y is high we now have \(x,x'\) adjacent by the restriction above.
 
 Take the chain C containing \(z=x'\). Put \(D=d(x,y)\) and let its through minimum be \(D_C\). On either chain the through maximum is at least twice minimum minus two, and equality requires a two-edge path or a single block with the spare off its ends between two leaf edges. For this count a nonbridge block containing the spare off its ends contributes at least zero, and a spare junction between bridges permits at most one extra bridge. This is the [one-spare private-piece count](four_bivalent_equality.md#private-pieces-and-the-alternatives-before-the-chain). Thus \(D_C\in\{D,D+1\}\). Also the x,z maximum in C is at least twice its distance s **in C** minus one. To see this, on the initial block chain to z every nonbridge block contributes at least three to maximum minus twice minimum except possibly the last block if z is internal to an original block. That block contributes at least zero by [one spare](spare_detour.md), allowing the unused exit as the spare. The x end may have a bridge. There are no successive bridges before reaching z, since the only possible such junction is z itself.
 

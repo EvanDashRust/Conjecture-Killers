@@ -1,5 +1,7 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+**Four-contact audit.** See [the two corrections to be214af](work/astra63/four_contact_review.md). Use the updated full-target choice and the bound on truncated loss, not an upper bound on the number of physical edges omitted.
+
 ## 28 December UTC · One active crossing per cut
 
 [Updated cut and turn results](work/astra63/ViseHandoff.md). A family of marker cuts with just one nonbare option on each now pays for [an early gap or coverage](work/astra63/single_cut_coverage.md), without a no-hit assumption. [Two double cuts already suffice](work/astra63/cut_continuation.md) for the stronger test. The passage may still have additional defects. Last synchronization through Vivian 372.

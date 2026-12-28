@@ -1,0 +1,22 @@
+{
+  "arithmetic": {
+    "rows": 1524003,
+    "phase": 5686503,
+    "insideOnly": 12190689,
+    "bridgeOnly": 286,
+    "extBound": 22
+  },
+  "rank": {
+    "graphs": 1000,
+    "pathsCount": 24744,
+    "cyclesCount": 56185,
+    "subspaces": 12000,
+    "eligible": 10312,
+    "full": 1688,
+    "pivots": 20604,
+    "chargeChecks": 10312,
+    "costSaving": 4963,
+    "spareDeletion": 1052
+  },
+  "mabelRowEquivalences": 44408
+}

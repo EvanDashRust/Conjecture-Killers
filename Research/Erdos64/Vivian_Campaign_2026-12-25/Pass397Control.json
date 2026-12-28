@@ -1,0 +1,22 @@
+{
+  "generatorRows": 2656,
+  "maxChosen": 17,
+  "orderedRows": 1000,
+  "projectionRows": 0,
+  "costRows": 1000,
+  "pendantGraphs": 16000,
+  "pendantPairs": 198,
+  "markedCharges": 1009,
+  "darkRows": 5000,
+  "darkDirections": 7898,
+  "rootOrientations": 717198,
+  "weightedDarkRows": 5000,
+  "prefixRows": 3000,
+  "prefixEscapes": 11462,
+  "periodRows": 3000,
+  "paidBanks": 456,
+  "paidPatches": 42440,
+  "cheapBaseline": 53663,
+  "privateStarFixtures": 1000,
+  "oddRepair": 5000
+}

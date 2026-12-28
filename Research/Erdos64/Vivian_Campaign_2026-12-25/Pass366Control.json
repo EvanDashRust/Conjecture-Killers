@@ -1,0 +1,14 @@
+{
+  "shellCases": 2535360,
+  "missed": 55881,
+  "parallelCases": 260100,
+  "parityRejects": 130050,
+  "equalResidueCycles": 14000,
+  "overlapCases": 11922,
+  "overlapSurvivors": 90,
+  "unequalSurvivors": 45,
+  "chainCases": 6000,
+  "candidateCenters": 940821,
+  "packedTriples": 363269,
+  "extremalConstants": 99999
+}

@@ -1,0 +1,13 @@
+{
+  "graphs": 376,
+  "cycles": 1128,
+  "capTests": 2988,
+  "cutTests": 2988,
+  "flowTests": 2988,
+  "unmarkedStars": 4312,
+  "markedCharges": 2988,
+  "blockTests": 2988,
+  "bridgedHighRim": 1861,
+  "zeroPaths": 4789,
+  "status": "passed"
+}

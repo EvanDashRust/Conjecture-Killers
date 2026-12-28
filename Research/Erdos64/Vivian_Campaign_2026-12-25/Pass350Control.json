@@ -1,0 +1,15 @@
+{
+  "triples": 2931803,
+  "positive": 458081,
+  "large": 235987,
+  "half": 118872,
+  "integer": 117115,
+  "cheap": 7530,
+  "balanced": 228457,
+  "menuChecks": 707961,
+  "starGraphs": 10000,
+  "exceptionalStars": 10000,
+  "exceptionalArms": 20000,
+  "stubPartnerExclusions": 47582,
+  "status": "passed"
+}

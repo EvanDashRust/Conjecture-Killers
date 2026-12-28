@@ -1,0 +1,239 @@
+{
+  "physical": {
+    "fixtures": 350,
+    "verifiedRings": 1719,
+    "simpleCycles": 13758,
+    "excludedDuplicatedUnit": 25
+  },
+  "compatibility": {
+    "catalogues": 250,
+    "subsetsCompared": 1470,
+    "compatible": 802
+  },
+  "orderBudget": {
+    "cases": 1500,
+    "rankChecks": 112032,
+    "subsetChecks": 6684,
+    "globalChecks": 19732
+  },
+  "strictRelaxation": {
+    "A": [
+      6,
+      7,
+      8,
+      16,
+      17,
+      18
+    ],
+    "B": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      25,
+      31,
+      33,
+      36,
+      41,
+      43,
+      47,
+      52,
+      57,
+      62,
+      64,
+      65
+    ],
+    "J": 77,
+    "delta": "1/10",
+    "K": 2,
+    "aRows": [
+      {
+        "k": 1,
+        "min": 6,
+        "max": 18,
+        "size": 6,
+        "p": 20,
+        "e": -6,
+        "complete": false
+      },
+      {
+        "k": 2,
+        "min": 12,
+        "max": 36,
+        "size": 15,
+        "p": 39,
+        "e": -11,
+        "complete": false
+      },
+      {
+        "k": 3,
+        "min": 18,
+        "max": 54,
+        "size": 28,
+        "p": 58,
+        "e": -16,
+        "complete": false
+      },
+      {
+        "k": 4,
+        "min": 24,
+        "max": 72,
+        "size": 45,
+        "p": 77,
+        "e": -21,
+        "complete": false
+      },
+      {
+        "k": 5,
+        "min": 30,
+        "max": 90,
+        "size": 61,
+        "p": 96,
+        "e": 24,
+        "complete": true
+      }
+    ],
+    "bRows": [
+      {
+        "k": 1,
+        "min": 16,
+        "max": 65,
+        "size": 18,
+        "p": 67,
+        "e": -13,
+        "complete": false
+      },
+      {
+        "k": 2,
+        "min": 32,
+        "max": 130,
+        "size": 89,
+        "p": 133,
+        "e": 23,
+        "complete": false
+      },
+      {
+        "k": 3,
+        "min": 48,
+        "max": 195,
+        "size": 148,
+        "p": 199,
+        "e": 95,
+        "complete": true
+      }
+    ],
+    "mixed": {
+      "S": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        57,
+        58,
+        59,
+        60,
+        61,
+        63,
+        64,
+        65,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "missingRingCost": 2,
+      "slotMax": 86,
+      "intervalExcess": -18
+    }
+  },
+  "localRankExample": {
+    "L": [
+      6,
+      14,
+      18,
+      31,
+      32,
+      34,
+      39
+    ],
+    "J": 41,
+    "delta": "1/10",
+    "missingRingCost": 3,
+    "badRepeatMax": 78,
+    "bestExcess": -12
+  },
+  "remainingObstruction": {
+    "control": [
+      6,
+      7,
+      8,
+      14,
+      15,
+      16
+    ],
+    "J": 18,
+    "delta": "1/10",
+    "badRepeatMax": 32,
+    "bestExcess": -8,
+    "ringRows": [
+      {
+        "h": 2,
+        "min": 12,
+        "max": 32,
+        "size": 15
+      },
+      {
+        "h": 3,
+        "min": 18,
+        "max": 48,
+        "size": 28
+      },
+      {
+        "h": 4,
+        "min": 24,
+        "max": 64,
+        "size": 41
+      }
+    ],
+    "allLargerRings": "full interval [6h,16h], c<=h+1"
+  }
+}

@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 334 gives an exact 50-template comparison basis, stronger than rings, and a finite count-vector budget for exceptional slots. True-slot regional empty round and complete invariant catalogue remain unevaluated; unrestricted ceiling open.
+**Status: OPEN.** Pass 335 gives exact multipole gluing with unused-port masks, a complete small 3-/4-pole census and a homogeneous small-shore compression exclusion. Mabel reduces feedback to a finite first-bad-body window. The unrestricted ceiling remains open.
 
+- [Pass 335 exact multipole gluing and small-shore scales](Pass-335.md), [controls](Pass335Control.js), [results](Pass335Control.json).
 - [Pass 334 small comparison templates and exceptional-slot packing](Pass-334.md), [controls](Pass334Control.js), [results](Pass334Control.json), [50-template basis](Pass334TemplateBasis.json).
 - [Pass 333 ring-compatibility and bounded exceptional slots](Pass-333.md), [controls](Pass333Control.js), [results](Pass333Control.json).
 - [Pass 332 finite menu-only closure grammar](Pass-332.md), [controls](Pass332Control.js), [results](Pass332Control.json).

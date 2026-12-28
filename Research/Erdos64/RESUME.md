@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Removing the initial gap assumption for a nonbare slot
+
+[Every-slot theorem](work/astra63/every_slot_return.md) and [current dependencies](work/astra63/ViseHandoff.md). Any nonbare slot at an additive first failure gives a physical geodesic with a compatible outside interval retaining the slot width. The [two marked levels](work/astra63/wide_return_slot.md) are used if the straightforward exterior is too cheap. This leaves bounded qualifying widths, the phase and contact question at the new returns, and the unrestricted cutoff open. Synchronized through Vivian 363.
+
 ## 28 December UTC · First-failure comparison in the bounded-gap regime
 
 [Restart and dependency map](work/astra63/ViseHandoff.md) with the [finite parameter audit](work/astra63/bounded_gap_cutoff.md). A deterministic price and order calculation is now available from a bound on the largest opened logical circumference across the actual weak first failure. That input remains open. The [alternative minimum](work/astra63/irreducible_singleton.md) obstructs pure subset descent and the [one-hole control](work/astra63/one_hole_obstruction.md) requires extra bivalents. Neither a large gap nor an unrestricted conclusion is assumed. Checked Vivian through Pass 362.

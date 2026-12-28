@@ -1,0 +1,4 @@
+3-connected labelled skeletons through order 6 1795
+ordered omissions 198360 by (nonbridge,bridge) [((1, 0), 165036), ((1, 1), 30024), ((2, 0), 2940), ((2, 1), 360)]
+occupied bands, low and high probes (3302, 6604, 6604)
+scale checks 35 ordered power triples 1029

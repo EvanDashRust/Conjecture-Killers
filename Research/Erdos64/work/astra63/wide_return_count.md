@@ -1,0 +1,63 @@
+# Counting with the initiating slot still present
+
+Use [the wide-slot setup](wide_return_slot.md), including \(D,K,G,R\). Suppose no retained piece gives a stopping pair at either level. The three-interval test there shows that no retained piece at level one contains two real contact leaves. We force a contradiction, keeping the two genuine markers distinct from the endpoint pair of the new gap.
+
+## Deletions
+
+Write \(T_i\) for the real contact leaves at level i, counted per region, \(p_i\) for the formal leaves, \(p_0\le2\), and put \(T=T_0>0\). In each alternating incidence tree count one compacted chain as one block node, and a center as one block node. Root the tree at a real contact. Count block depth by the number of block nodes from that root through the block, including it.
+
+At each level choose one residue of block depths modulo R minimizing total block degree there across the trees on that level. Delete just those block nodes for this test. Write \(e_i\) for the sum of their degrees. The [tree count](refined_exits.md#the-depth-cuts-and-their-cost) gives
+\[
+            e_i\le20(T_i+p_i)/R .
+\]
+Indeed the total degree of all branching nodes in a tree of l leaves is at most \(3(l-2)\). Apart from leaves and branching nodes one keeps sites only at a center incidence or a formal leaf, so at most \(6l\) site nodes suffice. The sum of block degrees is at most twice the site count. All counts use tree incidences, independent of physical volume. Each surviving tree path uses at most \(2R+1\) block nodes.
+
+At level zero trim surviving pieces to the subtree connecting their real contacts, keeping only pieces with at least two. At a retained center keep its whole physical block until taking its low hull. Mark surviving sites at lost incidences. In addition to s,t, at most \(5(e_0+p_0)\) marks suffice, with
+\[
+                 p_1\le5(e_0+p_0).
+\]
+A deleted block costs at most one mark per surviving incidence site. Any further trimmed branch has one attaching site, or attaches at a center and costs that center's incident site. It must have contained a formal leaf or the neighbor of a deleted block, since no real contact lies beyond it. Separate trimmed branches use distinct such witnesses. A discarded piece with just one real contact costs its surviving base site and needs the same sort of witness. Retain inherited marks too. Only retained marks off the new low hull matter as formal leaves for the next level. A common incidence of two retained centers is in both hulls and cannot count twice.
+
+At level one delete the residual exterior regions altogether after testing, marking their \(T_1\) contacts. There were at most \(T_1/2\) trees there. Deletion increases the number of pieces by at most the sum of the deleted degrees. All real leaves survive before discarding these regions. By the three-interval result,
+\[
+             T_1\le T_1/2+e_1,\qquad
+             T_1\le40p_1/(R-40)\le5(e_0+2).                     \tag{1}
+\]
+
+## The graph to be priced
+
+Keep all of S, the trimmed level-zero subtrees with each retained center replaced by its induced low hull, and **g**. Represent g and each remaining nonbare chain of level zero by a link with its true interval. Everything else retained is a unit edge. Call this connected graph H and write m for the number of links and z for the number of marks, including surviving original markers s,t. Then
+\[
+                  z\le22+10 e_0,\qquad m\ge1+T/2-e_0 .           \tag{2}
+\]
+For the second claim remove the chain links from each retained tree. Each unit fragment has at most one real contact. Otherwise the tree path, using short central turns between accessible exits in their low hulls, would yield a proper passage of cost at most \(2K<G\), splitting at successive real contacts if needed. In the anchored case one may use two paths via the anchor for the distance bound. Thus a tree on l real leaves requires at least \(l-1\) chain links. Before trimming there are at most \(T/2+e_0\) pieces, so the total of \(l-1\) on pieces with at least two leaves is at least T minus that number. The extra link in (2) is g.
+
+Form P from the **whole physical** X by collapsing just the chains represented by links of H, including g. P is simple since a parallel pair involving a link, even with a bare edge, would give a physical cycle interval of nonnegative excess with lower price at least three. All other edges are literal. The collapsed pieces are private, with disjoint open interiors. P is 2-connected by projecting after a vertex deletion. Every unmarked site of H retains every incidence in P. Its degree is at least three. Indeed the original s,t are marked if retained. Other sites on S have two base incidences except possibly u,v, and these have the extra link g. A site without any further direction retains all its other original incidences. A site with a further direction keeps at least one edge in that direction. Inside trees a branching site has at least three directions. A site at a center has two incident edges from that block alone, in addition to any exterior direction. Losses in shrinking a center to a hull are marked. Formal sites are marked when needed, including a site carrying an original defect with only two physical directions.
+
+**No unmarked shore of an edge cut of size at most two in H contains u or v.** Indeed its boundary is unchanged in P. It avoids s,t, so restoring st does not increase its boundary. The original 3-connected skeleton still has edge-disjoint representatives of all its edges in P with the marker restored, as we now verify.
+
+No newly compressed chain off S contains an original anchor in its interior. Its two ends separate the interior from the remaining graph. Its interior misses \(s,t,u,v\), which include at least three distinct anchors, so some one of these anchors is outside and is not an end of the chain. Deleting the two ends projects to deleting at most two sites or edges in the restored skeleton. For an end that is not an anchor delete its owning original logical edge, and for an anchor delete that site. A simple 3-connected graph stays connected under any such pair of deletions. Thus an interior anchor could still reach the indicated outside anchor by a path realized off the two ends, impossible. The same retention of anchors holds for g by definition. A traversal of any compressed chain therefore runs in just one original slot, since passing between slots requires an anchor. Choose a path per original skeleton edge, with the restored marker alone for st, and project each traversal of a collapsed chain. These paths remain edge-disjoint, proving the cut assertion.
+
+## Pricing and the damage bound
+
+Use the following comparison on H and, below, on a two-edge shore. Contract the unit components to a multigraph Q retaining all links. Each simple circuit of Q is either g alone or the path between two different contact-bearing unit fragments of **one** trimmed tree, with no contact-bearing fragment internal to that path. Indeed before identifying its contacts at S each tree contracts to a tree, and separate trees meet only at the contracted base. This includes loops and parallel pairs. Its shortest unit turn total is at most \(3K\) by the tree length bound, the short central turns, and a shortest S return. The sum of its link widths is at least \(G-2K\). For a tree passage use contact separation on an actual lift at link lowers, with at most \(2K\) fixed cost off S. The g loop has width G.
+
+All simple circuit tests lift to actual independent choices in X. Thus [whole-circuit pricing](whole_circuit_width.md) applies since \(G-2K>100(3K)\). It gives the strict lower signed test on **all** simple circuits with links. For the upper test on a simple projected circuit use [the bounded block turns](priced_light_bridges.md#prices-on-the-original-graph). Every nonbridge unit block is inside S or one low hull by the single-contact fragment condition. Its diameter is at most \(\Delta=2H_0\), since the diameter bound of either connected host passes to its blocks. Each such turn can be increased separately from a shortest one to a price at most \(6\Delta+3\) dominating the smaller of the true longest price and \(2\Delta+1\). This is below the gap between price bands for the whole link interval. The preceding power stays the same. These are exactly the upper tests needed by the [block account](metric_exterior.md#the-upper-tests-actually-needed-in-a-block), without a claim that every longest unit turn costs at most \(6\Delta+3\).
+
+For the [connected damage bound](priced_light_bridges.md#connected-case) it remains to verify that any cut of size at most two separating link ends has a mark on each side. That bound uses the strict lower comparisons and the just-described upper tests, the cut condition, degree at least three off the marks, and actual unit components avoiding dyadics below N. Its pricing step was replaced above. No bound on the order of Q is needed for the subsequent dual argument.
+
+Suppose an inclusion-minimal unmarked shore J of such a cut exists. Its boundary is unchanged in P. Thus the cut has size two with connected sides in P by bridgelessness. In particular J is connected in H. Both u and v lie outside it.
+
+* If J misses S it cannot contain a link end. At a chain end off S there are at least three edge-disjoint approaches in P to S or to s,t. For a branching site follow the distinct tree directions to real contacts or formal sites. For an incidence at a center take its own outward direction and two paths in that block to two other exit sites, then those outward directions. The two internal paths exist by the two-fan property of a 2-connected block. In the case of just two real directions the additional direction goes to a genuine boundary site, here s or t. A site which is itself marked is excluded. The approaches project through the compressed chains, private to their separate directions. All three approaches would have to cross the cut.
+* If J meets S, at least two edges of S cross. A single one would be a bridge, and every edge of S lies on a simple u,v path with both ends outside J. It follows that both crossings are in S, and the rest of each retained region lies wholly on the side of its contacts. The two inside attachment sites are distinct. Otherwise P would have a cut vertex or J would be one bivalent site. Every site and edge of \(S\cap J\) is on the restriction of a low u,v witness between these two attachments. Thus this restricted base is connected with diameter at most L. This uses only paths in it, even when the original shortest connection left J.
+
+In the second case J contains a link on a circuit of J. Indeed a link end forces its whole link inside, since only base edges cross. It cannot be g. Every retained chain lies on a tree path between two real contacts. Use a real passage through it and, if necessary, trim to consecutive contacts around the link. Close in the restricted base. All these contact paths are in J. The pricing argument just given applies afresh in J with this restricted base. Its only possible low sites are its two attachment sites. A cut there separating link ends with one side missing both sites would give a smaller unmarked shore in H by putting everything outside J on the other side. Thus the cut condition now holds in J with those sites marked. This contradicts the [two-mark consequence](priced_light_bridges.md#connected-case), since a connected graph with these strict comparisons and at most two marks has **no nonbridge link**. This excludes J.
+
+We may now use \(m\le596z\) on H. From (2) and the depth estimate,
+\[
+              T/2\le13112+5961e_0,\qquad
+                    e_0\le20(T+2)/10^9 .
+\]
+These force \(T<27000\), hence \(e_0=0\). By (1), \(p_1\le10\) then gives \(T_1=0\) by integrality. With no depth cut at level zero every physical block node belonged to the subtree of real contacts. A formal incidence need not be routed. Retaining a center with only two real directions ensures its entire block remains when its hull has no exterior. Thus no physical part is discarded and \(H=P\). Use just the two original marks s,t. The cut argument above still holds with these marks alone, since every formal site at level zero is one of s,t. But g is a nonbridge link. This is the final two-mark contradiction.
+
+This proves the stopping assertion in [the wide-slot theorem](wide_return_slot.md). Its dependencies include the written and computer-assisted site estimates, whole-circuit interpolation and the cut-dual comparison. It does not settle high prices hidden outside all chosen intervals.

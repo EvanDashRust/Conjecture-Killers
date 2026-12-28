@@ -1,0 +1,2 @@
+Double occurrence words: 1069 switches: 238575 independent-set extensions: 16999
+Abstract clique examples: 40

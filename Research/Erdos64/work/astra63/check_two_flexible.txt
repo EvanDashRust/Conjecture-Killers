@@ -1,0 +1,7 @@
+All three-segment fans: 84
+Table of rooted fans: 4 checked
+Rerouted segment choices: 108
+All signed K3,3 remainders: 256
+Three-track 2,1,1 controls: 27
+Cyclic double-occurrence words: 1069
+Noninterlacing selections and subsequent adaptive switches: 16999

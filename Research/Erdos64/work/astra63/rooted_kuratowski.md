@@ -1,0 +1,24 @@
+# Prescribing one branch of a cubic Kuratowski subdivision
+
+**Lemma.** In a finite simple cubic 3-connected nonplanar graph F, any prescribed vertex v is a branch vertex of some subdivision of \(K_{3,3}\).
+
+Use [Kuratowski's theorem](https://www.math.cmu.edu/~mradclif/teaching/228F16/Kuratowski.pdf). A subdivision S of \(K_{3,3}\) exists, since a subdivision of \(K_5\) requires degree four. Call its nine edge paths segments. All attachments of material off S are strictly internal to segments by cubicity. A bridge of S means an unused edge between S sites, or a component off S with all its edges to S and their endpoints.
+
+First, an ear between internal points p,q of two **different** segments gives a subdivision with either specified end as a branch. If the segments meet at w, remove the w,q portion on the second one, retaining the ear and smoothing w. Here p is a branch and q is bivalent. Interchange them to make q a branch. If the segments are disjoint, with branch labels \(u_1v_1,u_2v_2\) in the two classes, remove the cross segment \(u_1v_2\) and smooth its ends. Both p and q are branches in this case.
+
+Second, suppose \(v\notin S\) and three internally disjoint paths from v to S, meeting S only in their distinct last sites, hit more than one segment. If two hit one segment, reroute it between those hits through v and use the third path as the ear just described, making v a branch. For three different segments use the following four arrangements up to renaming the classes \(012\) and \(345\). Write 6,7,8 for the respective hits on the three listed segments, and 9 for v. Delete the indicated two subpaths of S, clear their unused interiors and smooth the four resulting bivalents. The classes shown have exactly all nine links of a \(K_{3,3}\).
+
+| Three segments, in order | Delete | New classes |
+| --- | --- | --- |
+| 03,04,05 | 13,24 | 678 and 059 |
+| 03,04,14 | 06,13 | 278 and 459 |
+| 03,04,15 | 06,13 | 278 and 459 |
+| 03,14,25 | 04,13 | 678 and 259 |
+
+Suppose some S avoids v. Choose such an S maximizing the size in edges of the v-bridge B. Three disjoint paths as above exist by 3-connectivity. Any single B contact is usable on a path from v and can be included in a full triple by augmentation in the vertex-split network, with S sites as sinks. If the contacts occupy several segments, a mixed triple exists. Indeed the linkable sets form a matroid by the usual unit-flow augmentation, and if no pair across a partition into two nonempty classes is linkable all elements are parallel, contradicting rank three. The same argument works for any bipartition of the contacts. More elementarily, extend one contact of the first class to a triple. If all three are in that class, augment any one available contact of the other class using only that triple as the other candidate targets. The triple itself certifies rank three on this restricted set, and augmentation retains the initial occupied sink.
+
+It remains that all B contacts lie on a single segment L. Let u,w be their extremes. Some other bridge has a path from an interior site p of the u,w interval to a site q of S outside that closed interval. Otherwise deleting u,w isolates the open interval with its attached material. There is an internal contact since B admits three paths. If q is on L, replacing the part between p,q by that bridge path still avoids v and enlarges the v-bridge, as one of its old extreme contacts leaves S. If q is on another segment, choose a v-fan meeting L on both sides of p, by the mixed-triple argument. Replace L between its two extreme fan sites through v. The unused middle fan path, the omitted stretch to p and the other bridge path to q give an ear from v to a different segment. Its open part misses the new subdivision. The first construction makes v a branch.
+
+Finally suppose no S avoids v and v is not already a branch. It is internal to one segment L. Maximize the size of the bridge B containing its third incidence over all S. A B contact on a different segment gives the first construction at once. Other contacts on both sides of v along L allow bypassing v, since B off S is connected in the multi-contact case. Thus all other contacts are on one side. Take the farthest u. The u,v interval has an interior site, since otherwise its only possible two-contact bridge is an edge duplicating an edge of F, by 3-connectivity. Again some other bridge joins its open interval at p to a site q outside the closed interval. On L beyond v this bypasses v, and on L beyond u it enlarges the same bridge at the third incidence of v. If q is on another segment, replace the u,v interval by a path of B between u,v. The old part from v to p followed by the new bridge to q gives an ear from v to another segment. This finishes the proof.
+
+The small case table can be checked without search by reading the degrees and the nine edges. check_two_flexible.py also checks all 84 placements of a three-segment fan independently.

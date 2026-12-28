@@ -1,0 +1,5 @@
+Three-segment fan table covers 84 placements
+Unit e kept, added ear outside new e segment {'adjacent': 252, 'separate': 432}
+Triangle-exit reroutes per trimmed leg {4: 2, 5: 2, 3: 2}
+Octagon control: prices [[6], [4, 5], [4, 5]] minimum bipartite deficit 6
+Six-site pole: [[3, 4], [], [3, 4]]

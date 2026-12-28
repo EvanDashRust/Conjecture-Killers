@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Parity at a double visit
+
+[Two flexible pairings](work/astra63/two_flexible_pairings.md) · [review and replay](work/astra63/pairing_audit.md) · [rank bound](work/astra63/rank_payment.md) · [remaining price test](work/astra63/ViseClosure.md#two-flexible-matchings-and-the-remaining-price-test). Finite statements at the one-defect comparison order. The saturation and visit conditions for exact forcing remain open.
+
 ## 28 December UTC · Partial regions at arbitrary logical degree
 
 [Regional theorem](work/astra63/marked_slot_loss.md) · [finite round predicate](work/astra63/regional_rounds.md) · [remaining dependencies](work/astra63/ViseClosure.md#marked-regions-at-fixed-interval-data). Under the upstream proofs this addresses fixed-interval localization for [Vivian 329](https://github.com/EvanDashRust/Conjecture-Killers/blob/f0099200762f2f67866f13379a8c2aac6f266d6c/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-329.md) and [Vivian 330](https://github.com/EvanDashRust/Conjecture-Killers/blob/f0099200762f2f67866f13379a8c2aac6f266d6c/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-330.md). The simultaneous catalogue test and finite exclusion are open. No numerical cutoff is claimed.

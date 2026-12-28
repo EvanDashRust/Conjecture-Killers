@@ -1,0 +1,10 @@
+Two gap-two factors: 9591
+Arbitrary menu absorption: 7571
+Synthetic A, T bounds: 4 14 31 31 65 even 34 62
+Synthetic A, T bounds: 5 30 67 63 137 even 66 126
+Synthetic A, T bounds: 6 62 139 127 281 even 130 254
+Synthetic A, T bounds: 7 126 283 255 569 even 258 510
+Synthetic A, T bounds: 8 254 571 511 1145 even 514 1022
+Synthetic A, T bounds: 9 510 1147 1023 2297 even 1026 2046
+Synthetic A, T bounds: 10 1022 2299 2047 4601 even 2050 4094
+Negative single-parity seed control passed

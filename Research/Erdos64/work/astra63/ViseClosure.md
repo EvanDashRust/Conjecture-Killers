@@ -1,5 +1,11 @@
 # Operation Vise · live proof dependencies
 
+## Two flexible matchings and the remaining price test
+
+**28 December UTC.** At order at most N, [two of the three pairings](two_flexible_pairings.md) at every eligible cubic-interior four-port region have both parities of **disjoint** path totals. The proof includes [the rooted branch lemma](rooted_kuratowski.md), [the bipartite deficit comparison](deficit_fourpole.md) and [an independent audit](pairing_audit.md). These are finite written results with local controls, without a growing-order premise.
+
+At an actual extreme through one designated edge, [simultaneous payment](extremal_parity_payment.md) and [its rank form](rank_payment.md) imply \(Q-P\ge(m-d)c+d\lceil c/2\rceil\) for the eligible visited regions. The changing exterior pairing is accounted for. Under [even saturation](even_band_pinning.md) this bounds the number of visits at one extreme by a constant depending on the licensed detour margin. Neither saturation nor sufficiently many visits at both extremes is proved at a general minimum. A four-port result on a subcubic piece cannot be applied to an arbitrary high-degree piece without a degree reduction.
+
 ## Marked regions at fixed interval data
 
 **28 December UTC.** [The regional implication](marked_slot_loss.md) gives \(n\le B(J,\delta)(1+|Z|)\) on actual partial logical regions at fixed interval data, conditional on the named written graph and limiting inputs. It uses the [physical packing](packing_local_prices.md), [global scale costs](pinned_bins.md), [signed corrections](pinned_gates.md) and [marked-law review](packing_region_audit.md). This addresses the multiple-path step in [Vivian 330](https://github.com/EvanDashRust/Conjecture-Killers/blob/f0099200762f2f67866f13379a8c2aac6f266d6c/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-330.md). It supersedes the pending transfer status below.

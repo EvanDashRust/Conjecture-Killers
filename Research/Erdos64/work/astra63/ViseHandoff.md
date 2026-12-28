@@ -1,5 +1,11 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## Restart after the density theorem
+
+**28 December UTC.** Begin with [the density proof](half_density.md) and [current dependencies](ViseClosure.md#finite-density-theorem). The result is \(15e+28\le28n\) for the unrestricted order-and-size minimum, with the full half-probability arguments for all groups. The older capped preliminary test is unnecessary. Compare every receipt, running the mixed Python checker on its compiled generator. The recorded cases alone test the explicit trees, not the closure generating them. The exploratory tree parser was replaced by a recursive reconstruction with full degree checks. All 182 residual trees were rechecked. The unrestricted conjecture is open.
+
+The next finite target is [Vivian 319](https://github.com/EvanDashRust/Conjecture-Killers/blob/c28e0acb0ba2cca6acebd4bf56590bd68700fd1f/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-319.md) and [Vivian 320](https://github.com/EvanDashRust/Conjecture-Killers/blob/c28e0acb0ba2cca6acebd4bf56590bd68700fd1f/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-320.md), including the latter's independent-ear bit test. The apex argument for an arbitrary seed at the one-defect minimum does not by itself imply a scale hit. Its two-edge boundary needs the wedge size qualification when transferred to the unrestricted minimum. Use the latest work on four-port matchings and the conditional tagged-variable analysis only after review. Refresh main, Eastern Front, Clarence and this branch. Preserve unrelated local changes.
+
 ## Unified front · 28 December UTC
 
 The [live map](ViseClosure.md#unified-front--28-december-utc) and [random deletion comparison](charged_owners.md) are the new start. Use the uncapped half-price form (3). The [clean result](half_clean.md) uses the literal probabilities in all groups. The preliminary capped rule requires the explicit extra charge (2), so do not mix the two proofs. The [four-port control](large_star.md) and [1553 audit](density_implication.md) are separate checks. Run the two Python checkers with -B and the clean checker under Node. The projection arguments and all comparisons here are written mathematics, with no new Lean claim.

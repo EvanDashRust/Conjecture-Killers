@@ -1,0 +1,227 @@
+D G R 1 0 0 threshold 3
+transitions 109680 accepted 1218
+mode 0 keep 0/407
+mode 1 keep 0/502
+sides 0 examples 0
+D G R 1 0 1 threshold -3
+transitions 110676 accepted 1217
+mode 0 keep 0/475
+mode 1 keep 0/481
+sides 0 examples 0
+D G R 1 1 0 threshold -1
+transitions 764610 accepted 3182
+mode 0 keep 15/1189
+mode 1 keep 25/1073
+literal A[Z[X[V[V[A[A[V[V[A[A]]]]]]]]][X[A[A]]]]
+literal V[Z[X[V[V[A[A[V[V[A[A]]]]]]]]][X[A[A]]]]
+literal A[Z[X[V[V[A[A[V[V[A[A]]]]]]]]][X[V[A]]]]
+literal V[Z[X[V[V[A[A[V[V[A[A]]]]]]]]][X[V[A]]]]
+sides 18 examples 4
+D G R 2 0 0 threshold 8
+transitions 2051319 accepted 7653
+mode 0 keep 0/1809
+mode 1 keep 0/1801
+mode 2 keep 0/795
+sides 0 examples 0
+D G R 2 0 1 threshold 2
+transitions 2983405 accepted 9999
+mode 0 keep 0/2778
+mode 1 keep 0/2355
+mode 2 keep 0/809
+sides 0 examples 0
+D G R 2 1 0 threshold 4
+transitions 121616631 accepted 69957
+mode 0 keep 54/8751
+mode 1 keep 187/15817
+mode 2 keep 104/10778
+literal X[Z[V[V[A[A[V[V[A[A]]]]]]]][X[V[D]]]]
+literal X[Z[X[V[V[A[A[V[V[A[A]]]]]]]]][V[D]]]
+literal V[Z[X[V[V[A[A[V[V[A[A]]]]]]]]][X[D]]]
+literal V[Z[X[V[V[A[A[V[V[A[A]]]]]]]]][X[V[X[X[A[D]]]]]]]
+literal X[Z[X[V[V[A[A[V[V[A[A]]]]]]]]][V[V[X[X[V[D]]]]]]]
+literal V[X[Z[V[V[A[A[V[V[A[A]]]]]]]][X[D]]]]
+literal V[X[Z[V[V[A[A[V[V[A[A]]]]]]]][X[V[X[X[A[D]]]]]]]]
+literal V[Z[X[V[X[X[A[V[V[A[A]]]]]]]]][X[V[V[A[A[D]]]]]]]
+literal X[Z[V[V[X[X[V[V[A[A[V]]]]]]]]][X[V[V[A[A[D]]]]]]]
+literal X[Z[V[V[X[X[V[V[A[A[D]]]]]]]]][X[V[V[A[A[V]]]]]]]
+literal V[A[A[V[Z[X[A[X[X[A[D]]]]]][X[A[V[V[A[A]]]]]]]]]]
+literal A[X[X[A[X[Z[X[A[V[V[A[A]]]]]][V[A[A[V[D]]]]]]]]]]
+literal X[Z[V[V[A[X[V[V[X[X[V[V]]]]]]]]]][X[V[V[A[A[D]]]]]]]
+literal X[Z[V[V[X[X[V[V[A[A[V[V[A[A]]]]]]]]]]]][X[V[D]]]]
+literal A[X[X[V[X[Z[V[V[A[A[V[V[A[A]]]]]]]][X[V[D]]]]]]]]
+literal X[Z[V[V[A[A[V[X[X[A[V[V[A[A]]]]]]]]]]]][X[V[D]]]]
+literal V[Z[X[V[X[X[A[V[V[A[A[V[V[A]]]]]]]]]]]][X[V[D]]]]
+literal X[Z[V[A[X[X[V[A[A[V[V[A[A[D]]]]]]]]]]]][X[A[V]]]]
+literal V[X[Z[V[V[X[X[V[V[A[A[V[V[A[A]]]]]]]]]]]][X[D]]]]
+literal A[X[X[V[X[Z[X[V[V[A[A[V[V[A[A]]]]]]]]][V[D]]]]]]]
+literal V[X[X[V[V[Z[X[V[V[A[A[V[V[A[A]]]]]]]]][X[D]]]]]]]
+literal V[X[Z[V[V[A[A[V[X[X[A[V[V[A[A]]]]]]]]]]]][X[D]]]]
+literal A[A[V[V[X[Z[X[V[X[X[A[V[V[A[A]]]]]]]]][V[D]]]]]]]
+literal V[X[Z[X[V[X[X[A[V[V[A[A[V[V[A]]]]]]]]]]]][V[D]]]]
+literal A[A[V[V[X[Z[V[V[X[X[V[V[A[A[V]]]]]]]]][X[D]]]]]]]
+literal A[A[V[V[X[X[V[V[Z[X[V[V[A[A[V]]]]]][X[D]]]]]]]]]]
+literal A[A[V[V[A[A[V[X[X[A[V[Z[X[A[V]]][X[D]]]]]]]]]]]]]
+literal A[X[Z[V[A[A[V[V[X[X[V[V[A[A[D]]]]]]]]]]]][X[A]]]]
+literal X[Z[V[V[A[X[V[V[X[X[V[V[A[A[D]]]]]]]]]]]]][X[V[V]]]]
+literal A[A[V[V[X[X[V[V[A[A[V[Z[X[A[D]]][X[A]]]]]]]]]]]]]
+literal A[X[X[A[V[Z[Z[X[V[V[A[A[V[V[A[A]]]]]]]]][V[V]]][X[A[A[X[A[D]]]]]]]]]]]
+literal V[X[X[A[V[Z[Z[X[V[V[A[A[V[V[A[A]]]]]]]]][V[V]]][X[A[A[X[A[D]]]]]]]]]]]
+literal A[X[A[A[X[Z[Z[X[V[V[A[A[V[V[A[A]]]]]]]]][V[V]]][V[A[X[X[A[D]]]]]]]]]]]
+literal A[X[A[A[X[Z[Z[X[V[V[A[A[V[V[A[A]]]]]]]]][V[V]]][V[A[X[X[V[D]]]]]]]]]]]
+literal A[A[V[V[X[Z[V[V[A[X[V[V[X[X[V[V]]]]]]]]]][X[D]]]]]]]
+literal A[A[V[V[X[X[V[V[X[A[V[V[Z[X[V[V]]][X[D]]]]]]]]]]]]]]
+literal V[X[Z[V[V[A[X[V[V[X[X[V[V[A[A[D]]]]]]]]]]]]][X[V]]]]
+literal V[X[X[V[V[X[A[V[V[A[A[V[Z[X[A[D]]][X[A]]]]]]]]]]]]]]
+literal A[X[X[A[V[Z[X[A[A[X[A[A[X[X[V[D]]]]]]]]]][Z[X[V[V[A[A[V[V[A[A]]]]]]]]][V[V]]]]]]]]
+literal V[X[X[A[V[Z[X[A[A[X[A[A[X[X[V[D]]]]]]]]]][Z[X[V[V[A[A[V[V[A[A]]]]]]]]][V[V]]]]]]]]
+literal A[X[Z[V[A[A[V[V[A[X[V[V[X[X[V[D]]]]]]]]]]]]][X[A]]]]
+literal A[A[V[V[X[X[V[V[X[A[V[V[Z[X[V[D]]][X[V]]]]]]]]]]]]]]
+literal A[X[X[A[V[Z[Z[X[V[V[A[A[V[V[A[A[A[A[A]]]]]]]]]]]][V[V]]][X[A[A[X[A[D]]]]]]]]]]]
+literal V[X[X[A[V[Z[Z[X[V[V[A[A[V[V[A[A[A[A[A]]]]]]]]]]]][V[V]]][X[A[A[X[A[D]]]]]]]]]]]
+literal A[X[A[A[X[Z[Z[X[V[V[A[A[V[V[A[A[A[A[A]]]]]]]]]]]][V[V]]][V[A[X[X[A[D]]]]]]]]]]]
+literal A[X[A[A[X[Z[Z[X[V[V[A[A[V[V[A[A[A[A[A]]]]]]]]]]]][V[V]]][V[A[X[X[V[D]]]]]]]]]]]
+literal A[X[X[A[V[Z[Z[X[V[V[A[A[V[V[A[A[A[A[A]]]]]]]]]]]][V[V]]][X[A[A[X[A[A[X[X[V[D]]]]]]]]]]]]]]]
+literal V[X[X[A[V[Z[Z[X[V[V[A[A[V[V[A[A[A[A[A]]]]]]]]]]]][V[V]]][X[A[A[X[A[A[X[X[V[D]]]]]]]]]]]]]]]
+literal V[X[X[A[A[X[A[A[X[Z[Z[X[V[V[A[A[V[V[A[A]]]]]]]]][V[V]]][V[A[X[X[A[D]]]]]]]]]]]]]]]
+literal V[X[X[A[A[X[A[A[X[Z[Z[X[V[V[A[A[V[V[A[A]]]]]]]]][V[V]]][V[A[X[X[V[D]]]]]]]]]]]]]]]
+literal V[X[X[A[A[X[A[A[X[Z[Z[X[V[V[A[A[V[V[A[A[A[A[A]]]]]]]]]]]][V[V]]][V[A[X[X[A[D]]]]]]]]]]]]]]]
+literal V[X[X[A[A[X[A[A[X[Z[Z[X[V[V[A[A[V[V[A[A[A[A[A]]]]]]]]]]]][V[V]]][V[A[X[X[V[D]]]]]]]]]]]]]]]
+sides 347 examples 52
+D G R 2 1 1 threshold -2
+transitions 86277344 accepted 56622
+mode 0 keep 0/9428
+mode 1 keep 0/14970
+mode 2 keep 0/7829
+sides 0 examples 0
+D G R 2 2 0 threshold 0
+transitions 45469589 accepted 39357
+mode 0 keep 57/5919
+mode 1 keep 210/9043
+mode 2 keep 143/8651
+literal A[Z[Z[V[A[A[V[V[A]]]]]][A[A]]][X[V[V[A[A[D]]]]]]]
+literal A[Z[V[V[A[A[V[V[A[A[A]]]]]]]]][X[V[V[A[A[D]]]]]]]
+literal V[Z[A[A[A[A[A[V[V[A[A]]]]]]]]][X[V[V[A[A[D]]]]]]]
+literal V[Z[X[A[A[A[A[V[V[A[A]]]]]]]]][X[V[V[A[A[D]]]]]]]
+literal V[Z[A[V[A[A[A[V[V[A[A]]]]]]]]][X[V[V[A[A[D]]]]]]]
+literal V[Z[X[V[A[A[A[V[V[A[A]]]]]]]]][X[V[V[A[A[D]]]]]]]
+literal V[Z[X[V[V[A[A[V[V[A[A]]]]]]]]][A[A[A[A[A[D]]]]]]]
+literal V[Z[X[V[V[A[A[V[V[A[A]]]]]]]]][X[A[A[A[A[D]]]]]]]
+literal V[Z[X[V[V[A[A[V[V[A[A]]]]]]]]][A[V[A[A[A[D]]]]]]]
+literal V[Z[X[V[V[A[A[V[V[A[A]]]]]]]]][X[V[A[A[A[D]]]]]]]
+literal A[Z[X[V[V[A[A[V[V[A[A]]]]]]]]][A[V[A[A[V[D]]]]]]]
+literal A[Z[X[V[V[A[A[V[V[A[A]]]]]]]]][X[V[A[A[V[D]]]]]]]
+literal A[Z[V[V[A[A[V[V[A[A[D]]]]]]]]][X[A[A]]]]
+literal A[Z[V[V[A[A[V[V[A[A[D]]]]]]]]][X[V[A]]]]
+literal A[Z[V[V[A[A[V[V[A[A[D]]]]]]]]][X[A[V]]]]
+literal A[Z[V[V[A[A[V[V[A[A[D]]]]]]]]][X[V[V]]]]
+literal A[Z[X[V[A[A[V[V[A[A[D]]]]]]]]][Z[V[A[A]]][A[V]]]]
+literal A[Z[X[V[A[A[V[V[A[A[D]]]]]]]]][Z[V[V[A]]][A[V]]]]
+literal A[Z[X[V[A[A[V[V[A[A[D]]]]]]]]][Z[V[A[A[A[A[A]]]]]][A[V]]]]
+literal A[A[V[V[A[A[V[V[Z[X[A[A]]][A[D]]]]]]]]]]
+literal A[A[V[V[A[A[V[V[Z[X[V[A]]][A[D]]]]]]]]]]
+literal A[A[V[V[A[A[V[V[Z[X[A[V]]][A[D]]]]]]]]]]
+literal A[A[V[V[A[A[V[V[Z[X[V[V]]][A[D]]]]]]]]]]
+literal A[X[Z[V[V[A[A[V[V[A[A[D]]]]]]]]][A[A]]]]
+literal V[X[Z[V[V[A[A[V[V[A[A[D]]]]]]]]][A[A]]]]
+literal A[X[Z[V[V[A[A[V[V[A[A[D]]]]]]]]][A[V]]]]
+literal V[X[Z[V[V[A[A[V[V[A[A[D]]]]]]]]][A[V]]]]
+literal A[Z[Z[V[V[A[A[V[V[A[A[D]]]]]]]]][A[V]]][X[A[A]]]]
+literal V[Z[Z[V[V[A[A[V[V[A[A[D]]]]]]]]][A[V]]][X[A[A]]]]
+literal A[Z[Z[V[V[A[A[V[V[A[A[D]]]]]]]]][A[V]]][X[V[A]]]]
+literal V[Z[Z[V[V[A[A[V[V[A[A[D]]]]]]]]][A[V]]][X[V[A]]]]
+literal V[A[A[V[V[A[A[V[Z[X[A[D]]][A[A]]]]]]]]]]
+literal A[A[V[V[A[A[V[V[Z[X[A[D]]][A[A]]]]]]]]]]
+literal A[A[V[V[A[A[V[V[Z[X[A[D]]][A[V]]]]]]]]]]
+literal A[X[Z[V[A[A[V[V[A[A[V[D]]]]]]]]][A[A]]]]
+literal A[Z[Z[V[A[A[V[V[A[A[V[D]]]]]]]]][A[A]]][X[A[V]]]]
+literal A[Z[Z[V[A[A[V[V[A[A[V[D]]]]]]]]][A[A]]][X[V[V]]]]
+literal A[A[V[V[A[A[V[V[Z[X[V[D]]][A[A]]]]]]]]]]
+literal A[A[V[V[A[A[V[V[Z[X[V[D]]][A[V]]]]]]]]]]
+literal A[A[V[V[A[A[V[X[Z[Z[V[A[A]]][A[V]]][A[D]]]]]]]]]]
+literal A[A[V[V[A[A[V[V[Z[Z[X[A[A]]][A[D]]][A[V]]]]]]]]]]
+literal A[A[V[V[A[A[V[V[Z[Z[X[A[A]]][V[D]]][A[V]]]]]]]]]]
+literal A[A[V[V[X[Z[Z[V[A[A[V[V[A]]]]]][A[A]]][A[D]]]]]]]
+literal A[A[V[V[A[A[V[X[Z[Z[V[V[A]]][A[V]]][A[D]]]]]]]]]]
+literal A[A[V[V[A[A[V[V[Z[Z[X[V[A]]][A[D]]][A[V]]]]]]]]]]
+literal A[A[V[V[A[A[V[V[Z[Z[X[V[A]]][V[D]]][A[V]]]]]]]]]]
+literal V[A[A[V[V[A[A[V[Z[Z[X[A[V]]][A[D]]][A[A]]]]]]]]]]
+literal V[A[A[V[V[A[A[V[Z[Z[X[V[V]]][A[D]]][A[A]]]]]]]]]]
+literal A[Z[V[V[A[A[V[V[A[A[A[A[A[A]]]]]]]]]]]][X[V[V[A[A[D]]]]]]]
+literal V[Z[A[A[A[A[A[V[V[A[A[A[A[A]]]]]]]]]]]][X[V[V[A[A[D]]]]]]]
+literal V[Z[X[A[A[A[A[V[V[A[A[A[A[A]]]]]]]]]]]][X[V[V[A[A[D]]]]]]]
+literal V[Z[X[V[A[A[A[V[V[A[A[A[A[A]]]]]]]]]]]][X[V[V[A[A[D]]]]]]]
+literal V[Z[X[V[V[A[A[V[V[A[A[A[A[A]]]]]]]]]]]][X[A[A[A[A[D]]]]]]]
+literal V[Z[X[V[V[A[A[V[V[A[A[A[A[A]]]]]]]]]]]][X[V[A[A[A[D]]]]]]]
+literal A[Z[X[V[V[A[A[V[V[A[A[A[A[A]]]]]]]]]]]][A[V[A[A[V[D]]]]]]]
+literal A[Z[X[V[V[A[A[V[V[A[A[A[A[A]]]]]]]]]]]][X[V[A[A[V[D]]]]]]]
+literal A[Z[V[V[A[A[V[V[A[A[V[A[A[A]]]]]]]]]]]][X[A[D]]]]
+literal A[Z[V[V[A[A[V[V[A[A[V[A[A[A]]]]]]]]]]]][X[V[D]]]]
+literal A[Z[V[V[A[A[V[V[A[A[A[V[A[A]]]]]]]]]]]][X[A[D]]]]
+literal A[Z[V[V[A[A[V[V[A[A[A[V[A[A]]]]]]]]]]]][X[V[D]]]]
+literal A[Z[V[V[A[A[V[A[A[A[V[V[A[A]]]]]]]]]]]][X[A[D]]]]
+literal A[Z[V[V[A[A[V[A[A[A[V[V[A[A]]]]]]]]]]]][X[V[D]]]]
+literal A[Z[V[A[A[A[V[A[A[V[V[A[A[D]]]]]]]]]]]][X[A[A]]]]
+literal A[Z[V[A[A[A[V[A[A[V[V[A[A[D]]]]]]]]]]]][X[V[A]]]]
+literal A[Z[V[A[A[A[V[A[A[V[V[A[A[D]]]]]]]]]]]][X[A[V]]]]
+literal A[Z[V[A[A[A[V[A[A[V[V[A[A[D]]]]]]]]]]]][X[V[V]]]]
+literal V[Z[A[A[V[A[A[A[V[V[A[A[V[D]]]]]]]]]]]][X[A[A]]]]
+literal V[Z[A[A[V[A[A[A[V[V[A[A[V[D]]]]]]]]]]]][X[V[A]]]]
+literal A[X[Z[V[V[A[A[V[V[A[A[V[A[A[A]]]]]]]]]]]][A[D]]]]
+literal V[X[Z[V[V[A[A[V[V[A[A[V[A[A[A]]]]]]]]]]]][A[D]]]]
+literal A[A[V[V[X[Z[V[V[A[A[V[V[A[A[A]]]]]]]]][A[D]]]]]]]
+literal A[X[Z[V[V[A[A[V[V[A[A[A[V[A[A]]]]]]]]]]]][A[D]]]]
+literal V[X[Z[V[V[A[A[V[V[A[A[A[V[A[A]]]]]]]]]]]][A[D]]]]
+literal A[A[V[V[X[Z[A[A[A[A[A[V[V[A[A]]]]]]]]][V[D]]]]]]]
+literal A[A[V[V[X[Z[X[A[A[A[A[V[V[A[A]]]]]]]]][V[D]]]]]]]
+literal A[X[Z[V[V[A[A[V[A[A[A[V[V[A[A]]]]]]]]]]]][A[D]]]]
+literal V[X[Z[V[V[A[A[V[A[A[A[V[V[A[A]]]]]]]]]]]][A[D]]]]
+literal A[A[V[V[X[Z[A[V[A[A[A[V[V[A[A]]]]]]]]][V[D]]]]]]]
+literal A[A[V[V[X[Z[X[V[A[A[A[V[V[A[A]]]]]]]]][V[D]]]]]]]
+literal V[A[A[V[A[Z[X[V[V[A[A[V[V[A[A]]]]]]]]][A[D]]]]]]]
+literal V[A[A[V[X[Z[X[V[V[A[A[V[V[A[A]]]]]]]]][A[D]]]]]]]
+literal A[A[A[A[A[Z[X[V[V[A[A[V[V[A[A]]]]]]]]][V[D]]]]]]]
+literal A[A[A[V[A[Z[X[V[V[A[A[V[V[A[A]]]]]]]]][V[D]]]]]]]
+literal A[A[A[A[X[Z[X[V[V[A[A[V[V[A[A]]]]]]]]][V[D]]]]]]]
+literal A[A[A[V[X[Z[X[V[V[A[A[V[V[A[A]]]]]]]]][V[D]]]]]]]
+literal A[A[V[V[A[A[V[A[A[A[V[Z[X[A[A]]][A[D]]]]]]]]]]]]]
+literal V[A[A[V[V[A[A[A[V[A[A[Z[X[A[A]]][V[D]]]]]]]]]]]]]
+literal A[A[V[V[A[A[V[A[A[A[V[Z[X[V[A]]][A[D]]]]]]]]]]]]]
+literal V[A[A[V[V[A[A[A[V[A[A[Z[X[V[A]]][V[D]]]]]]]]]]]]]
+literal A[A[V[V[A[A[V[A[A[A[V[Z[X[A[V]]][A[D]]]]]]]]]]]]]
+literal A[A[V[V[A[A[V[A[A[A[V[Z[X[V[V]]][A[D]]]]]]]]]]]]]
+literal A[X[Z[V[A[A[V[V[A[A[V[A[A[A[D]]]]]]]]]]]][A[A]]]]
+literal A[Z[Z[V[A[A[V[V[A[A[V[A[A[A[D]]]]]]]]]]]][A[A]]][X[A[V]]]]
+literal A[Z[Z[V[A[A[V[V[A[A[V[A[A[A[D]]]]]]]]]]]][A[A]]][X[V[V]]]]
+literal A[X[Z[V[A[A[A[V[A[A[V[V[A[A[D]]]]]]]]]]]][A[A]]]]
+literal V[X[Z[V[A[A[A[V[A[A[V[V[A[A[D]]]]]]]]]]]][A[A]]]]
+literal A[Z[Z[V[A[A[A[V[A[A[V[V[A[A[D]]]]]]]]]]]][A[A]]][X[A[V]]]]
+literal V[Z[Z[V[A[A[A[V[A[A[V[V[A[A[D]]]]]]]]]]]][A[A]]][X[A[V]]]]
+literal A[Z[Z[V[A[A[A[V[A[A[V[V[A[A[D]]]]]]]]]]]][A[A]]][X[V[V]]]]
+literal V[Z[Z[V[A[A[A[V[A[A[V[V[A[A[D]]]]]]]]]]]][A[A]]][X[V[V]]]]
+literal A[X[Z[V[A[A[A[V[A[A[V[V[A[A[D]]]]]]]]]]]][A[V]]]]
+literal V[X[Z[V[A[A[A[V[A[A[V[V[A[A[D]]]]]]]]]]]][A[V]]]]
+literal A[A[V[V[A[A[V[A[A[A[V[Z[X[A[D]]][A[A]]]]]]]]]]]]]
+literal A[A[A[V[A[A[V[V[A[A[V[Z[X[A[D]]][A[A]]]]]]]]]]]]]
+literal A[A[V[V[A[A[V[A[A[A[V[Z[X[A[D]]][A[V]]]]]]]]]]]]]
+literal A[A[V[V[A[A[V[A[A[A[V[Z[X[V[D]]][A[A]]]]]]]]]]]]]
+literal A[A[V[V[A[A[V[A[A[A[V[Z[X[V[D]]][A[V]]]]]]]]]]]]]
+literal A[A[V[V[A[A[V[X[Z[Z[V[A[A[A[A[A]]]]]][A[V]]][A[D]]]]]]]]]]
+literal A[A[V[V[A[A[V[A[A[A[V[Z[Z[X[A[V]]][A[D]]][A[A]]]]]]]]]]]]]
+literal A[A[A[V[A[A[V[V[A[A[V[Z[Z[X[A[V]]][A[D]]][A[A]]]]]]]]]]]]]
+literal A[A[V[V[A[A[V[A[A[A[V[Z[Z[X[A[V]]][V[D]]][A[A]]]]]]]]]]]]]
+literal A[A[V[V[A[A[V[A[A[A[V[Z[Z[X[V[V]]][A[D]]][A[A]]]]]]]]]]]]]
+literal A[A[A[V[A[A[V[V[A[A[V[Z[Z[X[V[V]]][A[D]]][A[A]]]]]]]]]]]]]
+literal A[A[V[V[A[A[V[A[A[A[V[Z[Z[X[V[V]]][V[D]]][A[A]]]]]]]]]]]]]
+literal V[Z[A[V[V[A[A[A[A[A[A[A[V[V[A[A[D]]]]]]]]]]]]]]][X[A[A]]]]
+literal V[Z[A[V[V[A[A[A[A[A[A[A[V[V[A[A[D]]]]]]]]]]]]]]][X[V[A]]]]
+literal A[A[V[V[X[Z[V[V[A[A[V[V[A[A[A[A[A[A]]]]]]]]]]]][A[D]]]]]]]
+literal A[A[V[V[X[Z[A[A[A[A[A[V[V[A[A[A[A[A]]]]]]]]]]]][V[D]]]]]]]
+literal A[A[V[V[X[Z[X[A[A[A[A[V[V[A[A[A[A[A]]]]]]]]]]]][V[D]]]]]]]
+literal A[A[V[V[X[Z[X[V[A[A[A[V[V[A[A[A[A[A]]]]]]]]]]]][V[D]]]]]]]
+literal V[A[A[V[A[Z[X[V[V[A[A[V[V[A[A[A[A[A]]]]]]]]]]]][A[D]]]]]]]
+literal V[A[A[V[X[Z[X[V[V[A[A[V[V[A[A[A[A[A]]]]]]]]]]]][A[D]]]]]]]
+literal A[A[A[A[X[Z[X[V[V[A[A[V[V[A[A[A[A[A]]]]]]]]]]]][V[D]]]]]]]
+literal A[A[A[V[X[Z[X[V[V[A[A[V[V[A[A[A[A[A]]]]]]]]]]]][V[D]]]]]]]
+literal A[A[V[V[A[A[A[A[A[A[A[V[V[A[Z[X[A[A]]][V[D]]]]]]]]]]]]]]]]
+literal A[A[V[V[A[A[A[A[A[A[A[V[V[A[Z[X[V[A]]][V[D]]]]]]]]]]]]]]]]
+sides 719 examples 126

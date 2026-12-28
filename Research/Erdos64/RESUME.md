@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Closed the 28/15 comparison
+
+[Proof and replay](work/astra63/half_density.md) · [restart](work/astra63/ViseHandoff.md#restart-after-the-density-theorem) · [dependencies](work/astra63/ViseClosure.md#finite-density-theorem). Written proof with computational checks of \(15e+28\le28n\) at an unrestricted order-and-size minimum. The conjecture itself remains open.
+
 ## 28 December UTC · Unified front
 
 [Restart](work/astra63/ViseHandoff.md#unified-front--28-december-utc) · [proof dependencies](work/astra63/ViseClosure.md#unified-front--28-december-utc) · [random owner comparison](work/astra63/charged_owners.md) · [clean components](work/astra63/half_clean.md). The target at 28/15 and the unrestricted conjecture are still open here.

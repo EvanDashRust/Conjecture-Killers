@@ -1,0 +1,8 @@
+100 tested 109680 inserted 1218 sides 0 trees 0 disjoint 0 other parity 0 largest tree 0
+101 tested 110676 inserted 1217 sides 0 trees 0 disjoint 0 other parity 0 largest tree 0
+110 tested 764610 inserted 3182 sides 18 trees 4 disjoint 4 other parity 0 largest tree 15
+200 tested 2051319 inserted 7653 sides 0 trees 0 disjoint 0 other parity 0 largest tree 0
+201 tested 2983405 inserted 9999 sides 0 trees 0 disjoint 0 other parity 0 largest tree 0
+210 tested 121616631 inserted 69957 sides 347 trees 52 disjoint 32 other parity 20 largest tree 32
+211 tested 86277344 inserted 56622 sides 0 trees 0 disjoint 0 other parity 0 largest tree 0
+220 tested 45469589 inserted 39357 sides 719 trees 126 disjoint 12 other parity 114 largest tree 21

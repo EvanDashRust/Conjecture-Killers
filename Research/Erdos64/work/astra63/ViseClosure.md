@@ -1,5 +1,13 @@
 # Operation Vise · live proof dependencies
 
+## Finite density theorem
+
+**28 December UTC.** The [new estimate](half_density.md) gives \(15e+28\le28n\) at the unrestricted minimum by order and then size. The [clean](half_clean.md), [mixed](half_mixed.md) and [double](half_double.md) proofs use a single independent half-deletion convention. This closes the 28/15 step from the earlier entry below. The ledger, local classification and lifting arguments are written, with finite executable certificates. The [full replay](half_density.md#reproduction) requires the C++ tree closure as well as Python and Node. There is no claim of Lean verification of this theorem.
+
+This comparison uses the actual order minimum only. Its proof accounts for every exposed supplier and uses separate projections at each length. The designation of a free vertex as the exception is essential for the additive saving. Arbitrarily pairing high-arity stars remains invalid. The estimate alone is consistent with cubic degree at every vertex.
+
+At the separate one-defect minimum, [Vivian 319](https://github.com/EvanDashRust/Conjecture-Killers/blob/c28e0acb0ba2cca6acebd4bf56590bd68700fd1f/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-319.md) supplies arbitrary-seed physical power ears. At an unrestricted minimum [Vivian 320](https://github.com/EvanDashRust/Conjecture-Killers/blob/c28e0acb0ba2cca6acebd4bf56590bd68700fd1f/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-320.md) uses the wedge equality case or at most one exceptional carrier of a longest cycle. Its conditional ceiling uses three edge-local counts of odd parts. No bound on those counts follows just from this new edge budget. A valid next implication would force an independent bank with enough total saving and enough low binary bits, or another exact reachability or descent argument at the same finite minimum.
+
 ## Unified front · 28 December UTC
 
 **Open.** An unrestricted minimum first by order and then by size satisfies the exact [owner identity](charged_owners.md). To deduce the density ceiling \(28/15\), it suffices to prove (3) in that note under the common half-deletion rule. The [clean single argument](half_clean.md) handles every such group, including the former DAAVVAAD supplier problem. It uses [a finite calculation](check_half_clean.txt) after an order reduction on the individual path. A mixed single needing more work has \(X+2X_2+4g+10\rho_i<5d+6\). Its total order is not bounded by this inequality. Mixed singles and doubles still need compatible payments. A [local obstruction](large_star.md) rules out lifting arbitrary matchings through one large center.

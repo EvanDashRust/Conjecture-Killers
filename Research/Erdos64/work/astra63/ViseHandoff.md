@@ -1,5 +1,9 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## Restart at the regional test
+
+Use [circuit weights](packing_circuit_cost.md) and then [the cutoff proof](packing_local_prices.md). Keep endpoints from one unweighted packing as the allowed end set for all the new optimizers. Use `python -B check_packing_cost.py` for [small controls](check_packing_cost.txt). The [dependency map](ViseClosure.md#turning-circuit-costs-into-path-comparisons) lists the outstanding steps before using the result with [Vivian 329](https://github.com/EvanDashRust/Conjecture-Killers/blob/431f82fa9a5597dfc440845a8c021baf1e78f519/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-329.md). Retain the earlier [separate terminal-length track](volume_spectrum.md).
+
 ## Restart at single physical lengths
 
 Read [the order comparison](volume_spectrum.md), [private power joins](power_rails.md), [shared supports](shared_power_rails.md) and [the dependency map](ViseClosure.md#single-physical-lengths-and-the-marked-region). Run `python -B check_power_rails.py` for [finite checks](check_power_rails.txt). Keep the marked-region question of [Vivian 329](https://github.com/EvanDashRust/Conjecture-Killers/blob/431f82fa9a5597dfc440845a8c021baf1e78f519/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-329.md) distinct from the proof for an entire atom. The other branch heads checked with that pass were Eastern 55ced8d and Clarence 83e9975. No unrestricted proof or certified counterexample.

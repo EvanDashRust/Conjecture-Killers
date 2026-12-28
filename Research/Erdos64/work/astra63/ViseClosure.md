@@ -1,5 +1,11 @@
 # Operation Vise · live proof dependencies
 
+## Turning circuit costs into path comparisons
+
+[The forest proof](packing_circuit_cost.md) bounds the physical cost of any logical h-path packing in a bridgeless region by \(88\Lambda a_h\), where \(a_h\) is the **unweighted optimum**. [Fixing the possible endpoints](packing_local_prices.md) preserves a positive fraction of that logical coverage while recovering exact local optimality on physical lines. These are written finite and subsequence arguments, respectively. [Controls](check_packing_cost.txt) include examples in which the unrestricted physical optimum does improve above the cutoff.
+
+This addresses the path selection for [Vivian 329](https://github.com/EvanDashRust/Conjecture-Killers/blob/431f82fa9a5597dfc440845a8c021baf1e78f519/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-329.md). Still to check are the many-path versions of every geometric comparison and the transfer to the marked law. An affirmative result would give termination of a fixed-interval regional search under the upstream proofs. It would leave the feedback test at the **same** parameters and the finite minimum itself open.
+
 ## Single physical lengths and the marked region
 
 **28 December UTC.** [Two paths](power_rails.md) and [the grouped version](shared_power_rails.md) count actual terminal lengths across a cut. Unequal powers work because equality of certain routes would close a cycle at twice the larger power. The [order theorem](volume_spectrum.md) gives \(k-1=\Omega((m-1-3z)_+^2/n)\) for k lengths on a longest prescribed-end path of m edges in order \(n\le N\) with z low vertices. At fixed physical order per path edge and sparse damage this gives linear **ordinary** menus. It does not give an exact hit. When \(n/m\) is unbounded one needs a new localization or equivalent control of both the exterior components and their tree costs. [Finite controls](check_power_rails.txt) supplement the written proofs.

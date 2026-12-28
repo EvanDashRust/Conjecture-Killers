@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Several paths at fixed circuit cost
+
+[Circuit-to-packing proof](work/astra63/packing_circuit_cost.md) · [exact local comparisons](work/astra63/packing_local_prices.md) · [scope](work/astra63/ViseClosure.md#turning-circuit-costs-into-path-comparisons). [Vivian 329](https://github.com/EvanDashRust/Conjecture-Killers/blob/431f82fa9a5597dfc440845a8c021baf1e78f519/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-329.md) poses a localized problem with arbitrary logical degree. The additional geometry transfer and finite comparison are still open.
+
 ## 28 December UTC · Actual terminal lengths
 
 [Single-menu theorem](work/astra63/volume_spectrum.md) · [two paths](work/astra63/power_rails.md) · [variable shared choices](work/astra63/shared_power_rails.md) · [restart and cuts](work/astra63/ViseClosure.md#single-physical-lengths-and-the-marked-region). The order ratio in the linear conclusion is physical. The marked arbitrary-degree problem in [Vivian 329](https://github.com/EvanDashRust/Conjecture-Killers/blob/431f82fa9a5597dfc440845a8c021baf1e78f519/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-329.md) is under review. The exact finite contradiction is open.

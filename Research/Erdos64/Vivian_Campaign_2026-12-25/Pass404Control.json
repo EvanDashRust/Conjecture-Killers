@@ -1,0 +1,14 @@
+{
+  "patterns": 5000,
+  "bad": 106999,
+  "good": 120159,
+  "runs": 3000,
+  "altEdges": 74935,
+  "repeatChecks": 933490,
+  "favorable": 682699,
+  "tight": 33897,
+  "extra": 5911,
+  "slotRows": 3000,
+  "ownerRows": 1000,
+  "note": "Synthetic binary patterns and exact interval checks; not Lean or actual unrestricted graph search."
+}

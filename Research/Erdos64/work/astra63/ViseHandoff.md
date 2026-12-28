@@ -1,5 +1,9 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## Restart with the two finite predicates
+
+Read [the finite window](finite_window.md), [small-alphabet bound](explicit_slot_loss.md), [first failure](first_bad_slot.md) and [current dependencies](ViseClosure.md#individual-failures-in-a-finite-window). Use `python -B check_first_slot.py` for the synthetic arithmetic and physical checks. The 62-site example has additional bivalents. [Vivian 334](https://github.com/EvanDashRust/Conjecture-Killers/blob/74ba7afe120ab807222247eacfb2aae17e61d569/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-334.md) is the most recent external template comparison here. The earlier finite [ordinary log theorem](ordinary_log.md) is independent of the regional certificate procedure, with its own order hypotheses.
+
 ## Restart at the finite logarithmic bound
 
 Read [the single-menu theorem](ordinary_log.md), [the per-edge application](edge_odd_count.md), and [the remaining gaps](ViseClosure.md#a-finite-single-spectrum-within-one-logarithm). Replay `python -B check_tripod_normalization.py` and `python -B check_power_rails.py`. The first comparison is with the actual unrestricted minimum. The sharper numerator uses N. Check [Vivian 333](https://github.com/EvanDashRust/Conjecture-Killers/blob/1353a115abc03bf53e85c9a028ef8a4d67c7fcdc/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-333.md) alongside the finite slot tests. Branch heads seen here were main 1353a11, Eastern 55ced8d and Clarence 83e9975.

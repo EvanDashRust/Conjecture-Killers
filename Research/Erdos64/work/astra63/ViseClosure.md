@@ -1,5 +1,11 @@
 # Operation Vise · live proof dependencies
 
+## Individual failures in a finite window
+
+**28 December UTC.** Given the fixed regional result and the stated comparison inputs, [one finite price window](finite_window.md) decides whether any actual full body above a fixed s fails its individual test. This starts **below** the regional threshold J. The [single-body argument](singleton_test.md) gives the exact quantifiers and [a control](first_slot_control.md) explains why checking only above J can miss a word. The [ordinary count](ordinary_log.md) now supplies an [explicit logarithmic term](explicit_slot_loss.md). See also [the scale alternative](bad_scales.md). None of these windows has been enumerated here.
+
+[Vivian 332](https://github.com/EvanDashRust/Conjecture-Killers/blob/74ba7afe120ab807222247eacfb2aae17e61d569/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-332.md), [Vivian 333](https://github.com/EvanDashRust/Conjecture-Killers/blob/74ba7afe120ab807222247eacfb2aae17e61d569/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-333.md) and [Vivian 334](https://github.com/EvanDashRust/Conjecture-Killers/blob/74ba7afe120ab807222247eacfb2aae17e61d569/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-334.md) give companion finite tests involving a numerical catalogue, ring compatibility and other small comparison templates. They address occurrence conditions distinct from the universal word predicate. The common-parameter test remains open. The next direction is to retain physical derivations of menu states so that every successful whole-graph construction can be checked at its actual order.
+
 ## A finite single spectrum within one logarithm
 
 **28 December UTC.** [The ordinary bound](ordinary_log.md) gives \(k-1\ge (m-5-4z)/(10^{86}\log_2(2m))\) for actual terminal lengths at or below the **unrestricted** minimum order, without a degree or expansion cap. At or below N replace 5 by 1. It uses [two and three rails](tripod_rails.md), [shared supports](grouped_tripods.md), [the chain comparison](tripod_normalization.md) and [the tree measure](tree_normalization.md). This yields the explicit [odd-part implication](edge_odd_count.md) at every edge on a cycle. Counting different lengths still does not require the length \(2^j-2\) to occur.

@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · First failure at a fixed threshold
+
+[Finite window](work/astra63/finite_window.md) · [effective loss](work/astra63/explicit_slot_loss.md) · [control scope](work/astra63/first_slot_control.md) · [restart](work/astra63/ViseHandoff.md#restart-with-the-two-finite-predicates). This is a procedure under written inputs. No successful threshold or numerical order ceiling has been computed.
+
 ## 28 December UTC · One logarithm without a degree cap
 
 [Terminal lengths](work/astra63/ordinary_log.md) · [odd parts through each edge](work/astra63/edge_odd_count.md) · [restart](work/astra63/ViseHandoff.md#restart-at-the-finite-logarithmic-bound). The proof counts single physical paths, including at the unrestricted minimum. It gives a conditional circumference cap when the number of odd parts is bounded. No unconditional cap or exact dyadic is claimed.

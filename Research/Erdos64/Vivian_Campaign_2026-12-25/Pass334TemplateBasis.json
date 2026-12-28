@@ -1,0 +1,3612 @@
+[
+  {
+    "h": 1,
+    "terms": [
+      {
+        "bodyMask": 1,
+        "cost": 1
+      }
+    ],
+    "bareBad": 1,
+    "pairBad": [],
+    "overhead": 2,
+    "original": {
+      "h": 1,
+      "a": 2,
+      "T": [
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          1
+        ]
+      ],
+      "mod": -1,
+      "terms": [
+        33
+      ],
+      "bareBad": 1,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0
+    ]
+  },
+  {
+    "h": 1,
+    "terms": [
+      {
+        "bodyMask": 1,
+        "cost": 2
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 3,
+    "original": {
+      "h": 1,
+      "a": 2,
+      "T": [
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          1
+        ]
+      ],
+      "mod": 1,
+      "terms": [
+        34
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0
+    ]
+  },
+  {
+    "h": 1,
+    "terms": [
+      {
+        "bodyMask": 0,
+        "cost": 3
+      },
+      {
+        "bodyMask": 1,
+        "cost": 3
+      },
+      {
+        "bodyMask": 1,
+        "cost": 4
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 5,
+    "original": {
+      "h": 1,
+      "a": 3,
+      "T": [
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "mod": -1,
+      "terms": [
+        3,
+        35,
+        36
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0
+    ]
+  },
+  {
+    "h": 2,
+    "terms": [
+      {
+        "bodyMask": 3,
+        "cost": 0
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [
+      3
+    ],
+    "overhead": 2,
+    "original": {
+      "h": 2,
+      "a": 2,
+      "T": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "bare": [],
+      "mod": -1,
+      "terms": [
+        96
+      ],
+      "bareBad": 0,
+      "pairBad": [
+        3
+      ]
+    },
+    "oldToCanonical": [
+      0,
+      1
+    ]
+  },
+  {
+    "h": 2,
+    "terms": [
+      {
+        "bodyMask": 3,
+        "cost": 1
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 3,
+    "original": {
+      "h": 2,
+      "a": 2,
+      "T": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "bare": [],
+      "mod": -1,
+      "terms": [
+        97
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0,
+      1
+    ]
+  },
+  {
+    "h": 2,
+    "terms": [
+      {
+        "bodyMask": 3,
+        "cost": 2
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 4,
+    "original": {
+      "h": 2,
+      "a": 2,
+      "T": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "bare": [],
+      "mod": 1,
+      "terms": [
+        98
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0,
+      1
+    ]
+  },
+  {
+    "h": 2,
+    "terms": [
+      {
+        "bodyMask": 3,
+        "cost": 3
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 5,
+    "original": {
+      "h": 2,
+      "a": 2,
+      "T": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "bare": [],
+      "mod": 1,
+      "terms": [
+        99
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0,
+      1
+    ]
+  },
+  {
+    "h": 2,
+    "terms": [
+      {
+        "bodyMask": 1,
+        "cost": 3
+      },
+      {
+        "bodyMask": 2,
+        "cost": 3
+      },
+      {
+        "bodyMask": 3,
+        "cost": 4
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 6,
+    "original": {
+      "h": 2,
+      "a": 2,
+      "T": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          1
+        ]
+      ],
+      "mod": 0,
+      "terms": [
+        35,
+        67,
+        100
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0,
+      1
+    ]
+  },
+  {
+    "h": 2,
+    "terms": [
+      {
+        "bodyMask": 0,
+        "cost": 3
+      },
+      {
+        "bodyMask": 3,
+        "cost": 4
+      },
+      {
+        "bodyMask": 3,
+        "cost": 5
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 7,
+    "original": {
+      "h": 2,
+      "a": 4,
+      "T": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "mod": -1,
+      "terms": [
+        3,
+        100,
+        101
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0,
+      1
+    ]
+  },
+  {
+    "h": 2,
+    "terms": [
+      {
+        "bodyMask": 1,
+        "cost": 3
+      },
+      {
+        "bodyMask": 2,
+        "cost": 4
+      },
+      {
+        "bodyMask": 3,
+        "cost": 5
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 7,
+    "original": {
+      "h": 2,
+      "a": 2,
+      "T": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          1
+        ]
+      ],
+      "mod": 0,
+      "terms": [
+        36,
+        67,
+        101
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      1,
+      0
+    ]
+  },
+  {
+    "h": 2,
+    "terms": [
+      {
+        "bodyMask": 1,
+        "cost": 4
+      },
+      {
+        "bodyMask": 2,
+        "cost": 4
+      },
+      {
+        "bodyMask": 3,
+        "cost": 4
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 7,
+    "original": {
+      "h": 2,
+      "a": 2,
+      "T": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          1
+        ]
+      ],
+      "mod": 2,
+      "terms": [
+        36,
+        68,
+        100
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0,
+      1
+    ]
+  },
+  {
+    "h": 2,
+    "terms": [
+      {
+        "bodyMask": 0,
+        "cost": 5
+      },
+      {
+        "bodyMask": 1,
+        "cost": 3
+      },
+      {
+        "bodyMask": 1,
+        "cost": 6
+      },
+      {
+        "bodyMask": 2,
+        "cost": 3
+      },
+      {
+        "bodyMask": 2,
+        "cost": 6
+      },
+      {
+        "bodyMask": 3,
+        "cost": 7
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 9,
+    "original": {
+      "h": 2,
+      "a": 4,
+      "T": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "mod": 3,
+      "terms": [
+        5,
+        35,
+        38,
+        67,
+        70,
+        103
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0,
+      1
+    ]
+  },
+  {
+    "h": 2,
+    "terms": [
+      {
+        "bodyMask": 0,
+        "cost": 5
+      },
+      {
+        "bodyMask": 1,
+        "cost": 3
+      },
+      {
+        "bodyMask": 1,
+        "cost": 6
+      },
+      {
+        "bodyMask": 2,
+        "cost": 4
+      },
+      {
+        "bodyMask": 2,
+        "cost": 5
+      },
+      {
+        "bodyMask": 3,
+        "cost": 6
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 9,
+    "original": {
+      "h": 2,
+      "a": 4,
+      "T": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "mod": 2,
+      "terms": [
+        5,
+        36,
+        37,
+        67,
+        70,
+        102
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      1,
+      0
+    ]
+  },
+  {
+    "h": 2,
+    "terms": [
+      {
+        "bodyMask": 0,
+        "cost": 3
+      },
+      {
+        "bodyMask": 1,
+        "cost": 4
+      },
+      {
+        "bodyMask": 1,
+        "cost": 5
+      },
+      {
+        "bodyMask": 2,
+        "cost": 4
+      },
+      {
+        "bodyMask": 2,
+        "cost": 5
+      },
+      {
+        "bodyMask": 3,
+        "cost": 5
+      },
+      {
+        "bodyMask": 3,
+        "cost": 6
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 8,
+    "original": {
+      "h": 2,
+      "a": 4,
+      "T": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "mod": 0,
+      "terms": [
+        3,
+        36,
+        37,
+        68,
+        69,
+        101,
+        102
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0,
+      1
+    ]
+  },
+  {
+    "h": 2,
+    "terms": [
+      {
+        "bodyMask": 0,
+        "cost": 3
+      },
+      {
+        "bodyMask": 1,
+        "cost": 4
+      },
+      {
+        "bodyMask": 1,
+        "cost": 5
+      },
+      {
+        "bodyMask": 2,
+        "cost": 5
+      },
+      {
+        "bodyMask": 2,
+        "cost": 6
+      },
+      {
+        "bodyMask": 3,
+        "cost": 6
+      },
+      {
+        "bodyMask": 3,
+        "cost": 7
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 9,
+    "original": {
+      "h": 2,
+      "a": 4,
+      "T": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "mod": 0,
+      "terms": [
+        3,
+        37,
+        38,
+        68,
+        69,
+        102,
+        103
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      1,
+      0
+    ]
+  },
+  {
+    "h": 2,
+    "terms": [
+      {
+        "bodyMask": 0,
+        "cost": 3
+      },
+      {
+        "bodyMask": 1,
+        "cost": 5
+      },
+      {
+        "bodyMask": 1,
+        "cost": 6
+      },
+      {
+        "bodyMask": 2,
+        "cost": 5
+      },
+      {
+        "bodyMask": 2,
+        "cost": 6
+      },
+      {
+        "bodyMask": 3,
+        "cost": 5
+      },
+      {
+        "bodyMask": 3,
+        "cost": 6
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 9,
+    "original": {
+      "h": 2,
+      "a": 4,
+      "T": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "mod": 2,
+      "terms": [
+        3,
+        37,
+        38,
+        69,
+        70,
+        101,
+        102
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0,
+      1
+    ]
+  },
+  {
+    "h": 2,
+    "terms": [
+      {
+        "bodyMask": 0,
+        "cost": 5
+      },
+      {
+        "bodyMask": 1,
+        "cost": 4
+      },
+      {
+        "bodyMask": 1,
+        "cost": 5
+      },
+      {
+        "bodyMask": 2,
+        "cost": 4
+      },
+      {
+        "bodyMask": 2,
+        "cost": 5
+      },
+      {
+        "bodyMask": 3,
+        "cost": 6
+      },
+      {
+        "bodyMask": 3,
+        "cost": 7
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 9,
+    "original": {
+      "h": 2,
+      "a": 4,
+      "T": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "mod": 2,
+      "terms": [
+        5,
+        36,
+        37,
+        68,
+        69,
+        102,
+        103
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0,
+      1
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 7,
+        "cost": 0
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 3,
+    "original": {
+      "h": 3,
+      "a": 3,
+      "T": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          0
+        ]
+      ],
+      "bare": [],
+      "mod": -1,
+      "terms": [
+        224
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 7,
+        "cost": 1
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 4,
+    "original": {
+      "h": 3,
+      "a": 3,
+      "T": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          1
+        ]
+      ],
+      "bare": [],
+      "mod": -1,
+      "terms": [
+        225
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 7,
+        "cost": 2
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 5,
+    "original": {
+      "h": 3,
+      "a": 3,
+      "T": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          1
+        ]
+      ],
+      "bare": [],
+      "mod": 2,
+      "terms": [
+        226
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 7,
+        "cost": 3
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 6,
+    "original": {
+      "h": 3,
+      "a": 3,
+      "T": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          1,
+          1
+        ]
+      ],
+      "bare": [],
+      "mod": 2,
+      "terms": [
+        227
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 7,
+        "cost": 4
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 7,
+    "original": {
+      "h": 3,
+      "a": 3,
+      "T": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          1,
+          1
+        ]
+      ],
+      "bare": [],
+      "mod": 1,
+      "terms": [
+        228
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 3,
+        "cost": 4
+      },
+      {
+        "bodyMask": 4,
+        "cost": 3
+      },
+      {
+        "bodyMask": 7,
+        "cost": 5
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 8,
+    "original": {
+      "h": 3,
+      "a": 3,
+      "T": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          2
+        ]
+      ],
+      "mod": 2,
+      "terms": [
+        67,
+        164,
+        229
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 3,
+        "cost": 4
+      },
+      {
+        "bodyMask": 5,
+        "cost": 4
+      },
+      {
+        "bodyMask": 6,
+        "cost": 4
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 8,
+    "original": {
+      "h": 3,
+      "a": 2,
+      "T": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "bare": [],
+      "mod": 0,
+      "terms": [
+        100,
+        164,
+        196
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 3,
+        "cost": 4
+      },
+      {
+        "bodyMask": 4,
+        "cost": 4
+      },
+      {
+        "bodyMask": 7,
+        "cost": 6
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 9,
+    "original": {
+      "h": 3,
+      "a": 3,
+      "T": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          1,
+          2
+        ]
+      ],
+      "mod": 2,
+      "terms": [
+        100,
+        132,
+        230
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 3,
+        "cost": 4
+      },
+      {
+        "bodyMask": 5,
+        "cost": 5
+      },
+      {
+        "bodyMask": 6,
+        "cost": 5
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 9,
+    "original": {
+      "h": 3,
+      "a": 2,
+      "T": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "bare": [],
+      "mod": 0,
+      "terms": [
+        101,
+        165,
+        196
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 3,
+        "cost": 5
+      },
+      {
+        "bodyMask": 4,
+        "cost": 3
+      },
+      {
+        "bodyMask": 7,
+        "cost": 6
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 9,
+    "original": {
+      "h": 3,
+      "a": 3,
+      "T": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          1,
+          2
+        ]
+      ],
+      "mod": 0,
+      "terms": [
+        101,
+        131,
+        230
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 3,
+        "cost": 5
+      },
+      {
+        "bodyMask": 4,
+        "cost": 4
+      },
+      {
+        "bodyMask": 7,
+        "cost": 5
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 9,
+    "original": {
+      "h": 3,
+      "a": 3,
+      "T": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          1,
+          2
+        ]
+      ],
+      "mod": 3,
+      "terms": [
+        101,
+        132,
+        229
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 1,
+        "cost": 3
+      },
+      {
+        "bodyMask": 2,
+        "cost": 3
+      },
+      {
+        "bodyMask": 4,
+        "cost": 5
+      },
+      {
+        "bodyMask": 5,
+        "cost": 6
+      },
+      {
+        "bodyMask": 6,
+        "cost": 6
+      },
+      {
+        "bodyMask": 7,
+        "cost": 7
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 10,
+    "original": {
+      "h": 3,
+      "a": 3,
+      "T": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "mod": 2,
+      "terms": [
+        35,
+        67,
+        133,
+        166,
+        198,
+        231
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 1,
+        "cost": 3
+      },
+      {
+        "bodyMask": 2,
+        "cost": 5
+      },
+      {
+        "bodyMask": 3,
+        "cost": 6
+      },
+      {
+        "bodyMask": 4,
+        "cost": 5
+      },
+      {
+        "bodyMask": 5,
+        "cost": 6
+      },
+      {
+        "bodyMask": 6,
+        "cost": 4
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 10,
+    "original": {
+      "h": 3,
+      "a": 3,
+      "T": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "mod": 4,
+      "terms": [
+        37,
+        69,
+        100,
+        131,
+        166,
+        198
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 1,
+        "cost": 3
+      },
+      {
+        "bodyMask": 2,
+        "cost": 3
+      },
+      {
+        "bodyMask": 4,
+        "cost": 6
+      },
+      {
+        "bodyMask": 5,
+        "cost": 7
+      },
+      {
+        "bodyMask": 6,
+        "cost": 7
+      },
+      {
+        "bodyMask": 7,
+        "cost": 8
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 11,
+    "original": {
+      "h": 3,
+      "a": 4,
+      "T": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "mod": 0,
+      "terms": [
+        38,
+        67,
+        103,
+        131,
+        167,
+        232
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 1,
+        "cost": 3
+      },
+      {
+        "bodyMask": 2,
+        "cost": 4
+      },
+      {
+        "bodyMask": 4,
+        "cost": 5
+      },
+      {
+        "bodyMask": 5,
+        "cost": 6
+      },
+      {
+        "bodyMask": 6,
+        "cost": 7
+      },
+      {
+        "bodyMask": 7,
+        "cost": 8
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 11,
+    "original": {
+      "h": 3,
+      "a": 4,
+      "T": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "mod": 1,
+      "terms": [
+        37,
+        68,
+        103,
+        131,
+        166,
+        232
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 1,
+        "cost": 3
+      },
+      {
+        "bodyMask": 2,
+        "cost": 4
+      },
+      {
+        "bodyMask": 4,
+        "cost": 6
+      },
+      {
+        "bodyMask": 5,
+        "cost": 7
+      },
+      {
+        "bodyMask": 6,
+        "cost": 6
+      },
+      {
+        "bodyMask": 7,
+        "cost": 7
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 11,
+    "original": {
+      "h": 3,
+      "a": 4,
+      "T": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "mod": 3,
+      "terms": [
+        38,
+        68,
+        102,
+        131,
+        167,
+        231
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 1,
+        "cost": 3
+      },
+      {
+        "bodyMask": 2,
+        "cost": 5
+      },
+      {
+        "bodyMask": 3,
+        "cost": 6
+      },
+      {
+        "bodyMask": 4,
+        "cost": 6
+      },
+      {
+        "bodyMask": 5,
+        "cost": 7
+      },
+      {
+        "bodyMask": 6,
+        "cost": 5
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 11,
+    "original": {
+      "h": 3,
+      "a": 4,
+      "T": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "mod": 0,
+      "terms": [
+        38,
+        69,
+        101,
+        131,
+        167,
+        198
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 1,
+        "cost": 3
+      },
+      {
+        "bodyMask": 2,
+        "cost": 6
+      },
+      {
+        "bodyMask": 3,
+        "cost": 7
+      },
+      {
+        "bodyMask": 4,
+        "cost": 6
+      },
+      {
+        "bodyMask": 5,
+        "cost": 7
+      },
+      {
+        "bodyMask": 6,
+        "cost": 4
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 11,
+    "original": {
+      "h": 3,
+      "a": 4,
+      "T": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "mod": 3,
+      "terms": [
+        38,
+        70,
+        100,
+        131,
+        167,
+        199
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 1,
+        "cost": 4
+      },
+      {
+        "bodyMask": 2,
+        "cost": 5
+      },
+      {
+        "bodyMask": 3,
+        "cost": 7
+      },
+      {
+        "bodyMask": 4,
+        "cost": 5
+      },
+      {
+        "bodyMask": 5,
+        "cost": 7
+      },
+      {
+        "bodyMask": 6,
+        "cost": 4
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 11,
+    "original": {
+      "h": 3,
+      "a": 4,
+      "T": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "mod": 2,
+      "terms": [
+        37,
+        69,
+        100,
+        132,
+        167,
+        199
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 1,
+        "cost": 4
+      },
+      {
+        "bodyMask": 2,
+        "cost": 6
+      },
+      {
+        "bodyMask": 3,
+        "cost": 6
+      },
+      {
+        "bodyMask": 4,
+        "cost": 6
+      },
+      {
+        "bodyMask": 5,
+        "cost": 6
+      },
+      {
+        "bodyMask": 6,
+        "cost": 4
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 11,
+    "original": {
+      "h": 3,
+      "a": 4,
+      "T": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "mod": 5,
+      "terms": [
+        38,
+        70,
+        100,
+        132,
+        166,
+        198
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 0,
+        "cost": 3
+      },
+      {
+        "bodyMask": 3,
+        "cost": 5
+      },
+      {
+        "bodyMask": 3,
+        "cost": 6
+      },
+      {
+        "bodyMask": 5,
+        "cost": 5
+      },
+      {
+        "bodyMask": 5,
+        "cost": 6
+      },
+      {
+        "bodyMask": 6,
+        "cost": 5
+      },
+      {
+        "bodyMask": 6,
+        "cost": 6
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 10,
+    "original": {
+      "h": 3,
+      "a": 4,
+      "T": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          3,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "mod": 0,
+      "terms": [
+        3,
+        101,
+        102,
+        165,
+        166,
+        197,
+        198
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 1,
+        "cost": 3
+      },
+      {
+        "bodyMask": 2,
+        "cost": 5
+      },
+      {
+        "bodyMask": 3,
+        "cost": 4
+      },
+      {
+        "bodyMask": 4,
+        "cost": 5
+      },
+      {
+        "bodyMask": 5,
+        "cost": 6
+      },
+      {
+        "bodyMask": 6,
+        "cost": 6
+      },
+      {
+        "bodyMask": 7,
+        "cost": 7
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 10,
+    "original": {
+      "h": 3,
+      "a": 4,
+      "T": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "mod": 2,
+      "terms": [
+        35,
+        69,
+        100,
+        133,
+        166,
+        198,
+        231
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 1,
+        "cost": 3
+      },
+      {
+        "bodyMask": 2,
+        "cost": 5
+      },
+      {
+        "bodyMask": 3,
+        "cost": 6
+      },
+      {
+        "bodyMask": 4,
+        "cost": 5
+      },
+      {
+        "bodyMask": 5,
+        "cost": 6
+      },
+      {
+        "bodyMask": 6,
+        "cost": 6
+      },
+      {
+        "bodyMask": 7,
+        "cost": 5
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 10,
+    "original": {
+      "h": 3,
+      "a": 4,
+      "T": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "mod": 5,
+      "terms": [
+        35,
+        69,
+        102,
+        133,
+        166,
+        198,
+        229
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 1,
+        "cost": 4
+      },
+      {
+        "bodyMask": 2,
+        "cost": 4
+      },
+      {
+        "bodyMask": 3,
+        "cost": 6
+      },
+      {
+        "bodyMask": 4,
+        "cost": 4
+      },
+      {
+        "bodyMask": 5,
+        "cost": 6
+      },
+      {
+        "bodyMask": 6,
+        "cost": 6
+      },
+      {
+        "bodyMask": 7,
+        "cost": 6
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 10,
+    "original": {
+      "h": 3,
+      "a": 4,
+      "T": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "mod": 0,
+      "terms": [
+        36,
+        68,
+        102,
+        132,
+        166,
+        198,
+        230
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 1,
+        "cost": 4
+      },
+      {
+        "bodyMask": 2,
+        "cost": 4
+      },
+      {
+        "bodyMask": 3,
+        "cost": 6
+      },
+      {
+        "bodyMask": 4,
+        "cost": 5
+      },
+      {
+        "bodyMask": 5,
+        "cost": 5
+      },
+      {
+        "bodyMask": 6,
+        "cost": 5
+      },
+      {
+        "bodyMask": 7,
+        "cost": 7
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 10,
+    "original": {
+      "h": 3,
+      "a": 4,
+      "T": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "mod": 0,
+      "terms": [
+        37,
+        68,
+        101,
+        132,
+        165,
+        198,
+        231
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 1,
+        "cost": 5
+      },
+      {
+        "bodyMask": 2,
+        "cost": 5
+      },
+      {
+        "bodyMask": 3,
+        "cost": 4
+      },
+      {
+        "bodyMask": 4,
+        "cost": 5
+      },
+      {
+        "bodyMask": 5,
+        "cost": 4
+      },
+      {
+        "bodyMask": 6,
+        "cost": 6
+      },
+      {
+        "bodyMask": 7,
+        "cost": 7
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 10,
+    "original": {
+      "h": 3,
+      "a": 4,
+      "T": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "mod": 5,
+      "terms": [
+        37,
+        69,
+        100,
+        133,
+        164,
+        198,
+        231
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 0,
+        "cost": 3
+      },
+      {
+        "bodyMask": 3,
+        "cost": 5
+      },
+      {
+        "bodyMask": 3,
+        "cost": 6
+      },
+      {
+        "bodyMask": 5,
+        "cost": 6
+      },
+      {
+        "bodyMask": 5,
+        "cost": 7
+      },
+      {
+        "bodyMask": 6,
+        "cost": 6
+      },
+      {
+        "bodyMask": 6,
+        "cost": 7
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 11,
+    "original": {
+      "h": 3,
+      "a": 4,
+      "T": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          3,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "mod": 0,
+      "terms": [
+        3,
+        102,
+        103,
+        166,
+        167,
+        197,
+        198
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 1,
+        "cost": 4
+      },
+      {
+        "bodyMask": 2,
+        "cost": 4
+      },
+      {
+        "bodyMask": 3,
+        "cost": 6
+      },
+      {
+        "bodyMask": 4,
+        "cost": 5
+      },
+      {
+        "bodyMask": 5,
+        "cost": 7
+      },
+      {
+        "bodyMask": 6,
+        "cost": 7
+      },
+      {
+        "bodyMask": 7,
+        "cost": 7
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 11,
+    "original": {
+      "h": 3,
+      "a": 4,
+      "T": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "mod": 0,
+      "terms": [
+        37,
+        68,
+        103,
+        132,
+        167,
+        198,
+        231
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 1,
+        "cost": 4
+      },
+      {
+        "bodyMask": 2,
+        "cost": 4
+      },
+      {
+        "bodyMask": 3,
+        "cost": 6
+      },
+      {
+        "bodyMask": 4,
+        "cost": 6
+      },
+      {
+        "bodyMask": 5,
+        "cost": 6
+      },
+      {
+        "bodyMask": 6,
+        "cost": 6
+      },
+      {
+        "bodyMask": 7,
+        "cost": 8
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 11,
+    "original": {
+      "h": 3,
+      "a": 4,
+      "T": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "mod": 0,
+      "terms": [
+        38,
+        68,
+        102,
+        132,
+        166,
+        198,
+        232
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 1,
+        "cost": 4
+      },
+      {
+        "bodyMask": 2,
+        "cost": 5
+      },
+      {
+        "bodyMask": 3,
+        "cost": 5
+      },
+      {
+        "bodyMask": 4,
+        "cost": 5
+      },
+      {
+        "bodyMask": 5,
+        "cost": 7
+      },
+      {
+        "bodyMask": 6,
+        "cost": 6
+      },
+      {
+        "bodyMask": 7,
+        "cost": 8
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 11,
+    "original": {
+      "h": 3,
+      "a": 4,
+      "T": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "mod": 1,
+      "terms": [
+        37,
+        69,
+        102,
+        132,
+        165,
+        199,
+        232
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 1,
+        "cost": 4
+      },
+      {
+        "bodyMask": 2,
+        "cost": 5
+      },
+      {
+        "bodyMask": 3,
+        "cost": 7
+      },
+      {
+        "bodyMask": 4,
+        "cost": 5
+      },
+      {
+        "bodyMask": 5,
+        "cost": 7
+      },
+      {
+        "bodyMask": 6,
+        "cost": 6
+      },
+      {
+        "bodyMask": 7,
+        "cost": 6
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 11,
+    "original": {
+      "h": 3,
+      "a": 4,
+      "T": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "mod": 3,
+      "terms": [
+        37,
+        69,
+        102,
+        132,
+        167,
+        199,
+        230
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 1,
+        "cost": 4
+      },
+      {
+        "bodyMask": 2,
+        "cost": 5
+      },
+      {
+        "bodyMask": 3,
+        "cost": 7
+      },
+      {
+        "bodyMask": 4,
+        "cost": 6
+      },
+      {
+        "bodyMask": 5,
+        "cost": 6
+      },
+      {
+        "bodyMask": 6,
+        "cost": 5
+      },
+      {
+        "bodyMask": 7,
+        "cost": 7
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 11,
+    "original": {
+      "h": 3,
+      "a": 4,
+      "T": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "mod": 3,
+      "terms": [
+        38,
+        69,
+        101,
+        132,
+        166,
+        199,
+        231
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "h": 3,
+    "terms": [
+      {
+        "bodyMask": 1,
+        "cost": 5
+      },
+      {
+        "bodyMask": 2,
+        "cost": 5
+      },
+      {
+        "bodyMask": 3,
+        "cost": 6
+      },
+      {
+        "bodyMask": 4,
+        "cost": 6
+      },
+      {
+        "bodyMask": 5,
+        "cost": 5
+      },
+      {
+        "bodyMask": 6,
+        "cost": 5
+      },
+      {
+        "bodyMask": 7,
+        "cost": 8
+      }
+    ],
+    "bareBad": 0,
+    "pairBad": [],
+    "overhead": 11,
+    "original": {
+      "h": 3,
+      "a": 4,
+      "T": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          1,
+          1
+        ]
+      ],
+      "bare": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "mod": 5,
+      "terms": [
+        38,
+        69,
+        101,
+        133,
+        165,
+        198,
+        232
+      ],
+      "bareBad": 0,
+      "pairBad": []
+    },
+    "oldToCanonical": [
+      2,
+      0,
+      1
+    ]
+  }
+]

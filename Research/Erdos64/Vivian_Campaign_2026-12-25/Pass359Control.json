@@ -1,0 +1,18 @@
+{
+  "types": 534,
+  "checks": 1443699,
+  "valid": 63737,
+  "equal": 63489,
+  "unequal": 248,
+  "short": 2985,
+  "shortMinY": 8,
+  "firstUnequal": 11,
+  "firstNested": 11,
+  "bank": {
+    "sets": 5000,
+    "intervals": 251212,
+    "coverage": 250917,
+    "selected": 33644,
+    "minimumRatio": 0.16822429906542055
+  }
+}

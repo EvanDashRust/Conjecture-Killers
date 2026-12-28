@@ -1,0 +1,52 @@
+{
+  "concrete": {
+    "alpha": "7/50",
+    "beta": "57001/100000",
+    "q": "8599/10000",
+    "rho": "197/200",
+    "sigma": "1/100",
+    "tau": "9/1000",
+    "C": "400/1",
+    "theta": "127/250"
+  },
+  "margins": {
+    "alphaBound": "1/350",
+    "rhoBelowOne": "3/200",
+    "tauPositive": "9/1000",
+    "sigmaAboveTau": "1/1000",
+    "pricePairTolerance": "103/20000",
+    "reserveExponent": "273/500",
+    "clusterExponent": "47/50",
+    "finalGridWidthExponent": "103/20000",
+    "smallPairBinMargin": "1/2000",
+    "smallToggleAccumulation": "1/125",
+    "scaleWeaveMargin": "1/50000",
+    "windowLossMargin": "997/200000",
+    "labelBinMargin": "28999/100000",
+    "productiveBinsMargin": "1/10000",
+    "finalToggleMargin": "8123/25000000",
+    "binLengthMargin": "28989/100000"
+  },
+  "parametric": 1000,
+  "last": {
+    "alpha": "1000/7007",
+    "alphaBound": "1/7007",
+    "rhoBelowOne": "1/50050",
+    "tauPositive": "1/200200",
+    "sigmaAboveTau": "1/200200",
+    "pricePairTolerance": "50051/5010005000",
+    "reserveExponent": "10020060033/10020010000",
+    "clusterExponent": "25050075033/5010005000",
+    "finalGridWidthExponent": "50051/5010005000",
+    "smallPairBinMargin": "1/100100",
+    "smallToggleAccumulation": "1/50050",
+    "scaleWeaveMargin": "20896/131514383",
+    "windowLossMargin": "6245/47823412",
+    "labelBinMargin": "75186487/263028766",
+    "productiveBinsMargin": "10448/175350175",
+    "finalToggleMargin": "10448/175350175",
+    "binLengthMargin": "1881149640151/6582294869150"
+  },
+  "logarithmicRows": 6,
+  "contactRows": 5000
+}

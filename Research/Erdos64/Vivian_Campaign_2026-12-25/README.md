@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 312 gives a two-entry exact-class separator for cross-thread later contacts, excludes the fully paid tagged variable cactus with a finite-price contact at g>2, and constrains strong-port trees even with all prices diverging. Pass 311 restricts the paid cycle obstruction; Passes 309–310 address untagged strip overhead except modulus four. Global transfer and unrestricted vertex ceiling open. Eastern written 1448/775; full Lean 17/9.
+**Status: OPEN.** Pass 313 repairs a local logical host for adjacent paid tags, obtains power-saving menu gaps and cheap returns, forces interval-rich tags to be polynomial-scale minima, and exhibits an arithmetic obstruction to a gaps-only proof. Pass 312 gives cross-thread payment and the paid cactus exclusion with a finite-price contact. Untagged modulus-four overhead, all-diverging tag bodies and global transfer remain. Unrestricted vertex ceiling open. Eastern written 1448/775; full Lean 17/9.
 
+- [Pass 313 locally repaired ambient, paired gaps and tag scale separation](Pass-313.md), [controls](Pass313Control.js), [results](Pass313Control.json).
 - [Pass 312 exact-thread grouping, finite-price parity and paid cactus exclusion](Pass-312.md), [controls](Pass312Control.js), [results](Pass312Control.json).
 - [Pass 311 paid folds across variable turns and the residual tagged cycle](Pass-311.md), [controls](Pass311Control.js), [results](Pass311Control.json).
 - [Pass 310 three-contact exchanges, exact returns and local W caps](Pass-310.md), [controls](Pass310Control.js), [results](Pass310Control.json).

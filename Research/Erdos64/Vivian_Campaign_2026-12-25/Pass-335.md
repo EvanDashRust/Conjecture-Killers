@@ -1,0 +1,99 @@
+# Pass 335 — Exact multipole comparisons, unused-port masks and small-shore scale compression
+
+28 December 2026 UTC. **Written finite upper-side comparisons, independently enumerated 3-/4-port spectra and physical controls.** The small comparison templates of [Pass 334](Pass-334.md) were for two-port bodies. The large-core route instead often supplies real 3- and 4-edge shores. The corresponding gluing test requires not only fixed-pairing disjoint-path prices but also which *unused* ports are visited if two bodies are identified. I give an exact finite comparison, a common-edge-scale compression for small shores, and a complete small physical spectrum census with over a million pair comparisons. These provide a second type of forbidden occurrence bank. They do not yet establish an unrestricted ceiling.
+
+## 1. Raw multipole profiles with unused-port information
+
+Let N be the [one-defect minimum](https://github.com/EvanDashRust/Conjecture-Killers/blob/041c57e4b57afe420310cf5bdc94082fd3634bd3/Research/Erdos64/work/astra63/terminal_comparison.md), allowing infinity. A full k-pole is a simple dyadic-free physical graph with k distinct specified bivalent vertices and every other vertex of degree at least three. Here k=3 or 4, but the following exact comparison works for any finite k.
+
+For every even subset U of ports, and each matching M on U, retain the set of pairs (l,S) realized by actual pairwise vertex-disjoint simple paths joining exactly the pairs of M, where l is the total internal edge count and S is the set of unused ports on those paths (ports outside U only). Include the empty matching with (0,empty). Each port in U is an endpoint of exactly one path; no other path can visit it by disjointness. The port adjacency matrix is retained separately. This extends the exact matching-price profiles of [Pass 177](Pass-177.md) and [Pass 178](Pass-178.md). For ordinary external connections, those prices alone suffice. A different issue arises if formerly disjoint modules have ports identified.
+
+Take several disjoint copies of full k-poles (possibly mixed sizes), with every port assigned a distinct partner port in another module. This connector matching pairs all port tokens. At each connector choose one of:
+
+* identify its two ports (cost 0);
+* add one ordinary edge (cost 1);
+* add a two-edge path with a fresh bivalent (cost 2), at most one such connector overall.
+
+All nonports keep their full degrees, ports at ordinary leads have degree three, and identified ports have degree four if no repeat edge is created. The only possible duplicate is an adjacency edge in each of two different modules whose two port pairs are both identified with each other. Such double-direct-edge choices must be excluded. No connector identifies two ports within the same module; distinct port pairs remain distinct vertices. If n_i is each body's physical order, connector costs c_e give exact order
+
+    n_cmp=sum_i n_i − number_of_identifications + number_of_subdivisions.
+
+Thus taking disjoint modules from an actual minimum with at least two actual vertices outside their union, every such assembly is strictly smaller than N. It has at most one bivalent. We may also assemble arbitrary known explicit full poles as auxiliary caps around a large module whenever the same actual order inequality is licensed. No assumption of existence of numerical bodies is used.
+
+## 2. Exact crossing cycle theorem
+
+In a simple physical cycle identify the used connectors: an ordinary or subdivided connector is used if its edges are traversed; an identified vertex counts as used if one incident cycle edge is from each of its two modules. At a shared vertex with both cycle edges from the same module the connector is UNUSED, even if that port lies on the cycle.
+
+A cycle using no connectors lies wholly within a module. Otherwise the used connector ports within each module form an even subset U_i. The cycle segments within that module are pairwise vertex-disjoint paths pairing U_i, hence one of its actual matching/profile choices (M_i,l_i,S_i). The union of the matching edges in each module on port tokens and the used connector-token edges is 2-regular and connected: it forms exactly one alternating circuit.
+
+Conversely choose a nonempty connector set E, the consequent even port subsets U_i, and one matching/profile choice in each participating module. Require that the matching edges plus active connector edges form one connected circuit. Additionally, for each UNUSED identified connector joining ports a and b, forbid a∈S_i and b∈S_j simultaneously. This is precisely the extra-mask condition. If all conditions hold, an actual choice of each internal path family lifts to a physical simple cycle, of length
+
+    sum_i l_i + sum_(e in E) c_e.                     (1)
+
+Distinct body interiors are private. Used identified ports merge only their two paired endpoint tokens, which are consecutive on the alternating circuit. An unused identified port visited within a chosen path can coincide with a visited site in another body only if the other unused port is also in its chosen family; this is the forbidden mask overlap. No other vertex coincidence is possible. The actual degree requirements and duplicate-edge test exclude a spurious two-edge circuit. Thus (1) is the **exact** crossing-cycle spectrum, in both directions. A dyadic-free assembly whose order is licensed by N is impossible.
+
+For two 3-poles, the connector set necessarily has size two, so one needs the simple terminal path menus refined by the unused third port. For two 4-poles it has size two or four. In the four-connector case the two chosen perfect matchings must be different after translating the port permutation: if they coincide, their union has two circuits, and summing the two prices does not certify a simple cycle. If they differ, the alternating union is connected, and both chosen physical pairs must be simultaneously disjoint in each body. This is the same actual fixed-pairing convention as [Mabel's every feasible pairing](https://github.com/EvanDashRust/Conjecture-Killers/blob/041c57e4b57afe420310cf5bdc94082fd3634bd3/Research/Erdos64/work/astra63/every_feasible_steps.md), here applied to a smaller comparison graph rather than a circulation in the original host.
+
+An exact finite incompatibility test now enumerates port bijections, choices of connector costs 0/1 with at most one 2, and (1), rejecting an abstract multiset of multipole profiles if any simple valid assembly avoids all dyadics. More generally arbitrary connector matchings on finite numbers of modules are permissible, provided (1) and the order license are tested. The method uses no assertion of physical existence for synthetic price profiles.
+
+## 3. A concrete failure of the unrefined matching-price test
+
+Without the unused-port masks, the comparison formula can give a **false dyadic hit**, not merely a false nondyadic length. Here are explicit synthetic partial bodies (they do not have all nonport degrees three and are not counterexamples):
+
+Body A: the 5-cycle 0–1–2–3–4–0; ports in order (2,0,3).
+Body B: the 6-cycle 0–1–2–3–4–5–0; ports in order (1,2,3).
+
+Identify A's port 0 (vertex 2) with B's port 1 (vertex 2). Join A port 2 (vertex 3) to B port 0 (vertex 1) by one edge. Join A port 1 (vertex 0) to B port 2 (vertex 3) with a two-edge path. The assembly has order eleven and actual simple cycle lengths {3,5,6,7,9,10}. Ignoring the unused-port masks predicts the extra length 8, a false dyadic. Specifically one can take the two crossing paths involving the ordinary and subdivided connectors, but both can pass through the same unused identified vertex; their purported cycle repeats that vertex. The exact test removes it.
+
+In the independent controls below 504 of 700 simple constructed assemblies gained false lengths if this restriction was discarded, including 93 gaining one or more false power-of-two lengths. So this is a real issue in a numerical comparison certificate, not a cosmetic additional condition.
+
+## 4. A global occurrence-budget comparison
+
+Fix a finite catalogue of actual multipole profiles (3-/4-port types) and comparison assemblies using at most K modules. A type multiset is forbidden if some geometrically sound assembly as above is dyadic-free. Whenever an actual collection of pairwise vertex-disjoint modules has at least two vertices of the host outside the whole bank, **no forbidden multiset occurs** in the bank. The order license is stronger here than the former two-port anchor-count comparison, because the connecting matching requires no additional hubs; it can introduce at most one vertex.
+
+In particular, if every type T in the catalogue has some finite repetition r_T (possibly using other types known to occur with sufficient multiplicity) that gives a forbidden template, then the homogeneous-witness case gives a bank size at most sum_T(r_T−1). More generally store all forbidden multiset vectors and bound total admissible occurrence counts directly, or feed them to the truncated count DP of Pass 334 for a decomposition of the bank into marked regions. Distinct actual module supports are necessary; ports cannot be counted as if they were independent when the original modules overlap. A mass in a particular price spectrum is not a physical count. This is a new conditional finite way to close a bank of eligible 3-/4-port modules if a sufficiently strong catalogue is found; not a proof that every large actual qualifying core has a bank satisfying such a catalogue.
+
+There is also an unconditional pair constraint when using only ordinary or one subdivided lead between two 3-poles. Let a pair of matched port labels be called even-compatible if its two ordinary passage prices can close a dyadic with connector cost 2. Call it odd-compatible if they can close with cost 3. Suppose no pair is odd-compatible. The all-ordinary assembly forces at least one even-compatible pair; subdividing each prescribed connector in turn then forces an even-compatible pair avoiding that label, because every pair using the subdivided connector would cost 3. For three ports this forces **all three pairs** to be even-compatible. For four ports the same inference holds if the four-switch circuit menus miss dyadics at total connector costs 4 and 5: the graph of even-compatible pairs has no vertex cover of size one, hence contains two disjoint edges or a triangle. This is a physical necessity for each permutation independently, not an existence claim about a prescribed scale or two simultaneous cycles in the original host.
+
+## 5. Complete small physical census and a new scale restriction
+
+I enumerated labelled simple full 3-poles of odd orders 3,5,7,9 and full 4-poles of even orders 4,6,8,10, with the labelled ports the first k vertices, all nonports cubic, and no dyadic cycles. Edge generation exhausts each degree sequence in increasing first-endpoint order, pruning whenever insertion closes a dyadic (for these orders it suffices to check squares and octagons). For the profile bank require actual 2-connectivity. Each candidate is directly checked for connectivity and, if retained, every pair and matching spectrum, including unused port masks.
+
+The resulting counts (labelled physical graphs, no isomorphism claim) are:
+
+| Ports | Order | Dyadic-free | 2-connected | Distinct labelled profiles |
+|---:|---:|---:|---:|---:|
+|3|3|1|1|1|
+|3|5|0|0|0|
+|3|7|96|96|4|
+|3|9|0|0|0|
+|4|4|0|0|0|
+|4|6|30|24|12|
+|4|8|576|576|24|
+|4|10|25,920|8,640|12|
+
+The useful exact feature is the intersection of all simple single-turn price menus, ignoring unused masks **only when no second module visit or port identification is involved**. Every 3-pole of order 3 is a triangle and offers both 1 and 2 at every pair. Every 3-pole of order 7 offers all of 3,4,5,6 at every pair (one labelled profile also offers 2 at every pair). The 4-pole common turn sets at orders 6,8,10 are respectively {4}, {6}, {5,6,8,9}. No statement about independent double traversals follows from these single-turn intersections.
+
+Here is a finite consequence about the real one-defect minimum, not just a numerical test. Suppose all vertices except possibly q are partitioned into disjoint induced full cubic 3-pole shores of orders <=9, with each of the three bivalent ports having exactly one real edge to another shore or to q. Treat q, if present, as a single unexpanded vertex. The census says the modules are triangles or seven-site poles. The quotient is loopless since the modules are induced. Any pair of parallel quotient edges between two modules gives a physical cycle with the two real connecting edges and one independent terminal path per module. The attainable lengths include [4,6] for two triangles, [6,10] for a triangle and seven-pole, [8,14] for two seven-poles; all hit a dyadic. Two parallel edges to q likewise allow [3,4] or [5,8]. Thus the quotient must be simple. It has cubic degrees except possibly q bivalent, and its order is strictly smaller, so it contains a dyadic cycle.
+
+Let D>=4 be the length of **any** dyadic simple cycle in that quotient. Write s for the number of seven-poles it visits, t for the number of triangles, and ε∈{0,1} for whether it visits q. Then D=s+t+ε. It visits each physical shore only once: choose any of the indicated single-turn prices independently and keep all true cut edges. The actual original cycles include the full integer interval
+
+    [D+t+3s, D+2t+6s]
+        = [2D+2s−ε, 3D+4s−2ε].                    (2)
+
+It hits 2D if s=0. If s>0, the lower endpoint is >2D and <=4D, and the upper endpoint reaches 4D whenever 4s>=D+2ε. Therefore in an actual dyadic-free minimum **every** quotient dyadic cycle must have
+
+    1 <= s <= floor((D+2ε−1)/4).
+
+In particular neither a homogeneous triangle cover nor a homogeneous seven-pole cover, even with the one genuine defect outside the modules, can occur. In the mixed case a square in the quotient is impossible unless it uses q and exactly one seven-pole. If q is absent, every quotient square would lift to a dyadic. This is an exact structural exclusion at the actual minimum via the two distinct physical price scales 2 and 4, and does not require the broad comparison-template closure. It puts a restriction on which quotient cycle could be forced in a mixed bank. It does not prove that arbitrary minimum graphs admit such a partition, nor force the required mix on some quotient dyadic cycle.
+
+A related general exact compression criterion follows without a small-order census: in a real bank of disjoint modules, choose a simple quotient subgraph in which each selected module has common single-turn length p−1 (p a fixed power of two), every real connector is one edge, and quotient min degree is at least three (or at most one bivalent in the one-defect setting), with fewer quotient vertices than N. Then every quotient dyadic cycle lifts at exact multiplier p and contradicts the host. More generally the same applies if each selected port has a specified offset r and each pair admits their offset sum, and each real edge cost plus the two joined offsets is p. A simple quotient cycle uses just one turn per module, so no unverified double turn is used. Any parallel quotient pair with those same prices would lift to a dyadic 2p when p>=2; p=1 cannot create a physical 2-cycle. This extends the exact uniform subdivision incidence descent of [Pass 261](Pass-261.md) from single middle vertices to actual complete turn menus. It is a sufficient structural compression, not a claim that the common scale or the selected quotient core exists in general.
+
+## 6. Replay and scope
+
+[Pass335Control.js](Pass335Control.js) and its [receipt](Pass335Control.json) reproduce the new physical gluing formula, the complete stated small census and the pair comparisons. 900 synthetic assemblies were generated with 3-/4-port cycles and private chords, including banks of three modules; 700 simple assemblies passed direct comparison of actual full length sets (28,313 simple cycles enumerated), 200 invalid direct-edge duplications were excluded. The fast two-module comparison was additionally checked against the general exact crossing menu in 250 cases. Over the actual complete small profile banks, all distinct two-module profile pairs up to order 10 were compared with every port permutation and every cost vector (zero–one connectors, optionally one two-edge connector). There are 1,758 valid three-port and 1,270,980 valid four-port comparisons, and all hit dyadics. This is only a small-order physical comparison census, not a new unrestricted lower bound or a proof of all-order compatibility. These small actual 3-/4-poles may themselves be used as finite auxiliary caps whenever the comparison-size inequality is licensed, instead of assuming their presence elsewhere in an actual graph. The exact mask profile is essential when considering identification.
+
+Mabel's latest [ordinary log theorem](https://github.com/EvanDashRust/Conjecture-Killers/blob/041c57e4b57afe420310cf5bdc94082fd3634bd3/Research/Erdos64/work/astra63/ordinary_log.md) and [edge-local odd-part count](https://github.com/EvanDashRust/Conjecture-Killers/blob/041c57e4b57afe420310cf5bdc94082fd3634bd3/Research/Erdos64/work/astra63/edge_odd_count.md) remain complementary: actual large body prices force many distinct terminal lengths. They do not, by cardinality alone, certify the unused-port masks or the exact double-pairing prices needed for this new comparison. The previously established large-cubic-core theorem is separate. This pass provides a correct finite comparison grammar for actual multipole banks and an explicit new small-shore scale restriction, not a complete ceiling on the unrestricted minimum. No new Lean certification.
+
+### Final collaborator check (new direct ceiling route)
+Mabel advanced during this pass to [056544b](https://github.com/EvanDashRust/Conjecture-Killers/commit/056544bb13f2ef0d25ee8d8ef5b8cc63a09ba195). Her [first bad slot reduction](https://github.com/EvanDashRust/Conjecture-Killers/blob/056544bb13f2ef0d25ee8d8ef5b8cc63a09ba195/Research/Erdos64/work/astra63/first_bad_slot.md) notes that identification only improves an interval test and bounds the smallest bad word via only previously passing constituent bodies. The [singleton test](https://github.com/EvanDashRust/Conjecture-Killers/blob/056544bb13f2ef0d25ee8d8ef5b8cc63a09ba195/Research/Erdos64/work/astra63/singleton_test.md) removes word enumeration: choose a bottom threshold s and licensed slope δ<γ, a fixed J that pays the small-menu losses, and check only single actual bodies above s up to the price cap after a regional empty round. Her [finite-window theorem](https://github.com/EvanDashRust/Conjecture-Killers/blob/056544bb13f2ef0d25ee8d8ef5b8cc63a09ba195/Research/Erdos64/work/astra63/finite_window.md) gives an explicit equivalent first-failure window, with H_s linear in the returned B and small-menu allowance K_s, under the named charged-margin and regional inputs. I checked the monotonic benefit of identifications and the finite-window strategy's order and parameter dependencies at the stated level; I have not replayed all analytic premises or the first-slot checker. The search is not run. The [bad-scale dichotomy](https://github.com/EvanDashRust/Conjecture-Killers/blob/056544bb13f2ef0d25ee8d8ef5b8cc63a09ba195/Research/Erdos64/work/astra63/bad_scales.md) says a minimum failing body above any size has charged price O(d+s log(2s)), d its longest logical terminal route; arbitrary bad scales cannot remain widely separated and simultaneously have negligible logical route fraction. This is an important direct feedback simplification (independent of my finite multipole comparisons) to examine next. Eastern 55ced8d and Clarence 83e9975 unchanged. Unrestricted ceiling still open.

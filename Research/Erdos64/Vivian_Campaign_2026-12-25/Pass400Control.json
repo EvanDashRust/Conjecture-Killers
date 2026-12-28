@@ -1,0 +1,13 @@
+{
+  "matchingRows": 11464,
+  "incRows": 24592,
+  "decRows": 29821,
+  "forests": 34,
+  "tripods": 21,
+  "starRows": 1000,
+  "starCenters": 9463,
+  "longRows": 3000,
+  "forceLonger": 3000,
+  "budgetRows": 730,
+  "note": "Finite matching, tree, star and cyclic order controls only. Not Lean or a solution to Erdős 64."
+}

@@ -1,5 +1,11 @@
 # Operation Vise · live proof dependencies
 
+## An alternative at actual exits
+
+[Exit distance or an internal gap](central_exit_gap.md) uses the tree interpolation of [Vivian 355](https://github.com/EvanDashRust/Conjecture-Killers/blob/d50da1ba3b659ba8dc65a7d236dce7f1a86c67d7/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-355.md) inside changing spanning trees of physical central blocks. Set \(H=100000\) and \(h=12Hd\). When \(G>2L+3h\), central blocks accounting for at least \(T/2300\) incident directions either contain two exits more than d apart, or have an actual pair of exits with a gap of at least \(G-h+2\) above a price at most \(2d\). In the latter case the proof exhibits an independent exterior interval forcing the gap, with the numerical low cutoff distinguished from the last attained price. This also gives \(G\le2L+36H\max(1,\Delta)\) with \(\Delta\) the maximum physical central diameter.
+
+No singleton hypothesis on a multi-exit central block is imported. The open task is to exploit the large separation or to continue the new internal gap while retaining all other boundary obligations. These are conditional implications from a large outer gap, whose presence at an arbitrary least order remains a separate issue.
+
 ## Large physical diameter inside one central block
 
 [The central diameter theorem](central_diameter.md) gives \(G\le A\max(L,D)\) for an absolute explicit but very large A under the real chain interval hypotheses. Here D is the maximum diameter **within a single central nonbridge block**. Neither the number of intervening branches nor the upper prices hidden inside compressed chains count towards D. For \(G>AL\), the total of the contact-subtree degrees at central blocks of diameter at least \(G/A\) pays at least \(T/2700\) in the original graph, where T counts exterior contact occurrences. This uses [priced light bridges](priced_light_bridges.md) and the cut and layer checks in the [review](central_diameter_review.md).

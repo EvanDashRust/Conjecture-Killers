@@ -1,5 +1,15 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## An alternative at actual exits
+
+[Exit distance or an internal gap](central_exit_gap.md) uses the tree interpolation of [Vivian 355](https://github.com/EvanDashRust/Conjecture-Killers/blob/d50da1ba3b659ba8dc65a7d236dce7f1a86c67d7/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-355.md) inside changing spanning trees of physical central blocks. Set \(H=100000\) and \(h=12Hd\). When \(G>2L+3h\), central blocks accounting for at least \(T/2300\) incident directions either contain two exits more than d apart, or have an actual pair of exits with a gap of at least \(G-h+2\) above a price at most \(2d\). In the latter case the proof exhibits an independent exterior interval forcing the gap, with the numerical low cutoff distinguished from the last attained price. This also gives \(G\le2L+36H\max(1,\Delta)\) with \(\Delta\) the maximum physical central diameter.
+
+No singleton hypothesis on a multi-exit central block is imported. The open task is to exploit the large separation or to continue the new internal gap while retaining all other boundary obligations. These are conditional implications from a large outer gap, whose presence at an arbitrary least order remains a separate issue.
+
+Reproduce `python -B check_near_diameter.py` and `python -B check_exit_window.py`. The first tests tree path relations and the failure of power interpolation at the exact threshold without full degrees. The second includes a physical control with an unattained numerical band endpoint. For a possible further transfer, take the union of short witnesses for **all** accessible exit pairs in a central block, with one anchored exit whenever a contact lies in the block. Check genuine disjoint flanks, new marks, and the two consecutive pair tests before a three-level test.
+
+Reviewed [Vivian 357](https://github.com/EvanDashRust/Conjecture-Killers/blob/d50da1ba3b659ba8dc65a7d236dce7f1a86c67d7/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-357.md) at d50da1b. Its socket analysis distinguishes stripped contacts, unstripped contacts, and the need to avoid a third socket in simulating a particular passage. Eastern 55ced8d and Clarence 83e9975 unchanged.
+
 ## Large physical diameter inside one central block
 
 [The central diameter theorem](central_diameter.md) gives \(G\le A\max(L,D)\) for an absolute explicit but very large A under the real chain interval hypotheses. Here D is the maximum diameter **within a single central nonbridge block**. Neither the number of intervening branches nor the upper prices hidden inside compressed chains count towards D. For \(G>AL\), the total of the contact-subtree degrees at central blocks of diameter at least \(G/A\) pays at least \(T/2700\) in the original graph, where T counts exterior contact occurrences. This uses [priced light bridges](priced_light_bridges.md) and the cut and layer checks in the [review](central_diameter_review.md).

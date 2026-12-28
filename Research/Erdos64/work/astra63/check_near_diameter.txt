@@ -1,0 +1,2 @@
+{'tree shapes': 47, 'separated masks': 9887, 'with interior contacts': 7870, 'row tests': 47219, 'repeated projection': 9122, '3 point': 9566, '4 point': 9183}
+boundary stars passing every interval cycle, failing additivity: 18

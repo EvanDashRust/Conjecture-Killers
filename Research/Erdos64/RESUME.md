@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Actual exit alternative
+
+[The central exit theorem](work/astra63/central_exit_gap.md) locates either far exit sites or a new terminal gap at two actual exits with an exterior witness. The incidence count is on the given input. Other exits can be deficient, so the ordinary body argument cannot simply be repeated there. See the [handoff](work/astra63/ViseHandoff.md) for the pending transfer and verification scope.
+
 ## 28 December UTC · Central diameter transfer
 
 [The physical block estimate](work/astra63/central_diameter.md) now forces a central block of diameter proportional to the terminal gap when the gap is sufficiently large relative to its low cutoff, under the chain hypotheses. The [handoff](work/astra63/ViseHandoff.md) records the diameter-versus-exit issue, the incidence estimate and comparison scope. The unrestricted question remains open.

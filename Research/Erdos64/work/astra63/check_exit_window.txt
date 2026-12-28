@@ -1,0 +1,2 @@
+Window checks {'tested': 11270, 'unattained_limit_allowed': 8680}
+Two-contact physical controls P=32..1024, w=1<v=2

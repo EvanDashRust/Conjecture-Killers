@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 311 excludes paid-fold failures across variable turns in tagged finite-block laws; varying two-pole pieces require a live interior or unpaid contact, and paid variable cycle blocks at g>2 reduce to alternating unbounded W1 tags at modulus four. Passes 309–310 address untagged strip overhead except modulus four. Global transfer and unrestricted vertex ceiling open. Eastern written 1448/775; full Lean 17/9.
+**Status: OPEN.** Pass 312 gives a two-entry exact-class separator for cross-thread later contacts, excludes the fully paid tagged variable cactus with a finite-price contact at g>2, and constrains strong-port trees even with all prices diverging. Pass 311 restricts the paid cycle obstruction; Passes 309–310 address untagged strip overhead except modulus four. Global transfer and unrestricted vertex ceiling open. Eastern written 1448/775; full Lean 17/9.
 
+- [Pass 312 exact-thread grouping, finite-price parity and paid cactus exclusion](Pass-312.md), [controls](Pass312Control.js), [results](Pass312Control.json).
 - [Pass 311 paid folds across variable turns and the residual tagged cycle](Pass-311.md), [controls](Pass311Control.js), [results](Pass311Control.json).
 - [Pass 310 three-contact exchanges, exact returns and local W caps](Pass-310.md), [controls](Pass310Control.js), [results](Pass310Control.json).
 - [Pass 309 exact-link overhead outside the two-edge W obstruction](Pass-309.md), [controls](Pass309Control.js), [results](Pass309Control.json).

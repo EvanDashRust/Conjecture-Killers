@@ -1,0 +1,57 @@
+{
+  "census": [
+    {
+      "n": 3,
+      "k": 3,
+      "nodes": 3,
+      "full": 1,
+      "bc": 1,
+      "turnProfiles": 1,
+      "matchingBandCertified": 0
+    },
+    {
+      "n": 7,
+      "k": 3,
+      "nodes": 1131,
+      "full": 96,
+      "bc": 96,
+      "turnProfiles": 4,
+      "matchingBandCertified": 0
+    },
+    {
+      "n": 6,
+      "k": 4,
+      "nodes": 159,
+      "full": 30,
+      "bc": 24,
+      "turnProfiles": 12,
+      "matchingBandCertified": 0
+    },
+    {
+      "n": 8,
+      "k": 4,
+      "nodes": 9872,
+      "full": 576,
+      "bc": 576,
+      "turnProfiles": 24,
+      "matchingBandCertified": 0
+    },
+    {
+      "n": 10,
+      "k": 4,
+      "nodes": 1462361,
+      "full": 25920,
+      "bc": 8640,
+      "turnProfiles": 12,
+      "matchingBandCertified": 12
+    }
+  ],
+  "tests": {
+    "assemblies": 5277,
+    "components": 13072,
+    "odd": 3972,
+    "special": 4254,
+    "turnChecks": 684366,
+    "cycleChecks": 21108
+  }
+}

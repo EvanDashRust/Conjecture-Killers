@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 388 gives exact exterior context masks, gap-filling/thin return necessary conditions, and a conditional overlapping-witness near-cycle rank charge. No unrestricted ceiling.
+**Status: OPEN.** Pass 389 gives finite extremal signatures and a bounded ancestor horizon for thin exterior contexts under the stated bounded-passage hypotheses. No unrestricted ceiling.
 
+- [Pass 389 thin exterior extremal signatures and ancestor horizon](Pass-389.md), [controls](Pass389Control.js), [results](Pass389Control.json).
 - [Pass 388 exterior context masks and thin-return obstructions](Pass-388.md), [controls](Pass388Control.js), [results](Pass388Control.json).
 - [Pass 387 exact quotient-and-peel passing-departure screen](Pass-387.md), [screen and controls](Pass387Control.js), [results](Pass387Control.json).
 - [Pass 386 gap-free persistent linkage and exponent margins](Pass-386.md), [controls](Pass386Control.js), [results](Pass386Control.json).

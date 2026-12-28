@@ -1,0 +1,14 @@
+{
+  "armGroups": 157,
+  "armPairs": 157,
+  "quartets": 4352671,
+  "peelRows": 854,
+  "peelDeletes": 60,
+  "wideCountingRows": 1000,
+  "signedClusterRows": 97,
+  "variedClusterRows": 600,
+  "adaptiveRows": 420,
+  "propagationRows": 4635,
+  "ledgerRows": 15000,
+  "partialAbsorption": 2400
+}

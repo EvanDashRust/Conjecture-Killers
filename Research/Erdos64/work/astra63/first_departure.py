@@ -191,13 +191,35 @@ def classify(adj, L, R, delta):
     return "no_departure" if found else "check_opening"
 
 
+def unblocked_joins(key, prices, chain_keys):
+    """Which two-outside-join costs lack a strict compatible replacement?
+
+    chain_keys maps genuine menus to least (order, edge count) pairs.
+    A missing representative leaves the corresponding case unresolved.
+    """
+    def measure(k, j):
+        return k[0]+j, k[1]+j
+
+    remaining = []
+    for old in range(3):
+        blocked = False
+        for new in range(3):
+            allowed = {x + old - new for x in prices}
+            if any(measure(k, new) < measure(key, old) and S <= allowed
+                   for S, k in chain_keys.items()):
+                blocked = True
+                break
+        if not blocked:
+            remaining.append(old)
+    return remaining
+
+
 def screen(limit, R, delta):
     """Brute-force scan with no hypothesis that limit is an adequate cutoff."""
     if limit < 1 or R < 1 or delta < 3:
         raise ValueError("positive limit and R, delta >= 3 required")
-    chains, unresolved = {}, []
+    chains, unresolved, todo = {}, [], []
     for n in range(1, limit+1):
-        todo = []
         for adj, defects in catalog_graphs(n):
             if defects < 2:
                 return {"status": "check_graph", "n": n, "edges": edges(adj)}
@@ -205,8 +227,8 @@ def screen(limit, R, delta):
                 continue
             L = menu(adj)
             key = n, len(edges(adj))
-            if L not in chains or key < chains[L][0]:
-                chains[L] = (key, adj)
+            if L not in chains or key < chains[L]:
+                chains[L] = key
             if not connected_after(adj, 1):
                 continue
             if not any(dyadic(x+2) for x in L):
@@ -215,13 +237,14 @@ def screen(limit, R, delta):
             kind = classify(adj, L, R, delta)
             if kind != "no_departure":
                 todo.append((key, adj, L, kind))
-        # All chains of this same order are now available, including those
-        # with fewer edges that would have been generated later.
-        for key, adj, L, kind in todo:
-            if kind != "singleton" and any(
-                    k < key and S <= L for S, (k, _) in chains.items()):
-                continue
-            unresolved.append((kind, n, sorted(L), edges(adj)))
+    # A change of the outside joins can even pay for a larger internal
+    # representative. Use every catalogued order, conservatively retaining
+    # cases which might need a chain beyond the supplied limit.
+    for key, adj, L, kind in todo:
+        joins = None if kind == "singleton" else unblocked_joins(key, L, chains)
+        if joins is None or joins:
+            unresolved.append({"test": kind, "order": key[0], "prices": sorted(L),
+                               "edges": edges(adj), "possible_join_costs": joins})
     return {"status": "unresolved" if unresolved else "clear_through_limit_only",
             "through": limit, "R": R, "delta": delta, "rows": unresolved}
 

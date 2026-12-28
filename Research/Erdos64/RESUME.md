@@ -1,5 +1,7 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+**Current verification note.** [The first-departure check](work/astra63/first_departure.md#the-two-joins-at-a-proper-occurrence) now includes possible changes to both joins at a proper occurrence. Check [the restart map](work/astra63/ViseHandoff.md) for the first-departure and high-linkage dependencies.
+
 ## 28 December UTC · A bounded first departure
 
 [The restart and dependency map](work/astra63/ViseHandoff.md) now starts with [a finite first-departure test](work/astra63/first_departure.md). The bounded occurrence may be a proper body which passes the weak singleton test. The complete closure screen has not been run. The unrestricted problem remains open. Independent controls and the reference scan are included. Reviewed through Vivian 384.

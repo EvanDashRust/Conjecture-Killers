@@ -1,5 +1,5 @@
 """Differential tests of the finite screen. No regional output is assumed."""
-from itertools import combinations, permutations
+from itertools import combinations, permutations, product
 from random import Random
 import first_departure as f
 
@@ -94,6 +94,46 @@ def check_exact():
     print("Terminal path and fresh-cap comparisons", 6*80)
 
 
+def check_joins():
+    # Compare against literal two-sided leads and identifications. These
+    # are synthetic menu/size fixtures, not asserted physical candidates.
+    rng = Random(6448)
+    survivors = [0]*4
+    for trial in range(2500):
+        n = rng.randint(6, 50)
+        e = rng.randint(n+1, 2*n)
+        L = frozenset(rng.sample(range(2, 16), rng.randint(3, 10)))
+        records = {}
+        for _ in range(rng.randint(1, 9)):
+            shift = rng.randint(-2, 2)
+            S = frozenset(x+shift for x in rng.sample(sorted(L), rng.randint(1, len(L)))
+                          if x+shift > 0)
+            if S:
+                key = (n+rng.randint(-2, 2), e+rng.randint(-2, 2))
+                records[S] = min(key, records.get(S, key))
+        expected = set()
+        for left, right in product((0, 1), repeat=2):
+            old = (n-(1-left)-(1-right), e+left+right)
+            old_prices = {left+x+right for x in L}
+            match = False
+            for S, (m, fcount) in records.items():
+                for i, j in product((0, 1), repeat=2):
+                    new = (m-(1-i)-(1-j), fcount+i+j)
+                    if new < old and all(i+x+j in old_prices for x in S):
+                        match = True
+            if not match:
+                expected.add(left+right)
+        got = f.unblocked_joins((n, e), L, records)
+        assert got == sorted(expected)
+        survivors[len(got)] += 1
+    assert all(survivors)
+    # There is no raw subset here. Opposite shifts cover all three costs.
+    assert f.unblocked_joins((10, 15), frozenset((5, 9)),
+                             {frozenset((4, 8)): (8, 13),
+                              frozenset((6, 10)): (10, 15)}) == []
+    print("Two-sided join checks 2500, outcomes by surviving cost count", survivors)
+
+
 def check_bounds():
     count = 0
     for j in (2, 4, 17, 256, 10**4):
@@ -120,5 +160,6 @@ if __name__ == "__main__":
     check_scanner()
     check_markers()
     check_exact()
+    check_joins()
     check_bounds()
     print("No invocation of the outer regional search or claim of closure.")

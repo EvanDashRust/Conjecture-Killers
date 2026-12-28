@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 318 proves a degree-independent polynomial circumference cap from the number of odd cores at the actual arbitrary-degree one-defect minimum, by a direct power-price apex closure for all active carriers, and an explicit conditional unrestricted order bound via DFS. A uniform bound on that spectral count is still open. Pass 316 physical four-port return bank remains available. Eastern written 1448/775; full Lean 17/9.
+**Status: OPEN.** Pass 319 gives arbitrary-seed exact power-ear generation and a longest-cycle odd-shore parity budget; an explicit weighted countercontrol delineates the missing full-star/longest-cycle conditions. Pass 318 conditional unrestricted count-spectrum ceiling remains. Uniform spectral count and actual dyadic closure open. Eastern written 1448/775; full Lean 17/9.
 
+- [Pass 319 power-ear generation and odd-shore budget](Pass-319.md), [controls](Pass319Control.js), [results](Pass319Control.json), [matching control](Pass319MatchingControl.js).
 - [Pass 318 addendum: every carrier supplies a power-price ear](Pass-318-Addendum.md), [controls](Pass318AddendumControl.js), [results](Pass318AddendumControl.json).
 - [Pass 318 arbitrary-degree circumference and conditional unrestricted count-spectrum ceiling](Pass-318.md), [controls](Pass318Control.js), [results](Pass318Control.json).
 - [Pass 317 polynomial odd-core rectangle bound and rigid longest-cycle ears](Pass-317.md), [controls](Pass317Control.js), [results](Pass317Control.json).

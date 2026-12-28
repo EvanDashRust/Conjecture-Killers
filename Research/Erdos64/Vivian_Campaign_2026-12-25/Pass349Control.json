@@ -1,0 +1,13 @@
+{
+  "triples": 173770,
+  "large": 81242,
+  "small": 2433,
+  "balanced": 78809,
+  "cheapChoices": 15732,
+  "graphs": 593,
+  "cuts": 58,
+  "unmarkedCuts": 1,
+  "quotientPairs": 1388,
+  "coreBridges": 112,
+  "status": "passed"
+}

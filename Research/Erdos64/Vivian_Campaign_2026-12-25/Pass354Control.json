@@ -1,0 +1,12 @@
+{
+  "trees": 7,
+  "patterns": 282,
+  "valid": 96,
+  "pairs": 847,
+  "triple": 5,
+  "four": 19,
+  "doubleBad": 4,
+  "fiveSplit": 48,
+  "slopeTests": 5000,
+  "status": "passed"
+}

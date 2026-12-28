@@ -1,5 +1,11 @@
 # Operation Vise · live proof dependencies
 
+## A finite single spectrum within one logarithm
+
+**28 December UTC.** [The ordinary bound](ordinary_log.md) gives \(k-1\ge (m-5-4z)/(10^{86}\log_2(2m))\) for actual terminal lengths at or below the **unrestricted** minimum order, without a degree or expansion cap. At or below N replace 5 by 1. It uses [two and three rails](tripod_rails.md), [shared supports](grouped_tripods.md), [the chain comparison](tripod_normalization.md) and [the tree measure](tree_normalization.md). This yields the explicit [odd-part implication](edge_odd_count.md) at every edge on a cycle. Counting different lengths still does not require the length \(2^j-2\) to occur.
+
+On the separate price-certificate route [Vivian 331](https://github.com/EvanDashRust/Conjecture-Killers/blob/1353a115abc03bf53e85c9a028ef8a4d67c7fcdc/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-331.md) gives partial independent checks and [Vivian 332](https://github.com/EvanDashRust/Conjecture-Killers/blob/1353a115abc03bf53e85c9a028ef8a4d67c7fcdc/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-332.md) and [Vivian 333](https://github.com/EvanDashRust/Conjecture-Killers/blob/1353a115abc03bf53e85c9a028ef8a4d67c7fcdc/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-333.md) narrow the second test by finite menu and ring conditions. These developments do not yet provide simultaneous successful parameters. Keep the [marked-region theorem](marked_slot_loss.md) conditional on its named inputs.
+
 ## The ordinary spectrum and simultaneous four-port prices
 
 **28 December UTC.** The [path-incidence theorem](path_incidence_spectrum.md), with [physical localization](ear_localization.md), gives a linear number of actual terminal lengths when the external incidences at the prescribed longest path have uniformly integrable degrees, with sparse low vertices and order at most N. This uses the named earlier written inputs. In particular **every edge** in the bounded-degree branch at N has a linear number of distinct odd parts relative to its longest through cycle. [Nested controls](nested_control.md) show the need to account for exterior defects. These lower counts still leave the exact power test open.

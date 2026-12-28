@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · One logarithm without a degree cap
+
+[Terminal lengths](work/astra63/ordinary_log.md) · [odd parts through each edge](work/astra63/edge_odd_count.md) · [restart](work/astra63/ViseHandoff.md#restart-at-the-finite-logarithmic-bound). The proof counts single physical paths, including at the unrestricted minimum. It gives a conditional circumference cap when the number of odd parts is bounded. No unconditional cap or exact dyadic is claimed.
+
 ## 28 December UTC · Path degree and four-port costs
 
 [Single-menu count](work/astra63/path_incidence_spectrum.md) · [double visits](work/astra63/paid_double_turns.md) · [price concentration](work/astra63/turn_concentration.md) · [scope](work/astra63/ViseClosure.md#the-ordinary-spectrum-and-simultaneous-four-port-prices). The degree condition in the count concerns exterior incidences along the chosen longest path. Neither an exact dyadic nor a global four-port covering is yet forced.

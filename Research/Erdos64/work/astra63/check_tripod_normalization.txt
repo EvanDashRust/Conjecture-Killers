@@ -1,0 +1,4 @@
+Nested switches, both parities and all chain sizes through 512 1536
+Trees tested, strictly shortening with longest P, shared, rejected
+2920 154 9 2766
+Rank, measure and rail constants verified by rational arithmetic

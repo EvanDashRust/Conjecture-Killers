@@ -1,0 +1,31 @@
+# Many triples in one tree
+
+The [tripod normalization](tripod_normalization.md) extends to disjoint trees with any number of leaves. Here the incidence charge can count many groups of three in one tree even though their passages intersect.
+
+Take a longest simple path P for its specified ends and a family of pairwise vertex-disjoint trees, each meeting P just at its leaves. On each choose any number of triples of leaves \(a<b<c\) in disjoint closed ranges on P **within that tree**. Assume the three pair substitutions in each chosen triple strictly shorten the section spanned. Different trees may have interleaving sets of feet. Count t triples in total. On P with the trees put K for the actual savings, \(M=\max K\), \(g=\gcd K\). Then for \(t>0\),
+\[
+                               t\le 10^7 M/g.                   \tag{1}
+\]
+Here are the changes to the proof.
+
+## All pair spans in the measure
+
+Use every pair of leaves of any one tree in the prefix maximum defining \(\mu\), including pairs not in any triple. The savings are nonnegative by longestness. Even if a disjoint interval family uses one tree several times, its summed savings are at most M. Indeed for two uses with intersecting tree paths \([l,r],[s,t']\) in this order, \(r<s\), substitute instead the single route between l and \(t'\). The new path is no longer than the sum of the two old paths, by following them to and from a common site and simplifying. Thus the saving increases over their combined savings by at least \(s-r\). Any selected intervals between them are dropped, costing at most \(s-r\) in total savings. Iterate, strictly decreasing the number of intervals, until all used paths are disjoint. The remaining routes are simultaneously usable. This proves the measure bound for **all** pair spans.
+
+The middle sites are still at least \(g/2\) apart. For distinct trees the previous proof applies to the three-leaf subtrees. Each such subtree is a subdivided tripod since all three leaves are pendant. Thus the arm formula and positive adjacent gaps still hold, and disjoint ranges within one tree are separated at the middles by their own adjacent gaps. Use the same good sites, L,R ranks and dyadic bins. Two middles in a single bin of the same right scale must come from different trees since their right intervals overlap. In particular the direct reversal and balanced-case tests remain valid.
+
+## The chain test with shared owners
+
+Use exactly the [sweep](tripod_normalization.md#charging-mergers-over-all-scales), coloring whole trees rather than individual triples. The later witness covering a candidate middle belongs to a different tree, since its left span strictly covers that middle. Therefore the same probability \(1/4\) applies. A red tree may have earlier active right spans from other triples. A blue tree may have several active left spans.
+
+We verify the chain exclusion at the instant before inserting the current red spans. Suppose \(b_i<b_j\) in one bin are connected by earlier intervals. We already know \(c_i>c_j\). Take a shortest joining chain as in [the nested-return switch](tripod_normalization.md#a-chain-through-two-nested-returns). Each helper is from a triple other than i,j, with count at most \(D/32\). The chain hull contains both tested middles and has count less than D. Its last endpoint is below \(c_j\).
+
+No helper in this chain belongs to the tree of i since it would have to miss \([b_i,b_j]\) by disjointness within that tree. If a helper belongs to j's tree, let p be the left end of the **first** such helper. Replace the j route by the actual tree path from p to \(c_j\). Its saving is at most \(3\epsilon Dg\). Indeed \([p,c_j]\) contains \(b_j\), and its count is at most that of the chain hull plus \(R_j<2D\). If \(p<b_i\), the direct reversal against \([b_i,c_i]\) would require the sum of the two savings to be at least \(2(c_j-b_i)\), impossible. Otherwise \(b_i<p<b_j\). The earlier portion of the chain connects \(b_i\) to p because the preceding span overlaps the specified helper. Keep only this portion. If there was no helper from j's tree, keep the original right route and the whole chain.
+
+For multiple helpers from another tree, replace the portion from its first use through its last use by one interval from the first left end to the last right end with that tree's actual route. This stays in the original hull, remains a chain and reduces the number of intervals. Repeat until the helpers have different trees, then take a shortest subchain if needed. The resulting depth is at most two, so total auxiliary savings are at most \(2\epsilon Dg\) by the measure on the original hull. Equation (2) of the nested-return switch, with the new second left end if needed, still demands at least \(2(c_j-b_i)\) on the right. This exceeds the entire payment. Thus no two of the tested middles can be in one component before this step. The merger count and (1) follow.
+
+## An ordinary terminal count
+
+Use the [grouped tripod estimate](grouped_tripods.md). Mark all t middle sites and use one support per tree, keeping as contacts **only** the feet of its chosen triples. The normalization just proved applies in every subfamily. At a cut, for each straddling tree take the side with more leaves, breaking ties freely. On the larger side choose pairs of consecutive retained odd-rank leaves within this tree. These intervals are disjoint there, and each pair changes the price strictly by the intervening-leaf inequality. When there are only two leaves on the larger side, there is just one chosen triple overall and its pair is already strict. In general the larger side with r leaves gives at least \(r/8\) pairs. Use any one leaf on the other side as its common Y target. Separate the two orientations of the larger side. The grouped estimate bounds all these pairs by a constant times the actual end-to-end price count. Every nonempty marked subfamily has a positive saving, so the bound is also linear in its **excess** price count.
+
+The [mark induction](volume_spectrum.md#an-induction-on-marked-positions) now yields \(t=O(|K|-1)\). This counts distinct ordinary lengths with no assumption on the arm prices. It does not permit using intersecting traversals of a tree in one path.

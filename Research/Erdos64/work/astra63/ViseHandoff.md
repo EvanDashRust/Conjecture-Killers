@@ -1,5 +1,9 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## Restart at the finite logarithmic bound
+
+Read [the single-menu theorem](ordinary_log.md), [the per-edge application](edge_odd_count.md), and [the remaining gaps](ViseClosure.md#a-finite-single-spectrum-within-one-logarithm). Replay `python -B check_tripod_normalization.py` and `python -B check_power_rails.py`. The first comparison is with the actual unrestricted minimum. The sharper numerator uses N. Check [Vivian 333](https://github.com/EvanDashRust/Conjecture-Killers/blob/1353a115abc03bf53e85c9a028ef8a4d67c7fcdc/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-333.md) alongside the finite slot tests. Branch heads seen here were main 1353a11, Eastern 55ced8d and Clarence 83e9975.
+
 ## Restart at the combined ordinary spectrum
 
 Read [the path theorem](path_incidence_spectrum.md), [the six single turns](paid_double_turns.md), [the connected price interval](circuit_interpolation.md), [their joint consequence](turn_concentration.md) and [the dependency map](ViseClosure.md#the-ordinary-spectrum-and-simultaneous-four-port-prices). Run `python -B nested_control.py` and `python -B check_double_turns.py` for the new controls. The [regional finite test](regional_rounds.md) depends on the same interval data throughout. Keep testing feedback and direct finite alternatives.

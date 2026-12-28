@@ -1,0 +1,21 @@
+# Simultaneous success and the isolated short-return obstruction
+
+Use [the balanced test](balanced_departures.md) and [ratio donors](ratio_donors.md). The two graph examples below have additional bivalent sites. They test exact geometry, including all simple cycles. Neither has the full degree assumptions of an actual minimum.
+
+## A pair where replacing both succeeds and each individual change fails
+
+Use poles u,v. In the old module place two internally disjoint branches between them, of lengths three and six. On the middle edge of the shorter branch add one private parallel two-edge path, retaining the edge. The possible lengths are \(A=\{3,4,6\}\), and the internal simple cycles have lengths 3,9,10. The new module consists of two internally disjoint five-edge paths between the poles, with transit menu \(B=\{5\}\) and internal cycle length ten. Both modules have ten sites and two bivalent poles. The old has eleven edges, the new ten.
+
+Place two modules in series by one identification. Give the two outer ends a third private path of length five as their return. The only additional cycle lengths are five plus the sum of the two transit menus. The old installation has no dyadic. Replacing either one gives a 16-cycle, from \(5+5+6\). Replacing both gives no dyadic and saves two edges. In fact \(2B\subseteq 2A\) although \(B\not\subseteq A\). Here \(G=2,\ H=3,\ E=2\) in the balanced calculation. Both old columns are identical on the exterior witnesses. Two disjoint single-element bases are available and the interior clearance one suffices.
+
+## A six-edge return
+
+For an actual raw passing body Y having a genuine exterior return of length six between its poles, every raw interval \([l,2l+3]\) necessarily has \(l=D-5\) for a dyadic D. Indeed \([l+6,2l+9]\) has excess minus three, so the only position strictly between successive powers is \([D+1,2D-1]\). In particular this argument applies **also to a proposed passing replacement** at the same raw contacts. A shorter exterior return is impossible, and the next larger exterior cost, if it exists, is at least \(D+6\), by testing the same interval. Thus even a large actual minimum-to-maximum ratio is insufficient by itself to certify an isolated donor. A six-edge return may force a new price to hit a dyadic.
+
+The following example makes the arithmetic obstruction precise. Start with eleven consecutive unit edges. Keep the two end edges as leads. Add private alternative paths of length two on seven of the remaining edges, of length five on one and of length four on one. This branch has 26 vertices, with choices filling \([11,25]\), and its only cycles have length 3, 5 or 6. Add a second branch with disjoint interior at the two outer ends, obtaining a graph \(P_h\) with bivalent poles and raw menu \([11,25]\cup\{h\}\). Use \(h=58\) as donor and \(h=65536\) as old body. All additional cycles within either graph have length in \(h+[11,25]\), avoiding powers. The donor has order 83 and the old gap \(65536-25\) exceeds \(16\cdot83\cdot25\).
+
+Add an exterior length-six return to the old body. Its additional cycles have lengths in \([17,31]\cup\{65542\}\), all safe. Yet **every** series replacement by k copies of this donor, \(k\ge1\), including any paid count \(j\) from zero to \(k+1\) for the outer and inner joins, creates a dyadic. At \(k=1,j=0\) use 58 plus six. With \(k=1,j=1,2\) the short interval reaches 32. At \(k=2\) the interval \([22+6+j,50+6+j]\) contains 32 for each \(0\le j\le3\). For \(k\ge3\) the interval \([11k+6+j,25k+6+j]\) has excess at least \(2k-7\ge-1\), sufficient to contain a power. All these hits use the same exterior path. The graph does not exclude other types of smaller replacement.
+
+## Replay
+
+Run `python -B check_balanced_departures.py` and compare [the receipt](check_balanced_departures.txt). The independent graph enumeration covers every cycle in the four small installations, and serial arithmetic checks all relevant join costs in the large example. Other controls cover hole lists through 17, integer interval and fringe checks, independent-list exchanges and all linear functionals on small random binary matrices, and the stated donor inequalities. They do not instantiate the all-bare cutoff or verify any universal departure classification.

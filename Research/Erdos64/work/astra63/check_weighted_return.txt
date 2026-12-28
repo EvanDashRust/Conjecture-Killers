@@ -1,0 +1,7 @@
+walk and weighted sum constants verified
+ladder walks [('forward conditionals', 120), ('reverse conditionals', 10783), ('simple triple routes', 79521)]
+mixed closure 27 states [(0, 3), (2, 6), (4, 18)] transitions 196 rejects 142
+four circuit tests [('cheap', 640), ('fixed forbidden', 28800), ('flip', 3471), ('options', 204754), ('wide four', 468)]
+endpoint trace splits 29520
+small cap 60 sites, girth 9 all 1770 two-site deletions connected, explicit C16 avoiding port 0
+Synthetic controls only. No actual counterexample or Lean claim.

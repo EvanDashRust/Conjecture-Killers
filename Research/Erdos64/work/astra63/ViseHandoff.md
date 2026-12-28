@@ -1,5 +1,11 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## 28 December UTC · Exterior rank, mixed contacts and rooted blocks
+
+[Balanced departures](balanced_departures.md) give an exact finite descent on disjoint bases of the same exterior span. [Ratio donors](ratio_donors.md) supply strict alternatives in every sufficiently large ratio departure, with a fixed bare-leaf cap chosen before the ratio test. [The controls](departure_controls.md) include a two-piece success and a short-return failure with extra bivalents. The low-rank obstruction is real but full rank or a linkage-only departure can escape.
+
+[The weighted return cut](weighted_return_cut.md) and [mixed aperture](mixed_aperture.md) localize exceptional bank passages. [The long-contact price bound](contact_rigidity.md) limits independent variation near a common collar. [The numerical obstruction](phase_obstruction.md) and [the topological obstruction](ladder_cut_obstruction.md) keep the missing hypotheses separate. [The rooted block test](rooted_track_test.md) gives an exact signed two-step with at most six differences, conditional on its exterior paths. These are written arguments with finite controls, without an executed general cutoff or new Lean certification.
+
 ## 28 December UTC · Actual cycles and local switches through Vivian 402
 
 [Marked nested ears](marker_free_centers.md) give a simple cycle without the marker through at least (r−26)/31 prescribed internal sites. With [persistent linkage](persistent_linkage.md) this gives a cycle containing order √m high sites, at persistence budget m, even inside a passing opening. [Vacating a center](vacated_windows.md) gives actual independent switches at short nested direct chords with at least five opposite-rail spokes. [Paired trees](paired_vacated_trees.md) bound the single-edge tree branches at a vacated center by 32 unless the module offers a unit step or a signed two-role equation. These are written proofs using the hypotheses stated in each note. Neither the quantity of usable modules nor their price relative to a dyadic target has yet been established. For an arbitrary first failure keep [the finite alternatives](first_departure.md) separate.

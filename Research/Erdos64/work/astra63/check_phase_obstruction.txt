@@ -1,0 +1,3 @@
+compressed cycles 52404 intervals checked 205260
+hub models 12 two-site cuts 98142 through paths 222
+The phase model is numerical, and the topology fixtures admit dyadics.

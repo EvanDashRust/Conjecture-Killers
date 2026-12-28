@@ -1,5 +1,7 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+**28 December UTC, finite comparisons.** [The handoff](work/astra63/ViseHandoff.md) includes simultaneous descent by exterior rank, mixed return cuts and a weighted rooted-block test. The unrestricted problem remains open here.
+
 **28 December UTC, marker-free cycles.** [The handoff](work/astra63/ViseHandoff.md) now includes the [high-center cycle transfer](work/astra63/marker_free_centers.md) and local two-track changes through Vivian 402. Exact affordable passage forcing and unrestricted closure remain open.
 
 **28 December UTC, restart.** [The current handoff](work/astra63/ViseHandoff.md) includes [the return-core cut](work/astra63/bank_return_cut.md) integrating Vivian 385, the finite first-departure test, and the remaining logical gaps. Work saved for the requested usage stop. The conjecture remains unresolved here.

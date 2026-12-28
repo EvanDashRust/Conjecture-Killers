@@ -1,0 +1,6 @@
+missing-length lists 124960
+sum, missing, balanced counts (542490, 3473, 11301)
+basis families and row tests (420, 2520)
+donor inequalities 45135
+physical graph controls (edge count, cycle lengths) {(0, 0): (27, [3, 9, 10, 11, 12, 13, 14, 15, 17]), (0, 1): (26, [3, 9, 10, 13, 14, 16]), (1, 0): (26, [3, 9, 10, 13, 14, 16]), (1, 1): (25, [10, 15])}
+short return (donor order, high price, failed joins) (83, 65536, 322803)

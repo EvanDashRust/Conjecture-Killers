@@ -1,0 +1,3 @@
+hard barrier rows 3035916 avoiding 913588
+contact chains 1280 passing endpoint tests 452 nonconstant survivors 448
+Synthetic arithmetic only. No physical realization claim.

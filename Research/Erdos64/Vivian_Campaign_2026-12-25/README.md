@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Mabel’s sparse-apex loss is strengthened in Pass 380 by a fixed-offset rank charge in place of the price logarithm; a weighted-radius bound also no longer needs a circuit mean. The stated weak/gap/rank conditions remain essential. Unrestricted ceiling open.
+**Status: OPEN.** Pass 381 classifies cross-ear phases between high repeated pairs and forces escaping incidences from tight five-slot arms. No unrestricted ceiling.
 
+- [Pass 381 repeated-arm phase and five-slot escape](Pass-381.md), [controls](Pass381Control.js), [results](Pass381Control.json).
 - [Pass 380 fixed-offset power-opening rank and weighted radius](Pass-380.md), [controls](Pass380Control.js), [results](Pass380Control.json).
 - [Pass 379 degree-free contact pairing and near-rank density](Pass-379.md), [controls](Pass379Control.js), [results](Pass379Control.json).
 - [Pass 378 bounded-radius labels and near-cycle connector rank](Pass-378.md), [controls](Pass378Control.js), [results](Pass378Control.json).

@@ -1,0 +1,13 @@
+{
+  "cases": 18000,
+  "qualifying": 15892,
+  "avoiding": 85,
+  "raised": 4,
+  "stuckCases": 85,
+  "maxF": 2,
+  "exactValues": 591,
+  "smoothedCases": 85,
+  "smoothedMax": 1,
+  "ledgerChecks": 43134,
+  "nonhardChecks": 43134
+}

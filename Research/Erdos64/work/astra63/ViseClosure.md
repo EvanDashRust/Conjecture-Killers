@@ -1,5 +1,7 @@
 # Operation Vise · live proof dependencies
 
+**Verification supplement.** [The independent geometry test](first_departure.md#direct-check-of-the-two-boundaries) covers all nine transitions between the possible old and new total costs of the joins. It checks actual graph construction and exact lifting on 251 strict substitutions. It allows internal dyadics in its fixtures. Continue from the first-departure and distinct-linkage entries below.
+
 ## 28 December UTC · Check the two interfaces before retaining a proper departure
 
 [The final screen](first_departure.md#the-two-joins-at-a-proper-occurrence) now tests all three costs of the two joins to an actual proper constituent. It may use a different cheaper chain at each cost. Every surviving row states which costs still lack a strict exact-price replacement. A (W) failure is never dropped using joins it may not have. [The control](check_first_departure.py) compares all four ordered interface choices in 2,500 additional synthetic cases. The scan remains a sufficient finite test with an inconclusive branch. Continue from the preceding first-departure entry and its scope restrictions.

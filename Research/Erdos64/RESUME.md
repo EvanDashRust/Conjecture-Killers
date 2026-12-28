@@ -1,5 +1,7 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+**Replay at the two joins.** See [the independent topology control](work/astra63/first_departure.md#direct-check-of-the-two-boundaries), with every change of join totals covered. This tests physical construction and crossing prices only.
+
 **Current verification note.** [The first-departure check](work/astra63/first_departure.md#the-two-joins-at-a-proper-occurrence) now includes possible changes to both joins at a proper occurrence. Check [the restart map](work/astra63/ViseHandoff.md) for the first-departure and high-linkage dependencies.
 
 ## 28 December UTC · A bounded first departure

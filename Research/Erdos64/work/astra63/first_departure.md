@@ -106,3 +106,7 @@ python -B check_first_departure.py
 ~~~
 
 Seven is a smoke test. Compare the [control](check_first_departure.py) with the [receipt](check_first_departure.txt). It checks the generator against all masks through six vertices, closing-edge tests against the square masks in those orders, anchor projections with private interiors, separate path enumeration and fresh caps, all three outcomes of the two-interface cost parameter by a separate four-orientation calculation, and numerical implications for whole words. The topology and classification fixtures need not be dyadic-free. No successful full cutoff or formal proof is claimed.
+
+## Direct check of the two boundaries
+
+Run `python -B check_join_topology.py` and compare [the topology receipt](check_join_topology.txt). The [independent implementation](check_join_topology.py) constructs 199 small graphs with bivalent ports, grouped into ten distinct order, size and menu classes. It adds an eight-site strip covering the two-paid-joins to zero-paid-joins case at equal total order and lower edge count. For each class it installs the actual graph between the two contacts of an exterior square in all four orientations of the joins. It enumerates terminal paths and crossing cycles of the resulting graphs independently. All 251 qualifying strict substitutions lifted exactly, with all nine changes of the two join totals represented. Internal dyadics are deliberately permitted in this geometry test. The proof separately requires their exclusion in a real replacement.

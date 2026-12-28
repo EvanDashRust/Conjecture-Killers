@@ -1,0 +1,5 @@
+Physical fixtures 199 order/size/menu classes 10
+Strict replacements checked 251
+Paid join transitions [((0, 0), 21), ((0, 1), 30), ((0, 2), 12), ((1, 0), 26), ((1, 1), 84), ((1, 2), 30), ((2, 0), 1), ((2, 1), 26), ((2, 2), 21)]
+All new crossing and parent prices lift exactly.
+Topology only. Neither internal dyadic avoidance nor global closure claimed.

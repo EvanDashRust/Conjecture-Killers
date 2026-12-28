@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 368 uses the parity-join comparison to bound total children and propagate additive excess through every opened atom. The independent circumference cap and unrestricted ceiling remain open.
+**Status: OPEN.** Mabel's linear sparse-label projection sharpens the low-region obstruction. Pass 369 builds the laminar excess tree and extracts genuine rails at tight cuts. Unrestricted ceiling remains open.
 
+- [Pass 369 laminar excess tree and real rail extraction](Pass-369.md), [controls](Pass369Control.js), [results](Pass369Control.json).
 - [Pass 368 parity-join child and descendant excess bounds](Pass-368.md), [controls](Pass368Control.js), [results](Pass368Control.json).
 - [Pass 367 maximal-width geodesic absorption and full-menu phase clock](Pass-367.md), [controls](Pass367Control.js), [results](Pass367Control.json).
 - [Pass 366 price-independent hub projection and low-chain order bound](Pass-366.md), [controls](Pass366Control.js), [results](Pass366Control.json).

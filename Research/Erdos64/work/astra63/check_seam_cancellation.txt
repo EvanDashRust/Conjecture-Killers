@@ -1,0 +1,5 @@
+markers                 12      54     390    3948   total    4404
+proper_seams             0       0       6      12   total      18
+star_pairs              24     252    2556   35124   total   37956
+verified                24     252    2562   35136   total   37974
+Every seam and terminal-star swap passed. Columns are n=4,5,6,7.

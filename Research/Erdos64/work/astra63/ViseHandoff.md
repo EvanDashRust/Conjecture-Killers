@@ -1,5 +1,11 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## 28 December UTC · Two differences, rerooting and complementary obstructions
+
+[Two differences](two_differences.md) give an exact necessary and sufficient condition for an internal doubled edge. [Seam cancellation](seam_cancellation.md) removes the path-length factor from modular closure. Apply the two-difference identity throughout [the rooted test](rooted_track_test.md). [A linear progression](module_progression.md) then gives many exact physical steps at once from independent modules. [Rerooting a pentagon](singleton_rail.md), [mixed trees](mixed_vacated_tree.md) and [the removal of shortestness](no_shortest_tracks.md) settle the corresponding local high-degree branches. No completeness of that local list is implicit here.
+
+[The complementary comparison](complementary_blocker.md) forces near-dyadic cycles missing a tested proper body when a small simple contraction repairs the exterior. In the tight six-return case, two paid joins and both root markers on the return force the larger scale. These conditions are not automatic. Eight finite controls replayed so far in this sprint. All results are written proofs or finite checks, with no new Lean certification.
+
 ## 28 December UTC · Exterior rank, mixed contacts and rooted blocks
 
 [Balanced departures](balanced_departures.md) give an exact finite descent on disjoint bases of the same exterior span. [Ratio donors](ratio_donors.md) supply strict alternatives in every sufficiently large ratio departure, with a fixed bare-leaf cap chosen before the ratio test. [The controls](departure_controls.md) include a two-piece success and a short-return failure with extra bivalents. The low-rank obstruction is real but full rank or a linkage-only departure can escape.

@@ -1,0 +1,5 @@
+H=1 m=3..14 {'boxes': 12, 'subsets': 32760, 'terms': 42, 'largest_r': 4}
+H=2 m=4..12 {'boxes': 435, 'subsets': 647056, 'terms': 1410, 'largest_r': 3}
+H=3 m=5..10 {'boxes': 2877, 'subsets': 1577536, 'terms': 7965, 'largest_r': 2}
+H=4 m=5..8 {'boxes': 6105, 'subsets': 1062336, 'terms': 12210, 'largest_r': 1}
+All finite selection checks and 953 exact threshold spot checks passed.

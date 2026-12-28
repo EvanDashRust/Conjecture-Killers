@@ -1,5 +1,7 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+**28 December UTC, exact differences.** [The handoff](work/astra63/ViseHandoff.md) covers two-difference cancellation, single-label rerooting and complementary exterior comparisons. No unrestricted conclusion.
+
 **28 December UTC, finite comparisons.** [The handoff](work/astra63/ViseHandoff.md) includes simultaneous descent by exterior rank, mixed return cuts and a weighted rooted-block test. The unrestricted problem remains open here.
 
 **28 December UTC, marker-free cycles.** [The handoff](work/astra63/ViseHandoff.md) now includes the [high-center cycle transfer](work/astra63/marker_free_centers.md) and local two-track changes through Vivian 402. Exact affordable passage forcing and unrestricted closure remain open.

@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 399 proves linear minimum-price pressure and whole-slot alignment at relative-gap origins, improves signed returns in aligned chambers, and reduces the bounded-contact marked-gap branch to finite topology or a large immediate ordinary child opening. The unrestricted ceiling remains open.
+**Status: OPEN.** Pass 400 improves the return-core packing cut from cubic to quadratic path coverage, forces a single path of distinct high-degree centers with private star supports, and gives a rim tripod packing/cut and long-arm alternative. The unrestricted ceiling remains open.
 
+- [Pass 400 quadratic return cuts and high-degree star banks](Pass-400.md), [controls](Pass400Control.js), [results](Pass400Control.json).
 - [Pass 399 linear minima, aligned gap chambers and marked-core descent](Pass-399.md), [controls](Pass399Control.js), [results](Pass399Control.json).
 - [Pass 398 marked gap localization and unbounded physical tile absorption](Pass-398.md), [controls](Pass398Control.js), [results](Pass398Control.json).
 - [Pass 397 logarithmic signed-three banks and paid reserves](Pass-397.md), [controls](Pass397Control.js), [results](Pass397Control.json).

@@ -1,5 +1,11 @@
 # Operation Vise · live proof dependencies
 
+## Marked regions at fixed interval data
+
+**28 December UTC.** [The regional implication](marked_slot_loss.md) gives \(n\le B(J,\delta)(1+|Z|)\) on actual partial logical regions at fixed interval data, conditional on the named written graph and limiting inputs. It uses the [physical packing](packing_local_prices.md), [global scale costs](pinned_bins.md), [signed corrections](pinned_gates.md) and [marked-law review](packing_region_audit.md). This addresses the multiple-path step in [Vivian 330](https://github.com/EvanDashRust/Conjecture-Killers/blob/f0099200762f2f67866f13379a8c2aac6f266d6c/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-330.md). It supersedes the pending transfer status below.
+
+Under the separate finite extraction assumptions, [the first search](regional_rounds.md) of [Vivian 329](https://github.com/EvanDashRust/Conjecture-Killers/blob/f0099200762f2f67866f13379a8c2aac6f266d6c/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-329.md) terminates at fixed rational interval parameters. No empty round has been evaluated. It remains necessary to obtain a passing catalogue test **at those same parameters** or avoid it by another implication. Then a working ceiling would still leave the lower finite orders. This does not establish termination for circuit mean alone or resolve a single finite least counterexample.
+
 ## Turning circuit costs into path comparisons
 
 [The forest proof](packing_circuit_cost.md) bounds the physical cost of any logical h-path packing in a bridgeless region by \(88\Lambda a_h\), where \(a_h\) is the **unweighted optimum**. [Fixing the possible endpoints](packing_local_prices.md) preserves a positive fraction of that logical coverage while recovering exact local optimality on physical lines. These are written finite and subsequence arguments, respectively. [Controls](check_packing_cost.txt) include examples in which the unrestricted physical optimum does improve above the cutoff.

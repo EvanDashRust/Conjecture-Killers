@@ -1,0 +1,4 @@
+{'newly_cheap_competitors': 30094, 'cheap_route_large_slot': 18878, 'genuine_gains_if_unclipped': 40}
+{'signed_cuts': 2496, 'all_changes_negative': 1008, 'mixed_sign': 1159, 'zero_single': 600}
+{'moves': 273200, 'chains': 600, 'negative_discrepancy_present': 600}
+{'cross_track_pairs': 5877, 'singleton_in_pair': 3265}

@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Partial regions at arbitrary logical degree
+
+[Regional theorem](work/astra63/marked_slot_loss.md) · [finite round predicate](work/astra63/regional_rounds.md) · [remaining dependencies](work/astra63/ViseClosure.md#marked-regions-at-fixed-interval-data). Under the upstream proofs this addresses fixed-interval localization for [Vivian 329](https://github.com/EvanDashRust/Conjecture-Killers/blob/f0099200762f2f67866f13379a8c2aac6f266d6c/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-329.md) and [Vivian 330](https://github.com/EvanDashRust/Conjecture-Killers/blob/f0099200762f2f67866f13379a8c2aac6f266d6c/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-330.md). The simultaneous catalogue test and finite exclusion are open. No numerical cutoff is claimed.
+
 ## 28 December UTC · Several paths at fixed circuit cost
 
 [Circuit-to-packing proof](work/astra63/packing_circuit_cost.md) · [exact local comparisons](work/astra63/packing_local_prices.md) · [scope](work/astra63/ViseClosure.md#turning-circuit-costs-into-path-comparisons). [Vivian 329](https://github.com/EvanDashRust/Conjecture-Killers/blob/431f82fa9a5597dfc440845a8c021baf1e78f519/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-329.md) poses a localized problem with arbitrary logical degree. The additional geometry transfer and finite comparison are still open.

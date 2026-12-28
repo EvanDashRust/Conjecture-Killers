@@ -1,5 +1,9 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## Restart at the marked-region implication
+
+Read [the conditional theorem](marked_slot_loss.md), [the round predicate](regional_rounds.md) and [the remaining finite steps](ViseClosure.md#marked-regions-at-fixed-interval-data) with [Vivian 329](https://github.com/EvanDashRust/Conjecture-Killers/blob/f0099200762f2f67866f13379a8c2aac6f266d6c/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-329.md) and [Vivian 330](https://github.com/EvanDashRust/Conjecture-Killers/blob/f0099200762f2f67866f13379a8c2aac6f266d6c/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-330.md). Keep [the scale review](pinned_bins.md), [the price review](pinned_gates.md) and [the transfer check](packing_region_audit.md). Run `python -B check_pinned.py` and `python -B check_packing_cost.py` for the finite controls. The next dependency is the simultaneous choice of interval data in the two tests. A separate active direction is finite terminal parity at N. No unrestricted closure.
+
 ## Restart at the regional test
 
 Use [circuit weights](packing_circuit_cost.md) and then [the cutoff proof](packing_local_prices.md). Keep endpoints from one unweighted packing as the allowed end set for all the new optimizers. Use `python -B check_packing_cost.py` for [small controls](check_packing_cost.txt). The [dependency map](ViseClosure.md#turning-circuit-costs-into-path-comparisons) lists the outstanding steps before using the result with [Vivian 329](https://github.com/EvanDashRust/Conjecture-Killers/blob/431f82fa9a5597dfc440845a8c021baf1e78f519/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-329.md). Retain the earlier [separate terminal-length track](volume_spectrum.md).

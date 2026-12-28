@@ -1,0 +1,19 @@
+{
+  "graphs": {
+    "tested": 6000,
+    "valid": 1878,
+    "heavyValid": 996,
+    "heavy2": 648,
+    "paths": 2492,
+    "contacts": 58707,
+    "par": 88,
+    "pc": 6622,
+    "bcount": 1913,
+    "weightedTests": 1913,
+    "z": 9309
+  },
+  "arithmetic": {
+    "sums": 3000,
+    "weightChecks": 15191
+  }
+}

@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Physical returns on distant geodesics
+
+[The exit selection](work/astra63/returned_exits.md) now provides an actual outside interval with controlled signed cost, and [the geodesic construction](work/astra63/geodesic_tree_bank.md) gives independent bounded-price switches from a proportional contact count across entire trees. [Whole-circuit width](work/astra63/whole_circuit_width.md) is enough for the improved cut argument. These statements do not yet align the absolute prices to force a power at a single minimum.
+
 ## 28 December UTC · Two refinements to actual far exits
 
 [The refinement proof](work/astra63/two_level_gates.md) and [the boundary count](work/astra63/refined_exits.md) force two distant exits at a genuine central block in at most three levels under the large-gap and smaller-singleton premises. This is an internal block distance. See the [map](work/astra63/ViseClosure.md) for the outstanding separated case and the missing finite bridge, and the [audit](work/astra63/two_level_audit.md) for scope.

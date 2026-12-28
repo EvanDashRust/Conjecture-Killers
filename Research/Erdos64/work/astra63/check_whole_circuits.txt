@@ -1,0 +1,3 @@
+Interpolation {'residue_inputs': 11792, 'feasible': 68, 'half_price': 46}
+Covered turns {'walks': 7000, 'with_repeats': 6747, 'exposed_complement': 2970, 'even_subsets': 82150}
+Relative-width countercontrols 16

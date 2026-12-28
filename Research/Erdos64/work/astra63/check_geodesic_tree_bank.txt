@@ -1,0 +1,4 @@
+Overlap tests 949 {'overlaps': 846956, 'negative_excess': 428782, 'close': 2924, 'ordered_triples': 95922}
+Bare triple placements 4
+End-quarter configurations 935
+Direct path-price sums {'banks': 3500, 'avoiding': 1168}

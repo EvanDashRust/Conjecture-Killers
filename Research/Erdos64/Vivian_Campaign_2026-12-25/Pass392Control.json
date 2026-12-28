@@ -1,0 +1,23 @@
+{
+  "graphs": 633,
+  "routePairs": 4031,
+  "swaps": 4753,
+  "weightedColorings": 633,
+  "logicalColorings": 633,
+  "isometric": 18707,
+  "flank": 15727,
+  "menuGraphs": 1405,
+  "menuGaps": 62404,
+  "largeGaps": 1810,
+  "crossings": 16566,
+  "weightedGapChecks": 1810,
+  "singleEdgeLink": 1691,
+  "absorptionRows": 3200,
+  "dyadicFreeRows": 1455,
+  "failedWRows": 2891,
+  "clockRows": 25000,
+  "physicalLedgerRows": 3500,
+  "stoppedLarge": 1270,
+  "stoppedEmpty": 2230,
+  "sharpFixture": 99
+}

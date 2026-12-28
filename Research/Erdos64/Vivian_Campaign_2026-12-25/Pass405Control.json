@@ -1,0 +1,19 @@
+{
+  "repeatRuns": 1600,
+  "tightRepeatArcs": 44709,
+  "crossingRepeatPairs": 11750,
+  "nestedRepeatPairs": 52849,
+  "twoRunTripleChecks": 4000,
+  "twoRunPairChecks": 12000,
+  "residueCycles": 14000,
+  "girthGraphs": 800,
+  "chargedIncidences": 42324,
+  "privateRunMatches": 902,
+  "rankGraphs": 1400,
+  "packedLowCycles": 10024,
+  "signedCycleChecks": 11734,
+  "equalPhasePairs": 17174,
+  "equalPhaseAvoidingPairs": 1476,
+  "equalPhaseSmall": 895,
+  "equalPhaseAntipodal": 581
+}

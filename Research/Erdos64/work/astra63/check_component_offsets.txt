@@ -1,0 +1,11 @@
+K4 credit=0 multi=40 nested=0 nonintegral=4 repeat=0 split=26 tested=54 tied=0
+prism-minus credit=0 multi=181 nested=0 nonintegral=0 repeat=0 split=185 tested=240 tied=0
+bipartite-minus credit=0 multi=126 nested=0 nonintegral=0 repeat=0 split=158 tested=196 tied=0
+wheel credit=0 multi=263 nested=0 nonintegral=6 repeat=0 split=172 tested=265 tied=0
+cube-minus credit=0 multi=351 nested=0 nonintegral=13 repeat=0 split=413 tested=475 tied=0
+cycle-9 credit=0 multi=0 nested=0 nonintegral=0 repeat=501 split=501 tested=510 tied=126
+cube-marked credit=0 multi=202 nested=0 nonintegral=5 repeat=0 split=236 tested=270 tied=0
+abstract-cells credit=5 multi=3 nested=0 nonintegral=0 repeat=5 split=2 tested=5 tied=0
+nested credit=0 multi=1 nested=1 nonintegral=0 repeat=1 split=1 tested=1 tied=0
+Total tested=2016 split=1694 nonintegral=28 multi=1167 repeat=507 credit=5 tied=126 nested=1
+Two linked copies of the weak equality example pass at r=3

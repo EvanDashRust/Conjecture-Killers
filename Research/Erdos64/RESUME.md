@@ -1,5 +1,7 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+**28 December UTC · Arbitrary joint deletion.** [A single long exterior path is forced](work/astra63/wide_exterior.md) even when the remainder is disconnected, with no bound on multiplicity or degree. See [the live dependency map](work/astra63/ViseClosure.md) and [restart notes](work/astra63/ViseHandoff.md). This is a finite written theorem with earlier computational dependencies. It leaves the exact-hit and coverage problems open.
+
 **28 December UTC · Joint exterior bound.** [Simultaneous deletion](work/astra63/connected_exterior.md) forces a large induced cycle or a large distance in a connected physical exterior of many wide slots. [Restart and outstanding dependencies](work/astra63/ViseHandoff.md). The unrestricted conjecture remains unresolved here.
 
 ## 28 December UTC · Degree-free linear loss at J equal to one

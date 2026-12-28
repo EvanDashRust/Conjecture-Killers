@@ -1,5 +1,19 @@
 # Operation Vise · live proof dependencies
 
+## Joint deletion without a connectivity or multiplicity restriction
+
+**28 December UTC.** In an opened physical rigid atom below N select any nonempty family of slots offering integer intervals of positive excess over doubling. Write W for the minimum selected width and h for the longest single simple path between two selected incidences in one component after deletion. [The uniform exterior result](wide_exterior.md) gives
+\[
+                          W<Ch
+\]
+for one absolute, unevaluated C. The selected incidences may belong to different links. The conclusion holds even when the number of remaining components and the numbers of parallel links after contraction are unrestricted. At a uniform contact cost where the reverse inequality holds, the [damaged version](wide_exterior.md#a-sparse-damage-version) gives at most \(1192z\) links under its marked cut hypotheses.
+
+* [Additive rounding](band_prices.md) controls a parity join with three test directions for every missing binary character. [Repeated visits](repeated_visits.md) and [bounded quotient paths](short_quotient.md) extend the assigned prices from simple quotient cycles to actual simple circuits returning to the same component.
+* [Shallow deletion](shallow_deletion.md) uses the [seven intervals](disjoint_rails_loss.md#seven-intervals) via the minor bound in the main proof. It makes the actual link cost of deletion small despite unbounded multiplicity.
+* [The dual comparison](component_offsets.md), [damaged extension](damaged_offsets.md) and [audit](offset_audit.md) give the finite exclusion once the prices exist. This uses earlier computer-assisted detour estimates.
+
+The next issue is a large exterior. The theorem supplies one real path, with no guarantee of prescribed ends, a dense enough menu or an upper bound on the entire through cost of a slot. In particular this does not imply the hypothesis of [the fixed-slot theorem](fixed_slot_ceiling.md), the [closing certificate](realized_grammar.md), or impossibility of an entirely bare counterexample. [Vivian 340](https://github.com/EvanDashRust/Conjecture-Killers/blob/4115922d172a993e2fbf9b9953394cb719b55f2a/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-340.md) offers a different compression for coherent four-port turns. Its local coverage assumptions still require proof for an unrestricted application.
+
 ## Deleting many slots together
 
 **28 December UTC.** For a nonempty set F of slots with integer intervals \([l_e,u_e]\), \(u_e-2l_e\ge1\), put \(W=\min_F(u_e-l_e)\). Suppose their simultaneous deletion in an opened rigid body below N leaves a connected **physical** remainder L. Then [the parity argument](connected_exterior.md) proves at least one of the following.

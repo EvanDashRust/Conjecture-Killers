@@ -1,0 +1,4 @@
+supports and counts of shortest direction lists {'graphs': 3380, 2: 22353, 3: 8}
+K4 residuals below P/4, at boundary additive, at boundary failing 56 392 8
+quartet lifts with unit costs [(2, 25), (2, 25), (2, 25), (2, 25), (2, 26), (2, 26), (4, 48)]
+four consecutive visits and split powers 974 1770

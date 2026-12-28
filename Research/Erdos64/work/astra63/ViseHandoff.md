@@ -1,5 +1,13 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## All exteriors, 28 December UTC
+
+Read [the width theorem](wide_exterior.md) first. The large-component count in the connected exterior problem is now eliminated for the one-turn conclusion. The proof has no proportional excess requirement. It can be used under strict comparison on each light component with the listed cut assumptions. It does not upper-bound the price outside a selected interval.
+
+The delicate steps are [the dyadic price assignment](band_prices.md), [returning to a component repeatedly](repeated_visits.md), [bounded local witnesses](short_quotient.md), [a weighted deletion theorem](shallow_deletion.md) and [charging the endpoints of deleted links](damaged_offsets.md). See [the audit](offset_audit.md). Run `python -B check_band_prices.py`, `python -B check_shallow.py` and `python -B check_component_offsets.py` with assertions. The last tests 2,016 pricing and topology fixtures including an equality obstruction for a weak signed condition. These are finite controls, with no new formal certification.
+
+Try to shorten the light portions while retaining the cut comparison and to make many exterior obligations simultaneous. Remain alert to large physical pieces at low logical costs. A single path inside an arbitrary light component cannot be read as a particular return at the top defect. Last collaborator check includes [Vivian 340](https://github.com/EvanDashRust/Conjecture-Killers/blob/4115922d172a993e2fbf9b9953394cb719b55f2a/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-340.md), Eastern 55ced8d and Clarence 83e9975.
+
 ## Connected remainders, 28 December UTC
 
 Start at [the simultaneous exterior theorem](connected_exterior.md). Delete any set of wide interval slots at once. If their unit remainder stays connected it must contain a large induced cycle or a large distance between some deleted ends. The bound is independent of the number of deleted slots. The new proof needs [branch pairing](branch_pair_cost.md), the earlier one-defect detour inequalities and true independent circuits. The [metric lemma](four_point_linkage.md) is separate. Run `python -B check_exterior_join.py` and `python -B check_four_point.py` against the corresponding receipts. The former independently minimizes parity cost through order six. Neither is an exhaustive proof of a ceiling.

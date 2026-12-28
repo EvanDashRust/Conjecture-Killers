@@ -1,0 +1,2 @@
+weighted histories {'rounds': 1498, 'deepest round': 13, 'pieces': 2010, 'edges': 5631, 'histories': 100, 'disjoint pairs': 5847}
+projection inequalities 1000 final integer bounds 1000

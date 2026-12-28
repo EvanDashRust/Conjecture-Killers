@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Mabel's two-level gate theorem localizes sufficiently wide gaps to distant genuine central exits. Pass 359 gives an exact overlap arithmetic, half-geodesic short-excursion obstruction and proportional interval bank at those exits under smaller-singleton tests. Unrestricted ceiling remains open.
+**Status: OPEN.** Mabel's two-level gate theorem localizes sufficiently wide gaps to distant genuine central exits. Pass 360 removes the span cap for proportional interval banks, gives exact optional-replacement weak-interval supply, and bounds the physical concentration of high-gap excursions if that supply fails. Unrestricted ceiling remains open.
 
+- [Pass 360 unbounded-span banks, optional returns and physical price concentration](Pass-360.md), [controls](Pass360Control.js), [results](Pass360Control.json).
 - [Pass 359 far geodesic paired-power rule and proportional interval bank](Pass-359.md), [controls](Pass359Control.js), [results](Pass359Control.json).
 - [Pass 358 cyclic socket repair and local-menu obstruction](Pass-358.md), [controls](Pass358Control.js), [results](Pass358Control.json).
 - [Pass 357 single-pair deficit and forced odd socket cycles](Pass-357.md), [controls](Pass357Control.js), [results](Pass357Control.json).

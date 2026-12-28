@@ -1,0 +1,11 @@
+{
+  "fourEdgeTests": 100000,
+  "nonbareTests": 80263,
+  "projectionCases": 0,
+  "parallelPowerChecks": 7,
+  "conflictFamilies": 3000,
+  "conflictRetained": 41834,
+  "modularCases": 4000,
+  "modularHits": 2393,
+  "residueMisses": 1117
+}

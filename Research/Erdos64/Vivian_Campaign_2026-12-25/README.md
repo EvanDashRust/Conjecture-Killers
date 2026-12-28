@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 317 establishes a polynomial odd-core rectangle bound for chord-rich and active-ear-rich cycles, and an exact equal-price ear packing alternative on a longest cubic cycle. Pass 316 resolves four-port crossing for weighted physical return banks. Exact dyadic scale, global spectral control and unrestricted transfer remain open. Eastern written 1448/775; full Lean 17/9.
+**Status: OPEN.** Pass 318 proves a degree-independent polynomial circumference cap from the number of odd cores at the actual arbitrary-degree one-defect minimum, by closing active-carrier and exact-ear geometry, and an explicit conditional unrestricted order bound via DFS. A uniform bound on that spectral count is still open. Pass 316 physical four-port return bank remains available. Eastern written 1448/775; full Lean 17/9.
 
+- [Pass 318 arbitrary-degree circumference and conditional unrestricted count-spectrum ceiling](Pass-318.md), [controls](Pass318Control.js), [results](Pass318Control.json).
 - [Pass 317 polynomial odd-core rectangle bound and rigid longest-cycle ears](Pass-317.md), [controls](Pass317Control.js), [results](Pass317Control.json).
 - [Pass 316 safe feasible four-port splitting and weighted physical return banks](Pass-316.md), [controls](Pass316Control.js), [results](Pass316Control.json), [pair diagnostic](Pass316PairDiagnostic.js).
 - [Pass 315 weighted circumference, spectral diversity and physical 3-port banks](Pass-315.md), [controls](Pass315Control.js), [results](Pass315Control.json).

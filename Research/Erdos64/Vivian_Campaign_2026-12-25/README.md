@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 316 resolves the four-port double-crossing obstacle for a weighted physical cycle/return bank by safe feasible cubic splits and central-edge weights; actual single-passage variation and high-degree repetition costs are explicit. Pass 315 polynomial conditional spectral ceiling remains. Exact dyadic scale, global spectral control and unrestricted transfer remain open. Eastern written 1448/775; full Lean 17/9.
+**Status: OPEN.** Pass 317 establishes a polynomial odd-core rectangle bound for chord-rich and active-ear-rich cycles, and an exact equal-price ear packing alternative on a longest cubic cycle. Pass 316 resolves four-port crossing for weighted physical return banks. Exact dyadic scale, global spectral control and unrestricted transfer remain open. Eastern written 1448/775; full Lean 17/9.
 
+- [Pass 317 polynomial odd-core rectangle bound and rigid longest-cycle ears](Pass-317.md), [controls](Pass317Control.js), [results](Pass317Control.json).
 - [Pass 316 safe feasible four-port splitting and weighted physical return banks](Pass-316.md), [controls](Pass316Control.js), [results](Pass316Control.json), [pair diagnostic](Pass316PairDiagnostic.js).
 - [Pass 315 weighted circumference, spectral diversity and physical 3-port banks](Pass-315.md), [controls](Pass315Control.js), [results](Pass315Control.json).
 - [Pass 314 sharp quadratic odd-core circumference ceiling and explicit minimum order](Pass-314.md), [controls](Pass314Control.js), [results](Pass314Control.json).

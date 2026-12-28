@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 384 bounds the path and cycle span of high-arm contact banks with bounded collars, even including internal opposite-end turns and multiple active collar slots. Mabel's circumference-to-order reduction remains the main target. No unrestricted ceiling.
+**Status: OPEN.** Pass 385 removes the dominant-slot assumption using three price zones and a bounded logical contact span. Mabel's persistent distinct high-degree linkage is the complementary unrestricted target. No global circumference ceiling.
 
+- [Pass 385 three-zone contact-path bound without dominant-slot collars](Pass-385.md), [controls](Pass385Control.js), [results](Pass385Control.json).
 - [Pass 384 bounded logical span through general high-arm contact banks](Pass-384.md), [controls](Pass384Control.js), [results](Pass384Control.json).
 - [Pass 383 full-menu cross-ear windows and exact-power contact network](Pass-383.md), [controls](Pass383Control.js), [results](Pass383Control.json).
 - [Pass 382 private escape separation and exterior price-mass charge](Pass-382.md), [controls](Pass382Control.js), [results](Pass382Control.json).

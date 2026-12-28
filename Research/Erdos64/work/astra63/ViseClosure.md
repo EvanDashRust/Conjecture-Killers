@@ -1,5 +1,18 @@
 # Operation Vise · live proof dependencies
 
+## Uniform control of how many intervals can be wide
+
+**28 December UTC.** For the weak unit-threshold test, the [arbitrary-degree argument](weak_activation.md) proves
+\[
+                 \lim_{J\to\infty}\limsup_i
+                    \frac{\#\{e:w_e>J\}}{n_i}=0
+\]
+under the three-neighbor hypothesis with \(o(n)\) damage and independent circuit avoidance. Each edge is bare or offers a genuine integer interval of excess at least one above doubling. Use width zero for a bare edge. This statement needs **no comparison order**, no bound on the full prices of the slots and no bound on the degrees. It also bounds the chosen upper endpoints by number. It does not bound the first moment of those endpoints.
+
+The proof combines [a weighted two-exit charge](weighted_turn_charge.md), [distance levels](harmonic_neighborhood.md), [active cycles](activation_components.md), [high-degree incidence groups](activation_hubs.md) and [the scaled four-spoke test](logical_activation.md#four-spokes-at-actual-costs). Read [the independent audit](weak_activation_audit.md) including a sparse certificate preserving the required cuts. For integrable logical degrees [a second route](width_tightness.md) uses [the local grouping test](activation_groups.md) instead of the high-degree partition. The [separate physical conclusion](logical_activation.md) allows remaining slots without any intervals if their actual maxima are tight by number.
+
+[Vivian 343](https://github.com/EvanDashRust/Conjecture-Killers/blob/3c8c8273d376b8746b47c4dce910bd0b349cb270/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-343.md) strengthens the power assignment via quotient circumference and supplies a packing of long exterior obligations. It does not replace the need for compatible exact returns. The main new price conclusion is compatible with rare very expensive slots, hidden upper prices and an entirely bare atom. No regional elimination or closing test follows from tightness alone.
+
 ## Diameter and volume after joint deletion
 
 **28 December UTC.** With the width notation below, [the metric theorem](metric_exterior.md) gives \(W<6C\Delta\) for the maximum ordinary diameter \(\Delta\) of the remaining physical unit components. There is also a statement with terminal distances and an induced-cycle alternative. [The volume deduction](unit_volume.md) now gives \(mW=O(E\log(2m))\) at arbitrary degree, where E counts physical unit edges and m counts selected links. It uses the sparse-damage theorem again, this time discarding unit edges.

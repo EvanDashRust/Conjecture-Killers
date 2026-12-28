@@ -1,0 +1,7 @@
+Ordered hub graphs 9856
+Eligible oriented splits 633078 overlapping 454224
+Largest ordinary membership count 12 bound 16
+Cells 2913 with pendant edges 1023 with repeated labels 2301
+Three-spoke examples pass all pairs at scales 2^8..2^40
+Fourth prices 64..8192 all fail a required pair
+Scaled near/far boundary comparisons 2880

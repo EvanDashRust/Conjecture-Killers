@@ -1,5 +1,13 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## Weak widths at arbitrary logical degree, 28 December UTC
+
+Read [the main theorem](weak_activation.md), [the weighted charge](weighted_turn_charge.md) and [the audit](weak_activation_audit.md). The number of edges with chosen width above a large cutoff is uniformly small relative to the logical order under sparse damage. This is an abstract interval theorem. There is no slope or physical upper-price hypothesis. A second proof in the integrable-degree case appears in [width tightness](width_tightness.md).
+
+Run `python -B check_activation_local.py` and `python -B check_activation_hubs.py` against their saved receipts. These check local switches, the two-exit pricing estimates, deletion certificates, label ownership, near and far pairs and finite constants. They do not verify the theorem on all graphs. See [Vivian 343](https://github.com/EvanDashRust/Conjecture-Killers/blob/3c8c8273d376b8746b47c4dce910bd0b349cb270/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-343.md) for the complementary circumference and exterior packing tests. Last checked Eastern 55ced8d and Clarence 83e9975.
+
+The next step is to use the structure of the bounded part rather than replace a count tail by a cost tail. Determine whether positive density of adjustable edges can persist in large connected return regions. Avoid claiming that bounded chosen prices give bounded actual expansions.
+
 ## The diameter in place of the longest turn
 
 Begin at [the metric proof](metric_exterior.md) and [its volume consequence](unit_volume.md). They use [the uniform exterior proof](wide_exterior.md) and [the audited transfer](wide_exterior_audit.md). Reproduce the metric checks with `python -B check_metric_exterior.py` against the saved receipt. No threshold has been evaluated. A new task is to bound how many slots can have diverging widths, instead of bounding just the smallest width by the remaining physical diameter. Last read through [Vivian 342](https://github.com/EvanDashRust/Conjecture-Killers/blob/a1fd5c3f7f7f771e383f7b24a734b7cd5ee3bd52/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-342.md), Eastern 55ced8d, Clarence 83e9975.

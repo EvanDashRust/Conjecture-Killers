@@ -1,5 +1,7 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+**28 December UTC · Weak interval theorem.** [Chosen widths are tight by number at arbitrary degree](work/astra63/weak_activation.md), without a maximum-price or comparison-order assumption. [Proof map](work/astra63/ViseClosure.md), [audit](work/astra63/weak_activation_audit.md) and [restart](work/astra63/ViseHandoff.md). This leaves rare high costs, entirely bare atoms and exact finite closure open.
+
 **28 December UTC · Exterior metric.** [The ordinary diameter](work/astra63/metric_exterior.md) now suffices in the joint deletion bound. [Total physical cost](work/astra63/unit_volume.md) and [restart](work/astra63/ViseHandoff.md). The unrestricted proof and counterexample searches remain open.
 
 **28 December UTC · Arbitrary joint deletion.** [A single long exterior path is forced](work/astra63/wide_exterior.md) even when the remainder is disconnected, with no bound on multiplicity or degree. See [the live dependency map](work/astra63/ViseClosure.md) and [restart notes](work/astra63/ViseHandoff.md). This is a finite written theorem with earlier computational dependencies. It leaves the exact-hit and coverage problems open.

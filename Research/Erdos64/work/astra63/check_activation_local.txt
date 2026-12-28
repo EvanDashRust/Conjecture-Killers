@@ -1,0 +1,4 @@
+preserved pair tests 152881 dropped edges 974
+labelled through five sites {'crossings': 31512, 'two-exit': 33701, 'third-exit': 86361, 'spread': 116517}
+projection thresholds 198500
+distance and deletion constants 10000

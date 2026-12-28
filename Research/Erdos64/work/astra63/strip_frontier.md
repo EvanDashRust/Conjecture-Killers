@@ -1,5 +1,7 @@
 # The precise gap at the one-ended strip
 
+**Update, 28 December.** The [aggregate estimate](overhead_completion.md) resolves the untagged overhead issue recorded below under the same fixed-slot growing hypotheses. The per-segment estimate proposed below is unnecessary. The adjustment to the endpoint prices remains in use. The historical gap analysis follows.
+
 This audits [the strip argument](untagged_strips.md). The untagged event is still open. Maintain all its hypotheses, including the actual private finite decorations, genuine common fold and fixed test schedule. Do not apply this to an arbitrary finite minimum.
 
 ## Two different bills

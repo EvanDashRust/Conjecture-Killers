@@ -1,6 +1,6 @@
 # Two rails in the auxiliary limits of an untagged block
 
-**Audit status.** The last transfer to [the route estimate](ratio_route.md) is conditional on [the outstanding overhead estimate](strip_frontier.md). In particular this draft must not be read as an exclusion of the entire untagged event. The strip calculation and the final density transfer are different steps.
+**Update, 28 December.** The strip calculation and the final density transfer are different steps. The [ear accounting](overhead_completion.md) now supplies the latter, replacing the individual bound questioned in [the audit](strip_frontier.md). Use the two arguments together and retain the fixed-slot growing hypotheses.
 
 Use an infinite 2-connected bare block B in a typical realization of the untagged reduction. Assume it has only finite off-block groups and every bivalent has its private D, W or V decoration in the successful physical common fold. Use the **base graph** for B. At any site record all its exterior incidences, not just the one decoration selected for a finite comparison. As in [untagged reduction](untagged_reduction.md) an off-B finite side of the base has bounded logical order in this realization. The possible unbounded logical sizes among the recorded decorations are old successful bodies directly at B sites.
 

@@ -1,5 +1,11 @@
 # Operation Vise · live proof dependencies
 
+## Untagged overhead and the finite transfer
+
+**28 December UTC.** In the prepared fixed-slot growing law, [the overhead proof](overhead_completion.md) excludes the untagged component under the named inputs. It charges all the unused passages over the selected tree, using an [initial polynomial estimate](packing_audit.md), a [bounded-weight matching argument](bounded_ear_density.md) and [large-weight counts](large_ear_bound.md). A proof of bounded length for each separate exact run is no longer required. The [controls](check_route_ears.txt) do not check the asymptotic dependencies. This supersedes the earlier strip status below.
+
+The independent tagged case needs its own proof and audit. Even if both cases hold, the conclusion would have a bound depending on **fixed** slot parameters. The unresolved step is to make the comparison self-contained at the actual finite minimum. In particular changing a threshold after seeing that bound can change the slot parameters themselves. The [one-edge target of Vivian 325](https://github.com/EvanDashRust/Conjecture-Killers/blob/ee581415836925312d2aafe43ccf949eebf77b24/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-325.md) gives a separate finite test. It needs an actual spectrum bound.
+
 ## Fixed pairings and the chorded case
 
 **28 December UTC.** [Every feasible pairing](every_feasible_steps.md) on an eligible four-edge shore has two joint prices differing by one or two. This is a written finite theorem with a [separate audit](audit_feasible.md). It preserves both actual port roles even in a double visit. [Edge-local consequences and the savings test](fixed_edge_prices.md) use the true exterior. [Parity correction](split_parity.md) needs the stated capacity comparison, and the [two-sided power test](split_powers.md) needs its own order license. A step from the minimum itself is false already at ten sites.

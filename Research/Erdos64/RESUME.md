@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Cost of unused passages
+
+[Aggregate estimate](work/astra63/overhead_completion.md) · [map](work/astra63/ViseClosure.md#untagged-overhead-and-the-finite-transfer) · [restart](work/astra63/ViseHandoff.md#restart-at-the-aggregate-route-bound). This conditional exclusion uses the fixed-slot growing law. No order bound for an arbitrary finite minimum follows.
+
 ## 28 December UTC · Fixed physical pairings
 
 [Every feasible four-port pairing](work/astra63/every_feasible_steps.md) · [chordless cases and general cover](work/astra63/chord_bridge.md) · [map](work/astra63/ViseClosure.md#fixed-pairings-and-the-chorded-case) · [restart](work/astra63/ViseHandoff.md#restart-after-the-fixed-pairing-comparison). These are written finite results. The unrestricted conjecture remains open.

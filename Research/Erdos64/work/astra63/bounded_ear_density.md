@@ -1,0 +1,31 @@
+# A linearly large bounded matching gives a path dense in selected edges
+
+Here is a separate finite-to-asymptotic lemma for the bounded-weight ears in the untagged argument. No stationarity hypothesis on the original large graph and no arrangement of the chord endpoints are needed.
+
+Let P be a unit path of length \(d\to\infty\). Add a matching M of at least \(\eta d\) pairs of distinct path sites, allowing a parallel to a path edge. Keep the two edge identities in that case. There are simple paths of unbounded lengths, along a subsequence if needed, with the number of matching edges a fixed positive fraction of their length.
+
+## Long local girth
+
+First suppose that for every fixed K the graph has \(o(d)\) cycles of length at most K, counting a digon as a cycle. Close the path by a new, distinguished dummy edge. The new graph has minimum degree at least two and maximum degree at most three. The dummy creates only a bounded number of cycles of each fixed length.
+
+Start uniformly on its oriented edges. At each step use a uniformly chosen outgoing edge other than the immediate reverse, treating parallel edges as distinct. This distribution stays uniform: the directed edge from x to y gets mass from \(\deg(x)-1\) possible predecessor edges at x, each with transition probability \(1/(\deg(x)-1)\). The expected fraction of matching edges among the first k steps is thus at least a positive constant independent of k and d.
+
+For any *fixed* k the probability of using the dummy tends to zero, as does that of revisiting a vertex. Indeed a first repeat on a walk without immediate reversals gives a cycle of length at most k. The uniform distribution at each step puts vanishing mass on all sites of those cycles by the degree bound. Consequently some simple k-step path avoiding the dummy has at least a fixed positive fraction of matching edges for all sufficiently large d. Now take arbitrarily large k.
+
+## A positive density of short cycles
+
+Otherwise pass to a subsequence and take linearly many pairwise vertex-disjoint cycles of lengths bounded by one fixed K. This is possible by bounded degree, which also bounds the number of cycles of length at most K meeting any one such cycle. Take a common length h on a further positive-density family. Record the h distinct P coordinates of every cycle in increasing order.
+
+For each of the \(h-1\) successive gaps, either some fixed upper bound holds on a positive-density subfamily on a subsequence, or every fixed upper bound holds on only \(o(d)\) members of the current family. In the first case take that subfamily. In the second delete the short-gap cases at a slowly increasing threshold, losing \(o(d)\). Iterate the finite list. This leaves linearly many disjoint cycles whose coordinate lists are partitioned into consecutive clusters of diameter at most one constant C, separated by distances tending uniformly to infinity. The one-cluster case is allowed.
+
+Consider the first cluster of each cycle. It contains at least two sites: every cycle site has at least one incident P edge on the cycle, since M is a matching. If it is the only cluster, take a single M edge of the cycle as a detour between its two sites. If there are other clusters, follow the cycle from a site in the first cluster to an outside site and back to the first cluster, trimming at the last departure and first return. The two ends are distinct by simplicity and the presence of at least two first-cluster sites. The detour uses a matching edge because a unit P edge cannot cross to a different cluster. Its interior consists only of sites in other clusters. Its length is at most K.
+
+Partition P into disjoint vertex windows of a growing length n with \(n=o(d)\), smaller than every separation of clusters. First-cluster representatives can be taken to be the first coordinates. Their density is positive, they are distinct, and discarding those within \(C+1\) of a window cut costs \(O((C+1)d/n)=o(d)\). Ignore the incomplete last window. Thus one window contains \(\Omega(n)\) entire first clusters and none of the other clusters of those cycles. All the chosen detour interiors avoid the window. Retain a constant fraction with disjoint first-cluster intervals by greedy thinning in coordinate order since their lengths are bounded. The detours are already disjoint from each other by the choice of cycles. Replace their corresponding window subpaths all at once. This gives a simple path of length \(O(n)\) using \(\Omega(n)\) matching edges.
+
+## Application to unused bounded ears
+
+Use the actual maximal route of the outer root in [strip frontier](strip_frontier.md) and the packed ears from [packing audit](packing_audit.md) across the branching nodes. Omit at each band its interface vertices from the ear starts. The endpoints are then introduced interior skeleton vertices at their respective nodes, hence are distinct across nodes. Ear interiors lie in the unused links of their own nodes, off the whole chosen route and off the other ears. In particular no incidence of a child in the retained tree is needed to modify an unused ear.
+
+For each fixed weight threshold these ears have uniformly bounded bare traversal lengths by the polynomial bound, their bounded number of varying links and their bounded good exact stretches. Each contains a traversed minimal varying piece. Compress the ears to matching edges on the chosen unit path. If there were linearly many, the preceding lemma gives paths with a positive density of these edges. Opening them gives simple paths of still positive density in independent minimal varying pieces, with one usable occurrence per selected matching edge. Only the chosen through paths and endpoint witnesses need bounded bare cost. The W-free power costs are bounded on a positive fraction by the neighboring-D/V estimate, since the bare span is linear in the number of selected occurrences. The density argument of [untagged strips](untagged_strips.md) then gives a contradiction. Thus for every **fixed** threshold there are \(o(d)\) bounded-weight ears as \(d\to\infty\).
+
+The same lemma applies if every matching edge is already a bounded physical path carrying independent choices, with disjoint interiors and with no additional contact with P. A high degree at a path site in the original graph is irrelevant after the matching has been selected.

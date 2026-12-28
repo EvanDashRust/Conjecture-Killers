@@ -1,5 +1,11 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## Restart at the aggregate route bound
+
+Read the [new result](overhead_completion.md), [ear summation](ratio_closure.md), [map](ViseClosure.md#untagged-overhead-and-the-finite-transfer) and [historical warning](strip_frontier.md). Run python -B check_route_ears.py. In the growing comparison keep distinct the ambient physical length, base order and the count of minimal varying descendants in a finite piece. The repaired estimate is for the total path cost in terms of that last count.
+
+Check the tagged proof separately. Its finite-component and one-ended arguments require explicit review of sparse tests and repeated contact identifications. The unrestricted finite conjecture is open. Most recently checked main through [Vivian 325](https://github.com/EvanDashRust/Conjecture-Killers/blob/ee581415836925312d2aafe43ccf949eebf77b24/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-325.md) at ee58141, Eastern at 55ced8d and Clarence at 83e9975. Refresh before continuing. The density and pairing checkpoints are unchanged.
+
 ## Restart after the fixed pairing comparison
 
 **28 December UTC.** [New finite map](ViseClosure.md#fixed-pairings-and-the-chorded-case) · [every pairing](every_feasible_steps.md) · [physical discount](fixed_edge_prices.md) · [chord bridge](chord_bridge.md) · [chord ranks](chord_rank.md) · [density proof](half_density.md). The every-pairing proof uses the same-rail parts of [minimum steps](minimum_steps.md). Its new fork and four-rung arguments remove all comparisons to another pairing. Run the Python files referenced by these notes with -B and compare to the matching receipts.

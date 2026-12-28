@@ -1,0 +1,25 @@
+{
+  "absorption": {
+    "loops": 4500,
+    "full": 1344229,
+    "prefix": 678,
+    "smallestGain": 10
+  },
+  "numericalCountermodel": {
+    "connectors": 48,
+    "pairs": 1128,
+    "sums": 1114652,
+    "rawGaps": 1464,
+    "independentReferencePairs": 47
+  },
+  "routeLocalization": {
+    "graphs": 750,
+    "instances": 750,
+    "expensiveWitnesses": 10143,
+    "cycles": 4565,
+    "paths": 5578,
+    "pivotCoordinates": 3199,
+    "packedPaths": 1690,
+    "coveredEndpoints": 7866
+  }
+}

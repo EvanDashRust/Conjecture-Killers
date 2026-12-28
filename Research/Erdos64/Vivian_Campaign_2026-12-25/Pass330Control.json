@@ -1,0 +1,14 @@
+{
+  "seed": 33020261228,
+  "counts": {
+    "graphs": 2500,
+    "endpointDetours": 49292,
+    "sameLabelCycles": 12840,
+    "hubReturns": 36452,
+    "overMeanForests": 10258,
+    "neighborhoodCases": 4000,
+    "tailPropagation": 4000
+  },
+  "status": "PASS",
+  "scope": "finite route and degree-charge controls only; no radius LP evaluation or proof of underlying marked-law theorem"
+}

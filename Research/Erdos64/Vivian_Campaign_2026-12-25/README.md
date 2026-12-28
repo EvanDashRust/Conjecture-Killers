@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 397 compresses arbitrary varying signed-three comparisons into logarithmic-size exact two-step banks, proves a cost-controlled affordable-prefix reserve, and charges marked private branches disjointly. The unrestricted ceiling remains open.
+**Status: OPEN.** Pass 398 localizes escaped relative gaps to actual damaged blocks, proves a width-growing absorption and simultaneous bridge/defect ledger for unbounded physical tiles, and extends the distant-exit count with a bounded-contact alternative for marked low cores. The unrestricted ceiling remains open.
 
+- [Pass 398 marked gap localization and unbounded physical tile absorption](Pass-398.md), [controls](Pass398Control.js), [results](Pass398Control.json).
 - [Pass 397 logarithmic signed-three banks and paid reserves](Pass-397.md), [controls](Pass397Control.js), [results](Pass397Control.json).
 - [Pass 396 ordered-contact tripods and bounded central geodesic components](Pass-396.md), [controls](Pass396Control.js), [results](Pass396Control.json).
 - [Pass 395 marked geodesic tree partition and cheap-return closure](Pass-395.md), [controls](Pass395Control.js), [results](Pass395Control.json).

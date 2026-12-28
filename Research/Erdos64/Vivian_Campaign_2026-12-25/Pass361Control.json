@@ -1,0 +1,15 @@
+{
+  "types": 10470,
+  "families": 4000,
+  "attempts": 360000,
+  "accepted": 20227,
+  "tailTests": 36000,
+  "binTests": 134427,
+  "highTests": 28000,
+  "depthTests": 20000,
+  "costTests": 140000,
+  "maxStartBlock": 2,
+  "maxSamePower": 2,
+  "maxJointDepth": 3,
+  "largestFamily": 12
+}

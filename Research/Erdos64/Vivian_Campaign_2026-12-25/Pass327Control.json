@@ -1,0 +1,10 @@
+{
+  "graphs": 1600,
+  "centralChecks": 1592,
+  "branchChecks": 811,
+  "damageCharges": 1181,
+  "groupCases": 1200,
+  "padCases": 1500,
+  "parityCases": 1500,
+  "budgetCases": 5
+}

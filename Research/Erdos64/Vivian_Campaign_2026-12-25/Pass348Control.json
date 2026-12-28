@@ -1,0 +1,13 @@
+{
+  "graphs": 1521,
+  "thresholds": 3936,
+  "pairs": 48943,
+  "gaps": 249,
+  "missingEdges": 1324,
+  "contactPairs": 345,
+  "packedComponents": 248,
+  "centralChecks": 704,
+  "closedCores": 166,
+  "largeGapCases": 163,
+  "status": "passed"
+}

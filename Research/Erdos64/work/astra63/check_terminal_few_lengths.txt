@@ -1,0 +1,12 @@
+n=6, t=3, sampled=None: admitted=596
+n=6, t=4, sampled=None: admitted=140
+n=7, t=3, sampled=3000: admitted=634
+n=8, t=3, sampled=3000: admitted=897
+Two high-degree complete bipartite fixtures passed
+clean_components 104
+crossing_tests 7116
+disjoint_tests 18287
+graphs 2269
+pairs 7047
+strict_pair_drops 208
+Two-neighbor boundary control, terminal lengths [42, 43]

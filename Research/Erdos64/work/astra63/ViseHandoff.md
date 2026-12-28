@@ -1,5 +1,11 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## Degree-free rim control and flags
+
+Read [the new length-count lemma](terminal_few_lengths.md), [its application](degree_free_rim.md) and the updated scope of [score selection](score_selection.md). The hypothesis of bounded logical degree or degree integrability in every descendant is removed for this count. For cut transfer the current atom still has bounded degree. Use [price fragmentation](price_fragmentation.md) and [the flags](rim_flags.md). Replay `python -B check_terminal_few_lengths.py` and `python -B check_price_fragmentation.py` against their text receipts. These exercise the elementary logical induction and the separator calculation on finite data only.
+
+The next assembly needs the limiting-line proof with separate treatment of one-ended and two-ended cases. The general current-degree case needs a replacement for bounded neighborhoods, the cut charge and patch access. Last collaborator review through [Vivian 348](https://github.com/EvanDashRust/Conjecture-Killers/blob/5251f84ccf48ded6145b07f9cdccb7d40504c4d7/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-348.md), Eastern 55ced8d and Clarence 83e9975.
+
 ## Score selection and true maxima
 
 Start at [the score construction](score_selection.md) and [the first-moment input](rim_tight.md). The transfer to an alternative cycle on each bounded descending support uses real private slots. The cutoff score is an optimization choice only. For an independent price and arithmetic check compare `python -B check_visible_rim.py` with [the receipt](check_visible_rim.txt). The synthetic menus demonstrate why an isolated large jump cannot be ruled out without more graph structure.

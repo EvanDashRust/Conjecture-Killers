@@ -1,5 +1,7 @@
 # Selecting a line that maximizes the actual local prices
 
+**Updated scope.** [The terminal count argument](degree_free_rim.md) now removes the degree hypothesis in the descendants. In this proof use a fixed bound on logical degree only in the current atom of maximum opened circumference. Use the degree-free true maximum estimate in the same rerouting calculation. The [marks on this rim](rim_flags.md) supply the two-level cut input.
+
 Take a family of actual [private body derivations](general_pole_geometry.md#physical-bodies-and-decomposition) below N with growing maximum logical circumference M, measured on the opened atoms without the incoming markers. Count two for a dipole. Assume a fixed bound on logical degrees and **recursive** availability of a weak interval \([l_e,u_e]\), \(u_e\ge2l_e+1\), in every nonbare slot. Keep the actual menu \(A_e\) as well. Use the [ordinary margin](ordinary_margin.md) in the real-slot form (4) of [visible rim](visible_rim.md). All the earlier comparison dependencies of [rim tightness](rim_tight.md) are in force.
 
 At each index take an opened atom attaining M. Eventually it is rigid. An all-bare sequence here is impossible by [bare loss](embedded_loss.md) on the logical atoms with just the two missing marker incidences. Restrict to nonempty sets of nonbare slots.

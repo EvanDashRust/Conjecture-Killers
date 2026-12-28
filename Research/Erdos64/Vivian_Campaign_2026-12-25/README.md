@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 341 gives the disconnected-exterior deficit/induced-cycle law and effective upper order formulas for three-boundary bare-component bodies and a genuine four-boundary subclass. Unrestricted ceiling still open.
+**Status: OPEN.** Pass 342 gives exact parity-active socket support and extends the conditional ceiling to arbitrary quotient degree with bounded distinct sockets and diameter.
 
+- [Pass 342 parity-active socket trees and degree-free ceiling](Pass-342.md), [controls](Pass342Control.js), [results](Pass342Control.json).
 - [Pass 341 disconnected exterior and bounded-boundary ceilings](Pass-341.md), [controls](Pass341Control.js), [results](Pass341Control.json).
 - [Pass 340 matching-deficit power compression and new multipole exclusion](Pass-340.md), [controls](Pass340Control.js), [results](Pass340Control.json).
 - [Pass 339 expensive-slot barriers and exact tight-cycle scales](Pass-339.md), [controls](Pass339Control.js), [results](Pass339Control.json).

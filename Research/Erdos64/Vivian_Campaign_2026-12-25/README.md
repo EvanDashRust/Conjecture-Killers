@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 400 improves the return-core packing cut from cubic to quadratic path coverage, forces a single path of distinct high-degree centers with private star supports, and gives a rim tripod packing/cut and long-arm alternative. The unrestricted ceiling remains open.
+**Status: OPEN.** Pass 401 bounds simultaneous degree loss at every return-core joint, transfers the high-star path to a genuine cycle or terminal route, and forces high-centered ears and private single-slot-middle tripod supports. The unrestricted ceiling remains open.
 
+- [Pass 401 simultaneous lost-star folds and genuine high-centered ears](Pass-401.md), [controls](Pass401Control.js), [results](Pass401Control.json).
 - [Pass 400 quadratic return cuts and high-degree star banks](Pass-400.md), [controls](Pass400Control.js), [results](Pass400Control.json).
 - [Pass 399 linear minima, aligned gap chambers and marked-core descent](Pass-399.md), [controls](Pass399Control.js), [results](Pass399Control.json).
 - [Pass 398 marked gap localization and unbounded physical tile absorption](Pass-398.md), [controls](Pass398Control.js), [results](Pass398Control.json).

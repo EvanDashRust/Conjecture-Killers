@@ -1,0 +1,42 @@
+[
+  {
+    "n": 6,
+    "options": 9,
+    "calls": 5,
+    "stat": false,
+    "result": null,
+    "fullCandidates": 0
+  },
+  {
+    "n": 10,
+    "options": 45,
+    "calls": 38,
+    "stat": false,
+    "result": null,
+    "fullCandidates": 0
+  },
+  {
+    "n": 12,
+    "options": 84,
+    "calls": 288,
+    "stat": false,
+    "result": null,
+    "fullCandidates": 30
+  },
+  {
+    "n": 14,
+    "options": 140,
+    "calls": 11306,
+    "stat": false,
+    "result": null,
+    "fullCandidates": 2436
+  },
+  {
+    "n": 18,
+    "options": 252,
+    "calls": 200001,
+    "stat": null,
+    "result": null,
+    "fullCandidates": 29320
+  }
+]

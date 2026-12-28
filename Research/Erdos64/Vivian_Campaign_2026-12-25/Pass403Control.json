@@ -1,0 +1,14 @@
+{
+  "rows": 3000,
+  "safe": 1030,
+  "rects": 0,
+  "forcedRect": 1000,
+  "forcedBad": 1000,
+  "groups": 0,
+  "cheap": 10,
+  "peels": 0,
+  "pairs": 1000,
+  "hit": 1000,
+  "bounds": 983,
+  "note": "Independent synthetic cycle-interval, power rectangle and endpoint-bin arithmetic; no unrestricted graph or Lean verification."
+}

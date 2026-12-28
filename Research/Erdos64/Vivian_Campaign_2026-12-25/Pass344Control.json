@@ -1,0 +1,11 @@
+{
+  "fixtures": 1201,
+  "slots": 7749,
+  "shorterThanMax": 2346,
+  "deleted": 1161,
+  "components": 1794,
+  "pairs": 238023,
+  "crossSlot": 217049,
+  "factorTwoNeeded": 39,
+  "maxRatio": 1.6666666666666667
+}

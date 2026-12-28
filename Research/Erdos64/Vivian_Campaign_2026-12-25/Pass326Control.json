@@ -1,0 +1,107 @@
+{
+  "menuCases": 8451,
+  "menuPoints": 749092,
+  "gcd1Cases": 4250,
+  "gcd2Cases": 4201,
+  "maxCopies": 1984,
+  "mixedBanks": 378,
+  "mixedPoints": 9828,
+  "maxResidueSeed": 1,
+  "railCases": 20,
+  "ladders": 500,
+  "intervals": 80089,
+  "powers": 500,
+  "exactCycles": 1414561,
+  "recurrenceExamples": [
+    {
+      "M": 4,
+      "rank": 1,
+      "digits": 16,
+      "rankOneBound": "1916696733253588"
+    },
+    {
+      "M": 4,
+      "rank": 2,
+      "digits": 104,
+      "rankOneBound": null
+    },
+    {
+      "M": 4,
+      "rank": 3,
+      "digits": 636,
+      "rankOneBound": null
+    },
+    {
+      "M": 5,
+      "rank": 1,
+      "digits": 17,
+      "rankOneBound": "42949675583591120"
+    },
+    {
+      "M": 5,
+      "rank": 2,
+      "digits": 114,
+      "rankOneBound": null
+    },
+    {
+      "M": 5,
+      "rank": 3,
+      "digits": 692,
+      "rankOneBound": null
+    },
+    {
+      "M": 8,
+      "rank": 1,
+      "digits": 19,
+      "rankOneBound": "6710886502432641800"
+    },
+    {
+      "M": 8,
+      "rank": 2,
+      "digits": 129,
+      "rankOneBound": null
+    },
+    {
+      "M": 8,
+      "rank": 3,
+      "digits": 790,
+      "rankOneBound": null
+    },
+    {
+      "M": 10,
+      "rank": 1,
+      "digits": 21,
+      "rankOneBound": "154941113566534144390"
+    },
+    {
+      "M": 10,
+      "rank": 2,
+      "digits": 139,
+      "rankOneBound": null
+    },
+    {
+      "M": 10,
+      "rank": 3,
+      "digits": 846,
+      "rankOneBound": null
+    },
+    {
+      "M": 12,
+      "rank": 1,
+      "digits": 21,
+      "rankOneBound": "652006278885090967452"
+    },
+    {
+      "M": 12,
+      "rank": 2,
+      "digits": 144,
+      "rankOneBound": null
+    },
+    {
+      "M": 12,
+      "rank": 3,
+      "digits": 877,
+      "rankOneBound": null
+    }
+  ]
+}

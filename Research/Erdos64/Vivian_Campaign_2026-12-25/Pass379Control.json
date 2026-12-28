@@ -1,0 +1,26 @@
+{
+  "finite": {
+    "graphs": 420,
+    "attempts": 6027,
+    "regions": 2520,
+    "branches": 18557,
+    "affected": 5284,
+    "large": 937,
+    "rich": 190,
+    "poor": 12146,
+    "retained": 7525,
+    "outputs": 5537,
+    "stars": 2,
+    "paired": 1896,
+    "discarded": 92,
+    "passes": 3503,
+    "shortCycles": 2132,
+    "rank": 1919
+  },
+  "stress": {
+    "rows": 300,
+    "stars": 586,
+    "outputs": 3876,
+    "rank": 3252
+  }
+}

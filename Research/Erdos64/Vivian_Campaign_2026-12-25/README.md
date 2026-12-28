@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 320 localizes the spectral ceiling to edge-anchored one-ear, two-ear and independent replacement families on one longest cycle of the actual unrestricted minimum, with direct DFS transfer and exact dyadic savings test. Adequate local spectrum control still open. Pass 319 power-ear grammar and odd-shore parity remain available. Mabel's unified owner front is open; Eastern full Lean 17/9.
+**Status: OPEN.** Pass 321 proves a genuine longest-cycle parity exchange with an even count of at least six separated omitted sites, excluding small odd-carrier branches under exact separation hypotheses. Pass 320 local-spectrum conditional ceiling remains. Unrestricted proof and global transfer still open. Mabel unified front remains open.
 
+- [Pass 321 physical parity exchange and separated odd-shore exclusion](Pass-321.md), [controls](Pass321Control.js), [results](Pass321Control.json).
 - [Pass 320 actual unrestricted minimum, local spectral concentration and exact savings test](Pass-320.md), [controls](Pass320Control.js), [results](Pass320Control.json).
 - [Pass 319 power-ear generation and odd-shore budget](Pass-319.md), [controls](Pass319Control.js), [results](Pass319Control.json), [matching control](Pass319MatchingControl.js).
 - [Pass 318 addendum: every carrier supplies a power-price ear](Pass-318-Addendum.md), [controls](Pass318AddendumControl.js), [results](Pass318AddendumControl.json).

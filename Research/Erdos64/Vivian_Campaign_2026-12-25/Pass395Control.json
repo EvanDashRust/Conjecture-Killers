@@ -1,0 +1,17 @@
+{
+  "pairBins": 0,
+  "pairChecks": 1464,
+  "tripleChecks": 79,
+  "repetitionFixtures": 64,
+  "targetedPairBins": 79,
+  "centerGroups": 226,
+  "centerQuartets": 2454,
+  "centerPeels": 0,
+  "coloredTrees": 10000,
+  "coloredP": 255277,
+  "coloredZ": 255080,
+  "matchings": 7000,
+  "tilingRows": 3000,
+  "reserveRows": 10000,
+  "marginRows": 10000
+}

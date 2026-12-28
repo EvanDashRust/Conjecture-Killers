@@ -1,5 +1,7 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+**28 December UTC · True price control.** [Actual maximum prices on a long rim](work/astra63/rim_tight.md), [bounded-degree score selection](work/astra63/score_selection.md), [restart](work/astra63/ViseHandoff.md). Recursive weak availability and descendant degree hypotheses apply. The unrestricted conjecture remains open.
+
 **28 December UTC · Uncapped logical prices.** [Projection and packing transfer](work/astra63/logical_fans.md), [single-line theorem](work/astra63/finite_line_prices.md), [audit](work/astra63/polynomial_line_audit.md) and [restart](work/astra63/ViseHandoff.md). The single-line hypothesis and the original finite conclusion remain unproved.
 
 **28 December UTC · Weak interval theorem.** [Chosen widths are tight by number at arbitrary degree](work/astra63/weak_activation.md), without a maximum-price or comparison-order assumption. [Proof map](work/astra63/ViseClosure.md), [audit](work/astra63/weak_activation_audit.md) and [restart](work/astra63/ViseHandoff.md). This leaves rare high costs, entirely bare atoms and exact finite closure open.

@@ -1,5 +1,13 @@
 # Operation Vise · live proof dependencies
 
+## A comparable rim with finite real prices at the limit
+
+**28 December UTC.** Under recursive availability of the unit-threshold intervals on real slots, take an atom of maximum **opened logical circumference** M. On any one circuit of length at most M the [number of true maxima above a growing cutoff](rim_tight.md) is \(o(M)\) when logical degrees are uniformly integrable in all growing descendant skeletons. This is a statement about actual maxima, including all unchosen prices. The [reserve inequality](visible_rim.md) controls the gain inside each price menu and [a single jump](descendant_jump.md) transfers to a descendant. [Vivian 347](https://github.com/EvanDashRust/Conjecture-Killers/blob/564003523d9ed155dc1e5459398d1c430ad4e5c6/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-347.md) also proves exact gap inheritance. The further input here is [many marked edges](many_marked_edges.md) inside a growing first crossing, so that a different true route can pay a growing interval on the original rim. The uniform-integrability hypothesis in this step is substantive.
+
+With bounded logical degrees, [the score selection](score_selection.md) gives one eligible rim of logical length comparable to M, with the escape estimate for that rim. At a uniform rim root the limiting line-edge true maximum has finite mean. [Finite chosen prices on ears](rim_ears.md) hold even with multiple lines. After proving uniqueness and 2-connectivity in the limit, all visible true maxima are finite and the line is locally longest at those maxima.
+
+This removes the earlier infinite-mean alternative for this choice under the indicated hypotheses. The remaining assembly must verify the topology and cut hypotheses of the limiting component and transfer a contradiction back to the finite rim. A bound for this recursive bounded-degree class would still leave arbitrary degrees, the comparison-to-finite bridge, and the actual closing test.
+
 ## No price cap in the local and packing arguments
 
 **28 December UTC.** [Polynomial expansion of the active part](polynomial_active.md) now needs only genuine weak intervals. On a balanced large clique one tests the turns at its branch sites as well as the link paths. With [local incidence grouping](polynomial_groups.md) this gives bounded-component fragmentation and a single 2-connected infinite **component of the uniform logical root** under the stated degree integrability, sparse damage and bare loss inputs. This is not a theorem about the number of path lines seen at a rim root.

@@ -1,0 +1,3 @@
+independent exact sums {'rims': 4481, 'wide vs small': 3092, 'hidden jumps': 2703, 'dominant': 2112, 'positive enhancement': 1625, 'cutoffs': 31367}
+two high alternatives 5000
+ear multiplicity boundary cases 894

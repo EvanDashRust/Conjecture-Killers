@@ -1,5 +1,11 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## Score selection and true maxima
+
+Start at [the score construction](score_selection.md) and [the first-moment input](rim_tight.md). The transfer to an alternative cycle on each bounded descending support uses real private slots. The cutoff score is an optimization choice only. For an independent price and arithmetic check compare `python -B check_visible_rim.py` with [the receipt](check_visible_rim.txt). The synthetic menus demonstrate why an isolated large jump cannot be ruled out without more graph structure.
+
+Check the recursive hypotheses before using the selection on a first failing atom. A chosen minimum may have unbounded logical degree. The current choice of a maximum-circumference atom applies only inside a derivation whose proper edges qualify, and gains no order comparison on a graph beyond N. Next assemble the flagged topology and the true line detour comparison. Last read through [Vivian 347](https://github.com/EvanDashRust/Conjecture-Killers/blob/564003523d9ed155dc1e5459398d1c430ad4e5c6/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-347.md), with Eastern 55ced8d and Clarence 83e9975 unchanged.
+
 ## Logical packings without a price cutoff
 
 Read [the active projection](polynomial_active.md), [its local consequence](polynomial_groups.md), [the bin proof](weak_bins.md) and [the fan transfer](logical_fans.md). The single-line event is studied in [the switch bound](line_variation.md), [finite line prices](finite_line_prices.md) and [the compensated rates](stationary_discrepancy.md). Ignore no extra visible line without proof. In particular the stationary controls do not supply a first moment of the edge prices. Run `python -B check_polynomial_active.py` against [the saved results](check_polynomial_active.txt) for finite controls on the threshold arithmetic, nonmonotone cycle increments, disjoint changes, power separations and large jumps inside bins. See [the review](polynomial_line_audit.md). No new Lean certification.

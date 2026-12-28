@@ -1,0 +1,20 @@
+{
+  "arcs": {
+    "circles": 55,
+    "pairs": 38849,
+    "overlapAllowed": 90,
+    "triples": 45,
+    "threeVisits": 55
+  },
+  "supports": {
+    "graphs": 3160,
+    "classes": 10027,
+    "cycles": 10516,
+    "assignChecks": 10516
+  },
+  "shortcuts": {
+    "fixtures": 5000,
+    "sharedInterior": 2821,
+    "simpleReplacement": 5000
+  }
+}

@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 385 removes the dominant-slot assumption using three price zones and a bounded logical contact span. Mabel's persistent distinct high-degree linkage is the complementary unrestricted target. No global circumference ceiling.
+**Status: OPEN.** Pass 386 strengthens the gap-free persistent-linkage exponent to every fixed alpha<1/7, sharpens the local three-zone cap to 5B, and tracks Mabel's finite first-departure bridge. No global circumference ceiling.
 
+- [Pass 386 gap-free persistent linkage and exponent margins](Pass-386.md), [controls](Pass386Control.js), [results](Pass386Control.json).
 - [Pass 385 three-zone contact-path bound without dominant-slot collars](Pass-385.md), [controls](Pass385Control.js), [results](Pass385Control.json).
 - [Pass 384 bounded logical span through general high-arm contact banks](Pass-384.md), [controls](Pass384Control.js), [results](Pass384Control.json).
 - [Pass 383 full-menu cross-ear windows and exact-power contact network](Pass-383.md), [controls](Pass383Control.js), [results](Pass383Control.json).

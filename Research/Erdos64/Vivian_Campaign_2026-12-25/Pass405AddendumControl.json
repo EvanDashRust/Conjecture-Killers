@@ -1,0 +1,8 @@
+{
+  "moduli": 11,
+  "circuitLengths": 4083,
+  "offsets": 4194292,
+  "randomPhysicalCycles": 20000,
+  "repeatResidues": 20000,
+  "ledgerChecks": 20000
+}

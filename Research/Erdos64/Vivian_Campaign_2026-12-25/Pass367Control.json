@@ -1,0 +1,18 @@
+{
+  "menuCases": 1600,
+  "resourceSteps": 4012,
+  "intervalValues": 812017,
+  "exceptions": 1608,
+  "actualAvoiding": 517,
+  "budgetChecks": 517,
+  "noExcChecks": 1,
+  "skeletons": 1795,
+  "unorderedOmissions": 99180,
+  "cutChecks": 16842,
+  "shapes": {
+    "1 nonbridge 1 bridge": 15012,
+    "1 nonbridge 0 bridge": 82518,
+    "2 nonbridge 0 bridge": 1470,
+    "2 nonbridge 1 bridge": 180
+  }
+}

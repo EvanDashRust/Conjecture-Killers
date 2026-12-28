@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Mabel's bounded-gap case needs a logical circumference cap. Pass 364 transfers pinned deletion irreducibility to all opened atoms, giving owner merge hierarchies and exclusive high-contact structure. Unrestricted ceiling remains open.
+**Status: OPEN.** Mabel's bounded-gap case needs a circumference cap. Pass 365 extends stationary local power-connector exclusion to sublinear repeated hub labels with bounded private approaches, including modular switch restrictions. Unrestricted ceiling remains open.
 
+- [Pass 365 sublinear hub labels and stationary power-connector exclusion](Pass-365.md), [controls](Pass365Control.js), [results](Pass365Control.json).
 - [Pass 364 logical irreducibility and owner merge hierarchy](Pass-364.md), [controls](Pass364Control.js), [results](Pass364Control.json).
 - [Pass 363 folded power ears and binary phase banks](Pass-363.md), [controls](Pass363Control.js), [results](Pass363Control.json).
 - [Pass 362 exact optional spectrum and phase-contact obstruction](Pass-362.md), [controls](Pass362Control.js), [results](Pass362Control.json).

@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 326 proves absolute dyadic closure along bounded-price nested bypass ladders; under the finite decomposition inputs it gives an explicit recursive genuine-defect order ceiling with bounded torso size and branching rank. Unrestricted bounds on those parameters remain open.
+**Status: OPEN.** Pass 327 proves exact dyadic assembly in large bounded-price expanding weighted skeletons with many genuine short-step links. It bounds expanding rigid-torso orders under selected-price and degree constraints; a large survivor must have sparse separation, unbounded prices or another unmet hypothesis. Unrestricted order ceiling remains open.
 
+- [Pass 327 exact weighted-expander closure](Pass-327.md), [controls](Pass327Control.js), [results](Pass327Control.json).
 - [Pass 326 nested bypass closure and decomposition-rank ceiling](Pass-326.md), [controls](Pass326Control.js), [results](Pass326Control.json).
 - [Pass 325 quadratic serial bound and one-edge spectrum transfer](Pass-325.md), [controls](Pass325Control.js), [results](Pass325Control.json).
 - [Pass 324 adaptive chord parity and linear exact savings](Pass-324.md), [controls](Pass324Control.js), [results](Pass324Control.json), [four-pole audit](Pass324FourPoleAudit.js), [audit receipt](Pass324FourPoleAudit.json).

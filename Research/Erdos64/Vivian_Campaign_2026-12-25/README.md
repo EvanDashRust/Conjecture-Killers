@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 396 establishes the ordered-contact unit or signed-three switch and excludes cheap-return geodesics predominantly served by clean bounded-size physical components under explicit parity licenses, without a relative gap bound. The unrestricted ceiling remains open.
+**Status: OPEN.** Pass 397 compresses arbitrary varying signed-three comparisons into logarithmic-size exact two-step banks, proves a cost-controlled affordable-prefix reserve, and charges marked private branches disjointly. The unrestricted ceiling remains open.
 
+- [Pass 397 logarithmic signed-three banks and paid reserves](Pass-397.md), [controls](Pass397Control.js), [results](Pass397Control.json).
 - [Pass 396 ordered-contact tripods and bounded central geodesic components](Pass-396.md), [controls](Pass396Control.js), [results](Pass396Control.json).
 - [Pass 395 marked geodesic tree partition and cheap-return closure](Pass-395.md), [controls](Pass395Control.js), [results](Pass395Control.json).
 - [Pass 394 base-connected arms and sparse-access central geodesics](Pass-394.md), [controls](Pass394Control.js), [results](Pass394Control.json).

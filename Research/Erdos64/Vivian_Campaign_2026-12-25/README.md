@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 370 localizes the excess-tree defect and forces clean trivalent switches with actual K4 subdivisions. Unrestricted ceiling remains open.
+**Status: OPEN.** Mabel's marker-cut result forces early gaps; Pass 371 transfers them to ordinary raw menus or near-dyadic cycles, and refines the clean switch. Unrestricted ceiling remains open.
 
+- [Pass 371 early-gap transfer and clean-switch alternatives](Pass-371.md), [controls](Pass371Control.js), [results](Pass371Control.json).
 - [Pass 370 local defect, clean switches and side branching](Pass-370.md), [controls](Pass370Control.js), [results](Pass370Control.json).
 - [Pass 369 laminar excess tree and real rail extraction](Pass-369.md), [controls](Pass369Control.js), [results](Pass369Control.json).
 - [Pass 368 parity-join child and descendant excess bounds](Pass-368.md), [controls](Pass368Control.js), [results](Pass368Control.json).

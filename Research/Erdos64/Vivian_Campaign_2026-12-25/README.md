@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 335 gives exact multipole gluing with unused-port masks, a complete small 3-/4-pole census and a homogeneous small-shore compression exclusion. Mabel reduces feedback to a finite first-bad-body window. The unrestricted ceiling remains open.
+**Status: OPEN.** Pass 336 gives a singleton-only J=1 feedback test and proves a geodesic nonbare forest with local-color block and bare-site constraints in the first failing atom. No successful regional round or singleton window evaluated; unrestricted ceiling open.
 
+- [Pass 336 geodesic nonbare forests and local-color decomposition](Pass-336.md), [controls](Pass336Control.js), [results](Pass336Control.json).
 - [Pass 335 exact multipole gluing and small-shore scales](Pass-335.md), [controls](Pass335Control.js), [results](Pass335Control.json).
 - [Pass 334 small comparison templates and exceptional-slot packing](Pass-334.md), [controls](Pass334Control.js), [results](Pass334Control.json), [50-template basis](Pass334TemplateBasis.json).
 - [Pass 333 ring-compatibility and bounded exceptional slots](Pass-333.md), [controls](Pass333Control.js), [results](Pass333Control.json).

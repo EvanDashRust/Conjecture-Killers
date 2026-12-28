@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Degree-free linear loss at J equal to one
+
+[Proof and second route](work/astra63/arbitrary_bare_loss.md) · [forbidden terminal mask](work/astra63/live_path.md) · [restart](work/astra63/ViseHandoff.md#restart-at-the-arbitrary-degree-count). The lower bound on bare-only sites does not yet contradict the requirements on them.
+
 ## 28 December UTC · Signed cost and admissible paths
 
 [Endpoint and entropy proof](work/astra63/bare_terminal_count.md) · [scope](work/astra63/ViseClosure.md#counting-sites-with-no-heavy-incidence). The signed cost is at least three. The bare-only site count remains uncontrolled from above.

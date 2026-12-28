@@ -1,0 +1,3 @@
+{'ultrametric_assignments': 66}
+{'graphs': 900, 'nonterminal': 2211, 'bare_excess': 139, 'ordinary_links': 7875, 'cut_states': 4661, 'special_links': 5}
+star tests: crossing edge counts 4,16,128 all have directed rank 2

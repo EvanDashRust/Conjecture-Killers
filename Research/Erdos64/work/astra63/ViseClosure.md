@@ -1,5 +1,11 @@
 # Operation Vise · live proof dependencies
 
+## Degree-free linear count and a failed numerical menu
+
+**28 December UTC.** At \(J=1\), [the forest and seven-circuit proof](arbitrary_bare_loss.md) gives \(n\le C|S|\) at **arbitrary logical degree**, with S consisting of bare-only and low-degree sites. A second proof uses [a transition separator](bare_count_all.md). C is uniform over all positive integral excesses. The new result supersedes the weaker degree restrictions and logarithmic bound for this application. [Vivian 338](https://github.com/EvanDashRust/Conjecture-Killers/blob/d6a426427992f4b47d2bf72aaf1851514ff4450d/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-338.md) complements this by extracting real shores via weighted cuts. It remains to rule out a graph with many bare-only sites, including an entirely bare atom.
+
+[Two independent finite projections](live_path.md) exclude the residual nine-price set of [Vivian 334](https://github.com/EvanDashRust/Conjecture-Killers/blob/d6a426427992f4b47d2bf72aaf1851514ff4450d/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-334.md) and every nonempty subset. This checks a concrete limitation of numerical tests. It does not prove closure of the catalogue.
+
 ## Counting sites with no heavy incidence
 
 At the unit threshold, every interval-valued physical circuit misses a dyadic on **both** ends of a gap. Its signed cost, with a bare edge contributing one and a heavy interval contributing minus its excess, is at least three. [The path and entropy proof](bare_terminal_count.md) therefore makes any path with no successive bare edges unique for its ends. With t counting the two marker ends and all bare-only sites, the opened rigid order is at most \(t^2\) at arbitrary degree. In a cubic skeleton the bound is \(O(t\log(2t))\). [Checks](check_bare_count.txt) exercise the switches and exact flow identities. These are necessary finite constraints on a candidate failing body in [Vivian 336](https://github.com/EvanDashRust/Conjecture-Killers/blob/0783a08998c1d2454e681a72ed1ba48109a78d02/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-336.md). They do not exclude all-bare atoms or give a bound on t.

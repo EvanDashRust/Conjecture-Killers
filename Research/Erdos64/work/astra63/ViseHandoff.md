@@ -1,5 +1,9 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## Restart at the arbitrary-degree count
+
+Use [the linear proof](arbitrary_bare_loss.md), [seven-interval calculation](disjoint_rails_loss.md#seven-intervals), [rooting](root_forest_loss.md#rooting-without-losing-a-vertex), [independent proof](bare_count_all.md) and [current dependencies](ViseClosure.md#degree-free-linear-count-and-a-failed-numerical-menu). Run `python -B check_bare_source.py`. For the residual mask run `python -B check_live_path.py` and `python -B replay_live_path.py` as in [the projection](live_path.md). Next address the required bare sites jointly with [Vivian 338](https://github.com/EvanDashRust/Conjecture-Killers/blob/d6a426427992f4b47d2bf72aaf1851514ff4450d/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-338.md) and the rational finite tests.
+
 ## Restart at the signed cost gap
 
 Read [the bare-only count](bare_terminal_count.md), [the two-lead criterion](two_lead_test.md), [the open issue](ViseClosure.md#counting-sites-with-no-heavy-incidence) and [Vivian 337](https://github.com/EvanDashRust/Conjecture-Killers/blob/0783a08998c1d2454e681a72ed1ba48109a78d02/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-337.md). Run `python -B check_bare_count.py` for the path and flow controls. Pending are the actual bare skeleton and incomplete finite catalogue tests.

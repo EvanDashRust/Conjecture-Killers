@@ -1,0 +1,57 @@
+positive Petersen [4, 5, 7, 8]
+positive Heawood [5, 7, 9, 11, 13]
+positive two branches [6, 7, 9, 10]
+m 8 K [0]
+records 0 {} individual routes 0
+active, removed []
+surviving records 0 {}
+cover visits by depth {0: 1}
+cover None
+m 9 K [0, 1]
+records 8 {1: 8} individual routes 8
+active, removed [(8, 8)]
+surviving records 0 {}
+cover visits by depth {0: 1}
+cover None
+m 12 K [0, 3, 4]
+records 165 {1: 17, 2: 64, 3: 84} individual routes 136
+active, removed [(165, 108), (57, 43), (14, 14)]
+surviving records 0 {}
+cover visits by depth {0: 1}
+cover None
+m 13 K [0, 1, 4, 5]
+records 565 {1: 29, 2: 128, 3: 408} individual routes 225
+active, removed [(565, 266), (299, 0)]
+surviving records 299 {2: 157, 3: 142}
+cover visits by depth {0: 1, 1: 41, 2: 60, 3: 17}
+cover None
+m 18 K [0, 5, 6, 9, 10]
+records 1156 {1: 42, 2: 336, 3: 778} individual routes 386
+active, removed [(1156, 797), (359, 63), (296, 296)]
+surviving records 0 {}
+cover visits by depth {0: 1}
+cover None
+m 19 K [0, 1, 6, 7, 10, 11]
+records 3128 {1: 60, 2: 544, 3: 2524} individual routes 572
+active, removed [(3128, 1424), (1704, 0)]
+surviving records 1704 {2: 604, 3: 664, 4: 104, 5: 104, 6: 90, 7: 66, 8: 38, 9: 22, 10: 10, 11: 2}
+cover visits by depth {0: 1, 1: 147, 2: 260, 3: 110, 4: 16, 5: 6}
+cover None
+m 22 K [0, 3, 4, 9, 10, 13, 14]
+records 6486 {1: 79, 2: 1076, 3: 5331} individual routes 821
+active, removed [(6486, 4359), (2127, 323), (1804, 29), (1775, 0)]
+surviving records 1775 {2: 1099, 3: 566, 4: 48, 5: 40, 6: 18, 7: 2, 8: 2}
+cover visits by depth {0: 1, 1: 115, 2: 546, 3: 506, 4: 8, 5: 1}
+cover None
+m 30 K [0, 8, 11, 12, 17, 18, 21, 22]
+records 10622 {1: 101, 2: 1839, 3: 8682} individual routes 1270
+active, removed [(10622, 8581), (2041, 819), (1222, 1114), (108, 108)]
+surviving records 0 {}
+cover visits by depth {0: 1}
+cover None
+m 31 K [0, 1, 9, 12, 13, 18, 19, 22, 23]
+records 22647 {1: 131, 2: 2602, 3: 19914} individual routes 1764
+active, removed [(22647, 14714), (7933, 740), (7193, 0)]
+surviving records 7193 {2: 2733, 3: 2738, 4: 424, 5: 266, 6: 272, 7: 226, 8: 186, 9: 146, 10: 94, 11: 54, 12: 36, 13: 12, 14: 2, 15: 4}
+cover visits by depth {0: 1, 1: 228, 2: 406, 3: 42}
+cover None

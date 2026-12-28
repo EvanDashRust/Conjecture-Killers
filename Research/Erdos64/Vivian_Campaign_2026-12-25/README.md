@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 332 supplies a finite menu-only grammar and quadratic bad-slot cutoff for the second common-parameter test, eliminating physical height catalogue computation. The first fixed-interval regional certificate and simultaneous closure remain unevaluated; unrestricted order ceiling open.
+**Status: OPEN.** Pass 333 uses smaller physical ring comparisons to relax universal slot closure to compatibility among frequent menus, allowing finitely many exceptional slots in the regional certificate. No complete invariant catalogue or regional empty round has been evaluated; unrestricted order ceiling open.
 
+- [Pass 333 ring-compatibility and bounded exceptional slots](Pass-333.md), [controls](Pass333Control.js), [results](Pass333Control.json).
 - [Pass 332 finite menu-only closure grammar](Pass-332.md), [controls](Pass332Control.js), [results](Pass332Control.json).
 - [Pass 331 many-path counts and high-degree access](Pass-331.md), [controls](Pass331Control.js), [results](Pass331Control.json).
 - [Pass 330 weighted radius and multi-path supply](Pass-330.md), [controls](Pass330Control.js), [results](Pass330Control.json).

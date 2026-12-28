@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 329 gives an explicit degree-free fixed-cost regional cutoff and a finite compositional feedback certificate target; outer termination and successful evaluation at common parameter values remain open. The unrestricted order ceiling remains open.
+**Status: OPEN.** Pass 330 supplies a computable arbitrary-degree weighted radius coefficient under the named marked-law input, and a fixed-price multi-path supply. Mabel advances the two-rail spectrum lower bound. The degree-free finite certificate termination and unrestricted order ceiling remain open.
 
+- [Pass 330 weighted radius and multi-path supply](Pass-330.md), [controls](Pass330Control.js), [results](Pass330Control.json).
 - [Pass 329 degree-free finite extraction and compositional certificate](Pass-329.md), [controls](Pass329Control.js), [results](Pass329Control.json).
 - [Pass 328 effective fixed-cost region extraction](Pass-328.md), [controls](Pass328Control.js), [results](Pass328Control.json).
 - [Pass 327 exact weighted-expander closure](Pass-327.md), [controls](Pass327Control.js), [results](Pass327Control.json).

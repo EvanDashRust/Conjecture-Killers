@@ -1,4 +1,10 @@
-# Restart · 27 December 2026
+# Restart · 28 December 2026
+
+The isolated branch `research/erdos64-eastern-unification-f4f6` descends from `55ced8d`. Read [Density](unification/Density.md) first. The 28/15 target is reached in the written argument. The unrestricted conjecture remains open. Run `bash unification/replay.sh` from this directory. The older restart notes below describe the parent branch.
+
+[Tree repair](descent/TreeRepair.md) still needs an unavoidable deletion cut or a more general simultaneous replacement. A cubic minimum has no high owners to remove. For a separate interface to the logical minimum on main at Pass 404, see [the terminal count](unification/Pass404.md). A proof transferring a density contradiction between these two minima would need a new argument.
+
+## Historical restart · 27 December 2026
 
 Use branch `research/erdos64-eastern-front`, based on main a9e8ad0. Keep changes under this directory. Inspect local changes and refresh the three research heads before continuing. The [summary](README.md) and [verification record](Verification.md) distinguish proof from testing.
 

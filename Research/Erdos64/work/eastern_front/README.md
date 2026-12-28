@@ -2,9 +2,13 @@
 
 **Open.** Suppose that a nonempty finite simple graph of minimum degree at least three with no power-of-two simple cycle exists. Minimize its order $n$ first and its size $e$ second, over all such graphs.
 
+**28 December checkpoint.** [Coordinated owner deletions](unification/Density.md) give $15e\le28n$ for the unrestricted minimum above. The argument uses [the direct deficit identity and dual-end classification](unification/FullDuals.md), [random losses on clean paths](unification/RandomLoss.md), conditional sampling at mixed groups, and a choice of which double owners to keep. This is a written proof with finite certificates. Run `bash unification/replay.sh` here for the new receipts. The [verification record](Verification.md) gives the scope.
+
+[Exact tree repairs](descent/TreeRepair.md) strengthen the deletion test and include an example with no triangle in its two-edge projection. [Separator splittings](incidence/StarSplitting.md), the [joint incidence forest](incidence/JointCuts.md) and [cut flips](descent/CutFlips.md) give independent restrictions. The [Pass 404 comparison](unification/Pass404.md) bounds exclusive terminal counts under the logical atom hypotheses. None of these arguments rules out cubic graphs.
+
 **Variable-length projection phase.** [Passage lengths and virtual centers](menus/Passage.md) verifies Alice's ten pairs at lengths eight and sixteen and proves a stronger incidence-forest theorem. For $N>0$ seventeen-site groups with $t$ free high vertices, $6N\le t-1$. The [graph-level Lean proof](Lean/Eastern/Seventeen.lean) includes the contacts, routes, and forest count. Virtual stars yield $F\ge N+2$ and $B\ge2N+2$ for the formerly tight groups. These restrictions are compatible with the density bound below.
 
-**Main written theorem.** [Menu gains and reweighting](review/WeightedMenus.md) gives
+**Earlier written theorem.** [Menu gains and reweighting](review/WeightedMenus.md) gives
 $$
  2(1448n-775e)\ge210\rho+258j+1672\varepsilon+101L+231D_*,
  \qquad 775e+105\le1448n .

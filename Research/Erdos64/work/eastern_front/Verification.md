@@ -1,5 +1,11 @@
 # Verification record
 
+## 28 December 2026 UTC
+
+The [28/15 proof](unification/Density.md) is written mathematics with finite computational dependencies. Three independent reviewers within this session reported no substantive defect in the combined argument. This is neither a graph-level Lean verification nor an independent rebuild of all cited historical dependencies.
+
+Run `bash unification/replay.sh` in this directory with Python 3.10 or newer and a C++20 compiler. The combined replay matched all seven receipts. The new density checks cover dual-end words, 2,874 candidate clean paths, selected arithmetic cases and 98,400 small two-site packing tests. The remaining four receipts cover the tree-repair example, cut flips, the incidence forest and cut probabilities, and center splitting. The large boundary example is tested by counting and by checking the unsubdivided base. The [Pass 404 corollary](unification/Pass404.md) uses cited written theorems.
+
 ## 27 December 2026 UTC
 
 * Recomputed the $19/10$ charging inequalities and the $17/9$ proof including the exact slack identity. See [the proof](review/AliceAudit.md). The argument for the general graph is written mathematics.

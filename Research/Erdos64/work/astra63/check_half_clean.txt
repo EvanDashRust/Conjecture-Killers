@@ -1,0 +1,5 @@
+prefix 40019694 survive 15759
+star survivors 68
+Final short word DAAVD X 0 g 0 R 12 D 12 E -28
+Additional eight-edge certificates by requested order { '1': 18, '2': 23, '3': 23, '4': 3 }
+PASS. DAAVD uses the separate 1,3,5 label.

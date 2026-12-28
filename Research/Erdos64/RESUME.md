@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Unified front
+
+[Restart](work/astra63/ViseHandoff.md#unified-front--28-december-utc) · [proof dependencies](work/astra63/ViseClosure.md#unified-front--28-december-utc) · [random owner comparison](work/astra63/charged_owners.md) · [clean components](work/astra63/half_clean.md). The target at 28/15 and the unrestricted conjecture are still open here.
+
 ## 27 December UTC · Live restart after the strip audit
 
 [Exact remaining issue](work/astra63/strip_frontier.md), [conditioned strip transfer](work/astra63/untagged_strips.md), [map](work/astra63/ViseClosure.md#last-audit-before-continuing-the-strip-proof) and [restart](work/astra63/ViseHandoff.md). The unrestricted finite question remains open.

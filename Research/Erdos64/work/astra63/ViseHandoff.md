@@ -1,5 +1,11 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## Unified front · 28 December UTC
+
+The [live map](ViseClosure.md#unified-front--28-december-utc) and [random deletion comparison](charged_owners.md) are the new start. Use the uncapped half-price form (3). The [clean result](half_clean.md) uses the literal probabilities in all groups. The preliminary capped rule requires the explicit extra charge (2), so do not mix the two proofs. The [four-port control](large_star.md) and [1553 audit](density_implication.md) are separate checks. Run the two Python checkers with -B and the clean checker under Node. The projection arguments and all comparisons here are written mathematics, with no new Lean claim.
+
+Latest integration inputs at this checkpoint are [Eastern Front 55ced8d](https://github.com/EvanDashRust/Conjecture-Killers/blob/55ced8de339b97fe1ba9069918c8357455269cb4/Research/Erdos64/work/eastern_front/incidence/FourteenPoints.md), [Vivian 316](https://github.com/EvanDashRust/Conjecture-Killers/blob/8183e79e97cf04ac6e848fd14b1cd660b9302b46/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-316.md), [Vivian 317](https://github.com/EvanDashRust/Conjecture-Killers/blob/8183e79e97cf04ac6e848fd14b1cd660b9302b46/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-317.md) on main at 8183e79, and [Clarence 83e9975](https://github.com/EvanDashRust/Conjecture-Killers/tree/83e99751b8085c296490ca4aa04f5306bbf27ccf/Research/Erdos64/work/clarence). Keep monitoring all heads. Check compatible mixed and double estimates first. Independently audit the tagged finite-block reductions and the two-visit four-port comparison against the new passes before any use. The original finite transfer remains open.
+
 **Open.** No unrestricted proof or certified counterexample. Research branch **research/erdos64-astra63** of [EvanDashRust/Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers). Fetch before resuming, check the current heads and preserve unrelated local edits. This map supersedes the research priorities in the earlier [bare checkpoint](BareHandoff.md). Retain its side-price correction and [gap audit](return_gap_audit.md).
 
 ## A strict loss on three-edge links

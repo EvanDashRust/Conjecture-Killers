@@ -1,5 +1,11 @@
 # Operation Vise · live proof dependencies
 
+## Unified front · 28 December UTC
+
+**Open.** An unrestricted minimum first by order and then by size satisfies the exact [owner identity](charged_owners.md). To deduce the density ceiling \(28/15\), it suffices to prove (3) in that note under the common half-deletion rule. The [clean single argument](half_clean.md) handles every such group, including the former DAAVVAAD supplier problem. It uses [a finite calculation](check_half_clean.txt) after an order reduction on the individual path. A mixed single needing more work has \(X+2X_2+4g+10\rho_i<5d+6\). Its total order is not bounded by this inequality. Mixed singles and doubles still need compatible payments. A [local obstruction](large_star.md) rules out lifting arbitrary matchings through one large center.
+
+[Reconstruction of the 1553 implication](density_implication.md) uses the older Eastern Front inequalities with their documented dependencies. A density ceiling alone admits the cubic case. The universal finite implication still required is a forced cycle, an admissible smaller graph, or full finite coverage in the correct comparison class. In particular none of these owner accounts transfers a ceiling on an odd part, a qualifying core or an asymptotic sequence to the order of a finite minimum.
+
 27 December 2026 UTC. **Open.** Each entry distinguishes what is available at one finite witness from what would be sufficient to rule out that witness. For older audits, sources and executable records see [the restart index](ViseHandoff.md). The new coverage theorem is written mathematics conditional on its routing inputs.
 
 ## The two finite targets

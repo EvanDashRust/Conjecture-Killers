@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 315 gives a polynomial conditional cubic 3-connected order ceiling from weighted circumference, an arbitrary-degree 3-connected projection bound, and a distinct odd-core count obstruction for physical 3-port module banks and large-diameter cubic graphs. Uniform spectral control, 4-port paired routing, one-defect/global transfer and unrestricted vertex ceiling remain open. Eastern written 1448/775; full Lean 17/9.
+**Status: OPEN.** Pass 316 resolves the four-port double-crossing obstacle for a weighted physical cycle/return bank by safe feasible cubic splits and central-edge weights; actual single-passage variation and high-degree repetition costs are explicit. Pass 315 polynomial conditional spectral ceiling remains. Exact dyadic scale, global spectral control and unrestricted transfer remain open. Eastern written 1448/775; full Lean 17/9.
 
+- [Pass 316 safe feasible four-port splitting and weighted physical return banks](Pass-316.md), [controls](Pass316Control.js), [results](Pass316Control.json), [pair diagnostic](Pass316PairDiagnostic.js).
 - [Pass 315 weighted circumference, spectral diversity and physical 3-port banks](Pass-315.md), [controls](Pass315Control.js), [results](Pass315Control.json).
 - [Pass 314 sharp quadratic odd-core circumference ceiling and explicit minimum order](Pass-314.md), [controls](Pass314Control.js), [results](Pass314Control.json).
 - [Pass 313 locally repaired ambient, paired gaps and tag scale separation](Pass-313.md), [controls](Pass313Control.js), [results](Pass313Control.json).

@@ -1,0 +1,16 @@
+{
+  "greedy": 65684,
+  "signSame": 1000,
+  "signCross": 500,
+  "randomCircuits": 4500,
+  "survivingCircuits": 708,
+  "reserve": 1868,
+  "globalPairBounds": 999,
+  "prefixRows": 388,
+  "crossingTests": 7500,
+  "survivingCrossings": 926,
+  "secondPhase": 4,
+  "escapeFixtures": 7,
+  "moderateNegative": 926,
+  "signSegregation": 7408
+}

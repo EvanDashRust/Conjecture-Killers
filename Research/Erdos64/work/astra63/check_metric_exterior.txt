@@ -1,0 +1,8 @@
+Connected labelled graphs on 2..5 sites
+attain_three = 15235
+forests = 141450
+graphs = 771
+minimum_joins = 14218
+targets = 21599
+Adjacent contacts on C31: d=1, diameter=15, first length >=2 is 30
+Below threshold, theta bands [(10, 15), (17, 26), (17, 31)] have nonadditive powers [8, 16, 16]

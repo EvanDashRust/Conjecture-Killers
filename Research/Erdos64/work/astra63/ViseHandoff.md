@@ -1,5 +1,9 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## The diameter in place of the longest turn
+
+Begin at [the metric proof](metric_exterior.md) and [its volume consequence](unit_volume.md). They use [the uniform exterior proof](wide_exterior.md) and [the audited transfer](wide_exterior_audit.md). Reproduce the metric checks with `python -B check_metric_exterior.py` against the saved receipt. No threshold has been evaluated. A new task is to bound how many slots can have diverging widths, instead of bounding just the smallest width by the remaining physical diameter. Last read through [Vivian 342](https://github.com/EvanDashRust/Conjecture-Killers/blob/a1fd5c3f7f7f771e383f7b24a734b7cd5ee3bd52/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-342.md), Eastern 55ced8d, Clarence 83e9975.
+
 ## All exteriors, 28 December UTC
 
 Read [the width theorem](wide_exterior.md) first. The large-component count in the connected exterior problem is now eliminated for the one-turn conclusion. The proof has no proportional excess requirement. It can be used under strict comparison on each light component with the listed cut assumptions. It does not upper-bound the price outside a selected interval.

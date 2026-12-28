@@ -1,5 +1,11 @@
 # Operation Vise · live proof dependencies
 
+## Diameter and volume after joint deletion
+
+**28 December UTC.** With the width notation below, [the metric theorem](metric_exterior.md) gives \(W<6C\Delta\) for the maximum ordinary diameter \(\Delta\) of the remaining physical unit components. There is also a statement with terminal distances and an induced-cycle alternative. [The volume deduction](unit_volume.md) now gives \(mW=O(E\log(2m))\) at arbitrary degree, where E counts physical unit edges and m counts selected links. It uses the sparse-damage theorem again, this time discarding unit edges.
+
+The proof tailors a spanning forest to each minimum parity join, and only upgrades a light turn to a sufficient detour threshold. Read [the separate transfer audit](wide_exterior_audit.md) for the scope of the earlier calculations. [Vivian 341](https://github.com/EvanDashRust/Conjecture-Killers/blob/a1fd5c3f7f7f771e383f7b24a734b7cd5ee3bd52/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-341.md) and [Vivian 342](https://github.com/EvanDashRust/Conjecture-Killers/blob/a1fd5c3f7f7f771e383f7b24a734b7cd5ee3bd52/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-342.md) apply additional turn and socket tests. None of these arguments gives a bound on the true prices outside the chosen intervals or resolves an entirely bare case.
+
 ## Joint deletion without a connectivity or multiplicity restriction
 
 **28 December UTC.** In an opened physical rigid atom below N select any nonempty family of slots offering integer intervals of positive excess over doubling. Write W for the minimum selected width and h for the longest single simple path between two selected incidences in one component after deletion. [The uniform exterior result](wide_exterior.md) gives

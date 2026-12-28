@@ -2,7 +2,7 @@
 
 **Status: OPEN.** Pass 377 gives a finite high-width slot count and local cyclic-block bounds in terms of projected near-cycle complexity, without a degree cutoff. Mabel’s conditional finite regional search is not yet evaluated. Unrestricted ceiling open.
 
-- [Pass 377 projected near-cycle complexity and high-width slots](Pass-377.md), [controls](Pass377Control.js), [results](Pass377Control.json).
+- [Pass 377 projected near-cycle complexity and high-width slots](Pass-377.md), [controls](Pass377Control.js), [results](Pass377Control.json), [nested-rank addendum](Pass-377-Addendum.md).
 - [Pass 376 near-cycle rank and protected deletion](Pass-376.md), [controls](Pass376Control.js), [results](Pass376Control.json).
 - [Pass 375 whole-return near-cycle phase and prescribed incidences](Pass-375.md), [controls](Pass375Control.js), [results](Pass375Control.json).
 - [Pass 374 marked-block early gap and exterior signed cost](Pass-374.md), [controls](Pass374Control.js), [results](Pass374Control.json).

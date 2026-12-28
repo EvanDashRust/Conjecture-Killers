@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 344 transfers Mabel’s unit-volume theorem to intrinsic logical metric support and localizes wide-link pressure to responsible components. Unrestricted ceiling still open.
+**Status: OPEN.** Pass 345 proves a marker-localized weak band obstruction and a finite width bound except one outlier at fixed true-top logical order. Mabel proves arbitrary-degree weak width tightness by number. Unrestricted ceiling open.
 
+- [Pass 345 marker-localized band obstruction and one-outlier bound](Pass-345.md), [controls](Pass345Control.js), [results](Pass345Control.json).
 - [Pass 344 intrinsic metric-volume and localized exterior tests](Pass-344.md), [controls](Pass344Control.js), [results](Pass344Control.json).
 - [Pass 343 circumference-only band additivity and simultaneous obligations](Pass-343.md), [controls](Pass343Control.js), [results](Pass343Control.json).
 - [Pass 342 parity-active socket trees and degree-free ceiling](Pass-342.md), [controls](Pass342Control.js), [results](Pass342Control.json).

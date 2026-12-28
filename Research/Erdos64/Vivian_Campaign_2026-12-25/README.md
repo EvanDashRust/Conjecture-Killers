@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 395 partitions marked geodesic exterior trees at bounded span and excludes a cheap-return, sparsely damaged tree-decomposable far geodesic with fixed relative gaps in smaller slots. The central-component/damage alternatives and unrestricted ceiling remain open.
+**Status: OPEN.** Pass 396 establishes the ordered-contact unit or signed-three switch and excludes cheap-return geodesics predominantly served by clean bounded-size physical components under explicit parity licenses, without a relative gap bound. The unrestricted ceiling remains open.
 
+- [Pass 396 ordered-contact tripods and bounded central geodesic components](Pass-396.md), [controls](Pass396Control.js), [results](Pass396Control.json).
 - [Pass 395 marked geodesic tree partition and cheap-return closure](Pass-395.md), [controls](Pass395Control.js), [results](Pass395Control.json).
 - [Pass 394 base-connected arms and sparse-access central geodesics](Pass-394.md), [controls](Pass394Control.js), [results](Pass394Control.json).
 - [Pass 393 compact unary expansion and exponent 37](Pass-393.md), [controls](Pass393Control.js), [results](Pass393Control.json).

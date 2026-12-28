@@ -1,0 +1,17 @@
+{
+  "fan": 2219,
+  "cut": 181,
+  "tripod": 2219,
+  "nonnegative": 1846,
+  "fullPrivate": 8,
+  "oddToggle": 2367,
+  "rigid": 33,
+  "rigidBipartite": 33,
+  "rigidOddCut": 0,
+  "evenBank": 8654,
+  "oddBank": 8654,
+  "evenCycles": 7608,
+  "cover": 5000,
+  "tiles": 5000,
+  "margin": 10000
+}

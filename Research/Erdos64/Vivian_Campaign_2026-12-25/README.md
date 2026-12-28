@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Mabel localizes a large gap to distant actual central exits or a new interior gap with a real exterior witness. Pass 358 gives a cyclic repair comparison for arbitrarily many separated bivalent sockets and an exact narrow-local-menu obstruction. Unrestricted ceiling remains open.
+**Status: OPEN.** Mabel's two-level gate theorem localizes sufficiently wide gaps to distant genuine central exits. Pass 359 gives an exact overlap arithmetic, half-geodesic short-excursion obstruction and proportional interval bank at those exits under smaller-singleton tests. Unrestricted ceiling remains open.
 
+- [Pass 359 far geodesic paired-power rule and proportional interval bank](Pass-359.md), [controls](Pass359Control.js), [results](Pass359Control.json).
 - [Pass 358 cyclic socket repair and local-menu obstruction](Pass-358.md), [controls](Pass358Control.js), [results](Pass358Control.json).
 - [Pass 357 single-pair deficit and forced odd socket cycles](Pass-357.md), [controls](Pass357Control.js), [results](Pass357Control.json).
 - [Pass 356 direct triple-socket connector comparisons and finite small-core catalogue](Pass-356.md), [controls](Pass356Control.js), [results](Pass356Control.json).

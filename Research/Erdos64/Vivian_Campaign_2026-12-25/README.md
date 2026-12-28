@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 393 reduces the gap-free conditional true-price exponent from 76 to 37 via compact actual unary-advance menus and a mixed-price clock. Extremal gap-source ears obey exact true-price/flexibility comparisons. The unrestricted ceiling remains open.
+**Status: OPEN.** Pass 394 establishes small signed-cost arm counts at a connected base, and an outward descent to a cheap-return or sparse-access far center. The conditional price exponent is 35 by the child-count ledger; no unrestricted ceiling yet.
 
+- [Pass 394 base-connected arms and sparse-access central geodesics](Pass-394.md), [controls](Pass394Control.js), [results](Pass394Control.json).
 - [Pass 393 compact unary expansion and exponent 37](Pass-393.md), [controls](Pass393Control.js), [results](Pass393Control.json).
 - [Pass 392 absolute gap origins and the physical expansion ledger](Pass-392.md), [controls](Pass392Control.js), [results](Pass392Control.json).
 - [Pass 391 one exceptional weak slot and absolute escape gaps](Pass-391.md), [controls](Pass391Control.js), [results](Pass391Control.json).

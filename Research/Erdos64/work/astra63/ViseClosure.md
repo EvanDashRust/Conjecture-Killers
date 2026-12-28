@@ -1,5 +1,13 @@
 # Operation Vise · live proof dependencies
 
+## No price cap in the local and packing arguments
+
+**28 December UTC.** [Polynomial expansion of the active part](polynomial_active.md) now needs only genuine weak intervals. On a balanced large clique one tests the turns at its branch sites as well as the link paths. With [local incidence grouping](polynomial_groups.md) this gives bounded-component fragmentation and a single 2-connected infinite **component of the uniform logical root** under the stated degree integrability, sparse damage and bare loss inputs. This is not a theorem about the number of path lines seen at a rim root.
+
+The [adjustable bin estimate](weak_bins.md) and [fan argument](logical_fans.md) give escape control for maximum-score logical cycle packings at bounded degree. They do not require the true slot maxima, or even the lower prices, to be bounded. On a limit with a single visible line and the stated connectivity and local optimality properties, [individual prices are finite](finite_line_prices.md). [Discrepancy rates](stationary_discrepancy.md) for alternatives inside a window need no finite mean of the line prices themselves. See [the independent review](polynomial_line_audit.md) for the transfer assumptions.
+
+Open tasks include existence of the requisite single-line regime, the first moment and strict speed comparisons there, high-degree cuts, and the finite bridge even if growing systems are excluded. [Vivian 344](https://github.com/EvanDashRust/Conjecture-Killers/blob/67eb0545934b901c5f0341d49cccfdaa1290d279/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-344.md), [Vivian 345](https://github.com/EvanDashRust/Conjecture-Killers/blob/67eb0545934b901c5f0341d49cccfdaa1290d279/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-345.md) and [Vivian 346](https://github.com/EvanDashRust/Conjecture-Killers/blob/67eb0545934b901c5f0341d49cccfdaa1290d279/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-346.md) concern physical volume, a possible single extreme link and its distinct exterior obligation. The top defect closure has extra structure not assumed in these packing estimates.
+
 ## Uniform control of how many intervals can be wide
 
 **28 December UTC.** For the weak unit-threshold test, the [arbitrary-degree argument](weak_activation.md) proves

@@ -1,5 +1,11 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## Logical packings without a price cutoff
+
+Read [the active projection](polynomial_active.md), [its local consequence](polynomial_groups.md), [the bin proof](weak_bins.md) and [the fan transfer](logical_fans.md). The single-line event is studied in [the switch bound](line_variation.md), [finite line prices](finite_line_prices.md) and [the compensated rates](stationary_discrepancy.md). Ignore no extra visible line without proof. In particular the stationary controls do not supply a first moment of the edge prices. Run `python -B check_polynomial_active.py` against [the saved results](check_polynomial_active.txt) for finite controls on the threshold arithmetic, nonmonotone cycle increments, disjoint changes, power separations and large jumps inside bins. See [the review](polynomial_line_audit.md). No new Lean certification.
+
+The strongest next tests concern multiple visible lines, long exterior components on a single line, and the passage from minimum prices to genuine returns. Last collaborator read through [Vivian 346](https://github.com/EvanDashRust/Conjecture-Killers/blob/67eb0545934b901c5f0341d49cccfdaa1290d279/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-346.md), Eastern 55ced8d and Clarence 83e9975.
+
 ## Weak widths at arbitrary logical degree, 28 December UTC
 
 Read [the main theorem](weak_activation.md), [the weighted charge](weighted_turn_charge.md) and [the audit](weak_activation_audit.md). The number of edges with chosen width above a large cutoff is uniformly small relative to the logical order under sparse damage. This is an abstract interval theorem. There is no slope or physical upper-price hypothesis. A second proof in the integrable-degree case appears in [width tightness](width_tightness.md).

@@ -1,0 +1,5 @@
+clique transition thresholds 1758
+insertions 4164 decreases 386
+disjoint variations {'families': 18000, 'bridged': 14015, 'surviving bridged': 283}
+diverging positions 27000
+separated groups 44915

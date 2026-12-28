@@ -1,0 +1,5 @@
+literal graph 16 L (1568, 612) cycle intervals [(3, 3), (1090, 1568)]
+literal graph 16 E (4052, 2390) cycle intervals [(3, 3), (444, 474), (831, 861), (1145, 1145), (2079, 3580)]
+literal graph 16 LE (5620, 2998) cycle intervals [(3, 3), (444, 474), (513, 1023), (1025, 1698), (2079, 3746)]
+ring count vectors 3240
+forbidden interval starts verified through 4096K at each of 27 scales

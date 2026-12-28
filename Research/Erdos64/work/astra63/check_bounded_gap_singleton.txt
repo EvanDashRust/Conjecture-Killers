@@ -1,0 +1,3 @@
+sumsets 33101 padded random-order routes 33101 largest observed exception count 4
+extra prefix cases 16 reserved intervals after the first 13068
+dyadic-free synthetic circuit totals 4 geometric band checks 279

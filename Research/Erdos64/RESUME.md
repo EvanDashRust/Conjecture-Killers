@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · First-failure comparison in the bounded-gap regime
+
+[Restart and dependency map](work/astra63/ViseHandoff.md) with the [finite parameter audit](work/astra63/bounded_gap_cutoff.md). A deterministic price and order calculation is now available from a bound on the largest opened logical circumference across the actual weak first failure. That input remains open. The [alternative minimum](work/astra63/irreducible_singleton.md) obstructs pure subset descent and the [one-hole control](work/astra63/one_hole_obstruction.md) requires extra bivalents. Neither a large gap nor an unrestricted conclusion is assumed. Checked Vivian through Pass 362.
+
 ## 28 December UTC · Physical returns on distant geodesics
 
 [The exit selection](work/astra63/returned_exits.md) now provides an actual outside interval with controlled signed cost, and [the geodesic construction](work/astra63/geodesic_tree_bank.md) gives independent bounded-price switches from a proportional contact count across entire trees. [Whole-circuit width](work/astra63/whole_circuit_width.md) is enough for the improved cut argument. These statements do not yet align the absolute prices to force a power at a single minimum.

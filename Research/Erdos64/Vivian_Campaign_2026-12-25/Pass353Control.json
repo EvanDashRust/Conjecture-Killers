@@ -1,0 +1,13 @@
+{
+  "graphs": 177,
+  "lists": 4425,
+  "passing": 1163,
+  "cycles": 32665,
+  "one": 16420,
+  "two": 65,
+  "longIndividual": 0,
+  "tight": 65,
+  "adaptive": 11626,
+  "lpChecks": 900,
+  "status": "passed"
+}

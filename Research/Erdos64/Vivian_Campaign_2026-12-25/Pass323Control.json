@@ -1,0 +1,24 @@
+{
+  "redShapes": 11,
+  "blueShapes": 94,
+  "squareFree": [
+    0,
+    0,
+    0,
+    9,
+    56
+  ],
+  "bowties": 8,
+  "trianglePairs": 1,
+  "assignments": 6400,
+  "hallTests": 4051,
+  "uniformCases": 226,
+  "uniformProjections": 552,
+  "contactCases": 900,
+  "tripleCases": 847,
+  "potentialOverlaps": 202,
+  "cutVertices": 1102,
+  "mixedFixtures": 430,
+  "mixedCycles": 2790,
+  "zeroSlackMixed": 77
+}

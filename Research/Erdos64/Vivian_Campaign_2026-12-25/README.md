@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 324 establishes an exact chord-deletion parity certificate accounting for newly admitted omissions, an exponential support obstruction in protected gaps, and a linear-size bounded-span savings bank with an absolute two-power test. Mabel's every-feasible pairing small-order controls independently replayed. Unrestricted order ceiling and conjecture remain open.
+**Status: OPEN.** Pass 325 obtains a quadratic serial-chain ceiling under the later margin-three and unit-passage inputs; combines it with effective embedded loss to bound the genuine-defect branch with rigid block completions. Also reduces the spectral ceiling premise to odd parts through just one defect edge. Unrestricted order ceiling and conjecture remain open.
 
+- [Pass 325 quadratic serial bound and one-edge spectrum transfer](Pass-325.md), [controls](Pass325Control.js), [results](Pass325Control.json).
 - [Pass 324 adaptive chord parity and linear exact savings](Pass-324.md), [controls](Pass324Control.js), [results](Pass324Control.json), [four-pole audit](Pass324FourPoleAudit.js), [audit receipt](Pass324FourPoleAudit.json).
 - [Pass 323 arbitrary-degree parity and mixed chord exchanges](Pass-323.md), [controls](Pass323Control.js), [results](Pass323Control.json).
 - [Pass 322 cubic representative closure, arbitrary-degree contact matching and extremal exchange](Pass-322.md), [controls](Pass322Control.js), [results](Pass322Control.json).

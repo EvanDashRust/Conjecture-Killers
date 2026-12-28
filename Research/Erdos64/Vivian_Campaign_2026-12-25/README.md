@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 313 repairs a local logical host for adjacent paid tags, obtains power-saving menu gaps and cheap returns, forces interval-rich tags to be polynomial-scale minima, and exhibits an arithmetic obstruction to a gaps-only proof. Pass 312 gives cross-thread payment and the paid cactus exclusion with a finite-price contact. Untagged modulus-four overhead, all-diverging tag bodies and global transfer remain. Unrestricted vertex ceiling open. Eastern written 1448/775; full Lean 17/9.
+**Status: OPEN.** Pass 314 proves a quadratic odd-core circumference cap, replacing the prior cubic cap, and extends it to the actual 2-connected one-defect minimum with an explicit conditional arbitrary-degree order bound. A uniform odd-core cap remains unproved. Passes 309–313 restrict the growing tag/strip alternatives; global transfer and unrestricted vertex ceiling open. Eastern written 1448/775; full Lean 17/9.
 
+- [Pass 314 sharp quadratic odd-core circumference ceiling and explicit minimum order](Pass-314.md), [controls](Pass314Control.js), [results](Pass314Control.json).
 - [Pass 313 locally repaired ambient, paired gaps and tag scale separation](Pass-313.md), [controls](Pass313Control.js), [results](Pass313Control.json).
 - [Pass 312 exact-thread grouping, finite-price parity and paid cactus exclusion](Pass-312.md), [controls](Pass312Control.js), [results](Pass312Control.json).
 - [Pass 311 paid folds across variable turns and the residual tagged cycle](Pass-311.md), [controls](Pass311Control.js), [results](Pass311Control.json).

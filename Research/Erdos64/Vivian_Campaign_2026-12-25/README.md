@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 387 gives exact quotient-and-peel replacements and a quadratic/group obstruction for irreducible passing first departures; integrates the stronger persistent-linkage exponent with Mabel's return-core cut. No global ceiling.
+**Status: OPEN.** Pass 388 gives exact exterior context masks, gap-filling/thin return necessary conditions, and a conditional overlapping-witness near-cycle rank charge. No unrestricted ceiling.
 
+- [Pass 388 exterior context masks and thin-return obstructions](Pass-388.md), [controls](Pass388Control.js), [results](Pass388Control.json).
 - [Pass 387 exact quotient-and-peel passing-departure screen](Pass-387.md), [screen and controls](Pass387Control.js), [results](Pass387Control.json).
 - [Pass 386 gap-free persistent linkage and exponent margins](Pass-386.md), [controls](Pass386Control.js), [results](Pass386Control.json).
 - [Pass 385 three-zone contact-path bound without dominant-slot collars](Pass-385.md), [controls](Pass385Control.js), [results](Pass385Control.json).

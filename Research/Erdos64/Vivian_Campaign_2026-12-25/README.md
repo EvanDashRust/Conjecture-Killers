@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 377 gives a finite high-width slot count and local cyclic-block bounds in terms of projected near-cycle complexity, without a degree cutoff. Mabel’s conditional finite regional search is not yet evaluated. Unrestricted ceiling open.
+**Status: OPEN.** Pass 378 bounds bounded-radius high-label access using projected near-cycle rank, and charges high signed connectors that miss powers to real near-cycle rank. Mabel’s conditional regional search has not reached an empty round. Unrestricted ceiling open.
 
+- [Pass 378 bounded-radius labels and near-cycle connector rank](Pass-378.md), [controls](Pass378Control.js), [results](Pass378Control.json).
 - [Pass 377 projected near-cycle complexity and high-width slots](Pass-377.md), [controls](Pass377Control.js), [results](Pass377Control.json), [nested-rank addendum](Pass-377-Addendum.md).
 - [Pass 376 near-cycle rank and protected deletion](Pass-376.md), [controls](Pass376Control.js), [results](Pass376Control.json).
 - [Pass 375 whole-return near-cycle phase and prescribed incidences](Pass-375.md), [controls](Pass375Control.js), [results](Pass375Control.json).

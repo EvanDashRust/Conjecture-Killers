@@ -1,0 +1,12 @@
+Core physical cycle counts [(3, 4), (12, 2), (13, 4), (14, 2), (20, 3), (21, 6), (22, 3), (28, 2), (29, 4), (30, 2), (36, 3), (37, 6), (38, 3), (44, 2), (45, 4), (46, 2), (48, 1)]
+Split (0, 2) (4, 8) projected cycle counts [(3, 1), (5, 1), (8, 1), (9, 1), (11, 1), (12, 1)]
+Split (0, 4) (2, 8) projected cycle counts [(5, 1), (7, 2), (8, 2), (9, 1), (12, 1)]
+Split (0, 8) (2, 4) projected cycle counts [(3, 1), (5, 1), (8, 1), (9, 1), (11, 1), (12, 1)]
+Base vertices, edges, fresh terminals 6381 6432 3152
+Two padding tests 208 < 256 and 11160 < 16384
+Completed vertices 77469933
+Degree histogram {2: 77463552, 3: 3204, 4: 3177}
+Separator branches (3, 3, 3) binary dimension 8
+Separator branches (3, 3, 3, 3) binary dimension 10
+Separator branches (2, 2, 2, 2, 2) binary dimension 7
+States and compatible exterior linkages 1408 9115

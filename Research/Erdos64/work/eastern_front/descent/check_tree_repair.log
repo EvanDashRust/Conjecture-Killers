@@ -1,0 +1,19 @@
+Old cubic tree order 15 new cubic tree order 3
+Old two-contact projection ['Gd', 'ab', 'cd']
+Old local cycle counts {5: 1, 6: 2, 7: 1, 9: 4, 10: 5, 11: 1, 12: 1, 13: 2, 14: 2, 15: 3, 17: 1, 18: 2, 19: 1}
+aub -> aub
+aub cvd -> aub cvd
+aub cvze -> aub crye
+aub dvze -> aub dsye
+auzvc -> auzvc
+auzvd -> auzvd
+auze -> apxe
+auze cvd -> apxe cvd
+buzvc -> buzvc
+buzvd -> buzvd
+buze -> bqxe
+buze cvd -> bqxe cvd
+cvd -> cvd
+cvze -> crye
+dvze -> dsye
+15 nonempty disjoint terminal path families checked

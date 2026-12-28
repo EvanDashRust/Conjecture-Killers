@@ -1,5 +1,11 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## Restart at the fixed-data ceiling
+
+Use [the main statement](fixed_slot_ceiling.md), [finite scope](finite_scope.md), [actual targets](ViseClosure.md#the-two-finite-targets) and the new [dependency status](ViseClosure.md#fixed-parameters-and-the-remaining-quantifier). Keep the [core and one-end review](tagged_audit.md), [finite-motif review](finite_audit.md) and [route review](untagged_route_audit.md) with the proof. Run the [ten local checks](fixed_slot_ceiling.md#reproduction) in one directory with assertions on. These do not re-prove the analytic assumptions. Do not silently extend the slot hypothesis to arbitrary ancestors.
+
+The strategic need is now a mechanism at a **single actual finite** minimum. Test any proposed fixed point against the changing data, and aim for a valid descent or a price hit with the connector costs included. Earlier independent progress at the unrestricted order-and-size minimum is the [density theorem](half_density.md), with the [matching and chord comparison](fixed_edge_prices.md) on the cubic branch. Main last integrated through [Vivian 325](https://github.com/EvanDashRust/Conjecture-Killers/blob/ee581415836925312d2aafe43ccf949eebf77b24/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-325.md). Refresh all four heads before proceeding.
+
 ## Restart at the tagged finite blocks
 
 [Tagged variable case](tagged_finite_map.md) · [untagged case](overhead_completion.md) · [map](ViseClosure.md#tagged-variable-passages). The six checks in the tagged index run in one directory, as some import the others. The infinite-success price is a mark, never the volume used for uniform sampling. Keep the old sparse label set separate from the later set small only at the base scale. The new finite comparison issues are the physical prices on a bounded suffix and the actual realizability of several repeated-label components together.

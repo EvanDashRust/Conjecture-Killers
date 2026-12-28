@@ -1,0 +1,3 @@
+Nested exact access {'admitted_centers': 298, 'admitted_pairs': 3733, 'excluded_pairs': 23759, 'with_nested_boundaries': 172}
+Directed target / independent incident length clocks 6384
+Two-copy singleton prices {'comparisons': 180, 'crossings': 2376}

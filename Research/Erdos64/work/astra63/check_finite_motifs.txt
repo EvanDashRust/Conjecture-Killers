@@ -1,0 +1,5 @@
+All-pairs-variable seven-center fans: 192
+All-pairs-variable four-arm patches: 21
+Negative controls with three arms and all equal arms: accepted
+Nonexceptional D,W words: {4: ['WDDW'], 5: []}
+Finite period and self-sum controls: 72

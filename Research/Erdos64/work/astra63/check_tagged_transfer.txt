@@ -1,0 +1,8 @@
+Nine openings, entry and height configurations 1240029
+Two branches at y, opposite-entry checks 42000
+Minimal non-monotone finite name systems 350 minimal sets 496
+Reflexive transitive role systems, no triple {'fan': 164, 'partition': 227}
+Pruning underfull actual names 5000
+Equal-spoke fan, literal variable pairs including subdivisions 62064
+Subdivided three-hub / three-bridge templates, variable pairs 3078
+Two prices twice, literal variable pairs 9156

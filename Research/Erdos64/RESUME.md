@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Conditional fixed-slot ceiling
+
+[Integrated statement](work/astra63/fixed_slot_ceiling.md) · [finite gap](work/astra63/finite_scope.md) · [restart](work/astra63/ViseHandoff.md#restart-at-the-fixed-data-ceiling) · [map](work/astra63/ViseClosure.md#fixed-parameters-and-the-remaining-quantifier). The bound depends on the slot data and does not yet bound the order of an unrestricted least counterexample.
+
 ## 28 December UTC · Tagged variable passages
 
 [Proof map](work/astra63/tagged_finite_map.md) · [restart](work/astra63/ViseHandoff.md#restart-at-the-tagged-finite-blocks). This conditional comparison concerns the fixed-slot law. The finite conjecture remains open.

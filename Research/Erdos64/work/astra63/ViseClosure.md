@@ -1,5 +1,11 @@
 # Operation Vise · live proof dependencies
 
+## Fixed parameters and the remaining quantifier
+
+**28 December UTC.** [The integrated implication](fixed_slot_ceiling.md) combines [the untagged proof](overhead_completion.md) and [all tagged cases](tagged_closure.md) under the specified fixed-parameter growing preparations. It gives a bound \(B(J,\delta)\) for a rigid expansion with those data and the order-below-N license. This supersedes the pending cases in the older entries below.
+
+[Finite scope](finite_scope.md) identifies the remaining dependence on the route threshold A. One may control a lowest violation with \(J_A,\delta_A\). One may not replace A by a number chosen after \(B(J_A,\delta_A)\) and keep the same data. The other finite approach is exact terminal saving at N, including the [independent menus](fixed_edge_prices.md) and [Vivian 325](https://github.com/EvanDashRust/Conjecture-Killers/blob/ee581415836925312d2aafe43ccf949eebf77b24/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-325.md). The unrestricted existence problem remains open.
+
 ## Tagged variable passages
 
 In the same fixed-data growing law, [the tagged map](tagged_finite_map.md) excludes the positive turn gcd on infinite tagged components with a continuing core. This uses [real later labels](projected_turns.md), [finite capped blocks](live_cap.md), [the odd case](odd_blocks.md) and [the low gcd case](tagged_low_gcd.md) with the specified reference cuts. In the remaining exact case, [a cell surplus](exact_tagged_cell.md) and [one active arm](one_active_bridge.md) supply initial restrictions. These written implications are conditional on the upstream preparations. The exact, one-ended and finite components need a separate comparison.

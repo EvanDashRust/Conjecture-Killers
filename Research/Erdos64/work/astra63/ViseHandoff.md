@@ -1,5 +1,9 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## Restart with the two-lead test
+
+Use [one requested chain per body](two_lead_test.md), [the order conditions](order_free_replacement.md), [the audit](physical_grammar_audit.md) and [the live dependencies](ViseClosure.md#order-and-singleton-relaxations). Run `python -B check_realized_grammar.py`. The check does not supply a proved B. The next direction is structural use of the signed circuit test in [Vivian 337](https://github.com/EvanDashRust/Conjecture-Killers/blob/0783a08998c1d2454e681a72ed1ba48109a78d02/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-337.md). The other two branch heads remain 55ced8d and 83e9975.
+
 ## Restart at literal closing
 
 Use [the finite closing argument](realized_grammar.md), [the trial routine](realized_grammar.py) and [the current proof dependencies](ViseClosure.md#a-finite-closing-test-including-the-small-orders). Run `python -B check_realized_grammar.py` in this directory. No B in the receipt is a proved regional cutoff. Check [Vivian 335](https://github.com/EvanDashRust/Conjecture-Killers/blob/60751a533b5f28470e72a6f07d4930303436081f/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-335.md) for unused-port occupancy in multiport comparisons. Keep the fixed arithmetic test separate from the [regional proof](marked_slot_loss.md) and the independent [ordinary spectrum](ordinary_log.md).

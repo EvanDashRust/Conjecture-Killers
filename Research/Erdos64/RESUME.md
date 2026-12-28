@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Order and two-lead variants
+
+[Two-lead criterion](work/astra63/two_lead_test.md) · [larger replacements](work/astra63/order_free_replacement.md) · [audit](work/astra63/physical_grammar_audit.md) · [restart](work/astra63/ViseHandoff.md#restart-with-the-two-lead-test). No unrestricted result follows from the small trials alone.
+
 ## 28 December UTC · Literal two-terminal grammar
 
 [Closing test](work/astra63/realized_grammar.md) · [Python module](work/astra63/realized_grammar.py) · [restart](work/astra63/ViseHandoff.md#restart-at-literal-closing). A successful coverage trial at a proved regional bound would include the finite closing step. Only small controls have run. The unrestricted conjecture remains unresolved.

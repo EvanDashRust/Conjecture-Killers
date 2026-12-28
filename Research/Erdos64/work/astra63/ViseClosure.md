@@ -1,5 +1,11 @@
 # Operation Vise · live proof dependencies
 
+## Order and singleton relaxations
+
+**28 December UTC.** [One chain per body](two_lead_test.md) suffices at J equal to one, including the direct closing step of the physical grammar. This converges with [Vivian 337](https://github.com/EvanDashRust/Conjecture-Killers/blob/0783a08998c1d2454e681a72ed1ba48109a78d02/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-337.md) after the unit-threshold observation of [Vivian 336](https://github.com/EvanDashRust/Conjecture-Killers/blob/0783a08998c1d2454e681a72ed1ba48109a78d02/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-336.md). A chain may pass through its aggregate spectrum even when its letters are not required to pass individually. [The larger substitution](order_free_replacement.md) permits extra physical vertices only with a stronger raw regional certificate and the listed extra checks. [The audit](physical_grammar_audit.md) and [strict identification reduction](strengthened_grammar.md#a-direct-reduction-paid-by-identifications) keep the order-conserving route separate.
+
+[The reference code](realized_grammar.py) now supports these two variants and all positive slopes. It never certifies its own input B. [The new tests](check_realized_grammar.txt) include exact graph models with C8s to check replacement arithmetic. The simultaneous regional and coverage requirements remain open.
+
 ## A finite closing test including the small orders
 
 **28 December UTC.** [The realization proof](realized_grammar.md) keeps physical derivations in the two-terminal grammar. An open slot may be replaced by a passing construction of no greater order with its price menu contained in the original. Each crossing cycle lifts with the same length. Closed words and the cubic edge closure are tested directly. Under a verified regional cutoff **and** successful transition and replacement coverage at those same data, this would prove the unrestricted statement, including the small orders, or could output an actual graph for independent checking. The partial-region cutoff variant removes the extra numerical slope comparison.

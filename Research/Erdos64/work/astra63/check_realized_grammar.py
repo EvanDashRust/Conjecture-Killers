@@ -3,7 +3,8 @@ from fractions import Fraction
 from itertools import product
 from realized_grammar import (BARE, Physical, based, combine, covers, passes,
                               power, rigid, routes, skeletons, transition,
-                              trial, verify_candidate, word_cutoff, words)
+                              trial, verify_candidate, word_cutoff, words, physical_core, plus,
+                              two_lead_coverage)
 
 
 def read_graph(g):
@@ -156,6 +157,64 @@ def cutoff_and_transitions():
     print("Bare layouts compared to physical vertex search", placed)
 
 
+def upgrade():
+    # Oversaturated terminals cannot be retained as a two-port body.
+    # Test their direct degree status before the usual price filters.
+    pair = ((0, 1), (0, 1))
+    P, C = routes(2, pair)
+    paths, cycles = routes(8, fixture)
+    b = transition(8, fixture, (BARE,) * len(fixture), paths, cycles, lambda x: x == 4)
+    slots = (BARE, based((b,), (0, 0)))
+    assert transition(2, pair, slots, P, C, lambda _: False) is None
+    t = transition(2, pair, slots, P, C, lambda _: False, excess_terminal=True)
+    assert t and max(t.L) == max(b.L)
+    g = Physical.literal(t)
+    assert all(len(row) == 3 for row in read_graph(g))
+    assert physical_core(Physical.literal(b)) is None
+    assert physical_core(g).n == 8 and 8 in physical(g)[1]
+    assert transition(2, pair, slots, P, C, excess_terminal=True) is None
+    for cap in (Fraction(1, 4), Fraction(1), Fraction(2)):
+        code, data = trial(6, Fraction(1), cap, partial=True, order_free=True)
+        assert code == "COVERED_AT_INPUT_BOUND_ONLY" and data["requires_raw_region"]
+    print("Excess contacts at equal maximum, core peels, 3 slope controls passed")
+
+
+def replacement_example():
+    # Both large inputs contain an octagon. Use the C4-only filter to exercise
+    # two genuine graph constructions with a proper inclusion of spectra.
+    def square(x):
+        return x == 4
+
+    p, c = routes(8, fixture)
+    seed = transition(8, fixture, (BARE,) * len(fixture), p, c, square)
+    short = based((seed,) * 7, (1,) + (0,) * 6 + (1,))
+    long = based((seed,) * 16, (1,) * 17)
+    pair = ((0, 1), (0, 1))
+    p, c = routes(2, pair)
+    low = transition(2, pair, (short, short), p, c, square)
+    high = transition(2, pair, (short, long), p, c, square)
+    assert low.order == 102 and high.order == 180
+    assert low.L == frozenset(range(23, 52)) < high.L
+    assert high.L == low.L | frozenset(range(65, 130))
+    for body in (low, high):
+        g = Physical.literal(body)
+        assert g.n == body.order
+        adj = read_graph(g)
+        assert len(adj[0]) == len(adj[1]) == 2 and min(map(len, adj[2:])) >= 3
+    delta = Fraction(1, 25)
+    assert not passes(plus(high.L, 2), 1, delta)
+    assert not two_lead_coverage([high], delta)
+    normalized = two_lead_coverage([low, high], delta)
+    assert normalized[high.L].children == (low,)
+    tested = 0
+    for slot in words([low, high], 1000, 6):
+        after = based((low,) * len(slot.children), slot.joins)
+        assert covers(slot, after) and after.contacts == slot.contacts
+        assert passes(after.A, 1, delta)
+        tested += 1
+    print("J=1 substitutions with C4-only fixtures, not full candidates", tested)
+
+
 def slopes():
     tested = 0
     for D in range(3, 51):
@@ -177,3 +236,5 @@ if __name__ == "__main__":
     cutoff_and_transitions()
     check_graphs()
     slopes()
+    upgrade()
+    replacement_example()

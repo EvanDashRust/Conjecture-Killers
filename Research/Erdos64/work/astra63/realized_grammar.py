@@ -186,7 +186,7 @@ def routes(n, edges):
     return paths, circuits
 
 
-def transition(n, edges, slots, paths, cycles, forbidden=power):
+def transition(n, edges, slots, paths, cycles, forbidden=power, *, excess_terminal=False):
     """Caller supplies generated templates and their correct route lists."""
     assert len(edges) == len(slots)
     deg = [0] * n
@@ -198,14 +198,16 @@ def transition(n, edges, slots, paths, cycles, forbidden=power):
             if (u, v) in unit:
                 return None
             unit.add((u, v))
-    if deg[:2] != [2, 2] or any(d < 3 for d in deg[2:]):
+    if min(deg[:2]) < 2 or (max(deg[:2]) > 2) != excess_terminal:
+        return None
+    if any(d < 3 for d in deg[2:]):
         return None
     for cycle in cycles:
         prices = combine(slots[i].A for i in cycle)
         if any(map(forbidden, prices)):
             return None
     L = frozenset(x for route in paths for x in combine(slots[i].A for i in route))
-    assert L and all(max(t.L) < max(L) for s in slots for t in s.children)
+    assert L and (excess_terminal or all(max(t.L) < max(L) for s in slots for t in s.children))
     return Body(L, n + sum(s.open_order for s in slots), n, edges, tuple(slots))
 
 
@@ -315,6 +317,43 @@ def closing(body):
     return None
 
 
+def physical_core(g):
+    """Return a nonempty minimum-degree-three subgraph, or None."""
+    adj = [set() for _ in range(g.n)]
+    for u, v in g.edges:
+        adj[u].add(v)
+        adj[v].add(u)
+    todo = [v for v, N in enumerate(adj) if len(N) < 3]
+    while todo:
+        x = todo.pop()
+        for y in adj[x]:
+            adj[y].remove(x)
+            if len(adj[y]) == 2:
+                todo.append(y)
+        adj[x].clear()
+    ids = [x for x in range(g.n) if adj[x]]
+    if not ids:
+        return None
+    names = {v: i for i, v in enumerate(ids)}
+    sub = Physical(len(ids))
+    for u, v in g.edges:
+        if u in names and v in names:
+            sub.edge(names[u], names[v])
+    return sub
+
+
+def oversaturated_output(B, options):
+    # A one-defect output is possible even on a tied parent/child price.
+    # Use only catalogued terms as inputs, with no parent price filter.
+    for n, edges in skeletons(B):
+        paths, cycles = routes(n, edges)
+        for inputs in product(options, repeat=len(edges)):
+            t = transition(n, edges, inputs, paths, cycles, excess_terminal=True)
+            if t is not None:
+                return witness(Physical.literal(t))
+    return None
+
+
 def word_cutoff(B, J, delta, D, gamma, partial):
     limits = []
     if gamma > delta:
@@ -325,11 +364,29 @@ def word_cutoff(B, J, delta, D, gamma, partial):
     return min(limits, default=None)
 
 
-def trial(B: int, J: Fraction, delta: Fraction, *, partial=False):
+def two_lead_coverage(alphabet, delta, order_free=False):
+    """At J=1 normalize every letter by one actual passing chain or fail."""
+    unresolved = [t for t in alphabet if not passes(plus(t.L, 2), 1, delta)]
+    answers = {t.L: based((t,), (1, 1)) for t in alphabet if t not in unresolved}
+    if unresolved:
+        cap = max(max(t.L) for t in unresolved) + 1
+        table = [s for s in slot_table(alphabet, cap, 1, delta)
+                 if s.children and s.contacts == (1, 1)]
+        for t in unresolved:
+            for s in table:
+                if s.A <= plus(t.L, 2) and (order_free or s.open_order <= t.order):
+                    answers[t.L] = s
+                    break
+    return answers
+
+
+def trial(B: int, J: Fraction, delta: Fraction, *, partial=False, order_free=False, two_leads=False):
     """Run the finite logic using a SUPPLIED, unverified regional B."""
     assert __debug__ and isinstance(B, int) and B >= 4
     assert isinstance(J, Fraction) and isinstance(delta, Fraction)
-    assert J >= 1 and 0 < delta < 1
+    assert J >= 1 and delta > 0
+    assert partial or not order_free
+    assert J == 1 or not two_leads
     scale = J * (1 + 1 / delta)
     cap, H = ceil(scale * B), ceil(1 + 2 * scale * B)
     catalog = {}
@@ -352,8 +409,15 @@ def trial(B: int, J: Fraction, delta: Fraction, *, partial=False):
                 out = closing(t)
                 if out:
                     return "GRAPH", out
+                if order_free:
+                    core = physical_core(Physical.literal(t))
+                    if core:
+                        verify_candidate(core)
+                        return "GRAPH", core
                 L = t.L
                 if max(L) - 2 * min(L) < 3 or not any(i + 1 in L for i in L):
+                    if order_free:
+                        return 'UNDECIDED_BODY_INPUT', t
                     continue
                 if L not in catalog or t.order < catalog[L].order:
                     catalog[L] = t
@@ -362,7 +426,20 @@ def trial(B: int, J: Fraction, delta: Fraction, *, partial=False):
             break
     alphabet = list(catalog.values())
     state = {"assumed_B": B, "assignments": tested, "body_menus": len(catalog)}
+    if order_free:
+        state["requires_raw_region"] = True
+        out = oversaturated_output(B, options)
+        if out:
+            return "GRAPH", out
     if not alphabet:
+        return "COVERED_AT_INPUT_BOUND_ONLY", state
+    if two_leads:
+        choices = two_lead_coverage(alphabet, delta, order_free)
+        missed = [sorted(L) for L in catalog if L not in choices]
+        if missed:
+            state["unresolved"] = min(missed, key=lambda L: (max(L), L))
+            return "UNDECIDED_TWO_LEADS", state
+        state["chain_replacements"] = len(choices)
         return "COVERED_AT_INPUT_BOUND_ONLY", state
     D = max(1 + max(L) for L in catalog)
     gamma = min(Fraction(max(L) - 2 * min(L) - 1, 1 + max(L)) for L in catalog)
@@ -378,7 +455,8 @@ def trial(B: int, J: Fraction, delta: Fraction, *, partial=False):
         total += 1
         if slot.joins[0] == slot.joins[-1] == 1 and not any(map(power, slot.A)):
             return "GRAPH", witness(Physical.close_chain(slot))
-        if not passes(slot.A, J, delta) and not any(covers(slot, s) for s in table):
+        if not passes(slot.A, J, delta) and not any(
+                s.A <= slot.A if order_free else covers(slot, s) for s in table):
             misses += 1
     state.update(serial=total, missed=misses)
     return ("UNDECIDED_SUBSTITUTION" if misses else "COVERED_AT_INPUT_BOUND_ONLY"), state

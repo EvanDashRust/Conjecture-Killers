@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 328 gives a finite bounded-region extraction at fixed circuit cost and bounded logical degree, paying for all separator losses with an explicit potential; it supplies a bounded-degree finite certificate search conditional on the localized loss theorem. No evaluated certificate, fixed-cost feedback closure or unrestricted order ceiling.
+**Status: OPEN.** Pass 329 gives an explicit degree-free fixed-cost regional cutoff and a finite compositional feedback certificate target; outer termination and successful evaluation at common parameter values remain open. The unrestricted order ceiling remains open.
 
+- [Pass 329 degree-free finite extraction and compositional certificate](Pass-329.md), [controls](Pass329Control.js), [results](Pass329Control.json).
 - [Pass 328 effective fixed-cost region extraction](Pass-328.md), [controls](Pass328Control.js), [results](Pass328Control.json).
 - [Pass 327 exact weighted-expander closure](Pass-327.md), [controls](Pass327Control.js), [results](Pass327Control.json).
 - [Pass 326 nested bypass closure and decomposition-rank ceiling](Pass-326.md), [controls](Pass326Control.js), [results](Pass326Control.json).

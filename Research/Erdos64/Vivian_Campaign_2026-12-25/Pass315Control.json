@@ -1,0 +1,91 @@
+{
+  "ceilings": [
+    {
+      "b": 5,
+      "P": 8,
+      "T": 48,
+      "polynomialCubicCeiling": "126"
+    },
+    {
+      "b": 7,
+      "P": 8,
+      "T": 56,
+      "polynomialCubicCeiling": "153"
+    },
+    {
+      "b": 9,
+      "P": 16,
+      "T": 160,
+      "polynomialCubicCeiling": "569"
+    },
+    {
+      "b": 11,
+      "P": 16,
+      "T": 192,
+      "polynomialCubicCeiling": "714"
+    },
+    {
+      "b": 15,
+      "P": 16,
+      "T": 240,
+      "polynomialCubicCeiling": "944"
+    },
+    {
+      "b": 17,
+      "P": 32,
+      "T": 576,
+      "polynomialCubicCeiling": "2821"
+    },
+    {
+      "b": 31,
+      "P": 32,
+      "T": 992,
+      "polynomialCubicCeiling": "5567"
+    },
+    {
+      "b": 63,
+      "P": 64,
+      "T": 4032,
+      "polynomialCubicCeiling": "32129"
+    },
+    {
+      "b": 127,
+      "P": 128,
+      "T": 16256,
+      "polynomialCubicCeiling": "183555"
+    },
+    {
+      "b": 255,
+      "P": 256,
+      "T": 65280,
+      "polynomialCubicCeiling": "1043458"
+    },
+    {
+      "b": 1023,
+      "P": 1024,
+      "T": 1047552,
+      "polynomialCubicCeiling": "33513477"
+    },
+    {
+      "b": 10001,
+      "P": 16384,
+      "T": 163872768,
+      "polynomialCubicCeiling": "18541014215"
+    }
+  ],
+  "expansion": {
+    "graphs": 42,
+    "twoCuts": 1304,
+    "cycles": 2662,
+    "nonlocalCycles": 2630
+  },
+  "necklaces": {
+    "trials": 9000,
+    "annulusCoreChecks": 80371
+  },
+  "module": {
+    "graphs": 2,
+    "cycles": 618,
+    "visits": 3168
+  }
+}

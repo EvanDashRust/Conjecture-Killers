@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 354 transfers smaller two-lead weak intervals to genuine two-contact pieces and small terminal trees, classifying the four-contact deficit and treating disjoint five-contact splits. Unrestricted ceiling still open.
+**Status: OPEN.** Pass 355 reconstructs additive powers on actual terminal trees and forces an edge-deficit/bare-component budget. Mabel excludes all but the single near-doubling pair case. Unrestricted ceiling still open.
 
+- [Pass 355 actual terminal tree power reconstruction and signed-edge budget](Pass-355.md), [controls](Pass355Control.js), [results](Pass355Control.json).
 - [Pass 354 smaller physical bodies and terminal-tree pair availability](Pass-354.md), [controls](Pass354Control.js), [results](Pass354Control.json).
 - [Pass 353 near-doubling pair deficit and adaptive offset budget](Pass-353.md), [controls](Pass353Control.js), [results](Pass353Control.json).
 - [Pass 352 repeated-hub price and switch restrictions](Pass-352.md), [controls](Pass352Control.js), [results](Pass352Control.json).

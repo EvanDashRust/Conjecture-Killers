@@ -1,0 +1,3 @@
+physical rows [('full starts', 276), ('graphs', 64), ('negative', 88), ('rows', 2400), ('zero mate', 6)]
+joined graphs, tight mixed orientations (1152, 72)
+schematic controls [('assignments', 204150), ('chains', 1050), ('long flips', 69), ('tables', 279)]

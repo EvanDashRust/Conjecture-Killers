@@ -1,0 +1,3 @@
+equality cells [('arm assignments', 512), ('exceptional', 1)]
+hosts [('adjacent bivalents', 46), ('high nominees', 276), ('hosts', 64), ('neither side adjacent', 388), ('ordered partitions', 600), ('short with connected deletion', 711), ('two deletion components', 12)]
+first interval [('O=1', 12), ('O=2', 7), ('O=3', 11), ('O=4', 7), ('O=5', 2), ('O=6', 2), ('cells', 51), ('with spare', 41)]

@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · One active crossing per cut
+
+[Updated cut and turn results](work/astra63/ViseHandoff.md). A family of marker cuts with just one nonbare option on each now pays for [an early gap or coverage](work/astra63/single_cut_coverage.md), without a no-hit assumption. [Two double cuts already suffice](work/astra63/cut_continuation.md) for the stronger test. The passage may still have additional defects. Last synchronization through Vivian 372.
+
 ## 28 December UTC · Audit and finite checking of the closing stage
 
 The [whole-slot criterion](work/astra63/slot_closure.md) treats joins before counting exceptional words and checks one remaining exception at full physical prices. The [dependency audit](work/astra63/dependency_audit.md) records the partial bound and the remaining successful data needed. The deliberately false small-bound control shows why the arithmetic alone cannot certify closure. Last synchronization through Vivian 370.

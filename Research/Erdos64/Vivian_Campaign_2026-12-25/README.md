@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 337 gives a physically realized singleton/chain-substitute closing grammar at J=1, an exact one-matching signed gate and fractional cut pressure at a first failure. No verified regional round or full realized coverage; unrestricted ceiling open.
+**Status: OPEN.** Pass 338 halves the leading first-failure price cap independently of the omitted marker, gives a laminar dual tree and physical small-shore supply. Mabel strengthens circuit margins and bare-site counts. Unrestricted ceiling still open.
 
+- [Pass 338 marker-independent dual budget and physical shore supply](Pass-338.md), [controls](Pass338Control.js), [results](Pass338Control.json).
 - [Pass 337 singleton replacement and signed T-join gate](Pass-337.md), [controls](Pass337Control.js), [results](Pass337Control.json).
 - [Pass 336 geodesic nonbare forests and local-color decomposition](Pass-336.md), [controls](Pass336Control.js), [results](Pass336Control.json).
 - [Pass 335 exact multipole gluing and small-shore scales](Pass-335.md), [controls](Pass335Control.js), [results](Pass335Control.json).

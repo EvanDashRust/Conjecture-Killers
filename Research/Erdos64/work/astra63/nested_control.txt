@@ -1,0 +1,11 @@
+Residue pairs 10 even classes tested 64
+Example local order steady 8040
+steady 4096 8
+steady 16384 20
+steady 65536 20
+steady 262144 20
+Example local order spread 4328
+spread 4096 8
+spread 16384 383
+spread 65536 782
+spread 262144 1070

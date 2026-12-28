@@ -1,0 +1,5 @@
+Symbolic nonbare layers: 205350
+Chains and symbolic endpoint prices: 20520
+No-cut chart orientations: 216000
+Allowed-transition connectivity tests: 27892
+Full price interpolation fixtures: 240

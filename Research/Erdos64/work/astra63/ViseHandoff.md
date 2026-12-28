@@ -1,5 +1,9 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## Restart at the combined ordinary spectrum
+
+Read [the path theorem](path_incidence_spectrum.md), [the six single turns](paid_double_turns.md), [the connected price interval](circuit_interpolation.md), [their joint consequence](turn_concentration.md) and [the dependency map](ViseClosure.md#the-ordinary-spectrum-and-simultaneous-four-port-prices). Run `python -B nested_control.py` and `python -B check_double_turns.py` for the new controls. The [regional finite test](regional_rounds.md) depends on the same interval data throughout. Keep testing feedback and direct finite alternatives.
+
 ## Restart at four-port parity
 
 Read [the finite pairing proof](two_flexible_pairings.md), [its review](pairing_audit.md), [rank payment](rank_payment.md), [the arithmetic hypothesis](even_band_pinning.md) and [the dependency map](ViseClosure.md#two-flexible-matchings-and-the-remaining-price-test). Run the five scripts named in [the review](pairing_audit.md#payment-and-controls) and [the interval note](even_band_pinning.md) with Python assertions on. The [fixed-parameter regional track](marked_slot_loss.md) remains separate.

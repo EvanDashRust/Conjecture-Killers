@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Path degree and four-port costs
+
+[Single-menu count](work/astra63/path_incidence_spectrum.md) · [double visits](work/astra63/paid_double_turns.md) · [price concentration](work/astra63/turn_concentration.md) · [scope](work/astra63/ViseClosure.md#the-ordinary-spectrum-and-simultaneous-four-port-prices). The degree condition in the count concerns exterior incidences along the chosen longest path. Neither an exact dyadic nor a global four-port covering is yet forced.
+
 ## 28 December UTC · Parity at a double visit
 
 [Two flexible pairings](work/astra63/two_flexible_pairings.md) · [review and replay](work/astra63/pairing_audit.md) · [rank bound](work/astra63/rank_payment.md) · [remaining price test](work/astra63/ViseClosure.md#two-flexible-matchings-and-the-remaining-price-test). Finite statements at the one-defect comparison order. The saturation and visit conditions for exact forcing remain open.

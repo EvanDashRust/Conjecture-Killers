@@ -1,5 +1,11 @@
 # Operation Vise · live proof dependencies
 
+## The ordinary spectrum and simultaneous four-port prices
+
+**28 December UTC.** The [path-incidence theorem](path_incidence_spectrum.md), with [physical localization](ear_localization.md), gives a linear number of actual terminal lengths when the external incidences at the prescribed longest path have uniformly integrable degrees, with sparse low vertices and order at most N. This uses the named earlier written inputs. In particular **every edge** in the bounded-degree branch at N has a linear number of distinct odd parts relative to its longest through cycle. [Nested controls](nested_control.md) show the need to account for exterior defects. These lower counts still leave the exact power test open.
+
+At a four-edge visit the [sum of the six individual margins](paid_double_turns.md) pays for two choices of simultaneous pairing in the stated cubic-interior class. [Transition interpolation](circuit_interpolation.md) works across different connected choices. Using the ordinary spectrum gives [turn concentration](turn_concentration.md), with a separate finite inequality on the actual single menus. The remaining obstruction here is a physical assembly with sparse or very unevenly priced four-port pieces, or no such assembly. None of these arguments supplies a covering of an unrestricted minimum. [Replay](check_double_turns.txt) is for the finite layer and switch calculations.
+
 ## Two flexible matchings and the remaining price test
 
 **28 December UTC.** At order at most N, [two of the three pairings](two_flexible_pairings.md) at every eligible cubic-interior four-port region have both parities of **disjoint** path totals. The proof includes [the rooted branch lemma](rooted_kuratowski.md), [the bipartite deficit comparison](deficit_fourpole.md) and [an independent audit](pairing_audit.md). These are finite written results with local controls, without a growing-order premise.

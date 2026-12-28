@@ -1,0 +1,14 @@
+{
+  "seed": 33120261228,
+  "counts": {
+    "twoEar": 4000,
+    "fourEar": 4000,
+    "formalCuts": 8000,
+    "realBinNesting": 695051,
+    "binCounts": 4000,
+    "capCases": 4000,
+    "hubPairings": 20000
+  },
+  "status": "PASS",
+  "scope": "finite formal-path topology, actual-bin and upper-scale bookkeeping; no full rank-cut or limiting proof replay"
+}

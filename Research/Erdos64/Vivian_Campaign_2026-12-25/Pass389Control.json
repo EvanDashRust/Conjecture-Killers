@@ -1,0 +1,20 @@
+{
+  "centralRows": 2543,
+  "centralSkipped": 57,
+  "gapRows": 2329,
+  "thinRows": 26,
+  "signatureRows": 5086,
+  "capHits": 962,
+  "repeatedRows": 240,
+  "semigroupRows": 625,
+  "directionalRows": 1000,
+  "directionalShifts": 7938,
+  "fringeRows": 1526,
+  "fringeBlocked": 0,
+  "targetedFringe": 238,
+  "targetedBlocked": 238,
+  "gcdCentralRows": 901,
+  "gcdNoUnitRows": 6,
+  "gcdThinRows": 127,
+  "conductorRows": 1921
+}

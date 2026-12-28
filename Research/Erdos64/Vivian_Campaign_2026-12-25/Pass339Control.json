@@ -1,0 +1,24 @@
+{
+  "theta": {
+    "pairTests": 40902,
+    "accepted": 11254,
+    "distinct": 3516,
+    "equal": 7738,
+    "smallK": 74,
+    "tripleTests": 58980,
+    "triples": 11254,
+    "mixedTriples": 3516
+  },
+  "stats": {
+    "inputs": 9003,
+    "accepted": 2484,
+    "roots": 20337,
+    "paths": 83043,
+    "chords": 2281,
+    "heavyChords": 21,
+    "overlapPairs": 3,
+    "mixedOverlaps": 1,
+    "multipleExitClasses": 2,
+    "singleHeavyPairs": 1
+  }
+}

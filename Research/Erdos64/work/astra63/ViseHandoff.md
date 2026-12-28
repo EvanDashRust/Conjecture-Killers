@@ -1,5 +1,9 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## 28 December UTC · Actual cycles and local switches through Vivian 402
+
+[Marked nested ears](marker_free_centers.md) give a simple cycle without the marker through at least (r−26)/31 prescribed internal sites. With [persistent linkage](persistent_linkage.md) this gives a cycle containing order √m high sites, at persistence budget m, even inside a passing opening. [Vacating a center](vacated_windows.md) gives actual independent switches at short nested direct chords with at least five opposite-rail spokes. [Paired trees](paired_vacated_trees.md) bound the single-edge tree branches at a vacated center by 32 unless the module offers a unit step or a signed two-role equation. These are written proofs using the hypotheses stated in each note. Neither the quantity of usable modules nor their price relative to a dyadic target has yet been established. For an arbitrary first failure keep [the finite alternatives](first_departure.md) separate.
+
 ## 28 December UTC · Final handoff at the requested usage stop
 
 [Bounded path coverage gives a cut](bank_return_cut.md) connects [Vivian 385](https://github.com/EvanDashRust/Conjecture-Killers/blob/aeac52dc78d32799e0e1b8974dcafe80115b6cea/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-385.md) to [the distinct-linkage result](persistent_linkage.md). A bank meeting every residual simple path in at most t sites can be excluded from the return core of q base paths by a finite cut of size at most qt plus twice the packing bound in that note. Consequently enough independent high-degree targets must remain outside every such family fitting the stated cut budget. This is a written consequence, conditional on coverage of all relevant paths. Pass 385 removes the dominant-slot assumption but still needs its excursion hypotheses.

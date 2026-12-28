@@ -1,0 +1,11 @@
+{
+  "instances": 1500,
+  "candidateIntervals": 3001,
+  "attainableIncrements": 41938,
+  "reconstructions": 40438,
+  "phaseTests": 3001,
+  "lowBanks": 548,
+  "highPhasePrefixTests": 2878,
+  "allPhaseChecks": 1500,
+  "dyadicWitnesses": 1118
+}

@@ -1,0 +1,19 @@
+{
+  "graphMasks": 33856,
+  "fixtures": 227,
+  "literalRows": 227,
+  "literalSuccess": 132,
+  "groups": 2445,
+  "spectrumRows": 2445,
+  "degreeSafe": 582,
+  "searchRows": 1470,
+  "searchSuccess": 32,
+  "states": 417,
+  "cycleBranches": 284,
+  "pathBranches": 101,
+  "measureBranches": 0,
+  "multiRows": 462,
+  "multiSuccess": 96,
+  "extraMeasure": 1164,
+  "rejectedOverlap": true
+}

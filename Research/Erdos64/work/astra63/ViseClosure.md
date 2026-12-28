@@ -1,5 +1,11 @@
 # Operation Vise · live proof dependencies
 
+## All near-doubling covers reduce to one pair
+
+The [isolated side argument](near_cover_tails.md) extends [Vivian 353](https://github.com/EvanDashRust/Conjecture-Killers/blob/6234ebf61dc7a75367705c2f27485ab8fb6ce45e/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-353.md) by using two-connectedness of a separate star representation. The ordered bridge cost is at most two beyond the core-block charges. Then [the four-site equality proof](two_pair_equality.md) excludes the last two-region case. It follows that if every proper contact pair offers an interval \([\ell,2\ell-1]\), with \(\ell\ge2L\), only one region with two contacts survives. At that pair, site deficit forces \(b=2d-2\) for the core return. An [actual deficient control](near_cover_audit.md#remaining-one-pair-control) shows why fullness of the remote graph matters.
+
+At the low core of an ordinary body with \(G\ge2L\), the smaller-singleton condition of [Vivian 354](https://github.com/EvanDashRust/Conjecture-Killers/blob/a22c2f81b0b85655ca0e5a4aa5c86aa3a47fe92a/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-354.md) supplies an exact interval at any ordinary two-contact piece. Thus **some multi-contact region must miss even the truncated interval on a proper pair**. In particular the exceptional double-star family with up to four contacts per tree cannot escape. This is conditional on the indicated real two-lead tests. It leaves the supply problem in long trees and central blocks, and the finite bridge to arbitrary failures without a wide gap.
+
 ## A finite obstruction at the actual low core
 
 [Proper pair intervals](proper_pair_trees.md) extends the three-contact step to arbitrary contact sets using a tree of signed offsets from a cut-constrained linear program. On the actual body, a terminal gap of size \(G\ge2L\) above L forces a proper contact pair with **no** full integer interval \([\ell,2\ell]\). This holds for the given gap with no minimization of L. More strongly, even partial collections of mutually independent contact cliques with such prices cannot simultaneously cover the interior bivalents and reconnect the sides of every core articulation after its deletion.

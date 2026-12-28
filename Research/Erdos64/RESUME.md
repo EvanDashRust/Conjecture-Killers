@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · The last two-region equality
+
+[Isolated sides](work/astra63/near_cover_tails.md) and [the four-site proof](work/astra63/two_pair_equality.md) reduce every near-doubling cover to a single two-contact exception. The [boundary control](work/astra63/near_cover_audit.md) explains the need for physical degree information there. Under the smaller-singleton hypothesis, an actual wide gap now needs at least one multi-contact failure, even allowing a last-unit deficit. No unrestricted proof follows yet.
+
 ## 28 December UTC · Arbitrary contact sets
 
 [The finite pair theorem](work/astra63/proper_pair_trees.md) rules out an exterior supplying proper integer doubling intervals on enough pairs across a terminal gap of size at least twice the low cutoff. This removes the arity, triangle and minimum-low-cutoff restrictions in that test. It leaves open the supply of those intervals. See [the dependency map](work/astra63/ViseClosure.md) for the finite and growing routes and their separate comparison assumptions.

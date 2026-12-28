@@ -1,0 +1,2 @@
+Tail check {'both_ends_used': 7843, 'repeat_credit': 8494, 'rows': 23375, 'subsets': 68831, 'surviving': 40487}
+Graph check {'branches': 67092, 'connected': 5110, 'cross_tight': 9, 'four_site_inputs': 21195, 'improved': 47535, 'needs_degree': 3, 'shortfall_one': 732, 'two_greys': 59823, 'two_links': 1632}

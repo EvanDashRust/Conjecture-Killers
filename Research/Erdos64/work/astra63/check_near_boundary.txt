@@ -1,0 +1,4 @@
+Nonfull C12: cross distances 3, paired lengths 6
+Four-arm control: sum of paired minima can equal 2h without fullness
+C6+02: terminal lengths 2,3,4 and return lengths 3,4
+Literal two-bundle control for D=2^5..2^13, tested prices 16334

@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Sparse high-degree labels
+
+[The sparse-label theorem](work/astra63/sparse_apex_loss.md) gives a bounded-gap loss estimate with logarithmic cost for each exceptional vertex. At a fixed residual degree bound, a sparse exceptional set would need linearly many disjoint power openings of bounded logical length. [The restart](work/astra63/ViseHandoff.md) records the smaller-body comparison required on folds and the earlier dependencies. The constants here are unevaluated.
+
 ## 28 December UTC · Short exits and logical ladders
 
 [The new path lemmas](work/astra63/ViseClosure.md) control chosen prices along marked paths and long passages with access to a common apex. They address the high-degree escape from the bounded-gap search. The apex hypothesis needs a separate argument for genuine distinct labels. Last review through Vivian 376. No unrestricted conclusion.

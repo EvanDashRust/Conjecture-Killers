@@ -1,5 +1,17 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## 28 December UTC · Paying for exceptional degrees at the actual opening
+
+[The sparse-label bound](sparse_apex_loss.md) applies in the bounded-relative-gap branch of a **least-order** failed weak singleton. Write n for the order of one opened logical atom, M for the largest logical circumference throughout the derivation. For **every** h-site set containing the incoming ends whose deletion leaves maximum degree at most a fixed \(\Delta\), we now have \(n=O_{\Delta,R}(1+h\log(2+M))\). No volume bound relative to the length of a rim is needed. This is a written estimate with unevaluated constants.
+
+The [more local conclusion](sparse_apex_loss.md#a-localized-opening-budget) forces linearly many internally disjoint power paths of bounded logical length between different labels when \(h=o(n)\). On most supports the power has to escape every fixed signed-cost interval test. The proof needs the smaller-body comparison at folded graphs. The private-child version alone does not suffice.
+
+* [Two marked laws](weak_apex_law.md) and [independent checks](weak_law_review.md) distinguish rooting on all sites from rooting on lines. The [short-chain estimate](arm_chain_bound.md) moves the neighborhood conclusion from chosen costs to logical distance.
+* [One-apex loss](apex_region_loss.md) with [the path and cut review](apex_region_review.md) uses the logical ladder theorem. The latter now expressly omits a singleton when a trivial additional access would have coincident endpoints. This convention does not change the two actual applications.
+* [The transfer review](sparse_apex_review.md) checks privacy, size, the fresh center and actual power prices, including at arbitrarily large physical volumes. No finite verification or Lean check of the resulting uniform theorem is claimed.
+
+Next separate the cost of genuine powers from the simpler signed tests when the label deletion leaves two exterior neighbors. The remaining cases include repeated failed folds, many sites at intermediate degrees and the large-gap branch. No complete proof or counterexample.
+
 ## 28 December UTC · Price control for many returns to a common apex
 
 [The omission and arm-chain proof](arm_chain_bound.md) bounds **chosen** upper prices on a circuit or two-ended passage in total after a constant number of omissions, and bounds each chosen low on a sufficiently long path with frequent short private exits. Its [arithmetic review](arm_chain_review.md) records why the omitted sites for a stronger true-maximum test cannot be chosen by sorting the chosen widths. Replay `python -B check_arm_chain.py` against [the receipt](check_arm_chain.txt).

@@ -1,5 +1,11 @@
 # Operation Vise · live proof dependencies
 
+## Wide gaps require a genuine central block
+
+The [all-arity tree proof](all_terminal_trees.md) extends [Vivian 354](https://github.com/EvanDashRust/Conjecture-Killers/blob/a22c2f81b0b85655ca0e5a4aa5c86aa3a47fe92a/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-354.md) to any number of contacts, with no relative excess assumption. In a full body below N take any actual terminal gap of size \(G\ge2L\) above L. Either a smaller ordinary block fails the two-lead unit-surplus test or some exterior contact subtree has a **nonbridge block with at least three contact directions**. At a minimum-order first singleton failure the first alternative is unavailable. The second is now the precise supply problem on this route.
+
+The [damaged contact budget](damaged_pair_cover.md) tolerates two units of deficit below doubling, unlisted core bivalents and failure to restore 2-connectivity. It charges at most twice the unlisted bivalent count. In an actual terminal tree, a disjoint family of short stars has a strict surplus over twice the number of leaves lost. Thus an isolated genuine block, its arm costs and the actual paths avoiding every other core contact matter in the next test. A large gap has not been forced at every first failure. An unrestricted conclusion still requires a valid argument at a single finite order.
+
 ## All near-doubling covers reduce to one pair
 
 The [isolated side argument](near_cover_tails.md) extends [Vivian 353](https://github.com/EvanDashRust/Conjecture-Killers/blob/6234ebf61dc7a75367705c2f27485ab8fb6ce45e/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-353.md) by using two-connectedness of a separate star representation. The ordered bridge cost is at most two beyond the core-block charges. Then [the four-site equality proof](two_pair_equality.md) excludes the last two-region case. It follows that if every proper contact pair offers an interval \([\ell,2\ell-1]\), with \(\ell\ge2L\), only one region with two contacts survives. At that pair, site deficit forces \(b=2d-2\) for the core return. An [actual deficient control](near_cover_audit.md#remaining-one-pair-control) shows why fullness of the remote graph matters.

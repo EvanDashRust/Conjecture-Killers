@@ -1,0 +1,9 @@
+internal nodes 2 free trees 1 {'structures': 1, 'tested': 7, 'uncovered': 0, 'deficit2': 0} least surplus 2
+internal nodes 3 free trees 1 {'structures': 2, 'tested': 48, 'uncovered': 0, 'deficit2': 0} least surplus 2
+internal nodes 4 free trees 2 {'structures': 7, 'tested': 548, 'uncovered': 0, 'deficit2': 0} least surplus 2
+internal nodes 5 free trees 3 {'structures': 17, 'tested': 4537, 'uncovered': 0, 'deficit2': 42} least surplus 2
+internal nodes 6 free trees 6 {'structures': 58, 'tested': 51422, 'uncovered': 0, 'deficit2': 671} least surplus 2
+internal nodes 7 free trees 11 {'structures': 182, 'tested': 545557, 'uncovered': 1476, 'deficit2': 12538} least surplus 2
+internal nodes 8 free trees 23 {'structures': 640, 'tested': 6404680, 'uncovered': 15672, 'deficit2': 161070} least surplus 2
+all n>=2 {'structures': 907, 'tested': 7006799, 'uncovered': 17148, 'deficit2': 174321}
+three-pair raw equality at (D,L) [(8, 3), (32, 11), (128, 43), (512, 171)]

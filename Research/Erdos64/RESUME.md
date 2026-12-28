@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Tree exteriors at all arities
+
+[Arbitrary terminal trees](work/astra63/all_terminal_trees.md) and [the contact budget](work/astra63/damaged_pair_cover.md) force a central nonbridge block in a wide-gap body whose smaller ordinary constituents pass the singleton test. This includes a least-order failure of that test if it has such a gap. The [handoff](work/astra63/ViseHandoff.md) records the two separate remaining implications and the [independent audit](work/astra63/damaged_pair_audit.md). The unrestricted problem remains open.
+
 ## 28 December UTC · The last two-region equality
 
 [Isolated sides](work/astra63/near_cover_tails.md) and [the four-site proof](work/astra63/two_pair_equality.md) reduce every near-doubling cover to a single two-contact exception. The [boundary control](work/astra63/near_cover_audit.md) explains the need for physical degree information there. Under the smaller-singleton hypothesis, an actual wide gap now needs at least one multi-contact failure, even allowing a last-unit deficit. No unrestricted proof follows yet.

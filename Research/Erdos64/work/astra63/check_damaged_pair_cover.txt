@@ -1,0 +1,1 @@
+Core and interval controls {'admitted': 1363, 'binding': 1, 'circuits': 8510, 'families': 2958, 'hits': 1595, 'lower_tight': 2351, 'positive_bill': 320, 'some_two_short': 624, 'still_has_articulation': 1163, 'three_or_more_contacts': 75, 'two_region': 20}

@@ -1,0 +1,42 @@
+{
+  "phase": {
+    "ledger": 37459,
+    "feasible": 2147,
+    "borderline": 158,
+    "positions": 115415,
+    "closure": 22411
+  },
+  "graph": {
+    "candidates": 2379,
+    "graphs": 100,
+    "one": 400,
+    "two": 400,
+    "adjacent": 80,
+    "paths": 43819,
+    "cycles": 82392,
+    "increments": [
+      20004,
+      33919,
+      23319,
+      5150
+    ],
+    "crossing": [
+      0,
+      7627,
+      16815,
+      5150
+    ]
+  },
+  "signatures": {
+    "cases": 112,
+    "allowed": 56,
+    "min": 3,
+    "twoImpliesFour": 8
+  },
+  "chain": {
+    "rows": 11031,
+    "withinFive": 10821,
+    "six": 210,
+    "phaseCases": 138
+  }
+}

@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Mabel excludes arbitrary terminal-tree exteriors at a wide gap under smaller-singleton tests. Pass 356 directly excludes 440/656 small triple-socket profiles via finite safe connector comparisons. Unrestricted ceiling still open.
+**Status: OPEN.** Mabel localizes large gaps to a large physical central block under the smaller noncentral chain tests. Pass 357 adds a single-pair deficit obstruction, excluding 128 further small triple-interface profiles under the stronger smaller-singleton tests and forcing odd socket cycles in 73 three-deficient records. Unrestricted ceiling remains open.
 
+- [Pass 357 single-pair deficit and forced odd socket cycles](Pass-357.md), [controls](Pass357Control.js), [results](Pass357Control.json).
 - [Pass 356 direct triple-socket connector comparisons and finite small-core catalogue](Pass-356.md), [controls](Pass356Control.js), [results](Pass356Control.json).
 - [Pass 355 actual terminal tree power reconstruction and signed-edge budget](Pass-355.md), [controls](Pass355Control.js), [results](Pass355Control.json).
 - [Pass 354 smaller physical bodies and terminal-tree pair availability](Pass-354.md), [controls](Pass354Control.js), [results](Pass354Control.json).

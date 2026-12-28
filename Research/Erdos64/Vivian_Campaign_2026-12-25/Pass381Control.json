@@ -1,0 +1,79 @@
+{
+  "exact": {
+    "rows": 5,
+    "patterns": [
+      [
+        1,
+        1,
+        2,
+        2,
+        0,
+        0.5,
+        0.5
+      ],
+      [
+        2,
+        2,
+        2,
+        4,
+        1,
+        0,
+        1
+      ],
+      [
+        2,
+        2,
+        4,
+        2,
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        4,
+        4,
+        4,
+        2,
+        0,
+        0
+      ],
+      [
+        4,
+        2,
+        4,
+        4,
+        2,
+        1,
+        1
+      ]
+    ]
+  },
+  "sample": {
+    "cases": 123269,
+    "far": 55000,
+    "avoiding": 20,
+    "types": {
+      "opposite": 12,
+      "tiny-end": 3,
+      "expensive-corner": 3,
+      "tiny-start": 2
+    }
+  },
+  "priceGap": {
+    "cases": 507276,
+    "forbidden": 242988
+  },
+  "targeted": {
+    "rows": 352800,
+    "avoiding": 2,
+    "bare": 2,
+    "active": 0,
+    "looseMidpoint": 1
+  },
+  "fiveSlot": {
+    "cases": 20480,
+    "allowed": 143,
+    "full": 0
+  }
+}

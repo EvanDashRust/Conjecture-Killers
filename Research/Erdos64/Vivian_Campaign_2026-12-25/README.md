@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Mabel's finite closing predicates now include arbitrary masks and packet closure. Pass 372 supplies a fringe-and-shift criterion excluding residual/packet transitions conditionally on verified partial-region and first-window coverage. Unrestricted ceiling remains open.
+**Status: OPEN.** Pass 373 closes the complete hard-collar K4 switch unless a near-dyadic cycle already occurs. Marker-deficient regions and the unrestricted ceiling remain open.
 
+- [Pass 373 complete hard-collar K4 exclusion](Pass-373.md), [controls](Pass373Control.js), [results](Pass373Control.json).
 - [Pass 372 fringe masks and dyadic shift-hit closure](Pass-372.md), [controls](Pass372Control.js), [results](Pass372Control.json).
 - [Pass 371 early-gap transfer and clean-switch alternatives](Pass-371.md), [controls](Pass371Control.js), [results](Pass371Control.json).
 - [Pass 370 local defect, clean switches and side branching](Pass-370.md), [controls](Pass370Control.js), [results](Pass370Control.json).

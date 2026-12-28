@@ -1,5 +1,11 @@
 # Operation Vise · live proof dependencies
 
+## 28 December UTC · Final handoff at the requested usage stop
+
+[Bounded path coverage gives a cut](bank_return_cut.md) connects [Vivian 385](https://github.com/EvanDashRust/Conjecture-Killers/blob/aeac52dc78d32799e0e1b8974dcafe80115b6cea/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-385.md) to [the distinct-linkage result](persistent_linkage.md). A bank meeting every residual simple path in at most t sites can be excluded from the return core of q base paths by a finite cut of size at most qt plus twice the packing bound in that note. Consequently enough independent high-degree targets must remain outside every such family fitting the stated cut budget. This is a written consequence, conditional on coverage of all relevant paths. Pass 385 removes the dominant-slot assumption but still needs its excursion hypotheses.
+
+Restart with [the finite alternatives and their inconclusive branch](first_departure.md), [the unconditional-in-ratio price bound](absolute_prices.md) and [the live dependencies](ViseClosure.md). The full searches were not executed. No unrestricted proof, verified counterexample or new Lean certification. Last reviewed main aeac52d through Pass 385. Eastern 55ced8d and Clarence 83e9975 were unchanged.
+
 **Verification supplement.** [The independent geometry test](first_departure.md#direct-check-of-the-two-boundaries) covers all nine transitions between the possible old and new total costs of the joins. It checks actual graph construction and exact lifting on 251 strict substitutions. It allows internal dyadics in its fixtures. Continue from the first-departure and distinct-linkage entries below.
 
 ## 28 December UTC · Check the two interfaces before retaining a proper departure

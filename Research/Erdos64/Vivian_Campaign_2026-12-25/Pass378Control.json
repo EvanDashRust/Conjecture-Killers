@@ -1,0 +1,31 @@
+{
+  "branches": {
+    "graphs": 350,
+    "attempts": 5769,
+    "regions": 1750,
+    "branches": 11023,
+    "rich": 123,
+    "boundary": 3696,
+    "poor": 7204,
+    "chosen": 3586,
+    "loops": 337,
+    "projectionCycles": 1180,
+    "projectionRanks": 1065,
+    "rankRows": 1750,
+    "avoidanceRows": 5
+  },
+  "signed": {
+    "rows": 33358,
+    "same": 10566,
+    "mixed": 22792
+  },
+  "phase": {
+    "rows": 85842,
+    "avoiding": 21428
+  },
+  "multigraph": {
+    "graphs": 180,
+    "cyclesCount": 1245,
+    "rankCount": 434
+  }
+}

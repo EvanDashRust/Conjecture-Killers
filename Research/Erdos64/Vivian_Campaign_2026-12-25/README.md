@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Mabel's three-direction gap applies to each active slot. Pass 374 localizes a compulsory gap inside a genuine marked block and controls the independent exterior signed cost. Unrestricted ceiling remains open.
+**Status: OPEN.** Pass 375 forces physical near-dyadic cycles on whole three-defect returns, with a precise narrow-width exception, and constrains multiple actual incidence directions at a single spare. Unrestricted ceiling remains open.
 
+- [Pass 375 whole-return near-cycle phase and prescribed incidences](Pass-375.md), [controls](Pass375Control.js), [results](Pass375Control.json).
 - [Pass 374 marked-block early gap and exterior signed cost](Pass-374.md), [controls](Pass374Control.js), [results](Pass374Control.json).
 - [Pass 373 complete hard-collar K4 exclusion](Pass-373.md), [controls](Pass373Control.js), [results](Pass373Control.json).
 - [Pass 372 fringe masks and dyadic shift-hit closure](Pass-372.md), [controls](Pass372Control.js), [results](Pass372Control.json).

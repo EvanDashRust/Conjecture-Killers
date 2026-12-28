@@ -1,0 +1,22 @@
+{
+  "topology": {
+    "graphs": 350,
+    "cases": 1750,
+    "protectTests": 1153,
+    "bridgeTests": 1750,
+    "blockTests": 599,
+    "degreeTests": 12365,
+    "highBoundTests": 1750,
+    "deleted": 5653,
+    "maxBridges": 8,
+    "crossingTests": 5439
+  },
+  "projection": {
+    "graphs": 160,
+    "cyclesTested": 2601,
+    "carrierCycles": 210,
+    "crossCycles": 2391,
+    "rankTests": 160
+  },
+  "budgetRows": 9900
+}

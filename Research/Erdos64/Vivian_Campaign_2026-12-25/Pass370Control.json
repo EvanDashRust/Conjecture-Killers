@@ -1,0 +1,11 @@
+{
+  "localCases": 106,
+  "validDegree2": 1,
+  "validDegree3Passing": 1,
+  "pathsChecked": 31002,
+  "returnsChecked": 6009,
+  "cyclesChecked": 5253,
+  "defectiveReturns": 5673,
+  "axisTerms": 109090,
+  "offTerms": 390324
+}

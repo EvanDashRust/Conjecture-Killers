@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 403 gives fixed-ratio-free nested-rail price trimming and a finite dyadic capture test for dense, genuinely compatible two-track step banks with cheap boundary closures. The unrestricted ceiling remains open.
+**Status: OPEN.** Pass 404 proves log-free terminal-run activation constraints, a tight single-child slot grammar, and bounded-price rigidity along repeated-label arcs under a fixed relative gap bound. The unrestricted ceiling remains open.
 
+- [Pass 404 low-terminal runs and tight repeated-label prices](Pass-404.md), [controls](Pass404Control.js), [results](Pass404Control.json).
 - [Pass 403 nested rail trimming and exact dense subband capture](Pass-403.md), [controls](Pass403Control.js), [results](Pass403Control.json).
 - [Pass 402 crossing tiles and nested-ladder bypass routing](Pass-402.md), [controls](Pass402Control.js), [results](Pass402Control.json).
 - [Pass 401 simultaneous lost-star folds and genuine high-centered ears](Pass-401.md), [controls](Pass401Control.js), [results](Pass401Control.json), [adaptive tip addendum](Pass-401-Addendum.md), [addendum controls](Pass401AddendumControl.js), [receipts](Pass401AddendumControl.json).

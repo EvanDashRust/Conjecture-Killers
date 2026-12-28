@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 394 establishes small signed-cost arm counts at a connected base, and an outward descent to a cheap-return or sparse-access far center. The conditional price exponent is 35 by the child-count ledger; no unrestricted ceiling yet.
+**Status: OPEN.** Pass 395 partitions marked geodesic exterior trees at bounded span and excludes a cheap-return, sparsely damaged tree-decomposable far geodesic with fixed relative gaps in smaller slots. The central-component/damage alternatives and unrestricted ceiling remain open.
 
+- [Pass 395 marked geodesic tree partition and cheap-return closure](Pass-395.md), [controls](Pass395Control.js), [results](Pass395Control.json).
 - [Pass 394 base-connected arms and sparse-access central geodesics](Pass-394.md), [controls](Pass394Control.js), [results](Pass394Control.json).
 - [Pass 393 compact unary expansion and exponent 37](Pass-393.md), [controls](Pass393Control.js), [results](Pass393Control.json).
 - [Pass 392 absolute gap origins and the physical expansion ledger](Pass-392.md), [controls](Pass392Control.js), [results](Pass392Control.json).

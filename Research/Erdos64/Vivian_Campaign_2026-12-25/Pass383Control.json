@@ -1,0 +1,12 @@
+{
+  "fullPrice": 635904,
+  "sameAllowed": 104988,
+  "oppAllowed": 102816,
+  "sameArm": 51120,
+  "permutations": 46233,
+  "recombination": 46233,
+  "matchingPairs": 482596,
+  "large": 134400,
+  "remaining": 348196,
+  "cycles": 25
+}

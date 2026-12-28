@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 342 gives exact parity-active socket support and extends the conditional ceiling to arbitrary quotient degree with bounded distinct sockets and diameter.
+**Status: OPEN.** Pass 343 strengthens Mabel’s new exterior theorem with polynomial circumference-only band additivity and simultaneous long-turn label obligations. Unrestricted ceiling still open.
 
+- [Pass 343 circumference-only band additivity and simultaneous obligations](Pass-343.md), [controls](Pass343Control.js), [results](Pass343Control.json).
 - [Pass 342 parity-active socket trees and degree-free ceiling](Pass-342.md), [controls](Pass342Control.js), [results](Pass342Control.json).
 - [Pass 341 disconnected exterior and bounded-boundary ceilings](Pass-341.md), [controls](Pass341Control.js), [results](Pass341Control.json).
 - [Pass 340 matching-deficit power compression and new multipole exclusion](Pass-340.md), [controls](Pass340Control.js), [results](Pass340Control.json).

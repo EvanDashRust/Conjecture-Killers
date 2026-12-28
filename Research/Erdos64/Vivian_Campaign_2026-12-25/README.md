@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 331 extends the many-path ear counts and low-access contradiction to partial regional graphs. Mabel's new conditional marked-slot theorem gives termination of fixed true-interval regional rounds; full high-access audit, evaluated empty round and simultaneous catalogue test remain open. No unrestricted order ceiling.
+**Status: OPEN.** Pass 332 supplies a finite menu-only grammar and quadratic bad-slot cutoff for the second common-parameter test, eliminating physical height catalogue computation. The first fixed-interval regional certificate and simultaneous closure remain unevaluated; unrestricted order ceiling open.
 
+- [Pass 332 finite menu-only closure grammar](Pass-332.md), [controls](Pass332Control.js), [results](Pass332Control.json).
 - [Pass 331 many-path counts and high-degree access](Pass-331.md), [controls](Pass331Control.js), [results](Pass331Control.json).
 - [Pass 330 weighted radius and multi-path supply](Pass-330.md), [controls](Pass330Control.js), [results](Pass330Control.json).
 - [Pass 329 degree-free finite extraction and compositional certificate](Pass-329.md), [controls](Pass329Control.js), [results](Pass329Control.json).

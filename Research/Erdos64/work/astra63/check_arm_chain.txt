@@ -1,0 +1,5 @@
+omission parameter checks 2268
+menu checks [('chosen interval exceptions', 152), ('excluded by dyadic', 1287), ('prefix exceptions', 44), ('reserve wider than n', 1), ('valid samples', 707)]
+omission distinction E,C,n (19, 4874, 1805)
+chain parameter tuples and scale ranges (147, 846)
+admissible residual quadruples 18141

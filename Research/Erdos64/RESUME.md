@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Short exits and logical ladders
+
+[The new path lemmas](work/astra63/ViseClosure.md) control chosen prices along marked paths and long passages with access to a common apex. They address the high-degree escape from the bounded-gap search. The apex hypothesis needs a separate argument for genuine distinct labels. Last review through Vivian 376. No unrestricted conclusion.
+
 ## 28 December UTC · Bounded-gap finite reduction at fixed logical degree
 
 [The regional search](work/astra63/gap_region_search.md) now removes the need for a guessed width cap or a numerical detour slope at fixed gap ratio and degree. [The dependency map](work/astra63/ViseClosure.md) distinguishes the maximum-scale condition from root degree. Three written reviews and a finite predicate control accompany the proof. The terminating search has not been run to a full empty round. The unrestricted problem, unbounded degree and general gap forcing remain open.

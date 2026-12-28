@@ -1,5 +1,13 @@
 # Operation Vise · live proof dependencies
 
+## 28 December UTC · Price control for many returns to a common apex
+
+[The omission and arm-chain proof](arm_chain_bound.md) bounds **chosen** upper prices on a circuit or two-ended passage in total after a constant number of omissions, and bounds each chosen low on a sufficiently long path with frequent short private exits. Its [arithmetic review](arm_chain_review.md) records why the omitted sites for a stronger true-maximum test cannot be chosen by sorting the chosen widths. Replay `python -B check_arm_chain.py` against [the receipt](check_arm_chain.txt).
+
+[The logical ladder proof](logical_ladders.md) now excludes linearly many long adjustable two-tip passages with common-apex access on systems maximizing **logical** terminal-path coverage. It allows either sign of physical savings and no initial price bound. See [the ladder audit](logical_ladder_review.md). The purpose is to replace a degree bound at sparse exterior labels. It does not justify identifying those labels without a separate power-path test.
+
+Reviewed [Vivian 375](https://github.com/EvanDashRust/Conjecture-Killers/blob/22b2a7cd3fb88a627528a510c0d5f4c713e5918f/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-375.md) and [376](https://github.com/EvanDashRust/Conjecture-Killers/blob/22b2a7cd3fb88a627528a510c0d5f4c713e5918f/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-376.md). In particular rank at most r of actual cycles with offsets 1 through \(6+4r\) would imply a qualifying width cap of \(5+4r\) by the new deletion argument. The rank hypothesis and a conversion from chosen-width caps to true-price caps remain separate. The fixed-degree search and the unrestricted problem keep their previous status.
+
 ## 28 December UTC · Effective regional test for bounded gaps and degree
 
 Start at [the finite rounds](gap_region_search.md). At fixed integers \(\Delta,R\) they terminate under the cited written inputs, with **no** guessed slot cutoff, numerical detour slope or bound on descendant widths. A first failed two-lead singleton in the bounded-gap branch now has a computable order bound if **one** atom attaining maximum logical circumference has logical degree at most \(\Delta\). Apply [the order calculation](bounded_gap_cutoff.md) to the resulting cap, retaining its separate height dependencies. Bounding only the root still does not suffice. The all-bare cubic tie case has a separate bound in the same round. No empty round was executed.

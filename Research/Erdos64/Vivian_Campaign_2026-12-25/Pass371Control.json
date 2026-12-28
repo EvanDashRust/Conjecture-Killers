@@ -1,0 +1,15 @@
+{
+  "fixtures": 282,
+  "discard": 918,
+  "types": {
+    "hard": 150,
+    "suppress": 132
+  },
+  "pathChecks": 5318,
+  "gapChecks": 26,
+  "avoidInputs": 0,
+  "nearCases": 0,
+  "menuTests": 20000,
+  "largeGapTests": 76319,
+  "intervalTests": 20000
+}

@@ -1,0 +1,13 @@
+fixed-pairing tree test 256 words, g 3 {'BB': 2, 'BXB': 4}
+fixed-pairing tree test 256 words, g 4 {'BB': 2}
+fixed-pairing tree test 256 words, g 5 {'BB': 2}
+fixed-pairing tree test 256 words, g 6 {'BB': 2}
+fixed-pairing tree test 256 words, g 7 {'BB': 2}
+fixed-pairing tree test 256 words, g 8 {'BB': 2}
+fixed-pairing tree test 256 words, g 9 {'BB': 2}
+fixed-pairing tree test 256 words, g 10 {'BB': 2}
+one missing matching [0, 5, 9, 11] [[6, 7, 8, 9, 10, 11, 12], [], [6, 7, 8, 9, 10, 11, 12]]
+bipartite fixed-pair witnesses [0, 2, 9, 11] [(8, 10), (14, 16), (16, 18)]
+port-free cut hypothesis removed [0, 1, 2, 3] [[2], [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42], []]
+14-site Hamilton controls (labeled, eligible, missing pairings) 28 28 12
+PASS. The tree test uses no congruence on the other pairing.

@@ -1,0 +1,4 @@
+Order 6 [('infeasible', 6), ('shores', 6), ('skeletons', 1), ('step 1', 12)]
+Order 8 [('shores', 20), ('skeletons', 3), ('step 1', 60)]
+Order 10 [('first gap large', 6), ('shores', 6), ('skeletons', 9), ('step 1', 18)]
+Ports [6, 7, 8, 9] match 6 with 7,8,9 respectively [[2, 5, 6, 7], [7, 8], [7, 8]]

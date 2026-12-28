@@ -1,0 +1,10 @@
+anchor tuples 364
+candidates 2870
+longest rims 337
+nonempty subfamilies 70
+odd H with exterior 2
+odd covering cycles 2061
+physical lifts 2061
+positive payment 209
+spanning 329
+variable price rims 3

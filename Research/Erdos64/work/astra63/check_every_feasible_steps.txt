@@ -1,0 +1,5 @@
+256 tree words, survivors {'BB': 4, 'BXB': 4, 'BXPB': 4, 'BXQB': 4, 'BPXB': 4, 'BQXB': 4}
+Local physical checks {'diagonal overlap': 8, 'increasing direct': 390, 'mixed overlap': 4, 'negative overlap': 2, 'opposite signs': 112, 'positive overlap': 2}
+Four direct patterns 4 direct prefixes through 9 10360
+Three flips by interval overlap {(False, False): 6561, (False, True): 2997, (True, False): 2997, (True, True): 1369}
+PASS. No use of a minimum across both matchings.

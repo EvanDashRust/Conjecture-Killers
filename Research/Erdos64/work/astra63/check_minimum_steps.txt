@@ -1,0 +1,6 @@
+Tree words 256 {'BB': 2, 'BXB': 4} with gains tested only within the original pairing
+Port control (5, 6, 10, 12) [[3, 4, 5, 6, 7, 8, 9, 10, 11, 12], [10, 11, 12], [10, 11, 12]]
+Port control (0, 5, 9, 11) [[6, 7, 8, 9, 10, 11, 12], [], [6, 7, 8, 9, 10, 11, 12]]
+Double-visit assemblies 250 actual cycles 6200
+Sequentially changed pairings 373 split by independent minima 108
+PASS. The assemblies check lifting and may have dyadics.

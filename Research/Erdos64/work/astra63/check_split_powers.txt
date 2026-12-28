@@ -1,0 +1,4 @@
+Allocations 262144 simultaneous triple tests passed 486 disjoint survivors 12 all complementary paths
+Representatives: 03,12,23 versus 01,02,13. Common forced matching 01|23.
+Literal 14-site shore pair controls 96 dyadic hits 96 by single,double triggers [((True, False), 8), ((True, True), 88)]
+PASS. Crossing assemblies may have dyadics.

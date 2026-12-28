@@ -1,0 +1,5 @@
+vertices 10 circumference 9 sample 12 {'alternatives': 792, 'forced outside': 252, 'independent': 288, 'tests': 288}
+vertices 12 circumference 11 sample 12 {'alternatives': 1696, 'forced outside': 368, 'independent': 576, 'tests': 576}
+vertices 14 circumference 13 sample 12 {'alternatives': 3630, 'forced outside': 502, 'independent': 1152, 'tests': 1152}
+vertices 18 circumference 16 sample 12 {'alternatives': 10676, 'forced outside': 2132, 'independent': 2304, 'protected': 4, 'tests': 2560}
+PASS. Tests concern longestness and incidence parity, and allow dyadics.

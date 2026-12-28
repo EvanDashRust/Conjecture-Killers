@@ -1,5 +1,11 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## Restart after the fixed pairing comparison
+
+**28 December UTC.** [New finite map](ViseClosure.md#fixed-pairings-and-the-chorded-case) · [every pairing](every_feasible_steps.md) · [physical discount](fixed_edge_prices.md) · [chord bridge](chord_bridge.md) · [chord ranks](chord_rank.md) · [density proof](half_density.md). The every-pairing proof uses the same-rail parts of [minimum steps](minimum_steps.md). Its new fork and four-rung arguments remove all comparisons to another pairing. Run the Python files referenced by these notes with -B and compare to the matching receipts.
+
+Integrated main through [Vivian 322](https://github.com/EvanDashRust/Conjecture-Killers/blob/64f0f61a1e09b8dff469835cf8a8c2676a044637/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-322.md) at 64f0f61. Read newer heads as they appear. Check the transfer to a prescribed scale, in particular whether odd count or rank forces an over-budget real return on chorded longest cycles. In arbitrary degree the two-site assignment exception is an actual short two-tip passage. For the ceiling track independently verify the tagged finite-block arguments before invoking them, and do not transfer a limiting obstruction to a finite minimum. There is no full proof or counterexample.
+
 ## Restart after the density theorem
 
 **28 December UTC.** Begin with [the density proof](half_density.md) and [current dependencies](ViseClosure.md#finite-density-theorem). The result is \(15e+28\le28n\) for the unrestricted order-and-size minimum, with the full half-probability arguments for all groups. The older capped preliminary test is unnecessary. Compare every receipt, running the mixed Python checker on its compiled generator. The recorded cases alone test the explicit trees, not the closure generating them. The exploratory tree parser was replaced by a recursive reconstruction with full degree checks. All 182 residual trees were rechecked. The unrestricted conjecture is open.

@@ -1,0 +1,148 @@
+{
+  "host": {
+    "trials": 2859,
+    "repairs": 2859,
+    "twoCuts": 93220,
+    "folded": 1197
+  },
+  "interval": {
+    "trials": 7000,
+    "positiveExcess": 6718
+  },
+  "arithmetic": {
+    "examples": 16,
+    "pairPowerTests": 42548,
+    "explicitComplements": 6455040,
+    "maxGap": 641,
+    "examplesData": [
+      {
+        "k": 6,
+        "m": 6,
+        "Q": 16,
+        "R": 8192,
+        "maxGapBound": 97,
+        "maxRemoved": 0
+      },
+      {
+        "k": 6,
+        "m": 8,
+        "Q": 16,
+        "R": 32768,
+        "maxGapBound": 129,
+        "maxRemoved": 0
+      },
+      {
+        "k": 6,
+        "m": 12,
+        "Q": 16,
+        "R": 524288,
+        "maxGapBound": 193,
+        "maxRemoved": 0
+      },
+      {
+        "k": 6,
+        "m": 20,
+        "Q": 16,
+        "R": 134217728,
+        "maxGapBound": 321,
+        "maxRemoved": 0
+      },
+      {
+        "k": 10,
+        "m": 6,
+        "Q": 32,
+        "R": 131072,
+        "maxGapBound": 193,
+        "maxRemoved": 0
+      },
+      {
+        "k": 10,
+        "m": 8,
+        "Q": 32,
+        "R": 524288,
+        "maxGapBound": 257,
+        "maxRemoved": 0
+      },
+      {
+        "k": 10,
+        "m": 12,
+        "Q": 32,
+        "R": 8388608,
+        "maxGapBound": 385,
+        "maxRemoved": 0
+      },
+      {
+        "k": 10,
+        "m": 20,
+        "Q": 32,
+        "R": 2147483648,
+        "maxGapBound": 641,
+        "maxRemoved": 0
+      },
+      {
+        "k": 12,
+        "m": 6,
+        "Q": 32,
+        "R": 524288,
+        "maxGapBound": 193,
+        "maxRemoved": 0
+      },
+      {
+        "k": 12,
+        "m": 8,
+        "Q": 32,
+        "R": 2097152,
+        "maxGapBound": 257,
+        "maxRemoved": 0
+      },
+      {
+        "k": 12,
+        "m": 12,
+        "Q": 32,
+        "R": 33554432,
+        "maxGapBound": 385,
+        "maxRemoved": 0
+      },
+      {
+        "k": 12,
+        "m": 20,
+        "Q": 32,
+        "R": 8589934592,
+        "maxGapBound": 641,
+        "maxRemoved": 0
+      },
+      {
+        "k": 14,
+        "m": 6,
+        "Q": 32,
+        "R": 2097152,
+        "maxGapBound": 193,
+        "maxRemoved": 0
+      },
+      {
+        "k": 14,
+        "m": 8,
+        "Q": 32,
+        "R": 8388608,
+        "maxGapBound": 257,
+        "maxRemoved": 0
+      },
+      {
+        "k": 14,
+        "m": 12,
+        "Q": 32,
+        "R": 134217728,
+        "maxGapBound": 385,
+        "maxRemoved": 0
+      },
+      {
+        "k": 14,
+        "m": 20,
+        "Q": 32,
+        "R": 34359738368,
+        "maxGapBound": 641,
+        "maxRemoved": 0
+      }
+    ]
+  }
+}

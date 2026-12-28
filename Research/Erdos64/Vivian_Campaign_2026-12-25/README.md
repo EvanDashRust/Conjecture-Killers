@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 378 bounds bounded-radius high-label access using projected near-cycle rank, and charges high signed connectors that miss powers to real near-cycle rank. Mabel’s conditional regional search has not reached an empty round. Unrestricted ceiling open.
+**Status: OPEN.** Pass 379 removes the low-degree restriction in the contact pairing and proves a linear projected near-cycle rank requirement at logarithmic offsets, under the cited incidence-group inputs. It also supplies disjoint equal-phase switch supports in the degree-integrable branch. Unrestricted ceiling open.
 
+- [Pass 379 degree-free contact pairing and near-rank density](Pass-379.md), [controls](Pass379Control.js), [results](Pass379Control.json).
 - [Pass 378 bounded-radius labels and near-cycle connector rank](Pass-378.md), [controls](Pass378Control.js), [results](Pass378Control.json).
 - [Pass 377 projected near-cycle complexity and high-width slots](Pass-377.md), [controls](Pass377Control.js), [results](Pass377Control.json), [nested-rank addendum](Pass-377-Addendum.md).
 - [Pass 376 near-cycle rank and protected deletion](Pass-376.md), [controls](Pass376Control.js), [results](Pass376Control.json).

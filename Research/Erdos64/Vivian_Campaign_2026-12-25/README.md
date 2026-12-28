@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 322 removes the separated-representative hypothesis throughout the chordless cubic branch using cycle-plus-triangles colouring; adds the arbitrary-degree contact-matching obstruction and exact extremal odd-carrier exchange. Mabel's new written density comparison 15e+28≤28n has a consistent independent global arithmetic audit; local certificates have not been fully replayed. Unrestricted proof and order ceiling remain open.
+**Status: OPEN.** Pass 323 excludes up to four odd incidence groups on arbitrary-degree 3-connected chordless longest cycles, and up to five at maximum degree five; classifies the sole four-omission bowtie and exact high-anchor parity matching obstruction. Mixed chord/exterior exchanges split into monochromatic blocks under safe representative selection. Unrestricted order ceiling and conjecture remain open.
 
+- [Pass 323 arbitrary-degree parity and mixed chord exchanges](Pass-323.md), [controls](Pass323Control.js), [results](Pass323Control.json).
 - [Pass 322 cubic representative closure, arbitrary-degree contact matching and extremal exchange](Pass-322.md), [controls](Pass322Control.js), [results](Pass322Control.json).
 - [Pass 321 physical parity exchange and separated odd-shore exclusion](Pass-321.md), [controls](Pass321Control.js), [results](Pass321Control.json).
 - [Pass 320 actual unrestricted minimum, local spectral concentration and exact savings test](Pass-320.md), [controls](Pass320Control.js), [results](Pass320Control.json).

@@ -1,0 +1,20 @@
+{
+  "group": {
+    "trials": 3600,
+    "zeroBoth": 3111,
+    "goodCenters": 0,
+    "badCenters": 4703,
+    "gateChecks": 15,
+    "oneColorChecks": 6322,
+    "oneColorGood": 15
+  },
+  "classes": {
+    "trials": 600,
+    "sitePairs": 41792,
+    "exactPairs": 2055,
+    "distinctClasses": 39737
+  },
+  "bridgeFan": {
+    "cases": 9411
+  }
+}

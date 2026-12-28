@@ -1,0 +1,6 @@
+All graph masks 33867 edge-insertion tests 251085
+Seven-site screen clear through supplied limit only
+Private opening fixtures 30 branch classifications 4
+Terminal path and fresh-cap comparisons 480
+Finite threshold checks 140 slope checks 29512
+No invocation of the outer regional search or claim of closure.

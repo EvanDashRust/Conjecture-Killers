@@ -1,5 +1,15 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## 28 December UTC · First departure in an unrestricted host
+
+Use [the first-departure test](first_departure.md) for the most recent finite bridge. Fix the relative ratio and the degree threshold independently. The first local departure from weak singleton coverage, bounded raw gaps or sparse distinct linkage has bounded order **even if the host violates both structural tests**. It may be a strictly smaller passing body. The bounded list then requires further exclusion, and a numerical through-order decision for an arbitrary first failure has **not** followed.
+
+The sequence of inputs matters. [The one-apex search](apex_region_search.md) and [finite folds](finite_apex_folds.md) supply constants. [Actual polynomial prices](absolute_prices.md) and [the linkage bound](persistent_linkage.md#a-computable-comparison-under-fixed-relative-gaps) cap every proper subtree of a first departure. Only then use [the arbitrary-degree proportional round](regional_rounds.md) at the **deduced** fixed slope for the last transition. No candidate order from that final round was used to set its own parameters. At an order-then-edge least failed singleton a strict lexicographic private subset replacement is impossible.
+
+Run `python -B check_first_departure.py` against [the receipt](check_first_departure.txt). [The reference scan](first_departure.py) returns a range-only result at a supplied limit. Its seven-vertex smoke test, synthetic classifications and differential checks do not instantiate a regional threshold. This is a written sufficient test with an inconclusive branch. There is no new Lean proof, verified counterexample or unrestricted resolution.
+
+For the next investigation, focus on irreducible **passing** first departures. A ratio failure there has bounded gaps in the children, while a linkage failure must have distinct high targets on every longest logical cycle. Determine whether the actual exterior, or the [Pass 384 contact restriction](https://github.com/EvanDashRust/Conjecture-Killers/blob/afedf6782b707f47edb0aad606cc260ec218e8e6/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-384.md) on banks with bounded collars, rules out such a private occurrence or forces a compatible replacement. That local span ceiling does not control the entire atom. Last reviewed main afedf67 through 384. Eastern 55ced8d and Clarence 83e9975 were unchanged. Preserve the distinction between the least failed body, the one-defect order, and the unrestricted minimum.
+
 ## 28 December UTC · Distinct high-degree targets survive a second cut
 
 Read [persistent linkage](persistent_linkage.md). This uses actual derivations with recursive weak intervals and the smaller-order test on **all ordinary bodies needed for fresh folds**. It applies structurally at a first failure but the large-M conclusion alone does not rule out one finite failure.

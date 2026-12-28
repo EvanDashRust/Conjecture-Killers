@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · A bounded first departure
+
+[The restart and dependency map](work/astra63/ViseHandoff.md) now starts with [a finite first-departure test](work/astra63/first_departure.md). The bounded occurrence may be a proper body which passes the weak singleton test. The complete closure screen has not been run. The unrestricted problem remains open. Independent controls and the reference scan are included. Reviewed through Vivian 384.
+
 ## 28 December UTC · Distinct high-degree access without a gap ratio
 
 [The current theorem and finite controls](work/astra63/persistent_linkage.md) require disjoint access to distinct high-degree sites even after a further deletion. The no-ratio threshold is noneffective. The bounded-gap statements have computable coefficients under their written inputs. See [the dependency and restart map](work/astra63/ViseHandoff.md). Reviewed through Vivian 383. The unrestricted proof and the independent uniform circumference ceiling remain open.

@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 391 bounds the initial price component of every nonbare slot except one in an entire opened rigid atom, without a relative gap or degree bound. Escaped tails must jump beyond the largest designated weak width; the unrestricted ceiling remains open.
+**Status: OPEN.** Pass 392 reduces the gap-free conditional true-price exponent from 76 to 58 using exact path exchanges and a physical fixed-unit ledger. It locates large gaps on minimal isometric exchange cycles. The unrestricted ceiling remains open.
 
+- [Pass 392 absolute gap origins and the physical expansion ledger](Pass-392.md), [controls](Pass392Control.js), [results](Pass392Control.json).
 - [Pass 391 one exceptional weak slot and absolute escape gaps](Pass-391.md), [controls](Pass391Control.js), [results](Pass391Control.json).
 - [Pass 390 signed local shift saturation and modular horizon](Pass-390.md), [controls](Pass390Control.js), [results](Pass390Control.json).
 - [Pass 389 thin exterior extremal signatures and ancestor horizon](Pass-389.md), [controls](Pass389Control.js), [results](Pass389Control.json).

@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 352 localizes a heavily repeated outside hub to bounded-price spokes and locally bare, switch-poor rim contacts. Mabel strengthens divergent-degree access. Unrestricted ceiling still open.
+**Status: OPEN.** Pass 353 extends Mabel's arbitrary-contact doubling-cover exclusion to one-unit truncated intervals with a quantitative defect budget. Unrestricted ceiling still open.
 
+- [Pass 353 near-doubling pair deficit and adaptive offset budget](Pass-353.md), [controls](Pass353Control.js), [results](Pass353Control.json).
 - [Pass 352 repeated-hub price and switch restrictions](Pass-352.md), [controls](Pass352Control.js), [results](Pass352Control.json).
 - [Pass 351 robust circumference bound and high-hub separator charge](Pass-351.md), [controls](Pass351Control.js), [results](Pass351Control.json).
 - [Pass 350 virtual three-contact stars from true pair menus](Pass-350.md), [controls](Pass350Control.js), [results](Pass350Control.json).

@@ -1,0 +1,16 @@
+{
+  "metrics": 3000,
+  "quartets": 112467,
+  "reconPairs": 52309,
+  "signedEdges": 6931,
+  "treePatterns": 3000,
+  "signedBounds": 3000,
+  "oneContact": 1989,
+  "netNegative": 2881,
+  "cycles": 18624,
+  "passingLists": 1183,
+  "two": 2387,
+  "three": 0,
+  "exactBand": 2789,
+  "status": "passed"
+}

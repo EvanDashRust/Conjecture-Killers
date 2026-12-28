@@ -1,0 +1,19 @@
+{
+  "largerGraphs": 85,
+  "largerCandidates": 8497,
+  "largerQualified": 216,
+  "internalCutImprovements": 177,
+  "testedGraphs": 202,
+  "rejectedGraphs": 18,
+  "circuitChecks": 314482,
+  "candidates": 20696,
+  "qualified": 1143,
+  "rootCases": 1143,
+  "localCutChecks": 1146,
+  "strongerCutCases": 0,
+  "strictGainCases": 0,
+  "childChecks": 1143,
+  "maxK": 2,
+  "trees": 2500,
+  "nodeChecks": 124491
+}

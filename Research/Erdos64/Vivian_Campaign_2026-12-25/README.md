@@ -2,7 +2,7 @@
 
 **Status: OPEN.** Pass 401 bounds simultaneous degree loss at every return-core joint, transfers the high-star path to a genuine cycle or terminal route, and forces high-centered ears and private single-slot-middle tripod supports. The unrestricted ceiling remains open.
 
-- [Pass 401 simultaneous lost-star folds and genuine high-centered ears](Pass-401.md), [controls](Pass401Control.js), [results](Pass401Control.json).
+- [Pass 401 simultaneous lost-star folds and genuine high-centered ears](Pass-401.md), [controls](Pass401Control.js), [results](Pass401Control.json), [adaptive tip addendum](Pass-401-Addendum.md), [addendum controls](Pass401AddendumControl.js), [receipts](Pass401AddendumControl.json).
 - [Pass 400 quadratic return cuts and high-degree star banks](Pass-400.md), [controls](Pass400Control.js), [results](Pass400Control.json).
 - [Pass 399 linear minima, aligned gap chambers and marked-core descent](Pass-399.md), [controls](Pass399Control.js), [results](Pass399Control.json).
 - [Pass 398 marked gap localization and unbounded physical tile absorption](Pass-398.md), [controls](Pass398Control.js), [results](Pass398Control.json).

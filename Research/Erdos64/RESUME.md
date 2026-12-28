@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Computable first-failure cutoff with exceptional degrees
+
+Read [the exceptional-degree result](work/astra63/exceptional_degree_cutoff.md) and [current dependencies](work/astra63/ViseClosure.md). The bounded-gap branch now permits any fixed number of unbounded degrees at one atom of largest logical order. One unbounded degree is allowed at maximum circumference. The computation is a termination proof with finite controls, with no evaluated empty round. The unrestricted problem remains open. Reviewed through Vivian 379.
+
 ## 28 December UTC · Sparse high-degree labels
 
 [The sparse-label theorem](work/astra63/sparse_apex_loss.md) gives a bounded-gap loss estimate with logarithmic cost for each exceptional vertex. At a fixed residual degree bound, a sparse exceptional set would need linearly many disjoint power openings of bounded logical length. [The restart](work/astra63/ViseHandoff.md) records the smaller-body comparison required on folds and the earlier dependencies. The constants here are unevaluated.

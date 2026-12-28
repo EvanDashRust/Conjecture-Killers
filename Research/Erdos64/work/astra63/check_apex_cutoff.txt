@@ -1,0 +1,5 @@
+Endpoint interval tests 46035
+Shared-variable direct comparisons 650, feasible 140 finite-cap rows 1224 mixed unbounded example (61, 61)
+Small two-contact graphs 33864 passing topology 4294 nested extensions by exactly one 255
+Scalar absorption controls 864
+Finite controls only. No successful empty round or Lean claim.

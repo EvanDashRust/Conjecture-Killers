@@ -1,5 +1,16 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## 28 December UTC · A computable cutoff allowing finitely many unbounded degrees
+
+[The exceptional-degree theorem](exceptional_degree_cutoff.md) is the current finite entry point. At fixed R, degree cap \(\Delta\) and exception budget h, a least two-lead singleton failure in the bounded-gap regime has a computable physical order cap if **one atom of largest logical order** becomes degree-bounded after deleting at most h sites. There is no residual connectivity hypothesis. For a single exception, an atom of largest **circumference** also suffices. Those two scales must stay distinct.
+
+1. [Extraction with bivalents](apex_region_cutoff.md) permits the free links to form a matching. [The local one-apex search](apex_region_search.md) needs neither the numerical boundary constant nor a slope. See [the audit](apex_cutoff_review.md).
+2. [Finite folds](finite_apex_folds.md) set the testing radius before any identifications. A group already supplying two contacts can gain at most one site **in total**. The license is the full smaller-order singleton condition. See [the review](finite_fold_review.md).
+3. [Effective logarithmic pricing](effective_log_price.md) bounds \(\log_2(2+P)\) by \(\Lambda(1+\log_2 b)+9rb/u\) for an arbitrary integer u, where b is the largest logical order. The last coefficient can be made small **after** the other constants have been computed. See [the numerical review](effective_price_review.md). This separates the unknown detour slope from the numerical feedback.
+4. Replay `python -B check_apex_cutoff.py` and `python -B check_effective_log.py` as in [the theorem](exceptional_degree_cutoff.md#review-and-reproducible-checks). No full empty round was run and there is no new Lean proof.
+
+The new result still leaves growing exceptional sets, the large-gap branch and actual finite coverage. [Vivian 379](https://github.com/EvanDashRust/Conjecture-Killers/blob/d6c0736b83698482c0a6cb6eeafdb78f0c3dc5db/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-379.md) requires linear projected rank at logarithmic offsets for growing real weak regions with sparse damage under its inputs. [Pass 378](https://github.com/EvanDashRust/Conjecture-Killers/blob/d6c0736b83698482c0a6cb6eeafdb78f0c3dc5db/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-378.md) treats the bounded-radius connectors, and [377](https://github.com/EvanDashRust/Conjecture-Killers/blob/d6c0736b83698482c0a6cb6eeafdb78f0c3dc5db/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-377.md) treats the protected circuit and wide-slot count. Projected near-cycle rank is not a bound on exact dyadic hits. Clarence and Eastern were unchanged.
+
 ## 28 December UTC · Paying for exceptional degrees at the actual opening
 
 [The sparse-label bound](sparse_apex_loss.md) applies in the bounded-relative-gap branch of a **least-order** failed weak singleton. Write n for the order of one opened logical atom, M for the largest logical circumference throughout the derivation. For **every** h-site set containing the incoming ends whose deletion leaves maximum degree at most a fixed \(\Delta\), we now have \(n=O_{\Delta,R}(1+h\log(2+M))\). No volume bound relative to the length of a rim is needed. This is a written estimate with unevaluated constants.

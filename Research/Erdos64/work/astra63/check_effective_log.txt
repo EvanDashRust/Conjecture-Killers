@@ -1,0 +1,5 @@
+band tests valid, blocked, valid single (66476, 223660, 19160)
+local width and sum checks 480
+harmonic and log checks 150
+height box corners 640
+antichain and price checks 560

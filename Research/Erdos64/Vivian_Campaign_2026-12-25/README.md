@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Mabel quantifies the complementary bounded-gap singleton branch conditional on a logical circumference cap M. Pass 363 uses folded power ears and a binary bank phase test on actual clean multi-contact regions without an interval hypothesis. Unrestricted ceiling remains open.
+**Status: OPEN.** Mabel's bounded-gap case needs a logical circumference cap. Pass 364 transfers pinned deletion irreducibility to all opened atoms, giving owner merge hierarchies and exclusive high-contact structure. Unrestricted ceiling remains open.
 
+- [Pass 364 logical irreducibility and owner merge hierarchy](Pass-364.md), [controls](Pass364Control.js), [results](Pass364Control.json).
 - [Pass 363 folded power ears and binary phase banks](Pass-363.md), [controls](Pass363Control.js), [results](Pass363Control.json).
 - [Pass 362 exact optional spectrum and phase-contact obstruction](Pass-362.md), [controls](Pass362Control.js), [results](Pass362Control.json).
 - [Pass 361 all-private geodesic span and price tightness](Pass-361.md), [controls](Pass361Control.js), [results](Pass361Control.json).

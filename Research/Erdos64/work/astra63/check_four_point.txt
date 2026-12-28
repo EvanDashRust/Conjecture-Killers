@@ -1,0 +1,4 @@
+Labelled support records = 444
+One path per maximum vs two linkages = 323/444
+Two paths per maximum vs four linkages = 444/444
+Bare 10-cycle with one heavy antipodal chord passes for D=2^4..2^40

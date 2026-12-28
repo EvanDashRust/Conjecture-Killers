@@ -1,0 +1,9 @@
+integer controls {'bands': 30993, 'power tests': 104}
+order 1 {'L': 1, 'branches': 8}
+order 2 {'L': 1, 'branches': 88}
+order 3 {'L': 2, 'branches': 984}
+order 4 {'L': 3, 'branches': 5928, 'G': 9, 'joins': 7, 'largest F': 2}
+order 5 {'L': 8, 'branches': 51440, 'G': 217, 'joins': 58, 'largest F': 3}
+order 6 {'L': 19, 'branches': 342228, 'G': 9327, 'joins': 417, 'largest F': 4}
+branch tests 400676
+parity tests 482

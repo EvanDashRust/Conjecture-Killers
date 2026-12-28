@@ -1,5 +1,7 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+**28 December UTC · Joint exterior bound.** [Simultaneous deletion](work/astra63/connected_exterior.md) forces a large induced cycle or a large distance in a connected physical exterior of many wide slots. [Restart and outstanding dependencies](work/astra63/ViseHandoff.md). The unrestricted conjecture remains unresolved here.
+
 ## 28 December UTC · Degree-free linear loss at J equal to one
 
 [Proof and second route](work/astra63/arbitrary_bare_loss.md) · [forbidden terminal mask](work/astra63/live_path.md) · [restart](work/astra63/ViseHandoff.md#restart-at-the-arbitrary-degree-count). The lower bound on bare-only sites does not yet contradict the requirements on them.

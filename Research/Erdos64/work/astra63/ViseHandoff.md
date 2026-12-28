@@ -1,5 +1,11 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## Connected remainders, 28 December UTC
+
+Start at [the simultaneous exterior theorem](connected_exterior.md). Delete any set of wide interval slots at once. If their unit remainder stays connected it must contain a large induced cycle or a large distance between some deleted ends. The bound is independent of the number of deleted slots. The new proof needs [branch pairing](branch_pair_cost.md), the earlier one-defect detour inequalities and true independent circuits. The [metric lemma](four_point_linkage.md) is separate. Run `python -B check_exterior_join.py` and `python -B check_four_point.py` against the corresponding receipts. The former independently minimizes parity cost through order six. Neither is an exhaustive proof of a ceiling.
+
+The next obstruction is the disconnected remainder. Project each of its components to a vertex with the actual turn menus. A simple projected cycle has one independent turn per component, but repeated turns in a closed walk cannot be priced that way. Keep the entirely bare case and interval coverage as separate problems. Rechecked [Vivian 339](https://github.com/EvanDashRust/Conjecture-Killers/blob/057108a8f74910b5d3d6bbd54d893cdc64088e8e/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-339.md), Eastern 55ced8d and Clarence 83e9975.
+
 ## Restart at the arbitrary-degree count
 
 Use [the linear proof](arbitrary_bare_loss.md), [seven-interval calculation](disjoint_rails_loss.md#seven-intervals), [rooting](root_forest_loss.md#rooting-without-losing-a-vertex), [independent proof](bare_count_all.md) and [current dependencies](ViseClosure.md#degree-free-linear-count-and-a-failed-numerical-menu). Run `python -B check_bare_source.py`. For the residual mask run `python -B check_live_path.py` and `python -B replay_live_path.py` as in [the projection](live_path.md). Next address the required bare sites jointly with [Vivian 338](https://github.com/EvanDashRust/Conjecture-Killers/blob/d6a426427992f4b47d2bf72aaf1851514ff4450d/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-338.md) and the rational finite tests.

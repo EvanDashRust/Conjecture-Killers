@@ -1,5 +1,16 @@
 # Operation Vise · live proof dependencies
 
+## Deleting many slots together
+
+**28 December UTC.** For a nonempty set F of slots with integer intervals \([l_e,u_e]\), \(u_e-2l_e\ge1\), put \(W=\min_F(u_e-l_e)\). Suppose their simultaneous deletion in an opened rigid body below N leaves a connected **physical** remainder L. Then [the parity argument](connected_exterior.md) proves at least one of the following.
+
+* Some deleted pair has a gap at least \(u_e-l_e+2\) between consecutive return lengths using only L. This forces an induced cycle of length at least \(W+4\) there.
+* Some deleted pair has distance above \(W/3\) in L.
+
+The proof uses [a branch matching bound](branch_pair_cost.md) with the earlier detour comparisons. It allows all degrees and includes the two original ports in the charge. It applies even if each individual link could have used other deleted links to pay its own outside cost. [The four-site metric inequality](four_point_linkage.md) supplies a separate two-link obstruction in a 2-connected light subgraph without a minimum-order license.
+
+This rules out many links supporting each other exclusively when the remainder stays connected. A disconnected remainder has no such immediate parity join. Neither a passing interval nor control of prices outside it is automatic. [Vivian 339](https://github.com/EvanDashRust/Conjecture-Killers/blob/057108a8f74910b5d3d6bbd54d893cdc64088e8e/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-339.md) gives additional barriers at roots and two tight cycles. Its excess threshold and the width here are different parameters.
+
 ## Degree-free linear count and a failed numerical menu
 
 **28 December UTC.** At \(J=1\), [the forest and seven-circuit proof](arbitrary_bare_loss.md) gives \(n\le C|S|\) at **arbitrary logical degree**, with S consisting of bare-only and low-degree sites. A second proof uses [a transition separator](bare_count_all.md). C is uniform over all positive integral excesses. The new result supersedes the weaker degree restrictions and logarithmic bound for this application. [Vivian 338](https://github.com/EvanDashRust/Conjecture-Killers/blob/d6a426427992f4b47d2bf72aaf1851514ff4450d/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-338.md) complements this by extracting real shores via weighted cuts. It remains to rule out a graph with many bare-only sites, including an entirely bare atom.

@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Terminal prices and the two-slot cut test
+
+[Coverage or an early gap](work/astra63/double_cut_coverage.md) needs neither a prescribed proportional margin nor a missing terminal target. The [separate omission test](work/astra63/slot_omission.md) and linked comparisons cover individual edge choices. See the [live dependencies](work/astra63/ViseHandoff.md) for the stronger no-hit assumptions and open cases. Synchronized through Vivian 368.
+
 ## 28 December UTC · Sparse high labels and the remaining low region
 
 [Two-step domination](work/astra63/two_step_domination.md) forces linearly many sites beyond distance two from any sublinear set of hub labels covering the losses. [Rank](work/astra63/sparse_label_rank.md) and [private approaches](work/astra63/signed_arm_access.md) use a price-independent projection. See the [handoff](work/astra63/ViseHandoff.md) for dependencies and the open cutoff. Vivian 367 now uses the every-slot theorem.

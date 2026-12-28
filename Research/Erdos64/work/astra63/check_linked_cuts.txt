@@ -1,0 +1,4 @@
+33 four-contact rows, 24 with a bad pair
+1324 directional passage lifts
+38 admissible turn matrices
+32748 simultaneous shift rows

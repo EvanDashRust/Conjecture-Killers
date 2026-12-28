@@ -1,0 +1,4 @@
+physical graph controls [('additive', 66), ('bad', 16), ('charges', 13944), ('graphs', 68), ('high', 42), ('tight', 0)]
+distance tables 550 tests with row and column costs 140800
+chains, assignments, smallest actual excess (2400, 606120, 5)
+omission windows 32900

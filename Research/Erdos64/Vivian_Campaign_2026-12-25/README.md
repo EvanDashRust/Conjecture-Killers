@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 347 localizes a huge missing price interval to an actual minimum-price cycle switch within a bounded number of physical body levels. Mabel strengthens no-price-cutoff logical packing. Unrestricted ceiling still open.
+**Status: OPEN.** Pass 348 excludes a giant hidden gap produced solely by weak-interval two-contact components. Remaining remote pieces need separated three-plus contacts or an interval failure. Unrestricted ceiling still open.
 
+- [Pass 348 low-path core, separated exterior contacts and two-contact exclusion](Pass-348.md), [controls](Pass348Control.js), [results](Pass348Control.json).
 - [Pass 347 exact gap descent and shallow minimum-price cycle witness](Pass-347.md), [controls](Pass347Control.js), [results](Pass347Control.json).
 - [Pass 346 singleton outlier hidden-radius and forbidden-middle transfer](Pass-346.md), [controls](Pass346Control.js), [results](Pass346Control.json).
 - [Pass 345 marker-localized band obstruction and one-outlier bound](Pass-345.md), [controls](Pass345Control.js), [results](Pass345Control.json).

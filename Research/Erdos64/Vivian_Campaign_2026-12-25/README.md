@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Mabel gives a compatible return at distant physical exits. Pass 362 computes the exact optional-return spectrum for every disjoint bank by interval scheduling and bounds clean tree contact mass by the actual next-power headroom. Unrestricted ceiling remains open.
+**Status: OPEN.** Mabel quantifies the complementary bounded-gap singleton branch conditional on a logical circumference cap M. Pass 363 uses folded power ears and a binary bank phase test on actual clean multi-contact regions without an interval hypothesis. Unrestricted ceiling remains open.
 
+- [Pass 363 folded power ears and binary phase banks](Pass-363.md), [controls](Pass363Control.js), [results](Pass363Control.json).
 - [Pass 362 exact optional spectrum and phase-contact obstruction](Pass-362.md), [controls](Pass362Control.js), [results](Pass362Control.json).
 - [Pass 361 all-private geodesic span and price tightness](Pass-361.md), [controls](Pass361Control.js), [results](Pass361Control.json).
 - [Pass 360 unbounded-span banks, optional returns and physical price concentration](Pass-360.md), [controls](Pass360Control.js), [results](Pass360Control.json).

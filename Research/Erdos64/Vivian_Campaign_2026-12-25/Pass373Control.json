@@ -1,0 +1,15 @@
+{
+  "hullCases": 265356,
+  "hardWorstCases": 3276,
+  "fringeChecks": 9828,
+  "dominanceCases": 34515,
+  "activeChecks": 15924,
+  "bareChecks": 18591,
+  "equalityEdgeCases": 126,
+  "matchings3": 24,
+  "matchings4": 0,
+  "phaseVectors": 2004,
+  "phaseMatches": 0,
+  "illustrativeIntervalOnlySurvives": true,
+  "triangleCollars8CycleValidated": true
+}

@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 353 extends Mabel's arbitrary-contact doubling-cover exclusion to one-unit truncated intervals with a quantitative defect budget. Unrestricted ceiling still open.
+**Status: OPEN.** Pass 354 transfers smaller two-lead weak intervals to genuine two-contact pieces and small terminal trees, classifying the four-contact deficit and treating disjoint five-contact splits. Unrestricted ceiling still open.
 
+- [Pass 354 smaller physical bodies and terminal-tree pair availability](Pass-354.md), [controls](Pass354Control.js), [results](Pass354Control.json).
 - [Pass 353 near-doubling pair deficit and adaptive offset budget](Pass-353.md), [controls](Pass353Control.js), [results](Pass353Control.json).
 - [Pass 352 repeated-hub price and switch restrictions](Pass-352.md), [controls](Pass352Control.js), [results](Pass352Control.json).
 - [Pass 351 robust circumference bound and high-hub separator charge](Pass-351.md), [controls](Pass351Control.js), [results](Pass351Control.json).

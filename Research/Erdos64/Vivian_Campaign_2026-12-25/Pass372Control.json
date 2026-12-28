@@ -1,0 +1,25 @@
+{
+  "hullTests": 2500,
+  "accepts": 1807,
+  "shiftControlCount": 52295,
+  "pairTests": 6000,
+  "tripleTests": 6000,
+  "illustrative": {
+    "B": 60,
+    "J": 137,
+    "g": 2,
+    "H": 82201,
+    "P0": 21256,
+    "K": 10630,
+    "T1": 261,
+    "T2": 122,
+    "a": 12288,
+    "b": 35206,
+    "menuSize": 11594,
+    "oldE1": -12282,
+    "oldE2": 10632,
+    "passes": true,
+    "verifiedRegionalBound": false
+  },
+  "contextTests": 2000
+}

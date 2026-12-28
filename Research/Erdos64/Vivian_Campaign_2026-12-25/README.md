@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 319 gives arbitrary-seed exact power-ear generation and a longest-cycle odd-shore parity budget; an explicit weighted countercontrol delineates the missing full-star/longest-cycle conditions. Pass 318 conditional unrestricted count-spectrum ceiling remains. Uniform spectral count and actual dyadic closure open. Eastern written 1448/775; full Lean 17/9.
+**Status: OPEN.** Pass 320 localizes the spectral ceiling to edge-anchored one-ear, two-ear and independent replacement families on one longest cycle of the actual unrestricted minimum, with direct DFS transfer and exact dyadic savings test. Adequate local spectrum control still open. Pass 319 power-ear grammar and odd-shore parity remain available. Mabel's unified owner front is open; Eastern full Lean 17/9.
 
+- [Pass 320 actual unrestricted minimum, local spectral concentration and exact savings test](Pass-320.md), [controls](Pass320Control.js), [results](Pass320Control.json).
 - [Pass 319 power-ear generation and odd-shore budget](Pass-319.md), [controls](Pass319Control.js), [results](Pass319Control.json), [matching control](Pass319MatchingControl.js).
 - [Pass 318 addendum: every carrier supplies a power-price ear](Pass-318-Addendum.md), [controls](Pass318AddendumControl.js), [results](Pass318AddendumControl.json).
 - [Pass 318 arbitrary-degree circumference and conditional unrestricted count-spectrum ceiling](Pass-318.md), [controls](Pass318Control.js), [results](Pass318Control.json).

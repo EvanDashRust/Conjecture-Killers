@@ -1,5 +1,9 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## Restart at the signed cost gap
+
+Read [the bare-only count](bare_terminal_count.md), [the two-lead criterion](two_lead_test.md), [the open issue](ViseClosure.md#counting-sites-with-no-heavy-incidence) and [Vivian 337](https://github.com/EvanDashRust/Conjecture-Killers/blob/0783a08998c1d2454e681a72ed1ba48109a78d02/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-337.md). Run `python -B check_bare_count.py` for the path and flow controls. Pending are the actual bare skeleton and incomplete finite catalogue tests.
+
 ## Restart with the two-lead test
 
 Use [one requested chain per body](two_lead_test.md), [the order conditions](order_free_replacement.md), [the audit](physical_grammar_audit.md) and [the live dependencies](ViseClosure.md#order-and-singleton-relaxations). Run `python -B check_realized_grammar.py`. The check does not supply a proved B. The next direction is structural use of the signed circuit test in [Vivian 337](https://github.com/EvanDashRust/Conjecture-Killers/blob/0783a08998c1d2454e681a72ed1ba48109a78d02/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-337.md). The other two branch heads remain 55ced8d and 83e9975.

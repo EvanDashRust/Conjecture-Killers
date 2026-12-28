@@ -1,5 +1,9 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+## 28 December UTC · Signed cost and admissible paths
+
+[Endpoint and entropy proof](work/astra63/bare_terminal_count.md) · [scope](work/astra63/ViseClosure.md#counting-sites-with-no-heavy-incidence). The signed cost is at least three. The bare-only site count remains uncontrolled from above.
+
 ## 28 December UTC · Order and two-lead variants
 
 [Two-lead criterion](work/astra63/two_lead_test.md) · [larger replacements](work/astra63/order_free_replacement.md) · [audit](work/astra63/physical_grammar_audit.md) · [restart](work/astra63/ViseHandoff.md#restart-with-the-two-lead-test). No unrestricted result follows from the small trials alone.

@@ -1,0 +1,4 @@
+Five-site edge colorings including absent edges 59049
+{'graphs': 3570, 'cyclic': 780, 'active_hubs': 245, 'paths': 52640}
+Tree-plus-chord inputs 2500
+{'graphs': 621, 'cyclic': 96, 'active_hubs': 626, 'paths': 52676, 'full_flow_checks': 621}

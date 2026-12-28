@@ -1,0 +1,15 @@
+{
+  "rows": 6000,
+  "gapChecks": 66385,
+  "cheap": 11187,
+  "bad": 1000,
+  "markLocalization": 6,
+  "seedCost": 528,
+  "explicit": 1500,
+  "graphs": 870,
+  "pairs": 13420,
+  "branches": 13360,
+  "physicalMarks": 13660,
+  "ledger": 8470,
+  "note": "Synthetic menu arithmetic, small actual graph block-chain checks, and marked-count arithmetic only; not Lean or an unrestricted ceiling."
+}

@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 375 forces physical near-dyadic cycles on whole three-defect returns, with a precise narrow-width exception, and constrains multiple actual incidence directions at a single spare. Unrestricted ceiling remains open.
+**Status: OPEN.** Mabel gives a terminating conditional regional test at fixed degree and gap ratio. Pass 376 forces independent physical near-cycle rank, using deletions that preserve a real terminal route, and charges this rank down nested bodies. No unrestricted ceiling or completed empty round.
 
+- [Pass 376 near-cycle rank and protected deletion](Pass-376.md), [controls](Pass376Control.js), [results](Pass376Control.json).
 - [Pass 375 whole-return near-cycle phase and prescribed incidences](Pass-375.md), [controls](Pass375Control.js), [results](Pass375Control.json).
 - [Pass 374 marked-block early gap and exterior signed cost](Pass-374.md), [controls](Pass374Control.js), [results](Pass374Control.json).
 - [Pass 373 complete hard-collar K4 exclusion](Pass-373.md), [controls](Pass373Control.js), [results](Pass373Control.json).

@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 345 proves a marker-localized weak band obstruction and a finite width bound except one outlier at fixed true-top logical order. Mabel proves arbitrary-degree weak width tightness by number. Unrestricted ceiling open.
+**Status: OPEN.** Pass 346 shows that a single wide outlier forces a different hidden large-radius slot and a giant missing price interval. Unrestricted ceiling still open.
 
+- [Pass 346 singleton outlier hidden-radius and forbidden-middle transfer](Pass-346.md), [controls](Pass346Control.js), [results](Pass346Control.json).
 - [Pass 345 marker-localized band obstruction and one-outlier bound](Pass-345.md), [controls](Pass345Control.js), [results](Pass345Control.json).
 - [Pass 344 intrinsic metric-volume and localized exterior tests](Pass-344.md), [controls](Pass344Control.js), [results](Pass344Control.json).
 - [Pass 343 circumference-only band additivity and simultaneous obligations](Pass-343.md), [controls](Pass343Control.js), [results](Pass343Control.json).

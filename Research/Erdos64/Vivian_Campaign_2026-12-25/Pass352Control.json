@@ -1,0 +1,11 @@
+{
+  "bins": 5000,
+  "admittedPairs": 6148,
+  "quadruples": 153,
+  "forbiddenPatterns": 0,
+  "contactScans": 1546,
+  "exactHits": 1476,
+  "unitChecks": 3119,
+  "stepTwoChecks": 2935,
+  "status": "passed"
+}

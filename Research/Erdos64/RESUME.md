@@ -1,5 +1,7 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+**Sprint checkpoint, 28 December UTC.** [Current handoff](work/astra63/ViseHandoff.md) and [the finite band witness extractor](work/astra63/dense_vacated_band.md#a-finite-witness-extractor) include the finite and growing-order gaps. The unrestricted conjecture remains unresolved here.
+
 **28 December UTC, unified sprint.** Read [the current dependencies](work/astra63/ViseHandoff.md), [the universal local switch](work/astra63/vacated_degree.md) and [dense nested closure](work/astra63/dense_vacated_band.md) with Vivian through 404. The sparse and long-resource branches and the arbitrary finite minimum remain open.
 
 **28 December UTC, exact differences.** [The handoff](work/astra63/ViseHandoff.md) covers two-difference cancellation, single-label rerooting and complementary exterior comparisons. No unrestricted conclusion.

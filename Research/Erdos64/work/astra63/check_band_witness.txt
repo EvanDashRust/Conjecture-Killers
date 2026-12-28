@@ -1,0 +1,3 @@
+instances 2700 witnesses 703 multi-module 695 inconclusive 1997
+Small independent group-sum controls 1500
+Synthetic prices only. Every reported hit reconstructed from original layouts.

@@ -1,5 +1,9 @@
 # Operation Vise · live proof dependencies
 
+## Sprint checkpoint · 28 December UTC
+
+Start with [the local degree argument](vacated_degree.md), [nested band closure and the witness extractor](dense_vacated_band.md#a-finite-witness-extractor), then [the finite minimum fork](first_departure.md). The extractor returns original layout indices and exact dyadic prices on success. It reconstructs 703 hits on 2,700 synthetic inputs, with 1,500 small independent group-sum checks. It does not check physical independence. Ten sprint controls now have receipts. The next implication needed is to produce sufficiently many independently closable sections in the sparse or long-resource cases, or to force a finite descent in the remaining exterior obstruction.
+
 ## 28 December UTC · Forced change at every high vacated site and dense nested closure
 
 [The local degree theorem](vacated_degree.md) covers every clean off-track site of logical degree at least 163 under its actual layout and completion hypotheses, without shortest tracks. Its proof combines rerooting, the tree comparison, mixed trees, [internal bottlenecks](internal_bottleneck.md) and [the singleton component check](component_singleton.md). [Progression absorption](progression_absorption.md) gives a target test when the outside gaps fit.

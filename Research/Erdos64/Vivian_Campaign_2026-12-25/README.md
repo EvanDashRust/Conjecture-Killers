@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 338 halves the leading first-failure price cap independently of the omitted marker, gives a laminar dual tree and physical small-shore supply. Mabel strengthens circuit margins and bare-site counts. Unrestricted ceiling still open.
+**Status: OPEN.** Pass 339 gives rooted expensive-slot bridge barriers, private exterior-label supply, and exact dyadic tight-cycle overlap laws. The unrestricted ceiling remains open.
 
+- [Pass 339 expensive-slot barriers and exact tight-cycle scales](Pass-339.md), [controls](Pass339Control.js), [results](Pass339Control.json).
 - [Pass 338 marker-independent dual budget and physical shore supply](Pass-338.md), [controls](Pass338Control.js), [results](Pass338Control.json).
 - [Pass 337 singleton replacement and signed T-join gate](Pass-337.md), [controls](Pass337Control.js), [results](Pass337Control.json).
 - [Pass 336 geodesic nonbare forests and local-color decomposition](Pass-336.md), [controls](Pass336Control.js), [results](Pass336Control.json).

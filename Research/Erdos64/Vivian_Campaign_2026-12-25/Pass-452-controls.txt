@@ -1,0 +1,1 @@
+{"paidArithmetic":10000,"reversedBody":9375,"chordControls":3000,"cutControls":10000,"foldCases":1500,"status":"passed"}

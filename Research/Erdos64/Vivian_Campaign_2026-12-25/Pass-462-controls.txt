@@ -1,0 +1,11 @@
+{
+  "menuCases": 3500,
+  "integerIntervalValues": 87668,
+  "qualifyingPackCases": 10000,
+  "bandTests": 299999,
+  "sameBandTests": 1063,
+  "distinctBandTests": 763,
+  "graphCases": 1500,
+  "edgePathChecks": 11161,
+  "note": "Synthetic integer arithmetic and finite graph wiring controls, not a verification of Mabel's vanishing-gaps proof or the signed comparison."
+}

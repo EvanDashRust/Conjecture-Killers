@@ -1,8 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 429 extends the extreme-price direct-chord exclusion to dense banks of genuine private ears of polylogarithmic logical length. It pays for same-side splices when links hit rung interiors and generalizes the light-pair projection to true dyadic price increments. Longer excursions and exceptional intersite gaps remain open.
+**Status: OPEN.** Pass 429 extends extreme-price exclusion to genuine private path ears, even at paired superpolylogarithmic length/density scales. Mabel's new total-gap theorem removes the individual bound from large geodesics and controls the small-diameter case under any fixed moment above one. The first-moment-only case and unrestricted ceiling remain open.
 
-- [Pass 429 extreme-price short path-ear exclusion](Pass-429.md), [controls](Pass429PathRungControl.js), [receipt](Pass429PathRungControlResults.json).
+- [Pass 429 extreme-price short path-ear exclusion](Pass-429.md), [controls](Pass429PathRungControl.js), [receipt](Pass429PathRungControlResults.json). [Simultaneous scale rescaling](Pass-429-Addendum.md).
 - [Pass 428 independent full palettes and additive capture](Pass-428.md), [controls](Pass428PaletteControl.js), [receipt](Pass428PaletteControlResults.json). [All-pair independent palettes and Mabel's bounded-gap advance](Pass-428-Addendum.md).
 - [Pass 427 arbitrary-permutation routing and local path rungs](Pass-427.md), [independent topology control](Pass427PermutationRouting.js), [receipt](Pass427PermutationRoutingResults.json).
 - [Pass 426 all-length shared-label return exclusion](Pass-426.md), [controls](Pass426Control.js), [receipt](Pass426Control.json), [superlog clean blocks and private layout budget](Pass-426-Addendum.md).

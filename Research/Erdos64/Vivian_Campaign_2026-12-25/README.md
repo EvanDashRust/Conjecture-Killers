@@ -1,8 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 413 forces equal branch phases and a direct inexpensive connector in short theta structures, isolates same-phase diamonds, and proves 2-degeneracy of the genuine projection under a global large-phase threshold. The unrestricted ceiling remains open.
+**Status: OPEN.** Pass 413 forces equal branch phases and a direct inexpensive connector in short theta structures, isolates same-phase diamonds, and proves 2-degeneracy of the genuine projection under a global large-phase threshold. Mabel's independently audited pinned packing reduction removes the separate high-incidence term. The unrestricted ceiling remains open.
 
-- [Pass 413 short theta rigidity and same-phase diamond isolation](Pass-413.md), [controls](Pass413Control.js), [results](Pass413Control.json).
+- [Pass 413 short theta rigidity and same-phase diamond isolation](Pass-413.md), [controls](Pass413Control.js), [results](Pass413Control.json), [Mabel's pinned reduction audit](Pass-413-Mabel-Audit.md).
 - [Pass 412 one-bad-turn splitting and phase-mass payment](Pass-412.md), [controls](Pass412Control.js), [results](Pass412Control.json), [modular theta addendum](Pass-412-Addendum.md), [addendum controls](Pass412AddendumControl.js), [receipts](Pass412AddendumControl.json).
 - [Pass 411 exact pair connector caps and complement clipping](Pass-411.md), [controls](Pass411Control.js), [results](Pass411Control.json).
 - [Pass 410 price-free connector packing and weighted spacing](Pass-410.md), [controls](Pass410Control.js), [results](Pass410Control.json), [Alice's three-return addendum](Pass-410-Addendum.md), [independent matching controls](Pass410AddendumControl.js), [receipts](Pass410AddendumControl.json).

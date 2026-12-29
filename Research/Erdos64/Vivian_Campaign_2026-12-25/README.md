@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 426 uses Mabel's new one-apex signed growth to remove the long shared-label access exception in the enlarged heavy-window setting. Whole-resource folds, same-side price charging and widened signed packets exclude dense distant contacts at all lengths under the stated written inputs. Local window closure and the unrestricted ceiling remain open.
+**Status: OPEN.** Mabel excluded dense expensive direct-chord windows and then obtained flexible four-port sites and many-label signed growth. Pass 427 proves a finite multi-source routing theorem for arbitrary rung permutations, a simultaneous charge for long external links, and conditional clean-window closure for genuine path rungs. Short external links, same-window access, and the unrestricted ceiling remain open.
 
+- [Pass 427 arbitrary-permutation routing and local path rungs](Pass-427.md), [independent topology control](Pass427PermutationRouting.js), [receipt](Pass427PermutationRoutingResults.json).
 - [Pass 426 all-length shared-label return exclusion](Pass-426.md), [controls](Pass426Control.js), [receipt](Pass426Control.json), [superlog clean blocks and private layout budget](Pass-426-Addendum.md).
 - [Pass 425 local long-ear tails and separate persistent cores](Pass-425.md), [controls](Pass425Control.js), [receipt](Pass425Control.json), [two-contact pocket test](Pass-425-Addendum.md).
 - [Pass 424 laminar heavy-window reassembly and larger-scale separator](Pass-424.md), [controls](Pass424Control.js), [receipt](Pass424Control.json).

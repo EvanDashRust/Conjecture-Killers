@@ -1,0 +1,15 @@
+tested exits Y 2
+tested exits Z 2
+tested exits W 2
+tested exits L 2
+tested exits B 4
+tested exits Q 1
+tested exits U 1
+tested exits I 1
+tested exits D 1
+new parallel test complete
+macro Counter({1: 7469, 2: 5023, 0: 2623, 3: 2360, 4: 1164, 5: 873, 6: 582, 7: 194}) [('L0507', 'T'), ('L0510', 'T'), ('T', 'Y1214'), ('Y1213', 'p', 'p', 'p', 't')]
+one old macro Counter({0: 2451, 1: 1164, 2: 194, 3: 97}) [('Y1213', 'p', 'p', 'p', 't')]
+macro pivot Counter({0: 172}) []
+14 29
+Counter({'candidates': 1365, 'TPP': 5}) 0

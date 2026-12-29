@@ -1,5 +1,15 @@
 # Operation Vise · 29 December 2026 UTC
 
+## Overlapping short cycles and triangle connections
+
+The [seven-type theorem](covered_seven.md) closes the original seven pieces of [the 3- and 5-cycle classification](six_clusters.md) with up to two holes and the stated restrictions on triangle seams. In particular it applies to subcubic graphs covered by triangles and pentagons with at most two bivalents, all others cubic, when no edge joins disjoint triangles. The proof uses [two holes in mixed coverage](covered_mixed_holes.md), [R4 and R6](covered_r46.md), [local tables](check_cover_seven.txt) and a [separate review](covered_seven_review.md).
+
+* [Mixed links](mixed_links.md) allow direct and suspended links on pentagons. [Three-port triangles](three_port_links.md) and [their two-hole version](three_port_holes.md) give the [linear contact restriction](pentagon_contact_loss.md), allowing triangle adjacencies. [Diagonal chains](diagonal_chains.md), [nonisolated chains](nonisolated_chains.md) and [the mixed quotient](mixed_chains.md) handle specified longer links.
+* [Identifying seams](identified_seams.md) gives a strictly smaller minimum-degree-three candidate in the absence of a physical hit for a triangle and pentagon factor with at most one pentagon contact per triangle and at least two triangle contacts per pentagon, including certain exceptions specified there.
+* For seven-cycles see [two holes and a simple quotient](heptagon_path.md), [internal chords in the cubic case](chorded_heptagons.md) and [arbitrary parallel seams on induced heptagons](heptagon_parallel.md).
+
+The local calculations were reproduced with the adjacent Python programs. None asserts that such a cover always exists. For the [interval argument](bounded_interval_packing.md), [checks](check_bounded_interval_packing.py) exercise short-cycle equivalence, deletion, genuine simultaneous lifts and the parity cut on [finite examples](check_bounded_interval_packing.txt). These checks do not verify compactness.
+
 ## Every fixed lower threshold admits a linear number of bounded physical cycles
 
 [The interval packing proof](bounded_interval_packing.md) gives constants \(K_L,C_L\) at each fixed L. In any actual dyadic-free 2-connected G of order at most N, **every** set Z containing the original deficient sites and hitting all cycles of lengths in \([L,K_L]\) has \(C_L(1+|Z|)\ge n\). This excludes the sparse maximum count alternative at fixed L in [Vivian 444](https://github.com/EvanDashRust/Conjecture-Killers/blob/017a8eec/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-444.md) in the growing-order regime. It uses [Vivian 442 §3](https://github.com/EvanDashRust/Conjecture-Killers/blob/5a3924ae/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-442.md#3-a-vertex-rooted-no-raw-law-for-finite-blocks) on direct unit decorations. The projection uses actual disjoint physical trees, with selected two-price passages kept entirely outside those trees except for their tips. This is a written argument with the cited dependencies. The constants do not control the relative size of different bands.

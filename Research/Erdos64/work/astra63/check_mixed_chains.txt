@@ -1,0 +1,4 @@
+Small tests passed
+Suffix intervals 180508
+Middle intervals 420
+All checks passed

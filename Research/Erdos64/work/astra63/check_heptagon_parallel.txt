@@ -1,0 +1,9 @@
+States 1596
+Discard 445
+Discard 247
+Discard 123
+Discard 49
+Discard 31
+Discard 14
+Discard 0
+Surviving 687 initial survives True

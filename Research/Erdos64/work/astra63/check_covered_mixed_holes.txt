@@ -1,0 +1,12 @@
+T live normal pairs after one hole, at least 1
+R5 live normal pairs after one hole, at least 1
+P live normal pairs after one hole, at least 3
+X live normal pairs after one hole, at least 2
+Y live normal pairs after one hole, at least 4
+Z live normal pairs after one hole, at least 4
+W live normal pairs after one hole, at least 10
+L live normal pairs after one hole, at least 6
+B live normal pairs after one hole, at least 8
+joint short choices 112
+best slack, lower, upper [((10, 12, 34), 4), ((14, 10, 34), 8), ((18, 8, 34), 4), ((19, 10, 39), 8), ((20, 10, 40), 24), ((21, 9, 39), 8), ((22, 9, 40), 24), ((23, 8, 39), 16), ((24, 8, 40), 16)]
+index checks [('ends at X', 15274), ('joint section', 8311), ('rotation', 6658), ('separated', 8416), ('words', 13622)]

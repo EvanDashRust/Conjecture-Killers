@@ -1,0 +1,11 @@
+Three-site row (5, 6, 7, 8, 9, 10, 11, 13, 14)
+Two-site row (5, 6, 8, 9, 10, 11, 12, 13, 14, 15)
+Two-site row (5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16)
+Collision chain (4, 5, 6, 7, 8, 9)
+Four-site row (7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18)
+Truncated row (5, 6, 8, 9, 10, 11, 12, 13)
+Twin sockets (3, 4, 10, 11, 12, 13, 14)
+Small twin rows 99136
+Possible-miss inequalities 1152
+Middle interval checks 196
+All checks passed

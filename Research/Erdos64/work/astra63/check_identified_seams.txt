@@ -1,0 +1,3 @@
+Local deficits Counter({'two visits': 40, 0: 4, 1: 4, 2: 3})
+Layouts by direct and retained counts [((0, 0), 1), ((1, 0), 5), ((1, 1), 5), ((2, 0), 10), ((2, 1), 20), ((3, 1), 30), ((4, 2), 30)]
+Direct ring and double-transfer checks passed

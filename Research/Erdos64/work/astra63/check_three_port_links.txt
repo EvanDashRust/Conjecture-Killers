@@ -1,0 +1,9 @@
+Thin strong exits per exposed entrance [(('B', 2), 1), (('B', 4), 4), (('C', 4), 33), (('C', 6), 6), (('E', 5), 40), (('E', 7), 96), (('L', 0), 1)]
+Self-link witnesses on looped B 3
+Row counts by (mark, strong) [((0, False), 10), ((0, True), 52), ((1, False), 5), ((1, True), 77)]
+Short missed cases [('B', 2), ('H', 1), ('L', 4), ('four sites', 1), ('ordinary', 9), ('three sites', 5)]
+Strong plus arbitrary [33, 60, 29, 15, 9, 7, 4, 2, 1, 0]
+Grouped non-HJ plus D with six direct A [44, 42, 41, 41, 41, 41, 41, 2, 1, 0]
+Weak B with ordinary A [3, 1, 1, 0]
+Two D plus strong, x at most three [1, 2, 18, 10, 1, 0]
+All checks passed

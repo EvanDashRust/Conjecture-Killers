@@ -1,0 +1,10 @@
+Reachable states 8309
+Discard 717
+Discard 525
+Discard 490
+Discard 156
+Discard 152
+Discard 108
+Discard 34
+Discard 0
+Surviving 6127 initial state survives True

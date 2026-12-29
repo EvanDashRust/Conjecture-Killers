@@ -1,0 +1,22 @@
+Ordinary checks through 19 and local loop sums passed
+Surviving normalized patterns [('B', 3), ('C', 14), ('E', 32), ('L', 1)]
+Rejected by an internal dyadic [('E', 10)]
+Entrance counts by number of strong exits [(('B', 2), 4), (('B', 3), 10), (('C', 2), 18), (('C', 3), 44), (('E', 3), 144), (('E', 4), 40), (('E', 6), 24), (('L', 2), 3)]
+Distinct grouped rows by strength 52 10
+Weak rows
+[('B', False)] (5, 6, 7, 8, 9, 10, 11, 12)
+[('B', False)] (5, 6, 8, 9, 10, 11)
+[('B', False)] (6, 7, 8, 9, 10, 11)
+[('B', False)] (6, 7, 8, 9, 10, 11, 12)
+[('C', False)] (6, 7, 8, 9, 10, 11, 12, 13)
+[('B', False)] (6, 7, 8, 9, 10, 12, 13)
+[('C', False)] (6, 7, 9, 10, 12, 13)
+[('C', False)] (7, 8, 9, 10, 11, 12)
+[('E', False)] (10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21)
+[('E', False)] (11, 12, 13, 14, 15, 16, 17, 18, 19, 20)
+Short missed cases by row choices [('digon vs grouped', 2), ('digon vs ordinary', 9), ('four sites', 1), ('three sites', 5)]
+Strong plus arbitrary [28, 56, 28, 14, 9, 7, 4, 2, 1, 0]
+Grouped plus D with six direct A [38, 36, 35, 35, 35, 35, 35, 2, 1, 0]
+Weak B with ordinary A [3, 1, 1, 0]
+Two D plus strong, x at most three [1, 2, 18, 10, 1, 0]
+All checks passed

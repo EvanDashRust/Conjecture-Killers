@@ -63,3 +63,14 @@ The estimate of Pass 436 therefore trims all but \(O(\log^8(2M))\) largest true 
 ## 4. Controls and limitations
 
 The finite replay checks the exact cycle menu of small rail-and-arm folds both with and without the new closing edge; it also checks wrap hits against physical concatenations in repeated blocks and the incidence accounting for local folded paths/cycles. Illustrative arm pieces can have extra bivalent vertices: this is a check of the topology and arithmetic, not an enumeration of E64 candidate bodies. There is no Lean or unrestricted ceiling claim here. The principal remaining issue is to determine how the contaminated regions and arbitrary nonperiodic terminal stretches can feed a persistent large core, or to close their exact-price circuit payments.
+
+## 5. Zero-gap comparison for three consecutive marked sites
+
+There is an additional exact test on a clean three-site bare terminal stretch \(x_0,x_1,x_2\), with \(r\ge2\). In the same whole-region fold, instead of adding a closure edge, identify \(x_0,x_2\), suppressing the duplicate edge to \(x_1\). The two outer bases cannot both have an actual bare unit edge to their folded common label: their actual unit arms and the two-edge rail would be a flagged power-four opening, or a real square. Thus there is no other duplicate at the identified base: all open regions are disjoint off \(z\). The merged base has at least three incidences (one rail and at least two arms); \(x_1\) has at least two; \(z\) has at least three; interiors are full. The graph has at most one bivalent, and its order is below \(N\).
+
+Its forced dyadic must use an incidence from each original outer base at their merger. If one of these uses the edge to \(x_1\), that edge can be taken from either base in the old fold, and the cycle would have already existed. A cycle using only incidences from one base also lifts unchanged. The only remaining option uses one arm from each outer base, through \(z\). It follows that
+\[
+                 A_{x_0}+A_{x_2}\ \text{contains a dyadic},
+            \qquad A_{x_0}+A_{x_2}+2\ \text{does not}.
+\]
+These are separate sumset requirements at their exact shifts. The zero gap is a comparison price, not a purported physical connection of length zero in the original graph. Alongside the wrap condition for \(d=3\), this supplies a new local constraint on nonperiodic menu words, even when both menus are huge. No signed intervals have been substituted.

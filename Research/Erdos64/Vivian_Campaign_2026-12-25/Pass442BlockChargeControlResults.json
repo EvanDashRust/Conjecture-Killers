@@ -1,0 +1,10 @@
+{
+  "graphs": 33867,
+  "qualifying": 15835,
+  "blocks": 42060,
+  "nonbridge": 13399,
+  "blockChargeTests": 15835,
+  "termChargeTests": 540,
+  "status": "passed",
+  "scope": "All labeled simple graphs through six vertices satisfying the block hypothesis; arithmetic for complete large-arm pair interval. No compactness or global proof check."
+}

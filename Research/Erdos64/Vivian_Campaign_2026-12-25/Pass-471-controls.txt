@@ -1,0 +1,4 @@
+Pass 471 deterministic V8 replay, 2026-12-29 UTC.
+{"trials":1474,"pairs":16622,"rungPairs":1316,"chordTests":270,"bypasses":22,"shared":22500,"deficit":25000,"seed":137698547}
+30,000 generated inputs filtered to 1,474 simple 3-connected synthetic weighted fixtures with no all-bare square in the opened graph; 16,622 enumerated two-linkages, 1,316 ordered direct-rung pair checks, 270 same-rail chord controls, 22 topological bypass checks, 22,500 shared-end numerical margins, 25,000 fixed-track deficit arithmetic checks. Passed all asserts.
+These are logical-slot/weighted fixtures, not physical-body certification. No repository scripts, Lean or full cutoff search executed.

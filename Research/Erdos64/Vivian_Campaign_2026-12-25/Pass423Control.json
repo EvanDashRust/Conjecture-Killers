@@ -1,0 +1,8 @@
+{
+  "menuCases": 1200,
+  "intervalChecks": 94364,
+  "graphCases": 250,
+  "linkCases": 3000,
+  "pathCases": 250,
+  "scope": "finite arithmetic and small-graph topology controls only; no global conjecture census or Lean proof"
+}

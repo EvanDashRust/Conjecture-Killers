@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 405 rules out crossing or nested repeat arcs and bounds common clean-run labels, charges all clean terminal incidences by a modular girth argument, and extracts a private low-cycle bank with same-phase contact restrictions. Its addendum halves the incidence load using residue-only colors. The whole-atom order is bounded in terms of high-label count and low cycle rank, complementing Pass 366. Neither parameter is uniformly capped.
+**Status: OPEN.** Pass 406 proves a sparse cheap-connector projection at a large common cycle phase, a phase-independent high-contact charge above a logarithmic threshold, and a simultaneous large-gap / dominant-slot alternative on short logical near-cycle supports. The unrestricted ceiling remains open.
 
+- [Pass 406 common-phase connector banks and large-child localization](Pass-406.md), [controls](Pass406Control.js), [results](Pass406Control.json).
 - [Pass 405 modular terminal incidence and private low-cycle bank](Pass-405.md), [controls](Pass405Control.js), [results](Pass405Control.json), [residue-only addendum](Pass-405-Addendum.md), [addendum controls](Pass405AddendumControl.js), [receipts](Pass405AddendumControl.json).
 - [Pass 404 low-terminal runs and tight repeated-label prices](Pass-404.md), [controls](Pass404Control.js), [results](Pass404Control.json).
 - [Pass 403 nested rail trimming and exact dense subband capture](Pass-403.md), [controls](Pass403Control.js), [results](Pass403Control.json).

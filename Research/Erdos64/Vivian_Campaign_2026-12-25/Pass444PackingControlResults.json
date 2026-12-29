@@ -1,0 +1,7 @@
+{
+  "twoRimCases": 315,
+  "oneRimCases": 315,
+  "disjointCyclesConstructed": 1575,
+  "budgetCases": 30464,
+  "threeSubdivisionCountermodel": "each lifted cycle length divisible by 3; degree-two interiors prevent witness"
+}

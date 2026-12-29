@@ -1,0 +1,10 @@
+{
+  "trimCaps": 2,
+  "triCaps": 3,
+  "foldCases": 4,
+  "starCases": 6,
+  "starCycleChecks": 54,
+  "bandCases": 20000,
+  "matchCases": 1122031,
+  "nearCases": 540613
+}

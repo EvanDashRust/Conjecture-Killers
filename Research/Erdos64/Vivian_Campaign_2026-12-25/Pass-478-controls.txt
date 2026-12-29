@@ -1,0 +1,1 @@
+{"collision":94617,"far":100000,"blocks":10000,"groups":20000,"scales":10,"connected":20000,"seed":2328601505}

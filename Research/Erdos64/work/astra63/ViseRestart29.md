@@ -1,6 +1,10 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 15:10 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 15:23 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+
+## Minimum-scale pricing after 66d3fc08
+
+Start with [polynomial control without V](polynomial_minimum_prices.md). The price parameter K there is a maximum of sums of actual slot minima on logical circuits, not the maximum number of logical edges. The obstruction to comparing them is in [the signed estimate](signed_gap_descent.md). With V on all proper raw occurrences the sharper estimate just below remains available.
 
 ## Pricing after 986d2ee6
 

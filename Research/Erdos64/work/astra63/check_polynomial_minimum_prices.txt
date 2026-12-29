@@ -1,0 +1,4 @@
+step run checks 65534
+adjustable closing intervals 1170
+plain chain totals [1, 7, 41, 199, 810, 2427, 6192, 13152]
+power bookkeeping passed

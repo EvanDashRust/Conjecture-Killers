@@ -1,0 +1,4 @@
+Stopping counts by exhaustion, frontier, variable or early cost [328, 823, 923, 326]
+Window estimates 23424
+Margin estimates 4096
+Full interval additions across gap menus 44331

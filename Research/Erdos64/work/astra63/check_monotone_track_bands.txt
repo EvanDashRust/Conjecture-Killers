@@ -1,0 +1,4 @@
+separated blocking ranks 1482
+nearby blockers and rank intersection 34399
+monotone and reversed triple tests 16384
+signed free-rectangle tests 4096

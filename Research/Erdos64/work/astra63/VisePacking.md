@@ -1,5 +1,11 @@
 # Operation Vise · 29 December 2026 UTC
 
+## Polynomial cardinality for the actual two-track menu
+
+For a maximum physical linkage of length t with disjoint marked edges in the local price problem, let k be the number of different totals at either pairing and \(L=\lceil\log_2(16t)\rceil\). [Control of contact prices](contact_prices.md), [monotone track bands](monotone_track_bands.md) and [exact-contact images](exact_contact_images.md) give \(t=O(k^{34} L^7)\). One tested crossing into a mixed component suffices to extend the price bound to all its contact pairs, with at most one exceptional component. The repeated-target count charges two different actual contacts when a label merger fails, and does not require both power arms in one resource at once. [Signed crossing counts](signed_cross_rungs.md) are a further tool.
+
+[Proper logical paths](unrestricted_paths.md) now have length \(O(M\log^2(2M))\), counting logical steps. [The return-price cut](return_price_bridges.md) and [expensive approaches](expensive_approaches.md) use no raw interval predicate. Note the possible surviving serial bridges. [Physical price isolation](isolated_prices.md#5-a-logarithmic-bound-in-the-prefix-and-realization-tests) now also excludes logarithmically long step-two progressions in sampled windows.
+
 ## Circumference 39 closed, and two unqualified structural advances
 
 The [physical two-defect screen](paid_extended.md) now excludes circumference at most 39. [Ledger](paid_extended.txt) and [combined arithmetic receipt](check_paid_extended.txt). The test at 40 is still separate and pending. This is a lower bound at the two-defect comparison.

@@ -1,0 +1,5 @@
+two-resource pairs 392481 one-resource pairs 72131
+labelled exact leaf-end models, interior size 2 by span {3: 2}
+labelled exact leaf-end models, interior size 3 by span {}
+labelled exact leaf-end models, interior size 4 by span {}
+labelled exact leaf-end models, interior size 5 by span {}

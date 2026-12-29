@@ -137,3 +137,21 @@ A related argument avoids any requirement that a prefix of length comparable to 
                        O\big(Q+(B+x)/J+L^2\big).                \tag{12}
 \]
 When \(h\gtrsim B/L^2,\ M=B^{o(1)}\), this is \(O(x L^3/\sqrt h)\). Equation (3) in its direct route-counting form shows that all but \(o(x)\) units on the realization belong to plain steps. Thus a consecutive plain chain of length \(\Omega(\sqrt h/L^3)\) occurs on it. This is a chain with arbitrary opposite branches. One cannot infer another full binary tree of that height from this last conclusion.
+
+[Finite controls](check_isolated_prices.py) include a full depth-two offset audit and the independent-change and donor-endpoint arithmetic. The [receipt](check_isolated_prices.txt) is separate from the physical statements.
+
+## 5. A logarithmic bound in the prefix and realization tests
+
+In the same \(4h\)-level setting a stronger version of Sections 3 and 4 uses only a run test on the first h independent fair choices. In (10), (11) and (12) one may use
+\[
+                            Q'=C_3 L
+\]
+in place of Q, for an absolute constant \(C_3\), and \(J=\lfloor c_2 h/Q'\rfloor\) where that choice is specified. The same hypotheses on J still apply in (11),(12).
+
+At a split and fixed power D there is at most one child with \(D-2\) in its menu. There is likewise at most one child offering **both** \(D-1,D-3\). In either comparison two qualifying children would close to \(2D\), by the two leads at each branch. These are two separate tests, without a common choice of child required across them.
+
+In a sampled row-h menu, suppose the offsets \(r\in[1,2h]\) from D include \(m\) consecutive terms of step two. If the offsets are even, each \(r=2j\) forces the first of the two tests on the edge j levels above the row. Indeed lift to its child by \(2(j-1)\) units. If they are odd each adjacent pair \(2j-1,2j+1\) forces the second test on that same edge. Thus a block of at least \(m-1\) specified levels must follow a unique choice each time. For any fixed block, power and test the probability is at most \(2^{1-m}\). Only \(O(L)\) powers are possible by polynomial pricing, and \(h=O(B)\). Thus with probability tending to one **no** such progression has more than \(Q'\) terms for a sufficiently large absolute \(C_3\). This property may be imposed together with the preceding typical-row bound, decreasing the final positive proportion if necessary.
+
+For (10) the two available intervals directly give the strengthened bound, since every interval yields a progression of step two with at least half its cardinality. In (11),(12) change \(\lceil10Q'+10\rceil\) cheap independent events. A pair of changes by one can be used together as a change by two, and all individual changes by two are already usable. Thus the resulting window has a progression of step two with more than \(Q'\) terms. These moves are simultaneous and the same endpoint budgets hold with \(Q'\). The large-event payments were independent of the original Q. This proves the improvements. For example when \(h\gtrsim B/L^2\) and \(M^2 L=o(h)\), every prefix of cost at most \(\rho h\) has only \(O(L^3)\) nonplain moves, and in the witness for (12) one obtains a consecutive plain chain of length \(\Omega(h/L^3)\).
+
+An additional form, sometimes useful for cheap packets, is that even offsets have **no** arithmetic progression of more than \(Q'\) terms at any positive spacing. The indicated levels for the first test can be any fixed arithmetic progression, with at most \(O(h^2)\) possible starts and spacings. The same union bound works after increasing \(C_3\). For odd offsets the argument above requires paired costs, such as the adjacent terms of a step-two progression. It does not exclude one single odd residue class modulo four.

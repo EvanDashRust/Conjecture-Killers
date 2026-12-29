@@ -1,6 +1,10 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 16:39 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 17:06 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+
+## After d91dae5f
+
+Start with [the actual cardinality estimate](exact_contact_images.md#5-maximum-linkage-application). It gives at least \(\Omega(t^{1/35})\) prices at large t, allowing a subquadratic endpoint loss via Lev on normalized advance menus of comparable maxima. Combine with the length bound for [proper logical paths](unrestricted_paths.md), the new flow proof and the unabsorbed-error version of [the metric estimate](GeodesicContacts.md#a-metric-estimate). Target \(R=O(M^{2-\epsilon})\) for true circuit maxima. This would remove even class P bridges of price above \(M^{1-\epsilon/2}\) from a rim at sublinear cost. See [the first cut](return_price_bridges.md). The 39 result is safe. The 40 job and the independent price-profile extension through 21 are active.
 
 ## After 818b055a
 

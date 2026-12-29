@@ -1,0 +1,5 @@
+{
+  "trials": 2500,
+  "paths": 10342,
+  "scope": "Synthetic forest-path packing/hitting test only."
+}

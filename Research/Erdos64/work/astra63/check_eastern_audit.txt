@@ -1,0 +1,38 @@
+FullDuals sites masks retained binary-excluded sources stars
+2 1 1 0 1 0
+5 3 2 0 2 0
+8 4 2 1 1 0
+11 11 2 2 0 0
+14 81 13 11 0 2
+17 272 18 6 0 12
+20 400 31 26 0 5
+23 756 1 1 0 0
+26 5776 1 1 0 0
+29 22149 0 0 0 0
+32 26244 0 0 0 0
+FullDuals source words DAAAD DAAVD DAAVVAAD DD
+FullDuals required stars 19
+families checked 1 0 2 3
+families checked 1 1 4 31
+families checked 1 2 4 631
+families checked 1 2 5 1088
+families checked 1 2 6 1197
+families checked 2 0 2 1202
+families checked 2 1 4 1243
+families checked 2 2 4 2218
+families checked 2 2 5 2682
+families checked 2 2 6 2874
+RandomLoss feasible mark sets 11546 owner assignments 152529
+r d X loss binary
+0 1 2 0 3
+0 2 2 0 5
+1 1 4 21 7
+1 2 4 35 6
+2 1 4 600 0
+2 1 5 434 23
+2 1 6 95 14
+2 2 4 975 0
+2 2 5 454 10
+2 2 6 181 11
+RandomLoss final cases 2874
+Every C++ candidate agrees

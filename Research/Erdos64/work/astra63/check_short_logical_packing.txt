@@ -1,0 +1,5 @@
+compatible subbanks, sizes 1-4 [10140, 41324, 1773, 0]
+two separated pairs on a bare path 15730 0
+access cutoffs and paired branching bounds 160
+tree parts missing exceptions 1282
+smaller exact constant ledgers 5

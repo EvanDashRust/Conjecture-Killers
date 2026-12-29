@@ -1,5 +1,13 @@
 # Operation Vise · 29 December 2026 UTC
 
+## Short cycles across all slot prices
+
+[Linear short-cycle packing](short_logical_packing.md) gives absolute constants \(g,C_*\) for the logical region estimate (1). In particular **every** sufficiently large opened atom must have linearly many disjoint cycles of length at most \(g\). This controls the bounded-packing case without an \(S_{\rm ex}\) term, even without the pinned deletion test. It upgrades [the sparse-label rank bound](sparse_label_rank.md) and uses the existing [signed path bound](signed_connector_packing.md) with [a separate multiplicity check](dyadic_access_bank.md). The [replay](check_short_logical_packing.txt) is synthetic. [Weak price tightness](weak_activation.md) further forces a linear subfamily admitting one common bounded physical cycle length, under its hypotheses. The result does not place all these cycles on a single simple route.
+
+[Independent Eastern audit](eastern_audit.md) checks the final \(28/15\) argument and [reproduces the two finite classifications](check_eastern_audit.txt). No error was found in the examined steps. The proof remains specific to the unrestricted minimum.
+
+Updated main through 2843dfd5. [Vivian 412](https://github.com/EvanDashRust/Conjecture-Killers/blob/2843dfd5/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-412.md) permits at most one non-antipodal turn on a short circuit of sufficiently large-phase parents. [Its addendum](https://github.com/EvanDashRust/Conjecture-Killers/blob/2843dfd5/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-412-Addendum.md) aligns connector sums in short theta configurations modulo the minimum phase. Short logical parents can instead have bounded physical phase, so this comparison is not automatic.
+
 ## Opening checkpoint
 
 The active branch resumes 109dba46. The first fetch found main f3eb6c5e, Eastern unification fb78a85e including the Eastern front 55ced8de, Clarence 83e99751 and pathwidth paper 33466b98. The other three research heads concern unrelated conjectures. The worktrees are separate. No results were merged across different minimum classes.

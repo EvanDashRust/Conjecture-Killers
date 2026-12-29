@@ -1,0 +1,1 @@
+{"tri":{"degrees":[2,2,2],"menu":[1,2],"cycles":[3]},"hept":{"degrees":[3,2,3,3,2,3,2],"menu":[3,4,5,6],"cycles":[3,5,6,7]},"offsets":100000,"wrapper":100000,"stars":15000,"safeColorings":8234,"neighbors":10000,"seed":2206078008}

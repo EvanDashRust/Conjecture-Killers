@@ -1,0 +1,6 @@
+One-coordinate tables
+5 [(1, 5, 10), (1, 1, -2), (1, -3, 2)]
+6 [(1, 6, 15, 10), (1, 2, -1, -2), (1, -2, -1, 2), (1, -6, 15, -10)]
+Word types 1260 allowed 491
+Nonzero coefficients 112 positive 26
+Coefficient sums on allowed words 9705222 32513137910

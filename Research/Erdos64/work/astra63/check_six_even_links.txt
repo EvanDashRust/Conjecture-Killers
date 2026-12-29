@@ -1,0 +1,11 @@
+Seven-edge square-free supports 900
+Two triangle configurations ruled out 12600
+Component order 6 labeled systems 450 free triangles 540
+Component order 7 labeled systems 3360 free triangles 5880
+Profile 37 27 at most one triangle component []
+Profile 38 27 at most one triangle component []
+Profile 39 27 at most one triangle component []
+Profile 40 27 at most one triangle component []
+Profile 41 27 at most one triangle component [(13, 1, 2)]
+Profile 39 29 at most one triangle component []
+Profile 40 29 at most one triangle component []

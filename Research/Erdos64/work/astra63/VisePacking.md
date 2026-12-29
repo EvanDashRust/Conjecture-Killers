@@ -1,5 +1,9 @@
 # Operation Vise · 29 December 2026 UTC
 
+## Odd high degrees cancel in both cut orientations
+
+[The new incidence product](positive_middle_masks.md) uses a nonnegative weight on paired middle incidences. On multiplying the two tests, odd high degrees cancel, without an equality hypothesis. For example at a maximum cut of a two-defect minimum, with m crossing edges, b monochromatic edges and E even high vertices in the crossing graph, \((1+m/3)^2\le 2^{2+2b}(3/2)^E\). Under the three-monochromatic hypothesis, [the small profiles](six_even_cut.md) and [the four-edge pairing argument](six_even_links.md) exclude **every \(E\le6\)**. This supersedes the numerical range for \(E=4\), including the refinement of [Vivian 463](https://github.com/EvanDashRust/Conjecture-Killers/blob/57ff8f0f/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-463.md). The [independent character certificate](six_transfer.md) tests a narrower case using [the essential pair criterion](essential_high_pairs.md). It is not needed for the new product argument. The [index](high_cut_progress.md) keeps the order comparisons separate.
+
 ## An order-free theorem with four ports
 
 [Fixed pairing at arbitrary degree](unbounded_pairing.md) is a finite statement independent of N. In a simple graph with no square or octagon, prescribe four distinct ports of degree at least two, full degree elsewhere, and at least three distinct outside neighbors for every nonempty set avoiding the ports. **Every feasible pairing has two different total lengths**, even with triangles and unbounded degrees. The proof handles shared neighbors by a smaller rectangle on the same two rails. It uses ordinary paths throughout. The [finite controls](check_unbounded_pairing.txt) include repeated tips and 450,610 covered direct incidence systems. A pair of prices need not differ by one.

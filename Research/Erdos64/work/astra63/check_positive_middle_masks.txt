@@ -1,0 +1,2 @@
+Local transform checks through arity 127
+Synthetic two-loss systems 96 including degree four 13

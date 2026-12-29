@@ -1,0 +1,4 @@
+All multirelations through four branches {'candidate': 613, 'licensed bits': 115, 'saturated roots': 205, 'root and pivot choices': 487}
+Seeded large-middle multirelations {'candidate': 1131}
+Local spaces and all coordinate complements at arities 2..20
+Polar identities 349520

@@ -1,5 +1,13 @@
 # Operation Vise · 29 December 2026 UTC
 
+## Smaller proportional gaps and a finite incidence restriction
+
+The [sharp approach calculation](gap_shoulder.md), [weighted cut](weighted_rail_cut.md) and [nearly fixed cost paths](narrow_power_service.md) imply [a strict improvement](strict_third_gap.md) over one third of the **overall maximum p** for an additive gap in the stated growing class. No value of the improvement has been evaluated. The [metric quotient](gap_tree.md) of a path above a macroscopic gap is intrinsically a finite tree, possibly a point. Every nonroot leaf has a whole interval of visits. These proofs use the earlier signed estimate and the actual one-defect comparison. They do not settle gaps that are small compared with p.
+
+Separately, [the even-star rank bound](even_star_rank.md) tests all arities simultaneously at equality in the physical capacity inequality. Its comparison applies at either the one-defect or the unrestricted minimum with the stated incidences. It does not assume that an arbitrary logical skeleton is minimal.
+
+Finite controls cover [order changes](check_gap_shoulder.txt), [rail comparisons](check_weighted_rail_cut.txt), [polygon counts](check_gap_tree.txt) and [rank tests](check_even_star_rank.txt). These are written deductions with finite tests. Main read through ea5bbf3f includes [Vivian 456 on interval parity and separated ladders](https://github.com/EvanDashRust/Conjecture-Killers/blob/ea5bbf3f/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-456.md) and [457 on simultaneous prices and lost stars](https://github.com/EvanDashRust/Conjecture-Killers/blob/ea5bbf3f/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-457.md).
+
 ## A high-degree requirement at any macroscopic price gap
 
 In a 2-connected physical graph within N, write p for the maximum through price for any two specified sites, allow \(o(p)\) bivalents, and take successive through prices \(a<b\). The [limiting order argument](gap_contact.md) gives \(b\le 3a/2+o(p)\). This still allows a macroscopic gap. If \(b-a\ge\delta p\) then all of the following restrictions apply to a path of length b.

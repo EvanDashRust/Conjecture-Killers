@@ -1,0 +1,7 @@
+4 vertices 1 noncrossing choices 0 maximum diagonals
+6 vertices 4 noncrossing choices 1 maximum diagonals
+8 vertices 21 noncrossing choices 2 maximum diagonals
+10 vertices 126 noncrossing choices 3 maximum diagonals
+12 vertices 818 noncrossing choices 4 maximum diagonals
+14 vertices 5594 noncrossing choices 5 maximum diagonals
+16 vertices 39693 noncrossing choices 6 maximum diagonals

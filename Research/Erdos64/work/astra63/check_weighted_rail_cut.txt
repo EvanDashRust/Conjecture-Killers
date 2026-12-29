@@ -1,0 +1,5 @@
+repeated-end lists 19530 of which repeated 19205
+order 4 graphs 1 markings 4 ordered pairs 8 max cuts 8 score raises 2
+order 5 graphs 58 markings 464 ordered pairs 1776 max cuts 678 score raises 87
+order 6 graphs 4262 markings 68192 ordered pairs 561824 max cuts 136744 score raises 22678
+double-conflict controls 870 two-image controls 270312

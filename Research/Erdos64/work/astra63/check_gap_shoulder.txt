@@ -1,0 +1,3 @@
+physical order surgeries = 61438
+strict and touching cases = 21012 372
+inward and central inequalities = 21824 93

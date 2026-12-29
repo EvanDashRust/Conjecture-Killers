@@ -1,0 +1,11 @@
+{
+  "syntheticMenus": 821,
+  "nohit": 1495,
+  "circuits": 1495,
+  "charge": 1495,
+  "proj": 1111,
+  "intervals": 11822,
+  "exact": 2000,
+  "admissibleSentinelCases": 825,
+  "scope": "synthetic menu arithmetic and exact interval stabbing only; no global certificate"
+}

@@ -1,0 +1,10 @@
+Independent native JavaScript controls, 2026-12-29 UTC
+{
+  "routeChecks": 32000,
+  "packetChecks": 32000,
+  "negativeChecks": 11232,
+  "forkChecks": 1643,
+  "shellChecks": 20000
+}
+
+Synthetic charged-term sumsets, route packet and two-route negative-loss accounting, shell counts. No ambient graph search or Lean replay.

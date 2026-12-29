@@ -1,0 +1,9 @@
+{
+  "odd_residue_cases": 165728,
+  "conversion_fixtures": 250,
+  "local_heavy_ear_splices": 577,
+  "transformed_links": 1921,
+  "compatible_links": 1856,
+  "seed": "0x429e64",
+  "scope": "Finite synthetic topology/arithmetic controls; not the asymptotic projection or universal conjecture."
+}

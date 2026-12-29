@@ -1,6 +1,10 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 16:27 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 16:34 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+
+## After 7bf755a8
+
+The candidate pricing route is written out in [polynomial logical prices](polynomial_logical_prices.md), with [the flow proof](dual_tracks.md) and [the separation proof](dual_rail_separation.md). No V or W test is imposed. Current task is to carry logical tiles, high prices on the return core and vertex separation across to this same comparison. The low-ratio bridge slots on a logical rim can still escape the off-rim count. Main ac830b21 has Vivian 471 on the narrow tracks.
 
 ## Latest live proof and jobs
 

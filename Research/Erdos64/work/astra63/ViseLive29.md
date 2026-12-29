@@ -1,6 +1,8 @@
 # Live restart · two disjoint tracks, 29 December 2026 UTC
 
-**Read this first.** At 16:25 the main target is the unrestricted Erdős–Gyárfás conjecture. It is unresolved in this work. There is no verified counterexample. See [the full handoff](ViseRestart29.md) and [chronological index](VisePacking.md). Branch research/erdos64-astra63, latest established prior price checkpoint 5282560b. Work in progress below is a candidate proof of polynomial physical pricing without any V or W predicate. Audit the steps separately. This is neither an absolute bound on the logical circumference M nor a proof of the conjecture.
+**Update 16:34.** Read [the new polynomial price argument](polynomial_logical_prices.md) first. It supersedes the proposed proof below. Use terminal-specific supply constraints, so no port toll must be estimated. The separation works entirely on the logical graph with a bounded cut even for repeated targets. Independent review is ongoing. The live searches through 39 and 40 have not been counted as complete.
+
+**Original checkpoint.** At 16:25 the main target is the unrestricted Erdős–Gyárfás conjecture. It is unresolved in this work. There is no verified counterexample. See [the full handoff](ViseRestart29.md) and [chronological index](VisePacking.md). Branch research/erdos64-astra63, latest established prior price checkpoint 5282560b. Work in progress below is a candidate proof of polynomial physical pricing without any V or W predicate. Audit the steps separately. This is neither an absolute bound on the logical circumference M nor a proof of the conjecture.
 
 ## Proposed elimination of J in narrow pricing
 

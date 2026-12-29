@@ -1,0 +1,3 @@
+n 4 hosts 1 linkages 2 weighted tests 4 positive tolls 0
+n 5 hosts 19 linkages 68 weighted tests 76 positive tolls 2
+n 6 hosts 972 linkages 6620 weighted tests 3888 positive tolls 218

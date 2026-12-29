@@ -1,5 +1,9 @@
 # Operation Vise · 29 December 2026 UTC
 
+## Polynomial pricing with no raw tests
+
+**[Full synthesis](polynomial_logical_prices.md)**. The open circumference bound, [common height from a flow](dual_tracks.md) and [separation of the two tracks](dual_rail_separation.md) together give an absolute bound on J. Consequently every physical path and cycle in an arbitrary ordinary derivation below N has price at most \((2M)^C\). The exponent is unevaluated. The conclusion still allows unbounded M. The controls check the finite manipulations independently of the asymptotic arguments.
+
 ## Restart at the two-path proof
 
 **[Live handoff and proof sketch](ViseLive29.md)** at the requested checkpoint. The new [open circumference lemma](two_track_circumference.md) is the structural input for a possible proof of absolute J. The dual and the localization still require audit. [Logical heavy contacts](logical_heavy_order.md) restore M as the denominator scale. [The full binary frontier](binary_minimum_frontier.md) should be distinguished from the numerical [palette](plain_palette.md), [fresh comparisons](fresh_pair_model.md), [grafting](graft_control.md) and [even scaffold](even_scaffolds.md) tests, the last using [bipartite pairing](bipartite_pairing.md). No unconditional ceiling on M is asserted.

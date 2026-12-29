@@ -1,0 +1,18 @@
+{
+  "mixedCircuits": 17477,
+  "mixedUnequalPairs": 1412,
+  "mixedEqualPairs": 2111,
+  "mixedEqualAvoiding": 1000,
+  "duplicateLabelTests": 12000,
+  "selfEarCases": 23998,
+  "selfEarAvoiding": 372,
+  "selfOrdinary": 75,
+  "selfExpensive": 293,
+  "selfAntipodal": 4,
+  "pairedExpensive": 7000,
+  "antipodalPairs": 16000,
+  "antipodalPairAvoiding": 206,
+  "monotoneTriples": 69,
+  "packingGraphs": 800,
+  "packingReplacementChecks": 3949
+}

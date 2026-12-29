@@ -1,0 +1,13 @@
+{
+  "regularScales": 48,
+  "targetCellTests": 4800,
+  "congruenceTests": 3749,
+  "intervalSelections": 3000,
+  "imageWords": 458934,
+  "imageCollisions": 520445,
+  "imagePaddingTests": 458934,
+  "binTests": 3000,
+  "variableStepTests": 4000,
+  "status": "passed",
+  "scope": "Variable correction regular-child inequalities and residues; disjoint interval count; exhaustive small two-image words; signed bin arithmetic. Not physical-global verification."
+}

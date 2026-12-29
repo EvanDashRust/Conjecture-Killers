@@ -1,0 +1,5 @@
+three consecutive offers: 5832
+cut scans, strictly decreasing signatures: 3375 5648
+simple first-to-last crossing layouts: 77824
+even-residue growth inputs: 4301068
+gain lists and exact progression extensions: 300

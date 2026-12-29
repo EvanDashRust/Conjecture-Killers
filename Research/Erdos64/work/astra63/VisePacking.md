@@ -1,5 +1,11 @@
 # Operation Vise · 29 December 2026 UTC
 
+## A signed bound after deleting one vertex of unbounded degree
+
+[The one-apex count](one_apex_count.md) gives \(m\le2^{O((\log L)^2)}(|3K-K|+d)\) for physical paths after deleting one vertex, when L bounds the logarithms of the ambient physical path lengths. The degree and (W) assumptions are on the augmentation and all smaller comparisons as stated there. This permits a single genuine merged label after a **successful** fold. It does not give license to ignore an actual price creating a new dyadic. [The earlier failed recurrence](signed_attempt.md) needed up to three costs at one scale. The [positive-pair extraction](positive_matching.md) now uses one. The [paired strand bound](paired_clean_strands.md) and [packet proof](apex_packet.md) allow the extra contacts in their required orientations. At a scale comparable to the parent use [distinct gains](sparse_apex_gains.md) when the induction is too weak. See the [finite checks](check_one_apex.txt). A separate [local ladder bound](local_ladder.md) works at the maximum length of an actual simultaneous two-track layout. These local maxima cannot simply be added across separate windows.
+
+[Vivian 424](https://github.com/EvanDashRust/Conjecture-Killers/blob/7a58187b/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-424.md) proves a laminar normalization of the heavy windows with a smaller cut for distant paths. The next question is whether a shared label can still cost arbitrarily large prefixes at the many windows. The purpose of the new packet argument is to remove the need for an aggregate length bound on these prefixes.
+
 ## Ladders, unit contacts and a single circuit
 
 * [Unit edges between paths](unit_path_saving.md) gives \(O(tB^{.999})\) occupied pairs on \(t\) paths of at most \(B\) physical sites, with no adjustment required on a link. [The multiplicity version](unit_pair_concentration.md) forces almost all rungs in a dense bank into heavily repeated pairs at every indicated scale. [Traversal on two rails](dense_rung_traversal.md) gives a linear number of usable rungs at fixed density. [The price cut for pairs of paths](paired_price_cut.md) controls arbitrary-length private connections carrying expensive slots. Read [the audit](UnitPathAudit.md) and [the physical control](check_unit_path_saving.txt).

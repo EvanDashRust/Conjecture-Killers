@@ -1,0 +1,2 @@
+price tests {'gcd 1': 1199, 'cross': 10224, 'packets': 5112, 'spare correction': 1240, 'through': 10224, 'gcd 2': 79}
+pivot found 39058 pivot absent 7172

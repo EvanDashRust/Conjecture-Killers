@@ -1,0 +1,5 @@
+gate tests and three gate classes 29934 [28491, 1012, 431]
+ordered turns on the repeated bin 675675 252750 17520
+three single-rail identities 113400 5000 5000
+residue and endpoint checks 267050
+exponent ledger OK

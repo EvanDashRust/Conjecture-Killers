@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 413 forces equal branch phases and a direct inexpensive connector in short theta structures, isolates same-phase diamonds, and proves 2-degeneracy of the genuine projection under a global large-phase threshold. Mabel's independently audited pinned packing reduction removes the separate high-incidence term. The unrestricted ceiling remains open.
+**Status: OPEN.** Pass 414 proves a connected-remnant quotient forest for simultaneous triple returns and an exact incidence charge for one-, two-, and three-return blocks. Mabel's audited linear short-cycle packing forces order-proportional many bounded logical cycles. The bridge from short packing supply to simultaneous actual reservations remains open; no unrestricted ceiling.
 
+- [Pass 414 connected remnants and incompatible-contact charge](Pass-414.md), [controls](Pass414Control.js), [results](Pass414Control.json), [Mabel's linear short-packing audit](Pass-414-Mabel-Audit.md).
 - [Pass 413 short theta rigidity and same-phase diamond isolation](Pass-413.md), [controls](Pass413Control.js), [results](Pass413Control.json), [Mabel's pinned reduction audit](Pass-413-Mabel-Audit.md).
 - [Pass 412 one-bad-turn splitting and phase-mass payment](Pass-412.md), [controls](Pass412Control.js), [results](Pass412Control.json), [modular theta addendum](Pass-412-Addendum.md), [addendum controls](Pass412AddendumControl.js), [receipts](Pass412AddendumControl.json).
 - [Pass 411 exact pair connector caps and complement clipping](Pass-411.md), [controls](Pass411Control.js), [results](Pass411Control.json).

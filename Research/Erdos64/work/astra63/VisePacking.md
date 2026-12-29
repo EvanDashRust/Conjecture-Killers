@@ -1,5 +1,13 @@
 # Operation Vise · 29 December 2026 UTC
 
+## Divergence of physical detours
+
+[Every two-connected physical problem](physical_detour_diverges.md) within the one-defect comparison now satisfies \(d=o(p)\) when the maximum simple terminal length p grows and only \(o(p)\) sites are bivalent. The terminals are arbitrary and d is their **physical distance**. The argument uses [uncapped logical detour with arbitrary sparse damage](sparse_logical_detour.md), [agreement of short routes](short_route_agreement.md) and two edge deletions. A second [weighted proof](weighted_short_route.md) handles ordinary rigid openings. The [compression](check_physical_detour_diverges.txt) and [weight](check_weighted_short_route.txt) controls were replayed. The written proof has not been formalized.
+
+* The [connected problem](general_signed_distance.md) allows cutvertices. Its best interval excess is at least \(a d-\eta p-K_\eta(z+1)\) for an absolute a, allowing arbitrary \(\eta>0\), with z counting deficient sites. The shortest remaining cycle through a given cyclic edge is sublinear in the longest one through that edge when low sites and extra edge deletions are sparse on the latter scale.
+* [Optimal raw trimming](optimal_raw_trim.md) now isolates the finite family of exact donor-ratio minimizers. Its sharp version distinguishes fresh copy orders from embedded comparisons. [Signed count without a logarithm](bounded_signed_prices.md) requires only a bound on multiplicities of components with three or more contacts at a given path site, with [finite checks](check_bounded_signed_prices.txt).
+* The sequence argument uses the previous [bounded-ratio signed result](bounded_ratio_surplus.md) and its dependencies. Neither small physical distance nor a sublinear price bill for one exceptional large term gives an absolute bound on its cost to a much shorter neighboring passage.
+
 ## A proportional true interval at every fixed ratio
 
 [The new signed theorem](bounded_ratio_surplus.md) gives an absolute \(c>0\) such that, on genuine ordinary bodies below N with \(p\le Rd\), every sufficiently large maximum p admits **one actual interval** \([l,u]\) in the terminal menu with \(u-2l\ge c d\). Here d is physical minimum, R is fixed, and the unevaluated threshold depends on R. No smaller-order W or V condition enters. Thus for growing failures of either raw test the ratio \(p/d\) must tend to infinity.

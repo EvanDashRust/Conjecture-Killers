@@ -1,6 +1,12 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 11:35 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 12:00 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+
+## Physical detour divergence after cd6e6ce3
+
+Start with [physical detour divergence](physical_detour_diverges.md) and [the connected signed estimate](general_signed_distance.md). The former is uniform on arbitrary terminals of any simple two-connected dyadic-free X within N, with \(o(p)\) bivalents at growing through maximum p. The [critical cut correction](sparse_logical_detour.md) prevents multiplication of discarded marks. At a one-mark crossing deleted wholesale off the spine, the prior theorem acts only at three damaged sites. The cycle inequality in the proof of [route agreement](short_route_agreement.md) uses the bounded-ratio result and the charged margin on small raw terms. The resulting donors are in [the exact minimum-ratio reduction](optimal_raw_trim.md).
+
+Next attack the exceptional single large slot or large gaps in the actual terminal costs, retaining the true support and the fresh order check. In particular the new connected estimate applies to actual vertex splits when the orders fit. For the short-path union of a terminal gap, two accesses can be chosen with total cost at most the lower price by integral flow. High concurrence at exterior sites still needs attention. No computation through an absolute circumference or order cutoff has been completed.
 
 ## Bounded-ratio closure after 788f736a
 

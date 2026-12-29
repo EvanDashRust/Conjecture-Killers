@@ -1,0 +1,3 @@
+m=12, 2 components, full=True {'systems': 10011, 'survivors': 190, 'cuts': 2152, 'reversed sweeps': 28, 'strict rises': 1726}
+m=11, 3 components, full=True {'systems': 70300}
+m=10, 3 components, full=False {'systems': 14866, 'survivors': 2804, 'cuts': 25868, 'nested tests': 52470, 'strict rises': 11318}

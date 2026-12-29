@@ -1,0 +1,4 @@
+Metric grids 12500
+Two-rail checks 1464 nontrivial on both sides 212
+Scale comparisons passed
+All checks passed

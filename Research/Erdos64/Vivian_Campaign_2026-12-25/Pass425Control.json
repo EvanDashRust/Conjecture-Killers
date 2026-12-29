@@ -1,0 +1,7 @@
+{
+  "capCases": 10000,
+  "closureCases": 10000,
+  "snakeCases": 4000,
+  "tailCases": 4000,
+  "scope": "finite local topology and numerical tail controls; not physical dyadic-free fixtures or Lean verification"
+}

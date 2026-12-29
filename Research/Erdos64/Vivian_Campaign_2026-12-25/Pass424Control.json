@@ -1,0 +1,7 @@
+{
+  "words": 1800,
+  "connectedCandidates": 46094,
+  "noncrossingChecks": 694,
+  "chainsChecked": 1800,
+  "scope": "abstract matching connectivity and forest counts only; no physical graph census, price proof, or Lean verification"
+}

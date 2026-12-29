@@ -1,0 +1,11 @@
+{
+  "wiringCases": 1800,
+  "spanningAssignments": 5402,
+  "nontrivialAssignments": 3602,
+  "ledgerCases": 8000,
+  "mergedGaps": 28727,
+  "retainedGaps": 33387,
+  "blockerSets": 159877,
+  "shortcutPairs": 10000,
+  "note": "Synthetic parity, physical path, and budget controls only; not an unrestricted graph proof or Lean replay."
+}

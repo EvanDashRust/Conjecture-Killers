@@ -1,5 +1,15 @@
 # Operation Vise · 29 December 2026 UTC
 
+## A proportional true interval at every fixed ratio
+
+[The new signed theorem](bounded_ratio_surplus.md) gives an absolute \(c>0\) such that, on genuine ordinary bodies below N with \(p\le Rd\), every sufficiently large maximum p admits **one actual interval** \([l,u]\) in the terminal menu with \(u-2l\ge c d\). Here d is physical minimum, R is fixed, and the unevaluated threshold depends on R. No smaller-order W or V condition enters. Thus for growing failures of either raw test the ratio \(p/d\) must tend to infinity.
+
+1. [Large three-contact passages and the shortest path with free jumps](toll_routing.md) control the high scales. At a shared label use a turn costing at most half its owner's maximum, discarding only a bounded number of records per label. The chosen route can skip entire previously contemplated descendants. [The adaptive pool](adaptive_owner_pool.md) pays for its surviving portions. This gives a linear-width interval at bounded ratio.
+2. [Stationary binary depth](stationary_depth.md) controls arbitrarily expensive individual moves when the number of complete levels would be proportional to p. [Small individual moves](small_moves.md) give an alternative weighted-height obstruction with [checks](check_small_moves.txt).
+3. The [signed assembly](bounded_ratio_surplus.md#3-absorbing-every-remaining-jump) reserves a small fraction of the width intervals to absorb all other extremes. [Finite controls](check_bounded_ratio_surplus.txt) are separate from the written proofs, which rely on the preceding geometric, arithmetic and comparison inputs.
+
+The real issue in extending this result is that \(o(p)\) negative excess may still cost much more than the rest of a particular circuit. For incoming work on main see [Vivian 450](https://github.com/EvanDashRust/Conjecture-Killers/blob/7abaeb12/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-450.md) and [451](https://github.com/EvanDashRust/Conjecture-Killers/blob/7abaeb12/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-451.md) on the bare vertices and their contact with genuine bounded bodies.
+
 ## Large prices with no raw test
 
 The [uncapped logical theorem](uncapped_logical.md) asserts that the maximum physical passage price divided by the **logical distance** tends to infinity in the 3-connected host setting with polynomially sparse logical damage, for arbitrary genuine slots. [Flattening](flattened_bodies.md) exposes selected occurrences with a charge per exposed leaf. [The consequence for an ordinary body](large_private_frontier.md) is that for bounded maximum-to-minimum ratio a growing failure of the raw interval test must have order, and even a number of derivation leaves, larger than **every fixed power of its through maximum**. The proper descending occurrences are disjoint on interiors. There is no claim that a single passage can see every one of them.

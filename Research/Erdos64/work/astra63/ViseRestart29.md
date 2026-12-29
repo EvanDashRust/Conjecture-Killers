@@ -1,6 +1,14 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 11:01 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 11:35 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+
+## Bounded-ratio closure after 788f736a
+
+Latest main read through 7abaeb12, including Vivian 449–451. **Start with [the signed theorem](bounded_ratio_surplus.md).** Under the physical one-defect comparison N alone, every sequence of ordinary bodies with growing true maximum p and bounded ratio to its own minimum d has a genuinely usable interval of positive excess proportional to d. The parameters R and its order threshold are not interchanged. This leaves p/d tending to infinity as the only growing raw-failure regime. A bounded raw failure is still possible, and failure of a menu test by itself would not refute the conjecture.
+
+Dependency order is [uncapped logical detour](uncapped_logical.md), [binary palette](binary_frontier.md), [halving](halving_owners.md), [selecting the route and the three-contact turns](toll_routing.md), [surviving sections](adaptive_owner_pool.md), [stationary depth](stationary_depth.md), then [bounded ratio](bounded_ratio_surplus.md). Use the new route, not the original spine, when summing prices over its selected owners. The ring of fresh donor copies in the stationary argument is justified only by the growing-order comparison or by a separate strict order check. Unit movements along a stationary ray give negative offsets in the same color as the arbitrarily large positive offsets at both children.
+
+The next target is the exceptional single large term in [the donor trim](donor_trim.md), or a bound on gaps near the minimum of an arbitrary pole. The [new interval at all fixed ratios](bounded_ratio_surplus.md#a-form-for-arbitrary-ratios) shows that a shared negative signed cost must be small relative to the price. It need not be small relative to a test at a lower scale. Keep the finite cases and true placement tests separate.
 
 ## Current frontier after b5adf978
 

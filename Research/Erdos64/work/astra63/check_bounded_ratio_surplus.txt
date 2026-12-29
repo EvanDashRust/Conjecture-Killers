@@ -1,0 +1,4 @@
+half-cap route patterns 74606
+shortest paths and jumps 2500 8730
+lifted offset tests 10000
+reserve systems 1200

@@ -2,7 +2,7 @@
 
 **Status: OPEN.** Pass 430 removes rung-interior multiplicity losses, excludes dense long adjustable crossings, and combines the two length regimes to cap every true slot price in the surviving longest-rim return core by a subpolynomial function of M after a sparse cut. Long bare crossings, high-degree structure and the unrestricted ceiling remain open.
 
-- [Pass 430 loss-free path-rung pairing and long adjustable ears](Pass-430.md), [controls](Pass430PairingControl.js), [receipt](Pass430PairingControlResults.json), [subpolynomial return-core price cutoff](Pass-430-Addendum.md).
+- [Pass 430 loss-free path-rung pairing and long adjustable ears](Pass-430.md), [controls](Pass430PairingControl.js), [receipt](Pass430PairingControlResults.json), [subpolynomial return-core price cutoff](Pass-430-Addendum.md). [Separate adjustable and longest options](Pass-430-Second-Addendum.md).
 - [Pass 429 extreme-price short path-ear exclusion](Pass-429.md), [controls](Pass429PathRungControl.js), [receipt](Pass429PathRungControlResults.json). [Simultaneous scale rescaling](Pass-429-Addendum.md).
 - [Pass 428 independent full palettes and additive capture](Pass-428.md), [controls](Pass428PaletteControl.js), [receipt](Pass428PaletteControlResults.json). [All-pair independent palettes and Mabel's bounded-gap advance](Pass-428-Addendum.md).
 - [Pass 427 arbitrary-permutation routing and local path rungs](Pass-427.md), [independent topology control](Pass427PermutationRouting.js), [receipt](Pass427PermutationRoutingResults.json).

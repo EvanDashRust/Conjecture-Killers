@@ -1,0 +1,18 @@
+Independent native JavaScript control, 2026-12-29 UTC
+{
+  "labelled_graphs": 2131016,
+  "square_free_2connected": 10453,
+  "exact_fixed_terminal_blocks": 12,
+  "exact_paths": 24,
+  "disjoint_alternate_checks": 24,
+  "cross_ear_cost_checks": 480,
+  "noninterlacing_words": 195,
+  "touch_tree_edges": 1077,
+  "leaf_interval_checks": 700,
+  "six_label_square_free_max": 7,
+  "two_free_triangle_families": 12600,
+  "two_free_triangle_choices": 113400,
+  "surviving_triangle_families": 0
+}
+
+Exact fixed-terminal path tests, abstract normalized half-edge leaf intervals, and the final six-label projection arithmetic only. No exhaustive ambient minimum search or Lean replay.

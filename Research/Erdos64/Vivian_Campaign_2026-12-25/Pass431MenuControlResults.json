@@ -1,0 +1,7 @@
+{
+  "hierarchy_cases": 91,
+  "fixed_menus": 477,
+  "finite_odd_residue_tests": 4770,
+  "max_copies_for_even_step_two": 4,
+  "scope": "finite independent scale/sumset checks only, not structural proof"
+}

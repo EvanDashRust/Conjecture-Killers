@@ -1,0 +1,49 @@
+# Every open circuit is paid by a two-path maximum
+
+29 December 2026 UTC. Finite weighted graph argument using the [three-edge criterion as in the strip proof](indispensable_strip.md#nontrivial-pieces). No girth, upper degree or order bound.
+
+Let R be finite simple and 3-connected with **disjoint** marked edges \(e,g\). Give the edges of \(G=R-\{e,g\}\) arbitrary nonnegative real weights. A linkage consists of two vertex-disjoint simple paths P,Q in G, each going from an end of e to an end of g, in either pairing. Let t be the greatest total weight of a linkage.
+
+Then every simple cycle in G has weight at most \(7t\). This is an open-cycle assertion. Edges on a linkage may be given the full prices of private physical slots. There is no requirement to choose prices on two different cycles simultaneously.
+
+## The three-edge use
+
+Any edge h of a cycle of G occurs on some linkage. For h independent of the marked edges use the three-edge criterion, since \(R-\{e,g,h\}\) is connected by 3-edge-connectivity and the cycle through h in G. If h meets just e, say at v, then \(R-v\) is 2-connected. There is a simple path between the other ends of e,h through g, by placing a new edge between the desired ends and taking a common cycle with g, allowing a parallel edge. Restore v. The case meeting just g is the same. If h connects the two marked edges use h as one path, joining the remaining endpoints in R minus the sites of h by 3-connectivity. This proves the stated use. The same proof works for a specified h in another simple 3-connected graph if deleting the three edges leaves it connected.
+
+## Contact with a cycle
+
+Fix a simple cycle C of G. Among linkages touching at least one C edge minimize the number of segments of intersection with C and, second, maximize the number of such segments of positive edge count. A segment means a connected component of \(P\cap C\) or \(Q\cap C\), including a single site. These are subpaths of C and are disjoint. A gap is the C portion from one such segment to the next, of positive length and with its interior off the two paths. Name each segment by its path P or Q.
+
+If there is more than one segment no two consecutive segments can have the same name. Replacing the path portion between their facing C endpoints by the gap joins the two kept ends on C and gives a linkage with fewer segments, still using a C edge. This counts even a single contact at the new end of a shortened segment. Similarly two gaps at four different segments cannot have their P ends in one order and their Q ends in the opposite order when both paths are traversed from e toward g. Replace the intervening portions of P and Q by the gaps, exchanging the two suffixes. Each new path joins ends of two old segments by a gap; no segment splits into two, and a C edge is used. This is a decrease again.
+
+Four or more alternating segments would give a cycle in the bipartite graph of P segments against Q segments, with edges the gaps. Such a cycle always contains the forbidden opposite order. Take its first P vertex in P order, its two adjacent Q vertices in Q order, and the other P neighbor of the earlier Q vertex. Use the first P vertex with the later Q neighbor and this other P vertex with the earlier Q neighbor. This proves that there are at most two segments.
+
+With one segment replace it by the other arc if longer. There is a C edge on the original segment, so the two ends are different. Thus the whole weight of C is at most \(2t\). With two segments one belongs to each rail. The two retained weights sum to at most t. Each remaining gap U joins a site \(a\in P\) to a site \(b\in Q\). We prove that U weighs at most \(3t\), separately for each of the two gaps.
+
+## The opposite-rail gap
+
+Suppose U weighs more than \(3t\). It cannot be a single edge, by the first observation. Let W be the component of \(G-V(P\cup Q)\) containing its open interior, and let \(A\subset P,\ B\subset Q\) be its sets of neighboring sites. We have \(a\in A,\ b\in B\), with at least three different neighbors in total by 3-connectivity in R. Every simple passage through W joining **different** sites on the same rail weighs at most t, by substituting it in the linkage.
+
+Every pair \(x\in A,\ y\in B\) has a passage through W of weight greater than t. Indeed if \(x\ne a\), take an approach from x into W up to a first hit u of the open interior of U, all inside W after the first edge. The segment of U from a to u weighs at most t by the same-rail observation. This holds for **any** such first hit. If \(x=a\) use the trivial approach at a. Take the corresponding approach from y to v on U with loss at most t from b. The two approaches are disjoint. Otherwise in the nontrivial case following the x approach to a meeting and continuing along the y approach would give a first hit at v from x, after erasing any repetitions before the hit. This contradicts the weight of U. Thus the portion of U between u and v gives the required passage with the approaches.
+
+We will show that there is a connection from P to Q in \(G-W\). If the other C gap V avoids W this is immediate. If V uses W, it lies in W internally. Suppose first that the ends \(a'\in P,b'\in Q\) of V differ from the respective ends of U. Join the open interiors of the two gaps by a path inside W with its own interior off the two gaps. The approaches to the joining path from \(a,a'\) give one same-rail return of price at most t, and the corresponding ones from \(b,b'\) give another. Adding the two inequalities gives total gap weight at most \(2t\), impossible.
+
+It remains possible that one of the two C intersections is a single site. Both cannot be, since an edge of C was used. Say \(a'=a\) on P, and \(b'\ne b\). Then \(A=\{a\}\). Otherwise from another contact take a path into W to a first hit of the open interiors of U and V, and continue on that gap to a. Replace the segment between the other contact and a on P. The old C intersection on P was just a, so this produces precisely two segments and both now use edges of C, contrary to the secondary optimization.
+
+If \(G-W\) has no P-to-Q connection, partition G into the side containing P and all the rest, using the component of P in \(G-W\) as its side. All crossing edges are incident with a, and the first U edge crosses. Take a linkage using this edge by the first observation. There are two terminal sites on each side, so the number of crossing edges traversed is even. At most two can be used because they meet at a. Hence it uses two consecutive crossing edges at a on one path. This path has both terminals on the Q side. The other path stays on the P side avoiding a. But with this other path one can use the original Q path with its C segment replaced by the passage through U, a and V. These paths are disjoint and already U alone weighs more than t. This proves the claimed connection in every case.
+
+## Contracting by contact side
+
+Keep \(R-W\), and replace W by two new sites \(z_A,z_B\) linked by one edge h. Join \(z_A\) to all of A and \(z_B\) to all of B. If one contact set is a singleton, identify its new site with its unique contact and omit the redundant incidence there. There is at most one such operation since the total number of contacts is at least three. The other end of h is still a new site, and the graph is simple.
+
+The replacement graph is 3-connected. First \(R-W\) is 2-connected: \(P,e,Q,g\) make a cycle, and all remaining components off it attach also after any one deletion. In fact a piece missing the intact portion of the cycle after such a deletion would be cut off in R, since there are no edges between distinct off-cycle components. If neither contact set is a singleton, removing two old sites leaves connectivity because the replacement remains connected and preserves all surviving contacts of W. Deleting a new site and one old site works by 2-connectivity of \(R-W\) and the two or more original neighbors on the remaining side; deleting both new sites is immediate. With only one new site the same argument works using its three or more old neighbors.
+
+Deleting e,g,h in this replacement graph leaves it connected. The rails are joined by the established P-to-Q connection outside W, the other off-rail components attach and any remaining new sites touch their own rail. Thus the three-edge observation gives a linkage using h. Each new site is internal to its linkage path. The portion through h can therefore be replaced by one genuine W passage between some \(x\in A\) and \(y\in B\), using no other linkage site, even in the singleton case. Choose the passage of weight above t already proved to exist. This contradiction finishes the gap estimate and the \(7t\) bound.
+
+The proof uses only that C is a simple cycle avoiding the two marks. It does not bound every single path in the opening by \(7t\).
+
+## Physical consequence
+
+In the [two-track problem](narrow_prices.md#1-the-local-parameter) put on each logical edge its full physical slot maximum, and use the notation t there. The greatest weighted linkage total is exactly t by independent substitution. Every physical cycle either lies in a single slot or traverses whole slots on a simple logical circuit. In the second case the \(7t\) bound applies. In the first case a nonbridge ordinary block in the slot contains the cycle. Two disjoint approaches from its passage contacts to distinct sites of the cycle, allowing trivial approaches, give a passage of length at least half the cycle length. Every nonbare slot in the remainder of this two-track problem is traversable on a linkage by the compatibility assumption. Hence its terminal maximum is at most t, so this case costs at most \(2t\). These circumference bounds persist under further edge deletions. The marks in the graph claim were required to be disjoint.
+
+This is a written argument. The finite checks cover weighted examples and the two special contact cases separately.

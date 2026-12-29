@@ -1,0 +1,3 @@
+Dyadic residue and marker inequalities 4316
+Long divergence count steps 11262
+Sampled type-pair matches and rejected candidate types [(46208, 16411), (46208, 33662), (46208, 69080), (46208, 139880), (46208, 282329)]

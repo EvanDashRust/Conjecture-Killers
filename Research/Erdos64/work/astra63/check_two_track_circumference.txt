@@ -1,0 +1,4 @@
+4 graphs 1 open cycles, splits, singletons 1 1 0
+5 graphs 19 open cycles, splits, singletons 93 61 8
+6 graphs 972 open cycles, splits, singletons 14744 9544 720
+7 graphs 213 open cycles, splits, singletons 8986 6072 296

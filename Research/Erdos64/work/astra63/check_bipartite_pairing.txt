@@ -1,0 +1,3 @@
+Labeled tree checks and surviving shapes (845, {(2, False): 4, (2, True): 16})
+Direct-rung systems checked through seven sites per rail 140
+Flip offsets giving square or octagon 3

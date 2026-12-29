@@ -1,5 +1,9 @@
 # Operation Vise · 29 December 2026 UTC
 
+## Restart at the two-path proof
+
+**[Live handoff and proof sketch](ViseLive29.md)** at the requested checkpoint. The new [open circumference lemma](two_track_circumference.md) is the structural input for a possible proof of absolute J. The dual and the localization still require audit. [Logical heavy contacts](logical_heavy_order.md) restore M as the denominator scale. [The full binary frontier](binary_minimum_frontier.md) should be distinguished from the numerical [palette](plain_palette.md), [fresh comparisons](fresh_pair_model.md), [grafting](graft_control.md) and [even scaffold](even_scaffolds.md) tests, the last using [bipartite pairing](bipartite_pairing.md). No unconditional ceiling on M is asserted.
+
 ## A local two-path obstruction to polynomial prices
 
 [Counting the full variation on a chain](movement_width.md) bounds summed widths, allowing incomplete menus and preserving parity. [The two-path reduction](narrow_prices.md) yields \(\log(2+p)=O(\log(2M)+\log^2(2J))\) for physical paths and cycles. J measures only the maximum length relative to the available change in **two simultaneous tracks** between two prescribed edge pairs of a rigid opening without a competing nonbare cut edge. It suffices here to bound J by \(2^{O(\sqrt{\log(2M)})}\) for polynomial pricing. This is stronger than the earlier logarithm-squared estimate when track widths are favorable. Exposure of long bare tracks with little variation is still open.

@@ -1,0 +1,4 @@
+height 1 all grafts menus by height [2, 1]
+height 2 all grafts menus by height [4, 2, 1]
+height 3 all grafts menus by height [8, 8, 8, 1]
+height 4 original menus by height [16, 8, 4, 2, 1]

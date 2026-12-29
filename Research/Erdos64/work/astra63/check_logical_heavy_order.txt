@@ -1,0 +1,3 @@
+five-vertex chord and deletion masks 1024
+larger chord and deletion masks 3000
+qualifying small-ratio arithmetic controls 19622

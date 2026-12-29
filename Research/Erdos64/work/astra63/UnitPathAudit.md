@@ -1,0 +1,33 @@
+# Independent audit of the unit-edge path theorem
+
+29 December 2026 UTC. Written audit of [unit_path_saving.md](unit_path_saving.md) with exponent 999/1000 and the [unit-bin core](unit_bin_core.md) with order bound B^3000. I found no blocking structural, comparison-class or arithmetic error in those versions.
+
+## The small-core input
+
+The minimizing threshold uses f(s)=s/log_2(2s). Its increment on the relevant integers is less than one, giving minimum degree greater than k. In the separation calculation the two induced subgraphs overlap at the cut, and double-counting edges inside it only increases their summed edge count. For x<=n/2,
+
+    f(x+y)+f(n-x)-f(n)
+       >= x(1/log_2(2x) - 1/log_2(2n))
+       >= x/(log_2(2n))^2.
+
+The cutoff of 400 is available on both sides because of the minimum degree. In the extra deletion claim the count 4x is an edge debit, not a bound on the number of deleted vertices. The proof does not need an expansion claim on all subgraphs. It uses pruning of a particular graph after a specified deletion set.
+
+The reserve count is consistent. Deleting the other reserves costs at most R^310 vertices, and pruning costs O(R^312). At most O(R^112) candidates can lose at least half their R^200 sites. A union bound over R^110 positions against R^240 candidates tends to zero. For the protected-bin bound, a small component with boundary at most three in the pruned graph must see an earlier deleted vertex, since otherwise its boundary would separate the original core. For a given initial site, the exploration of the small component inspects at most s+3 distinct vertices. Excluded sites remain classified. The three possible exclusion positions and O(s) vertices per set give O(s^4), consistent with the R^321 allowance after the initial boundary count.
+
+A selected crossing with three flanking tips on each side at both ends can use four different neighboring bins, one on each side, since the projection is simple. Deleting the two end bins and one more still leaves a protected bin on both sides in the common giant component. The two subsequent linkages are disjoint in the physical paths as well as the bins. Each of the three cycles contains enough protected bins to support the later three-stem test.
+
+The residual-flow shortcut can be checked by marking whole bins occupied by terminals, existing support and extra tails. In the pruned untouched region every forward arc is free. On a simple augmenting path the first node there is an in-node and the last an out-node. The shortcut may be taken in this region, and the rest is bounded by counting split nodes outside it. The physical test has at most B sites per bin. Its exception exponents before the three augmentations can be taken as 6,9,12, leading to 15. The stem choices on the three cycles are alternatives, and a group uses nine different systems for nine entries. The signed sum is two because the original crossing is a physical unit. The final parity uses depth sums at the two reserve trees, which give the correct turn parity regardless of the least common ancestor. Total nonreserve occupancy O(R^115) for all systems plus O(R^64) for padding is below R^130. Nothing in this core proof requires an ambient degree lower bound, a one-defect comparison or a physical price cap beyond the stated unit-bin model.
+
+## The parent and progression proof
+
+Deleting fewer than n b^(-.001)/16 bins costs at most n b^.999/16 edges. The starting minimum degree gives at least n b^.999/4 edges. The remaining density suffices for the second expander selection and an internal path of T steps with the required wide contact spreads. Deleting its open interior leaves diameter O(log^3 b). A closing path can be shorter than T, including one edge. The projected circuit is simple. Records discount every contact whose other bin is on the same circuit. In the random selection of active parents a record aimed at another parent has probability 1/4, and a record aimed at an unused bin has probability 1/2. Opposite ends of one edge cannot both qualify. The true selected subarcs contain the recorded contacts.
+
+For clarity the following are the exponent inequalities in the version audited. They leave room for floors, ceilings and the fixed logarithms.
+
+* Threshold sum exponent .003+.990=.993 is below .997. A surviving class has at least b^.968 distinct neighbors since .990-2(.010)=.970 and the loss 2T is polylogarithmic. The expected sample exponent .718 exceeds .710. The potential debits have exponents 1.001-.247=.754 and 1.001+.003+.020-.718=.306.
+* The signed-move diameter needs order b^.008, covered by b^.010. The absolute translation cost exponent 1.011 is below 1.020. A process uses O(b^.060 log b) turns and there are at most O(b^.010) processes, so b^.080 total suffices. Although labels on the intervening turns depend on the adaptive choices, the stored increments are on different actual parents with fixed contacts. No integer identity uses a repeated physical turn.
+* The initial process costs at most order b^1.081 against KD of order b^1.098. The sampled-contact residue remains correct after the final extension because the provisional end link has the same unit price as its replacement. Interior chains have no sampled labels, and selected labels are removed before constructing the next chain.
+* The K U denominator has exponent 1.101. The number of retained chains after two residue thinnings has exponent .997-1.101-.040=-.144 relative to n, larger than the sampled-label exponent -.247 by .103. This is sufficient for the growing modulus of exponent .010. Repetition probabilities use distinct list choices rather than disjointness of all the candidate lists.
+* [Verstraëte's theorem](https://www.cambridge.org/core/journals/combinatorics-probability-and-computing/article/abs/on-arithmetic-progressions-of-cycle-lengths-in-graphs/4822D9B25EB7BB162D875C107D080973) applies with k=2W>=4 and bipartite average degree at least 8W. The last W lengths have ratio below two. Their intersection [k2 KD/8,k1 KD/2] has ratio above two. Choosing a power **before** picking the length works because the common start residue is 1 modulo the odd part and the chosen length is divisible by the two-part.
+
+Selecting a single coordinate residue modulo a fixed power p independently in each bin would immediately extend the unit statement to p-links at a loss p^2. Distances within the retained coordinates and lengths across links are all multiples of p. Normalizing them preserves simplicity of cycle lifts since the retained rail contacts lie on one common grid per bin. The stronger [signed projection](SignedTripodSaving.md) gives a uniform result for powers up to B.

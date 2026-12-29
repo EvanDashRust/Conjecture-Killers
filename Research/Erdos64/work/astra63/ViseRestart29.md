@@ -1,6 +1,6 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 03:30 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 04:33 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
 
 ## Exact comparison classes
 
@@ -15,6 +15,10 @@
 * **f2802b19.** [Direct contacts](parent_residue_tail.md) at positive density on long comparable parents force a dyadic. The odd part of the switch modulus is handled by varying the number of actual chain turns. [All scales](AllScaleResidues.md) and Vivian 415 remove comparability for the stated link menus. An arbitrary singleton price three is not licensed. [Price trimming](route_trim.md) bounds all true prices on one physical circuit outside a list of \(O(\log^2 M)\) slots by **total** \(O(j)\) for \(j\) logical steps.
 * **431c4edf.** [Armed series-parallel pieces](weak_series_parallel.md), [bounded clique subdivisions](logical_clique_packing.md), [the one-exception calculation](leaf_gcd.md) and [bounded all-pairs changes](weak_all_pairs.md) give actual linear supplies under the stated comparisons. An obstruction to growing these patches can occur in a finite side behind one joint, attached to several deleted labels. [Repeated leaf groups](repeated_leaf_groups.md) records the additional structure there. [The label optimization](label_rims.md) and [its localization](core_rims.md) require nearly linearly many independent paths to distinct high sites inside the return core of any longest cycle after sparse cuts. The exponent 8192 on the logarithm is deliberate. The cutoff is not computed.
 
+## Direct ladders and heavy windows after 71dd264b
+
+The latest [integration and tests](VisePacking.md) include [unconditional-in-degree nested ladder closure](ladder_closure.md) and a [polynomial saving for rigid unit links](unit_path_saving.md). The latter and the [power and tripod version](SignedTripodSaving.md) give disjoint dense monotone windows in a hypothetical bank of very expensive chord slots. At scale \(B=2^{(\log_2 L)^{1000}}\), \(L=\lceil\log_2(2M)\rceil\), take \(J=B^{10}\). The [six-port assembly](six_ports.md) plus [the connected parity selection](even_word.md) give the [unrestricted length cut](heavy_windows.md#one-small-cut-hits-even-the-arbitrarily-long-returns). The cut costs \(O(ML^2/B)\), small even after paying for all physical powers. It does not pay for all neighbors of those sites. Continue with the long prefixes sharing a label across many windows. Keep the window scale separate from the global maximum circumference.
+
 ## Current attack
 
 * [The circuit cut](circuit_tile_cut.md) proves that any low-loss tiling of a long circuit must include arcs whose lengths are at least its order divided by \(O(\log^2 M)\). A tile may include the entire off-rim network. A partition into small arcs forces linearly many crossings with disjoint **edges**. At unbounded degree the paths can still meet at vertices. [The terminal form](path_price_cut.md) bounds every simple logical path by \(O(M\log^2 M)\). Combine (3) of that note at \(a=8194\) with [core persistence](core_rims.md) to keep the distinct high targets even after clearing true maxima above \(\sqrt M\log^{4099}(2M)\) from the surviving return core. This does not price the attachments.
@@ -23,7 +27,7 @@
 * The second is to eliminate the finite sides obstructing [patch enlargement](weak_all_pairs.md#where-enlargement-can-fail) without restoring any forbidden joint price. Check whether repeated physical groups sharing actual high labels, or a choice of small connectors in the residual tree, force a smaller one-defect graph. Large maximum-degree loci and the unknown first proper departure continue to require attention.
 * Verification is by the adjacent Python or C++ programs and receipts. Run Python with assertions on, for instance python -B check_circuit_tile_cut.py. The abstract and bare screens require graph6 generators as specified in their notes. Distinguish these tests from the conditional previous limit arguments. The earlier [full restart](ViseHandoff.md) has the dependencies at 109dba46 and the finite-versus-growing distinction.
 
-Main was read through 4a705bee (including Vivian 417–419). Eastern fb78a85e and Clarence 83e99751 retain separate comparison and certification scopes. Check all heads again at restart.
+Main was read through 93f232ba (including Vivian 417–423 and addenda). Eastern fb78a85e and Clarence 83e99751 retain separate comparison and certification scopes. Check all heads again at restart.
 
 ## Repeated names and bounded cells after a61165fb
 

@@ -1,0 +1,3 @@
+cyclic positive cases, modulo-three exceptions (2763953, 15)
+physical arm menu instances 36
+thickening and price bounds 10000

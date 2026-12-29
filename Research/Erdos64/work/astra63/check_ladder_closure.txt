@@ -1,0 +1,6 @@
+two-axis permutations 5912
+colored zone walks 2046
+proper local ears and single-joint checks 32760
+far ordered pairs checked over all colorings 1434
+localized long-ear weaves 500
+OK

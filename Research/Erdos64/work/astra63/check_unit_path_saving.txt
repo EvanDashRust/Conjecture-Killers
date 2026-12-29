@@ -1,0 +1,4 @@
+residue selection margin in exponent thousandths 93
+parallel progression selection, turns, off-process packets 120 5811 2755
+common windows and corrected tail residues 8175
+connector permutations and actual traversals of rungs 46224 147744

@@ -1,0 +1,5 @@
+dyadic records, negative arms, half-integer arms, residue assignments (2511, 1076, 507, 112696)
+weighted list bounds 7466
+role-aware tail and last-window closures 6400
+sampled directed residue circuits 1000
+exponent checks passed

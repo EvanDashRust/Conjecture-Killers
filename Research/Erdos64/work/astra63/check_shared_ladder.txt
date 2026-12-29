@@ -1,0 +1,3 @@
+random sectors 500
+matched supports, private arms, repeated labels 1965 1957 129
+separated starts and ordered triple choices OK

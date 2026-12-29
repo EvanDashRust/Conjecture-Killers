@@ -1,0 +1,4 @@
+capped graph controls {'bare step': 14, 'moving': 1145, 'stationary': 1082, 'unused bridges': 4}
+flat state masks (all, valid, maximum steps) (694960, 62, 5)
+actual opposite-rail choices 5000
+OK

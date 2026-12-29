@@ -1,0 +1,6 @@
+actual bypass closures 8000
+disjoint triple combinations 1364
+physical relay layouts with arithmetic progression tests 600
+three-sum conflicts 29248
+uniform even clique ranges 13865
+OK

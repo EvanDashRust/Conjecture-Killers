@@ -1,5 +1,9 @@
 # Operation Vise · dependency map and restart · 26 December 2026
 
+## 29 December UTC · Packing and density
+
+[Current synthesis](VisePacking.md) includes Vivian through 411 and the Eastern comparison. [Pinned merging](pinned_density.md) eliminates the separate high-excess term at a fixed packing cardinality. [Simultaneous returns](private_returns.md) verify Alice's bound and give an all-sides forest. No absolute bound on packing cardinality or circumference follows yet.
+
 ## Sprint checkpoint · 28 December UTC
 
 Start with [the local degree argument](vacated_degree.md), [nested band closure and the witness extractor](dense_vacated_band.md#a-finite-witness-extractor), then [the finite minimum fork](first_departure.md). The extractor returns original layout indices and exact dyadic prices on success. It reconstructs 703 hits on 2,700 synthetic inputs, with 1,500 small independent group-sum checks. It does not check physical independence. Ten sprint controls now have receipts. The next implication needed is to produce sufficiently many independently closable sections in the sparse or long-resource cases, or to force a finite descent in the remaining exterior obstruction.

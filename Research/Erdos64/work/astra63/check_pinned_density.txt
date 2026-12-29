@@ -1,0 +1,5 @@
+owner patterns 1 5 3 55 22 0
+owner patterns 2 5 13 8567 2238 927
+owner patterns 3 4 54 424269 712 294
+arithmetic upper envelopes 1008477
+seven-cycle phase profiles 78125 355

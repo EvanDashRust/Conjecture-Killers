@@ -1,0 +1,13 @@
+{
+  "imageCases": 3500,
+  "collisions": 152800,
+  "stabbingChecks": 3500,
+  "duplicateBaseOpenings": 15286,
+  "wedgeSystems": 2500,
+  "wedges": 5,
+  "cleanCubicSites": 229,
+  "separatorRestorations": 35202,
+  "armFamilies": 219,
+  "independentBranches": 227,
+  "note": "Tests are synthetic geometry and combinatorial controls, not an exhaustive extremal proof or Lean verification."
+}

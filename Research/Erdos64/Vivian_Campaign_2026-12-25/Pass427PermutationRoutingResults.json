@@ -1,0 +1,8 @@
+{
+  "six_port_exterior_cases": 45,
+  "arbitrary_permutation_multisource_trials": 2250,
+  "totalMerges": 1886,
+  "maxMerges": 5,
+  "seed": "0x427a5eed",
+  "note": "finite synthetic topology controls, not a formal proof or dyadic search"
+}

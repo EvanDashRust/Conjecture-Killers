@@ -1,0 +1,5 @@
+Repair/fold geometry fixtures 719 (leaf deletions 316); early/invalid skipped 2781; rooted walks 54777; dyadic cycle lifts 3454
+Lift outcomes: {"av":1387,"old":958,"terminal":441,"bv":668}
+Length-four full-boundary geodesic relations 7
+Private chord matching fixtures 1500; arms 16811
+All controls passed. Synthetic geometry, not dyadic-free witnesses or inherited theorem replay.

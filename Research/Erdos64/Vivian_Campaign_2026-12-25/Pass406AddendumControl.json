@@ -1,0 +1,8 @@
+{
+  "triplesLowW": 264,
+  "triplesHighW": 1783,
+  "longCircuits": 17953,
+  "parallelChecks": 18000,
+  "parallelAvoiding": 2,
+  "monotoneTriples": 287
+}

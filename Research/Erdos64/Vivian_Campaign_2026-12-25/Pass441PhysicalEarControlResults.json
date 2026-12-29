@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "scope": "Enumerated cycles in small disjoint synthetic paths with private direct links; quotient block tips; finite padding and interval checks only.",
+  "graphs": 3000,
+  "cycles": 1588,
+  "projectedCircuits": 1588,
+  "blocks": 8057,
+  "incidentPairTests": 1745,
+  "paddingTests": 10000,
+  "surplusTests": 10000
+}

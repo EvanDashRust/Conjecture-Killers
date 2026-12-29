@@ -1,5 +1,11 @@
 # Operation Vise · 29 December 2026 UTC
 
+## A closed-contact search
+
+The [paid-side comparison](paid_side_search.md) closes both contacts of a new component with only two contacts to an old 2-connected subgraph. The component is paid once by a genuine internal bivalent. Its available through intervals can be carried through subsequent tests simultaneously. [The run](paid_side_search.txt) agrees with the physical two-defect exclusion through circumference 28 in fewer nodes. This is its own computation using the earlier side-profile search. No unrestricted conclusion is assigned to any finite screen.
+
+[Pass 438](https://github.com/EvanDashRust/Conjecture-Killers/blob/75b82660/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-438.md) uses all retained stars, closes a marked interval at the two original sites and isolates the charge of only severe menus in a price trim. The endpoint identification at three positions additionally forces a genuine zero-shift sum. A zero shift is a comparison at a new merger and is not counted as an available route of length zero in the original network.
+
 ## Physical route charges without an interval assumption
 
 * The [physical tile estimate](physical_tile_cut.md) applies to a longest physical cycle of a dyadic-free graph of order at most N, even in the presence of two-shores. Every long through core with sufficiently few lost stars has a unit change. The [terminal omission bound](terminal_omission.md) pays for a true arm to a specified label by its length, with loss \(O(G\log G)\) if its open interior has circumference below G. This is a bound on an actual menu.

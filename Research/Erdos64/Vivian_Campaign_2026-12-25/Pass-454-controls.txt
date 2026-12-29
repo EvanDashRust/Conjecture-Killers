@@ -1,0 +1,1 @@
+{"mixedDonorRounding":6000,"convexSeparation":5000,"strictNonfaceChecks":19011,"upperOrderFits":2000,"lowerOrderFits":2000,"ringAccounting":2000,"status":"passed"}

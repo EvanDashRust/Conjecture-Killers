@@ -1,0 +1,8 @@
+{
+  "forestCases": 18000,
+  "totalPairs": 134108,
+  "menuCases": 5000,
+  "wide": 2860,
+  "exponentCases": 5,
+  "scope": "Finite forest-token counts, arithmetic menu bridges and elementary scaling only; not an independent certification of the asymptotic chain theorem."
+}

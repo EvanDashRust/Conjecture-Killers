@@ -1,0 +1,8 @@
+{
+  "signed_cases": 15354,
+  "frontier_cases": 3654,
+  "bank_count_cases": 20000,
+  "negative_fixture_parallel_paths": 64,
+  "negative_fixture_pair_checks": 2016,
+  "scope": "integer ledgers and abstract menu countercontrol; not a physical construction or Lean proof"
+}

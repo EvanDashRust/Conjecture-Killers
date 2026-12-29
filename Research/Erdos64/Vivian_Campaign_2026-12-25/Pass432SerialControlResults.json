@@ -1,0 +1,9 @@
+{
+  "nextDyadicCases": 9997,
+  "syntheticMenus": 3427,
+  "exactWordChecks": 3563,
+  "forced": 2257,
+  "remaining": 1306,
+  "benignExampleChecks": 199,
+  "scope": "synthetic menu arithmetic only; no actual graph census"
+}

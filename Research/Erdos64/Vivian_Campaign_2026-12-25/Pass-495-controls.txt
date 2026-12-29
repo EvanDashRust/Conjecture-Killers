@@ -1,0 +1,5 @@
+Two genuine interval criterion: 754368 cases
+One interval and fixed physical route: 114865 cases
+Separated ball fixtures: 3500; balls checked 4316; marks 4316; max simultaneous 12
+Absorption hypotheses satisfied: 203180 integer cases
+All controls passed. Arithmetic/metric fixtures only; no inherited graph theorem or Lean verification claimed.

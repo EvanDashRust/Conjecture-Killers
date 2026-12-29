@@ -1,0 +1,5 @@
+bin circuit exchanges 405, retained cycles 1033
+ladder exchanges 350, retained cycles 1274
+short label-free cycles discarded 254
+signed score words 2000, exponent inequalities 2
+OK

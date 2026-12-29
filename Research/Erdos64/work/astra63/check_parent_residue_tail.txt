@@ -1,0 +1,4 @@
+Cayley difference sets and largest shortest distance 16382 6
+odd-factor progression constructions and actual turns 300 2076
+power costs, tail lengths and residue closures 37464
+two simultaneous peeling thresholds 840 840

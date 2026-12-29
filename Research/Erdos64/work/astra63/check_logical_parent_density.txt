@@ -1,0 +1,4 @@
+difference sets and worst required number of differences (111624, 4)
+adaptive turns checked and longest construction (15065, 1421)
+large interval absorptions and zero-sum packet trials (953, 460)
+residue closures 2000

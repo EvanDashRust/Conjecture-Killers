@@ -1,0 +1,14 @@
+signed shift comparisons 2043488
+maximum observed construction turns 312
+contact parity assignments 512
+physical assemblies and families with hits (48560, 215)
+e=1/2, U/D=1, m=8, first tested valid D=2^33
+e=1/2, U/D=2, m=8, first tested valid D=2^35
+e=1/2, U/D=4, m=8, first tested valid D=2^37
+e=1/4, U/D=1, m=8, first tested valid D=2^35
+e=1/4, U/D=2, m=8, first tested valid D=2^37
+e=1/4, U/D=4, m=8, first tested valid D=2^39
+e=1/8, U/D=1, m=8, first tested valid D=2^37
+e=1/8, U/D=2, m=8, first tested valid D=2^39
+e=1/8, U/D=4, m=8, first tested valid D=2^41
+constant checks 1584

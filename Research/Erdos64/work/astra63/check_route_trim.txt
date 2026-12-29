@@ -1,0 +1,5 @@
+exact menu words 4000 over 93 menus
+removed entries 13400, accumulated small-set endpoint loss 717
+actual subdivisions 160, independently enumerated cycle lifts 4098
+artificial large-gap models 15, disjoint high-choice intervals 163850
+OK

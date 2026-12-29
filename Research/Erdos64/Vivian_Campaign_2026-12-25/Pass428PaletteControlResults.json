@@ -1,0 +1,8 @@
+{
+  "routing_tag_cases": 8,
+  "bare_role_collision_trials": 1000,
+  "affine_reference_trials": 250,
+  "exact_even_extreme_checks": 259,
+  "seed": "0x428a331",
+  "scope": "finite synthetic geometry/price controls; not a Lean proof or a graph census"
+}

@@ -1,0 +1,1 @@
+{"smallGroups":1800,"ratioLedgers":2271,"predicateLedgers":6639,"cycleChecks":600,"ringChecks":10000,"status":"passed"}

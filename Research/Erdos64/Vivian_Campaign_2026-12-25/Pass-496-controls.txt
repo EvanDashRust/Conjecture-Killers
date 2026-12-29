@@ -1,0 +1,4 @@
+Metric/price ledgers: 6217; positive-mark counts 0/1/at least 2: 382/5618/217
+Mixed singleton ledgers: 4213
+Exact series/parallel fixtures complete: 1100; rooted paths/prefixes 146882; max order 66; max rooted length 43
+All controls passed. These are finite arithmetic/geometry fixtures, not graph-level Lean or inherited theorem verification.

@@ -1,0 +1,4 @@
+odd tail and common residue cases 27648
+wide and narrow path intervals (4042, 958)
+pair/triple scale assignments 1872
+path count checks 5160

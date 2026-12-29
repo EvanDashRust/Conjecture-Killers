@@ -1,0 +1,2 @@
+serial words 15 forbidden extensions 33
+parallel pairs 120 possible [('E', 'EE'), ('EE', 'ETE')]

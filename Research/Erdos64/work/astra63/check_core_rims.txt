@@ -1,0 +1,5 @@
+nested core cases 550811
+four-access cases 258832 nonempty witness masks 4
+rim families 250 label visits 3337 external edge uses 75203
+large-scale slack probes 40
+OK

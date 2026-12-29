@@ -1,0 +1,13 @@
+3 input 1 distance2 0 noC8 0 paired6 0 bad 0
+4 input 0 distance2 0 noC8 0 paired6 0 bad 0
+5 input 1 distance2 0 noC8 0 paired6 0 bad 0
+6 input 2 distance2 0 noC8 0 paired6 0 bad 0
+7 input 6 distance2 1 noC8 1 paired6 1 bad 0
+8 input 19 distance2 5 noC8 2 paired6 1 bad 0
+9 input 73 distance2 24 noC8 1 paired6 1 bad 0
+10 input 375 distance2 141 noC8 1 paired6 0 bad 0
+11 input 2337 distance2 900 noC8 1 paired6 0 bad 0
+12 input 18039 distance2 7561 noC8 8 paired6 1 bad 0
+13 input 166821 distance2 76252 noC8 39 paired6 13 bad 0
+14 input 1819529 distance2 889946 noC8 109 paired6 39 bad 0
+15 input 23114399 distance2 12129445 noC8 377 paired6 174 bad 0

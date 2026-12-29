@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 422 localizes short full-power bank excess to linearly many separate proper branches with growing descendant logical circumference. This yields linear short-circuit interaction of bounded cells when descendant complexity is tight by number, without inverse-log cut or residual-degree-tail assumptions. The unrestricted ceiling remains open.
+**Status: OPEN.** Pass 423 strengthens the repeated finite-side obstruction: at fixed circumference b its representative label count is O(b) in active blocks and O(b³) generally, with a shorter depth bound. Pass 422's separate private-descendant alternative remains under attack. Unrestricted ceiling open.
 
+- [Pass 423 repeated leaf labels, short cycle links and interpolation](Pass-423.md), [controls](Pass423Control.js), [receipt](Pass423Control.json).
 - [Pass 422 repeated full powers and private large-circumference descent](Pass-422.md), [controls](Pass422Control.js), [receipt](Pass422Control.json), [logarithmic hierarchy budget](Pass-422-Addendum.md).
 - [Pass 421 full-price quotient obstruction and weighted station tightness](Pass-421.md), [controls](Pass421Control.js), [receipt](Pass421Control.json), [fixed-offset rank screen addendum](Pass-421-Addendum.md).
 - [Pass 420 full-menu protection and logical-cell folding](Pass-420.md), [controls](Pass420Control.js), [receipt](Pass420Control.json).

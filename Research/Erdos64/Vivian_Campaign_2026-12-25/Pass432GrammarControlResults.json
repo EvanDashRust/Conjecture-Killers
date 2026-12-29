@@ -1,0 +1,10 @@
+{
+  "cases": 660,
+  "expanded": 949,
+  "ident": 915,
+  "paths": 6889,
+  "cycs": 7740,
+  "comparisons": 125,
+  "minimumMenuRows": 416,
+  "scope": "synthetic topology/menu and sentinel identities; no dyadic-free census or theorem certification"
+}

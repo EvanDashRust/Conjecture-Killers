@@ -1,0 +1,1 @@
+{"splits":10903725,"trees":20000,"exactBranches":202312,"fan":20000,"ledgers":20000,"seed":227746362}

@@ -1,0 +1,12 @@
+{
+  "seriesCases": 3500,
+  "intervalValues": 255247,
+  "powerClosures": 3500,
+  "pairCases": 12000,
+  "pairEarChecks": 12000,
+  "completionCases": 3000,
+  "completionCycles": 171526,
+  "oneMatchCycles": 91716,
+  "twoMatchCycles": 29504,
+  "note": "Synthetic interval sums, path geometry and exact weighted completion cycle menus only; no imported extremal theorem or Lean verification."
+}

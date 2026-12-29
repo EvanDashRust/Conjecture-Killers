@@ -1,0 +1,5 @@
+tail crossings including half-integer centers 5432
+two forced siblings and closing costs 26071
+log comparison tests 1195
+independent variable terms absorbed at full diameter 1033
+large ratios through j=5000, infinite bound 0.0033393

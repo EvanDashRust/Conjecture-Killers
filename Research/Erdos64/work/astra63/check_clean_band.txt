@@ -1,0 +1,2 @@
+Images allowed by the local heights [(0, 3), (1, 1), (2, 2)]
+Ordered double choices eliminated 9

@@ -1,6 +1,10 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 16:34 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 16:39 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+
+## After 818b055a
+
+Independent adversarial review of the critical three new price inputs found no issue. See [the first tile transfer](unrestricted_tiles.md) and [the much deeper pure tree](plain_subtree.md). The physical 39 run has finished with 433,631,461 recursive calls and its coverage ledger checks. The 40 job is active using the conservative singleton 20. The successful 39 receipt supersedes the earlier status in the live note.
 
 ## After 7bf755a8
 

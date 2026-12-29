@@ -1,6 +1,6 @@
 # Extending the two-defect circumference test beyond 32
 
-29 December 2026 UTC. **Computer-assisted result.** Every nonempty simple graph of minimum degree at least two with at most two bivalents and circumference at most **38** contains a simple cycle of power-of-two length at least four. In particular any hypothetical least two-defect graph has circumference at least 39. There is no maximum-degree or graph-order limit in this statement. A graph with two bivalents alone would not disprove Erdős–Gyárfás.
+29 December 2026 UTC. **Computer-assisted result.** Every nonempty simple graph of minimum degree at least two with at most two bivalents and circumference at most **39** contains a simple cycle of power-of-two length at least four. In particular any hypothetical least two-defect graph has circumference at least 40. There is no maximum-degree or graph-order limit in this statement. A graph with two bivalents alone would not disprove Erdős–Gyárfás.
 
 This is a lower screen for a hypothetical obstruction. It gives no upper bound on the remaining circumferences.
 
@@ -8,7 +8,7 @@ This is a lower screen for a hypothetical obstruction. It gives no upper bound o
 
 Suppose there were a counterexample in that circumference range. Minimize order and then edge count within the range. The [minimum properties and initial branches](two_defect_circumference.md) and [closed-contact rule](paid_side_search.md) use genuine subgraphs and hence preserve that upper bound. Choose a longest cycle of the minimum. Its actual length c is not a power of two, and the [first ledger](paid_side_search.txt) covers every such possible length through 31. This includes the completed 31 run with 187,162,442 recursive calls. At 32 the cycle itself is forbidden.
 
-For \(33\le c\le38\), every new complete two-contact component has maximum through price at most \(\lfloor c/2\rfloor\le19\) by the same access to the old cycle. The [higher profiles](profile_high.md) give a full set of prices from one of the six rows
+For \(33\le c\le39\), every new complete two-contact component has maximum through price at most \(\lfloor c/2\rfloor\le19\) by the same access to the old cycle. The [higher profiles](profile_high.md) give a full set of prices from one of the six rows
 \[
                    [2,2],\ [3,4],\ [4,7],\ [5,8],\ [6,15],\ [7,16].
 \]
@@ -22,8 +22,10 @@ Compile as C++20 with optimization. The original runs used the Zig driver. The [
 
 ~~~text
 paid_static39 33 35 0 3
-paid_split39 36 38 0 6
+paid_split39 36 39 0 6
 ~~~
+
+The circumference-39 row ended with 27,876,807 tasks issued and the same number completed. The worker calls numbered 433,631,460, with the additional root giving 433,631,461 in the ledger. The source used in this run matched the archived dynamic program byte for byte.
 
 The number of worker threads changes the order of processing. The row counters, including depth and order maxima, should remain identical. Both programs were rebuilt and tested through 22 with literal trial insertion through 12, matching the original closed-contact ledger entry by entry. The dynamic mode also matched through 24. This is a scheduling and implementation control, not an independent enumeration by a different mathematical method. The [uncompressed ledger](two_defect_circumference.txt) reaches 29.
 

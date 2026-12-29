@@ -28,8 +28,8 @@ def validate(R, ceiling):
 
 
 initial=check("paid_side_search.txt",31)
-extra=check("paid_extended.txt",38)
+extra=check("paid_extended.txt",39)
 assert not initial.keys() & extra.keys()
 validate(initial,31)
-validate(initial|extra,38)
+validate(initial|extra,39)
 validate(check("two_defect_circumference.txt",29),29)

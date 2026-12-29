@@ -1,5 +1,13 @@
 # Operation Vise · 29 December 2026 UTC
 
+## Circumference 39 closed, and two unqualified structural advances
+
+The [physical two-defect screen](paid_extended.md) now excludes circumference at most 39. [Ledger](paid_extended.txt) and [combined arithmetic receipt](check_paid_extended.txt). The test at 40 is still separate and pending. This is a lower bound at the two-defect comparison.
+
+The [logical tile inequality](unrestricted_tiles.md) now needs no W or V. Break a tile into 2-connected logical blocks before charging, use physical detour divergence there, and retain omitted slots in full for the donor test. With [polynomial pricing](polynomial_logical_prices.md) its logarithmic charge is again at the logical scale. The new price proof was independently reviewed at the two-track, potential, repeated-target and path-cover steps with no gap identified. [Clean bands](clean_band.md) record a separate local route.
+
+In the binary obstruction a large true circuit minimum now forces [a polynomial-depth **plain** subtree](plain_subtree.md), including the minimum lower bound on its leaves. [Actual price isolation](isolated_prices.md) restricts all realizations at suitable sampled nodes. The [numerical model](plain_palette.md) remains a warning about extrapolating from terminal arithmetic alone.
+
 ## Polynomial pricing with no raw tests
 
 **[Full synthesis](polynomial_logical_prices.md)**. The open circumference bound, [common height from a flow](dual_tracks.md) and [separation of the two tracks](dual_rail_separation.md) together give an absolute bound on J. Consequently every physical path and cycle in an arbitrary ordinary derivation below N has price at most \((2M)^C\). The exponent is unevaluated. The conclusion still allows unbounded M. The controls check the finite manipulations independently of the asymptotic arguments.

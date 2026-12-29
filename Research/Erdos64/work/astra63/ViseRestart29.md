@@ -1,6 +1,10 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 13:54 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 14:23 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+
+## Shortening and the growing reserve
+
+Start with [the near-power result](cycle_reserve.md), using the [placement of the interval](exterior_reserve.md) and [monotone shortening](small_edit_descent.md). This rules out linear densities of arbitrary local price changes, without a congruence exception, at the selected large cycles. The proof allows choosing the terminals. For an arbitrary prescribed edge use [the earlier weaker version](power_reservations.md). The underlying gap theorem is at 2699040f. Main through eb727103 includes Vivian 462's interval seed and exterior bound. A useful next task is to exploit the absence of almost all bounded changing arcs at a cycle of positive relative length. A full consecutive reserve in a small subgraph does not mean a prescribed terminal pair can approach it while preserving an arbitrarily chosen long exterior.
 
 ## Vanishing gaps after 8d38c4bd
 

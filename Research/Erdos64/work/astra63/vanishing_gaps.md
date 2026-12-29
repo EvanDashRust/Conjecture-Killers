@@ -17,6 +17,8 @@ An empty maximum is zero. If G is 2-connected, (1) still holds on including the 
 
 Thus on a sequence of 2-connected graphs with \(p\to\infty,\ z=o(p)\), **every** number in \([0,p]\) is within \(o(p)\) of an actual price. This holds at arbitrary terminals, even in the presence of unbounded maximum degree or of very large physical interiors at individual contacts. The graph order comparison is essential to the proof.
 
+For comparison the [earlier embedded theorem](no_macro_gap.md) requires a 3-connected host and at most \(O(p^{1-\delta})\) sites losing host incidences. The present argument allows actual 2-contact interiors and \(o(p)\) physical low sites without that completion. The [connected deletion theorem](connected_gaps.md) separately handles deletion of a connected subgraph with an uncontrolled number of resulting low sites under its embedding and power-saving hypotheses. No such vertex-deletion conclusion is included in (1).
+
 ## Reduction to a positive extremum
 
 Take first the 2-connected class. The initial price is \(o(p)\) by [physical detour divergence](physical_detour_diverges.md#a-stronger-result-for-arbitrary-physical-terminals). Failure of the inequality for a fixed tolerance, taking successively larger proposed constants, would give \(p\to\infty,\ z=o(p)\) and a positive limiting gap fraction after choosing a subsequence. Let \(\rho>0\) be the supremum of such limiting fractions and choose a sequence attaining it by diagonalization. Write \(a<b\) for its consecutive prices, \(g=b-a\), \(g/p\to\rho\). Take a path P of length b. All statements concern genuine unit-edge prices. In particular the freedom to take a new terminal pair in this supremum is important.

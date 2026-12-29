@@ -1,0 +1,5 @@
+order 2 terminal-connected graphs 1 paths 1 nonminimum 0 articulation splices 0
+order 3 terminal-connected graphs 5 paths 6 nonminimum 1 articulation splices 0
+order 4 terminal-connected graphs 48 paths 80 nonminimum 30 articulation splices 4
+order 5 terminal-connected graphs 874 paths 2432 nonminimum 1458 articulation splices 312
+order 6 terminal-connected graphs 30264 paths 172032 nonminimum 135400 articulation splices 34848

@@ -1,0 +1,5 @@
+order 3 longest central path colorings 0
+order 4 longest central path colorings 4
+order 5 longest central path colorings 45
+order 6 longest central path colorings 1108
+signed activation sets 2480

@@ -1,0 +1,7 @@
+switches 1 templates 2
+switches 2 templates 12
+switches 3 templates 120
+switches 4 templates 1680
+repairs 27892 coordinate routes 92308
+reordered contacts 7500
+reserve crossings 16584

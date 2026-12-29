@@ -1,5 +1,11 @@
 # Operation Vise · 29 December 2026 UTC
 
+## Shortening by changing few edges and preserving a real reserve
+
+[Small edits](small_edit_descent.md) connect every path to a shortest path by strictly decreasing steps, changing \(o(p)\) edges at each step under the physical vanishing-gap assumptions. This also gives [weighted interpolation](weighted_vanishing_gaps.md). A [common family of unit changes](power_reservations.md) cannot have linear size on the crossing cycles at a specified edge. [Local changes](local_width_or_modulus.md) and [stable four-port counts](robust_switch_count.md) give interval-width criteria.
+
+Allow the choice of terminals. [A growing interval reserve](exterior_reserve.md) with a disjoint long exterior removes the local residue qualification. At any power D a fixed fraction away from 0 and c/2 for circumference c, [a pair of cycles bracketing D](cycle_reserve.md) have **sublinear packing of arbitrary nonconstant substitutions**. This holds on all cycles at \(o(c)\) edge distance as well. In the four-port case it is the connected switch count that is sublinear for each strict sign. Only opposite equal changes or two zero changes can have a block of linear binary rank. These are written results with [edit checks](check_small_edit_descent.txt), [the change arithmetic](check_local_width_or_modulus.txt) and [tour checks](check_cycle_reserve.txt). They do not force a dyadic at a remaining bounded order.
+
 ## Finite incidence restrictions in the two-defect comparison
 
 At the order-then-edge least graph allowing **two** bivalents, assume a maximum cut has exactly three monochromatic edges. [The finite index](high_cut_progress.md) records the [even-star quotient](even_star_spread.md), [mask inequality](two_defect_masks.md), [opposite degree restrictions](four_high_two_free.md), [single switched middle](switched_high_cut.md), [four-block exclusion](four_switched_cut.md) and [five-block degree test](five_high_two_free.md). Counting degrees in the crossing graph, each side must have at least five high vertices. If there are only four even high vertices in total, both sides need at least six high sites, the common part order is between 38 and 149, and all degrees are at most five. These are conditional constraints, not an enumeration of the remaining orders. The separate Python and C++ checks were replayed.

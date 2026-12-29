@@ -1,5 +1,19 @@
 # Operation Vise · 29 December 2026 UTC
 
+## Price concentration, many concurrent paths and three scales on an actual longest rim
+
+[The three-scale cut theorem](three_scale_cut.md) gives, for any admissible separated scales \(a_1\le a_2\le a_3\) and actual maximum-length rim, the bound
+\[
+ \max(p(a_1),a_1 p(a_2),a_2 p(a_3))\gtrsim M/(WL)
+\]
+where p counts **vertex-disjoint** external ears of at least the indicated cyclic span, \(L=\lceil\log_2(2M)\rceil\) and \(W=\lceil 2^{(\log_2 L)^8}\rceil\). This permits one of three growing scales to have \(M/a_i^{o(1)}\) genuine private crossings. Use the [aggregate signed comparison](simultaneous_apices.md), [station openings](station_apertures.md) and the [restoration check](check_three_scale_cut.txt). An individual ear could itself have a large logical length.
+
+[Gap concentration](three_tails.md) and [the total-bill geodesic bound](TotalGapDiameter.md) together replace a maximum gap bound by any fixed price moment above one, including a weak moment, in the stated flexible-pair exclusion. [Contact translations](ContactTranslations.md) keep the true adjustment on the geodesic. See [the sharper cube estimate](contact_cube.md) and [the tests](check_contact_translations.txt). In a small-diameter survivor with only a first moment, three successive tail sums must grow rapidly.
+
+[Removing sparse edges](aggregate_join.md) shows that a full set of much longer gaps may be deleted from an even flexible pair with only a subleading further cost in the **number** of deleted edges to restore parity. The proof applies the geodesic arguments on an entire forest at once and uses the four-edge cut condition in the original pair. [Checks](check_aggregate_join.txt). Neither the old cut condition after deletion nor one large connected remainder has been proved by the correction.
+
+The [zero-subgroup recurrence](zero_switch_recurrence.md) handles finite multiplicities of the rest of the bare names in that canopy alternative. [Vivian 428](https://github.com/EvanDashRust/Conjecture-Killers/blob/28df0041/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-428.md) and [the independent matching addendum](https://github.com/EvanDashRust/Conjecture-Killers/blob/28df0041/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-428-Addendum.md) provide wider step-two intervals on the individual passages under their hypotheses.
+
 ## Both diameter cases for bounded intersite gaps
 
 [Bounded flexible pairs](bounded_flexible_pair.md) gives \(\log n=O((\log W_0)^{3.1})\) under the stated actual independent-turn, color, common-endpoint and intersite price conditions. A random thinning permits positive lower spacing without changing the exponent. [Shallow trees](shallow_tree.md) give the lower diameter requirement. The [geodesic slope estimate](GeodesicContacts.md) and [three-strand construction](LargeDiameter.md) exclude it at large enough order. [Curve controls](check_geodesic_contacts.txt) and [chain controls](check_large_diameter.txt) are separate from the written argument. The cost between consecutive retained sites can be large, even if their local choices have bounded cost.

@@ -1,6 +1,6 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 05:31 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 05:49 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
 
 ## Exact comparison classes
 
@@ -28,6 +28,12 @@ The [one-apex theorem](one_apex_count.md) is written with [separate controls](ap
 Read [the latest index](VisePacking.md). Several deleted labels are allowed in the [many-apex theorem](many_apex_count.md). [The vertex cut](vertex_tile_cut.md) forces disjoint links of prescribed cyclic span, at cost proportional to span times a superlogarithmic scale. A bound at many scales with a smaller loss must keep all incidence restoration within the same comparison.
 
 At [flexible sites](FlexibleSites.md) independent alternatives are available for every pairing under the stated dichotomy. [The bounded-gap conclusion](bounded_flexible_pair.md) now treats large and small diameter. Its W controls the maximum physical **intersite** gap after selection of a common-endpoint rectangle. This is separate from any bound on the relative gaps in a through spectrum. The next task is handling arbitrarily uneven gap prices of small **average** in this compressed system. Varying a prescribed site and a whole adjacent link separately requires two private supports. Also attend to the case of long genuine ear paths and finite closure of the order comparison. [Width three](one_defect_width3.md) is settled by a finite checker under its explicit conditions. Main has been inspected through [427](https://github.com/EvanDashRust/Conjecture-Killers/blob/1ac1d40d/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-427.md).
+
+## Total prices and simultaneous comparisons after 8b0fae37
+
+[Three successive price concentrations](three_tails.md) now suffice as the residual small-diameter condition, with [the total-gap exclusion](TotalGapDiameter.md) on long geodesics. A fixed moment greater than one suffices for closure of that flexible-pair case. [A minimum parity correction](aggregate_join.md) works even after deleting many arbitrarily priced gaps. It can leave many small connected components. Continue on peeling minimum-reference closed trails above a dyadic threshold, using genuine turns on both visits at a shared site. Control the population of small components left after peeling. The price count of a closure must pay for the same supports that provide the switches.
+
+For a longest rim, use the [three-scale theorem](three_scale_cut.md) for vertex-disjoint paths with growing separation at one of three specified scales and a smaller loss than the separation factor. The underlying signed-count and gcd payments may be shared over disjoint interiors by [this argument](simultaneous_apices.md). Ear lengths, available menus and the location and orientation of the contacts remain separate issues. See [the index](VisePacking.md) for updates including Vivian 428 through 28df0041.
 
 ## Current attack
 

@@ -1,0 +1,4 @@
+cube component trials after edge deletions: 800
+translated pairs passing slope and window conditions: 319087
+exact two-layer covariance comparisons: 960
+coarsening comparisons (floating point): 5000

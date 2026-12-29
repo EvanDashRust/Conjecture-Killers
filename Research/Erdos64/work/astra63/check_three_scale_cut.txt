@@ -1,0 +1,4 @@
+hinge graphs and accepted traversals 11328 5501
+noncrossing edge sets and minimum selection probability 3290 0.0550994
+regions, cut sites, failures, long joints and restored off-rim sites 7014 1093 1099 1029 5766
+aggregate loss and exponent controls OK

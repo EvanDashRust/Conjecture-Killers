@@ -1,0 +1,3 @@
+deletions 4848
+residual comparisons 3889
+spaced exchange ledgers 8412

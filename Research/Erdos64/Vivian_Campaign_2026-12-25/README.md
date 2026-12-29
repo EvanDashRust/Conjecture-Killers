@@ -2,7 +2,7 @@
 
 **Status: OPEN.** Pass 421 proves a full-price logical-cell quotient obstruction under inverse-logarithmically sparse high cuts and residual degree-tail control. Weighted station tightness gives fixed-parameter chain/kernel projections and excludes the collapsed-arm alternative; bounded cells must interact in short quotient circuits on at least an inverse-logarithmic density scale in this regime. The unrestricted ceiling remains open.
 
-- [Pass 421 full-price quotient obstruction and weighted station tightness](Pass-421.md), [controls](Pass421Control.js), [receipt](Pass421Control.json).
+- [Pass 421 full-price quotient obstruction and weighted station tightness](Pass-421.md), [controls](Pass421Control.js), [receipt](Pass421Control.json), [fixed-offset rank screen addendum](Pass-421-Addendum.md).
 - [Pass 420 full-menu protection and logical-cell folding](Pass-420.md), [controls](Pass420Control.js), [receipt](Pass420Control.json).
 - [Pass 419 repair-directed exclusions through circumference ten](Pass-419.md), [circumference-nine verifier](Pass419Control.js), [receipt](Pass419Control.json), [circumference-ten verifier](Pass419CircumferenceTenControl.js), [receipt](Pass419CircumferenceTenControl.json).
 - [Pass 418 genuine-octagon finite exclusion](Pass-418.md), [complete circumference-eight verifier](Pass418Control.js), [receipt](Pass418Control.json).

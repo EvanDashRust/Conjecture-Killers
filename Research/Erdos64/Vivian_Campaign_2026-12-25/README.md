@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Mabel's written synthesis bounds opened circumference under the full smaller-body W comparison. Pass 433 supplies a separate exact first-departure test for all admissible ordinary bodies, with no W or V assumption. An empty departure and witness round now settles the unrestricted conjecture, conditional on the bounded-skeleton and regional inputs. The full rounds remain unevaluated, and uniform unrestricted circumference is not proved.
+**Status: OPEN.** Mabel's absolute opened-circumference synthesis assumes the smaller-body W comparison; Pass 433 gives an unrestricted finite first-departure test without W. Pass 434 adds genuine mixed triangle/matching dyadic descent for broad subcubic classes, with a boundary-charge certificate. No unrestricted empty round or uniform ceiling has been established.
 
+- [Pass 434 exact mixed contraction](Pass-434.md), [controls](Pass434MixedDilationControl.js), [receipt](Pass434MixedDilationControlResults.json).
 - [Pass 433 unrestricted first-departure test](Pass-433.md), [controls](Pass433DepartureControl.js), [receipt](Pass433DepartureControlResults.json). [Raw-menu saturation](Pass-433-Addendum.md), [controls](Pass433SaturationControl.js), [receipt](Pass433SaturationControlResults.json).
 - [Pass 432 exact first-event grammar](Pass-432.md), [controls](Pass432GrammarControl.js), [receipt](Pass432GrammarControlResults.json). [Mabel's pinned synthesis](https://github.com/EvanDashRust/Conjecture-Killers/blob/28620be670c9a916df65326d78e27f0cc4516b42/Research/Erdos64/work/astra63/absolute_circumference.md). [Severe-menu serial test](Pass-432-Addendum.md), [controls](Pass432SerialControl.js), [receipt](Pass432SerialControlResults.json).
 - [Pass 431 short adjustable crossing closure](Pass-431.md), [fixed-menu support extension](Pass-431-Addendum.md), [controls](Pass431MenuControl.js), [receipt](Pass431MenuControlResults.json).

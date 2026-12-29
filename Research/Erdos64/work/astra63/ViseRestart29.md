@@ -1,6 +1,12 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 17:06 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 17:19 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+
+## After 4a86e4ab
+
+**[Nearly linear pricing](nearly_linear_prices.md)** replaces the polynomial-price obligation by \(R=O(M\log^C(2M))\) on *every circuit* and every logical path of a proper occurrence, without V or W. Also \(K=O(M\log^4(2M))\). The repeated-vine proof, dual track argument, normalized signed activation and numerical thresholds have separate reviews. These are written proofs relying on the cited chain of comparisons. The old bridge-cut obstacle is now removed at threshold \(\sqrt M\) times large log powers. Still needed are arbitrary-order crossings, high-label restoration, and a finite first-obstruction exclusion. For a root on the one-defect ring use the actual path comparison of [Vivian 473](https://github.com/EvanDashRust/Conjecture-Killers/blob/5eb87bad/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-473.md). A route with independent raw maxima well above \(R\log R\) plus the logical length would, after endpoint loss, absorb every other ring block at gap K. The root itself remains distinct from a proper raw term.
+
+Last main read through 5eb87bad, including donor tickets in Vivian 474. Experiments through circumference 39 completed. Conservative 40 and the profile extension are still running locally.
 
 ## After d91dae5f
 

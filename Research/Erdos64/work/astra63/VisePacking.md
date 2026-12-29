@@ -1,5 +1,12 @@
 # Operation Vise · 29 December 2026 UTC
 
+## Nearly linear true circuit prices in every ordinary derivation
+
+**[Main result and return cut](nearly_linear_prices.md)**. With \(L=\lceil\log_2(2M)\rceil\), genuine circuit minima have \(K=O(ML^4)\) and true maximum circuit prices have \(R=O(ML^C)\) for an absolute C. This includes all physical cycles in the ordinary body. No assumption on smaller raw interval tests. The remaining problem is still an absolute ceiling on M or a strict reduction applying at finite order.
+
+* [Repeated targets on two tracks](repeated_vines.md) and [signed growth](signed_two_tracks.md) give [endpoint loss for independent steps](signed_track_activation.md). All sign combinations are numerical. They are never used as physical realizations.
+* [Scale-sensitive costs](scale_movement.md) and [the exponent calculation](subquadratic_prices.md) first give a subquadratic bound. Taking the sharper signed input gives a factor \(2^{O((\log L)^2)}\) over M. Then [the forced actual plain tree](plain_subtree.md) contradicts [the finite palette bound](plain_palette.md) for superlinear K beyond the stated logarithms. A final physical-section argument replaces the remaining factor by a power of L. Independent proof reads checked the principal new steps. The finite [scale](check_scale_movement.txt) and [section](check_nearly_linear.txt) receipts do not certify the asymptotic dependencies.
+
 ## Polynomial cardinality for the actual two-track menu
 
 For a maximum physical linkage of length t with disjoint marked edges in the local price problem, let k be the number of different totals at either pairing and \(L=\lceil\log_2(16t)\rceil\). [Control of contact prices](contact_prices.md), [monotone track bands](monotone_track_bands.md) and [exact-contact images](exact_contact_images.md) give \(t=O(k^{34} L^7)\). One tested crossing into a mixed component suffices to extend the price bound to all its contact pairs, with at most one exceptional component. The repeated-target count charges two different actual contacts when a label merger fails, and does not require both power arms in one resource at once. [Signed crossing counts](signed_cross_rungs.md) are a further tool.

@@ -1,5 +1,7 @@
 # Live restart · two disjoint tracks, 29 December 2026 UTC
 
+**Update 17:19.** [Nearly linear pricing](nearly_linear_prices.md) is the latest starting point. See [the restart](ViseRestart29.md) for dependencies. The earlier proof sketch below has been superseded.
+
 **Update 16:39.** [Circumference 39 closed](paid_extended.md). Independent proof review of the new two-track steps found no gap. See [the current restart](ViseRestart29.md).
 
 **Update 16:34.** Read [the new polynomial price argument](polynomial_logical_prices.md) first. It supersedes the proposed proof below. Use terminal-specific supply constraints, so no port toll must be estimated. The separation works entirely on the logical graph with a bounded cut even for repeated targets. Independent review is ongoing. The live searches through 39 and 40 have not been counted as complete.

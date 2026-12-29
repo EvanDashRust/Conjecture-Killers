@@ -1,0 +1,2 @@
+normalized lists and same-parity prices checked 3922 62726
+scale budget samples 96

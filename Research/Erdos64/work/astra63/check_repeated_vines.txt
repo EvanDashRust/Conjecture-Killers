@@ -1,0 +1,2 @@
+Vine configurations {'covers': 6765, 'signed corrections': 24245, 'ordinary guard same': 42171, 'touching ears': 5742, 'ordinary guard crossed': 41284, 'guard in ear same': 22448, 'one-bypass': 19440, 'guard in ear crossed': 13062}
+Disjoint strict inversion ranks 4031

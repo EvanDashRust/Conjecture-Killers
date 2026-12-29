@@ -1,0 +1,3 @@
+bands and sections 23721 1878106
+absorbed menus 98112
+plain palette thresholds 300

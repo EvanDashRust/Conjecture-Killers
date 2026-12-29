@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 417 excludes armed finite leaf blocks of logical circumference at most seven, forcing enriched bounded patch supply (circumference at least eight) under Mabel’s limiting inputs. The octagon-free extension through nine localizes the remaining pattern to active octagons. No unrestricted ceiling.
+**Status: OPEN.** Pass 418 completes the genuine logical-octagon leaf-block exclusion at circumference eight using exact residue tests and repeated three-edge bundle bounds. Under Mabel’s prior limiting inputs, uniform bounded patches can now be required to contain cycles of logical length at least nine. No unrestricted ceiling.
 
+- [Pass 418 genuine-octagon finite exclusion](Pass-418.md), [complete circumference-eight verifier](Pass418Control.js), [receipt](Pass418Control.json).
 - [Pass 417 armed leaf-block exclusion and enriched patch supply](Pass-417.md), [circumference-seven controls](Pass417Control.js), [receipt](Pass417Control.json), [octagon-free through-nine controls](Pass417OctagonFreeControl.js), [receipt](Pass417OctagonFreeControl.json).
 - [Pass 416 marked forest and signed exterior surplus](Pass-416.md), [finite inductive certificate](Pass416Certificate.json), [independent verifier](Pass416Control.js), [receipt](Pass416Control.json), [bounded-menu label projection](Pass-416-Addendum.md), [addendum controls](Pass416AddendumControl.js), [receipt](Pass416AddendumControl.json), [arbitrary-price patch extension](Pass-416-Second-Addendum.md).
 - [Pass 415 all-scale vanishing eligible contacts and exterior token count](Pass-415.md), [controls](Pass415Control.js), [receipt](Pass415Control.json).

@@ -1,0 +1,6 @@
+{
+  "trials": 12000,
+  "positiveCut": 7548,
+  "nonemptyReach": 10980,
+  "largestCut": 5
+}

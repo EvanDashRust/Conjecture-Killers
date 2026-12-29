@@ -1,0 +1,12 @@
+{
+  "families": 4842,
+  "nextChecks": 4842,
+  "weightedChecks": 8287,
+  "mixedChecks": 4005,
+  "massChecks": 2571,
+  "deficitChecks": 3445,
+  "cliqueChecks": 176185,
+  "lengthCases": 4083,
+  "specialLengths": 66,
+  "checkedLocalCaps": 505385
+}

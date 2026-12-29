@@ -1,0 +1,4 @@
+Exact parse fixtures: 900; routes 4002; largest route count 64; max parallel parts 63
+Named occurrence probabilities: 2805; bivalent long-ancestor gates 14641; equal-depth interval ledgers 6647
+Large-threshold arithmetic controls: 45438
+All controls passed. Actual finite SP geometry and arithmetic only; not dyadic-free witnesses or inherited theorem replay.

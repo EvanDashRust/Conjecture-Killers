@@ -1,0 +1,3 @@
+wire forms and shifted two-raw powers 12 37
+crossing identities, opposite and same rail tests 14364 562704 562704
+small steps, stationary steps, irreducible moving steps 296 18 102

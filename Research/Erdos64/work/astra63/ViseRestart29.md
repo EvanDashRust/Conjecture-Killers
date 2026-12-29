@@ -1,6 +1,10 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 09:26 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 09:51 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+
+## Physical price improvements after 7f2ca434
+
+Read [the current polynomial proof](polynomial_chain_prices.md) with the steps in [the index](VisePacking.md). The resulting physical price error is polynomial in the cutoff of the exterior circumference. The order coefficient in [the cut theorem](cut_order_bound.md) is now \(2^{O(L)}\). The general comparison is open. [Vivian 444](https://github.com/EvanDashRust/Conjecture-Killers/blob/017a8eec/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-444.md) reduces low counts at a fixed threshold to protected crossings. One next route is a proof of linear bounded-length packing at *every* lower threshold L. The gap case has only finite blocks of cycles below L in a local limit. The [two-defect screen](paid_side_search.md) reaches circumference 30. It is a separate computation.
 
 ## New direct comparison after d3252651
 

@@ -1,0 +1,9 @@
+arbitrary_vertices 8054
+double_cycles 6460
+four_cells 5240
+old_paths 15436
+pieces 1310
+rail_circuits 72187
+rail_diagrams 2929
+single_cycles 54032
+All identities passed with assertions enabled.

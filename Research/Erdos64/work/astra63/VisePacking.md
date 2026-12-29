@@ -1,5 +1,13 @@
 # Operation Vise · 29 December 2026 UTC
 
+## Polynomial path coverage at the physical cut
+
+The [revised price proof](polynomial_chain_prices.md) gives \(L^{O(1)}(f+hJ)\) error. It counts occupied bins at their own spacing, using [near-total power service](large_gcd_service.md) and [the elementary packet argument](small_gcd_chains.md#packets-of-small-gcd). After substitution and the same cut bootstrap, **arbitrary disjoint path coverage is polynomial** in L times \(a+k\), and the [order argument](cut_order_bound.md) bounds the order by \(a2^{O(L)}\). The earlier weaker versions are alternative proofs with fewer structural inputs.
+
+[Power at a branch](no_raw_branch_power.md) also allows gaps of two and a true closing block. It yields a power-count degree bound and [a high-site application](no_raw_vacancy.md), with [wiring checks](check_no_raw_branch_power.txt). [First-position tests](first_positions.md) use actual interior vertices of an arm. This distinction matters since a [linear-scale numerical fan](no_raw_linear_fan.md), with the [template proof](linear_fan_geometry.md), and [a subdivided wheel](no_raw_wheel.md) obstruct arguments using just whole menus. Neither gives real dyadic-free bodies. The [fan](check_no_raw_linear_fan.txt), [geometry](check_linear_fan_geometry.txt) and [first contacts](check_first_positions.txt) controls were replayed.
+
+The [two-defect physical search](paid_side_search.md) now also closes the [circumference 30 row](paid_side_search.txt).
+
 ## A direct physical bound for every cut meeting the long cycles
 
 Under the actual one-defect order comparison on a 2-connected graph, let A contain a positive number of sites including all deficient ones. If all cycles outside A have length below L, [disjoint path coverage](cut_path_bound.md) is at most \((|A|+k)2^{O(L\log^2(2L))}\) for **any** k disjoint paths outside A. The proof removes the logarithm of the host order by pricing the long projection openings against the path ratio being optimized. The [order consequence](cut_order_bound.md) gives

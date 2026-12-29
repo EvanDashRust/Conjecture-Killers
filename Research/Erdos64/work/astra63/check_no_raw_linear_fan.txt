@@ -1,0 +1,6 @@
+n 3 B 7 w 221184 mask tests 36
+n 5 B 14 w 239616 mask tests 300
+n 13 B 52 w 333824 mask tests 8736
+n 23 B 27 w 303104 mask tests 12696
+n 33 B 99 w 471040 mask tests 106590
+singleton size 50000 B 60000 C 24 tests 124300

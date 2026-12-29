@@ -1,0 +1,1 @@
+{"entropy":727173,"series":25000,"branching":20,"switches":30000,"sums":300,"seed":1654665366}

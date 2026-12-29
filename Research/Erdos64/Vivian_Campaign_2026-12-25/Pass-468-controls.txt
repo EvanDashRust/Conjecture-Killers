@@ -1,0 +1,15 @@
+Independent native JavaScript controls, 2026-12-29 UTC
+{
+  "prefixChecks": 163835,
+  "suffixChecks": 741732,
+  "unflaggedChecks": 1105104,
+  "bandPairs": 189743,
+  "bandPoints": 172356,
+  "colorings": 16352,
+  "triples": 706336,
+  "clusterChecks": 65408,
+  "rateChecks": 10000,
+  "maxNorm": 11.570122458391648
+}
+
+Finite numerical suffix, overlap, coloring and rate-control tests only; no ambient graph census or Lean replay.

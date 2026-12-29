@@ -1,0 +1,1 @@
+{"forestCovers":5000,"escapeControls":3000,"largeFailedRoots":492,"smallFailedRoots":9374,"roleControls":1500,"thirdExitControls":2500,"foldControls":2000,"status":"passed"}

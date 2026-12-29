@@ -1,0 +1,4 @@
+boundary cost tests 22320
+interval charges 55530 3 10
+two ladder entrances 760
+nested cut tests and pairs 12000 26160

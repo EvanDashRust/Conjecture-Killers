@@ -1,0 +1,9 @@
+n 2 systems 16 reroutes 18
+n 3 systems 738 reroutes 1280
+n 4 systems 66305 reroutes 171393
+n 5 systems 247 reroutes 753
+n 6 systems 703 reroutes 2911
+n 7 systems 2128 reroutes 11486
+n 8 systems 6897 reroutes 49515
+paired rows [((0, 1, 0, 3), 6234), ((0, 1, 2, 0), 8597), ((0, 1, 2, 3), 40888), ((0, 2, 0, 3), 15467), ((0, 2, 2, 3), 21979), ((2, 1, 0, 3), 46418), ((2, 1, 2, 0), 18224), ((2, 1, 2, 3), 9147)]
+mixed changes [((False, False), 226791), ((False, True), 98125), ((True, False), 143478), ((True, True), 165817)]

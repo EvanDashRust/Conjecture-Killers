@@ -1,5 +1,13 @@
 # Operation Vise · 29 December 2026 UTC
 
+## Vanishing physical gaps at arbitrary degrees
+
+[The synthesis](vanishing_gaps.md) proves that the largest gap between actual simple terminal path lengths is \(o(p)\) whenever \(p\to\infty\) is the maximum, the connected dyadic-free physical graph has order at most the one-defect minimum N and only \(o(p)\) sites below degree three. In a 2-connected graph include 0 as well. The bound is absolute relative to p, not the smaller price at a gap. [The distance comparison](external_distance.md) also applies to an arbitrary nearly full connected subgraph and a short path in its ambient graph even when the two overlap.
+
+After [collapse](gap_collapse.md) and [finite strips](finite_strips.md), start with [sparse access](distant_strip_rank.md), using [guided selection](guided_activations.md), [long last steps](long_same_rail.md), [internal turns](internal_exit_count.md) and the [high-power opening count](high_arm_failures.md). These last two controls matter when many real arms end at the same vertex. [Interior perturbations](strip_perturbations.md) now supply the input to [the traversal conversion](corridor_conversion.md). The resulting longitudinal passage on an isolated pair of intervals is simple even when a prior short route used two consecutive switches at one actual site. [Paired parity](paired_strip_parity.md) with [the finite partition and realization](strip_partition.md) contradicts a positive extremal gap.
+
+The [status and receipts](vanishing_gaps.md#status-of-the-checks) distinguish the written argument from finite verification. The proof does not impose a uniform relative mesh near small prices or show an exact dyadic cycle at any specified finite order.
+
 ## Collapse and the finite partition
 
 At a positive supremum of the limiting gap ratio, take a sequence approaching it in the **arbitrary-terminal physical class**. [Every proper direct contact is crossed](gap_collapse.md) and the whole path immediately above the gap has diameter \(o(p)\) even after deleting \(o(p)\) edges outside it. [The sharp single-hub case](extremal_exit_interval.md) is impossible even with arbitrary slack above this path. These statements still assume a positive supremum.

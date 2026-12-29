@@ -1,0 +1,4 @@
+family checks 6000
+retained hulls 3902
+used band occurrences 50437
+witness intervals 31913

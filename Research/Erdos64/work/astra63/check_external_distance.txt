@@ -1,0 +1,6 @@
+chain (2, 2, 2, 2, 2, 2) shortcut orders 1957 runs 212 lifted edges 18005
+chain (3, 2, 2, 3) shortcut orders 1957 runs 114 lifted edges 16179
+chain (2, 4, 2, 2) shortcut orders 1957 runs 68 lifted edges 16189
+chain (3, 3, 3) shortcut orders 1957 runs 16 lifted edges 15282
+chain (2, 2, 3, 2, 2, 2) shortcut orders 13700 runs 946 lifted edges 144242
+seeded chains 3000 runs 15394 peak runs 14 lifted edges 209066

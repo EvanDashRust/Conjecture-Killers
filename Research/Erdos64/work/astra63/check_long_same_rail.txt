@@ -1,0 +1,3 @@
+nested groups, exhaustive small extra contacts 188556
+last suffix exits first, nonempty interior turns [((False, False), 9934), ((False, True), 136880), ((True, False), 3077), ((True, True), 38665)]
+seeded longer groups 12400

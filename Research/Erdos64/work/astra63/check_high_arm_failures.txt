@@ -1,0 +1,5 @@
+bounded-center checks 819414
+dense enlargements 137425
+ordered traversals 46232
+sparse label obstructions 143096
+sparse rank obstructions 94136

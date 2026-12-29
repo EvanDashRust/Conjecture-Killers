@@ -1,0 +1,2 @@
+exhaustive words 301 both ends flat 100 free orientation systems 9268
+seeded double-flat words of length 63 2000

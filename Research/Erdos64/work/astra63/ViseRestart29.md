@@ -1,6 +1,12 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 13:35 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 13:54 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+
+## Vanishing gaps after 8d38c4bd
+
+Start with [the synthesis of the gap proof](vanishing_gaps.md). It proves sublinear internal gaps at any two physical terminals under the order and sparse-defect comparison. In the 2-connected case include the gap from zero. [External distance](external_distance.md) is a useful independent comparison. The main work after collapse is [interior perturbations](strip_perturbations.md) using [distant rank](distant_strip_rank.md) and [high-price failure control](high_arm_failures.md). The [alternative aggregation](aggregate_perturbation.md) checks a second version of the interval payment. All linked results have their own dependencies. The limiting claim is a written argument. It has no effective rate.
+
+The new proof supersedes the open perturbation item in the following checkpoint. It still permits a large gap as a fraction of a much smaller lower price. The next strategic questions are whether a positive fraction of **exact** lengths can be reserved along a price profile and whether scale separation in genuine raw bodies permits a strict descent. Beware the case of a finite N, where a large-order-only argument does not exclude the unknown finite obstruction. More recent main through ff745357 has Vivian 458–460 on deep incidence and spare directions with actual small ordinary failures. The comparison has to be used on the graph of the turn itself.
 
 ## Extremal gap after 5f89f878
 

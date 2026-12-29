@@ -1,0 +1,2 @@
+bin permutations 46233
+guided systems 600 sites 668819 retained 15252 four-way ties 326

@@ -1,5 +1,15 @@
 # Operation Vise · 29 December 2026 UTC
 
+## Many deleted vertices and flexible crossings
+
+[Signed growth after several deletions](many_apex_count.md) costs the number of actual deleted sites, independently of their degrees. Its separate gcd test uses the paired six-step calculation. [The vertex version of the tile cut](vertex_tile_cut.md) forces a bank of \(\Omega(m/(DWL))\) **vertex-disjoint** ears of cyclic span at least D after a permitted deletion from a cycle of length m on the stated scale. Here \(W=2^{(\log_2 L)^6}\) up to rounding. The estimates do not yet remove the dependence on D. See [the cut controls](check_vertex_tile_cut.txt).
+
+[Flexible sites](FlexibleSites.md) turns a dense arbitrary permutation between small physical rail bins either into many ordered windows or into a four-port system permitting an independent two-role price change in each of nine states. The first alternative requires aggregating many parent pairs before invoking window closure. The latter gives a simple physical realization for every connected even support in a compressed graph. [Minimum charges](flexible_cost.md) allow deleting visits, growing compulsory connected sets by short cycles and controlling two-site prices. Neither a bounded price for every gap nor a long sequence of affordable additions is guaranteed. The [site](check_flexible_sites.txt) and [minimum charge](check_flexible_cost.txt) checks use separate input models.
+
+Further controls include [interior contacts](InteriorContacts.md) and [the permutation matrix](RungMatrix.md) with [finite tests](check_interior_contacts.txt). The [two-thin-pair proof](TwoThinPairs.md) handles a signed tripod projection even with one unrestricted codegree under its stated physical contact hypotheses. [Control](check_two_thin_pairs.txt).
+
+[Vivian 426](https://github.com/EvanDashRust/Conjecture-Killers/blob/72654e42/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-426.md) independently transfers the one-apex estimate with a wider price range in the heavy case. [The addendum](https://github.com/EvanDashRust/Conjecture-Killers/blob/72654e42/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-426-Addendum.md) gives a private layout budget and stronger sparsity on that scale. Compare the simultaneous payment in the matching note at e446ae85.
+
 ## Many windows, arbitrary prices, repeated labels
 
 [Window closure](window_closure.md) excludes \(M/L^a\) ordered direct rungs across \(O(M/B)\) disjoint pairs of rail intervals on a single cycle, with \(B=\lceil 2^{(\log_2 L)^{100}}\rceil\). The pairs can be interlaced in any order. [The matching cut](window_matching.md) charges arbitrarily long external links by the length of one reassembled actual cycle. A separate payment for simultaneous longitudinal layouts treats nearby links inside windows. [The common-label calculation](common_label_chambers.md) handles the long joint approaches left after the cut, using the [one-apex theorem](one_apex_count.md) from 22c9c0b0. The full menu between prescribed opposite contacts may visit other contacts, but it cannot make three long crossings. This uses two genuine same-rail tests.

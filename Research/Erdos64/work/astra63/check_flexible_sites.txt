@@ -1,0 +1,9 @@
+n, missing pivot among all permutations: 3 6
+n, missing pivot among all permutations: 4 22
+n, missing pivot among all permutations: 5 87
+n, missing pivot among all permutations: 6 348
+n, missing pivot among all permutations: 7 1374
+n, missing pivot among all permutations: 8 5335
+explicit local layouts, price identities in groups of four: 5200
+connected even supports, comparisons of minimum tour costs: 1305 16683
+paired reference intervals checked against complete sums: 500

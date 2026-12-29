@@ -1,0 +1,5 @@
+supports 1796
+increments 49952
+restricted tours 72584
+path pairs 152
+minima-centered progression tests 150

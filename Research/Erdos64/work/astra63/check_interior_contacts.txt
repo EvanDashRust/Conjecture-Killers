@@ -1,0 +1,10 @@
+six ports, available reconnections: {1: 4, 2: 6, 3: 4, 4: 1}
+fixed bottom pairing can split a connected retained graph: verified
+no fixed occurrences, even words and failures with alternating cut: 1848 504
+all 3 by 3 ordered contact lists on four names by test: {2: 10056, 0: 3576, 1: 192}
+random ordered instances by test: {2: 988, 1: 277, 0: 935}
+binary terminal polynomial cancellations: 800
+rungs, (invertible, one circuit) counts: 2 {(1, 1): 2}
+rungs, (invertible, one circuit) counts: 4 {(0, 0): 8, (0, 1): 4, (1, 1): 12}
+rungs, (invertible, one circuit) counts: 6 {(0, 0): 336, (0, 1): 168, (1, 1): 216}
+rungs, (invertible, one circuit) counts: 8 {(0, 0): 21888, (0, 1): 9824, (1, 1): 8608}

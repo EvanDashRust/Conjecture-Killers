@@ -1,0 +1,4 @@
+simultaneous three-rail occupancy and price checks: 143360
+free-track variable layouts: 4000
+exterior identities and odd-modulus tail tests: 3584 57344
+first-to-last local tree substitutions: 13427

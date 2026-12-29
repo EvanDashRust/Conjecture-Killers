@@ -1,5 +1,13 @@
 # Operation Vise · 29 December 2026 UTC
 
+## An absolute circumference bound and the finite problem
+
+[The synthesis](absolute_circumference.md) closes the growing-circumference alternative for **ordinary roots strictly below the one-defect minimum with (W) at every strictly smaller order**. It requires no prior bound on packing size, degree, logical lengths of resources, true price gaps or the order of the root. It is a written result subject to the earlier comparison, asymptotic and computer-assisted inputs. It is not a statement that a single finite obstruction is impossible.
+
+Use [the tripod interface](TripodClosure.md) to assemble the [spare rail](SpareRail.md), [two-bin projection](CloseTripodProjection.md), [clustered alternatives](clustered_tripods.md) and [ordered tripod closure](OrderedTripodWindows.md). See [the route checks](check_spare_rail.txt) and [the scale checks](check_absolute_circumference.txt).
+
+The [first circumference crossing](first_circumference_crossing.md) explains how the qualitative conclusion gives a terminating cap procedure with fixed data at each inner round. No numerical global threshold has been computed. The next target is the unrestricted **finite** comparison. A failure of the raw interval predicate (W) is not in itself an Erdős–Gyárfás counterexample. Check the one-defect graph directly or rule out every remaining finite deployment by an actual reduction.
+
 ## Actual short crossings after 07532b89
 
 [The short reduction](short_crossing_reduction.md) and [its early two-step refinement](paid_two_prefix.md) distinguish actual two-terminal supports from true tripods. The extra access in the refinement belongs to one physical arm from the first internal site. It need not be traversable at the same time as the record. Use widely separated scales to allow the indicated losses.

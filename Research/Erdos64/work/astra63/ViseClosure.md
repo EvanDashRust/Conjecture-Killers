@@ -1,5 +1,9 @@
 # Operation Vise · live proof dependencies
 
+## 29 December UTC · The large-rim argument
+
+[Read the new synthesis](absolute_circumference.md) and [current restart](ViseRestart29.md). A written uniform bound for the opened logical circumference is now assembled under the exact comparison stated there, allowing a passing root. [First crossing](first_circumference_crossing.md) gives a termination argument. No numerical cutoff has been computed and the unrestricted finite question remains open here.
+
 ## 29 December UTC · Current return-core program
 
 [Full restart](ViseRestart29.md) and [incoming mathematics](VisePacking.md) track the exact premises. Continue with [the circuit cut](circuit_tile_cut.md), [residual price ceiling](path_price_cut.md), [weighted marks](weighted_marks.md) and [the leaf alternative](weak_all_pairs.md). No absolute circumference ceiling or unrestricted resolution is claimed.

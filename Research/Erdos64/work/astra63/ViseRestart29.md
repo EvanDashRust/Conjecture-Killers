@@ -1,6 +1,12 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 05:49 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 06:30 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+
+## New starting point for the finite problem
+
+The [absolute circumference synthesis](absolute_circumference.md) assembles the new written large-rim argument, with [the first crossing](first_circumference_crossing.md) supplying a finite threshold procedure. The hypothesis is the full comparison below the root, including arbitrary fresh smaller bodies. It does not use an unrestricted minimum in place of that comparison. Remaining work is to settle a single possible finite minimum or counterexample, audit all dependencies and, where useful, replace the large computations with mathematical reductions. No actual value of the global bound has been found and no exhaustive run through it is claimed.
+
+The route is [three scales](three_scale_cut.md), [all genuine lengths](all_long_ears.md), [the short classification](short_crossing_reduction.md) with [its refinement](paid_two_prefix.md), then [arbitrary active or unit](active_arbitrary_order.md), [tripods](TripodClosure.md), [paid length three](paid_six.md) and [the other paid cases](paid_passage.md). The [total flexible theorem](total_flexible_pair.md) removes the old intersite gap obstruction. Historical open directions below are superseded where this index gives a newer result. Main was inspected through Vivian 431 at 1152797c. See [the evolving index](VisePacking.md).
 
 ## Exact comparison classes
 

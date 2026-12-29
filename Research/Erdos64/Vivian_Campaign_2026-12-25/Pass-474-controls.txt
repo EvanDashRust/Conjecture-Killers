@@ -1,0 +1,3 @@
+Pass 474 deterministic V8 replay, 2026-12-29 UTC.
+{"tickets":2469,"order":2600,"offsets":5200,"targets":6000,"parities":6000,"sparse":500,"seed":1218458324}
+2,600 donor order controls, 5,200 endpoint offset inequalities, 2,469 synthetic cases with actual arithmetic dyadic tickets, 6,000 target-progression controls, 6,000 endpoint color/parity controls, 500 sparse exponent comparisons, all passed. These numerical fixtures neither prove the fresh smaller graph theorem nor rerun the full packet theorem. No downloaded scripts or Lean verification.

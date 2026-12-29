@@ -1,0 +1,7 @@
+{
+  "graphCases": 1500,
+  "footCases": 9000,
+  "ledgerCases": 10000,
+  "parityCases": 10000,
+  "scope": "finite oriented-foot exchange and widened packet margin checks; signed-set and actual body theorems are written dependencies, no Lean"
+}

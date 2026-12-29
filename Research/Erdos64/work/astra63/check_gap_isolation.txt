@@ -1,0 +1,7 @@
+gap_isolation finite controls passed
+cycle closures = 67506
+ear inequalities = 64845
+path insertions = 45748
+split pole closures = 9195
+two-connected hosts = 249
+two-contact splits = 2675

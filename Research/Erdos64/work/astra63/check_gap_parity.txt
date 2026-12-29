@@ -1,0 +1,6 @@
+Segments 1 endpoint systems 1 nontrivial lifts 1
+Segments 2 endpoint systems 16 nontrivial lifts 18
+Segments 3 endpoint systems 729 nontrivial lifts 1271
+Segments 4 endpoint systems 3500 nontrivial lifts 9106
+Segments 5 endpoint systems 3500 nontrivial lifts 13050
+All checks passed

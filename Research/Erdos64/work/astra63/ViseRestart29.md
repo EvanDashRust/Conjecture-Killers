@@ -1,6 +1,12 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 12:00 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 12:25 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+
+## Stretch and isolation after da218a8a
+
+The [isolation proof](gap_isolation.md) gives small separators between any two physically distant rails and is shorter than [the stretch proof](cycle_stretch.md). Read its two-contact split carefully. Splitting an arbitrary vertex may create a dyadic through the two copies. Here the other attachment separates the copies. Use [the parity theorem](gap_parity.md) and [a short differing arc](short_differing_arc.md) on gaps between actual prices. [Short generators](short_generators.md) only preserves a signed decomposition and a total extra traversal count.
+
+The latest main read through 1ba62ab1 includes paid pairs on the mixed links and an independent whole-slot calculation in Vivian 453. The [agreement proof](short_route_agreement.md) and [sharp donor calculation](optimal_raw_trim.md) are also relevant. A useful next step is to combine the dense actual shortcut bank with repetitions and nested ordering. A shorter-than-span ear on a path immediately above a gap must save at least that whole gap. Its interior must avoid every required path position. If using order limits for the tips, preserve the difference between coincident limits and coincident real sockets.
 
 ## Physical detour divergence after cd6e6ce3
 

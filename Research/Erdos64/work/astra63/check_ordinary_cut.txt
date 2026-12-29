@@ -1,0 +1,2 @@
+Four distinct two- or three-feet stars, P=5 {'tested': 209440, 'bypasses': 195468, 'max steps': 2, 'closed chamber incidences': 25186, 'segments': 151480, 'windows': 74914, 'signature routes': 2250}
+Seeded stars, P=10..80 {'tested': 9000, 'bypasses': 8321, 'segments': 23749, 'signature routes': 749695, 'max steps': 59, 'windows': 103843, 'closed chamber incidences': 2005}

@@ -1,0 +1,5 @@
+Projected radix-5 mixed residues 2293 out of 3125
+Branch words checked for unique common zero position 8188
+Small-shift low-interval tests 416134
+Equal-pair high-interval tests 15957
+Separated-level choice inequalities 215806

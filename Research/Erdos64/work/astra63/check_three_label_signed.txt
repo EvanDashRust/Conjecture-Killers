@@ -1,0 +1,2 @@
+Order controls {'right invasions': 518550, 'left invasions': 504842, 'lists': 70360, 'peak window count': 10}
+Tripod plus crossing arm {'scores': 125950, 'zero reversal': 60781}

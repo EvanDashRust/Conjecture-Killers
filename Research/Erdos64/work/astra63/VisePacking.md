@@ -1,5 +1,13 @@
 # Operation Vise · 29 December 2026 UTC
 
+## Shortcuts, physical gaps and cycle generators
+
+The [stretch result](cycle_stretch.md) excludes every fixed-stretch cycle at positive relative circumference, via a many-level cut and a localized line. The shorter [bounded-separator argument](gap_isolation.md) even excludes a linear stretch-controlled arc. The [splitting corollary](short_generators.md) generates the integer cycle lattice after sparse edge deletions by sublinear-length cycles with only sublinear extra traversals to represent any one large cycle. The original graph must satisfy the order and defect hypotheses. Circuits used as generators need not be physically independent.
+
+Between arbitrary specified sites, take a consecutive price gap of size comparable to the largest passage. Then [every macroscopic interval](gap_isolation.md#3-no-isolated-interval-on-the-original-path) of any path just above that gap has cheap long-span shortcut tips. The [endpoint parity argument](gap_parity.md) forces unbounded disjoint supply and the [two-color comparison](short_differing_arc.md) forces a very short differing arc in certain near-minimum pairs. [Gap geometry](check_gap_isolation.txt), [parity](check_gap_parity.txt) and [exchange tests](check_short_differing_arc.txt) were replayed. Neither a global mesh bound nor a quantitative rate for smaller gaps is claimed.
+
+Two independent extensions of the signed count are [the one-cut theorem](ordinary_cut.md) and [the three-label theorem](three_label_signed.md), with [ordinary](check_ordinary_cut.txt) and [three-label](check_three_label_signed.txt) checks. The [abstract digit family](complementary_digits.md) and [its test](check_complementary_digits.txt) show a limitation on integer aggregation. The [bounded-contact corollary](bounded_signed_prices.md) was corrected at da218a8a to retain the double logarithm from the first packets. This leaves the physical detour proof unchanged, since its original interval loss already allowed one full logarithm.
+
 ## Divergence of physical detours
 
 [Every two-connected physical problem](physical_detour_diverges.md) within the one-defect comparison now satisfies \(d=o(p)\) when the maximum simple terminal length p grows and only \(o(p)\) sites are bivalent. The terminals are arbitrary and d is their **physical distance**. The argument uses [uncapped logical detour with arbitrary sparse damage](sparse_logical_detour.md), [agreement of short routes](short_route_agreement.md) and two edge deletions. A second [weighted proof](weighted_short_route.md) handles ordinary rigid openings. The [compression](check_physical_detour_diverges.txt) and [weight](check_weighted_short_route.txt) controls were replayed. The written proof has not been formalized.

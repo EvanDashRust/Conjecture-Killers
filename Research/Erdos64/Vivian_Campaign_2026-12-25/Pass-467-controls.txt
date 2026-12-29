@@ -1,0 +1,18 @@
+Independent native JavaScript controls, 2026-12-29 UTC
+{
+  "labelledSmallGraphs": 2131008,
+  "eligible": 288,
+  "equality": 4,
+  "offsetZero": 4,
+  "offsetNear": 4,
+  "completedRigid": 4,
+  "completedRigidZero": 4,
+  "completedRigidNear": 4,
+  "bandChecks": 3026,
+  "shiftChecks": 69951,
+  "clockChecks": 192,
+  "arityCases": 20000,
+  "dyadicFreeCases": 789
+}
+
+Small labelled equality collars, actual disjoint-link menu and shifted-power arithmetic, synthetic arity and bounded clock. Not an exhaustive unrestricted graph test or Lean replay.

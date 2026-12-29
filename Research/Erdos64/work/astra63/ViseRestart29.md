@@ -1,6 +1,10 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 10:16 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 11:01 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+
+## Current frontier after b5adf978
+
+Read [the latest index](VisePacking.md) for [the two-exit bank](oriented_shores.md), [even ladders](even_ladders.md), and the later [uncapped split](uncapped_logical.md), [flattening](flattened_bodies.md), [large private descendants](large_private_frontier.md) and [halving](halving_owners.md). The exponent loss still matters when pausing a route at an expensive component. Distinct holes can be separated by an expensive step on the same geodesic. A reversal retaining one need not preserve the other. Check [the existing large-core result](explicit_core_cutoff.md) before relying on a new growing qualifying-core attack. Main was fetched through 556c6133. No order threshold has been evaluated for the full conjecture.
 
 ## Current comparison after 5566bdd0
 

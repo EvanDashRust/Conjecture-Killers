@@ -1,0 +1,5 @@
+Centered spacing margins 63558
+Density deductions 39990
+Rank-interval removals 10922
+Unit reserve tests 14748
+Opened rim pairs 3867721

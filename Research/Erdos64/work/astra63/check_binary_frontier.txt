@@ -1,0 +1,5 @@
+Plain frontier midpoint checks 250731
+One-step credit checks 1857039
+Selected descent prefixes 64000
+Twice-distance closure checks 2292480
+All checks passed

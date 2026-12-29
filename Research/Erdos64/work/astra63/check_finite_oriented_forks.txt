@@ -1,0 +1,6 @@
+2 [('connected graphs', 1), ('target bottleneck', 1)]
+3 [('connected graphs', 4), ('target bottleneck', 12), ('two departures', 2)]
+4 [('connected graphs', 38), ('later fork', 6), ('nested', 24), ('target bottleneck', 208), ('two departures', 108)]
+5 [('connected graphs', 728), ('later fork', 452), ('nested', 780), ('target bottleneck', 5944), ('two departures', 7036)]
+total [('connected graphs', 771), ('later fork', 458), ('nested', 804), ('target bottleneck', 6165), ('two departures', 7146)]
+All checks passed

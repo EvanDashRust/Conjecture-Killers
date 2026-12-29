@@ -1,5 +1,19 @@
 # Operation Vise · 29 December 2026 UTC
 
+## Large prices with no raw test
+
+The [uncapped logical theorem](uncapped_logical.md) asserts that the maximum physical passage price divided by the **logical distance** tends to infinity in the 3-connected host setting with polynomially sparse logical damage, for arbitrary genuine slots. [Flattening](flattened_bodies.md) exposes selected occurrences with a charge per exposed leaf. [The consequence for an ordinary body](large_private_frontier.md) is that for bounded maximum-to-minimum ratio a growing failure of the raw interval test must have order, and even a number of derivation leaves, larger than **every fixed power of its through maximum**. The proper descending occurrences are disjoint on interiors. There is no claim that a single passage can see every one of them.
+
+[Binary splitting](binary_frontier.md) now handles arbitrary finite palettes at bounded ratio. [The halving argument](halving_owners.md) obtains actual intervals of linear width under the additional degree or sparse-neighborhood condition. Width alone need not give positive excess. See [the geodesic slab estimate](geodesic_prices.md) for a direct order-dependent bound and [the weighted ear and hub calculations](weighted_geodesic_ears.md). The controls for [uncapped splitting](check_uncapped_logical.txt), [binary frontiers](check_binary_frontier.txt) and [slab assembly](check_geodesic_prices.txt) were replayed.
+
+## Paths, supports and terminal labels
+
+* [Any disjoint path family with a sublinear number of paths](arbitrary_path_prices.md) gets a simultaneous signed bill with sublinear error **relative to ambient order**. See also [Steiner forests](steiner_prices.md), [the independent branching proof](incidence_branch_split.md), [finite-block mass](finite_block_mass.md), [sublinear connectors](sublinear_connectors.md) and the earlier [forest theorem](short_forests.md). For length scales on physical paths see [two scales](two_active_scales.md), [damaged service](damaged_gcd_service.md) and [bounded-span rails](bounded_span_rails.md), in particular estimates (14) and (15) there. [Scale](check_two_active_scales.txt) and [three-color](check_bounded_span.txt) checks were replayed.
+* [Payments on pairs](dense_paid_pairs.md), [tripods](dense_paid_tripods.md), [grouped tripods](grouped_paid_tripods.md) and [serial combinations](serial_paid_records.md) use genuine endpoint access paths and permit arbitrary bin multiplicities in the final theorem. See the [arithmetic](check_dense_paid.txt) and [cluster controls](check_grouped_paid.txt). The assumptions on costs, occupied tips and physical supports matter. The [weighted diameter estimate](weighted_trail_diameter.md) applies under its own regular-site and closed-trail tests.
+* [Long extensions of the oriented supports](oriented_escapes.md) and [a powered fork](oriented_fork_prices.md) are supplemented by [a finite derivation](finite_oriented_forks.md) with [checks](check_finite_oriented_forks.txt). These are disjoint paths of prescribed fixed length. Their eventual destinations are not prescribed.
+
+These results and the earlier comparisons are written mathematics, with separate computational controls. No claim of new proof-assistant coverage is made.
+
 ## Bounded pieces with two distinct exits and a forced unit change
 
 The [oriented-shore theorem](oriented_shores.md) gives linearly many vertex-disjoint 2-connected pieces of bounded order **and** bounded total physical degree whenever \(n\le N\) grows with a vanishing fraction of low sites. It permits sparse forbidden sites and disconnected hosts. Each piece has two actual exits to distinct outside sites, and a change of one edge on a passage between their inside contacts. One entrance also has a prescribed power. The outside pairs have bounded density, and [the spacing proof](oriented_spacing.md) limits repeated endpoints even at high degree.

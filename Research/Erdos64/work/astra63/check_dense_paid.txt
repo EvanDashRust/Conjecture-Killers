@@ -1,0 +1,4 @@
+Phase words (variable, clustered 0, clustered 1, pair, tripod) [6000, 6000, 6000, 6000, 6000]
+Balanced transitions 800 harmonic states 271200
+Cluster transitions 58564
+All controls passed.

@@ -1,0 +1,4 @@
+Hanging support cases 6424 leaf-contact cases 2523 possible expensive edges 54343
+Interval charges 232335 chosen 100824
+Exponent comparisons passed
+All controls passed

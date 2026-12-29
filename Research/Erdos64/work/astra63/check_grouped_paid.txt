@@ -1,0 +1,5 @@
+Grouped records 24000
+Serial gain configurations 5184
+Monotone triple layouts 816674
+Doubly stochastic grouped systems 40
+All controls passed.

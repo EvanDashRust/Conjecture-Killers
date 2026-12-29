@@ -1,5 +1,15 @@
 # Operation Vise · 29 December 2026 UTC
 
+## A high-degree requirement at any macroscopic price gap
+
+In a 2-connected physical graph within N, write p for the maximum through price for any two specified sites, allow \(o(p)\) bivalents, and take successive through prices \(a<b\). The [limiting order argument](gap_contact.md) gives \(b\le 3a/2+o(p)\). This still allows a macroscopic gap. If \(b-a\ge\delta p\) then all of the following restrictions apply to a path of length b.
+
+* [Four jumps](four_jump_interval.md) isolate a whole interval on which every sufficiently cheap shortcut lands in one of **boundedly many actual sites**. At least one has physical degree \(\Omega(p)\). Thus the maximum gap is \(o(p)\) for maximum degree \(o(p)\).
+* [Linear contact rank](gap_rank.md) supplies linearly many distinct starts with internally disjoint \(o(p)\)-cost arms to a single such site. Requiring distinct ends on both sides would lose this count.
+* [Short-route coverage](short_route_coverage.md) uses the one-sided stretch conclusion and a half-unit flow. After any sparse edge deletion preserving connectivity of the terminals, every remaining edge on a terminal path lies on one at price at most a. The actual incidence qualifications are important. Splitting an arbitrary vertex can introduce a dyadic through both copies.
+
+The [contact](check_gap_contact.txt), [jump-order](check_four_jump_interval.txt) and [coverage](check_short_route_coverage.txt) receipts test local calculations only. Main read through [Vivian 455](https://github.com/EvanDashRust/Conjecture-Killers/blob/8be90294/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-455.md) includes [strict-order mixed donors](https://github.com/EvanDashRust/Conjecture-Killers/blob/8be90294/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-454.md) and a minimum-scale charge on an actual terminal route.
+
 ## Shortcuts, physical gaps and cycle generators
 
 The [stretch result](cycle_stretch.md) excludes every fixed-stretch cycle at positive relative circumference, via a many-level cut and a localized line. The shorter [bounded-separator argument](gap_isolation.md) even excludes a linear stretch-controlled arc. The [splitting corollary](short_generators.md) generates the integer cycle lattice after sparse edge deletions by sublinear-length cycles with only sublinear extra traversals to represent any one large cycle. The original graph must satisfy the order and defect hypotheses. Circuits used as generators need not be physically independent.

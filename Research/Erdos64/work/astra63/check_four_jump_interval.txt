@@ -1,0 +1,6 @@
+XYAB X1 A2 B1 Y2 A1 X2 Y1 B2
+ABXY A1 X2 Y1 B2 X1 A2 B1 Y2
+BXYA B1 Y2 A1 X2 Y1 B2 X1 A2
+Distinct pair orders 6
+Shortening amounts 409600
+Consecutive-bin comparisons 3812256

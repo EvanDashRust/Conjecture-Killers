@@ -1,0 +1,2 @@
+unions 93261 extra routes covered by bridge checks 54240
+access pairs 756065 new adjacencies tested 9890

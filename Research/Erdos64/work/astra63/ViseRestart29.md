@@ -1,6 +1,12 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 12:25 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 12:47 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+
+## Current gap obstruction after 37155fc8
+
+Start with [the updated index](VisePacking.md). Read [the one-sided isolation](gap_isolation.md), [three halves](gap_contact.md), [a fixed set of outside labels](four_jump_interval.md), [linear rank to one real hub](gap_rank.md) and [persistence under edge deletion](short_route_coverage.md). A relative gap at overall scale p now needs linearly large maximum degree. No such estimate has yet been proved when b is small relative to p. Arithmetic menus alone, even satisfying many orders of the offset tests, have countermodels. Any actual use of a terminal merger has to rule out a cycle through both new copies where applicable.
+
+Last read main 8be90294 through Vivian 455. The active technical problem is exclusion of a high-degree common exit on linear many disjoint real approaches, or a different descent handling ordinary bodies whose longest price dominates their minimum. The physical circumference search remains independent of the qualitative arguments.
 
 ## Stretch and isolation after da218a8a
 

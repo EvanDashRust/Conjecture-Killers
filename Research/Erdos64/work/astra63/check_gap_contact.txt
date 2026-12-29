@@ -1,0 +1,3 @@
+grid span thresholds n=5..25 verified as floor(n/3)+1
+crossing surgeries = 248064
+B=3 limiting example verified on 300 grids

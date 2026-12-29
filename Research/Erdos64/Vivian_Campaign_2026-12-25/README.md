@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 421 proves a full-price logical-cell quotient obstruction under inverse-logarithmically sparse high cuts and residual degree-tail control. Weighted station tightness gives fixed-parameter chain/kernel projections and excludes the collapsed-arm alternative; bounded cells must interact in short quotient circuits on at least an inverse-logarithmic density scale in this regime. The unrestricted ceiling remains open.
+**Status: OPEN.** Pass 422 localizes short full-power bank excess to linearly many separate proper branches with growing descendant logical circumference. This yields linear short-circuit interaction of bounded cells when descendant complexity is tight by number, without inverse-log cut or residual-degree-tail assumptions. The unrestricted ceiling remains open.
 
+- [Pass 422 repeated full powers and private large-circumference descent](Pass-422.md), [controls](Pass422Control.js), [receipt](Pass422Control.json).
 - [Pass 421 full-price quotient obstruction and weighted station tightness](Pass-421.md), [controls](Pass421Control.js), [receipt](Pass421Control.json), [fixed-offset rank screen addendum](Pass-421-Addendum.md).
 - [Pass 420 full-menu protection and logical-cell folding](Pass-420.md), [controls](Pass420Control.js), [receipt](Pass420Control.json).
 - [Pass 419 repair-directed exclusions through circumference ten](Pass-419.md), [circumference-nine verifier](Pass419Control.js), [receipt](Pass419Control.json), [circumference-ten verifier](Pass419CircumferenceTenControl.js), [receipt](Pass419CircumferenceTenControl.json).

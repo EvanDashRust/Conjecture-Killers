@@ -1,6 +1,12 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 08:09 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 08:43 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+
+## Results after 5ccb6eed and 44390383
+
+The [paid-side comparison](paid_side_search.md) requires two contacts to be saturated outside a *whole processed component*. Its [current ledger](paid_side_search.txt) reaches 29. Do not close either contact on inserting just one of the paths inside the component. In particular the separate through-profile calculation still has to permit any extra attachments from within it.
+
+The [overlapping coverage argument](covered_mixed.md) excludes T,P,X in the stated cubic setting without an order test. There is a separate two-hole result for disjoint T,P. The [index](VisePacking.md) collects their actual assumptions. On main through 3461c7e1 read [Vivian 439](https://github.com/EvanDashRust/Conjecture-Killers/blob/3461c7e1/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-439.md) on the adjustable path pressure and transfer to packing growth. An important remaining issue is repeated labels on the original rim, where an arm can be long while too few short power offers survive the count. The physical and logical thresholds are separate.
 
 ## Physical and computational restart after e87a456f
 

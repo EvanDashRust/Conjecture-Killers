@@ -1,5 +1,11 @@
 # Operation Vise · 29 December 2026 UTC
 
+## Overlapping short cycles and the two-defect threshold
+
+[Triangle and pentagon coverage](covered_mixed.md) handles a cubic graph where every vertex lies on a triangle or pentagon, the triangles avoid the pentagons, and no edge joins distinct disjoint triangles. The pentagons may overlap. The proof groups double incidences and TPP triangles, permits two short departures at X only with the requisite chords, and prices all three pivot circuits on genuine routes. See the [finite grouped and residue checks](check_covered_mixed.txt). This is a written computer-assisted result, independent of any order minimum.
+
+The [closed-contact search](paid_side_search.md) has now also finished physical circumference 29. This raises the lower bound in the two-defect comparison to 30. See the [new row](paid_side_search.txt). The mixed coverage proof does not depend on this calculation.
+
 ## A closed-contact search
 
 The [paid-side comparison](paid_side_search.md) closes both contacts of a new component with only two contacts to an old 2-connected subgraph. The component is paid once by a genuine internal bivalent. Its available through intervals can be carried through subsequent tests simultaneously. [The run](paid_side_search.txt) agrees with the physical two-defect exclusion through circumference 28 in fewer nodes. This is its own computation using the earlier side-profile search. No unrestricted conclusion is assigned to any finite screen.

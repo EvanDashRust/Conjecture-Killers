@@ -1,0 +1,19 @@
+{
+  "sectorCircuit2": 1694,
+  "sectorCircuit3": 1747,
+  "sectorCircuitLong": 20559,
+  "pairCases": 16000,
+  "pairAvoidingCases": 992,
+  "pairNear": 618,
+  "pairAntipodal": 374,
+  "colorPairs": 7785,
+  "shortGirthPeels": 1000,
+  "projectionEdges": 52076,
+  "slotAnnulusTests": 161402,
+  "forbiddenAnnulusHits": 104468,
+  "menuGaps": 26967,
+  "nonEscapeCaps": 80701,
+  "dominantDichotomies": 13719,
+  "ratioCounts": 17502,
+  "childSumCases": 8000
+}

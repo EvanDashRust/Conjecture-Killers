@@ -1,8 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 428 strengthens Mabel's flexible four-port sites to independent full step-two palettes, improves the restriction-preserving reference radius, and gives a forbidden Manhattan-distance annulus for arbitrary two-rail permutations. The unresolved issue is growing or finding a sufficiently large adjustable connected support in the unrestricted opening.
+**Status: OPEN.** Mabel's bounded-gap flexible-pair theorem rules out the common-endpoint two-path case with bounded individual gaps at both large and small diameter. Pass 428 supplies independent full step-two palettes for every visit pairing and a larger restriction-preserving reference radius. The remaining gap is selection/control of actual intersite gaps and the unrestricted opening.
 
-- [Pass 428 independent full palettes and additive capture](Pass-428.md), [controls](Pass428PaletteControl.js), [receipt](Pass428PaletteControlResults.json).
+- [Pass 428 independent full palettes and additive capture](Pass-428.md), [controls](Pass428PaletteControl.js), [receipt](Pass428PaletteControlResults.json). [All-pair independent palettes and Mabel's bounded-gap advance](Pass-428-Addendum.md).
 - [Pass 427 arbitrary-permutation routing and local path rungs](Pass-427.md), [independent topology control](Pass427PermutationRouting.js), [receipt](Pass427PermutationRoutingResults.json).
 - [Pass 426 all-length shared-label return exclusion](Pass-426.md), [controls](Pass426Control.js), [receipt](Pass426Control.json), [superlog clean blocks and private layout budget](Pass-426-Addendum.md).
 - [Pass 425 local long-ear tails and separate persistent cores](Pass-425.md), [controls](Pass425Control.js), [receipt](Pass425Control.json), [two-contact pocket test](Pass-425-Addendum.md).

@@ -1,8 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 408 bounds arbitrary-price private paths from high labels to large-phase cycles, pairs the residual low forest without bare-triangle loops, and localizes its remaining near-cycle rank entirely outside the packed low cycles. The unrestricted ceiling remains open.
+**Status: OPEN.** Pass 408 bounds arbitrary-price private paths from high labels to large-phase cycles, pairs the residual low forest without bare-triangle loops, and localizes its remaining near-cycle rank entirely outside the packed low cycles. The full-graph packing addendum removes exterior rank at the cost of the packed-high boundary. The unrestricted ceiling remains open.
 
-- [Pass 408 high access and exterior forest rank](Pass-408.md), [controls](Pass408Control.js), [results](Pass408Control.json).
+- [Pass 408 high access and exterior forest rank](Pass-408.md), [controls](Pass408Control.js), [results](Pass408Control.json), [full-packing addendum](Pass-408-Addendum.md), [addendum controls](Pass408AddendumControl.js), [receipts](Pass408AddendumControl.json).
 - [Pass 407 mixed-phase cycle banks and phase-minimal returns](Pass-407.md), [controls](Pass407Control.js), [results](Pass407Control.json).
 - [Pass 406 common-phase connector banks and large-child localization](Pass-406.md), [controls](Pass406Control.js), [results](Pass406Control.json), [signed-connector addendum](Pass-406-Addendum.md), [addendum controls](Pass406AddendumControl.js), [receipts](Pass406AddendumControl.json).
 - [Pass 405 modular terminal incidence and private low-cycle bank](Pass-405.md), [controls](Pass405Control.js), [results](Pass405Control.json), [residue-only addendum](Pass-405-Addendum.md), [addendum controls](Pass405AddendumControl.js), [receipts](Pass405AddendumControl.json).

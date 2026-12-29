@@ -38,3 +38,13 @@ There is also a useful direct use of the cap that does **not** assume a below-\(
 Thus if the least severe event \(F_V\) returned by the unevaluated finite procedure is a raw failure rather than a cubic witness, one can perform this additional exact test on each minimum-order failing menu. A cap failure to produce a witness imposes (1) on that menu; a successful dyadic-free cap decides the original conjecture negatively. Neither success nor universal failure of this new test is asserted for the as-yet unevaluated catalogue.
 
 The finite replay checks the two possible cap shifts for every fixed-root labeled graph through six vertices, not just body candidates. The theorem is written and uses the previous comparison; no new global ceiling or Lean certification is claimed.
+
+## Additional seven-vertex cap
+
+An explicit second cap has vertices \(0,\ldots,6\) and edges
+\[
+02,\ 05,\ 06,\ 13,\ 14,\ 16,\ 23,\ 25,\ 34 .
+\]
+Its only bivalent vertices are \(4,5,6\); all other vertices are cubic. Its simple cycle lengths are \(\{3,5,6,7\}\), and its simple 4-to-5 path lengths are exactly \(\{3,4,5,6\}\). The eight paths, written as vertex strings, are 413205, 41325, 416025, 41605, 4316025, 431605, 43205, 4325. Thus attaching \(a\) to 4 and \(b\) to 5 leaves sole defect 6 and offers actual cap lengths \(5,6,7,8\). There are no internal dyadics. If \(|K|+7<N\), this forces \(A(K)\) to intersect \(\bigcup_{j\ge2}\{2^j-5,2^j-6,2^j-7,2^j-8\}\). Without the order assumption, avoidance of this union produces a direct counterexample by the same capping and wedge operation (order at most \(2|K|+13\)). It is a separate test from the triangle cap. For either test the entire exact raw menu is used.
+
+In particular a two-lead direct slot in an attaining opening with \(M\ge8\) omits at least eight skeleton sites from its trimmed \(K\), so has *in addition* an actual price of form \(2^j-\delta\) with \(\delta\in\{3,4,5,6\}\). Such offsets yield equal-exponent pair tests along bare paths of \(2\delta\) edges, now in radii 6, 8, 10, 12. This adds further finite types but does not yet organize them into a global routing contradiction. The displayed single cap and exact paths suffice; no claim about all three-defect graphs of order seven is needed.

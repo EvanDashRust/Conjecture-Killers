@@ -1,0 +1,10 @@
+{
+  "tree_cases": 1561,
+  "complete_route_checks": 78091,
+  "edge_disjoint_checks": 12812,
+  "complete_graph_cycle_degree_checks": 4,
+  "long_pair_paths": 420,
+  "explicit_corridor_route_checks": 560,
+  "corridor_arithmetic_checks": 85320,
+  "leaf_allocation_checks": 16751
+}

@@ -1,6 +1,6 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 02:57 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 03:30 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
 
 ## Exact comparison classes
 
@@ -23,4 +23,8 @@
 * The second is to eliminate the finite sides obstructing [patch enlargement](weak_all_pairs.md#where-enlargement-can-fail) without restoring any forbidden joint price. Check whether repeated physical groups sharing actual high labels, or a choice of small connectors in the residual tree, force a smaller one-defect graph. Large maximum-degree loci and the unknown first proper departure continue to require attention.
 * Verification is by the adjacent Python or C++ programs and receipts. Run Python with assertions on, for instance python -B check_circuit_tile_cut.py. The abstract and bare screens require graph6 generators as specified in their notes. Distinguish these tests from the conditional previous limit arguments. The earlier [full restart](ViseHandoff.md) has the dependencies at 109dba46 and the finite-versus-growing distinction.
 
-Main was read through 052cb389 (Vivian 416 and both addenda). Eastern fb78a85e and Clarence 83e99751 retain separate comparison and certification scopes. Check all heads again at restart.
+Main was read through 4a705bee (including Vivian 417–419). Eastern fb78a85e and Clarence 83e99751 retain separate comparison and certification scopes. Check all heads again at restart.
+
+## Repeated names and bounded cells after a61165fb
+
+Start at [replica tours](replica_tours.md) and [uniform leaf size](uniform_leaf_size.md), then [four scales](leaf_tree_scales.md) and [the full dependency update](VisePacking.md). Distinct names grow sublinearly in the total logical length of a connecting tree with the stated repetitions. Large trees of small diameter and the case of very few different names remain separate. For the unbounded-degree issue use [the three-start cut](three_start_cut.md) with [the finite station test](finite_station.md). Formal turns must be supported at all actual prices used on each individual cycle, and the chosen prices need not be full maxima. The two C++ checks from the preceding checkpoint were independently rebuilt and replayed. No computation of a global cap or formal certification has been made.

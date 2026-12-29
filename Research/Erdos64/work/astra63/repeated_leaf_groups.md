@@ -64,3 +64,11 @@ Section 1 therefore bounds the number of complete ordered label patterns in thes
 If all nonlabels of a retained cluster are full except at a root carrying at least two incidences, the same repeated-copy comparisons apply there. When each label is contacted at least twice within one cluster, any two copies of the same type give the signed-distance-six exclusion at their roots. These are assertions using actual compatible paths in one cluster or one comparison at a time. There is no permission to concatenate passages through different replicas that revisit a common label.
 
 No tested power from Section 3 is asserted to be inside a chosen weak interval. The missing steps include bounding or using those actual prices when they are very large, and obtaining compatible exterior routes without repeated visits to a common label.
+
+## 6. Two distinct labels, including thin incidences
+
+Suppose the only two labels of a repeated type are \(y,z\), and let their degrees in one physical \(W_i\) be \(a,b\). If both degrees are at least two, two copies have full labels, so the signed-distance-six exclusion applies. Otherwise each copy supplies an actual path from its joint \(x\) to a label, of power-of-two length allowing two, with open interior outside all labels.
+
+Indeed suppose \(a=1\). Remove \(y\) with its sole physical edge and call its inward neighbor \(u\). The neighbor is distinct from \(x\). If \(b\ge2\), identify \(x\) with \(z\) in the remaining graph. They have no direct edge by construction. A common neighbor already gives a two-edge path. Otherwise the identification is simple and the only possible bivalent is \(u\). A dyadic cycle opens to a physical \(x,z\) power path in the old graph avoiding \(y\).
+
+If \(a=b=1\), remove both labels and their leads. Their two inward neighbors \(u,v\) are distinct since a single site cannot have two label spokes and nonbare slot interiors are private. Only \(x,u,v\) can be bivalent. If \(xu\) is an edge, use it and the lead for price two. Otherwise add the edge \(xu\), leaving at most the one bivalent \(v\). The forced dyadic uses this edge, and replacing it at the end of the opened path by the original lead gives the required power from \(x\) to \(y\). Interchange \(u,v\) for access to \(z\). These tests use the original order comparison and give no upper bound on the selected powers.

@@ -1,0 +1,4 @@
+crossing choices {'excluded': 120362, 'equal': 16138}
+bounded-average four-arm windows 10000
+one-sided interval pairs 19900
+OK

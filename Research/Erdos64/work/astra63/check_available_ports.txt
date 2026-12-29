@@ -1,0 +1,4 @@
+retained labeled graphs through six, available sets (433, 12616)
+random retained ear graphs, available sets (925, 4909)
+coprime positions, residual module-three lengths (21279, [2, 5])
+projection constants and alternating residues 3500

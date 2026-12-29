@@ -1,0 +1,4 @@
+ordered cycle tests (n, cases, survivors) [(3, 46656, 458), (4, 65536, 0), (5, 59049, 0)]
+same-color shell tests 5000
+common-power annulus tests 5000
+end margins and geometric window constants OK

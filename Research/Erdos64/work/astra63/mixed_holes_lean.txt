@@ -1,0 +1,7 @@
+'Erdos64.MixedHoles.reversePath' depends on axioms: [propext, Quot.sound]
+'Erdos64.MixedHoles.reverseStart' depends on axioms: [propext, Quot.sound]
+'Erdos64.MixedHoles.rotatePath' depends on axioms: [propext, Quot.sound]
+'Erdos64.MixedHoles.rotateProtected' depends on axioms: [propext, Quot.sound]
+'Erdos64.MixedHoles.extendProtected' depends on axioms: [propext, Quot.sound]
+'Erdos64.MixedHoles.extendPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos64.MixedHoles.suffixEntry' depends on axioms: [propext, Classical.choice, Quot.sound]

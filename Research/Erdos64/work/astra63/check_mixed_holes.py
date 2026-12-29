@@ -17,7 +17,8 @@ def prev_ok(bits, i):
 def valid(m, bits, bad, forward=False):
     return (all(0 < i < m and (prev_ok(bits, i) or
                 not forward and next_ok(bits, m, i)) for i in bad)
-            and all(run(bits, x, y).bit_count() >= 7 for x, y in zip(bad, bad[1:])))
+            and all(y-x >= 7 and any(next_ok(bits, y, k) for k in range(x, y-6))
+                    for x, y in zip(bad, bad[1:])))
 
 
 def choices(incidences, site_type):

@@ -1,0 +1,16 @@
+{
+  "validPartitions": 2247,
+  "auditCases": 2390,
+  "routeChecks": 29174,
+  "fullChecks": 3,
+  "longCycles": 106,
+  "pathPartitions": 376,
+  "baseChecks": 27362,
+  "preservedRankChecks": 904,
+  "localCases": 166,
+  "localMenuChecks": 11110,
+  "samePairCases": 765,
+  "gapWitnesses": 22251,
+  "shiftChecks": 764816,
+  "countChecks": 9985
+}

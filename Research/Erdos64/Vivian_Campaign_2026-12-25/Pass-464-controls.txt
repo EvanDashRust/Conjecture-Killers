@@ -1,0 +1,17 @@
+Independent native JavaScript control, 2026-12-29 UTC
+{
+  "canonical_words": 124,
+  "diagonal_matrices": 1814,
+  "circuit_nullity_checks": 27892,
+  "post_pivot_ternary_assignments": 10162,
+  "two_nonzero_sign_patterns": 27892
+}
+
+Independent Mabel closed-contact ledger arithmetic audit at dcbb0f99c2c8dc57a8a14887ef3af401f0a15a40:
+{
+  "rows": 32,
+  "calls": 991259820,
+  "pathRows": 5816672452,
+  "last": "38"
+}
+Every nonpower circumference in [3,38] represented; all rows CLOSED; visits = 1 + chords + tripods + paid ears + fixed choices. Ledger audit only, no full search replay.

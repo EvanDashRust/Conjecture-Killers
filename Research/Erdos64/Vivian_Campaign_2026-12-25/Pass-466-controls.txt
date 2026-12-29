@@ -1,0 +1,20 @@
+Independent native JavaScript controls, 2026-12-29 UTC
+{
+  "orders": 873,
+  "assignments": 100724,
+  "weightedCases": 10476,
+  "treeChecks": 20952,
+  "interpolationCases": 10476,
+  "steps": 36461,
+  "pairChecks": 12,
+  "universalGainChecks": 10476,
+  "complementCases": 161312,
+  "fixedCases": 1744,
+  "fixedTreeChecks": 3488,
+  "sharpCases": 150,
+  "balancedCases": 4000,
+  "extractedRings": 4000,
+  "defectiveRings": 1771
+}
+
+Root half-edge circuits, exact weighted extrema, one fixed site, abstract balanced ring extraction; no ambient graph search or Lean replay.

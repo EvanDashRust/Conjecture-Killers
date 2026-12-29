@@ -1,0 +1,15 @@
+{
+  "accessCases": 5000,
+  "privateAccessChecks": 33859,
+  "bandFixtures": 4000,
+  "bandSites": 939798,
+  "maxBandRadius": 5,
+  "dirtyBudgetChecks": 4000,
+  "starFixtures": 1400,
+  "starSites": 148551,
+  "maxStarRadius": 4,
+  "consequenceCases": 1600,
+  "subsetChecks": 657276,
+  "matchingChecks": 1600,
+  "decayChecks": 24000
+}

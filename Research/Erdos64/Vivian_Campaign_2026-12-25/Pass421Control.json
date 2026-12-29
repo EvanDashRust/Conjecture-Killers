@@ -1,0 +1,46 @@
+{
+  "arithmetic_cases": 110368,
+  "separated_large_price_cases": 98165,
+  "screened_cases_outside_domain": 4,
+  "all_four_miss_total": 4,
+  "relaxed_witness": {
+    "a": [
+      "14",
+      "17",
+      "17",
+      "14"
+    ],
+    "b": [
+      "2",
+      "1",
+      "2"
+    ],
+    "s": [
+      "2",
+      "1",
+      "2"
+    ],
+    "gap": false,
+    "big": false,
+    "intervals": [
+      [
+        "34",
+        "63"
+      ],
+      [
+        "34",
+        "63"
+      ],
+      [
+        "33",
+        "62"
+      ],
+      [
+        "33",
+        "62"
+      ]
+    ]
+  },
+  "window_count_cases": 35000,
+  "scope": "arithmetic and positional controls only; no whole-graph proof or Lean replay"
+}

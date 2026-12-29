@@ -1,0 +1,32 @@
+[
+  {
+    "m": 1,
+    "total": 1,
+    "alive": 1,
+    "crossing": 1
+  },
+  {
+    "m": 2,
+    "total": 3,
+    "alive": 1,
+    "crossing": 1
+  },
+  {
+    "m": 3,
+    "total": 15,
+    "alive": 1,
+    "crossing": 1
+  },
+  {
+    "m": 4,
+    "total": 105,
+    "alive": 0,
+    "crossing": 1
+  },
+  {
+    "m": 5,
+    "total": 945,
+    "alive": 0,
+    "crossing": 1
+  }
+]

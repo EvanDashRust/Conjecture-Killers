@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "scope": "Synthetic binary series-parallel exact cells, actual terminal path enumeration, private unused support tests and service/price arithmetic. No physical-decoration or global proof certification.",
+  "cells": 1800,
+  "terminalPaths": 7298,
+  "parallelDecisions": 3091,
+  "armSupports": 3091,
+  "serviceLedgers": 5800,
+  "priceThresholds": 5800,
+  "intervalCutTests": 10000
+}

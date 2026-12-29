@@ -1,0 +1,1 @@
+{"cyclicPatterns":27710,"allBare":514,"noSingleton":1779,"syntheticMenus":1000,"orientationControls":1000,"physicalProjectionCycles":15572,"status":"passed"}

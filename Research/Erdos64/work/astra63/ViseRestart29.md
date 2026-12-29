@@ -1,6 +1,10 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 09:51 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 10:01 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+
+## Bounded physical cycles after 2ab5a540
+
+Read [the interval argument](bounded_interval_packing.md) first. The order bound now requires hitting only one bounded band per fixed L. It excludes the sparse-count side of Vivian 444 on main through 017a8eec. Main ingredients are the direct-label case of the finite-block law in 442, the actual two-terminal margin and movable step, and a physical partition with unbounded projected girth. The cut between bands is essential to that proof. The next target is to handle a dense family of overlapping bands and obtain simultaneous physical routes on a single simple cycle. Keep the gap assumption separate from any theorem about such overlapping bands.
 
 ## Physical price improvements after 7f2ca434
 

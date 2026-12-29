@@ -1,5 +1,9 @@
 # Operation Vise · 29 December 2026 UTC
 
+## Every fixed lower threshold admits a linear number of bounded physical cycles
+
+[The interval packing proof](bounded_interval_packing.md) gives constants \(K_L,C_L\) at each fixed L. In any actual dyadic-free 2-connected G of order at most N, **every** set Z containing the original deficient sites and hitting all cycles of lengths in \([L,K_L]\) has \(C_L(1+|Z|)\ge n\). This excludes the sparse maximum count alternative at fixed L in [Vivian 444](https://github.com/EvanDashRust/Conjecture-Killers/blob/017a8eec/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-444.md) in the growing-order regime. It uses [Vivian 442 §3](https://github.com/EvanDashRust/Conjecture-Killers/blob/5a3924ae/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-442.md#3-a-vertex-rooted-no-raw-law-for-finite-blocks) on direct unit decorations. The projection uses actual disjoint physical trees, with selected two-price passages kept entirely outside those trees except for their tips. This is a written argument with the cited dependencies. The constants do not control the relative size of different bands.
+
 ## Polynomial path coverage at the physical cut
 
 The [revised price proof](polynomial_chain_prices.md) gives \(L^{O(1)}(f+hJ)\) error. It counts occupied bins at their own spacing, using [near-total power service](large_gcd_service.md) and [the elementary packet argument](small_gcd_chains.md#packets-of-small-gcd). After substitution and the same cut bootstrap, **arbitrary disjoint path coverage is polynomial** in L times \(a+k\), and the [order argument](cut_order_bound.md) bounds the order by \(a2^{O(L)}\). The earlier weaker versions are alternative proofs with fewer structural inputs.

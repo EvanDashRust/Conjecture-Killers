@@ -1,0 +1,4 @@
+ordered small words 57889
+mixed repeated names 2500
+sharp path examples through 9
+same-ladder layouts 14136

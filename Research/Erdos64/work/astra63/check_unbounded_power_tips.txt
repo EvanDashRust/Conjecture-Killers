@@ -1,0 +1,5 @@
+extra contacts excluded 3438
+scaled packet labels 375
+half-modulus 2 admissible saturated colorings 4
+half-modulus 4 admissible saturated colorings 16
+half-modulus 8 admissible saturated colorings 256

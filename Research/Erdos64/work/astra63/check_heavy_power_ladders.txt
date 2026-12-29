@@ -1,0 +1,4 @@
+cyclic involution orders through 12
+two-connector tests through 10 windows
+separated mixed scales 1407
+nonmonotone lists 46218

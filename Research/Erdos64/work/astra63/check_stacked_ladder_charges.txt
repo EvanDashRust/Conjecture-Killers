@@ -1,0 +1,4 @@
+all small bridge systems 986
+random exteriors 2000
+window localizations 10000
+mixed shell use 3000

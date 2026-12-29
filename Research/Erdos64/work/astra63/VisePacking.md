@@ -1,5 +1,13 @@
 # Operation Vise · 29 December 2026 UTC
 
+## Repeated contacts and loading a single physical route
+
+On the [selected cycles](cycle_reserve.md), first read [the incidence consequence](shared_neighbor_bound.md). It uses [bounded matching](power_matching_gap.md), [the tight case](tight_power_matching.md), [repeated tips](repeated_power_tips.md) and [unrestricted multiplicities](unbounded_power_tips.md). A positive fraction of sites has neither a chord nor a shared exterior neighbor. This concerns these physical near-power cycles.
+
+For a rigid opening, [a finite ordered partition](finite_ladder_partition.md) and [the load on a marker route](rigid_ladder_load.md) turn a bound A on simultaneous cycle use into a single terminal route carrying all but \(O(A^2)\) members of a matching. [One mark on each proper ear](marked_ear_load.md) treats interior contacts and the actual sum of the other prices. In particular with \(K\) bounding true circuit minima this yields \(O((K/J+\log^2(2K))^2)\) on expensive chord matchings at proper occurrences or a failing W root, with additional length conditions for general ears. The root and terminal premises cannot be dropped from the numerical conclusion.
+
+[Even words](sharp_even_word.md), [heavy power ladders](heavy_power_ladders.md), [actual slots](heavy_slot_quotient.md), [simultaneous charges](stacked_ladder_charges.md) and [normalization by K](normalized_heavy_order.md) control a mixture of rung prices on disjoint rail intervals. The quotient distinguishes bridge ladders. Its even subsets are paid by decomposing into separate simple circuits. This does not allow using a disconnected sum as a cycle length.
+
 ## The exterior at a large V interval
 
 At an actual proper child whose V interval starts above the true-minimum threshold K, [the degree-unrestricted equality linkage](equality_linkage.md) and [its physical closing test](dominant_linkage.md) force the parent to be the root, assuming V on all proper occurrences. [Three simultaneous detour comparisons](triple_detour_credit.md) further force the chorded hexagon exterior when the root fails W, with exact child and parent menu restrictions. This strengthens the equality case in [Vivian 467](https://github.com/EvanDashRust/Conjecture-Killers/blob/0ac78a82/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-467.md). The K here is the chosen threshold from the V induction. The conditional conclusions do not grant V throughout arbitrary derivations.

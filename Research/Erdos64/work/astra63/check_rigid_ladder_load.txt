@@ -1,0 +1,4 @@
+paired-source connector tests 368
+nested marker divisions 4
+three ranks (outside flanking condition), trials and exceptions (256, 1)
+five ranks, trials and exceptions (500, 0)

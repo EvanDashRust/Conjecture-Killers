@@ -1,0 +1,10 @@
+{
+  "hosts": 1271,
+  "partitions": 192,
+  "blockChains": 407,
+  "blockPaths": 809,
+  "separatorHullTests": 248158,
+  "separatorCases": 1629355,
+  "replacementSplices": 192,
+  "note": "Finite synthetic graph controls for hulls, block chains, and simultaneous splices only; no verification of imported extremal comparison theorems."
+}

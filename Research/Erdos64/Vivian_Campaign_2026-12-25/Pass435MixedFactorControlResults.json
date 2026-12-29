@@ -1,0 +1,12 @@
+{
+  "mixed": 355173,
+  "exhaust": 2189,
+  "miss12": 14,
+  "forced3": 124,
+  "pure": 4700,
+  "space": 1997,
+  "terminalAlt": 144,
+  "dyadicCases": 3176,
+  "fullPred": 878700,
+  "scope": "arithmetic only; no graph census or formal graph proof"
+}

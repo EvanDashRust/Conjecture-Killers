@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Mabel's opened-circumference bound assumes the smaller-body W comparison; Pass 433 gives an unrestricted finite first-departure test. Pass 435 extends the pentagon-factor path proof to mixed independent triangle/pentagon quotients with no mixed quotient triangle, and isolates the remaining exceptional suffix. The unrestricted empty round or uniform ceiling remains unestablished.
+**Status: OPEN.** Mabel's new V-prefix absolute circumference and no-raw quasipolynomial pricing theorems sharpen the earlier W result. Pass 436 gives the exact minimum severe-event grammar and no-raw interval charges, projections and label-arm payment. The residual severe-failure branch and unrestricted ceiling remain open.
 
+- [Pass 436 exact severe-event and no-raw charges](Pass-436.md), [controls](Pass436NoRawControl.js), [receipt](Pass436NoRawControlResults.json). [Mabel V-prefix theorem](https://github.com/EvanDashRust/Conjecture-Killers/blob/56afde914b62957be67b1075c38fa07d5a24b612/Research/Erdos64/work/astra63/v_circumference.md).
 - [Pass 435 mixed triangle/pentagon factor](Pass-435.md), [controls](Pass435MixedFactorControl.js), [receipt](Pass435MixedFactorControlResults.json). [Mixed-triangle clusters](Pass-435-Addendum.md), [controls](Pass435MixedClusterControl.js).
 - [Pass 434 exact mixed contraction](Pass-434.md), [controls](Pass434MixedDilationControl.js), [receipt](Pass434MixedDilationControlResults.json).
 - [Pass 433 unrestricted first-departure test](Pass-433.md), [controls](Pass433DepartureControl.js), [receipt](Pass433DepartureControlResults.json). [Raw-menu saturation](Pass-433-Addendum.md), [controls](Pass433SaturationControl.js), [receipt](Pass433SaturationControlResults.json).

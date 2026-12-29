@@ -1,6 +1,12 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 08:43 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 09:26 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+
+## New direct comparison after d3252651
+
+Read [the physical bounds](cut_path_bound.md) and [order](cut_order_bound.md). They apply to any 2-connected graph G within the one-defect order bound. No assumption on terminal intervals is needed for this statement. At a maximum or maximal packing of cycles of length at least L, the uncovered order can be at most \(2^{O(L\log^2 L)}\) times the size of the covered union plus original defects. The constant may be very large. The proof charges selected real paths by an incidence forest with a physical tree at each branching block. The price ratio absorbs its own projection losses. The inputs are [exact prefix](exact_prefix_packing.md), [two directions](two_direction.md) and [simultaneous physical chain prices](physical_chain_prices.md). The finite checks do not certify these entire written arguments.
+
+The hard directions are to remove the effective layer gap in L, or force useful contacts at the shorter accessible levels on **many** actual rims. Check the latest main after [Pass 441](https://github.com/EvanDashRust/Conjecture-Killers/blob/39845d65/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-441.md). In the finite search, the uncompressed two-defect rows have been independently replayed through 28 and the compressed rows reach 29. Keep any new terminal price profiles as separate hypotheses until fully checked.
 
 ## Results after 5ccb6eed and 44390383
 

@@ -1,5 +1,13 @@
 # Operation Vise · 29 December 2026 UTC
 
+## A direct physical bound for every cut meeting the long cycles
+
+Under the actual one-defect order comparison on a 2-connected graph, let A contain a positive number of sites including all deficient ones. If all cycles outside A have length below L, [disjoint path coverage](cut_path_bound.md) is at most \((|A|+k)2^{O(L\log^2(2L))}\) for **any** k disjoint paths outside A. The proof removes the logarithm of the host order by pricing the long projection openings against the path ratio being optimized. The [order consequence](cut_order_bound.md) gives
+\[
+                             |G|\le |A|\,2^{O(L\log^2(2L))}.
+\]
+In particular this supplies an ambient-order-to-packing bound at any fixed threshold without any raw interval input. The [topology check](check_cut_paths.txt) covers 2,428 examples. This does not certify an empty unrestricted threshold round. The growth of the coefficient in L is important.
+
 ## A physical chain estimate with arbitrary menus
 
 In an actual graph of order at most N with all deficient vertices in H, suppose the circumference away from H is below L. For one longest terminal route in each of f different exterior components, [physical chain pricing](physical_chain_prices.md) gives a sum of positive errors at most \(2^{O(L\log^2 L)}(f+|H|J^2)\) against strictly negative linear signed cost. J counts possible power exponents. The variable links use the [varying-slot lemma](nonbare_path.md#what-a-varying-slot-must-offer) with [Vivian 439](https://github.com/EvanDashRust/Conjecture-Killers/blob/3461c7e1/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-439.md). This handles the damage alternative of [the long-ear comparison](https://github.com/EvanDashRust/Conjecture-Killers/blob/39845d65/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-441.md). The [checks](check_physical_chain.txt) cover selected arithmetic.

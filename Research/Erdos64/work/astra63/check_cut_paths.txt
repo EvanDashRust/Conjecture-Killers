@@ -1,0 +1,7 @@
+NetworkX 3.7
+branching_centers 1891
+bypasses 10228
+examples 2428
+extra 16265
+first_light 11668
+middles 192

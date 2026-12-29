@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 419 closes genuine armed leaf-block circumference nine and ten via repair-directed search and modular slot constraints. Under Mabel’s prior limiting inputs, bounded adjustable patches can now have logical circumference at least eleven. Sharper bundle and explicit local order bounds are recorded. No unrestricted ceiling.
+**Status: OPEN.** Pass 420 protects full physical through-menu prices at sparse high cuts, licenses true logical-cell folding and strong-access transfer, and bounds clean bivalent station chains polylogarithmically under Mabel’s station theorem. The patch and repeated-label branches remain; no unrestricted ceiling.
 
+- [Pass 420 full-menu protection and logical-cell folding](Pass-420.md), [controls](Pass420Control.js), [receipt](Pass420Control.json).
 - [Pass 419 repair-directed exclusions through circumference ten](Pass-419.md), [circumference-nine verifier](Pass419Control.js), [receipt](Pass419Control.json), [circumference-ten verifier](Pass419CircumferenceTenControl.js), [receipt](Pass419CircumferenceTenControl.json).
 - [Pass 418 genuine-octagon finite exclusion](Pass-418.md), [complete circumference-eight verifier](Pass418Control.js), [receipt](Pass418Control.json).
 - [Pass 417 armed leaf-block exclusion and enriched patch supply](Pass-417.md), [circumference-seven controls](Pass417Control.js), [receipt](Pass417Control.json), [octagon-free through-nine controls](Pass417OctagonFreeControl.js), [receipt](Pass417OctagonFreeControl.json).

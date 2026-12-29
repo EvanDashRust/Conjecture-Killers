@@ -1,0 +1,13 @@
+{
+  "seriesCases": 3000,
+  "parallelCases": 1000,
+  "layerSites": 488437,
+  "maxLayerRadius": 1,
+  "runCases": 4000,
+  "runSites": 680880,
+  "maxRunRadius": 6,
+  "unmarkedRuns": 70745,
+  "modChecks": 19996,
+  "markedCases": 12000,
+  "markNodeChecks": 228092
+}

@@ -1,0 +1,115 @@
+# Pass 482 — Full-fold exclusion of single-sided nests and a degree cap for exact cores
+
+29 December 2026 UTC. This strengthens and partially supersedes the one-sided success/failure alternative in [Pass 481](Pass-481.md) §4. We use the exact SP structure and nonleaf power offers of [Pass 479](Pass-479.md) and the full local comparisons below N. Mabel's current source head remains [6b2fbe5](https://github.com/EvanDashRust/Conjecture-Killers/tree/6b2fbe5990dac555d41218934a1f5b0bb4249dfd/Research/Erdos64/work/astra63). The key observation is a degree count: a genuine exact parallel alternative has at least two internal bivalent sites before restoration, not merely one. Merging its pole with the genuine apex therefore gives a full vertex and forces an opening outright. This is a no-V/W conclusion and gives a bound on the entire same-sided family, irrespective of the individual power prices. We also give a partial transfer to nonconstant congruent spectra and a precise escape from the wrong-hub endpoint issue in donor comparisons.
+
+## 1. Two bivalent demands force every long exact alternative's fold to fail
+
+Let U+ be a successful dyadic-free physical one-apex comparison strictly below the one-defect minimum N, with apex v. The other two exceptional sites are its prescribed feet. All other stars are full. Take the whole two-terminal return core F after deleting v. In this section suppose F has exactly constant true terminal menu, so by Pass 479 it has a reduced series/parallel derivation. Every chosen subnetwork inherits exactness by substitution. Its internal vertices have their original F-incidences there; only its two port sites can have omitted F-incidences. At each actual internal bivalent retain all needed direct or hanging extra incidences to v, using full supports private at different joints. Omit extra incidences at the two ports. A hanging side not reaching v would itself violate the smaller one-defect comparison; there are no additional exceptional internal sites in this exact two-foot setting.
+
+Take any entire alternative C at a nontrivial parallel node, with actual pole pair x,y. Every parallel alternative has the same genuine passage length s>=3, and s is not a power of two. Crucially C has **at least two internal bivalent vertices in F**. In the reduced tree its root is series (a bare link has length one, and adjacent P nodes are merged). If the branch is a unit path, it has s-1>=2 internal bivalents. Otherwise it contains a nonbridge block. By the [fixed-pair two-spare step](https://github.com/EvanDashRust/Conjecture-Killers/blob/6b2fbe5990dac555d41218934a1f5b0bb4249dfd/Research/Erdos64/work/astra63/fixed_two_spare_step.md), an exactly constant block must have at least three nonpole bivalents. As in Pass 479 the internal incidences in that block are exactly their F-incidences. This argument also shows that selected interiors with full nonpole degree cannot be mistaken for ordinary bare paths of arbitrary length.
+
+The full restored C thus sees v at **at least two distinct physical incidences**, obtained directly or from different private hanging components at those bivalent joints. Keep x,y and the apex, with all restored nonpole degrees, and merge x with v:
+
+* If there is a duplicate edge, the two incidences give a real length-two path from x to v.
+* Otherwise the merged vertex has degree at least three: x supplied at least one edge into C, and v supplied at least two. All interiors are full. Only y may be deficient. If y is a leaf, remove it, leaving at most one bivalent neighbor; if y has degree at least two leave it. (An original direct x-y edge does not exist in an exact s>=3 branch.) The resulting graph is simple, nonempty, below N, and satisfies the one-defect condition. It therefore has a forced dyadic, which must use the merger, since the original U+ was dyadic-free. Opening it gives a genuine power path from x to v in the original selected comparison. It may visit its own other pole y; no false claim of a proper endpoint path avoiding y is needed for this result.
+
+The identical claim holds on interchanging x and y. This counts actual paths in the successful folded graph at its single comparison apex. If the external labels are later unfolded, only the chosen last incidence is used.
+
+### Consequence for a whole one-sided run
+
+In Pass 481 §4, the pole x remains fixed across a chain of nested parallel occurrences, while the other pole y_i moves strictly outward and is distinct at every level. Choose one entire alternative C_i not containing the next inner occurrence. All chosen open interiors are disjoint and their different y_i are distinct. All the direct or hanging restoring supports are private off v. By the full fold above, **every selected alternative gives a real power path x-to-v**, not merely the failed ones of a success/failure dichotomy. It can pass through its own y_i without introducing overlap with another selected alternative's path.
+
+For a common power price there cannot be two of these paths. If price at least two, their disjoint interiors and common distinct endpoints give a simple cycle of twice that power; two distinct direct unit edges are excluded by simplicity. Thus there is at most one choice per ambient power exponent. If L bounds the number of these exponents, the number of levels in the one-sided run satisfies
+
+    t <= L.                                           (1)
+
+This removes the long exact one-sided branch **at arbitrary arm price**, including the cases where every selected power would have been very expensive. The nominal successful folds in the earlier one-sided argument do not occur for these complete exact alternatives. We did not require a local interval, bounded raw gap, residue reserve or a bounded ambient degree. Only the original successful comparison and actual full restoring supports were used.
+
+This is a local upper bound on the count of such repeats, not a bound on L itself. In a nested chain with h positive-motion steps, the greedy grouping of Pass 481 §3 completes a two-sided effective step after at most L+1 one-sided steps (up to an extra terminal completing step) unless that chain has ended. More conservatively at least floor((h-L)/(2L+2)) completed groups occur. Thus long exact chains can no longer avoid the two-sided switch bank by holding one pole fixed indefinitely. The same argument allows both signs of the moving pole. It does not prove that every large exact core has such a chain long enough to meet the bank activation threshold.
+
+## 2. Exact parallel arity and physical core degree are only polylogarithmic
+
+The stronger fact below addresses a different loophole: if many parallel alternatives have the same pair x,y, the forced x-v paths of §1 might all pass through y, so they are not automatically private. Use the proper-foot comparison instead.
+
+### At most 2L alternatives at a parallel node
+
+Each entire alternative C of an exact parallel node has a reduced S root (s>=3). Its open interior after removing x,y is connected by the series chain description. After restoring the private arms, the only additional label is v. If a foot is nonleaf within C, retain its first nonbridge block and the corresponding restoring supports, as in Pass 479 §2; that block's far port is different from the opposite foot because the root is S. The merge with v gives an actual power at the nonleaf foot, avoiding the opposite foot. If both feet are leaves, remove the opposite leaf and merge the chosen foot with v as in Pass 478 §2. It has at least two genuine apex incidences, so again a single possible defect. Thus **at least one** of the two feet has a genuine power access avoiding the other for each C, without requiring both offers.
+
+Different alternatives at the same pair have disjoint open interiors. Choose one such offer per alternative, assigning it to x or y as appropriate. Any two assigned to x with the same power would close a dyadic through x and v (similarly at y). There are at most L per pole. Hence
+
+    # alternatives at every exact parallel node <=2L. (2)
+
+This does not identify opposite poles when lifting a cycle. Proper endpoint avoidance is essential for (2); the weaker §1 power paths alone would not prove it in a repeated-pair family.
+
+### A rooted count at one physical vertex
+
+Let z be any actual site of F, not the removed apex. In a reduced exact SP derivation an internal vertex is introduced at a series node and is incident with at most two of its child links at that introduction. A root terminal has just one incident side (or one root parallel occurrence); a bare link contributes one actual edge. Thus it suffices to bound the number of actual edges at z inside one parallel subnetwork with pole z.
+
+Follow the tree of parallel occurrences that keep the very same real pole z. At a parallel node each alternative begins with a series path of child links (no adjacent P nodes). Reading from z, its first link either is bare, contributing one actual edge at z, or is a proper parallel child ending at an internal articulation of that alternative before the opposite port. In the latter case recurse to that P child with fixed pole z. This defines a finite rooted tree T_z of P occurrences. Call a node marked if at least one alternative starts with a bare unit. In particular every leaf is marked. At each marked node choose one entire alternative starting with a bare link, and use its full restored comparison of §1 to obtain a z-to-v power path. We charge one per marked node, not one per bare link.
+
+These choices are pairwise private off z,v even though the power path is allowed to visit its own other pole. If one chosen node is an ancestor of another, the descendant must be in a different alternative: a branch starting with a bare link contains no further descendant of the fixed-z tree. The descendant's opposite pole is strictly internal to its ancestor branch, not the ancestor's opposite pole. If two nodes are incomparable, their selected supports lie in distinct proper alternative interiors beyond their common branching ancestor and have different opposite poles. The corresponding restoring arms are private at their respective internal joints. This is precisely the reduced series geometry, not a supposition that every graph separation yields independent paths.
+
+At fixed z,v there is at most one selected path per power exponent. So there are at most L marked nodes. Every unmarked node of T_z has at least two children, since each of its at least two alternatives starts with its own proper P child. In a finite rooted tree the number of branching nodes is at most the number of leaves minus one. All leaves are marked, so there are at most L-1 unmarked nodes. Thus |T_z|<=2L-1. Each node has at most 2L alternatives by (2), so the number of bare first links at z, which accounts for the actual degree contribution of this root subnetwork, is <=(2L-1)2L.
+
+Return to the at most two child links incident to z when first introduced. Including any direct bare contributions gives
+
+    deg_F(z) <= 8L²+2.                                (3)
+
+This is an upper degree bound on the **physical exact return core after deleting the apex**, independent of its potentially enormous restored degree. It does NOT prove this degree bound for general nonconstant dirty rungs, the original host, or the apex itself. Only full exact series/parallel comparison geometry has been used. It is a useful new restriction on the exact small-positive-matching residual complementary to Pass 479's entropy/branching estimate.
+
+## 3. Same-sided congruent nests: long alternatives are paid and short runs need real bad marks
+
+The §1 degree argument is not intrinsically about constancy. Suppose instead that all true terminal lengths of the whole physical return core F are congruent modulo some g>2. Use the rooted SPQR decomposition and inherit the congruence in each actual child by substitution. Rigid nodes are now possible; we only consider an actual nested chain of parallel occurrences with a fixed pole x and distinct moving opposite poles y_i. Full restoration to v is still required at the selected interiors. Count d_0 genuine original exceptional sites, which may now include additional fresh feet, separately.
+
+Call an unused parallel alternative **short** only if the entire physical alternative is one unit edge or is a two-edge path. At most one such branch can occur at one parallel node (two direct edges violate simplicity, two two-edge paths give a square, and one of each violates congruence modulo g>2). Every other complete alternative contains at least two internal bivalent sites: if it has only series bridges and no nonbridge block it is an actual path of length>=3, and any nonbridge block with at most two nonpole bivalents has a one- or two-edge terminal variation by the fixed-pair two-spare theorem, impossible under the inherited g congruence. Internal degrees of these blocks agree with F away from their poles. Thus when such a long alternative has full restored nonexceptional support, merge x and v as in §1 to get a genuine power x-to-v opening. This proof does not need its price spectrum to be constant.
+
+In the nested chain choose a long unused alternative wherever possible, otherwise the available short one. The selected open interiors are private and opposite tips are distinct. At most d_0 of the selected long alternatives or their required hanging supports can contain an original exceptional internal site (one per private support); charge these separately. Apart from them at most L selected long alternatives can occur, by the same fixed-pair power projection. Long alternatives that do not restore full degree at a required joint are not licensed comparisons; in the stated one-apex setting the only such failure is an exception-containing side, already charged.
+
+### Long short-bypass runs require a genuine exceptional incidence bank
+
+Between the charged long alternatives take a maximal run consisting only of selected short bypasss, with the same fixed pole x and increasing moving poles y_i. Retain every indicated actual short spoke from x to its y_i, and the entire flanking SPQR subnetworks between consecutive y_i along the chosen side. This does not contract their actual lengths. The retained graph is a fan with chain sections. It is a bare **physical** pole network on x,y_last completed by their virtual edge; one-deletion connectivity follows from the return-core structure of each chain section and the spokes to x. Every simple path from x to y_last chooses one spoke and then traverses the chain of sections, since revisiting x is illegal. Its true cost is congruent to the outer occurrence's residue, by substitution of each alternative and flank in the original chain. No signed metric is used here.
+
+Each internal moving pole except y_first has three actual incidences (its spoke and the two nonempty consecutive flank sections), so it is not artificially deficient. The first tip y_first can be bivalent in the retained fan despite being full before; count it as one exception. Every other internal bivalent has its original degree-two status in F, because internal sites of the spokes and flank subnetworks have their full F-stars there. Mark as good the sites with genuine restored direct or weak-interval arms satisfying the paired clean-strand exclusions; declare all other internal bivalents exceptional. The latter include any original exceptions that are not genuine good marks. At this point no V/W is assumed: a good interval may come from an actual activation, and direct unit arms require none.
+
+The [paired clean-strand theorem](https://github.com/EvanDashRust/Conjecture-Killers/blob/6b2fbe5990dac555d41218934a1f5b0bb4249dfd/Research/Erdos64/work/astra63/paired_clean_strands.md) applied to this retained fan now says
+
+    |V|+|E| <= 4000(B_bad+2),
+
+where B_bad is the number of genuinely nongood bivalent sites within its interiors, apart from the one artificial first-tip exception. Its hypotheses inherit: no square/octet participates in the physical subgraph, a two-step or paired six-step between good marks would also be such a path in F, and all true pole paths are congruent mod g. Thus the number of short levels in that run is at most 4000(B_bad+2).
+
+The interiors of the different short runs are disjoint away from the common hub and their end poles; take their genuine internal B_bad sites once. Splitting at the at most L+d_0 exceptional/long alternatives gives the crude bound
+
+    total same-sided levels
+          <= L+d_0 + 4000(B_bad,total + 2(L+d_0+1)).  (4)
+
+where B_bad,total counts actual bad bivalent sites of the retained short-run sections, not all high-degree contacts. This is a transfer to the modularly bad (nonconstant) one-apex case: a fixed-hub deep nesting cannot be explained by many long full alternatives, and the all-short escape demands linear genuinely bad marking mass if it is long compared to L+d_0. The bad mass may live inside a flank subnetwork rather than on one chosen through path. Rigid children, different moving poles and two-sided continuations are not excluded by this theorem. In particular it does not prove the signed growth estimate for an arbitrary dense-damage rung.
+
+## 4. The safe endpoint menus are already present in exact bypasses
+
+The wrong-hub issue of Pass 481 §4 can also be avoided structurally, irrespective of (1). Choose an entire unused exact parallel alternative B with poles p,q in a successful folded two-foot comparison, and any actual internal bivalent w. It has its true ordinary restored arm to v: either a direct unit or a private hanging component with full interior and just w and v as terminals. Such a full two-ended component decomposes into ordinary raw blocks with real unit joins/identifications as in Pass 474 §1. There is at least one internal bivalent by §1. Since w is in the return core of B, some exact p-q path visits it; use its prefix from a prescribed pole p to w. This prefix has at most s_B actual edges, misses q internally, and does not traverse any hanging component. The prefix followed by the genuine arm at w is an actual menu of the form
+
+    fixed unit prefix + true ordinary raw series menu,
+
+with overpayment u-k no greater than s_B+1. **Every price in this menu ends at v**, not the opposite pole q. The support avoids every other bypass, apart from possible shared pole endpoints not visited internally. On unfolding v to its actual exterior labels only the chosen final incidence matters, and none is the old pole q.
+
+Take fixed endpoint arms from two distinct appropriate bypasses; they are independent if their private supports and indicated base sites are separated, and the middle bank must omit those two bypasses. In particular on two-sided nested banks one can reserve the endpoint alternatives and use only intermediate bypasss for the switches. This gives true fixed-actual-apex arm menus for the joint donor ticket of Pass 480 §3 and the post-ticket repair of Pass 481 §2, rather than a mere selected power or an ambiguous x/v-ended menu. The prefix may cost order s_B, so it must be paid in w; it is legal if the middle bank is sufficiently large at the same scale. If the branch has only direct restored units, the arm is a fixed path and no raw residue reserve is supplied; we do not claim an adjustable menu in that case.
+
+This makes the missing endpoint condition in the large nested bank **structural rather than a wrong-hub ambiguity**. The reserve/phase and enough bank length relative to s_B and true prices are separate obstructions.
+
+### Independent arithmetic alternative for the folded endpoint menus of Pass 481
+
+For completeness, the folded x/v chain menus themselves can be repaired if both feature genuine independent reserve pools. This is a useful independent option when the full fold is licensed and the chain menus available in a variant of the earlier setup. It is not necessary for the exact one-sided exclusion in §1. After the joint donor ticket freeze all nonreserve choices of each endpoint arm. Ending at the old x has exactly the original bypass price s_i in the exact geometry; thus on each reserve sum it forbids only one integer f_i (or fewer if that value is outside its available interval). Any other reserve value must unfold to the true apex. The reserve choices are private across the two endpoint supports.
+
+Let the two true consecutive reserve intervals be J_1=[a,b], J_2=[c,d], each of width at least two. Then the safe combined reserve prices (avoiding each forbidden singleton) contain
+
+    [a+c+2, b+d-2].                                  (5)
+
+For an integer z in this range the legal first summand interval is [a,b] intersection [z-d,z-c]. There are at least three integer points in it: the total is at least two above the sum of lows and two below the sum of highs, and neither constituent interval has width below two. At most one split uses f_1, and at most one uses f_2. So at least one split avoids both. More generally with forbidden lists of sizes f_1,f_2 the same proof trims f_1+f_2 from each endpoint if both widths are at least that number.
+
+If each J_i lies within E_i of its own true hull endpoints, (5) gives a safe combined interval with endpoint loss at most E_1+E_2+2 relative to the true combined extrema. If its remaining width is at least the maximum middle-menu gap, use the post-ticket repair, now with this safe interval. For the repaired total choose a safe split; both arms then genuinely end at v and cannot visit the old x (the merged label is the last vertex of each simple arm). Exact endpoint order, private middle support and donor offset margins remain necessary. This arithmetic route does not follow from a single fixed power offer without its independent reserve pools. It also does not override the full-fold exclusion when it applies.
+
+The two-reserve correction was independently proposed during the concurrent audit; it agrees with the fixed-price exclusion only after the real end-label geometry is checked. The result here uses the stronger direct choice of a bypass-local internal arm whenever available, and records (5) as the supplementary repair.
+
+## Status
+
+The long one-sided exact family is eliminated at every power price by full-degree folds; exact parallel arity and exact core degree are now bounded by O(L) and O(L²), respectively. The nonconstant congruent same-pole chain either has few long bypasses or must expose genuinely bad marked mass in its short runs. Actual bypass-local arms remove an ambiguous common-hub endpoint in the switch bank. The remaining difficult cases include general rigid dirty cores, insufficient switch depth and a genuine absence of a cheap residue reserve. This does not establish a uniform logical M ceiling or an unrestricted proof. The [controls](Pass-482-controls.js) check the tree counting, degree constants, residue-safe interval splits and short-fan ledger arithmetic. [Receipt](Pass-482-controls.txt). No new Lean proof or claim of complete solution.

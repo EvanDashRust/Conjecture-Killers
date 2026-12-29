@@ -1,0 +1,7 @@
+{
+  "cases": 7883,
+  "intervalTests": 10815670,
+  "overlapTests": 55181,
+  "negative": 4,
+  "scope": "Exact small-menu arithmetic only; balanced clique theorem is a published input."
+}

@@ -1,0 +1,4 @@
+component to tip coverage 16086
+even reserve packets 1000
+marked routes 6529
+window budgets 3000

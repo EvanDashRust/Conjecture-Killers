@@ -1,6 +1,10 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 14:49 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 15:10 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+
+## Pricing after 986d2ee6
+
+[Use the minima, then charge intervals by excess](v_minimum_prices.md). This yields \(O(M)\) gaps and \(O(M^2)\) true circuit prices under V on proper raw occurrences. Only the latter condition remains important here, not the position of the V interval. The [unrestricted obstruction](signed_gap_descent.md) now requires a large negative signed loss relative to the actual **minimum** of a proper raw body. It does not suffice to make this small relative to the maximum. The [slot adaptation of fixed pairing](slot_pairing.md) also narrows failure to genuine raw bodies. Independent finite verification of the three-monochromatic cut case is recorded in [the high-star index](high_cut_progress.md), now requiring at least seven even high sites.
 
 ## Fixed pairings after dcbb0f99
 

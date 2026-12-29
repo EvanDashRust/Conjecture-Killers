@@ -1,0 +1,8 @@
+constant blocked by bare octagon 72
+degree and no square 8653
+feasible 7387
+nonempty reduced words 765
+nontrivial compressions 28
+projected linkages 812
+three neighbors 8625
+variable 7315

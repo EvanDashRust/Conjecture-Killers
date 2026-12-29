@@ -1,0 +1,6 @@
+activated integer bands 713097
+elementary flips 132767
+half-scale ledgers 169
+one-piece comparisons 54447
+product menus 1000
+route pairs 103131

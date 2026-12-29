@@ -1,0 +1,4 @@
+power threshold bounds 28512
+mixed interval sums 920
+three-position parity and price tests 7600
+window budgets 1044

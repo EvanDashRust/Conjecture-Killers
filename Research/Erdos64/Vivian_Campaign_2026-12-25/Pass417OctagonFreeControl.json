@@ -1,0 +1,202 @@
+{
+  "C": 9,
+  "weights": 117649,
+  "weightSurvivors": 40,
+  "roots": [
+    "1,1,2,1,2,2",
+    "1,1,2,1,2,3",
+    "1,1,3,3,2,2",
+    "1,2,2,2,3,1"
+  ],
+  "states": 38,
+  "frozenPruned": 28,
+  "triplePruned": 1,
+  "maxN": 14,
+  "candidateCount": 4,
+  "candidateTests": 1536,
+  "mergedHits": 64,
+  "individualHits": 1472,
+  "candidates": [
+    {
+      "adj": [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          1,
+          6,
+          7
+        ],
+        [
+          4,
+          5,
+          7
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          6,
+          3,
+          2
+        ]
+      ],
+      "tests": 384,
+      "mergedHits": 16,
+      "individualHits": 368
+    },
+    {
+      "adj": [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          1,
+          6,
+          7
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3,
+          7
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "tests": 384,
+      "mergedHits": 16,
+      "individualHits": 368
+    },
+    {
+      "adj": [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          5,
+          7
+        ],
+        [
+          0,
+          1,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3,
+          7
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "tests": 384,
+      "mergedHits": 16,
+      "individualHits": 368
+    },
+    {
+      "adj": [
+        [
+          1,
+          2,
+          4,
+          7
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          1,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          3,
+          7
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "tests": 384,
+      "mergedHits": 16,
+      "individualHits": 368
+    }
+  ],
+  "scope": "Exhaustive finite necessary classification, including overapproximate ear extension and all binary active assignments; arbitrary actual lower prices eliminated symbolically."
+}

@@ -1,0 +1,8 @@
+fan 3 offsets 7 maximum bits 95 tests 688
+fan 4 offsets 8 maximum bits 122 tests 819
+fan 5 offsets 40 maximum bits 136 tests 3977
+fan 8 offsets 64 maximum bits 139 tests 7865
+fan 13 offsets 17 maximum bits 166 tests 3258
+fan 16 offsets 64 maximum bits 174 tests 14885
+fan 21 offsets 80 maximum bits 182 tests 26649
+minimum limb profiles 14 simultaneous tests 196

@@ -1,0 +1,3 @@
+histogram tables and ordered transport entries 2310 238185
+clipped four-position tests and nonuniform hits 4680 1046
+projection budgets OK

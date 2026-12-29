@@ -1,0 +1,4 @@
+rounded circuit length 3 tests 270
+rounded circuit length 4 tests 1620
+dyadic pivot arithmetic checked
+socket checks {'same': 900, 'one': 1350, 'center': 1440, 'two': 2640}

@@ -2,7 +2,7 @@
 
 **Status: OPEN.** Pass 426 uses Mabel's new one-apex signed growth to remove the long shared-label access exception in the enlarged heavy-window setting. Whole-resource folds, same-side price charging and widened signed packets exclude dense distant contacts at all lengths under the stated written inputs. Local window closure and the unrestricted ceiling remain open.
 
-- [Pass 426 all-length shared-label return exclusion](Pass-426.md), [controls](Pass426Control.js), [receipt](Pass426Control.json).
+- [Pass 426 all-length shared-label return exclusion](Pass-426.md), [controls](Pass426Control.js), [receipt](Pass426Control.json), [superlog clean blocks and private layout budget](Pass-426-Addendum.md).
 - [Pass 425 local long-ear tails and separate persistent cores](Pass-425.md), [controls](Pass425Control.js), [receipt](Pass425Control.json), [two-contact pocket test](Pass-425-Addendum.md).
 - [Pass 424 laminar heavy-window reassembly and larger-scale separator](Pass-424.md), [controls](Pass424Control.js), [receipt](Pass424Control.json).
 - [Pass 423 repeated leaf labels, short cycle links and interpolation](Pass-423.md), [controls](Pass423Control.js), [receipt](Pass423Control.json).

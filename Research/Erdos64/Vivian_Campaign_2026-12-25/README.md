@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 406 proves a sparse cheap-connector projection at a large common cycle phase, a phase-independent high-contact charge above a logarithmic threshold, and a simultaneous large-gap / dominant-slot alternative on short logical near-cycle supports. The addendum removes the bound on physical connector lows, requiring only a signed cost cap. The unrestricted ceiling remains open.
+**Status: OPEN.** Pass 407 removes common-phase grouping from private connector and incidence bounds, charges repeated actual bare spokes, and uses a phase-minimal low-cycle packing to bound same-cycle return ears. This strengthens the sparse-label large-low-rank alternative. The unrestricted ceiling remains open.
 
+- [Pass 407 mixed-phase cycle banks and phase-minimal returns](Pass-407.md), [controls](Pass407Control.js), [results](Pass407Control.json).
 - [Pass 406 common-phase connector banks and large-child localization](Pass-406.md), [controls](Pass406Control.js), [results](Pass406Control.json), [signed-connector addendum](Pass-406-Addendum.md), [addendum controls](Pass406AddendumControl.js), [receipts](Pass406AddendumControl.json).
 - [Pass 405 modular terminal incidence and private low-cycle bank](Pass-405.md), [controls](Pass405Control.js), [results](Pass405Control.json), [residue-only addendum](Pass-405-Addendum.md), [addendum controls](Pass405AddendumControl.js), [receipts](Pass405AddendumControl.json).
 - [Pass 404 low-terminal runs and tight repeated-label prices](Pass-404.md), [controls](Pass404Control.js), [results](Pass404Control.json).

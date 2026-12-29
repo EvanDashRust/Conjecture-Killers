@@ -1,0 +1,16 @@
+{
+  "rankThresholds": 1800,
+  "rankDyadicChecks": 36000,
+  "subcubicGraphs": 900,
+  "subcubicCycles": 29193,
+  "packingRankChecks": 900,
+  "porterRankIdentities": 1500,
+  "earHighRows": 23988,
+  "eligibleEarRows": 14940,
+  "closedHighRows": 23988,
+  "weightedTreeFixtures": 2500,
+  "weightedContacts": 4245,
+  "weightedBalls": 2334,
+  "orderedPairTests": 12000,
+  "contactCoverTests": 4000
+}

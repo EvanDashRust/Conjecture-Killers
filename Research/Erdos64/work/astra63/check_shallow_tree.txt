@@ -1,0 +1,5 @@
+detour steps 38148
+last exits 124406
+closure pairs 158351
+orders 874
+bridge steps 8084

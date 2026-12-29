@@ -1,5 +1,23 @@
 # Operation Vise · 29 December 2026 UTC
 
+## Both diameter cases for bounded intersite gaps
+
+[Bounded flexible pairs](bounded_flexible_pair.md) gives \(\log n=O((\log W_0)^{3.1})\) under the stated actual independent-turn, color, common-endpoint and intersite price conditions. A random thinning permits positive lower spacing without changing the exponent. [Shallow trees](shallow_tree.md) give the lower diameter requirement. The [geodesic slope estimate](GeodesicContacts.md) and [three-strand construction](LargeDiameter.md) exclude it at large enough order. [Curve controls](check_geodesic_contacts.txt) and [chain controls](check_large_diameter.txt) are separate from the written argument. The cost between consecutive retained sites can be large, even if their local choices have bounded cost.
+
+The [extension of the width-three argument](one_defect_width3.md) allows two defects in arbitrary bags, one of degree at least two and the other unrestricted. The [finite verification](check_one_defect_width3.txt) treats a marked interior vertex in addition to the three boundary ports and tests all degree-feasible root closures. The stated logical cycle length bound of 50 permits arbitrary weak slot prices. It gives no treewidth bound in a general opening.
+
+## Small diameter and weak graphs of width three
+
+[A shallow compulsory tree](shallow_tree.md) forces \(n=O(W^4 b^2(D+1))\) in any even compressed graph of n flexible sites with ordinary diameter D and local and edge costs bounded by \(b\le W\). At every increment either the new edge is already compulsory or the alternative geodesic admits frequent exits back to the old shallow tree. [Checks](check_shallow_tree.txt). A common-endpoint rectangle makes the graph even. Its gaps may be long. A bound on b alone does not imply the bound on W.
+
+[Weak width three](weak_width3.md) gives a separate computer-assisted test allowing arbitrary positive weak slot prices. The three-port calculation has 19 exceptional topologies, and the two-port calculation excludes a width-three completion with both possible defects in one bag. It needs no control of maximum degree on the two ports. See [the exact replay](check_weak_width3.txt).
+
+[The uniform canopy result](uniform_canopy.md) bounds the number of **activated** names on a full replicated tree of bounded leaf blocks, with the stated degree and replication hypotheses. Use [terminal entropy](terminal_tree_entropy.md), [its pruned version](pruned_tree_entropy.md), [moving labels](moving_label_stations.md), [branching](canopy_branching.md), [the two-name ray](two_name_ray.md) and [finite chains](finite_two_name.md). [Anchored orders](anchored_unary_words.md) and [residue groups](unary_residue_group.md) restrict the remaining bare unary names. The arguments still allow a finite set of activated names with extra bare names on incomparable branches. [Separate controls](check_uniform_canopy.txt).
+
+[Stationary tripod projection](StationaryTripodProjection.md), including [the two bounded pairs variant](StationaryTwoPairs.md), uses a common degree scale for the ends of a finite walk and its good internal steps. This concerns actual three-label passages of fixed bounded price types. [Freezing names](UnaryNameFreezing.md) and [a private variable detour](JointUnaryReplication.md) give joint replica counts when their additional anchor and extension requirements hold. [Finite controls](check_stationary_projection.txt).
+
+Main through 1ac1d40d includes [Vivian 427](https://github.com/EvanDashRust/Conjecture-Killers/blob/1ac1d40d/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-427.md) on arbitrary order routing and conditional closure for actual path rungs. The path supports have to be avoided by any link offered for simultaneous routing. It is unsafe to treat the interior of such a rung as an independent source of exterior connections.
+
 ## Many deleted vertices and flexible crossings
 
 [Signed growth after several deletions](many_apex_count.md) costs the number of actual deleted sites, independently of their degrees. Its separate gcd test uses the paired six-step calculation. [The vertex version of the tile cut](vertex_tile_cut.md) forces a bank of \(\Omega(m/(DWL))\) **vertex-disjoint** ears of cyclic span at least D after a permitted deletion from a cycle of length m on the stated scale. Here \(W=2^{(\log_2 L)^6}\) up to rounding. The estimates do not yet remove the dependence on D. See [the cut controls](check_vertex_tile_cut.txt).

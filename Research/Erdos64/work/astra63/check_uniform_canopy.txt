@@ -1,0 +1,5 @@
+entropy chains, powers, short hits 1600 2837 17
+station window pairs 546
+reflected placements 105142
+tree insertions 27000
+paired-strand configurations 11

@@ -1,0 +1,10 @@
+catalog size 61
+pair Counter({0: 1877, 1: 14})
+edge Counter({0: 60, 1: 1})
+production parallel Counter({'prefilter': 1887, 0: 3, 1: 1})
+production 0 children Counter({1: 1})
+production 1 children Counter({1: 31, 0: 2})
+production 2 children Counter({1: 16})
+production 3 children Counter({0: 14})
+all graph types witnessed 19
+two-terminal exclusions 119

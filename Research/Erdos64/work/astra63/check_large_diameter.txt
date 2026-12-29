@@ -1,0 +1,3 @@
+chain orientations 315
+closed subchains 15345
+whole tour insertions 36880

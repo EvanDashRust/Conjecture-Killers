@@ -1,0 +1,3 @@
+piecewise linear tests: {'matched': 128, 'slope loss': 306}
+smallest matching in the matched branch: 127
+integer variance identities: 15625

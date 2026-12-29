@@ -1,5 +1,9 @@
 # Operation Vise · 29 December 2026 UTC
 
+## A local two-path obstruction to polynomial prices
+
+[Counting the full variation on a chain](movement_width.md) bounds summed widths, allowing incomplete menus and preserving parity. [The two-path reduction](narrow_prices.md) yields \(\log(2+p)=O(\log(2M)+\log^2(2J))\) for physical paths and cycles. J measures only the maximum length relative to the available change in **two simultaneous tracks** between two prescribed edge pairs of a rigid opening without a competing nonbare cut edge. It suffices here to bound J by \(2^{O(\sqrt{\log(2M)})}\) for polynomial pricing. This is stronger than the earlier logarithm-squared estimate when track widths are favorable. Exposure of long bare tracks with little variation is still open.
+
 ## Repeated contacts and loading a single physical route
 
 On the [selected cycles](cycle_reserve.md), first read [the incidence consequence](shared_neighbor_bound.md). It uses [bounded matching](power_matching_gap.md), [the tight case](tight_power_matching.md), [repeated tips](repeated_power_tips.md) and [unrestricted multiplicities](unbounded_power_tips.md). A positive fraction of sites has neither a chord nor a shared exterior neighbor. This concerns these physical near-power cycles.

@@ -1,6 +1,12 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 15:50 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 16:13 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+
+## Two-track widths after 5d96c531
+
+Start with [the local reduction](narrow_prices.md) and [the width count](movement_width.md). No signed-set cardinality for two tracks is needed. It would suffice to bound their relative spread loss J by \(2^{O(\sqrt{\log(2M)})}\). Every nonbare slot compatible with g has maximum at most \(1+4w\), where w is linkage spread. Promising directions are monotonicity of short cross contacts when w is small, and entry into a long track via many disjoint two-port components. The tempting claim that every other cycle in a three-connected graph is the symmetric difference of two cycles through prescribed disjoint marks is false. For example in the five-vertex complete graph with edge 02 removed, use marks 01 and 23 and cycle 134. Each marked circuit meets that cycle in at most one edge. The [matching charge](marked_ear_load.md) permits one marked edge inside each ear.
+
+Main through f9a340ef includes Vivian 469 on two distinct physical descendants with large signed deficit. Its containment in the parent is an inclusion and should not be used as equality for arbitrary children.
 
 ## After 30dc4223
 

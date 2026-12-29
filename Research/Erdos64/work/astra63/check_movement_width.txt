@@ -1,0 +1,2 @@
+covered same-parity integer sums 1778030
+phase and center comparisons 71486

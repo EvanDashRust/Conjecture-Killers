@@ -1,0 +1,1 @@
+{"grids":57,"skipped":303,"gridPoints":144905,"thresholds":20000,"reserve":20000,"donor":20000,"seed":499367284}

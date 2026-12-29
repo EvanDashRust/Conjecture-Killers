@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "scope": "All labeled simple graphs on 3–6 vertices, fixed roots and label sets; exact local closure and opening lengths. Projection and fan controls. Not a candidate graph census or proof of no-raw pricing.",
+  "graphs": 33864,
+  "rooted": 3483,
+  "nonadjacent": 2378,
+  "adjacent": 1105,
+  "commonNeighbor": 2279,
+  "closureNewLengths": 1118,
+  "folds": 16932,
+  "foldNewLengths": 2902,
+  "duplicateChecks": 11511,
+  "threeLabelFolds": 4233,
+  "threeLabelNewLengths": 756,
+  "cycles": 16,
+  "parallelPairs": 3,
+  "fanCollisions": 19
+}

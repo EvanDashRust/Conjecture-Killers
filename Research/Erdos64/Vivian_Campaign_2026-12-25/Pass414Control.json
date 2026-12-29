@@ -1,0 +1,32 @@
+{
+  "results": [
+    {
+      "core": "theta",
+      "replacements": 3,
+      "remnantChecks": 3,
+      "compatiblePairs": 3,
+      "feasibleLabelSubsets": 4,
+      "weightTrials": 200
+    },
+    {
+      "core": "K4",
+      "replacements": 4,
+      "remnantChecks": 4,
+      "compatiblePairs": 34,
+      "feasibleLabelSubsets": 59,
+      "weightTrials": 200
+    },
+    {
+      "core": "K33",
+      "replacements": 9,
+      "remnantChecks": 9,
+      "compatiblePairs": 114,
+      "feasibleLabelSubsets": 8192,
+      "weightTrials": 200
+    }
+  ],
+  "circuitTrials": 20000,
+  "ledgerTrials": 10000,
+  "ringTrials": 6,
+  "scope": "Synthetic local core, incidence and arithmetic checks; not an Erdős 64 proof or a realization of the abstract diamond ring."
+}

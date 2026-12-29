@@ -1,5 +1,11 @@
 # Operation Vise · 29 December 2026 UTC
 
+## Collapse and the finite partition
+
+At a positive supremum of the limiting gap ratio, take a sequence approaching it in the **arbitrary-terminal physical class**. [Every proper direct contact is crossed](gap_collapse.md) and the whole path immediately above the gap has diameter \(o(p)\) even after deleting \(o(p)\) edges outside it. [The sharp single-hub case](extremal_exit_interval.md) is impossible even with arbitrary slack above this path. These statements still assume a positive supremum.
+
+[Finite strips](finite_strips.md) decompose *all* limiting contacts into a bounded number of stars and ordered pairs of intervals. On isolated paired trims, collapse supplies one cheap real traversal, and a crossing contact supplies the two exterior routes needed to test long alternatives separately. [The conversion](corridor_conversion.md) can recover almost all the length on a single simple path **if** suitable interior perturbations of its rungs exist. That hypothesis is an outstanding proof obligation at this checkpoint. [Cut and template checks](check_finite_strips.txt) and [ordering and tie controls](check_corridor_conversion.txt) are finite only.
+
 ## Smaller proportional gaps and a finite incidence restriction
 
 The [sharp approach calculation](gap_shoulder.md), [weighted cut](weighted_rail_cut.md) and [nearly fixed cost paths](narrow_power_service.md) imply [a strict improvement](strict_third_gap.md) over one third of the **overall maximum p** for an additive gap in the stated growing class. No value of the improvement has been evaluated. The [metric quotient](gap_tree.md) of a path above a macroscopic gap is intrinsically a finite tree, possibly a point. Every nonroot leaf has a whole interval of visits. These proofs use the earlier signed estimate and the actual one-defect comparison. They do not settle gaps that are small compared with p.

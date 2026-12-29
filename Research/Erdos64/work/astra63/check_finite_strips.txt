@@ -1,0 +1,2 @@
+opposite relations 832 two-target tests 581824 110400
+template wirings 18824

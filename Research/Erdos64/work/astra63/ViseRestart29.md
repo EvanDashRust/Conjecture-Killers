@@ -1,6 +1,10 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 12:47 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 13:35 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+
+## Extremal gap after 5f89f878
+
+[Collapse](gap_collapse.md) and [finite strips](finite_strips.md) reduce the largest relative gap problem to the geometry of short paths on paired intervals with the two exterior routes. The active task is the perturbation premise of [the conversion](corridor_conversion.md) on closed isolated trims. First establish sublinear rank from sites far from the opposite rail. An arbitrary number of starts may end at the same site. If a cut of that order is obtained, keep whole components separated from the opposite rail, restore the cut with marks, use extremes on the original rail and the cheap exterior via the short traversal to close a signed interval. Several simultaneous subproblems need summed control of both prices and losses. Passing to smaller comparison orders preserves the order bound but can change the terminal class. The gap programme still needs a separate implication for tiny lower prices even if this step succeeds.
 
 ## Current gap obstruction after 37155fc8
 

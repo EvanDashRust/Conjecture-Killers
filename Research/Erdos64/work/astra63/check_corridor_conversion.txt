@@ -1,0 +1,6 @@
+discarded bands 40710
+earlier removal 16700
+filter instances 3000
+later removal 44380
+orders 23648
+switches 6060

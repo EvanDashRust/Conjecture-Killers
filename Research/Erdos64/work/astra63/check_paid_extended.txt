@@ -1,0 +1,3 @@
+ceiling 31 rows 26 calls 325869113 price rows 1971816818 literal checks 37359
+ceiling 38 rows 32 calls 991259820 price rows 5816672452 literal checks 37359
+ceiling 29 rows 24 calls 110562572 price rows 690351416 literal checks 87530

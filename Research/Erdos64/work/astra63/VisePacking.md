@@ -1,5 +1,9 @@
 # Operation Vise · 29 December 2026 UTC
 
+## Larger physical circumference screen
+
+The [extension](paid_extended.md) uses [profiles through 19](profile_high.md) and closed searches [through 31](paid_side_search.txt) and [from 33 through 38](paid_extended.txt). Every nonempty finite simple graph with minimum degree at least two, at most two bivalents and **physical circumference at most 38** has a dyadic cycle, subject to the finite search. The two ledgers total 991,259,820 visits. The [uncompressed comparison](two_defect_circumference.txt) now reaches 29. [Row checks](check_paid_extended.txt) verify arithmetic on the receipts, separately from the search. These are lower exclusions. No upper circumference or graph-order cutoff was imposed on the whole problem.
+
 ## Shortening by changing few edges and preserving a real reserve
 
 [Small edits](small_edit_descent.md) connect every path to a shortest path by strictly decreasing steps, changing \(o(p)\) edges at each step under the physical vanishing-gap assumptions. This also gives [weighted interpolation](weighted_vanishing_gaps.md). A [common family of unit changes](power_reservations.md) cannot have linear size on the crossing cycles at a specified edge. [Local changes](local_width_or_modulus.md) and [stable four-port counts](robust_switch_count.md) give interval-width criteria.

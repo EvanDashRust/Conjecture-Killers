@@ -1,0 +1,15 @@
+{
+  "chain_cases": 31,
+  "pair_fold": 1,
+  "triangle": 1,
+  "compatibility_graphs": 6225,
+  "carrier_covers": 74404,
+  "fixture_arm_menu": [
+    4,
+    5
+  ],
+  "fixture_arm_cycles": [
+    4,
+    3
+  ]
+}

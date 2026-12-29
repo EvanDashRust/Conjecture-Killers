@@ -1,0 +1,6 @@
+augmented price sets {'A': (2, 5), 'D': (3, 4), 'F': (3, 4, 6, 7, 8), 'G': (2, 5, 6, 7), 'H': (4, 5, 7, 8), 'J': (4, 5, 6, 7, 8), 'T': (2, 3)}
+double seams and shared all-bad triangles checked
+type counts, misses at one, two and zero bad turns [224558, 50, 24, 13]
+terminal tests through 10 {'P': 1346167, 'T': 574908, 'U': 2178313}
+survived first suffix before second pivot {'P': 13, 'T': 70, 'U': 0}
+no admissible endpoint outside pure P tail

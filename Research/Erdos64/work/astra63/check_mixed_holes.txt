@@ -1,0 +1,3 @@
+one-hole P label assignments 540
+reversible, forward, last-turn rotations, legal extensions 124101 27994 44744 16494
+partial polygon deficits checked

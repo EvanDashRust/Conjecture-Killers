@@ -1,5 +1,13 @@
 # Operation Vise · 29 December 2026 UTC
 
+## A finite exclusion with up to two missing incidences
+
+The new [mixed-factor proof](mixed_factor.md) covers all cubic graphs partitioned into triangles and pentagons when no two designated triangles have an edge between them. The quotient may have the mixed triangles of [435 and its addendum](https://github.com/EvanDashRust/Conjecture-Killers/blob/8c0f3c76/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-435-Addendum.md) and also parallel seams. The path selection requires a pentagon predecessor at every bad turn. Remaining double incidences are treated on their real eight-vertex pieces.
+
+The [two-defect extension](mixed_factor_holes.md) permits **at most two bivalent vertices** in this subcubic class. It fixes a path through one defective site and uses a reversible version of the path rule after the second is reached. It implies a linear uncovered fraction for every such disjoint packing in a hypothetical cubic counterexample by the earlier bounded-degree loss theorem. These are written results. See the [mixed calculation](check_mixed_factor.txt) and [hole control](check_mixed_holes.txt). No assertion that every minimum has such a factor or subgraph has been made.
+
+[Pass 436](https://github.com/EvanDashRust/Conjecture-Killers/blob/241215f7/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-436.md) sharpens the severe-event interpretation and gives unrestricted price charges under the stated budgets. It leaves unrestricted physical arm control open.
+
 ## Weaker comparisons and unrestricted prices
 
 The [one-unit excess synthesis](v_circumference.md) extends the growing-circumference exclusion to the full smaller-order test \(E(A)\ge1\) where \(E(A)=\max_{[l,u]\subset A}(u-2l)\) on genuine ordinary menus. This is the comparison in [Vivian 432's addendum](https://github.com/EvanDashRust/Conjecture-Killers/blob/12659e48/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-432-Addendum.md). An initial failure now has to have \(E\le0\). Even at a first failure, all raw prices remain physical and all fresh folded comparisons require a strict drop in order.

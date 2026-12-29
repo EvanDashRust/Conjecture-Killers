@@ -1,0 +1,22 @@
+{
+  "tree_fixtures": 1446,
+  "path_menu_checks": 155609,
+  "full_degree_and_cycle_checks": 5,
+  "cactus_fixtures": 1754,
+  "cactus_route_checks": 94862,
+  "cactus_long_cycles": 2088,
+  "cactus_full_checks": 4,
+  "parity_edge_checks": 26026,
+  "compatibility_states": 61434,
+  "pointed_dichotomy_checks": 306043,
+  "abstract_menu": [
+    13,
+    14,
+    18,
+    20,
+    32,
+    33,
+    43
+  ],
+  "abstract_chain_cases_through31": 496
+}

@@ -1,0 +1,4 @@
+Scaffold fixtures 650; actual routes 5730; largest marked count 36
+Endpoint-chain assignments 24106; selected spare-part ledgers 16006; total improvement over crude matching bound 2743.5
+Forest ancestry gates 14635; coverage/optimization arithmetic 49995
+All controls passed. Synthetic physical exact forest/bookkeeping only; no graph-level Lean or dyadic-free witness claim.

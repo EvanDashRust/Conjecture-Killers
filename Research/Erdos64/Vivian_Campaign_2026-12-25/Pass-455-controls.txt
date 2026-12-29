@@ -1,0 +1,1 @@
+{"intervals":2500,"trimArithmetic":8000,"cutLedger":10000,"treeControls":4000,"frontierControls":8000,"status":"passed"}

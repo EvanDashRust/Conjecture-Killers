@@ -1,0 +1,3 @@
+Pass 475 deterministic V8 replay, 2026-12-29 UTC.
+{"graphs":5000,"totalBridges":14633,"eligibleCount":8234,"trapCount":3166,"forestChecks":5000,"charge":30000,"scale":49,"seed":2605725492}
+5,000 synthetic 3-connected wheel completions with omitted markers and cuts: 14,633 marked core bridges, 8,234 eligible components, 3,166 with only original-rim labels, all bridge, forest, eligibility, and boundary assertions passed. Also 30,000 positive-interval charge checks and 49 exponent margins. Synthetic topological fixtures may contain dyadic cycles; no physical certification or Lean replay.

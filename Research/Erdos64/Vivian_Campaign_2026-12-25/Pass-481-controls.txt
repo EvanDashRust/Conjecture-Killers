@@ -1,0 +1,1 @@
+{"grids":171,"skipped":229,"gridPoints":475524,"thresholds":20000,"residues":20000,"repairs":20000,"grouped":10000,"sweep":10000,"seed":3354296590}

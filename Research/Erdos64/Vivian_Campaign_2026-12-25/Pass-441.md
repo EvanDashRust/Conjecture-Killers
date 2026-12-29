@@ -77,3 +77,37 @@ For context, one may choose L growing sufficiently slowly, with K a power much l
 ## 4. Verification boundary
 
 The finite control enumerates cycles on small physical path/link projections and tests the block-degree charging, gap padding, and positive-surplus bin forest arithmetic. It does not prove the nonzero-path theorem, the damaged margin, any effective order cap or the conjecture itself. The exact branch above is eliminated because of **maximal packing and the absence of internal cycles of length at least L**, not because a general ambient-order-to-packing ratio or absolute cutoff has already been found. The next tasks are to pay for changes using genuine arms or independent menus on enough full ears, and to treat short physical crossings across a long span.
+
+## 5. Reassemble isolated segments to diagnose the damage budget
+
+The same separator gives another alternative that does not assume exact pieces. For each retained segment S of an original ear, take its induced physical region consisting of S and all components outside the retained segments and H having contacts in S. Every such component has contacts in at most one retained segment, by the inter-path cut and the padded-gap test of Section 2. Include all its incidences to S. Ignore components having no surviving segment contact. Include every edge between sites of S. Call the connected regions \(W_S\); they are vertex-disjoint and avoid H. In particular they contain no discarded portions of any original ear, and no A vertices. Their only missing original incidences are to H. Put \(z_S=\#\{\text{sites of degree below three in }W_S\}\). Every such site has an actual missing incidence to H, since the old possible defect was moved into H. The same result below would hold with the number of all stars losing incidences, which only increases the charge.
+
+Let \(l_S\) be the length of the retained segment. It is exactly the terminal maximum of \(W_S\), for a longer actual replacement could improve the original maximizing ear bank. The circumference of \(W_S\) is below L since it is in X. For nontrivial segments apply the auxiliary connected version of terminal omission directly, not a comparison on folded label menus. It gives an actual terminal interval with signed cost at most
+\[
+                        C(L\log(2L)+z_S)-c l_S .
+\tag{6}
+\]
+A singleton contributes no path cost and can be omitted from the list. This use of the connected estimate imposes no two-port degree restriction on the ends of \(W_S\); the loss is charged by the actual degree deficits in that graph.
+
+For original ear i, let \(\ell_i\ge D\) be its length including the two edges at its A tips. Let \(f_i\) count its retained segments, \(Z_i=\sum_{S\text{ on }i}z_S\), and \(g_i=\ell_i-\sum_{S\text{ on }i}l_S\) count the original unit edges between the retained stretches and the two A tips. The original gap paths are kept, including actual cut sites; no folded label paths are imported into these routes. Every combination of segment prices is physically realizable with those unit gaps. Indeed the \(W_S\)'s are disjoint outside H, meet the original retained segments only in their own, and contain no discarded path sites in H. The original unit gaps of different ears are private, since the originally chosen ears are vertex-disjoint. Thus an interval between the **original A tips** of ear i has excess at least
+\[
+                c\ell_i-C'\big(f_i L\log(2L)+Z_i+g_i+1\big)
+\tag{7}
+\]
+after increasing the absolute constant. This is an exact simultaneous serial sum of the real segment intervals and the original gaps, not a path in the graph with H folded.
+
+The aggregate overhead apart from degree damage is
+\[
+       \sum_i \big(f_i L\log(2L)+g_i+1\big)
+                    =O(k L^2\log(2L)+L\log(2L)).
+\]
+Here \(f=O(kL+1)\) by (3), and \(\sum_i g_i\) is at most a constant times the total removed path sites plus number of retained segments plus k, hence \(O(kL^2+L)\). In a regime \(D/(L^2\log(2L))\to\infty\), if \(\sum_i Z_i=o(kD)\), at least half the k ears have error term in (7) at most \(cD/2\). Each supplies an actual interval of excess at least \(cD/2\). Project those whole independent ear supports onto bins of size \(\lfloor cD/8\rfloor\) on A, and apply the same forest calculation as Section 1. This bounds their count by \(O(m/D+q)\). Therefore in a regime with
+\[
+             D/(L^2\log(2L))\to\infty,\qquad k/(m/D+q)\to\infty,
+\]
+the long-ear bank after the inter-path cut must satisfy
+\[
+                            \sum_S z_S=\Omega(kD).
+\tag{8}
+\]
+In particular there are \(\Omega(kD)\) **distinct actual damaged physical sites adjacent to the label set H** in these private regions (each counted once). This is a genuine supply of boundary contacts, complementary to (5). It is not a guarantee that those sites are on the reference paths: some can be in components hanging at a joint. The next transfer must move them onto useful private arms or independently adjustable sections without using the same component twice. Merely counting the number of label vertices instead of the actual damaged sites in (6) would be invalid.

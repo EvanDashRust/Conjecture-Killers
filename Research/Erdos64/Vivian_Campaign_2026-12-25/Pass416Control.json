@@ -1,0 +1,23 @@
+{
+  "certificateEntries": 16384,
+  "finiteStates": 9472,
+  "unary": 10752,
+  "binary": 1285920,
+  "positiveStates": 135,
+  "positiveSelf": 0,
+  "compatiblePositivePairs": 65,
+  "positiveTriangles": 0,
+  "rootCompatiblePositiveStates": 13,
+  "rootPairs": 0,
+  "maximumBound": 2,
+  "negativeControl": {
+    "vertices": 285,
+    "marked": 144,
+    "score": 3,
+    "distance14Pairs": 677
+  },
+  "cases": 6000,
+  "totalPairs": 130228,
+  "checkedNoncubic": 4816,
+  "scope": "Exact inductive certificate for marked forests and independent residual-token fixtures; assumes Pass 415 all-scale eligible-contact theorem for global graph conclusion."
+}

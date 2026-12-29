@@ -1,0 +1,11 @@
+{
+  "fan_splice_fixtures": 2000,
+  "pairing_fixtures": 500,
+  "projected_links": 18816,
+  "pairs_formed": 8172,
+  "compatible_links": 17518,
+  "max_target_multiplicity": 72,
+  "max_conflict_degree": 29,
+  "seed": "0x430bacc",
+  "scope": "finite synthetic support controls, not full asymptotic verification"
+}

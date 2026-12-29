@@ -1,0 +1,14 @@
+{
+  "hosts": 3500,
+  "groups": 3664,
+  "safeSubsets": 3219,
+  "safeSites": 8683,
+  "separatorChecks": 29785,
+  "isolatedComponents": 38751,
+  "richComponents": 4826,
+  "poorComponents": 33810,
+  "foldChecks": 3566,
+  "alternatePowerOpenings": 1712,
+  "duplicateOpenings": 1434,
+  "note": "Synthetic graph/wiring tests only. No assertion that these fixtures are dyadic free or that any extremal comparison has been tested."
+}

@@ -1,0 +1,12 @@
+{
+  "rounds": 8,
+  "menus": 52,
+  "checks": 289,
+  "lateOrderImprovements": 6,
+  "largestRawOrderRecords": 123,
+  "baseBOrder": 44,
+  "bestBOrder": 19,
+  "baseCOrder": 60,
+  "bestCOrder": 29,
+  "scope": "synthetic bounded grammar, exact menu/min-order compression only"
+}

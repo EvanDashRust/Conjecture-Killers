@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 411 develops Alice's three-return theorem into exact two-parent connector caps, eight generally and five for high-minimal parents. Rank-free complement clipping and pure-high boundary ownership constrain the remaining surplus. The unrestricted ceiling remains open.
+**Status: OPEN.** Pass 412 proves the sector-free one-bad-turn comparison, a three-clone projection with total large-phase connector coefficient 51, and exact dyadic phase-mass / connector upper-price payment for genuinely cheap circuits. The unrestricted ceiling remains open.
 
+- [Pass 412 one-bad-turn splitting and phase-mass payment](Pass-412.md), [controls](Pass412Control.js), [results](Pass412Control.json).
 - [Pass 411 exact pair connector caps and complement clipping](Pass-411.md), [controls](Pass411Control.js), [results](Pass411Control.json).
 - [Pass 410 price-free connector packing and weighted spacing](Pass-410.md), [controls](Pass410Control.js), [results](Pass410Control.json), [Alice's three-return addendum](Pass-410-Addendum.md), [independent matching controls](Pass410AddendumControl.js), [receipts](Pass410AddendumControl.json).
 - [Pass 409 high-minimal full packing and packed-high boundary](Pass-409.md), [controls](Pass409Control.js), [results](Pass409Control.json), [length-minimal addendum](Pass-409-Addendum.md), [addendum controls](Pass409AddendumControl.js), [receipts](Pass409AddendumControl.json).

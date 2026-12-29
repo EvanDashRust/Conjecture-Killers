@@ -1,0 +1,16 @@
+{
+  "mixedTurnCases": 18000,
+  "mixedAvoiding": 357,
+  "mixedOneBad": 282,
+  "cheapCircuitCases": 24000,
+  "cheapCircuitAvoiding": 3171,
+  "cheapAllGood": 1906,
+  "cheapOneBad": 1265,
+  "paymentChecks": 3171,
+  "connectorAnnuli": 3171,
+  "splitGraphs": 3000,
+  "splitCycles": 2650,
+  "splitRepeated": 15,
+  "thetaPairs": 8000,
+  "mediumCircuits": 8000
+}

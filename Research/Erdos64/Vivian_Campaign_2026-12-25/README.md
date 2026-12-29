@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 431 combines the all-distance path-rung cut with two-scale flexible-site selection and Mabel's total-gap theorem to exclude dense short adjustable long-span crossings. The three-scale supply must therefore have a dense rigid bare branch; obtaining private adjustable patches from that branch remains open.
+**Status: OPEN.** Mabel's new written synthesis bounds the maximum opened logical circumference for the full smaller-body weak-interval comparison class, including passing roots. Pass 432 replaces the first-crossing physical census with an exact finite minimum-menu grammar and three sentinels. A stopping round identifies the first actual one-defect witness or weak-interval failure. Regional and final rounds remain unevaluated; a weak-interval failure is not itself a counterexample.
 
+- [Pass 432 exact first-event grammar](Pass-432.md), [controls](Pass432GrammarControl.js), [receipt](Pass432GrammarControlResults.json). [Mabel's pinned synthesis](https://github.com/EvanDashRust/Conjecture-Killers/blob/28620be670c9a916df65326d78e27f0cc4516b42/Research/Erdos64/work/astra63/absolute_circumference.md).
 - [Pass 431 short adjustable crossing closure](Pass-431.md), [fixed-menu support extension](Pass-431-Addendum.md), [controls](Pass431MenuControl.js), [receipt](Pass431MenuControlResults.json).
 - [Pass 430 loss-free path-rung pairing and long adjustable ears](Pass-430.md), [controls](Pass430PairingControl.js), [receipt](Pass430PairingControlResults.json), [subpolynomial return-core price cutoff](Pass-430-Addendum.md). [Separate adjustable and longest options](Pass-430-Second-Addendum.md).
 - [Pass 429 extreme-price short path-ear exclusion](Pass-429.md), [controls](Pass429PathRungControl.js), [receipt](Pass429PathRungControlResults.json). [Simultaneous scale rescaling](Pass-429-Addendum.md).

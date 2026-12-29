@@ -1,0 +1,1 @@
+{"sparse":3105,"debt":816728,"reassembly":5250,"margin":20000,"split":25000,"projection":10000,"seed":1099425996}

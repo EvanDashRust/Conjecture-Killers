@@ -1,5 +1,13 @@
 # Operation Vise · 29 December 2026 UTC
 
+## Flexible crossings with no individual gap bound and the full long-ear estimate
+
+[The total gap theorem](total_flexible_pair.md) proves \(\log n=O((\log W)^{34})\) for an arbitrary pair of orders of n flexible sites when the **sum** of all gap prices is at most \(nW\), with the precise local and physical hypotheses there. No common endpoints or maximum gap are needed at input. The proof combines [regular-site selection](relative_trail_radius.md), [projection at variable scale](ScaledProjection.md), [sparse occupied bins](ScaledAggregate.md) and [charging the residual components](external_trail_charge.md). A sparse set of occupied price intervals need not have small total span. We cut between those intervals, charging their endpoints. Selecting the stopping point twice makes intermediate prices negligible relative to the remaining price. The constant on that term in the external argument is independent of the inverse tuning radius. The [unscaled precursor](AggregateCycles.md) and [routing](check_aggregate_cycles.txt), [projection](check_scaled_projection.txt) and [residual](check_relative_charge.txt) controls are separate.
+
+For a longest actual C, [all long ears](all_long_ears.md) bounds every vertex-disjoint bank of logical lengths at least R by \(O(M R^{-2/9} L^{12})\) for \(R\ge2^{(\log_2 L)^7}\). Use [ordered long windows](long_ear_windows.md) and [the sparse-label bare core](bare_return_patch.md) with the [finite controls](check_all_long_ears.txt). Together with the three-scale cut this forces \(M/a^{o(1)}\) vertex-disjoint crossings of cyclic span at least a but individual logical length \(a^{o(1)}\) at one of three widely separated choices of a.
+
+Main through 452d8835 includes [Vivian 429](https://github.com/EvanDashRust/Conjecture-Killers/blob/452d8835/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-429.md), [its simultaneous rescaling](https://github.com/EvanDashRust/Conjecture-Killers/blob/452d8835/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-429-Addendum.md) and [430](https://github.com/EvanDashRust/Conjecture-Killers/blob/452d8835/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-430.md) on avoiding conflicts with the interior of a path rung. The next step is the transfer from the forced short ears to flexible sites, ordered windows or independent adjustable passages. No unrestricted conclusion has been obtained.
+
 ## Price concentration, many concurrent paths and three scales on an actual longest rim
 
 [The three-scale cut theorem](three_scale_cut.md) gives, for any admissible separated scales \(a_1\le a_2\le a_3\) and actual maximum-length rim, the bound

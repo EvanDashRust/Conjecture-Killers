@@ -1,0 +1,5 @@
+rank two residual tests 132502
+trimmed orders and bounded spans 1410 5440
+mixed intervals and pairs avoiding a power 18035 381698
+zero, one and many patch-contact tests 1602 1522 16876
+logarithmic losses OK

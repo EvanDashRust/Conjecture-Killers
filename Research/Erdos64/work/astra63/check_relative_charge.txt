@@ -1,0 +1,3 @@
+priced lists 128
+chains {'projected': 48871, 'chains': 1320, 'empty': 2843}
+red {'insertions': 8200, 'cycles': 400, 'zero incidence': 2671, 'multi-chunk tours': 350}

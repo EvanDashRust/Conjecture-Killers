@@ -1,0 +1,4 @@
+one-sided red thinning: 1200
+occupied bins with one uncovered cut: 43395
+mixed-tour anchors with all two-colorings: 200
+red-blue alternating tours, coordinate error: 1000

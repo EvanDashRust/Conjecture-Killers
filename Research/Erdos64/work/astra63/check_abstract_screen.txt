@@ -1,0 +1,28 @@
+general 4 input 0 tested 0 possible 0 nodes 0
+general 5 input 0 tested 0 possible 0 nodes 0
+general 6 input 0 tested 0 possible 0 nodes 0
+general 7 input 0 tested 0 possible 0 nodes 0
+general 8 input 5 tested 1 possible 0 nodes 1
+general 9 input 10 tested 3 possible 0 nodes 3
+general 10 input 198 tested 24 possible 0 nodes 24
+general 11 input 885 tested 109 possible 0 nodes 109
+general 12 input 13759 tested 671 possible 0 nodes 671
+general 13 input 111377 tested 3993 possible 0 nodes 4050
+general 14 input 1706795 tested 26798 possible 0 nodes 27165
+general 15 input 20628772 tested 191347 possible 0 nodes 193142
+general 16 input 346531508 tested 1454360 possible 0 nodes 1463468
+cubic 16 input 7639 tested 7639 possible 0 nodes 11720
+cubic 18 input 101546 tested 101546 possible 0 nodes 169804
+cubic 20 input 1533261 tested 1533261 possible 0 nodes 2948441
+three 3 input 1 tested 1 possible 1 nodes 2
+Bw 0
+three 5 input 0 tested 0 possible 0 nodes 0
+three 7 input 2 tested 2 possible 2 nodes 4
+FCptO 0
+FCZTO 0
+three 9 input 10 tested 10 possible 0 nodes 10
+three 11 input 57 tested 57 possible 0 nodes 98
+three 13 input 525 tested 525 possible 0 nodes 1584
+three 15 input 5775 tested 5775 possible 1 nodes 15857
+N?AA@AODAOP_KGGoGH? 0
+three 17 input 75524 tested 75524 possible 0 nodes 246966

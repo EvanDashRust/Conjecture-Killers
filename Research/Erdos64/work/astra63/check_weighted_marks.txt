@@ -1,0 +1,4 @@
+repeat-charge ledgers 100940
+source reachability after layer cuts 1668
+ordered contact matchings 11464
+cost exponents and color cuts OK

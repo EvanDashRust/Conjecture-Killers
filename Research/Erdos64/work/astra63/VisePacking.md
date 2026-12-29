@@ -1,5 +1,13 @@
 # Operation Vise · 29 December 2026 UTC
 
+## The price cut and the remaining large-circumference obstruction
+
+[Restart here](ViseRestart29.md). The [tile cut inequality](circuit_tile_cut.md) requires linear damage or many contacts across short arcs of **every** long logical circuit. It gives an edge-disjoint family of crossings at arbitrary degree. Interior vertex disjointness does not follow. Applying the same calculation on terminal paths gives a [near-linear logical path bound](path_price_cut.md), \(O(M\log^2(2M))\), and after a small cut the true maximum in the surviving return core is at most \(\sqrt M\) times a fixed power of the logarithm. Even at that price cap the [high-target obligation](core_rims.md) persists. The numerical constant in the cut inequality is not evaluated.
+
+Further results include [weighted marked ears](weighted_marks.md), [degree-independent three-start cuts](three_start_cut.md), [short circuits after contracting bounded induced rims](ShortRimQuotients.md), [bounded 2-connected cells](BoundedCellQuotients.md), [repeated leaf labels](repeated_leaf_groups.md) and the [finite abstract screen](abstract_screen.md). The latter is a test for existential numerical labels and uses separate graph generation. No change to a true slot follows.
+
+Main through 052cb389 includes [Pass 416](https://github.com/EvanDashRust/Conjecture-Killers/blob/052cb389/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-416.md) on forest distances 2,6,14, [the bounded-menu projection](https://github.com/EvanDashRust/Conjecture-Killers/blob/052cb389/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-416-Addendum.md) and [its arbitrary-price extension](https://github.com/EvanDashRust/Conjecture-Killers/blob/052cb389/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-416-Second-Addendum.md). These bound the number of **distinct** endpoint pairs. A thick family repeating one pair still needs attention.
+
 ## Bounded all-pairs changes and high targets in the actual core
 
 [Weak all-pairs patches](weak_all_pairs.md) supplies a linear packing of disjoint bounded 2-connected pieces. At any chosen pair of distinct entries the price changes have gcd one or two, without a relative-gap bound or a bound on the true maxima. The stated limit inputs remain dependencies. The [one-joint lemma](leaf_gcd.md) handles a single missing arm, with [a separate finite screen](leaf_gcd_check.md) through order 15. [Series-parallel classification](weak_series_parallel.md) has both a hand proof and [an independent topology check](armed_sp_check.md). [Clique packing](logical_clique_packing.md) forces bounded subdivisions of the four-clique under the same opening hypotheses. These two packings are separate. No single routing through every chosen piece is automatic.

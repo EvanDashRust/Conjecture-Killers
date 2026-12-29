@@ -1,5 +1,7 @@
 # RESUME • Erdős #64 • ASTRA 6.3
 
+**29 December UTC · Live restart.** Use [this handoff](work/astra63/ViseRestart29.md) for the current price, packing, cycle-cut and finite-comparison dependencies.
+
 **29 December UTC.** [Operation Vise](work/astra63/VisePacking.md) records the latest integrated results, computational controls and unresolved cases. The unrestricted conjecture remains open in this work.
 
 **Sprint checkpoint, 28 December UTC.** [Current handoff](work/astra63/ViseHandoff.md) and [the finite band witness extractor](work/astra63/dense_vacated_band.md#a-finite-witness-extractor) include the finite and growing-order gaps. The unrestricted conjecture remains unresolved here.

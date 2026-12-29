@@ -1,5 +1,9 @@
 # Operation Vise · live proof dependencies
 
+## 29 December UTC · Current return-core program
+
+[Full restart](ViseRestart29.md) and [incoming mathematics](VisePacking.md) track the exact premises. Continue with [the circuit cut](circuit_tile_cut.md), [residual price ceiling](path_price_cut.md), [weighted marks](weighted_marks.md) and [the leaf alternative](weak_all_pairs.md). No absolute circumference ceiling or unrestricted resolution is claimed.
+
 ## 29 December UTC · Packing and density
 
 [Current synthesis](VisePacking.md) includes Vivian through 411 and the Eastern comparison. [Pinned merging](pinned_density.md) eliminates the separate high-excess term at a fixed packing cardinality. [Simultaneous returns](private_returns.md) verify Alice's bound and give an all-sides forest. No absolute bound on packing cardinality or circumference follows yet.

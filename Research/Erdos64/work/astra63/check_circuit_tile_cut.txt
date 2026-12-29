@@ -1,0 +1,2 @@
+routing cases, edge-vertex separations, factor-two equality 2000 1225 18
+tile families, interval hits 14376 608

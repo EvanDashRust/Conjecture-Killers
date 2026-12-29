@@ -1,0 +1,6 @@
+all labeled graphs through five 1099
+additional sampled graphs 600
+bags, free-source unions, boundary unions, nonempty first regions 57050 9255 1031 194501
+cut constructions, extra sites, residual target size >=3 376100 66168 39333
+tested implications 13218546
+OK

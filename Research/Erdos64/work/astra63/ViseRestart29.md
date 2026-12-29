@@ -1,6 +1,10 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 15:23 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 15:41 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+
+## Two cutoffs after ab6f7772
+
+Start with [the uncut section estimate](section_prices.md), checked separately for the physical reserve and choice of axes. The new bound is \(R=O(K M\log^C(2K))\) with no V or W. For the [negative signed-loss obstruction](signed_gap_descent.md) a single proper term now has \(d\gtrsim K/\log^2(2K)\) and \(p/d=O(M\log^{C+2}(2K))\) if \(K/M\) is unbounded. An important next test is a quantitative binary depth estimate on the palette of \(O(1+\log(p/d))\) colors. Repeated charges for expensive moves must include all traversed terms only once. The two finite searches at physical circumference 39 and 40 remain active.
 
 ## Minimum-scale pricing after 66d3fc08
 

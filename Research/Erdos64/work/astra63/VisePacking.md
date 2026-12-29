@@ -1,5 +1,9 @@
 # Operation Vise · 29 December 2026 UTC
 
+## From minimum to maximum circuit prices in arbitrary physical derivations
+
+[Two separate cutoffs on one chain](section_prices.md) give \(R=O(KM\log^C(2K))\) for unrestricted true circuit maxima R in terms of the maximum true circuit minimum K and the maximum logical circumference M of the openings. This uses [local reflections and improved half density](local_minimum_prices.md) and [interrupted alignment](interrupted_alignment.md). Every expensive interruption is charged individually after pricing the cheaper ones together on the uncut section. The independent controls are linked in those three proofs. Without further input the estimate still depends on K. In particular a superlinear K now requires a large negative signed deficit on a proper raw term even with ratio \(p/d=O(M\log^C(2K))\).
+
 ## Polynomial physical pricing with no raw predicate at the minimum scale
 
 Set \(K=\max(3,\max_C\sum_{e\in C}d_e)\), the largest circuit cost at the **true minimum** slot prices across all openings. The [unrestricted calculation](polynomial_minimum_prices.md) now bounds the true maximum price on every circuit and every slot by \(O(K^{13})\), including long nested parallel branches. The [partial maximizing forest](unrestricted_reserve.md) supplies initial density. The [half-density estimate](half_density_minima.md) uses the number of runs in steps of one and two when the menu has a deficit in cardinality. The new use of three reflections limits expensive parallel alternatives. A single nonbare opposing route with a sufficiently low maximum can pay for the parity of all later single-child moves. [Arithmetic controls](check_polynomial_minimum_prices.txt) and [frontier controls](check_unrestricted_reserve.txt) are separate from the written argument.

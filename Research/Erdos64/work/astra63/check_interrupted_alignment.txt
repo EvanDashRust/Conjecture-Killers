@@ -1,0 +1,3 @@
+Pair-image equations 10080
+Intervening movement checks 3121123
+Absorption checks 999

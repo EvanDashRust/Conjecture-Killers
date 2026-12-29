@@ -1,0 +1,10 @@
+{
+  "fixtures": 100,
+  "cyc": 4953,
+  "lifts": 170670,
+  "charged": 25,
+  "chargeCycles": 1819,
+  "eligible": 1185,
+  "odd": 998,
+  "scope": "synthetic real bag expansion and exact physical lifting, not a dyadic-free census"
+}

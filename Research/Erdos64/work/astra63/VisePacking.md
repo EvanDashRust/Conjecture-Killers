@@ -1,5 +1,13 @@
 # Operation Vise · 29 December 2026 UTC
 
+## Bounded pieces with two distinct exits and a forced unit change
+
+The [oriented-shore theorem](oriented_shores.md) gives linearly many vertex-disjoint 2-connected pieces of bounded order **and** bounded total physical degree whenever \(n\le N\) grows with a vanishing fraction of low sites. It permits sparse forbidden sites and disconnected hosts. Each piece has two actual exits to distinct outside sites, and a change of one edge on a passage between their inside contacts. One entrance also has a prescribed power. The outside pairs have bounded density, and [the spacing proof](oriented_spacing.md) limits repeated endpoints even at high degree.
+
+[Main through Vivian 446](https://github.com/EvanDashRust/Conjecture-Killers/blob/37d5cdf5205b6187e549a6e93e8e51c32e1a2755/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-446.md) uses the interval argument. The [12 December result](edge_scales.md) already implies the fixed-L count under these order tests. The newer arguments supply other proofs. [Even ladders](even_ladders.md) additionally keep the actual order of many rungs on two physical rails, with **every pair giving an even cycle**, including simultaneous choices on disjoint index ranges.
+
+At these order tests, large minimum qualifying cores are also covered by [the earlier explicit core cutoff](explicit_core_cutoff.md), since \(2811<n\le N\) licenses the small comparison. The written argument relies on the stable expansion results. It does not give a new Lean proof or control a small core in a much larger graph.
+
 ## True circuit costs at large detour ratio
 
 The [donor comparison](donor_trim.md) removes both raw interval conditions in one part of the price bound. Let M be the largest opened logical circumference. On every circuit of j slots there is an absolute R such that among slots with maximum \(p\ge R d\), d their own minimum, all but \(O(\log^8(2M))\) cost \(O(j)\) in **total maximum**. A stronger inequality holds for every bounded subfamily. The proof builds a smaller graph with full degree at every site, using whole copies of the unpriced exterior bodies. [Finite controls](check_donor_trim.txt). Large prices on slots of bounded ratio remain.

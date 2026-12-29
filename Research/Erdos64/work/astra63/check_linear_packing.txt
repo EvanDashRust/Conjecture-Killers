@@ -1,0 +1,5 @@
+Paid residues and three-bin words 55008
+Cluster periods and paid paths 456976
+Four-tip period identities 176715
+Prefix and portal tests 58368 including nontrivial fans 24216
+All controls passed

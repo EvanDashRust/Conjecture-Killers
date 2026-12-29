@@ -2,6 +2,8 @@
 
 29 December 2026 UTC. Written compactness argument with cited dependencies, including [Vivian 442 §3](https://github.com/EvanDashRust/Conjecture-Killers/blob/5a3924ae/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-442.md#3-a-vertex-rooted-no-raw-law-for-finite-blocks), a computer-assisted margin, and a balanced subdivision theorem. Constants are unevaluated. No assumption on lower-layer raw menus.
 
+**Coverage note added 10:41 UTC.** [Several scales on one edge](edge_scales.md) already implies this packing statement under the order comparison, as detailed in [the even ladder note](even_ladders.md). The proof here gives another route using the short-cycle incidence graph. The [ordered-tip proof](linear_packing.md) instead uses maximality by number, private payments and a recurrence for integer lengths.
+
 ## Statement and scope
 
 Take [the order comparison N](terminal_comparison.md). Fix an integer \(L\ge4\). There exist finite integers \(K=K_L\ge L\) and \(C=C_L\) such that the following holds. Let G be any finite simple dyadic-free 2-connected graph of order \(n\le N\). Let Z contain all its sites of degree below three and meet every cycle of length in \([L,K]\). Then

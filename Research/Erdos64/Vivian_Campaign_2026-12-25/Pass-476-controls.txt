@@ -1,0 +1,1 @@
+{"prob":80080,"expect":12000,"exponents":342,"cover":5000,"seed":1148066911}

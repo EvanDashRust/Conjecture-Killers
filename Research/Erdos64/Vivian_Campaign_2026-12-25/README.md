@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 410 gives a phase-free finite private connector rank bound in packing cardinality, a genuine packed-high endpoint cover, and high-count-dependent return and weighted forest spacing restrictions. Alice's independently verified addendum sharpens same-parent private returns from eleven to three. The unrestricted ceiling remains open.
+**Status: OPEN.** Pass 411 develops Alice's three-return theorem into exact two-parent connector caps, eight generally and five for high-minimal parents. Rank-free complement clipping and pure-high boundary ownership constrain the remaining surplus. The unrestricted ceiling remains open.
 
+- [Pass 411 exact pair connector caps and complement clipping](Pass-411.md), [controls](Pass411Control.js), [results](Pass411Control.json).
 - [Pass 410 price-free connector packing and weighted spacing](Pass-410.md), [controls](Pass410Control.js), [results](Pass410Control.json), [Alice's three-return addendum](Pass-410-Addendum.md), [independent matching controls](Pass410AddendumControl.js), [receipts](Pass410AddendumControl.json).
 - [Pass 409 high-minimal full packing and packed-high boundary](Pass-409.md), [controls](Pass409Control.js), [results](Pass409Control.json), [length-minimal addendum](Pass-409-Addendum.md), [addendum controls](Pass409AddendumControl.js), [receipts](Pass409AddendumControl.json).
 - [Pass 408 high access and exterior forest rank](Pass-408.md), [controls](Pass408Control.js), [results](Pass408Control.json), [full-packing addendum](Pass-408-Addendum.md), [addendum controls](Pass408AddendumControl.js), [receipts](Pass408AddendumControl.json).

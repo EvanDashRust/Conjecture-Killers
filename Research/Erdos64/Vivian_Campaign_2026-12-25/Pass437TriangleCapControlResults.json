@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "graphs": 33866,
+  "rooted": 3483,
+  "cycleLengths": 175897,
+  "fanTests": 46,
+  "shiftWitness": 45,
+  "scope": "Exact local triangle cap cycle menu equality for all labeled graphs on 2–6 vertices with fixed roots; arithmetic only for the offset fans."
+}

@@ -1,0 +1,5 @@
+Pass 470 deterministic V8 replay, 2026-12-29 UTC.
+Output (same standalone JS, with console.log routed to text in V8):
+{"absorb":25000,"forbid":2169,"hex":865024,"hexLinkageTotals":[3,4],"pathcheck":4252,"fork":10000,"seed":587022294}
+All assertions completed. 25,000 gap-absorption tests, 2,169 dyadic-free cases, 865,024 hex return-scale checks, exact disjoint linkage totals [3,4], 4,252 weighted root-route comparisons, 10,000 weighted-fork arithmetic controls.
+No repository code was executed. No Lean replay or physical enumeration claimed.

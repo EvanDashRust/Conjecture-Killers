@@ -1,0 +1,10 @@
+length networks oriented_paths cycle_sets peak_prefix largest_order
+1 1 2 0 1 2
+2 1 2 0 2 3
+3 2 6 1 5 6
+4 4 14 3 7 8
+5 9 40 15 11 14
+6 25 144 75 14 18
+7 89 672 516 19 30
+8 488 5048 5648 23 38
+9 4929 70376 114547 29 62

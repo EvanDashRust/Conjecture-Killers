@@ -1,5 +1,11 @@
 # Operation Vise · 29 December 2026 UTC
 
+## A physical chain estimate with arbitrary menus
+
+In an actual graph of order at most N with all deficient vertices in H, suppose the circumference away from H is below L. For one longest terminal route in each of f different exterior components, [physical chain pricing](physical_chain_prices.md) gives a sum of positive errors at most \(2^{O(L\log^2 L)}(f+|H|J^2)\) against strictly negative linear signed cost. J counts possible power exponents. The variable links use the [varying-slot lemma](nonbare_path.md#what-a-varying-slot-must-offer) with [Vivian 439](https://github.com/EvanDashRust/Conjecture-Killers/blob/3461c7e1/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-439.md). This handles the damage alternative of [the long-ear comparison](https://github.com/EvanDashRust/Conjecture-Killers/blob/39845d65/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-441.md). The [checks](check_physical_chain.txt) cover selected arithmetic.
+
+[Two directions at a return](two_direction.md) count three placements at a two-contact component without a bound on contact span. This uses [the exact-cell calculation](https://github.com/EvanDashRust/Conjecture-Killers/blob/3e241647/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-440.md) and separates a long bare prefix from its last full decoration. [The nested-prefix argument](exact_prefix_packing.md) pays for a long path inside that bare side with disjoint cycles. See [placement checks](check_two_direction.txt) and [path checks](check_exact_prefix.txt). These are written results, without a global order ceiling.
+
 ## Overlapping short cycles and the two-defect threshold
 
 [Triangle and pentagon coverage](covered_mixed.md) handles a cubic graph where every vertex lies on a triangle or pentagon, the triangles avoid the pentagons, and no edge joins distinct disjoint triangles. The pentagons may overlap. The proof groups double incidences and TPP triangles, permits two short departures at X only with the requisite chords, and prices all three pivot circuits on genuine routes. See the [finite grouped and residue checks](check_covered_mixed.txt). This is a written computer-assisted result, independent of any order minimum.

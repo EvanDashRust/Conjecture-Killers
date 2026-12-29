@@ -1,0 +1,3 @@
+number of distinct images [(2, 45), (3, 525), (4, 303816)]
+independent spans, retained after support conflicts 3482 2922
+component degree checks [((1, 1), 236), ((1, 2), 2), ((1, 3), 2), ((2, 2), 1), ((2, 3), 2), ((3, 3), 1)]

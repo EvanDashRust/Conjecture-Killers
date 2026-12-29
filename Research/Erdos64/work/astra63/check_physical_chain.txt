@@ -1,0 +1,3 @@
+power residue windows 15876
+link words 349524
+independent interval charges 200

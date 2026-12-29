@@ -108,3 +108,24 @@ We may now apply Sections 1–4 with H'. In particular whenever \((h+(3B+1)k)\) 
 then the exact-case growth conclusion (8) follows after this one enlarged label cut. Otherwise, on a subsequence of failure of this smallness condition, there is a bank at least of the displayed order of independent real shortenings with local costs at most B. This bank is suitable for the variable-step, rather than common-step, test of Pass 439 once compatible power-arm marks are available at positive enough density between its changes. Those marks are a further requirement, not implied merely by many shortenings.
 
 This connects the two physical routes in a single bounded-bin reduction. The earlier unconditional physical tile inequality supplies many **edge-disjoint nonlocal** crossings at some scales, not the initial bounded-return hypothesis here. Controlling vertex cuts or constructing usable ordered witnesses directly from those crossings remains necessary.
+
+## 6. Starting from an arbitrary physical longest cycle
+
+One can express the initial bounded-return hypothesis as a quantitative nonlocal path/cut alternative, without guessing a cut or supposing bounded-degree H. Partition the m physical rim sites into consecutive bins of at most B sites (B at least three). In the graph with its C edges removed, give rim sites distinct bin colors; a proper rim path is nonzero if its tips have different colors. Let p be the maximum number of vertex-disjoint such paths, including tips. The vertex version of the [nonzero path theorem](https://www.math.uwaterloo.ca/~jfgeelen/Publications/paths.pdf#page=2), used already in [the logical circuit cut](https://github.com/EvanDashRust/Conjecture-Killers/blob/44390383505d43ded5b9eb6fd3ead2596723d9f1/Research/Erdos64/work/astra63/circuit_tile_cut.md#unconditional-simultaneous-edge-routing), gives at most 2p sites hitting every nonzero proper path. Assign vertex potentials equal to bin integers at rim sites and zero elsewhere and use oriented differences as edge labels. Telescoping gives the stated nonzero condition. If a tested path visits intermediate terminals, trim at consecutive different-colored terminal hits; its surviving subpath is a proper crossing. This application is on the physical vertices, not in the edge incidence graph that yields the larger edge-disjoint packing.
+
+Take these cut sites plus the original defect if any and one arbitrary rim site to open the cyclic order. When one of them is on the rim, put its entire bin in the new label set H. This ensures no unmarked bin is split by a new label internal to it. Consequently
+\[
+                              h\le  (B+1)(2p+2).
+\]
+After removing H every remaining proper return has contacts in a single surviving bin, now wholly inside one linear rail interval, with span at most B. The bounded-return hypothesis of Section 5 holds. This step handles the possibility that merely deleting a rim point would split a bin and leave a same-bin component with contacts on both sides.
+
+Take the maximal disjoint nonexact resource spans in this bounded-return graph, as in Section 5, with count k. The enlarged H' satisfies
+\[
+                         h'\le (B+1)(2p+2)+(3B+1)k .
+\tag{10}
+\]
+For example with \(B\) tending slowly to infinity, \(K\gg (B+1)2^B\), and the earlier physical exponent bound J, if
+\[
+            p+k+1=o\left(\frac{m}{B^3 J+B^2K\log(2K)}\right)
+\]
+then the resulting exact cells force (8) and its order-growth bound. Otherwise (10) exposes a bank of many actually vertex-disjoint cross-bin paths, or the independent bounded-length shortenings of Section 5, at that explicit scale of the error. Neither cross-bin status alone nor disjointness implies long cyclic span: paths between adjacent bins may land near their common boundary. A separate geometric or multiscale argument is required to turn the nonlocal bank into a dense changing rail. This is an initial reduction of the general physical problem to the two real routing obstructions and the exact growth branch, not a conclusion that any of those branches is impossible in an arbitrary minimum.

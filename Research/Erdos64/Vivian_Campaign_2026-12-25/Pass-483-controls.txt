@@ -1,0 +1,1 @@
+{"phase":76200,"credits":47880,"predecessors":100000,"hall":400,"common":400,"matched":1209,"critical":57960,"bands":20000,"seed":4290551121}

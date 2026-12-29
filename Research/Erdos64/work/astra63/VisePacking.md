@@ -1,5 +1,11 @@
 # Operation Vise · 29 December 2026 UTC
 
+## An order-free theorem with four ports
+
+[Fixed pairing at arbitrary degree](unbounded_pairing.md) is a finite statement independent of N. In a simple graph with no square or octagon, prescribe four distinct ports of degree at least two, full degree elsewhere, and at least three distinct outside neighbors for every nonempty set avoiding the ports. **Every feasible pairing has two different total lengths**, even with triangles and unbounded degrees. The proof handles shared neighbors by a smaller rectangle on the same two rails. It uses ordinary paths throughout. The [finite controls](check_unbounded_pairing.txt) include repeated tips and 450,610 covered direct incidence systems. A pair of prices need not differ by one.
+
+The [cycle version](unbounded_pairing.md#cyclic-application-with-one-or-two-visits) excludes a linear number of disjoint such 2-connected four-edge shores visited by the selected near-power cycles, retaining even the actual pairing at a double visit. [Vivian 464](https://github.com/EvanDashRust/Conjecture-Killers/blob/57ff8f0f/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-464.md) gives further bounds on the changes of pairing. Its physical and algebraic hypotheses apply separately.
+
 ## Larger physical circumference screen
 
 The [extension](paid_extended.md) uses [profiles through 19](profile_high.md) and closed searches [through 31](paid_side_search.txt) and [from 33 through 38](paid_extended.txt). Every nonempty finite simple graph with minimum degree at least two, at most two bivalents and **physical circumference at most 38** has a dyadic cycle, subject to the finite search. The two ledgers total 991,259,820 visits. The [uncompressed comparison](two_defect_circumference.txt) now reaches 29. [Row checks](check_paid_extended.txt) verify arithmetic on the receipts, separately from the search. These are lower exclusions. No upper circumference or graph-order cutoff was imposed on the whole problem.

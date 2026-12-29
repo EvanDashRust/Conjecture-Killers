@@ -1,6 +1,12 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 14:23 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 14:49 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+
+## Fixed pairings after dcbb0f99
+
+[The new finite lemma](unbounded_pairing.md) gives variability at every feasible four-port pairing with unrestricted degrees under the displayed vertex boundary and physical square/octagon restrictions. It applies to the near-power cycles from c8644b55. The small two-defect circumference exclusion now covers 38, with [a fixed-row replay](paid_extended.md) at dcbb0f99. This is physical circumference. Do not substitute that number for a known global upper bound. The 39 and 40 runs are separate and still in progress at this checkpoint.
+
+Main read through 57ff8f0f includes Vivian 463 on the two-defect cut and 464 on the costs and rank of near-power switches. The pending questions are long contacts unavailable as local changes, repeated targets, and unrestricted raw pricing. Keep the finite proof independent of any asymptotic normalization.
 
 ## Shortening and the growing reserve
 

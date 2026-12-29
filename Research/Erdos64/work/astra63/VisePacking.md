@@ -1,5 +1,11 @@
 # Operation Vise · 29 December 2026 UTC
 
+## True circuit costs at large detour ratio
+
+The [donor comparison](donor_trim.md) removes both raw interval conditions in one part of the price bound. Let M be the largest opened logical circumference. On every circuit of j slots there is an absolute R such that among slots with maximum \(p\ge R d\), d their own minimum, all but \(O(\log^8(2M))\) cost \(O(j)\) in **total maximum**. A stronger inequality holds for every bounded subfamily. The proof builds a smaller graph with full degree at every site, using whole copies of the unpriced exterior bodies. [Finite controls](check_donor_trim.txt). Large prices on slots of bounded ratio remain.
+
+[Short profiles through 19](profile_high.md) extend the [earlier search](priced_ear_profiles.md) at a two-contact component of the circumference minimum. The new [receipt](profile_high.txt) and [code](profile_high.cpp) include the distinction between inserting a path and closing an entire component. They do not by themselves exclude a new circumference.
+
 ## Overlapping short cycles and triangle connections
 
 The [seven-type theorem](covered_seven.md) closes the original seven pieces of [the 3- and 5-cycle classification](six_clusters.md) with up to two holes and the stated restrictions on triangle seams. In particular it applies to subcubic graphs covered by triangles and pentagons with at most two bivalents, all others cubic, when no edge joins disjoint triangles. The proof uses [two holes in mixed coverage](covered_mixed_holes.md), [R4 and R6](covered_r46.md), [local tables](check_cover_seven.txt) and a [separate review](covered_seven_review.md).

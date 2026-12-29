@@ -1,6 +1,10 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 10:01 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 10:16 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+
+## Current comparison after 5566bdd0
+
+The [high-ratio donor trim](donor_trim.md) handles arbitrary omitted menus by comparison with copies of one small bare leaf. It gives a concrete distinction between high-ratio slots and very long low-ratio ones, and a sharper test when the donor-copy orders fit separately. It does not give the full weak-predicate estimate. One candidate objective is a uniform bound on the minimum of a raw 2-connected body in terms of its ratio of maximum to minimum. Use [the index](VisePacking.md) also for the short-cycle coverage and strict quotient results. The [two-contact profiles](profile_high.md) reach length 19. The circumference search is a separate computation. The latest main at this checkpoint is e4508952 (Vivian 445).
 
 ## Bounded physical cycles after 2ab5a540
 

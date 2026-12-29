@@ -1,0 +1,10 @@
+Excluded 11,121,222,1221, three neighbors and hexagon
+0 gaps 1 candidates ['']
+1 gaps 2 candidates ['1', '2']
+2 gaps 3 candidates ['12', '21', '22']
+3 gaps 3 candidates ['122', '212', '221']
+4 gaps 2 candidates ['2122', '2212']
+5 gaps 1 candidates ['22122']
+6 gaps 0 candidates []
+Entrance residues (w,g,k,a,b) [(3, 3, 1, 1, 1)]
+248832 triple-terminal tests

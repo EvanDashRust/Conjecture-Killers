@@ -1,0 +1,3 @@
+additive {'structured': 7536, 'tight': 45, 'exhaustive': 53353}
+clock {'pairs': 2430, 'prices': 10082, 'zero interfaces': 802, 'ties': 50}
+reflections {'comparisons': 2547}

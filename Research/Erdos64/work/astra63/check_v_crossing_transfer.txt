@@ -1,0 +1,3 @@
+V intervals, terminal access checks, surviving nonunit adjacencies 198 313632 240
+residue choices at even and odd exponents 3338 6662
+revised exponent controls OK

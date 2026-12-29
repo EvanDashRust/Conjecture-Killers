@@ -1,6 +1,10 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 06:30 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 07:19 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+
+## Current research after 28620be6
+
+Read [the weaker comparison proof](v_circumference.md) and [the no-raw price result](no_raw_prices.md), then the preceding cap as needed. Main inspected through 2228f293 with Vivian 432–434 and addenda. The [index](VisePacking.md) includes links and checks. For any real ordinary body below N, even with arbitrary menus and parallel nodes, every path price has logarithm \(O(\log^4(2M))\). The **circumference** proof so far requires all strictly smaller bodies (including fresh comparisons) to have some \([l,2l+1]\) on actual simple paths. It does not cover one failure with excess zero, and does not evaluate the finite minimal comparison. The next problems are (i) the unconditional missing interval and arm steps, (ii) finite descent or a real counterexample even when asymptotic exclusions are vacuous, and (iii) independent checks of the chain of implications. Keep the order comparisons distinct.
 
 ## New starting point for the finite problem
 

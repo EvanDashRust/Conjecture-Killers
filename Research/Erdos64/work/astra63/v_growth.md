@@ -1,0 +1,37 @@
+# V suffices for the physical one-apex and joint growth estimates
+
+29 December 2026 UTC. This transfers [the one-apex count](one_apex_count.md), [several labels](many_apex_count.md) and [simultaneous interiors](simultaneous_apices.md) if each of their smaller-order (W) conditions is replaced by (V), an actual raw interval \([a,2a+1]\). All other order, degree and full-comparison requirements remain. The L in their statements bounds physical power exponents, which is important in applications with larger maximum prices.
+
+Specifically, keep the same L and function \(\Phi\), and the same right sides for the three **signed** estimates. For difference gcd, replace the constant in the one-apex rule by \(30000\), and use some larger absolute coefficient in front of \(d_i+1\) and \(hL^2\) in the joint count for bad cores. Here is a proof with all uses of (W) accounted for.
+
+## Actual arms and through spectra
+
+Use [the V arm calculation](v_strands.md#data-and-results). Pruning leaf ends and decomposing into ordinary blocks uses just the one-defect test. If there are k ordinary bodies, their independent V intervals with j unit joins give signed cost at most \(j-k\le1\) and lower price at least \(2k+j\). A bare unit is allowed separately. A one-step longer prefix to any one of these arms has signed cost increased by just one.
+
+Thus the one-apex return-core proof gives all the same upper bounds on **signed costs**, in particular \(2b+1\) from any specified foot when the proper maximum is b. Its through gcd assertion follows from [the revised strand bound](v_strands.md). All marked pair tests there hold through the one real apex of a successful comparison. In a comparison with multiple labels, including when they can occur in the interiors, use [the blocked strand estimate](v_blocked_strands.md#paying-for-a-set-of-blocked-sites) instead. This proves the claimed aggregate bad-gcd cost. It avoids any need to assume that two adjacent marks in an arbitrary network have unit arms.
+
+## A two-foot correction in the small positive-matching case
+
+Use [positive matching](positive_matching.md), with temporary label set \(H_1\) there or \(J_1\) in the [simultaneous version](simultaneous_apices.md#positive-matches-in-most-chambers). Denote that temporary set by J. Use n for the number of sparse chambers under test, P for the length scale of their longest paths, taking \(n=1\) in the single comparison. Here \(|J|=o(nP/L^2)\), and each remaining component off a tested path has at most two nonlabel feet. Every proper passage between those feet is exact, with length equal to their separation.
+
+For a two-foot component with a successful complete fold at J, the terminal core after deleting the merged vertex is a path of at most three edges by the zero-exception V strand assertion. In fact there are no other fresh feet and every internal bivalent sees the merged vertex by a unit or V arm. Its prices are constant, so the congruence applies. Two edges would give a square with the original path segment. Thus the attachment is
+\[
+                          x,\ u,\ v,\ y ,
+\]
+with x,y exactly three apart on the original path. The merged vertex need not justify a six-cycle test using the **original path segment**, since that segment was omitted in the fold. We pay for that test separately.
+
+Discard from the count of sites with offers all sites at original path distance at most three from a J site on the path, at total cost \(O(|J|)\). For any remaining pair of interest, its three-step original interval avoids J. There is a one-step and a five-step path between u and v after restoring that interval. The two chosen arms at u,v have no interior site of the original path and avoid each other off J. If they are not both units, one of these two tests gives a power by [the short tests](v_strands.md#the-short-tests). It either gives an old dyadic or opens to two actual labels. The five-step alternative uses the two outer ear edges and the three original steps.
+
+Take a maximal family of such violating pairs with disjoint closed original intervals, over all tested paths. The comparisons have private open supports off J, so the family has size at most \(2|J|L\). All other charged positions of violating pairs lie within three steps of one of these intervals. We can ignore all such sites as offers, losing \(O(|J|L)=o(nP)\). This is not an enlargement of the label set. For the other successful pairs both arms are units, giving true two- or three-step approaches from either foot as in the old proof.
+
+For failures of the full folds themselves use exactly the enlargement to the second label set \(J_2\) of size \(o(nP/L)\) there. Two-foot offers already kept miss the other foot internally. Any remaining site outside \(J_2\) not discarded and not covered by a successful pair takes a direct label incidence if available or a single-fresh-foot component as before. The one-foot comparisons now give V arms after the \(O(|J_2|L)\) payment.
+
+We have positive integer intervals of signed cost at most one at all but \(o(nP)\) path sites. These include the \([2,3]\) options. Use the first three sites per block of six with all offers intact. If no hit occurs, the two adjacent sums of arm lows must each be a power of two at least two. Thus all three lows have equal parity. Yet the two-step test forces the sum of the outer lows to be one less than such a power, an impossibility. This uses the short-test inequality only, with no condition on the smallest allowed nonunit for this last parity argument. The original spacing and private supports give the same \(O(|J_2|L)\) opening budget against \(\Omega(nP)\) hits.
+
+## Completing the estimates
+
+The permanent extraction uses the [two elementary charges](positive_matching.md#two-elementary-charges) on the nonlabel graphs. The single-power selection there uses the one-defect comparison, without any terminal interval assumption. The remote-contact signatures, disjoint hulls and bin count use only true paths and integer addition. The temporary corrections above are only in the contradiction to a small positive matching and do not enter the permanent label set.
+
+Repeat the [order induction](one_apex_count.md#one-induction-cost). Each rung has at most four exceptions in its own successful comparison. For the new gcd bound it suffices to have \(D/2>150000\), which holds eventually by the same extraction. Both the [packet](apex_packet.md#forcing-a-power-between-two-end-arms) and [distinct-gain](sparse_apex_gains.md) proofs use just the signed end-arm bound and real private choices. The large-case single-apex access before merging other labels has the same signed bound \(2m+1\). Thus both branches close with the same \(\Phi\). Now [many labels](many_apex_count.md#one-simultaneous-packet-payment) and [the simultaneous payment](simultaneous_apices.md#one-joint-price-payment) use this proved single-apex bound, the revised sparse-chamber test above, and the same packet arithmetic.
+
+For the V price estimates of [the maximizing chain](v_only_prices.md), one can take the ambient logarithm in these results to be \(\lceil\log_2(2M)\rceil^3\) at large M. This dominates the implicit constant in the quadratic logarithm estimate. The total loss in the signed bound is still \(2^{O((\log\log M)^2)}\). For a **gcd** charge use the sharper \(O(\log^2(2M))\) power count directly in (2), so the joint label cost there is \(O(h\log^4(2M))\).

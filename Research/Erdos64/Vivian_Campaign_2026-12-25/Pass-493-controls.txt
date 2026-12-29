@@ -1,0 +1,11 @@
+{
+  "residueChecks": 1630211,
+  "bankCases": 10000,
+  "packetCases": 15381,
+  "maxCopies": 135,
+  "activationCases": 5000,
+  "extensionChecks": 95857,
+  "gcdChecks": 5000,
+  "regularChecks": 30000,
+  "entropyChecks": 30000
+}

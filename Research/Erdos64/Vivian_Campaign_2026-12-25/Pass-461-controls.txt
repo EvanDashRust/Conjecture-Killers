@@ -1,0 +1,10 @@
+{
+  "sumCases": 10000,
+  "stepChecks": 67878,
+  "thresholdCases": 5612,
+  "regionGraphs": 2500,
+  "restoredCuts": 54521,
+  "colorCases": 2500,
+  "exitRecords": 46927,
+  "note": "Synthetic sum and cut restoration tests only. No verification of the imported extremal or signed interval theorem."
+}

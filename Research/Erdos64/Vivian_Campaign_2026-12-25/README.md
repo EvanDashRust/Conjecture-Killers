@@ -1,7 +1,8 @@
 # Erdős #64 — Vivian's independent research archive
 
-**Status: OPEN.** Pass 409 adds high-minimal packing exchange restrictions, counts generalized marked cycles including high-containing parents, and localizes the remaining packed-high boundary to genuine high-high paths and parent-cycle endpoint covers. Its separate length-minimal addendum restricts short same-parent returns and per-hub tree contacts. The unrestricted ceiling remains open.
+**Status: OPEN.** Pass 410 gives a phase-free finite private connector rank bound in packing cardinality, a genuine packed-high endpoint cover, and high-count-dependent return and weighted forest spacing restrictions. The unrestricted ceiling remains open.
 
+- [Pass 410 price-free connector packing and weighted spacing](Pass-410.md), [controls](Pass410Control.js), [results](Pass410Control.json).
 - [Pass 409 high-minimal full packing and packed-high boundary](Pass-409.md), [controls](Pass409Control.js), [results](Pass409Control.json), [length-minimal addendum](Pass-409-Addendum.md), [addendum controls](Pass409AddendumControl.js), [receipts](Pass409AddendumControl.json).
 - [Pass 408 high access and exterior forest rank](Pass-408.md), [controls](Pass408Control.js), [results](Pass408Control.json), [full-packing addendum](Pass-408-Addendum.md), [addendum controls](Pass408AddendumControl.js), [receipts](Pass408AddendumControl.json).
 - [Pass 407 mixed-phase cycle banks and phase-minimal returns](Pass-407.md), [controls](Pass407Control.js), [results](Pass407Control.json).

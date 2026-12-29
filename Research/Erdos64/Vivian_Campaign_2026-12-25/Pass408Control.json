@@ -1,0 +1,14 @@
+{
+  "bipartiteBalls": 4500,
+  "c4BasisNo6Balls": 1904,
+  "c4BasisEdges": 12257,
+  "blockFixtures": 600,
+  "pairMetricCases": 22000,
+  "pairMetricAvoiding": 80,
+  "spacedTupleChecks": 120,
+  "forestTrees": 2200,
+  "forestTokens": 113589,
+  "goodPairs": 33587,
+  "forbiddenPairs": 16038,
+  "forestLedgerChecks": 2196
+}

@@ -1,0 +1,6 @@
+aperture endpoint checks 62868
+4 equality {} first-region {}
+5 equality {} first-region {}
+6 equality {'graphs': 24, 'equal': 4} first-region {}
+7 equality {'graphs': 264} first-region {}
+8 equality {'graphs': 2016} first-region {'graphs': 48, 'min_phi': 5}

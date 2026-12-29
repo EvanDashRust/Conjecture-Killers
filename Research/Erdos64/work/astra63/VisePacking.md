@@ -1,5 +1,9 @@
 # Operation Vise · 29 December 2026 UTC
 
+## The exterior at a large V interval
+
+At an actual proper child whose V interval starts above the true-minimum threshold K, [the degree-unrestricted equality linkage](equality_linkage.md) and [its physical closing test](dominant_linkage.md) force the parent to be the root, assuming V on all proper occurrences. [Three simultaneous detour comparisons](triple_detour_credit.md) further force the chorded hexagon exterior when the root fails W, with exact child and parent menu restrictions. This strengthens the equality case in [Vivian 467](https://github.com/EvanDashRust/Conjecture-Killers/blob/0ac78a82/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-467.md). The K here is the chosen threshold from the V induction. The conditional conclusions do not grant V throughout arbitrary derivations.
+
 ## Rounded advances in arbitrary physical derivations
 
 [Use genuine intervals to correct all rounding errors in a pair test](rounded_advances.md). This improves \(\log(2+p)=O(\log^4(2M))\) to \(\log(2+p)=O(\log^2(2M))\) for every physical simple path or cycle, without passing predicates on any raw occurrence. The new step bounds total nonplain advance up to a cutoff, then uses interrupted alignment. Each rounded power would lift to a physical forbidden cycle. [Independent tests](check_rounded_advances.txt) are separate. This still leaves M open.

@@ -1,0 +1,9 @@
+corner bounds (contacts,arc surplus) and counts {(0, 0): 5, (0, 1): 5, (0, 2): 4, (1, 0): 6, (1, 1): 6, (2, 0): 16, (2, 1): 7, (3, 0): 16, (3, 1): 2, (4, 0): 11, (5, 0): 2}
+one-sided models of minimum at least three {'BA': 1, 'BBB': 1, 'BC': 1, 'BTB': 1, 'C': 1}
+order 3 tested 1 exceptions below 6 by (r,gain) {(1, 0): 1}
+order 4 tested 0 exceptions below 6 by (r,gain) {}
+order 5 tested 0 exceptions below 6 by (r,gain) {}
+order 6 tested 0 exceptions below 6 by (r,gain) {}
+order 7 tested 96 exceptions below 6 by (r,gain) {(2, 4): 48, (3, 4): 24}
+order 8 tested 720 exceptions below 6 by (r,gain) {(2, 5): 120, (3, 5): 240}
+prism linkage totals [3, 4] and 8191 activated lower checks

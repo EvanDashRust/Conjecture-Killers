@@ -1,0 +1,3 @@
+physical chamber checks {'chambers': 3255, 'full routes': 30294, 'two disjoint': 168}
+ordered weaves visiting extra contacts 4368
+OK

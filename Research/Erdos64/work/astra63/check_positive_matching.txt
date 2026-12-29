@@ -1,0 +1,5 @@
+exact cores, surviving square/mark screen 99 4
+three-site arm triples 287496
+synthetic rows, remote sites, ordered rows 100000 30945 16043
+loss ledgers 897
+OK

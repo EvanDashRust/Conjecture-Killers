@@ -1,0 +1,4 @@
+words with relative orientations: 41066
+samples disconnected before repair: 22522
+reverted sections: 81764
+samples disconnected after repair: 0

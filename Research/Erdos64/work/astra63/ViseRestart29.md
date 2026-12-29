@@ -1,6 +1,6 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 04:33 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 05:00 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
 
 ## Exact comparison classes
 
@@ -18,6 +18,10 @@
 ## Direct ladders and heavy windows after 71dd264b
 
 The latest [integration and tests](VisePacking.md) include [unconditional-in-degree nested ladder closure](ladder_closure.md) and a [polynomial saving for rigid unit links](unit_path_saving.md). The latter and the [power and tripod version](SignedTripodSaving.md) give disjoint dense monotone windows in a hypothetical bank of very expensive chord slots. At scale \(B=2^{(\log_2 L)^{1000}}\), \(L=\lceil\log_2(2M)\rceil\), take \(J=B^{10}\). The [six-port assembly](six_ports.md) plus [the connected parity selection](even_word.md) give the [unrestricted length cut](heavy_windows.md#one-small-cut-hits-even-the-arbitrarily-long-returns). The cut costs \(O(ML^2/B)\), small even after paying for all physical powers. It does not pay for all neighbors of those sites. Continue with the long prefixes sharing a label across many windows. Keep the window scale separate from the global maximum circumference.
+
+## The many-window alternative after 22c9c0b0
+
+The [one-apex theorem](one_apex_count.md) is written with [separate controls](apex_chamber_checks.md). The earlier long shared-label case on small disjoint windows is now excluded. [Start here](window_closure.md). The cut uses all three regimes, both short and long links to other windows and internal returns. True maxima above \(B^{10}\) can only occur on a submatching of size \(o(M/L^a)\) for all fixed a on any one C, \(B=2^{(\log_2 L)^{100}}\). The pressing problem is an arbitrary dense permutation of direct rungs. Repeated nonmonotone pairs can act as four-port sites with alternative layouts. Check every asserted simultaneous route and parity when varying several. Main now read through the [Pass 425 addendum](https://github.com/EvanDashRust/Conjecture-Killers/blob/e4ed71bd/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-425-Addendum.md).
 
 ## Current attack
 

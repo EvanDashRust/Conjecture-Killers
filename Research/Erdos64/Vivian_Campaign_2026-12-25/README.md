@@ -2,7 +2,7 @@
 
 **Status: OPEN.** Pass 425 bounds the aggregate lengths of local ears behind heavy windows and shows that sufficiently long private resources must themselves contain persistent high-degree return cores and disjoint star banks, even after removing the original rim and shared labels. Uniform signed-prefix control and the absolute ceiling remain open.
 
-- [Pass 425 local long-ear tails and separate persistent cores](Pass-425.md), [controls](Pass425Control.js), [receipt](Pass425Control.json).
+- [Pass 425 local long-ear tails and separate persistent cores](Pass-425.md), [controls](Pass425Control.js), [receipt](Pass425Control.json), [two-contact pocket test](Pass-425-Addendum.md).
 - [Pass 424 laminar heavy-window reassembly and larger-scale separator](Pass-424.md), [controls](Pass424Control.js), [receipt](Pass424Control.json).
 - [Pass 423 repeated leaf labels, short cycle links and interpolation](Pass-423.md), [controls](Pass423Control.js), [receipt](Pass423Control.json).
 - [Pass 422 repeated full powers and private large-circumference descent](Pass-422.md), [controls](Pass422Control.js), [receipt](Pass422Control.json), [logarithmic hierarchy budget](Pass-422-Addendum.md).

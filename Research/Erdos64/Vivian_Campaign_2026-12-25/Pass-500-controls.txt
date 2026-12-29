@@ -1,0 +1,4 @@
+Ordered-band fixtures 4000; simple terminal routes 86145; rail disjoint pairs 1612
+Shortest-route records 4950; common-anchor two-detour tests 4; full-boundary small-geodesic tests 454
+Nonzero-phase disjoint geodesic fixtures 37; quotient phase tests 295; private unit expansions 546
+All controls passed. Synthetic band geometries, not dyadic-free witnesses or full Lean replay.

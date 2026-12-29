@@ -1,0 +1,3 @@
+5 small: 1 skeletons, 23859 recursion nodes, 0 weighted shifts
+3 small: 16 skeletons, 20520 recursion nodes, 18432 weighted shifts
+2 small: 18 skeletons, 5421 recursion nodes, 5184 weighted shifts

@@ -1,5 +1,9 @@
 # Operation Vise · 29 December 2026 UTC
 
+## Finite incidence restrictions in the two-defect comparison
+
+At the order-then-edge least graph allowing **two** bivalents, assume a maximum cut has exactly three monochromatic edges. [The finite index](high_cut_progress.md) records the [even-star quotient](even_star_spread.md), [mask inequality](two_defect_masks.md), [opposite degree restrictions](four_high_two_free.md), [single switched middle](switched_high_cut.md), [four-block exclusion](four_switched_cut.md) and [five-block degree test](five_high_two_free.md). Counting degrees in the crossing graph, each side must have at least five high vertices. If there are only four even high vertices in total, both sides need at least six high sites, the common part order is between 38 and 149, and all degrees are at most five. These are conditional constraints, not an enumeration of the remaining orders. The separate Python and C++ checks were replayed.
+
 ## Vanishing physical gaps at arbitrary degrees
 
 [The synthesis](vanishing_gaps.md) proves that the largest gap between actual simple terminal path lengths is \(o(p)\) whenever \(p\to\infty\) is the maximum, the connected dyadic-free physical graph has order at most the one-defect minimum N and only \(o(p)\) sites below degree three. In a 2-connected graph include 0 as well. The bound is absolute relative to p, not the smaller price at a gap. [The distance comparison](external_distance.md) also applies to an arbitrary nearly full connected subgraph and a short path in its ambient graph even when the two overlap.

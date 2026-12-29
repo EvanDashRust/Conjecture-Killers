@@ -1,0 +1,7 @@
+T/Q 2: 4608 kernels, 5184 masks at rank four in 1824 kernels
+T/Q 3: 32768 kernels, 9216 masks at rank four in 8406 kernels
+T/Q 5: 1048576 kernels, 0 masks at rank four in 0 kernels
+16 misses in 28224 blocks
+24 misses in 33984 blocks
+32 misses in 9792 blocks
+529963982 search nodes, no survivor

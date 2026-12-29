@@ -1,0 +1,4 @@
+Triangle and two nonzero edge directions 384
+TTN projected color cliques at most four
+Admissible cubes with fixed repeated direction 16
+Triangle-label translated pairs 10311

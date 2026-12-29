@@ -1,0 +1,5 @@
+Projection patterns 256, good labels 36672
+Good lines 85120, extension tests 12630720
+Sums 4046766, weak 2969112
+Hyperplanes 43020, vertices 1654272, edges 1350288
+No local survivor

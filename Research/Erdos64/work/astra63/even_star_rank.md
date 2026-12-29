@@ -55,7 +55,7 @@ Since the total degree of P is at most n, expansion in n binary parameters kills
 
 At each middle b let \(Z_b\) be the even words on its star. Use one direction at a bivalent middle and two at each larger middle, all in \(Z_b\) on the indicated stars only. There are n directions in total. Then
 \[
-           \Omega=\prod_{d_b=2}\lambda_b\
+           \Omega=\prod_{d_b=2}\lambda_b\,
                      \prod_{d_b\ge3}(u_b\mathbin{\cdot}v_b),            \tag{3}
 \]
 where the single direction is \((\lambda_b,\lambda_b)\) and \(u_b,v_b\) are the two directions. Indeed use \(e_0+e_i,\ i\ne0\) as the basis on each larger star. Two distinct basis directions span just zero and three pairs. Hence when the single directions are nonzero and the two directions in each larger group are distinct basis elements, all the resulting states are physically tested and only zero contributes. This is exactly the dot product rule on those basis pairs. The diagonal terms vanish by alternation. Multilinearity proves (3). Arbitrary even words of weight greater than two have **not** been projected as real paths.

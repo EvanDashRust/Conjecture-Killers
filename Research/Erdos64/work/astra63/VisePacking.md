@@ -1,5 +1,9 @@
 # Operation Vise · 29 December 2026 UTC
 
+## Rounded advances in arbitrary physical derivations
+
+[Use genuine intervals to correct all rounding errors in a pair test](rounded_advances.md). This improves \(\log(2+p)=O(\log^4(2M))\) to \(\log(2+p)=O(\log^2(2M))\) for every physical simple path or cycle, without passing predicates on any raw occurrence. The new step bounds total nonplain advance up to a cutoff, then uses interrupted alignment. Each rounded power would lift to a physical forbidden cycle. [Independent tests](check_rounded_advances.txt) are separate. This still leaves M open.
+
 ## From minimum to maximum circuit prices in arbitrary physical derivations
 
 [Two separate cutoffs on one chain](section_prices.md) give \(R=O(KM\log^C(2K))\) for unrestricted true circuit maxima R in terms of the maximum true circuit minimum K and the maximum logical circumference M of the openings. This uses [local reflections and improved half density](local_minimum_prices.md) and [interrupted alignment](interrupted_alignment.md). Every expensive interruption is charged individually after pricing the cheaper ones together on the uncut section. The independent controls are linked in those three proofs. Without further input the estimate still depends on K. In particular a superlinear K now requires a large negative signed deficit on a proper raw term even with ratio \(p/d=O(M\log^C(2K))\).

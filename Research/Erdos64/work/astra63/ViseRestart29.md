@@ -1,6 +1,10 @@
 # Operation Vise · restart on 29 December 2026
 
-**Status as of 15:41 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+**Status as of 15:50 UTC.** Unrestricted Erdős–Gyárfás remains unresolved in this work. No independently verified counterexample. All new deductions so far are written arguments using the cited dependencies and separate finite controls. No mathematical assertion below is upgraded to Lean by a control receipt. The active head is on research/erdos64-astra63. Fetch before resuming. Never reset working files or assume later work on main was merged here. The [integration record](VisePacking.md) gives links to the other branches.
+
+## After 30dc4223
+
+[The rounded advance proof](rounded_advances.md) shows \(\log(2+p)=O(\log^2(2M))\) in arbitrary physical derivations. The counterexamples to a purely numerical exponential palette bound under study underscore the importance of physical closure. A next target is a signed-set estimate for the cost of two disjoint tracks with pairing allowed to change, in the no-incompatible case of a maximizing step. Near-linear growth would let smaller advances be rounded too. Vivian 468 on main at 0ac78a82 also improves the independent bound via localized reflections. Keep the true-minimum and logical parameters separate.
 
 ## Two cutoffs after ab6f7772
 

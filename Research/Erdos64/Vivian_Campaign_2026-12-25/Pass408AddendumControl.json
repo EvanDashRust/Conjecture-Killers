@@ -1,0 +1,9 @@
+{
+  "forestFixtures": 2500,
+  "lowComponents": 56354,
+  "tokens": 210795,
+  "pairedPaths": 84643,
+  "freeHighPaths": 6707,
+  "unusedTokens": 41509,
+  "excludedTokens": 156613
+}

@@ -1,0 +1,11 @@
+{
+  "randomThetaFixtures": 17993,
+  "avoidingThetaFixtures": 3000,
+  "deliberateDiamondFixtures": 3000,
+  "diamondEarComparisons": 10000,
+  "smallGraphs": 33856,
+  "minDegreeThreeGraphs": 1885,
+  "forbiddenThetaGraphs": 877,
+  "K4Graphs": 1008,
+  "blockFixtures": 3000
+}

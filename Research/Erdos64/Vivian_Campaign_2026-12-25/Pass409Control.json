@@ -1,0 +1,16 @@
+{
+  "markCycles": 9862,
+  "arcSignChecks": 98620,
+  "radialCases": 21999,
+  "radialAvoiding": 282,
+  "radialPhaseEligible": 215,
+  "radialAntipodal": 3,
+  "radialExpensive": 212,
+  "packingGraphs": 1100,
+  "packingCycles": 2595,
+  "parentAlternatives": 10506,
+  "returnPairTests": 0,
+  "returnLoopTests": 0,
+  "witnessSets": 13200,
+  "explicitParentFixtures": 2
+}

@@ -1,0 +1,11 @@
+{
+  "pathFamilies": 19501,
+  "cycleFamilies": 6719,
+  "multiFamilies": 2000,
+  "weightedChecks": 117006,
+  "strictChecks": 131936,
+  "cycleWeighted": 14930,
+  "pathMassChecks": 18551,
+  "cycleMassChecks": 6336,
+  "thresholdChecks": 9985
+}

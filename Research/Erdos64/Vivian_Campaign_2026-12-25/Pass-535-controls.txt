@@ -1,0 +1,2 @@
+{"cases":3000,"heavy":717,"light":2283,"parity":11603}
+{"fees":2350}

@@ -1,0 +1,81 @@
+# Long excursions force expensive adjustable arms to occupied rim sites
+
+30 December 2026 UTC. Written logical and physical comparison at unrestricted degree. Use [the same rim](mixed_rim_access.md#1-the-escape) C of a qualified top opening G, with \(m=\Theta(M)\), under exactly the actual order and score hypotheses there. Let \(A=V(C)\) be the **logical** vertices on C. The fixed choices in the score do not have to be realizable as prices.
+
+## 1. Statement
+
+Suppose a growing sequence has \(\Omega(M)\) vertex-disjoint logical paths, each starting at its own A site and then visiting at least r successive vertices outside A, where \(r\to\infty\). There is no requirement that they ever return.
+
+Then on restriction to a subsequence there is a set \(Y\subset A\) of \(o(M)\) actual **occupied** sites and \(\Omega(M)\) arms from distinct sites of \(A-Y\) to Y, with these properties.
+
+* Each offers two actual physical lengths differing by one or two and also a length tending uniformly to infinity, between the **same two** logical sites. The long option need not be one of the two close options.
+* The entire supports are disjoint except for possible repetition of their Y ends. The open paths avoid all A sites. They use whole slots. We may require all the projected paths to be proper C-ears.
+* Each used label receives uniformly diverging multiplicity. No linear number of distinct receivers is asserted.
+
+In particular, the [high-degree access theorem](mixed_rim_access.md) has a stronger conclusion. On the growing denial of that theorem, after passing to a subsequence at least one of the following occurs with \(\Omega(M)\) records.
+
+1. The above adjustable arms to sparse occupied sites exist.
+2. There are accesses of **bounded logical length** from distinct rim sites to distinct sites of uniformly diverging logical degree, possibly trivial.
+3. From distinct rim sites there are approaches of **bounded entire true maximum price** to \(o(M)\) sites of diverging degree, either all on C or all off C, each receiving diverging multiplicity. The approaches are private off those sites.
+
+To see the deduction from the first assertion, if no fixed cutoff captures a positive fraction of the original high-degree accesses on a subsequence, take a uniformly diverging length threshold. Remove the very last edges into any repeated labels and apply the first assertion to the remaining prefixes (trim at the last rim visit first). Otherwise take the bounded logical lengths. The distinct-target case already suffices. In the repeated case a positive fraction with diverging true maximum must contain a nonbare step on each. They directly give the first outcome for on-rim labels and contradict [the off-rim tail](off_rim_price_tail.md) otherwise. This leaves the bounded-price alternative. All cases allow dropping \(o(M)\) direct C edges into a sparse target set.
+
+## 2. Preserving a long logical approach during physical activation
+
+Take the disjoint prefixes of r off-A sites. Drop at most two meeting the marker ends. The physical graph used for activation is the actual ordinary body at this opening, not the graph containing the marker. As in [long activation](long_activation.md) set \(T_0=2^{48}\) and \(C_0=2^{2^{39}}\) from [explicit girth](explicit_girth.md). Fix \(0<\epsilon<1/(100(C_0+1))\), and \(j=\lfloor\epsilon r\rfloor\).
+
+We first obtain \(\Omega(M)\) disjoint physical targets, each a simple cycle missing A and both marker ends, with private physical access from a distinct A site. Access meets the target at its end and avoids every other target and every other A site. Each access including its final contact visits \(\Omega(r)\) **logical vertices**. This is the essential additional requirement here.
+
+If a positive fraction of the prefixes have a nonbare slot among the steps from the j-th off-A site onward, take inside each such slot a cycle in a raw child. Follow the prescribed prefix to its near end and approach the cycle in the slot, stopping at the first hit. The size of this cycle is immaterial because the whole slots are already private. The access visits at least the first j logical sites off A.
+
+Otherwise use \(q=\Omega(M)\) prefixes with bare remaining portions after the j-th site. Delete A, both marker ends and the first j logical sites of each such prefix. Call the deleted set Z. In the physical remainder take a maximal packing of cycles shorter than \(T_0\). Use all \(q(r-j)\) remaining logical prefix sites as sources, sending disjoint paths to distinct target cycles, avoiding other sources and target visits until the end. Trivial paths are allowed.
+
+The maximum f of such paths satisfies
+\[
+                  q(r-j)\le (C_0+1)(m+2+qj+T_0f).
+\]
+Indeed use [the flow cut](long_activation.md#2-many-hits-on-cycles-of-bounded-size) on the indicated sources, with the earlier Z as its initial deletion. A remaining source component avoiding the targets has girth at least \(T_0\), full internal degrees in the original graph and boundary contained in the paid sets. Hence \(f=\Omega(qr)\). Keep one such hit for each of the at least \(f/r=\Omega(q)\) different used prefixes.
+
+Extend along the old prefix, truncating at first target hits on that prefix when necessary. To check privacy, the interior of any earlier nonbare prefix slot can be reached only through its poles, both in Z. Its open parts in the physical remainder meet no surviving prefix source or source-accessible target. The remaining prefix portions are bare, with **all** their sites used as sources. Thus the extensions miss all other open access paths, and any earlier meeting with their own target occurs after the first j logical sites. A chosen target can meet at most \(T_0\) other chosen prefix paths. Thin at a constant factor by the resulting bounded indegrees to make every target disjoint from every other selected approach. This proves the claim in the second case.
+
+Now apply [source activation §§1–3](source_activation.md#1-a-private-region-for-each-donor) with the two marker ends as X, the ordinary rim sites \(A-X\) as sources and multiplicity cutoff 16. All sources apart from a donor's own tip are protected during its construction. The proof of those sections, after the targets have been selected, uses no upper bound on the order of the chosen cycles. We need the following detail of its price test.
+
+In the donor region take the nonbridge block D of the chosen target. The approach can be followed to its first hit x on D and the switch is to an actual other exit site y on D. No prescribed new target contact has been assumed for the switch. The continuation is fixed on a branch at y or a direct exit. If at least half the logical sites of the old approach occur up to x, all choices have that many. Otherwise D contains a simple path visiting \(\Omega(r)\) original logical sites. Indeed the old approach cannot leave D after entering it and then return at a different site.
+
+In this latter case D contains a cycle visiting \(\Omega(\sqrt r)\) logical sites. Here is a check using the slot geometry. Take as vertices the logical sites in D and retain a logical edge when D supplies a passage between its poles using that slot. The resulting simple graph is 2-connected. There are at least three logical sites, and after deleting any one of them connectivity of the others follows from connectivity in D by projecting simple paths between them. Between consecutive logical sites on any such path an entire transit in a single slot is used. The same projection gives a simple logical path of length \(\Omega(r)\). Apply the [vine bound](vine_triples.md#a-vine-and-the-path-intervals-it-omits) to this 2-connected graph and lift a long cycle back to D, choosing the witnessing transit per edge. The witnesses are private between distinct slots. Link x and y disjointly to distinct sites of that physical cycle by 2-connectivity of D. The arc containing at least half the logical sites gives the required long option, even though x and y themselves may be internal to slots.
+
+Thus \(\Omega(M)\) adjustable records result, each with a price option visiting uniformly many logical sites. When pairing two donors hold one fixed in the step test and use the long choices separately. Each record is a return to a different A site or an arm ending in a shared label or in X, with the privacy of that construction on its entire support. Any label receiving at least sixteen private paths from distinct A starts must be a logical site. An interior slot vertex could be reached only through one of the two poles, allowing at most two such paths. This argument does not impose a degree bound in the slot.
+
+The off-rim arms to X and to new off-rim labels are negligible up to two charges per such label by [the off-rim price bound](off_rim_price_tail.md), since each offered long option has diverging physical length. The two-per-label charge costs at most one eighth of the record count plus four, since each new label receives at least sixteen arms. Keep the remaining on-rim records. If a linear number go to a sublinear set of on-rim labels we already have §1 by dropping low multiplicities. When some designated choices use a rim slot itself, their two A sites must be consecutive. At such a pair the logical long option is a proper ear. If it uses \(\ge L\) edges, those consecutive sites are separated by the corresponding C step of score at least L. Thus only \(O(M/L)\) such pairs can occur by tip distinctness, allowing a factor two for directed incidences. They may be discarded.
+
+Otherwise keep a matching of \(\Omega(M)\) adjustable returns, including their tips. Indeed each return with unused ends qualifies directly, and at the on-rim hubs one may take one per distinct receiving site, which are not ordinary start sites. Use the same consecutive-site discard here. On this matching each option projects to a proper logical C-ear, and we have a designated **long logical option** of at least \(L\to\infty\) edges per member. Decrease L to T if necessary.
+
+## 3. Ordering and isolation use different legal choices
+
+Let \(S_0\) be the [expensive slot cut](clipped_routes.md#4-global-physical-consequences) for the return core on A at cutoff T, using C minus one edge as its base path. Thus \(|S_0|=O((1+M/T)^2)=o(M)\). Drop every record meeting \(S_0\) in any used path. All three offered paths of every remaining record use only slots of true maximum at most T, since they are paths between surviving rim sites avoiding \(S_0\).
+
+At each record designate whichever offered logical projection has greatest **score**. Its score is at least L and dominates the physical lengths of both switch options. By [the route version of the mixed ladders](off_rim_price_tail.md#2-ladder-version-for-private-changes), apart from \(o(M)\) records there are \(o(M)\) ordered ladders of these pairs, on mutually disjoint rails. All the support hypotheses are satisfied on the actual physical options because the union of projected paths uses only their actual logical sites. Members of different records cannot acquire a shared logical site under projection when they were disjoint physically.
+
+Keep the pairs and **change the choice** at every record to its long logical option. These new rungs are disjoint, have the very same order on the rails, and still have score at least L. No further use of their price variation is needed in the ladder tests. Cut as in [the short-window proof](mixed_rim_localization.md#2-a-cut-for-cost-ladders-without-bounded-degree), splitting into windows of score diameter at most \(B=\lfloor L^{1/4}\rfloor\). The number of windows and all losses there remain \(o(M)\). That proof needs only the disjoint ordered rails, the lower score bound, the one-circuit score budget and maximality. It does not require that these be the paths on which the projection estimate was made.
+
+Consequently with S of size \(o(M)\), including the marker ends, each remaining long rung has its open part in a separate component of \(G-(A\cup S)\), whose contacts on \(A-S\) are confined to its own two window rails. Enlarge S by \(S_0\), dropping hit rungs. The assertions persist on shrinking the components.
+
+## 4. Returning to physical units on the isolated components
+
+Take a surviving component E with its original two long-path tips a,b′. It touches S by [the three-fan through its middle](mixed_rim_localization.md#3-long-rungs-at-bounded-logical-degree), using the logical length at least L and \(B+B^2<\lfloor L/2\rfloor\). That part of the proof does not count degrees.
+
+Restore fully the slots in E and from E to all its actual contacts, both on \(A-S\) and in S. Off these contacts the physical interior is connected. Indeed E is connected and deleting just one outside pole of an incident slot leaves all its interior parts attached to the other end by the series description. All interior sites retain full degree, and parts corresponding to different E's are disjoint off their actual contacts. Every proper physical path through this interior between distinct contacts on one window rail costs at most B. It projects to a logical C-ear avoiding \(S_0\), so its physical cost is at most its score and hence at most the score of the same-rail interval. This is where it is essential to have made the expensive cut. Take any physical realization of the long rung, of length at least L. The interior has an S incidence, even if that last edge belongs to a slot whose maximum was not controlled.
+
+We now have the data for [the physical switch or short opening proof](occupied_hubs.md#3-a-physical-switch-or-a-short-opening). Its alternatives here are:
+
+* a private arm from a or b′ to some actual S site, with a change of one or two at those fixed ends and another price at least \(\sqrt L/10\),
+* or a physical path between distinct S sites of length two, four or eight with open interior in this expanded component, possibly using a or b′.
+
+To check the inputs, we have already proved the S incidence in the logical graph. No three-connectivity of the physical augmentation is required thereafter. Every physical branch off an internal block which is used to seek an exterior contact has to reach a listed contact. Otherwise that branch with its single joint, pruning a leaf there if necessary, would give a nonempty one-defect graph strictly below N.
+ The marked-block argument uses just this contact fact, full internal degrees, the low same-rail bound and the actual simple path between a and b′. In particular \(B=o(\sqrt L)\) satisfies its short-side requirements. Only a and b′ may occur as the chosen ordinary A ends, even though other contact sites occur in the comparison: their projections onto a block meeting the middle third are confined to the corresponding entrance or exit by the same-rail price test. The exceptional parity cycle and all-bridge middle are handled by the same two-, four- and eight-edge alternatives there. No inaccessible traversal of a slot spanning a deleted vertex is used in these comparisons.
+
+The second alternative costs \(O(|S|)\) by [the short physical projection](occupied_hubs.md#4-paying-the-exceptional-records). The interiors, including the possible original tips, really are disjoint. A repeated pair at a common price or a projected dyadic of pairs at that price would lift to an actual dyadic. Thus we obtain a linear number of arms in the first alternative. Their open interiors miss all rim and S contacts. Only \(o(M)\) can end at \(S-A\) by [the off-rim tail](off_rim_price_tail.md). This leaves a linear number to \(S\cap A\), as claimed. Delete receivers of multiplicity less than a sufficiently slowly diverging bound.
+
+All comparisons above occur on individual paths or one real circuit at a time. In particular the conclusion does not allow a cycle to use two arms at a common on-rim site together with its old two rim incidences. The dichotomy in §1 does not exclude a very large power arm ending at a compulsory site of the same maximizing circuit.
+
+[Finite checks](check_occupied_logical_access.py) and [receipt](check_occupied_logical_access.txt) exercise the activation transfer, the tripod ordering and the incidence estimates. They do not establish a universal ceiling by computation.

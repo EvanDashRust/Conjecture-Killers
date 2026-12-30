@@ -1,0 +1,6 @@
+roles 3 cyclic pairs 4 minimum surplus 0
+roles 4 cyclic pairs 36 minimum surplus 0
+roles 5 cyclic pairs 576 minimum surplus 0
+roles 6 cyclic pairs 14400 minimum surplus 0
+three-switch packets 32805
+full slot margin bounds 4050

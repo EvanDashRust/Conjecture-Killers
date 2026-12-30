@@ -1,0 +1,3 @@
+three cyclic orders 533416
+two-bin sampling bounds 240
+projected physical blocks 3343 through edges 23718

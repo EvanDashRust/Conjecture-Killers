@@ -1,0 +1,4 @@
+labelled 4 [('depths', 0), ('pairs', 18), ('unserved', 18)]
+labelled 5 [('depths', 930), ('pairs', 2310), ('unserved', 2160)]
+labelled 6 [('depths', 82890), ('pairs', 195570), ('unserved', 162120)]
+nontrivial accesses 216

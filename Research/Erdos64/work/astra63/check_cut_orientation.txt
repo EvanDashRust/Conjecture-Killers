@@ -1,0 +1,4 @@
+3 [('graphs', 8)]
+4 [('cuts', 46), ('graphs', 63), ('hanging', 12), ('retained', 0)]
+5 [('cuts', 4790), ('graphs', 943), ('hanging', 3380), ('retained', 268)]
+6 [('cuts', 515346), ('graphs', 25324), ('hanging', 526170), ('retained', 46503)]

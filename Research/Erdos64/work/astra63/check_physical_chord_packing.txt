@@ -1,0 +1,5 @@
+local split costs 2520
+chord 7
+power cycle 6
+power via hub 4
+six along high path 3710

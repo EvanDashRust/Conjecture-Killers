@@ -1,0 +1,8 @@
+anchor paths 2671
+deletions 90
+directional lists 2040
+exceptional splits 361
+fan terminal pairs 1020
+fans 255
+fans with repetitions 202
+foot tests 5301

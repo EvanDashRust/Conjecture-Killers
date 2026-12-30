@@ -1,0 +1,33 @@
+Pass 573 authored JavaScript controls, hosted JS. All assertions passed. Reproduce with node check_pass_573.js. Synthetic physical cycle classifications and degree arithmetic, not a catalogue of genuine minimum counterexamples.
+{
+  "one": {
+    "cases": 400,
+    "clean": 201,
+    "loops": 36,
+    "duplicates": 163,
+    "zeroInterfaces": 1000,
+    "novelLengths": 276
+  },
+  "whole": {
+    "cases": 557,
+    "skippedOriginal": 43,
+    "clean": 358,
+    "loops": 124,
+    "duplicates": 75,
+    "commonReceiver": 204,
+    "repeatedAnchors": 437,
+    "duplicatePair": 145,
+    "zeroInterfaces": 1286,
+    "novelLengths": 55,
+    "commonNovel": 1,
+    "disjointWitnessPairs": 308
+  },
+  "extraction": {
+    "banks": 500,
+    "records": 14873,
+    "retained": 7820,
+    "pairs": 67680,
+    "positiveCollisions": 16227,
+    "zeroCollisions": 8116
+  }
+}

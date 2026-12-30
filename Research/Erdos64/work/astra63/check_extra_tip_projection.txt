@@ -1,0 +1,3 @@
+arc, cluster, earlier-list controls: (2907, 34074, 969)
+odd-part adjustments: 222348
+per-bin slots in unequal-power controls: 349434

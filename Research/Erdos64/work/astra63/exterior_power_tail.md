@@ -1,0 +1,37 @@
+# Expensive powers with exterior receivers cost a power of their price
+
+30 December 2026 UTC. This is a finite transfer of [signed projection on power links](SignedTripodSaving.md) to [the point calculation](ui_scales.md#many-arms-at-one-scale). No length change on the arms is assumed. The result applies at the maximizing path of [the stopping argument](far_bare_returns.md), and in particular to the genuinely private exterior part of the remaining power stations.
+
+## 1. Statement
+
+Let A be a simple physical path, with \(O(n)\) sites, in a finite dyadic-free graph. We may also take a circuit, opened at one step only for ordering. It is enough to have \(O(1)\) protected steps, with \(O(n)\) total length on the other sections, in the sense below. At distinct sites of A there are paths to h actual labels **off A**. Every path misses all of A and all labels except its start and its own label. They are disjoint except for shared final labels. Each has one selected physical price which is a power of two, possibly one.
+
+Use only the following extremality. Combining any two arms at one label is a proper return. Any rethreading with one, two or four such returns at **different** labels, producing one simple path at the same ends and retaining the protected steps, cannot gain in score. Drop only unprotected gaps of the old path in these comparisons. The score of each inserted path is at least its physical price, and on every old unprotected interval it is the physical length, or at most C times the physical length with \(C\ge1\) fixed. Unchanged connectors have unchanged score even when reversed. Thus it suffices that A is longest, or that these comparisons hold for the specified paths only. Assume that each of the actual selected arm lengths is bounded by \(n^{C_1}\) for fixed \(C_1\).
+
+Then for \(2\le T\le n\) the number of arms of price at least T is
+\[
+                      O\big(h\log(2n)+nT^{-.001}\log(2n)\big).      \tag{1}
+\]
+In the version with protected steps, allow those steps themselves to have arbitrary length but no arm starts internally there. The same proof works if an arm has, at its same endpoints and on its private support, a second longer route used just to pay the score. For that variant it suffices that the latter pays at least the stated power. We use the actual power in all physical cycle constructions.
+
+## 2. One scale and arbitrary multiplicity
+
+Fix a common power D among the arms. For \(D>C' n\), with \(C'\) large enough, each of the \(O(1)\) unprotected sections admits at most one such arm per label by the one-return test. This costs \(O(h)\) in the class. Otherwise partition A into \(t=O(1+n/D)=O(n/D)\) disjoint bins of consecutive sites of score diameter at most \(D/128\) and physical length at most D. Split at all protected steps. Greedy subdivision at the sum of physical length and score, skipping the step causing overflow, has the same count. One can cut between logical sites in the case of whole slot steps. The number of sites in the bins in that case counts realized paths on their internal steps, not the skipped edges.
+
+Each label receives at most one D-arm from a bin. Two different labels occupied together in two bins have their contacts in reverse orders there, or the two returns through them could replace the two short gaps by reversing the intervening part. Define a pair of bins to be heavy if both are used by each of at least four common labels. Heavy pairs on four bins cannot alternate. Otherwise take two labels for each pair, all four different. The reverse orders give eight endpoints with pairs \(16,25,38,47\). In actual linear order one may start at a different bin, which rotates by an even number of tips. Keeping the gaps \(23,45,67\) and the two outer parts, and using the returns, gives one path. This follows from the circular traversal \(1,6,7,4,5,2,3,8,1\) with its outside connector, opened again on that connector or on any retained gap. Only four small gaps are lost.
+
+The heavy graph therefore has at most twice as many edges as vertices on **every** subset, by triangulating the boundary polygon. This uses only the score comparisons. On a physical projection any cycle of any number of selected bin pairs need only be tested by actual prices.
+
+Charge labels with fewer than sixteen D-arms \(O(h)\). For the rest consider those with \(s\le t_y<2s\) arms, with \(s\ge16\) dyadic. Choose bins independently with probability \(1/(2s)\). For each y, with probability bounded below by an absolute constant exactly two bins in its list were selected and their pair is light. Indeed at least \(\binom{t_y}{2}-2t_y\) pairs are light, and a specified pair has probability \((2s)^{-2}(1-1/(2s))^{t_y-2}\) of being exactly the selected pair there.
+
+At each light pair with at least one successful label keep one success. At most a factor three is lost. Join the corresponding two D-arms at their common label, forming a genuine path of price \(2D\) between the bins. Different chosen paths are private including contacts and avoid all bins internally, because one label had only one selected pair and all labels are exterior. The [power link theorem](SignedTripodSaving.md) on the selected bins with size parameter \(2D\) and multiplicity one gives at most \(O(t' D^{.999})\) such successes, where \(t'\) counts selected bins. The size condition holds at large D, with bounded D handled by the trivial contact count. Its uniformity in \(t'\) permits taking expectations without any upper size condition on n in terms of D.
+
+Since \(\mathbb E t'=t/(2s)\), this bounds the number of labels in this multiplicity class by \(O(t D^{.999}/s)\), hence the number of their arms by \(O(nD^{-.001})\). Sum the \(O(\log(2n))\) multiplicity classes. Finally sum the geometric error over \(D\ge T\), and the label allowance over \(O(\log(2n))\) powers. This proves (1).
+
+## 3. Application to the stopping rail
+
+Use n as in [the adjustable tail](adjustable_bare_tail.md#1-conclusion). A power arm in an individual fold reaches its real final label and uses a path through whole slots. Scores are at least the selected prices except on Z. Remove the bounded number of arms traversing such a slot, since the slot itself is private. Protected steps on the rail include the reserved f at level zero. At a nonzero stop restrict to actual interior labels of the domain. The required comparisons then follow from maximality, including on reversing a section through f. The physical price is at most \(4b^2=n^{O(1)}\) by [the physical path bound](first_bad_slot.md#an-effective-order-bound-and-direct-recognition-of-a-witness).
+
+Suppose \(k\ge n/R^{o(1)}\), \(\log(2n)=R^{o(1)}\), and \(h\le n R^{-\sigma}\) for fixed \(\sigma>0\), \(R\le n\). In [the sparse power alternative](stopping_ratio.md#2-three-possible-outcomes), or in any such bank, the arms of price at least \(R^\delta\) for fixed \(\delta>0\) cost \(nR^{-\Omega(1)}\), **except** for arms to occupied rail labels or arms with an additional rail visit. Split off any bounded number of privacy colors first. With the stronger scale choice \(h=o(k/\log^B n)\) for every fixed B and \(k\ge n/d^{o(1)}\), \(\log n=d^{o(1)}\), the analogous cost at each \(d^\delta\) is \(o(k)\). There is no uniform maximum on the remaining exceptional labels.
+
+The exclusion is genuinely about returns to the original whole rail. Removing the extra visits by selecting active pieces alone would leave open the score comparison on the omitted pieces, and cannot by itself justify (1).

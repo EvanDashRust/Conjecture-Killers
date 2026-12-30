@@ -1,0 +1,3 @@
+multigraph and joint samples 434 239872
+one-cycle cyclic bin orders 4
+private regions 1200

@@ -1,0 +1,3 @@
+two endpoint pairings and eight full layouts
+tail permutations in two-pattern avoidance class 27637
+two-turn sweeps with individual real track gaps 2000

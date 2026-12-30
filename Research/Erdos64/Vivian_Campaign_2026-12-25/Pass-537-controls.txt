@@ -1,0 +1,3 @@
+Pass 537 self-authored finite controls (V8).
+{"packs":720,"nonempty":19,"empty":701,"screened":237,"interior":9925,"marginCases":19,"scaleCases":100,"result":"PASS"}
+These tests concern integer interpolation, arithmetic budgets, and scale balancing, not the cited graph proofs or Lean.

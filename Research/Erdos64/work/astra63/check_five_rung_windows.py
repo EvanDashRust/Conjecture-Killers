@@ -1,5 +1,6 @@
 """Finite geometry tests. No existence of a narrow family is assumed."""
-from itertools import combinations
+from itertools import combinations, product
+from math import gcd
 from random import Random
 
 
@@ -136,8 +137,32 @@ def sweep_control():
     print("two-turn sweeps with individual real track gaps", turns)
 
 
+def tripod_control():
+    # Which sign is lost if contact 4 slides in its footprint?
+    for order in ("12345", "13452"):
+        for p, q, r, s in (("1234", "12", "1245", "1235"),
+                           ("24", "23", "2345", "25")):
+            signs = {sum(x in row for x in order[:order.index("4")]) % 2
+                     for row in (p, r)}
+            assert signs == {0, 1}
+            straight = q if order == "12345" else s
+            assert "4" not in straight
+            assert sum(x in straight for x in order[:order.index("4")]) % 2 == 0
+    cases = 0
+    for x, y, z, gap in product(range(1, 26), repeat=4):
+        if min(x, y, z) != 1:
+            continue
+        p, q, r = x+y, x+z, y+z
+        assert gcd(2*p, q-p+gap, q-p-gap, r-gap) in (1, 2)
+        if y == 1:
+            assert (y+z-gap) - (z-y-gap) == 2
+        cases += 1
+    print("signed tripod roles and self-intersection arithmetic", cases)
+
+
 if __name__ == "__main__":
     assert __debug__
     partitions()
     plateau_control()
     sweep_control()
+    tripod_control()

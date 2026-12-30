@@ -1,0 +1,2 @@
+exterior pairings 15 valid choices [4, 4, 4, 4, 4, 4, 4, 4, 4, 6, 6, 6, 6, 6, 6] physical layouts 648
+identities 74088 unit relations 10584 step-four corrections 1308

@@ -1,0 +1,4 @@
+{"collisions":320,"mixed":180,"first":70,"last":70}
+{"upto3":12000,"bounded5":12000,"rankPositive4":1,"rectangles":120}
+{"cases":2500,"witnesses":5533,"deleted":140287,"highPairs":32433}
+{"singletonComparisons":176,"pairComparisons":832,"duplicatePowerTwos":742,"weakTripleComparisons":102}

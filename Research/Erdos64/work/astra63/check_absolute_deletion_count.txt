@@ -1,0 +1,7 @@
+full pairs 15402
+gap absorptions 5000
+shared slot omitted 865892
+skeletons 157
+split at exterior 53916
+two separated sites on a cycle 94220
+unrestored cycles 14840

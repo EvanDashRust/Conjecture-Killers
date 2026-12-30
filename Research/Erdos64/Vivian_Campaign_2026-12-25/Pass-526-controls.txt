@@ -1,0 +1,15 @@
+P mode 0 port order 01234 maxima [[null,2,1,1,2],[2,null,0,2,2],[1,0,null,1,2],[1,2,1,null,0],[2,2,2,0,null]]
+P mode 1 port order 01234 maxima [[null,2,0,1,2],[2,null,0,2,2],[0,0,null,1,2],[1,2,1,null,1],[2,2,2,1,null]]
+P mode 2 port order 01234 maxima [[null,2,1,0,2],[2,null,1,2,2],[1,1,null,1,2],[0,2,1,null,0],[2,2,2,0,null]]
+P mode 3 port order 01234 maxima [[null,2,0,0,2],[2,null,1,2,2],[0,1,null,1,2],[0,2,1,null,1],[2,2,2,1,null]]
+X mode 0 port order 13456 maxima [[null,0,0,0,0],[0,null,0,0,1],[0,0,null,1,0],[0,0,1,null,0],[0,1,0,0,null]]
+R2 mode 0 port order 2345 maxima [[null,0,1,0],[0,null,0,1],[1,0,null,2],[0,1,2,null]]
+R6 mode 0 port order 2467 maxima [[null,1,0,0],[1,null,0,0],[0,0,null,0],[0,0,0,null]]
+Local profiles 7, single logical prices 72, ordered disjoint double prices 54, supply price tests 15
+Paired bare-vertex assemblies: 100 full-degree fixtures; explicit direct-seam tolls and state certificates pass.
+P--U--U prism-buffer assembly: 66 cells, 100 seams, all four P modes feasible.
+Independent positive-cycle controls 1000 (positive 704, feasible 296).
+Bare triangle / supplier triangle prism: full-degree logical order 6, unrestricted positive walk, exact dyadic checks [[2,null],[4,0]] (null = no closed walk).
+Power-specific matrix checks: 100 variable-price synthetic state graphs replayed against direct length DP.
+Independent replay of Mabel's sharp connected word: 500 even-selection tests, 500 arbitrary linear-restriction tests.
+All tests passed. Synthetic fixtures demonstrate criterion feasibility only, not dyadic-free examples or an absolute bound.

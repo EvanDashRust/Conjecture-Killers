@@ -1,0 +1,6 @@
+difference subsets 4083
+menu systems 580 uses of disregarded links 515
+intervening spans 480
+interval systems 500
+child and shortfall inequalities 150
+recurrent classes with multiplicities 6273

@@ -1,0 +1,3 @@
+{"bases":1680,"baseReject":1655,"direct":674,"final":222,"degree":222,"conn":0,"cover":0,"surv":0}
+Survivor samples []
+No admissible root with no all-four-foot component.

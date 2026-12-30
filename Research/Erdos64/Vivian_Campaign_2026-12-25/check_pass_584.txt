@@ -1,0 +1,32 @@
+Independent synthetic contact-fold, separator-core, prefix and blocker checks — Pass 584
+{
+  "skeletons": 240,
+  "components": 1163,
+  "ears": 820,
+  "coreConnectivity": 820,
+  "coreComponentsTouched": 303,
+  "maxCoreComponentRatio": 0.4,
+  "retainedComponents": 860,
+  "contactPairs": 1148,
+  "pooledTransits": 1302,
+  "pooledMenus": 619,
+  "rootCompletedConnectivity": 860,
+  "rootCompletedCycles": 3908,
+  "prefixBoundChecks": 7178,
+  "duplicateOpenings": 1092,
+  "foldedPowerOpenings": 0,
+  "syntheticPriceMatrices": 10000,
+  "signedThresholdTests": 10000,
+  "foldHosts": 200,
+  "foldCycles": 5652,
+  "foldOldCycles": 0,
+  "foldNovelDyadic": 1284,
+  "foldNondyadic": 4368,
+  "blockerHosts": 260,
+  "blockerTests": 6836,
+  "blockerRecursionNodes": 3024,
+  "blockerDepthChecks": 260,
+  "heavyGateCounts": 4423,
+  "levelCapacityChecks": 1705
+}
+All checks passed in hosted JavaScript. Constructed graphs are not assumed dyadic-free; checks cover the structural transformations and arithmetic, not the existence of a counterexample or the terminal-omission theorem.

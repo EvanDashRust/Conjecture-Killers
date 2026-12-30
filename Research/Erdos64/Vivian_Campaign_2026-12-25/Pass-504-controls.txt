@@ -1,0 +1,6 @@
+Vertex types 102; leaf types 88; resource keys 36
+Tree catalogue 609; counts {"starNodes":1908,"doubleNodes":9341,"centers":274,"stars":505,"doubles":90,"single":14,"maxLeaves":4}
+Component sizes {"1":14,"2":109,"3":212,"4":210,"5":64}
+{"bases":609,"baseReject":570,"direct":319,"final":53,"degree":53,"conn":0,"cover":0,"surv":0}
+Survivor samples []
+No admissible root with a single connected all-four-foot component in this price range.

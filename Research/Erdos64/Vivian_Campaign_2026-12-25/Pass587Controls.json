@@ -1,0 +1,23 @@
+{
+  "forest": {
+    "cases": 200,
+    "sets": 46960,
+    "active": 85924,
+    "chains": 85924,
+    "neverActiveStrips": 38
+  },
+  "polygon": {
+    "pass": 1617,
+    "first": {
+      "m": 783,
+      "r": 162
+    },
+    "last": {
+      "m": 2399,
+      "r": 479
+    },
+    "lowerFailure": 782,
+    "cached": 324
+  },
+  "scope": "independent finite controls only"
+}

@@ -1,0 +1,10 @@
+Component catalogue: 29 (singleton 10, pair 19)
+{"componentNodes":12,"componentReject":110,"directNodes":254,"cycleReject":178,"pathReject":187,"finalGraphs":75,"lowDegree":75,"not3conn":0,"survivors":0}
+Survivor samples []
+No admissible odd local-band graph (only genuine interior cycles checked).
+Even band foot overlap=false; component catalogue 77; count by size {"1":32,"2":39,"3":6}; catalogue tests 54401
+{"comp":18,"direct":199,"cycleReject":797,"pathReject":96,"final":43,"degree":43,"conn":0,"surv":0}
+Even band foot overlap=true; component catalogue 5; count by size {"1":5}; catalogue tests 5635
+{"comp":2,"direct":14,"cycleReject":18,"pathReject":1,"final":5,"degree":5,"conn":0,"surv":0}
+No admissible phase-zero single-band even bill at P=3g in either foot configuration.
+Cheap-column local fixtures meeting 3-connectivity and internal cycle checks 1888; thin certifications 996

@@ -1,0 +1,3 @@
+DFS fixtures, centers, extra entries 550 18968 699668
+windmills through 300 classes
+minor contradiction through 9999

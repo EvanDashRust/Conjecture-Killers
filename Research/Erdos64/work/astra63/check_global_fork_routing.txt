@@ -1,0 +1,4 @@
+Increasing rooted trees with arrival multisets 122404
+Outputs by number of donors [(2, 124099), (3, 59857), (4, 26683), (5, 7763), (6, 3224)]
+Independent support checks on three outputs per instance 1500
+Forks examined in each class [16692, 2163, 7129]

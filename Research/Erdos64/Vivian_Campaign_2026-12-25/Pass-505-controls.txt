@@ -1,0 +1,3 @@
+Foot overlap false; {"types":1960,"base":58,"direct":1230,"cycle":4052,"path":1064,"final":372,"degree":372,"conn":0,"survivors":0}
+Foot overlap true; {"types":116,"base":8,"direct":80,"cycle":111,"path":42,"final":35,"degree":35,"conn":0,"survivors":0}
+No capped 3-connected band of cross-price at most three with distinct foot sets survives the genuine-interior census.

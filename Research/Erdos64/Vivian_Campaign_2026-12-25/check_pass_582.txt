@@ -1,0 +1,22 @@
+Independent synthetic graph, cluster and receiver expansion checks — Pass 582
+{
+  "graphs": 650,
+  "triples": 67932,
+  "tight": 0,
+  "zeroWidthPairPairs": 2536,
+  "tightNonzeroDistances": 0,
+  "sourceStars": 0,
+  "narrowWalks": 0,
+  "expansions": 140,
+  "expandedPairMenus": 1195,
+  "slotWidthChecks": 16480,
+  "weightedCycleChecks": 14588,
+  "markerWidthChecks": 1462,
+  "degreeGuardMatrices": 154,
+  "strongNeighborChecks": 880,
+  "longCycles": 31,
+  "antipodalStars": 5270,
+  "oddCycleChecks": 80,
+  "syntheticDenseComponents": 195
+}
+All checks passed in hosted JavaScript. These graphs may contain dyadic cycles; the tests exercise the geometric and arithmetic assertions, not a search for a minimal counterexample.

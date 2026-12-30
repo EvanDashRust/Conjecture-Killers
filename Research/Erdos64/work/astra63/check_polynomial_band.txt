@@ -1,0 +1,3 @@
+independent strings 192
+two retained directions after star deletion 2160
+Voronoi tree systems with zero-length ties 1500

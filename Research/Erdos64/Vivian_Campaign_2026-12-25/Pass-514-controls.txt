@@ -1,0 +1,4 @@
+Block-cut tree fixtures 2000; maximum special blocks 8.
+Concrete synthetic ordinary supports 500; sampled cross-cycle layouts 12000.
+Physical series chain fixtures 2000; adjacent mark distances 50269; short runs 3411.
+Concrete port-pattern census 200 graphs, 4716 port cycles, 213 covered blocks.

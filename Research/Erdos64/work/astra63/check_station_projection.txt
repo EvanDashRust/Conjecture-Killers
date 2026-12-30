@@ -1,0 +1,3 @@
+periods, end offers and extension moduli 46002
+permuted blocks, positive and negative directions 3600 3593 3580
+cell endpoints 792

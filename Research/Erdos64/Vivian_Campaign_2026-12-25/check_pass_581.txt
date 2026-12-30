@@ -1,0 +1,19 @@
+Independent synthetic restored-body and exact-menu checks — Pass 581
+{
+  "graphs": 180,
+  "seriesNodes": 702,
+  "jointPairs": 5180,
+  "bypassMenus": 3991,
+  "nondirectPowerCases": 66,
+  "volumeChecks": 180,
+  "guardedQuads": 64703,
+  "validSeparatedTriples": 9596,
+  "clusterChecks": 10000,
+  "parityBanks": 121,
+  "dfsHosts": 400,
+  "dfsRepeatedTriples": 51,
+  "dfsDecoratedTriples": 51,
+  "dfsFullVertices": 2340,
+  "dfsExceptionChildren": 2673
+}
+All checks passed in hosted JavaScript. Constructed hosts may contain dyadic cycles; this checks the degree-preserving comparison, path and arithmetic claims, not the existence of an eligible minimum.

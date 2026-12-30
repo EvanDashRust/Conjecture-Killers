@@ -1,0 +1,2 @@
+{"chambers":690,"sides":575,"large":515,"interiorCycles":457,"distinctLabelCycles":528,"sameLabelCycles":288,"maxP":5}
+{"ledgers":1000,"statement":"Class-scale weighted sum bounded by 2^260 (2h+sum Q), before absolute constant."}

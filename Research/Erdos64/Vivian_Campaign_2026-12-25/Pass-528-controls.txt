@@ -1,0 +1,3 @@
+Complementary penalty fixtures 5000; off-old endpoint occurrences 3308; repeated unfree occurrences 22139; physical loops 2922; strict inequalities 2109
+Connected cluster fee minimization 1000 exact enumerations.
+All checks pass; synthetic graphs test parity/penalty algebra, not dyadic-free minima.

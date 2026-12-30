@@ -1,0 +1,2 @@
+Pass 570 authored JavaScript controls, executed twice in hosted JS with exact matching results. All assertions passed. Reproduce with node check_pass_570.js. Synthetic graphs deliberately include dyadic cycles; this is a structural/menu control, not a graph census or an evaluation of the actual B,H.
+{"syntheticExpansions":900,"parallel":300,"twoBodySlots":478,"unitJoins":2133,"identifications":1031,"outerLeads":2026,"dpStates":102,"bruteWords":638,"raw":[{"n":4,"L":[2,3],"C":[3,4]},{"n":6,"L":[1,3,4,5],"C":[3,4,5,6]},{"n":6,"L":[3,4,5],"C":[3,4,5,6]}]}

@@ -1,0 +1,17 @@
+Gap compression: 6000 mixed signed/equality/power checks; 1030 true dyadic expressions.
+Core P=8 old digits=123 new bound=4374
+Core P=16 old digits=490 new bound=28697814
+Core P=24 old digits=1101 new bound=188286357654
+Core P=40 old digits=3055 new bound=8105110306037952534
+Core P=100 old digits=19086 new bound=343585013821340887357640753177080848468071681334
+Restored band C=6 bound=8748
+Restored band C=7 bound=26244
+Restored band C=8 bound=78732
+Restored band C=10 bound=708588
+Restored band C=11 bound=2125764
+Restored band C=20 bound=41841412812
+Two consecutive dyadic powers: {"status":"unsat","states":8,"expressions":2}
+Pair sum positive and middle-shift excluded: {"status":"sat","states":53,"expressions":4,"values":["0","0"],"digits":3}
+Identical critical menu at most 1 prices ≥3, ticket tests {"status":"unsat","states":46,"expressions":12}
+Identical critical menu at most 2 prices ≥3, ticket tests {"status":"unsat","states":1598,"expressions":27}
+Identical critical menu at most 3 prices ≥3, ticket tests {"status":"sat","states":57964,"expressions":45,"values":["3","1","6"],"digits":5}

@@ -1,0 +1,4 @@
+normalized batches 24570
+explicit sumsets 100
+distinct repeated-gain signatures 4064
+finite leading-cost checks 360

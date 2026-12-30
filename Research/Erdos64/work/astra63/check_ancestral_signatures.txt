@@ -1,0 +1,4 @@
+check_tripods 156672
+check_inside 68040
+check_outside 15625
+check_spacing 34190

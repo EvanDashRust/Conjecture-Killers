@@ -1,0 +1,3 @@
+rail permutations 5912 simultaneous detours 183012
+cuts 3500 charged regions 8642 exclusion tests 56938
+tripod identities 2401 disjoint pairs of triples 1883

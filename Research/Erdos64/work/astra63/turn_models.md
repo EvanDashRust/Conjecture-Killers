@@ -4,7 +4,7 @@
 
 ## A local test
 
-Use vertex-disjoint connected physical regions, called cells, and nonempty paths between actual contacts in them, called seams. The open seams are disjoint from all cells and from one another. Require distinct physical edges on all seams. A contact in a cell may serve more than one incidence. Assign each incidence i a nonnegative number \(t_i\) in half units. For a fixed power of two D, suppose
+Use vertex-disjoint connected physical regions, called cells, and nonempty paths between actual contacts in them, called seams. The open seams are disjoint from all cells and from one another. Require distinct physical edges on all seams. A contact in a cell may serve more than one incidence. Assign each incidence i a possibly signed number \(t_i\) in half units. For a fixed power of two D, suppose
 
 1. for every two incidences i,j at a cell there is an actual path in that cell of length \(t_i+t_j\) between the indicated contacts, with the empty path required at coincident sites,
 2. for a seam with incidences i,j at its two ends and length e, \(t_i+e+t_j=D\).
@@ -12,6 +12,8 @@ Use vertex-disjoint connected physical regions, called cells, and nonempty paths
 Then every simple circuit of the multigraph of seams lifts to a single physical simple cycle with length D times its size, provided the lift has at least three edges. Each cell is visited at most once. The two selected turns of mutually exclusive options inside a cell need not have disjoint interiors. A loop takes the one turn between its two ends, and parallel edges take one turn per side. For a single edge closing through a reverse traversal of that same edge, the required physical separation would already fail. Summing the two tests around a circuit counts each incidence once and proves the price identity.
 
 At \(D=4\) in a dyadic-free host a loop or parallel pair is thus impossible. If every cell has at least three seam incidences the simple nonempty quotient qualifies for the unrestricted minimum-degree-three comparison. A bivalent cell can be allowed at a one-defect minimum, and two at a two-defect minimum. In each case require strictly fewer cells than the relevant minimum order, automatic inside a graph attaining that minimum if any cell uses at least two vertices or a vertex is left outside all cells. A forced dyadic in the quotient gives a genuine physical dyadic. The same proof works for higher power D. The two-edge price requires checking loops separately.
+
+The incidence values are accounting terms. For three contacts any three independently available turn lengths can be made additive by setting \(t_i=(p_{ij}+p_{ik}-p_{jk})/2\). A negative value is harmless when the two tests hold. Three consecutive contacts on a hexagon, using 1 on adjacent pairs and 4 on the other pair, admit \(2,-1,2\). The physical path lengths themselves remain nonnegative.
 
 Some elementary \(D=4\) examples are the following.
 

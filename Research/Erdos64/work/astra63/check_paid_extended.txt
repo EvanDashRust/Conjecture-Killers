@@ -1,3 +1,4 @@
 ceiling 31 rows 26 calls 325869113 price rows 1971816818 literal checks 37359
-ceiling 39 rows 33 calls 1424891281 price rows 8462693254 literal checks 37359
+ceiling 40 rows 34 calls 2169586360 price rows 13133861239 literal checks 37359
+c=40 exact task balance 49745899 worker calls 744695078
 ceiling 29 rows 24 calls 110562572 price rows 690351416 literal checks 87530

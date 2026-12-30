@@ -1,5 +1,6 @@
 """Check arithmetic on recorded DFS rows, without claiming a second tree traversal."""
 from pathlib import Path
+from re import fullmatch
 
 base=Path(__file__).parent
 
@@ -28,8 +29,17 @@ def validate(R, ceiling):
 
 
 initial=check("paid_side_search.txt",31)
-extra=check("paid_extended.txt",39)
+extra=check("paid_extended.txt",40)
 assert not initial.keys() & extra.keys()
 validate(initial,31)
-validate(initial|extra,39)
+validate(initial|extra,40)
+progress=(base/"paid_40_progress.txt").read_text(encoding="utf-8-sig").splitlines()
+assert progress[0]=="c=40 initial=10789 workers=6"
+records=[tuple(map(int,fullmatch(r"c=40 completed=(\d+)/(\d+) nodes=(\d+)",s).groups()))
+         for s in progress[1:]]
+assert all(d <= q for d,q,_ in records)
+assert all(d<e and q<=r and n<m for (d,q,n),(e,r,m) in zip(records,records[1:]))
+d,q,n=records[-1]
+assert d==q and n+1==extra[40][0]
+print("c=40 exact task balance",d,"worker calls",n)
 validate(check("two_defect_circumference.txt",29),29)

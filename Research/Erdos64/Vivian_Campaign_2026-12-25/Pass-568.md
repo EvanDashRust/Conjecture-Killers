@@ -99,6 +99,25 @@ This proves E_A>=delta p, a contradiction. Notice the +2 charged-lead margin is 
 
 This is an exact fixed-test inheritance for each macroscopic serial constituent. In the dense-side positive-count regime of Pass 567, the test-failing large slots whose maxima are concentrated on a finite heavy list therefore pass essentially their entire maximum weight to genuine raw roots failing the **same charged predicate** (taking eps arbitrarily small). No claim is made that a body with virtual outer leads is an actual stopped slot of Mabel's terminating forest. It is the correct singleton arithmetic test at a raw root. In particular this statement does not replace the need to exclude all finite stopped types in Mabel's test window.
 
+### Weighted strengthening: almost all raw maximum weight fails the same charged test
+
+In fact for strict 0<delta<min(gamma_0,1) the charged failure conclusion holds in **weight**, without a macroscopic-constituent or heavy-list premise. Let G be the set of raw roots with p_j+2>J whose charged test passes. Let G_max be the greatest consecutive gap among all the actual constituent menus of this slot (take zero for a singleton). Uniform vanishing gaps gives G_max=o(p).
+
+Keep the attaining intervals in all G roots and add them independently. If G is nonempty, their summed width is at least delta*sum_G p_j. If that width is at least G_max, absorb all other constituent menus by ordinary overlapping translates. The actual slot surplus after paying its true units is at least
+```
+delta sum_G p_j + gamma_0 sum_(j not in G) p_j
+               + 2k + 2delta |G| - u .
+```
+Subtract delta p. The unit term is at least (1-delta)(k-1)+2delta(|G|-1)>=0, using u<=k+1. The other term is nonnegative. Therefore a failing slot must have
+```
+                         sum_G p_j < (G_max+1)/delta        (6)
+```
+(with the empty G harmless). In particular its total passing-large-root weight is o(p), even if no passing constituent is individually macroscopic.
+
+Let S0 be the small roots with p_j+2<=J, and P0=sum_S0 p_j. Their max raw width is bounded by J; their summed width is at least P0/2 and summed cardinality mass at least beta P0. When P0 tends to infinity apply uneven interpolation. The independent menu of just these small roots has a consecutive interval with endpoint losses at most L0=12J/beta+1, and width at least P0/2-2L0. If P0>=2G_max+4L0+O_J(1), this interval suffices to absorb all other constituent menus. The full raw surplus gamma_0 P+2k, less actual joins u and at most 3L0 in endpoint losses, then exceeds delta p for all sufficiently large p, since gamma_0>delta, p=P+u<=2P+1 and 2k-(1+delta)u>= (1-delta)k-(1+delta). Thus the small-root weight is at most 2G_max+O_J,beta(1)=o(p) for high failing p.
+
+Finally k<=P and u<=k+1. The sum of maxima over the **remaining roots** (p_j+2>J and charged failure) is P-o(p). This is almost all of the raw-maximum weight of every high failing slot at the same test (and at least (p-1)/2-o(p) of its full price). If in addition d(A)=o(p), then u=o(p), giving p-o(p) of the full price. This conclusion does not assume a dense high-price subset and avoids applying a small-relative-minimum result to an arbitrarily sparse failed bank. With the Pass 567 heavy-list result wherever applicable, it allows one to keep most of the actual maximum on boundedly many macroscopic roots passing the exact *failure* predicate. They are strict raw constituents, not hypothetical replacement spectra. The unresolved step is still to control the complete next rigid opening or exclude the stopped physical type.
+
 ## 6. A linear-or-shallow descent at a rigid body with tiny Lambda
 
 Take one of the large raw constituents from §4, with true terminal maximum p→infty, minimum d=o(p), positive excess E^+=o(p). If its current actual opening is rigid, take a simple maximizing logical terminal route R and a minimum-price route B in that opening. Count the actual logical slots on these routes by r and b respectively. Since every slot has minimum physical price at least one, b<=d=o(p).

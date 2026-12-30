@@ -1,0 +1,4 @@
+small words 8508 disconnected even selections 379
+random batch tests 350 pairs True disconnected even selections 19
+random batch tests 350 pairs False disconnected even selections 4
+sharp losses at 2 through 9 names

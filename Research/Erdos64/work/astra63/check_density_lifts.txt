@@ -1,0 +1,12 @@
+eight-site high 2 all nonedges blocked
+eight-site high 3 all nonedges blocked
+type z ports txy reserved - orders 8 7 systems 35 21
+type z ports atxy reserved - orders 8 7 systems 72 43
+type c ports ctxy reserved - orders 8 8 systems 67 47
+type c ports ctxy reserved cxy orders 8 6 systems 67 13
+port-to-core chords absent, two-edge leads only to adjacent sites, no three-edge leads
+ports 3 4 prices [3, 4, 5, 6, 7, 8, 9, 11, 12, 13] exterior possibilities through 27 [6, 14, 15, 16, 17, 18, 22]
+ports 4 5 prices [2, 3, 4, 5, 6, 9, 10, 12, 13, 14] exterior possibilities through 27 [8, 9, 15, 16, 17, 21, 24, 25]
+ports 3 10 prices [2, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14] exterior possibilities through 27 [11, 13, 15, 16, 17, 27]
+ports 3 11 prices [3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] exterior possibilities through 27 [12]
+ports 4 11 prices [2, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18] exterior possibilities through 27 [9, 12, 13, 25]

@@ -1,0 +1,6 @@
+exact outside replacements 10920
+hosts 16
+root without exterior 8
+sibling or ancestor menu translations 832
+single disappearing slot 8
+surviving child replacements 122

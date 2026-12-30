@@ -1,0 +1,5 @@
+order 24 rows 4 sha256 595432990810aba675f52554d9757ee75696be4718f547e7d9cfb33855136866
+order 26 rows 23 sha256 fe396d5daa5a092e3932c7ebe7bae3bf4c1e31d8580ed5283b0c94ed30516807
+verified turn models 30 region sizes [(1, 112), (5, 7), (9, 1)]
+edge-by-edge simple cycle lifts [(12, 120), (16, 90)]
+diameter-three endpoints 10300

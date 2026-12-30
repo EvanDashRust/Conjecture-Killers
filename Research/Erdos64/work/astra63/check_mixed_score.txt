@@ -1,0 +1,3 @@
+shared-bin orders, forced rethreadings 124714 122779
+{'score and cap': 10000, 'third arm': 10000}
+post-deletion rank clearances 12000

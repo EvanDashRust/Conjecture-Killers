@@ -2,6 +2,8 @@
 
 **Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart32.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
 
+**Current ceiling.** In a proper or enclosed rigid opening (or an excess-bounded root) with a circuit of length at least \(cM\), the [bounded logical degree theorem](bounded_degree_ceiling.md) gives \(M\le C(c,\Delta)\) at maximum logical degree \(\Delta\) in **that opening alone**. No raw interval hypothesis. This is a written bound without a computed threshold. Large concentrated degrees and the finite first obstruction remain.
+
 ## The comparisons
 
 Use \(N_2\) for least physical order with at most two bivalents, N for at most one, and \(N_3\) for an unrestricted minimum-degree-three counterexample. All graphs are nonempty finite simple, dyadic-free, with minimum degree at least two. The subscript 3 denotes minimum degree three here. \(N_2\le N\le N_3\). Finiteness of N is equivalent to failure of the conjecture, by [doubling at the defect](terminal_comparison.md). A two-defect example alone would not settle it. M always denotes maximum **opened logical circumference** in this file. Clarence's M is \(N_2\).

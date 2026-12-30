@@ -1,6 +1,6 @@
 # Operation Vise · restart 32
 
-30 December 2026 UTC at 09:57. **Open.** This branch has no complete proof or checked counterexample. Start from [the frontier](ViseFrontier.md), then [restart 31](ViseRestart31.md) for earlier comparison details. Use research/erdos64-astra63 in the existing checkout. Fetch before advancing, retain any local modifications, and never rewrite remote history. The latest main review reached [Vivian 537](https://github.com/EvanDashRust/Conjecture-Killers/blob/3993d4c6/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-537.md). Eastern unification at fb78a85e, Eastern front 55ced8de and Clarence 83e99751 have had no changes in the reviewed material.
+30 December 2026 UTC at 10:04. **Open.** This branch has no complete proof or checked counterexample. Start from [the frontier](ViseFrontier.md), then [restart 31](ViseRestart31.md) for earlier comparison details. Use research/erdos64-astra63 in the existing checkout. Fetch before advancing, retain any local modifications, and never rewrite remote history. The latest main review reached [Vivian 538 addendum](https://github.com/EvanDashRust/Conjecture-Killers/blob/f207bcf9/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-538-addendum.md). Eastern unification at fb78a85e, Eastern front 55ced8de and Clarence 83e99751 have had no changes in the reviewed material.
 
 ## Keep the comparisons distinct
 
@@ -19,6 +19,8 @@ Consequently the **growing sparse-menu** scenario of Vivian 535 without prior de
 Vivian 537 gives the physical part independently and an interpolation for bare edges on proper routes. Our enclosed route bound is stronger on its common scope.
 
 [Two-track ordinary lengths](ordinary_two_tracks.md) gives \(t=O(1+f)\) for the largest linkage total t with f+1 different totals, under actual compatibility in the marked rigid opening. For repeated positions use [the suffix correction](ordinary_repeated_vines.md), [dense weighted rails](dense_weighted_rails.md), [weighted bypasses](weighted_repeated_vines.md) and [tripod linkages](ordinary_track_blocks.md). Every nonplain advance now offers linearly many ordinary prices, without signed arithmetic.
+
+[Half density and the exceptional steps](half_linear_prices.md) prove \(R=O(D)\) on subcubic bodies and absent the stated four-port pattern. Proper cap density reaches half up to little-oh whenever \(p/K\to\infty\). [Nearly full images](plain_parity_images.md) restrict the remaining nested steps. A new input on **small odd prices inside actual arms** or the exceptional four-port skeleton is needed. Vivian 538 independently reaches the linear proper paths, with her addendum supplying \(O(\sqrt M)\) costs for linear banks of macroscopic disjoint crossings. [Earlier permutation traversal](permutation_rungs.md) already improves that price threshold.
 
 ## Reusable advances
 

@@ -1,0 +1,5 @@
+reference {'pairs': 291669, 'across': 249793, 'same optional image': 379}
+reverse solutions, endpoint, outside, disjoint 110 40 2088 10446
+small odd collisions 372
+frontier and segment budgets 25000
+all three four-port splits checked

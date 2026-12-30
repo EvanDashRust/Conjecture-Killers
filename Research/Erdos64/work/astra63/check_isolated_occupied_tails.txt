@@ -1,0 +1,5 @@
+1 [('edge coverage', 1)]
+2 [('edge coverage', 7), ('retained', 2)]
+3 [('edge coverage', 142), ('pruned', 6), ('retained', 12)]
+4 [('edge coverage', 6274), ('pruned', 96), ('retained', 360)]
+Total [('edge coverage', 6424), ('pruned', 102), ('retained', 374)]

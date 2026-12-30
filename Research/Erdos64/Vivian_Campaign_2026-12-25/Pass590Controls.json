@@ -1,0 +1,22 @@
+{
+  "arithmetic": {
+    "charges": 8249,
+    "noMixed": 1751,
+    "baseMixed": 1832,
+    "onePivot": 3004,
+    "twoPivot": 1662,
+    "tests": 6000,
+    "plainSites": 123880,
+    "reflections": 111984,
+    "maxRatio": 0.5294117647058824
+  },
+  "geometry": {
+    "trials": 250,
+    "steps": 1031,
+    "plain": 255,
+    "actualPaths": 9694,
+    "recurrencePrices": 9694,
+    "cycles": 66
+  },
+  "scope": "Independent finite parity charging/reflection and actual exterior recurrence controls; synthetic geometries may have dyadic cycles; no asymptotic proof certification."
+}

@@ -1,0 +1,4 @@
+words checked: 88569
+even baseline corrections: 4375
+deletion and label counts: 3500
+bounded owner orientation tests: 3000

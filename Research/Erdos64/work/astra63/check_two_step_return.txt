@@ -1,0 +1,3 @@
+relaxed geometry [('direct', 17424), ('fold', 32924), ('joint', 4456), ('many', 4104), ('none', 1966), ('one', 8890), ('signed', 37729)]
+strict folds [('direct', 73), ('fold', 663), ('joint', 672), ('one', 2), ('signed', 348)]
+signed menus with no individual step 2756 packet checks 100

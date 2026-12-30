@@ -259,3 +259,83 @@ The number of openings again exceeds
 each block uses private contacts. This proves
 the exclusion without an adjustable slot to a
 label or a terminal path width test.
+
+
+## 6. Arbitrary short costs at the center
+
+The same result holds if the third edge is replaced by
+any private path of positive length \(a_i\le F\)
+from \(u_i\) to the indicated H site, missing all rail,
+other records and labels internally. Powers, including
+parity eligibility at any individual center, are not
+required. Only one prescribed such path per record
+is used. In the monotone case the common-price
+parity tag in [the two-turn argument](paid_five_windows.md#6-angular-choice)
+applies to these short prices. The two residue choices
+for the right end give the same conclusion as in §5.
+We detail the additional correction for the negative
+progression, where no monotone order of distinct
+patterns is imposed.
+
+Choose the pivot contact of every five-pattern on
+its active bin to be the end of **rung 4** in its
+normalized 13452 order. The active bin may be the
+numbered or the other rail and its traversal may be
+reversed. Let \(z_i\) denote the coordinate on that
+active bin as before. In a red piece retain also a
+single parity of \(a_i\). Given endpoints i,j of
+a proposed test use the straight accesses: arrive
+at \(u_i\), take the one edge to \(z_i\), follow
+the rail to \(z_j\), take the one edge to \(u_j\)
+and depart. Instead of fixing this baseline exactly
+we can arrange a price \(b_{ij}\) divisible by four
+and satisfying
+\[
+                     |b_{ij}-(z_j-z_i)|\le 100 B .            \tag{2}
+\]
+The actual endpoint wires do not change.
+
+If the straight price is already divisible by four
+take it. Otherwise it is two modulo four, since the
+ends have common parity and the coordinates agree
+modulo four. If the opposite bin of i is **outside**
+the tested interval, one can reach its active rail
+from \(u_i\) by the other one-step leg, an opposite
+rail segment and another whole rung of this
+pattern. Continue from that rung along the active
+rail toward the required exit. There is no earlier
+use on either rail of the i module. This changes
+the residue by two, since all inter-contact
+distances in either bin are divisible by sixteen.
+
+If the opposite bin of i is **inside**, keep the
+three outside ports still required for this opening,
+the two on the opposite bin and the one facing
+the interval on its active bin. The remaining
+port is the arrival at \(u_i\) as in
+[the pierced table](paid_five_windows.md#3-piercing-a-five-rung-pattern).
+For choosing a row the open endpoints are joined
+temporarily by a formal link. The table provides
+a row yielding a single traversal against the
+exterior, with two prices differing by two
+modulo four. Both are even relative to the old
+price: one partial arm always costs one, every
+full rung costs two and all inter-contact gaps
+are even. Choose the resulting option divisible
+by four and keep it fixed. This costs only
+\(O(B)\) in (2), since the two end-arm prices
+are at most F and the local rails have length
+at most B. Neither change uses any material of
+another module. Every previously interior
+active bin and every required passive one
+is still present as a whole, allowing either
+traversal direction.
+
+Thus the progression of §3 is available with
+\(b_{ij}\) in place of \(z_j-z_i+4\), including
+the same positive increments in savings. In
+§4 the child length e dominates \(B^2\), so
+the gap estimate \(R+e<z_j-z_i<R+3e\) still
+puts the hit in range. There are still enough
+pieces at the given rates. This proves the
+extension.

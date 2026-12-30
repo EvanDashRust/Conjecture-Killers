@@ -1,0 +1,41 @@
+{
+  "boundary": {
+    "trials": 500,
+    "components": 1823,
+    "pairs": 11978,
+    "losses": 40296,
+    "baseMass": 11775,
+    "markedSets": 2070,
+    "hubChecks": 6368
+  },
+  "onePort": {
+    "rows": [
+      {
+        "n": 4,
+        "eligible": 1,
+        "noLong": 2,
+        "squareFree": 0
+      },
+      {
+        "n": 5,
+        "eligible": 6,
+        "noLong": 0,
+        "squareFree": 0
+      },
+      {
+        "n": 6,
+        "eligible": 220,
+        "noLong": 0,
+        "squareFree": 0
+      },
+      {
+        "n": 7,
+        "eligible": 12360,
+        "noLong": 0,
+        "squareFree": 0
+      }
+    ],
+    "total": 12587
+  },
+  "scope": "Independent physical degree-loss ledger, common contact grouping, slot support check, and finite raw port-removal census; analytic counting inputs cited, no dyadic-free example claimed."
+}

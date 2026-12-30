@@ -1,0 +1,4 @@
+terminal routes 6397 truncated list entries 3758
+layers 8500 new sites 16 full stars 3375
+lifted prefix images 166036 outside costs 164139 root prices 311061
+weighted inequalities 7500 open-cycle size checks 9995

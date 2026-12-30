@@ -1,0 +1,3 @@
+block trees 5850
+joint exchanges 1500 multiple crossings 557
+length payments 34016 quota cuts 666956

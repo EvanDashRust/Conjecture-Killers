@@ -1,0 +1,9 @@
+T crossed 0 pair_count 3 logical_pairings [] physical_pairings []
+R4 crossed 0 pair_count 3 logical_pairings [] physical_pairings []
+R5 crossed 0 pair_count 3 logical_pairings [] physical_pairings []
+R6 crossed 0 pair_count 6 logical_pairings [{3}, set(), set()] physical_pairings [{6, 7}, {8, 7}, {8, 7}]
+F crossed 0 pair_count 6 logical_pairings [{8, 5, 6, 7}, set(), set()] physical_pairings [{6, 7, 9, 10, 11, 12, 13, 14, 15}, {16, 14, 15}, {16, 14, 15}]
+F crossed 1 pair_count 6 logical_pairings [{8, 5, 6, 7}, set(), set()] physical_pairings [{6, 7, 9, 10, 11, 12, 13, 14, 15}, {16, 14, 15}, {16, 14, 15}]
+ordered_parallel_pairs [('R6', {6, 7}, 'R6', {2, 4}), ('R6', {2, 4}, 'R6', {6, 7})]
+zero_codes 82 exceptions {'R6': {1, 2, -2, -1}, 'F': {1, 2, 3, 4, 5, 6, -6, -5, -3, -2}}
+merged_extra_counts 139

@@ -1,0 +1,4 @@
+profiles 21 tested feasible sums 337 unavailable pairings 162
+forced alternate-pair tests 0
+P, X zero pairs 10 10
+R4, R5 all six supply port tests passed

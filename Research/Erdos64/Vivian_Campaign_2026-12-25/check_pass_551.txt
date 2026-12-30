@@ -1,0 +1,12 @@
+{
+  "controls": {
+    "cases": 10000,
+    "groups": 662424,
+    "dups": 7552,
+    "cross": 238658,
+    "same": 389927,
+    "matched": 247798,
+    "selected": 101824
+  },
+  "status": "All bounded-power image, collision and interval assertions passed. Written conditional reduction; no unrestricted cutoff."
+}

@@ -1,0 +1,4 @@
+unary descendant bounds: 19529
+ancestor position identities: 988
+dummy leaf induction checks: 22230
+four-step wire residues: 732

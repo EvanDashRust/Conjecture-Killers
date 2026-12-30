@@ -52,3 +52,17 @@ In particular each surviving open E has some more distant nontrivial outlet, by 
 At u or w an approach of length l to a direct bare H edge must satisfy \(l\equiv1\bmod4\) if \(l\le V_{j+7}\). At v it must have l even. This follows from the first wire criterion since the cost of the edge is one. More generally the allowed total wire costs c at the three positions must be compatible **jointly**: no two of their signed pairs in §1 can contain opposite residues modulo eight. If they did the station argument would use these two finite prices on distinct records after the required thinnings. For this last statement keep common test roles, costs and the two residues as in that argument.
 
 For example a price-two wire at u contributes \(\{1,3\}\), and a price-two wire at w contributes \(\{5,7\}\). They cannot occur together on a surviving record, as the sum of one chosen residue from each can be zero. Neither assertion individually follows just by demanding a power above two. The remaining long-approach alternative in §3 is open here.
+
+## 5. A stronger radial restriction by dropping the margin
+
+Use the improved [projection without a margin](activation_without_margin.md). Fix any constant C. Then in §1 case 2 the approach length l may instead satisfy **either** \(l\le V_{j+7}\) **or** \(l\le C b\) where b is the folded outlet maximum of §2. In the latter case a bounded b allows the same short unit choice. For \(b\le 2F^5\) the short test still applies because \(2(C+1)F^5=o(V_{j+3})\). For larger b the actual menu after prefixing has a unit, full residue coverage and linear cardinality at maximum between b and \((C+1)b+4\), on the same label. The path bill remains valid at this scale by paying just the last terminal piece. Only the margin could fail; the cited projection no longer needs it.
+
+Consequently for any fixed C, outside the indicated losses **every** nontrivial outlet at an internal site of E in §3 satisfies
+\[
+               \operatorname{dist}_{E^\circ}
+                   (\{\text{old internal prefix sites}\},r)
+                        >\max(V_{j+7}, C b).
+\]
+Here the distance is in the open E, and one chooses the best initial site, so the approach has no other old prefix visit. To justify the universal quantifier, select one failing outlet arbitrarily per affected record. This gives exactly the simultaneous family under test by the disjointness of the first regions. One does not need to use all available outlets on that record at once.
+
+In particular these surviving regions cannot contain a rooted system of [the binary leaf test](binary_leaf_prices.md#1-result) based on a permitted inner position and avoiding the remaining old return, with all leaves giving nontrivial outlets and the unary sites seeing the common folded apex directly. The test gives either a leaf at bounded distance or one of price comparable to or greater than the length of the actual approach, both excluded by taking C sufficiently large. The existence of such a tree in an arbitrary region with many merging branches is not asserted.

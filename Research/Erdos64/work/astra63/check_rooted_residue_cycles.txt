@@ -1,0 +1,2 @@
+synthetic rooted path families: 19
+initial residue and gain checks: 163200

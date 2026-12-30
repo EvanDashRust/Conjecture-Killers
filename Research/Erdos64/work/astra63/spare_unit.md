@@ -107,7 +107,8 @@ are all bridges it is a path with at least two internal
 bivalents, impossible since the degrees in \(D\) are
 preserved. So there is a nonbridge block, strictly smaller
 than \(B\) since the separating pair leaves another
-component. All its nonroot degrees are full. By minimality
+component. Its nonroots retain their original degrees,
+with at most one bivalent among them. By minimality
 it gives a unit change on a \(p,q\) passage. Link
 \(\{a,b\}\) disjointly to \(\{p,q\}\) in \(B\), allowing
 trivial links, by 2-connectivity. These links miss \(D\)

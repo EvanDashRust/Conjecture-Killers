@@ -1,0 +1,7 @@
+depth_three 7648
+discard_equal_first 6176
+equal_omitted_label 24704
+passed_omitted_blue_tree_tip 18432
+shared_positive_tips 104000
+simple_lifts 30560
+all_valid_lifts_simple

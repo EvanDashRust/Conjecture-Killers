@@ -1,0 +1,3 @@
+survivors, variable, lost variation, strict refinement 26124 13110 877 1861
+equal-price theta deletions 80
+round budget inequalities 21

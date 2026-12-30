@@ -1,0 +1,2 @@
+physical exterior projections 3072 shared 1560 different prices summed 26806
+star exteriors 4041 through prices summed 40553 prefix set sizes summed 22560

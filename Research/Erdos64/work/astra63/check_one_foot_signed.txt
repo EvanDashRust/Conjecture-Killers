@@ -1,0 +1,5 @@
+five shared-bin contacts, by case: [68040, 35568, 9792]
+odd correction checks: 259200
+surviving bin/edge patterns: 30
+ordered shared-bin price tests: 34552
+antipodal rethreadings: 6

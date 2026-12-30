@@ -1,0 +1,2 @@
+two-cuts checked by (inner site, incoming cut site): [((1, 0), 34304), ((2, 0), 4096), ((2, 1), 1440)]
+bare folds checked by degree of z: [(1, 491), (2, 1754)]

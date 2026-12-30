@@ -1,0 +1,3 @@
+Connected menus 19275 covered gaps 676 hidden edges at smaller gaps 4934
+Gaps above both thresholds 0 others above J 5610
+Interval absorptions 64516

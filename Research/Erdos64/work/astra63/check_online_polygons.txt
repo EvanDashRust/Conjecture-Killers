@@ -1,0 +1,10 @@
+covered central prices 102792
+odd progression tests 301476
+original odd pairs 241
+parity triples 16
+physical circuits 12
+physical lengths checked 73728
+reserve at scale 1 12
+reserve at scale 2 12
+return placements 56134
+translation tests 301476

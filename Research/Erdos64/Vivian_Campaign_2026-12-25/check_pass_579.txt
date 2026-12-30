@@ -1,0 +1,17 @@
+Independent synthetic controls — Pass 579
+{
+  "graphs": 450,
+  "windowPairs": 1213,
+  "overlaps": 44,
+  "variableWindows": 362,
+  "exactWindows": 710,
+  "privateStems": 2352,
+  "nonlowExits": 134,
+  "longPrefixes": 54,
+  "shortLowStems": 901,
+  "prefixFamilies": 49,
+  "arithmetic": 100000,
+  "pendantBudgets": 30000,
+  "allPendantBudgets": 50000
+}
+All checks passed in hosted JavaScript; no external repository code executed. Graph tests cover square-free synthetic examples, not a full dyadic-free census. Arithmetic budgets are not proof of physical linkage.

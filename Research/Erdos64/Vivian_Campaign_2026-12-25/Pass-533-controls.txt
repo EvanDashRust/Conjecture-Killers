@@ -1,0 +1,4 @@
+{"fixtures":2362,"coincidentUnusedPort":534,"directPowerCoincidence":334,"comparisons":2028}
+{"approaches":5000,"maxEar":24}
+{"cases":4000,"nodes":38816,"maxDepth":5,"properCases":4000,"groups":6082}
+{"fractions":288000,"upperAt41":"6/46 and 2/42"}

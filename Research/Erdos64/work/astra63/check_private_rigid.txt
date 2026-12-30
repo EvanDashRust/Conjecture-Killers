@@ -1,0 +1,3 @@
+Independent serial menu checks 26244
+Branch and stop charges 196000
+Finite trigger arithmetic (before tree exclusion) 129

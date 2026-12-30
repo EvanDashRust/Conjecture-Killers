@@ -1,0 +1,4 @@
+Two-unit margin checks 21483
+Slot and frontier charge checks 10000
+Summed geometric coefficients 485
+Offset footprints and last trigger 268

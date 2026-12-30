@@ -1,0 +1,131 @@
+Pass 575 authored synthetic typed graph, Ramsey, path and modular controls. All assertions passed; reproduce node check_pass_575.js. The graph realizability and physical path-disjointness premises are not checked by abstract tests.
+{
+  "pathWords": 8190,
+  "typedGraphs": 4164,
+  "unsat": 3042,
+  "rank2": 724,
+  "rank2Unsat": 351,
+  "kinds": {
+    "theta": 12,
+    "figure8": 440,
+    "barbell": 272
+  },
+  "badKinds": {
+    "theta": 0,
+    "figure8": 295,
+    "barbell": 56
+  },
+  "thetaCombinations": 125,
+  "ramsey": {
+    "matrices": 1000,
+    "valid": 28,
+    "triples": 55604,
+    "denseChecks": 28,
+    "maxInd": 4
+  },
+  "moduliChecked": 126,
+  "modular": [
+    {
+      "g": 3,
+      "orbit": 2,
+      "two": 1,
+      "three": 0
+    },
+    {
+      "g": 5,
+      "orbit": 4,
+      "two": 3,
+      "three": 2
+    },
+    {
+      "g": 7,
+      "orbit": 3,
+      "two": 1,
+      "three": 0
+    },
+    {
+      "g": 9,
+      "orbit": 6,
+      "two": 3,
+      "three": 0
+    },
+    {
+      "g": 11,
+      "orbit": 10,
+      "two": 9,
+      "three": 8
+    },
+    {
+      "g": 13,
+      "orbit": 12,
+      "two": 11,
+      "three": 10
+    },
+    {
+      "g": 15,
+      "orbit": 4,
+      "two": 1,
+      "three": 0
+    },
+    {
+      "g": 17,
+      "orbit": 8,
+      "two": 3,
+      "three": 0
+    },
+    {
+      "g": 19,
+      "orbit": 18,
+      "two": 17,
+      "three": 16
+    },
+    {
+      "g": 21,
+      "orbit": 6,
+      "two": 1,
+      "three": 0
+    },
+    {
+      "g": 23,
+      "orbit": 11,
+      "two": 5,
+      "three": 2
+    },
+    {
+      "g": 25,
+      "orbit": 20,
+      "two": 15,
+      "three": 10
+    },
+    {
+      "g": 27,
+      "orbit": 18,
+      "two": 9,
+      "three": 0
+    },
+    {
+      "g": 29,
+      "orbit": 28,
+      "two": 27,
+      "three": 26
+    },
+    {
+      "g": 31,
+      "orbit": 5,
+      "two": 1,
+      "three": 0
+    },
+    {
+      "g": 33,
+      "orbit": 10,
+      "two": 3,
+      "three": 0
+    },
+    {
+      "g": 35,
+      "orbit": 12,
+      "two": 3,
+      "three": 0
+    }
+  ]
+}

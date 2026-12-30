@@ -1,0 +1,5 @@
+tests by piece and visits Counter({('P', 2): 76, ('R2', 2): 22, ('P', 4): 6, ('R2', 4): 2})
+double tests Counter({'TP': 15, 'AD': 12, 'R6 link R2': 8})
+pivot tests 512
+short charged packets checked
+single A corner budgets 32

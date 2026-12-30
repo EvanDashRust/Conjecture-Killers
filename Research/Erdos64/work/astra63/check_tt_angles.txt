@@ -1,0 +1,5 @@
+double types 9 double-double cases 27
+ordinary visits Counter({'normal': 33, 'exception': 5}) R6 simultaneous [0, 1]
+bridge turns Counter({'single': 60, 'two': 8})
+pivot checks 475
+all exception packets passed

@@ -1,0 +1,5 @@
+check_prefixes 10060
+check_physical 47096
+check_residues 30690
+check_normalization 900
+check_savings 3280

@@ -1,0 +1,4 @@
+threshold combinations 2476
+common-contact passage formulas 63397
+grouping residues 16384
+dense reserve interval checks 1000

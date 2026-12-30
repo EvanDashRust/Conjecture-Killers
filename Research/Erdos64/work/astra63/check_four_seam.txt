@@ -1,0 +1,3 @@
+forest-weight boundary tuples 102152
+small square-free pieces through order seven {'repeated': 2, 'unsplit-3': 4, 'unsplit-4': 2}
+separate square-free bridge example 22 sites

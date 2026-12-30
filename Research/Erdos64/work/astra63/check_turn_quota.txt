@@ -1,0 +1,5 @@
+weighted and bare threshold arithmetic passed
+local incidence equations 20577 tuples with a negative incidence 2907
+auxiliary nested-return residues 32768
+even-lattice interval checks 500
+subcubic tree degree and cyclic contact tests 145057

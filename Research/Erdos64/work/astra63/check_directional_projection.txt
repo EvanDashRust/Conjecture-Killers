@@ -1,0 +1,5 @@
+near tripod configurations 19850
+ordered slab samples 100000
+modular correction samples 10000
+color target arithmetic 50000
+local checks only; no asymptotic or graph certification

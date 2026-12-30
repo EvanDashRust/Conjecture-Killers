@@ -1,0 +1,5 @@
+Simple rigid skeletons through order seven, oriented traces by test
+internal skeleton site 176
+internal, fresh neighbor 588
+internal, opposite pole 24
+one inner skeleton site 160

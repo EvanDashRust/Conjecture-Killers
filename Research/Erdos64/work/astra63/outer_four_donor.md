@@ -1,0 +1,43 @@
+# A donor at an outer position of a four-step return
+
+30 December 2026 UTC. Use the [three-step first-piece proof](three_step_return.md#3-a-separate-donor-near-the-old-return) with an old path
+\[
+                              x,u,v,w,y .
+\]
+Write t for the forward separator of the first test, one of \(v,w,y\), F for the bare x,t through core, and z for the apex of the successful individual fold at H. Use all the privacy and full-star assumptions of that proof. Assume that all x,t lengths are congruent modulo some \(g'>2\). This modulus may differ from the one used on the rail.
+
+**Claim.** There is an arm at u or w, missing the other old return sites, of the following kind. After at most one preliminary bare step there is a connected two-terminal donor to z with positive degrees at its terminals and all other degrees at least three except possibly one bivalent. A single bare final edge also suffices. Each realization ends on an actual H label after unfolding. No bound on the order of the terminal part or the maximum length of F is required.
+
+## 1. Unused links
+
+Use the reduced rooted SPQR decomposition of F. Every nonpath expansion has both pole degrees at most two by the [two-spare and pole test](large_congruent.md#degrees-and-the-short-diameter-test): congruence and square exclusion require at least three internal bivalents and their restorations make z full. We use the [band identity](clean_strands.md#decomposition-and-clean-pieces) in each rigid node. Every internal band link has physical length divisible by \(g'/\gcd(g',2)\ge2\).
+
+For any unused link with nonempty interior use the link with all internal restorations to z, none at its two poles. Its open part must see z since otherwise the open vertices together with their off-core components are separated behind their two poles in the original logical host. The old return bank has material outside this separation. Every nonpole site of this restored link other than z is now full. Enter the link at one of its poles. If the other pole is off the old return, keep it when its degree is at least two, or prune it as a leaf. This leaves at most one spare. If the other pole is on the old return we use this rule only when its degree in the link is one, so we remove it. Such a leaf is incident with a bare edge into the interior, since all of F is bare and a direct edge on its own could not be the leaf incidence of a nontrivial expansion. The wire does not use the removed pole.
+
+If u itself has a direct slot or hanging restoration to z, take it. Otherwise u has a further F incidence beyond the two selected path edges. Follow this omitted incidence upward to its first decision diverging from the selected traversal, a nonseries node on that traversal. One explicit description is to start at the root and follow the child containing the incidence as long as that child is traversed. The incidence is unused, so this stops at a node with an unused child incident to u. The site u must be a skeleton site of that node by privacy.
+
+At a parallel node u is a pole. Its two alternatives have one incidence at each pole by the pole bound. The traversed interval from u to the other pole has length at most three, since u is strictly inside the four-step return. A bare unused alternative would have to agree with it modulo \(g'\), forcing equality at one and duplicating an edge. Thus the unused link rule applies at u.
+
+## 2. A rigid decision
+
+If the traversal uses an internal band link, its length at least two and the two required pole steps force the whole traversal to have length four. Its poles are x and y, with internal skeleton sites u,w joined by the one internal link of length two through v. There is only one band since every seam must be crossed. If either u or w has a band neighbor off this path, take that internal link and its restorations. Otherwise the band consists of u,w by connectedness. Both meet both terminals by minimum degree in the simple capped skeleton. The unused link from u to y must be nontrivial since its traversal is congruent to three modulo \(g'>2\). It has just one incidence at y because the two skeleton edges there share the pole bound two. Use the preceding rule.
+
+Thus we may assume no internal band link is traversed. If u or w is an internal skeleton site of this node, it has a neighbor in its own band and this neighbor is off the old path. Indeed the route crosses each seam once by parity and can visit only one site of each band without an internal link. An internal skeleton vertex off this traversal cannot occur elsewhere on the old route by privacy. The nontrivial band link gives the claim directly.
+
+It remains that u is a pole. The simple capped skeleton uses at least one internal site. All internal skeleton sites on the selected traversal are interior sites of the old return. Since u,w are excluded, v alone occurs. Thus there is one band. Write b for the other pole. The selected skeleton passage from u through v to b has expanded length L either two or three. At u the other incident link goes to \(r\ne v\) inside the band and off the old traversal. If nontrivial use it. Otherwise take the single preliminary step ur.
+
+If r has an internal band neighbor other than v, use that nontrivial link from r toward its off-path neighbor. If not, r has to see b as well as u and v by minimum degree. The unused link rb cannot be bare. Otherwise the two-step alternative through r forces \(L=2\) by congruence, and then both routes together give a square. At b this link has one incidence, as before. Apply the rule with b pruned. In both cases the preliminary edge ur meets the terminal part only at r. This proves the claim including the case where b is another old interior position.
+
+## 3. A consequence in the presence of a short central arm
+
+Use the actual stopping scales of [the three-step proof §1](three_step_return.md#1-statement-and-the-long-alternative), including \(d'=V_{28}\) and \(F'=V_{31}\). Consider four-step returns with the same disjointness, cut and separation data. Suppose on the simultaneous supports there is a proper wire from v, touching the return only at v, of cost at most \(F'/2\) to H. Its label may be occupied, and the wire may meet other options on its own record. Assume the required off-H privacy across records includes this wire. Then among these records those with first-prefix maximum above \(F'/100\) number \(o(m/V_{45})\).
+
+Use the first prefix at x. The first cut and failed-fold costs are those of [far prefixes](far_prefixes.md). For the specified large maxima a difference gcd one or two is negligible by [the menu tail](menu_projection.md#2-a-tail-for-arbitrary-low-gcd-menus), appending the prescribed old suffix. Thus we may assume the congruence of the claim.
+
+As in [the large restoration argument](three_step_return.md#2-one-wire-with-all-six-residues), the [bounded-decoration theorem](finite_bounded_groups.md) forces a decoration of order tending uniformly to infinity at an internal site of each remaining F. The same proof gives a piercing wire on one fixed actual label in an interval of width at most \(m^{1-\epsilon'}\), after \(O(1+|H|)\) losses, now taking four terms of each parity in steps of two to cover all residues modulo eight. The bare approach starts at the last old internal site it visits. This test is independent of the donor.
+
+Use the claim and the [one-spare donor](two_step_return.md#a-donor-with-one-spare). Either we have a short outer wire of cost at most five, or at every required scale \(s\ge (F')^{1000}\) we have a donor at that outer position with discount between \(s/2\) and \(Cs\). In the former case the short central and outer wires cannot both survive the short station test: their signed pairs are either individually compatible or different members of [the four odd pairs](mixed_station_sweeps.md#6-a-nearby-dyadic-and-the-remaining-four-step-residues). In the latter case the short central wire and this outer donor always meet [the mixed criterion](mixed_station_sweeps.md#5-endpoint-formulation-and-a-direct-short-station-test), unless the short central wire already qualifies alone. All short accesses fit \(F'\). These costs are \(O(m/F')\), proving the large-maximum consequence.
+
+This does not supply a short central arm. In particular a record with all its eligible central approaches very long is outside this consequence. The SPQR conclusion in §§1–2 has no such premise.
+
+The [finite control](check_outer_four_donor.py) and [receipt](check_outer_four_donor.txt) test the band-neighbor alternatives on simple rigid skeletons through order seven. They do not check physical restoration or the asymptotic counting.

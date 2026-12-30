@@ -1,0 +1,2 @@
+Multiscale clean/dirty disjoint-price charge fixtures 3000.
+Top-scale signed-excess fixtures 108.

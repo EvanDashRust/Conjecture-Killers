@@ -1,0 +1,18 @@
+{
+  "exact": {
+    "small": 45,
+    "paths": 57,
+    "generated": 6000,
+    "railInternal": 72296,
+    "offRailComponents": 10771,
+    "fullStems": 72296,
+    "chosenDoubleEntrances": 2098
+  },
+  "laminar": {
+    "cases": 10050,
+    "nodes": 61919,
+    "zeros": 1958,
+    "maxFactor": 25
+  },
+  "status": "All finite controls passed; written reduction, not unrestricted ceiling."
+}

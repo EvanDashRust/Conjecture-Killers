@@ -1,0 +1,15 @@
+Power-free arm triples 1160; through-two cap11 [[1,2,4,false],[2,3,3,true]]; cap12 [[1,2,4,false],[2,3,3,true],[3,3,3,false]]
+Boundary-peel fixtures: 1911 exhaust; 8089 leave a minimum-three incidence subfamily.
+Restored logical band cap C=4 L=30 B=2470693585135788
+Restored logical band cap C=6 L=40 B=145891985508683145612
+Restored logical band cap C=8 L=50 B=8614775852302231065242988
+Restored logical band cap C=10 L=60 B=508693899302594442171533198412
+Restored logical band cap C=11 L=65 B=123612617530530449447682567214116
+Restored logical band cap C=20 L=110 B=365190326660454445036463919018362046381440964799644588
+Physical core bound P=8 decimal digits=123
+Physical core bound P=16 decimal digits=490
+Physical core bound P=24 decimal digits=1101
+Physical core bound P=40 decimal digits=3055
+Sharp weighted family {"t":3,"interior":{"max":11,"cycles":[6,10,12,14],"dyadic":[],"pair":{"0,1":[3,9,11],"0,3":[3,7,9],"2,1":[5,7,9],"2,3":[1,9,11]},"conn":true},"fullCycles":[10,12,14,18,20,22,24,28,30],"fullDyadic":[],"paths":{"7,8":[4,8,12,16,20,24]},"properMarkerCuts":0}
+Sharp weighted family {"t":4,"interior":{"max":11,"cycles":[6,10,12,14],"dyadic":[],"pair":{"0,1":[3,9,11],"0,3":[3,7,9],"2,1":[5,7,9],"2,3":[1,9,11]},"conn":true},"fullCycles":[10,12,14,18,20,22,24,28,30],"fullDyadic":[],"paths":{"8,9":[4,8,12,16,20,24]},"properMarkerCuts":0}
+Sharp weighted family {"t":7,"interior":{"max":11,"cycles":[6,10,12,14],"dyadic":[],"pair":{"0,1":[3,9,11],"0,3":[3,7,9],"2,1":[5,7,9],"2,3":[1,9,11]},"conn":true},"fullCycles":[10,12,14,18,20,22,24,28,30],"fullDyadic":[],"paths":{"11,12":[4,8,12,16,20,24]},"properMarkerCuts":0}

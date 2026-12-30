@@ -1,0 +1,171 @@
+Pass 571 authored JavaScript controls: all assertions passed, using hosted JS. Reproduce with node check_pass_571.js. Synthetic arithmetic menus, not a catalogue of actual physical bodies or an evaluation of B,H.
+{
+  "paretoReceipt": {
+    "originNestedPairs": 88573,
+    "catalogues": 36,
+    "assignments": 112500,
+    "valid": 3078,
+    "prunedAssignments": 32256,
+    "validPruned": 2505,
+    "strictMapped": 558,
+    "frontierEntries": 1895,
+    "frontierEntriesPruned": 1895,
+    "slotLabelsRemoved": 199
+  },
+  "low": {
+    "vectors": 3125,
+    "belowTarget": 1884,
+    "strictlyStronger": 1852,
+    "naiveTotalBoxVolume": 198824,
+    "expandedTotalBoxVolume": 1131032,
+    "largestFactor": 400,
+    "dominatedAssignmentChecks": 1131032
+  },
+  "high": {
+    "vectors": 3125,
+    "aboveTarget": 1010,
+    "strictlyStronger": 491,
+    "naiveTotalBoxVolume": 114675,
+    "expandedTotalBoxVolume": 142925,
+    "largestFactor": 5,
+    "dominatedAssignmentChecks": 142925
+  },
+  "intervalGate": {
+    "all": 3125,
+    "validFailures": [
+      "2,4,2,4,0",
+      "2,4,3,3,0",
+      "3,3,2,4,0",
+      "3,3,4,2,0",
+      "4,2,3,3,0",
+      "4,2,4,2,0"
+    ],
+    "result": [
+      {
+        "enhanced": false,
+        "tests": 270,
+        "kinds": {
+          "cycle": 220,
+          "low": 36,
+          "high": 4,
+          "interval": 4,
+          "failure": 6
+        },
+        "failed": 6
+      },
+      {
+        "enhanced": true,
+        "tests": 220,
+        "kinds": {
+          "cycle": 200,
+          "low": 6,
+          "high": 4,
+          "interval": 4,
+          "failure": 6
+        },
+        "failed": 6
+      }
+    ]
+  },
+  "dominance": [
+    {
+      "P": 9,
+      "valid": 10,
+      "frontier": 1,
+      "runs": [
+        {
+          "learnDom": false,
+          "tests": 26,
+          "cnt": {
+            "root": 10,
+            "cycle": 11,
+            "high": 5
+          }
+        },
+        {
+          "learnDom": true,
+          "tests": 6,
+          "cnt": {
+            "root": 1,
+            "high": 5
+          }
+        }
+      ]
+    },
+    {
+      "P": 11,
+      "valid": 37,
+      "frontier": 1,
+      "runs": [
+        {
+          "learnDom": false,
+          "tests": 59,
+          "cnt": {
+            "low": 1,
+            "root": 37,
+            "cycle": 17,
+            "high": 4
+          }
+        },
+        {
+          "learnDom": true,
+          "tests": 12,
+          "cnt": {
+            "low": 1,
+            "root": 5,
+            "high": 4,
+            "cycle": 2
+          }
+        }
+      ]
+    },
+    {
+      "P": 13,
+      "valid": 16,
+      "frontier": 1,
+      "runs": [
+        {
+          "learnDom": false,
+          "tests": 37,
+          "cnt": {
+            "low": 4,
+            "root": 16,
+            "cycle": 17
+          }
+        },
+        {
+          "learnDom": true,
+          "tests": 11,
+          "cnt": {
+            "low": 4,
+            "root": 4,
+            "cycle": 3
+          }
+        }
+      ]
+    },
+    {
+      "P": 15,
+      "valid": 0,
+      "frontier": 0,
+      "runs": [
+        {
+          "learnDom": false,
+          "tests": 7,
+          "cnt": {
+            "low": 4,
+            "cycle": 3
+          }
+        },
+        {
+          "learnDom": true,
+          "tests": 7,
+          "cnt": {
+            "low": 4,
+            "cycle": 3
+          }
+        }
+      ]
+    }
+  ]
+}

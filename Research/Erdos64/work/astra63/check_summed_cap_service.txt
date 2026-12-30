@@ -1,0 +1,5 @@
+nested grid checks 65520
+signed image identities 20475
+paired low-label geometry 1500
+angular endpoints and rounding 786
+density and fixed-height inequalities 36

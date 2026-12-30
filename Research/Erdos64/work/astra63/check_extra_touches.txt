@@ -1,0 +1,6 @@
+contacts 1 pairs 2 tested turns 2 component sizes [(1, 2)]
+contacts 2 pairs 12 tested turns 20 component sizes [(1, 8), (2, 4)]
+contacts 3 pairs 120 tested turns 280 component sizes [(1, 64), (2, 32), (3, 24)]
+contacts 4 pairs 1680 tested turns 5040 component sizes [(1, 768), (2, 384), (3, 288), (4, 240)]
+contacts 5 pairs 30240 tested turns 110880 component sizes [(1, 12288), (2, 6144), (3, 4608), (4, 3840), (5, 3360)]
+fixed cap insertion tests 10000

@@ -1,0 +1,7 @@
+simple cycle counts [(6, 3), (7, 6), (9, 4), (10, 2), (11, 2), (12, 6), (13, 1), (14, 7), (15, 3), (17, 6), (18, 2)]
+deletion sets with terminal checks 211
+two-step projection shores by mask, cut size [(0, 0), (1, 2), (2046, 2), (2047, 0)]
+independent assignments 10358
+leaf polynomial [1, 0, 1, 8, 5, 11, 27, 17, 4, 4]
+light states [[], [0]]
+scaled upper minus square [0, 0, 15, 14, 100, 180, 473, 690, 1465, 1890, 2378, 3062, 2946, 2872, 2508, 3048, 2647, 1872, 1304, 448, 240]

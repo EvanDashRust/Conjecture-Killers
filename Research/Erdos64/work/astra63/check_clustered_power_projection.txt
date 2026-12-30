@@ -1,0 +1,4 @@
+Degree conditioning 5459
+Whole turns, repeated first sites 2126 1456
+Odd residue corrections 222712
+Final edge exponent in thousandths -184

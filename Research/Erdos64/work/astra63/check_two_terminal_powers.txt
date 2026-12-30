@@ -1,0 +1,4 @@
+Four-gap permutations 4
+Same-bin mixed orders 2160
+Two extensions modulo odd parts 41666
+Ordered disjoint power corrections 100

@@ -1,0 +1,2 @@
+core transitions 3200 retained paid edges 6 repeated contacts 21342
+halving inequalities 47084

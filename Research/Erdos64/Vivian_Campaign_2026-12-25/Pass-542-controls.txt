@@ -1,0 +1,3 @@
+Pass 542 self-authored V8 controls.
+{"cases":1600,"paths":18409,"origEarIntersections":155382,"untouched":7423,"degreeCases":600,"boundaryTests":6000,"algebra":10000,"result":"PASS"}
+Synthetic endpoint extensions, missing-star/neighbor counts and arithmetic only. Graph-limit and previous comparisons are written dependencies, not Lean-certified by these checks.

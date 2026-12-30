@@ -1,0 +1,24 @@
+Independent synthetic cycle-space, lex packing-depth and hierarchy controls — Pass 586
+{
+  "graphs": 350,
+  "cycleSpaceStates": 1310,
+  "edgeMarginals": 1949,
+  "evenDecompositions": 1107,
+  "validSignedWeights": 295,
+  "signedAverageChecks": 295,
+  "hierarchyGraphs": 75,
+  "physicalCycles": 423,
+  "packingStates": 3424,
+  "richSlots": 39,
+  "richSlotWitnesses": 39,
+  "inactiveChildren": 14,
+  "inactiveSiblingChecks": 14,
+  "activeNodes": 166,
+  "activePureUnary": 42,
+  "longCycleBanks": 75,
+  "plainRunChecks": 1800,
+  "arithmeticClockChecks": 1800,
+  "openPackingChecks": 249,
+  "specialNodeChecks": 75
+}
+All checks passed in hosted JavaScript. These are physical hierarchy and arithmetic controls; synthetic bodies may contain dyadic cycles or deficient internal vertices. They do not prove the ordinary-body comparison inputs, nor an unrestricted ceiling.

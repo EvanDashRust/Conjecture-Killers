@@ -1,0 +1,3 @@
+corner lines 189
+affine certificates 853 maximum bisection depth 3
+natural log constant 171/250 < .693 < ln(2)

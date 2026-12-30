@@ -19,3 +19,9 @@ Contract every connected component of the nonbridge edges of X, retaining the ot
 For a nontrivial tree there are at most k nonroot leaves, hence at most \(k-1\) vertices of degree at least three by the tree degree sum, allowing a root leaf. Retain the marked nodes, the root and all vertices of degree at least three, at most \(2k\) nodes. Suppressing the others removes at most two per edge of the resulting tree. Thus there are at most \(2k+2(2k-1)\le6k\) nodes, also true for a trivial tree. Counting the original vertices by adding \(|B|-1\) per nonbridge block proves the bound.
 
 The order-divergence premise is important. A large old score alone may be supplied by the last slot or by the stem before the gate. The argument does not bound the size of a single nonbridge block, nor replace the actual y slots by artificial equal prices.
+
+## Finite controls and a question
+
+[NetworkX controls](check_bare_gate_marks.py) and [receipt](check_bare_gate_marks.txt) check the bridge bound on 47,583 rooted patterns on the 435 unlabelled trees of orders two to eleven. For the worst mark count the test marks the required leaves and tries arbitrary subsets of nonroot degree-two sites. Marking the root or branch sites too can only help the count.
+
+An exploratory test also asked whether in a square-free 2-connected graph with at least two bivalents different from the prescribed entrance one always has **two** different movable bivalents. There were no failures in 62 rooted cases in the graph atlas through order seven. This is not used in the proof. In the peripheral-cycle argument, translation at the prescribed distance still propagates from a movable candidate across a translation orbit with one exceptional position removed. The difficulty is an orbit where the exceptional position is the only bivalent, and the separate issue of parallel strands. No general two-choice assertion follows here.

@@ -1,0 +1,3 @@
+tail assignments [('one link to on-rim target', 1598), ('singleton class still charged', 1496), ('two-arm link off rim', 1602)]
+rung arrangements with displaced starts 65824
+donor margin trials 10000

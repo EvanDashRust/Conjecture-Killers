@@ -1,0 +1,3 @@
+Pass 539 addendum self-authored V8 controls.
+{"cases":2000,"sites":182859,"oddSteps":289810,"oddGaps":78796,"cancellations":211014,"segments":87734,"holes":879428,"minority":83444,"result":"PASS"}
+Synthetic coordinate arithmetic only; not graph or Lean certification.

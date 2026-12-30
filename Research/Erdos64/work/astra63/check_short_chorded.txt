@@ -1,0 +1,7 @@
+adjacent 1094
+arc choices 5747
+crossing 27
+direct 2051
+meeting 1
+short lifts 88734
+split graphs 4947

@@ -1,0 +1,7 @@
+three_separate_petals [7, 41, 46]
+three_classes_one_group [6, 7, 9, 12, 41, 46, 48, 51, 90]
+short_type [5, 42, 43]
+same_label_intersections 64 with_dyadic 44
+sampling_groups 32 weighted_masks 8704 leg_conflicts 149
+upper_coefficient 939862158/365
+all_direct_split_controls_passed

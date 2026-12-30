@@ -1,0 +1,12 @@
+bridge_uses 18
+contracted_runs 118
+cuts 72
+cycle_components 1
+depth_tests 3640
+direct_incidence 3
+loops 7
+nonsimple_returns 18
+strings 13
+walks 228
+zero_identification 1
+all_core_ancestry_controls_passed

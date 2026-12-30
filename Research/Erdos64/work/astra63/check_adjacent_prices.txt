@@ -1,0 +1,4 @@
+adjacency and matching 8178
+center triples 12605
+reflection pairs 71088
+window charges 64407

@@ -1,0 +1,11 @@
+{
+  "topological": {
+    "total": 100,
+    "rails": 9732,
+    "banks": 29196,
+    "spokes": 48716,
+    "incident": 87588,
+    "comparisons": 193770
+  },
+  "scope": "Includes port receivers and actual exterior as one incident network; topological control only."
+}

@@ -1,0 +1,2 @@
+maximal shores 263 disjoint pairs 292
+giant complements 2249 nested intersections 358

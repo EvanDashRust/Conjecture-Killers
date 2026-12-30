@@ -1,0 +1,5 @@
+Largest observed off-edge path to return ratio 77/59
+all-edge path comparisons 164910
+skeletons 157
+zeroed exposures 471
+zeroed-edge comparisons 494730

@@ -1,0 +1,4 @@
+module order 18 identity on all 8 states, added lengths [0, 15, 12, 17, 14, 15, 18, 17]
+rank 13 order 436 selected simple circuits 8191 gcd 1 distinct lengths 322
+four assigned lengths [100, 93, 78, 71] prescribed residues mod 12 [4, 9, 6, 11]
+Only the listed words are checked. No girth or dyadic-exclusion claim for the finite test.

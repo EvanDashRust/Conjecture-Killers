@@ -1,0 +1,4 @@
+width,groups,rank,marks,order,cycles,minimum,maximum 2 3 6 27 1620 63 540 1524
+width,groups,rank,marks,order,cycles,minimum,maximum 2 4 8 81 4212 255 972 3768
+width,groups,rank,marks,order,cycles,minimum,maximum 3 2 6 49 5124 63 2280 4368
+width,groups,rank,marks,order,cycles,minimum,maximum 3 3 9 343 15036 511 4296 12408

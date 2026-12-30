@@ -1,0 +1,10 @@
+two-group-38 rank 4 sweeps 1 marks_per_sweep 9 order 1422 circuits 15 distinct_active_orders 15
+two-group-39 rank 4 sweeps 2 marks_per_sweep 9 order 3996 circuits 15 distinct_active_orders 15
+two-group-40 rank 4 sweeps 3 marks_per_sweep 9 order 7794 circuits 15 distinct_active_orders 15
+two-group-41 rank 4 sweeps 4 marks_per_sweep 9 order 12816 circuits 15 distinct_active_orders 15
+two-group-42 rank 4 sweeps 5 marks_per_sweep 9 order 19062 circuits 15 distinct_active_orders 15
+two-group-43 rank 4 sweeps 6 marks_per_sweep 9 order 26532 circuits 15 distinct_active_orders 15
+recursive-fork-7429 rank 6 sweeps 1 marks_per_sweep 27 order 17118 circuits 63 distinct_active_orders 63
+recursive-receiver-9271 rank 6 sweeps 2 marks_per_sweep 27 order 10692 circuits 63 distinct_active_orders 63
+recursive-receiver-728 rank 6 sweeps 3 marks_per_sweep 27 order 19548 circuits 63 distinct_active_orders 63
+recursive-fork-168 rank 6 sweeps 2 marks_per_sweep 27 order 53784 circuits 63 distinct_active_orders 63

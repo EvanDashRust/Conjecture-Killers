@@ -1,0 +1,3 @@
+Pass 541 self-authored V8 controls.
+{"roles":10000,"axes":1800,"regularPairs":8192641,"activated":18,"retainedSets":3609,"cellChecks":10,"holes":286328,"result":"PASS"}
+Synthetic matched-rung price identities, true interval arithmetic and cell selection only; not verification of graph comparison inputs or Lean.

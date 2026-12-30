@@ -1,0 +1,2 @@
+{"forests":2000,"leafMarks":48415,"markedBlocks":64023,"unmarkedBlocks":5880,"markedIncidences":85851,"cutPaid":1134019,"flowFixtures":500,"sourceGroups":1500,"targetGroups":1500,"cutSourceGroups":437,"sharedSites":1500,"underserved":1020,"scaleProfiles":1118}
+Synthetic block and exact split-vertex cut controls passed; no minimal counterexample, band theorem replay, or full Lean verification asserted.

@@ -1,0 +1,9 @@
+{
+  "evenSpaces": 1200,
+  "evenWords": 34508,
+  "edgeMarginals": 12164,
+  "signedChecks": 50000,
+  "coverageStages": 50000,
+  "crossings": 50000,
+  "oneResource": 50000
+}

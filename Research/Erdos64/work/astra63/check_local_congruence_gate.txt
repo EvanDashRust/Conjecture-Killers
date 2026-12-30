@@ -1,0 +1,4 @@
+Menus of gcd one or two 1009
+Without any pair at difference one or two 13
+Odd-modulus tests 25225
+Interior even sums checked 1230793

@@ -1,0 +1,8 @@
+Total ordered arm systems 31404
+Arm count, missing last hits, cases
+3 0 13800
+3 1 2088
+3 2 108
+4 0 13728
+4 1 1632
+4 2 48

@@ -1,6 +1,6 @@
 # Operation Vise · restart 32
 
-30 December 2026 UTC at 09:24. **Open.** This branch has no complete proof or checked counterexample. Start from [the frontier](ViseFrontier.md), then [restart 31](ViseRestart31.md) for earlier comparison details. Use research/erdos64-astra63 in the existing checkout. Fetch before advancing, retain any local modifications, and never rewrite remote history. The latest main review reached [Vivian 535](https://github.com/EvanDashRust/Conjecture-Killers/blob/7d7f31c8/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-535.md). Eastern unification at fb78a85e, Eastern front 55ced8de and Clarence 83e99751 have had no changes in the reviewed material.
+30 December 2026 UTC at 09:39. **Open.** This branch has no complete proof or checked counterexample. Start from [the frontier](ViseFrontier.md), then [restart 31](ViseRestart31.md) for earlier comparison details. Use research/erdos64-astra63 in the existing checkout. Fetch before advancing, retain any local modifications, and never rewrite remote history. The latest main review reached [Vivian 536](https://github.com/EvanDashRust/Conjecture-Killers/blob/831fd95c/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-536.md). Eastern unification at fb78a85e, Eastern front 55ced8de and Clarence 83e99751 have had no changes in the reviewed material.
 
 ## Keep the comparisons distinct
 
@@ -21,6 +21,8 @@ Consequently the **growing sparse-menu** scenario of Vivian 535 without prior de
 * [Contact multiplicity](contact_linear.md) gives linear ordinary cardinality with bounded numbers of components at a site. [Weighted selection](density_rail_count.md) deals directly with density even on initial segments of an arm's true menu. Use [the older power-rail count](power_rails.md), [the shorter signature](power_rail_count.md), [the grouped tree test](ordinary_log.md) and [the power matching theorem](power_matching.md) in this order. The first two concern the same two-rail criterion.
 * At 649c3541 [rank six](rank_six_equality.md) gives a local finite test. [Primitive simple-circuit subspaces](primitive_cycle_subspaces.md) show that the rest of the cycle space cannot be ignored, even with full coverage and strong residue data.
 * [Online polygon turns](online_polygons.md) force an actual dyadic in finite configurations without a minimum-order comparison. The departure options at each cycle must survive concentration on earlier cycles of total length \(O(B\log B)\), where B is the largest polygon length. Powers are supplied by choosing switches that cover residues simultaneously, then using three real return circuits to select parity.
+
+* [Five-socket orientation](five_socket_orientation.md), [the signed test](pentagon_supplies.md) and [the subcubic pentagon core](subcubic_pentagon_core.md) are finite comparators. [Shared triangle contacts](shared_triangle_core.md) cover further assemblies under their matching condition. Vivian 536 addresses short binary extensions at a separate rank threshold.
 
 ## Next attacks
 

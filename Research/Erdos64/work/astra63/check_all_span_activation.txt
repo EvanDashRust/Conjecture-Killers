@@ -1,0 +1,4 @@
+Last-rung orders and path lifts 5880 68208
+Cell exit detour sets traced 26736
+Adaptive terminal residue choices 15800
+Signed cell displacements 20000

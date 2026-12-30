@@ -1,0 +1,3 @@
+five-rung gcd patterns: 480
+signed closing arcs: 24000
+common-price checks: 300

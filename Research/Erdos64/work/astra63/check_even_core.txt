@@ -1,0 +1,10 @@
+Input (50, 20, 10, 10, 71)
+E (1, 2, 3, 4, 5, 6, 7, 8, 12, 13, 27)
+Delta (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 26, 27, 28, 57)
+Blocker caps 8 11
+Initial sets, final sets, shadows, minimum codegree 184741 184615 167936 10
+Input (52, 20, 9, 9, 55)
+E (1, 2, 3, 4, 5, 6, 7, 11, 12, 13, 26)
+Delta (1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 24, 25, 26, 27, 55)
+Blocker caps 7 10
+Initial sets, final sets, shadows, minimum codegree 167537 166803 125814 9

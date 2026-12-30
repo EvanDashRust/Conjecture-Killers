@@ -1,0 +1,9 @@
+q 10 family 646635 minimum 55
+q 11 family 705431 minimum 94
+q 11 at least nine even gains, minimum 113
+Delta (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 24, 25, 26, 52, 53)
+E (1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 25, 26)
+Short E (1, 2, 3, 4, 5, 6, 7, 8, 9)
+Previous evens 8 even and odd caps 10 13 exits 24
+Previous evens 9 even and odd caps 9 13 exits 24
+Previous evens 10 even and odd caps 8 13 exits 22

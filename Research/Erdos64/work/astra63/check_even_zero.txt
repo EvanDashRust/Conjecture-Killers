@@ -1,0 +1,7 @@
+Nine-subsets 24310 minimum width 48
+E through 80 (1, 2, 3, 4, 5, 6, 7, 15, 16, 17, 33, 34, 35, 70, 71, 72)
+Delta through 80 (1, 2, 3, 4, 5, 6, 7, 8, 9, 14, 15, 16, 17, 32, 33, 34, 35, 68, 69, 70, 71, 72)
+Finite caps 7 10
+Three-group caps including zero
+even 8
+odd 9

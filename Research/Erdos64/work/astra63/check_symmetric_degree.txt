@@ -1,0 +1,8 @@
+ten-site seed first order 6
+N k step 8 2 1 supports after cancellation 2 first order 7
+N k step 8 3 1 supports after cancellation 4 first order 14
+N k step 8 4 1 supports after cancellation 10 first order 21
+N k step 8 2 2 supports after cancellation 2 first order 6
+N k step 8 2 3 supports after cancellation 2 first order 5
+N k step 16 2 2 supports after cancellation 2 first order 14
+N k step 16 3 1 supports after cancellation 4 first order 30

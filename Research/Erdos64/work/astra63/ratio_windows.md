@@ -415,3 +415,43 @@ core, even when this is inside an unused parallel alternative.
 The contradiction proves the claimed ratio version. This does
 not give a prescribed exponent on a polynomial span matching
 or a numerical bound on the unrestricted logical circumference.
+
+
+## 6. A stronger scale comparison
+
+Fix \(0<\zeta<1\). In §1 one may replace the k hypothesis by
+\[
+    k(d)\le C(\log m)^C\,m\,2^{-(\log_2 d)^\zeta}               \tag{3}
+\]
+for fixed C, provided the scales satisfy
+\[
+   0<a_{i+1}<\zeta a_i/4,\quad
+   0<a_*<\zeta a_A/4,\quad 0<a_{**}<\zeta a_*/4 .
+\]
+Here A can remain unchanged. In particular at the stop of §5,
+for any fixed \(\zeta>0\) however small, at least one such
+scale has a **bare** disjoint return matching larger than
+\(m\,2^{-(\log_2 d)^\zeta}\).
+
+Here are the substitutions to verify the rates. For each of
+these scales put \(Z(d)=2^{(\log_2 d)^\zeta/4}\), which
+dominates every fixed power of \(\log m\). If d is immediately
+followed by e, then \(\log^2 e=o(\log Z(d))\). At the D-cut in
+§2 one can use \(m/Z(D)\) for both the damage and the label
+count by (3) and the end-strip calculation. In §3 use
+\(N'\sim n/Z(D)^{1/16}\) and small-label pieces of
+\(Z(D)^{1/8}\) sites, so the low-price coordinate test now
+has \(\Omega_g(\log Z(D))\) levels. The losses
+\(O(\log^2 r)\) still fit, and the older label charges are
+at most \(O(m\log m/Z(D))\). All true large-price bounds
+in powers of n are unchanged.
+
+In the local structure proof the total earlier mark count a
+is \(O_G(m\log^{O(1)}m/Z(r))\), giving \(aLL'=o(m)\).
+The terms \(O_G((1+L')(k(L)+h)\log^{O(1)}m)\) are \(o(m)\)
+by \(\log L'=o(\log Z(L))\). The auxiliary terminal count
+is at most \(m/Z(L')\). Finally §4 uses \(K=L^{10}\) and
+\(U=\sqrt{Z(r)}\) in tiered service, so
+\((\log K)^2=o(\log U)\) as required. The high terminal
+caps still have the same fixed exponent improvement.
+No uniformity of \(c_\alpha\) in \(\alpha\to0\) was used.

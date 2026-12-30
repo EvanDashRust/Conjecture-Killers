@@ -1,0 +1,5 @@
+exact size and weight tests k=100..1200 passed
+character shift tests 8148
+small divided-batch fill tests 8291
+small adaptive residue trials 15
+nested physical returns 400 with coincident contacts 257

@@ -1,0 +1,6 @@
+polar tests in both orientations and all trims 122880
+L 0 A 1 matching 3192 only triangle 96
+L 0 A 3 matching 3192 only triangle 96
+L 14 A 2 matching 270 only triangle 0
+L 14 A 6 matching 90 only triangle 0
+L 15 A 3 matching 1728 only triangle 0

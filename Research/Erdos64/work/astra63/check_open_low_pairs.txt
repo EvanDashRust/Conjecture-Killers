@@ -1,0 +1,2 @@
+two independent groups, ordered cases with a perfect matching 15552
+two-color triangle checks 162 complementary-edge agreements 36

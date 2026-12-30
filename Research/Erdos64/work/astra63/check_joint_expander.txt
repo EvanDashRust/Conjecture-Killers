@@ -1,0 +1,5 @@
+arc alternatives 3800
+blocked configurations 2960
+dyadic rung closures 10
+paired prices 5500
+two-step rungs 2036

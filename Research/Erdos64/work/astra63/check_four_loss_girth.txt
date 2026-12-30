@@ -1,0 +1,7 @@
+orientation 0 nonempty incidence states 28671
+orientation 1 nonempty incidence states 28671
+base biconnectivity, three completions, seven paired positions, nine-type order, 16 scalar states passed
+both port pairs closed in both orientations in the base and each amplification
+m 2 vertices 100 edges 149 all eight normalizations and seven type counts passed
+m 6 vertices 268 edges 401 all eight normalizations and seven type counts passed
+m 12 vertices 520 edges 779 all eight normalizations and seven type counts passed

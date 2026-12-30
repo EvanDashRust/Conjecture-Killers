@@ -1,0 +1,4 @@
+intervals, short-end exchanges, hub-gap placements (33084, 202, 24723)
+entropy samples and distinct assigned scales (3000, 601516)
+crossing margin samples 5000
+finite checks only; no limit theorem or physical graph is certified

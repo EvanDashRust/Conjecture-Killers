@@ -1,0 +1,5 @@
+outermost partner selections 67254
+slot configurations 186989
+shadow simulations, continuations, binary moves (5000, 102441, 3758101)
+reserve inequalities 20000
+finite checks only; no proof of growth bounds or full graph hypotheses

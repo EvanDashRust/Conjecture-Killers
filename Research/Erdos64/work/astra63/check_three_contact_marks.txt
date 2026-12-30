@@ -1,0 +1,4 @@
+prism mark tests by repeated contact and good pair count [((False, 3), 918), ((True, 3), 918)]
+marked systems with high repeated entry [(('bridge', 2), 1), (('bridge', 3), 100), (('joined', 2), 1), (('joined', 3), 100), (('leaf', 2), 1), (('leaf', 3), 100)]
+wheel good pairs ['yz']
+cut-side counterexample good pairs ['xy']

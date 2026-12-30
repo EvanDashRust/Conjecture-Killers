@@ -1,0 +1,5 @@
+exact binary expansion {'blocks': 1749, 'unique offers': 12549, 'route choices': 13021, 'unused branches': 39584, 'multiple offers': 944}
+two-port ancestry {'cut tests': 992, 'failed center flags': 1630, 'survivors': 206}
+resource thinning {'matchings': 764, 'needed mate exclusions': 2286}
+stationary windows 1524 {'matching collisions': 497, 'assignments': 100, 'forced branch steps': 76}
+deficit fraction bound 1/64

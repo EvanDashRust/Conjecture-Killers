@@ -1,0 +1,7 @@
+weighted length-eight windows 84
+mark tests 480
+forced_at_branch 1464
+shifted_hits 6527
+two_prices 221
+windows_tested 22392
+power and mirror arithmetic 305056

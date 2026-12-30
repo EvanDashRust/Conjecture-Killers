@@ -1,0 +1,2 @@
+admissible terminal pairs 4615 with triangles 4429 with squares 4479
+endpoint scale checks 54

@@ -1,0 +1,16 @@
+Pass 577 authored JavaScript controls, hosted JS. All assertions passed; reproduce node check_pass_577.js. Tests exact square-free through graphs and labeled tree geometry, not physical counterexamples or upstream one-defect theorem.
+{
+  "networks": 500,
+  "parallelNetworks": 434,
+  "totalBivalents": 9687,
+  "maxNetworkOrder": 34,
+  "randomGraphs": 2400,
+  "exactRandom": 18,
+  "trees": 18247,
+  "markedSubsets": 1720408,
+  "validPowerSets": 262672,
+  "centerCases": 211823,
+  "leafCases": 50849,
+  "guardCases": 36150,
+  "pendantChecks": 638716
+}

@@ -1,0 +1,11 @@
+{
+  "controls": {
+    "networks": 10000,
+    "unusedAlternatives": 17657,
+    "rootedPieces": 35314,
+    "retainedFullInterior": 17657,
+    "bivalentLowerBound": 17657,
+    "crossingFailures": 0
+  },
+  "status": "All exact-window containment and degree assertions passed. Written conditional transfer, no absolute ceiling."
+}

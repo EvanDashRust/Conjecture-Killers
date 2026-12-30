@@ -1,0 +1,5 @@
+bridge endpoint words 6561
+tree leaf words 256
+cycle colorings 790490 parity exceptions 4
+first hits including shared entry 10350
+cross-class interior joins 579496

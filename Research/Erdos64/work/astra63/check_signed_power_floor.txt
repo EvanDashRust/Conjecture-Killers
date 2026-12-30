@@ -1,0 +1,2 @@
+signed power pairs: 187353
+actual-two crossing tests: 65536

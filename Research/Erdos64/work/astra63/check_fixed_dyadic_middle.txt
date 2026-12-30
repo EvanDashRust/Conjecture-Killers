@@ -1,0 +1,3 @@
+Rooted separators and fans 7551
+Fans using a changed y-leg 6146
+Remaining starts under binary-label cuts 123

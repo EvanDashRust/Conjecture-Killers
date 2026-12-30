@@ -1,0 +1,10 @@
+{
+  "donorHits": 60000,
+  "hitParityTests": 31299,
+  "conflictSystems": 2000,
+  "retainedHits": 16532,
+  "greedySystems": 2200,
+  "selectedIntervals": 8821,
+  "blockedOrigins": 124921,
+  "projectionMargins": 60000
+}

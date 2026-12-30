@@ -1,0 +1,5 @@
+Asymmetric band {"overlap":false,"cat":29,"calls":24815,"sizes":{"1":17,"2":11,"3":1},"count":{"bases":21,"direct":357,"cycles":156,"paths":324,"final":110,"degree":110,"conn":0,"surv":0},"samples":[]}
+Asymmetric band {"overlap":true,"cat":2,"calls":411,"sizes":{"1":2},"count":{"bases":3,"direct":30,"cycles":7,"paths":14,"final":14,"degree":14,"conn":0,"surv":0},"samples":[]}
+Even intrinsic band {"overlap":false,"cat":77,"count":{"comp":42,"direct":553,"cycleReject":916,"pathReject":678,"final":134,"degree":134,"conn":0,"surv":0},"samples":[]}
+Even intrinsic band {"overlap":true,"cat":5,"count":{"comp":6,"direct":41,"cycleReject":22,"pathReject":25,"final":16,"degree":15,"conn":0,"surv":1},"samples":[{"lim":5,"chosen":[],"adj":[[[3,1],[4,1],[1,2],[2,2]],[[3,1],[0,2],[2,2]],[[4,1],[0,2],[1,2]],[[0,1],[1,1]],[[0,1],[2,1]]]}]}
+Two-band admissible price-column inequalities 20; opposite-end pairs 2,2;3,5;4,4;4,5;5,5

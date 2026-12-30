@@ -1,0 +1,18 @@
+Phase/role triples: 16; one two-component cross passage always costs >=9.
+Shared-price cycle fixtures 288; power-free stars 277; private two-component route checks 554.
+Finite band cap {"C":5,"c":14,"L":35,"b":40,"W":35,"k":5,"D":408980,"decimalDigits":208,"leading":"429513295604"}
+Finite band cap {"C":6,"c":16,"L":40,"b":45,"W":40,"k":5,"D":657690,"decimalDigits":245,"leading":"227453183800"}
+Finite band cap {"C":7,"c":18,"L":45,"b":50,"W":45,"k":5,"D":1005725,"decimalDigits":283,"leading":"130774947255"}
+Finite band cap {"C":8,"c":20,"L":50,"b":55,"W":50,"k":5,"D":1476585,"decimalDigits":321,"leading":"633052195589"}
+Finite band cap {"C":9,"c":22,"L":55,"b":60,"W":55,"k":5,"D":2096270,"decimalDigits":361,"leading":"210131659573"}
+Odd cap-nine triple cases 8; exact-3/3/6 residual phase patterns 2; connected-piece bridge checks 32.
+Symbolic cycles q2thin ["10,-2,-2,0","2,0,2,0","2,2,0,0","6,0,0,0","8,-2,0,0","8,0,-2,0"]
+Symbolic cycles q2evenTriangle ["10,-2,-2,0","2,0,2,0","2,2,0,0","4,0,2,0","6,0,-2,0","6,0,0,0","8,-2,-2,0","8,-2,0,0","8,0,-2,0"]
+Symbolic cycles q2mixedTriangle ["10,-2,-2,0","2,0,2,0","2,2,0,0","4,0,-2,0","4,0,2,0","6,-2,-2,0","6,0,0,0","8,-2,0,0","8,0,-2,0"]
+Symbolic cycles q2mixedK33 ["2,0,2,0","2,2,0,0","4,0,2,0","6,0,-2,0","6,0,0,0","8,-2,-2,0","8,-2,0,0"]
+Symbolic cycles q2mixedK33plus ["2,0,2,0","2,2,0,0","4,0,2,0","6,0,-2,0","6,0,0,0","6,0,2,0","8,-2,-2,0","8,-2,0,0"]
+Symbolic cycles q3 ["10,-2,-2,0","2,0,2,0","2,2,0,0","2,2,0,2","4,0,0,2","6,-2,0,-2","6,0,0,0","8,-2,-2,-2","8,-2,0,0","8,0,-2,0"]
+Symbolic cycle union ["10,-2,-2,0","2,0,2,0","2,2,0,0","2,2,0,2","4,0,-2,0","4,0,0,2","4,0,2,0","6,-2,-2,0","6,-2,0,-2","6,0,-2,0","6,0,0,0","6,0,2,0","8,-2,-2,-2","8,-2,-2,0","8,-2,0,0","8,0,-2,0"]
+Exact SP edge bound L=1..16 1,2,6,7,16,18,36,37,76,78,156,160,316,324,636,637
+Exact core bound g=8 418,185,262,146,305,191
+Exact core bound g=16 83644,3197,11906,2328,12579,6821

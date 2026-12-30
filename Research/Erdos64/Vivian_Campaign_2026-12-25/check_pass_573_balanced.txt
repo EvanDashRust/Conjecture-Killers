@@ -1,0 +1,10 @@
+Pass 573 balanced-bank authored JavaScript controls, hosted JS. All assertions passed. Reproduce with node check_pass_573_balanced.js. Arithmetic degree-accounting controls only, not physical body enumeration.
+{
+  "banks": 500,
+  "raw": 18659,
+  "pairSafe": 18407,
+  "balanced": 9515,
+  "subsetChecks": 389561,
+  "positiveRoles": 395533,
+  "zeroRoles": 383589
+}

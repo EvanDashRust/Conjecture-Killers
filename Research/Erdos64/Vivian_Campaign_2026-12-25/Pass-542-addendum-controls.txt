@@ -1,0 +1,3 @@
+Pass 542 addendum self-authored integer controls.
+{"cases":99851,"result":"PASS"}
+Arithmetic only.

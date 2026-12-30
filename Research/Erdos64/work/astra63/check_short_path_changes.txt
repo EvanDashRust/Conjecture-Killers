@@ -1,0 +1,9 @@
+both signs 52540
+families 125820
+negative available 111700
+nested 42
+opposite parities 49382
+repeated right 40772
+short-bin rises 28412
+sub-half-modulus pairs 3585
+tripods 2025

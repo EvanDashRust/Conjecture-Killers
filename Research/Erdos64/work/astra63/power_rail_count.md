@@ -1,6 +1,6 @@
 # Linearly many actual lengths across two rails with unequal power prices
 
-30 December 2026 UTC. Written extension of [Chen, Hao and Shan, Lemma 2.1](https://arxiv.org/pdf/2612.39949#page=4). We use their two order lemmas, division into four successive regions and the induction via addition of length sets. The unequal prices need a different separation argument for the two-ended traversal. The result counts real simple paths, without taking any sumset of their final prices. It has no graph-order comparison and no maximum price.
+30 December 2026 UTC. Independent proof of the [earlier unequal-power theorem](power_rails.md), with a three-term signature in §4, coefficient \(10^{-14}\) and an explicit application to complementary prices. The original property (1) is the same. Both proofs extend [Chen, Hao and Shan, Lemma 2.1](https://arxiv.org/pdf/2612.39949#page=4). We use their two order lemmas, division into four successive regions and the induction via addition of length sets. The unequal prices need a different separation argument for the two-ended traversal. The earlier four-term argument and [shared-arm variant](shared_power_rails.md) remain applicable. The result counts real simple paths, without taking any sumset of their final prices. It has no graph-order comparison and no maximum price.
 
 ## 1. Statement and the only pair test
 

@@ -1,6 +1,6 @@
 # From one cut to linear cardinality at a longest path
 
-30 December 2026 UTC. Written use of [unequal power rungs](power_rail_count.md) and the residue argument of [Chen, Hao and Shan, §2.3](https://arxiv.org/pdf/2612.39949#page=6). The main bound concerns the **ordinary** menu, before any addition of sets. It applies at actual finite orders. We give a consequence without any cap on the size or degree of a two-contact restoration. A many-contact component can still obstruct the inference for a general graph.
+30 December 2026 UTC. Written use of [unequal power rungs](power_rail_count.md) and the residue argument of [Chen, Hao and Shan, §2.3](https://arxiv.org/pdf/2612.39949#page=6). The common-price case also follows from [the earlier volume estimate](volume_spectrum.md#two-ways-to-pay-for-marked-positions). The main bound concerns the **ordinary** menu, before any addition of sets. It applies at actual finite orders. We give a consequence without any cap on the size or degree of a two-contact restoration. A many-contact component can still obstruct the inference for a general graph.
 
 ## 1. Two kinds of private ears
 

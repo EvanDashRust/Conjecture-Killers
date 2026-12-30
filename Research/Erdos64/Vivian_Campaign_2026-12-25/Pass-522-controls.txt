@@ -1,0 +1,2 @@
+{"mass":9979,"rankPairs":5000,"kernels":1500,"damages":63425,"resuppressions":11811,"lossMax":2.1176470588235294,"circuits":11089,"maxLift":19,"sourceEdges":188808,"physicalFixtures":800,"physicalCycles":5276,"cutoffChecks":800,"densityProfiles":1500}
+Synthetic mass, resuppression, true physical cycles and cutoff controls passed. No unrestricted graph theorem or dyadic-free fixture claim.

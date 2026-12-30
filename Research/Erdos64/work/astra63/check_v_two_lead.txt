@@ -1,0 +1,6 @@
+price pairs and opposite six-cycle arcs 110224
+unexcluded consecutive triples ['DWE', 'EWD', 'EWE']
+physical turns 4096
+residue batches 480
+four-position extremal tests 7065
+fair-choice tests 2430

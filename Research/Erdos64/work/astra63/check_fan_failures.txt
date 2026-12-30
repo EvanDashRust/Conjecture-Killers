@@ -1,0 +1,4 @@
+triple connector patterns 32
+surviving low pairs checked for phase 1175
+two-extrema tests 1097907
+spacings 19872 literal image collisions 190

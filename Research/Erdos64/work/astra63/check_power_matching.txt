@@ -1,0 +1,13 @@
+tips 4 gap 1 matchings with prices 1 valid 0 crossing triples 0 largest n*g/M 0
+tips 4 gap 3 matchings with prices 21 valid 6 crossing triples 0 largest n*g/M 1.0
+tips 4 gap 9 matchings with prices 61 valid 56 crossing triples 0 largest n*g/M 1.0
+tips 4 gap 35 matchings with prices 75 valid 75 crossing triples 0 largest n*g/M 1.0
+tips 6 gap 1 matchings with prices 21 valid 0 crossing triples 0 largest n*g/M 0
+tips 6 gap 3 matchings with prices 436 valid 60 crossing triples 7 largest n*g/M 1.0
+tips 6 gap 9 matchings with prices 1529 valid 1207 crossing triples 81 largest n*g/M 1.0
+tips 6 gap 35 matchings with prices 1875 valid 1875 crossing triples 125 largest n*g/M 1.0
+tips 8 gap 1 matchings with prices 484 valid 0 crossing triples 0 largest n*g/M 0
+tips 8 gap 3 matchings with prices 13804 valid 960 crossing triples 259 largest n*g/M 1.0
+tips 8 gap 9 matchings with prices 53576 valid 34157 crossing triples 8172 largest n*g/M 1.0
+tips 8 gap 35 matchings with prices 65625 valid 65625 crossing triples 17500 largest n*g/M 1.0
+verified helper-chain lengths 159

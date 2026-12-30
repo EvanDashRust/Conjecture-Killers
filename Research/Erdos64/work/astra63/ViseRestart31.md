@@ -1,6 +1,6 @@
 # Operation Vise · restart 31
 
-30 December 2026 UTC at 08:51. **No unrestricted solution yet.** Read the [frontier](ViseFrontier.md) for quantitative statements and [restart 30](ViseRestart30.md) for the earlier sequence of results. Work on research/erdos64-astra63. Main integrated through [Vivian 533](https://github.com/EvanDashRust/Conjecture-Killers/blob/42175109/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-533.md) at 42175109. Fetch before proceeding and preserve other worktrees. The Eastern and Clarence tips are recorded on the frontier. All new theoretical arguments are written proofs using the indicated dependencies. Arithmetic receipts are standalone checks, with no claim of complete formal verification.
+30 December 2026 UTC at 08:59. **No unrestricted solution yet.** Read the [frontier](ViseFrontier.md) for quantitative statements and [restart 30](ViseRestart30.md) for the earlier sequence of results. Work on research/erdos64-astra63. Main integrated through [Vivian 534](https://github.com/EvanDashRust/Conjecture-Killers/blob/063e3398/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-534.md) at 063e3398. Fetch before proceeding and preserve other worktrees. The Eastern and Clarence tips are recorded on the frontier. All new theoretical arguments are written proofs using the indicated dependencies. Arithmetic receipts are standalone checks, with no claim of complete formal verification.
 
 ## Comparisons
 
@@ -21,6 +21,8 @@
 8. [Linear counts at a full path](power_ear_count.md) dispense with an arity bound for two-foot attachments. Apply [width descent](hereditary_width.md) and [hereditary fans](hereditary_fans.md) to avoid retrying an identical fan geometry at every descendant of a long failure. [Pass 532](https://github.com/EvanDashRust/Conjecture-Killers/blob/608bfd80/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-532.md) brings sparse power arms and bounded conflicts into the adaptive packing test. Its last three-port case needs special treatment.
 
 9. [Component multiplicity](contact_linear.md) gives \(m\le C(z+1+D(k-1))\), D counting different components at any one site of a longest path, k counting ordinary lengths. [Short path changes](short_path_changes.md) now handle the weak three-port case of [Vivian 533](https://github.com/EvanDashRust/Conjecture-Killers/blob/42175109/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-533.md) with logarithmic menu charge, no other volume term and no remaining cross-rail groups in a formal concatenation. Be precise about which root-to-root lengths are counted. Use only the actual rails in physical cycles.
+
+10. [Automatic extraction after any deletion](automatic_service.md) removes the supplied branch premise at longest paths. [Sparse menus without deletion](sparse_short_demand.md) cost exponentially many short members per component in the inverse density. The [power matching theorem](power_matching.md) gives a linear transversal plus a linear number of exceptional components for all proper power contacts. [Repeated endpoints](repeated_power_rank.md) still allow a logarithmic loss. The old results [ordinary count](ordinary_log.md), [grouped tripods](grouped_tripods.md) and [power rails](power_rails.md) should be checked before starting any new contact count.
 
 ## Priority
 

@@ -1,0 +1,7 @@
+common feet 14262
+exact 15008
+interlacing 85787
+marked cases 1088
+priced bin circuits 117712
+service totals 8188
+tripod identities 1331

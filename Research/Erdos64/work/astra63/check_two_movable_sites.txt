@@ -1,0 +1,3 @@
+Parallel exceptions through total length 512 [(2, 1, [1]), (4, 2, [2])]
+Peripheral patterns through length 15 143 with available sites 28
+Even logical arc tests 351050

@@ -22,6 +22,8 @@ The order-divergence premise is important. A large old score alone may be suppli
 
 ## Finite controls and a question
 
+**Update.** [Two movable sites](two_movable_sites.md) now gives a written proof under the strict order hypothesis and requires **two** exclusive y contacts in each nonbridge block of the isolated side. The numerical controls below are independent of the proof.
+
 [NetworkX controls](check_bare_gate_marks.py) and [receipt](check_bare_gate_marks.txt) check the bridge bound on 47,583 rooted patterns on the 435 unlabelled trees of orders two to eleven. For the worst mark count the test marks the required leaves and tries arbitrary subsets of nonroot degree-two sites. Marking the root or branch sites too can only help the count.
 
 An exploratory test also asked whether in a square-free 2-connected graph with at least two bivalents different from the prescribed entrance one always has **two** different movable bivalents. There were no failures in 62 rooted cases in the graph atlas through order seven. This is not used in the proof. In the peripheral-cycle argument, translation at the prescribed distance still propagates from a movable candidate across a translation orbit with one exceptional position removed. The difficulty is an orbit where the exceptional position is the only bivalent, and the separate issue of parallel strands. No general two-choice assertion follows here.

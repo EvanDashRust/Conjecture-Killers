@@ -1,0 +1,53 @@
+{
+  "controls": {
+    "graphs": 1500,
+    "parts": 4681,
+    "removed": 25840,
+    "charged": 56535,
+    "actualBoundary": 33623,
+    "damageChecks": 1500,
+    "inequalities": [
+      [
+        "candidate prune crossing",
+        42,
+        45
+      ],
+      [
+        "selected-buffer failure",
+        21,
+        23
+      ],
+      [
+        "candidate degree mass Markov",
+        -13,
+        -12
+      ],
+      [
+        "support size",
+        4.5,
+        5
+      ],
+      [
+        "forbidden joins prune vs buffer",
+        15.5,
+        17
+      ],
+      [
+        "pruning boundary damage",
+        27,
+        39.5
+      ],
+      [
+        "old support degree damage",
+        -5.5,
+        -5.5
+      ],
+      [
+        "dirty cycle rejection vs available cycles",
+        -1.25,
+        -0.25
+      ]
+    ]
+  },
+  "scope": "Independent finite boundary ledger and exponent slack; anchored arithmetic separately reviewed; no asymptotic or full proof certification."
+}

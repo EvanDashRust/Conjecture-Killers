@@ -1,0 +1,27 @@
+Pass 574 authored synthetic exterior/transport and 2-SAT controls, hosted JavaScript. All assertions passed. Reproduce with node check_pass_574.js. Synthetic raw cores and hypothetical menu inclusions are controls only, not an evaluated real stopped-type catalogue.
+{
+  "mixed": {
+    "exteriors": 206,
+    "cases": 1876,
+    "clean": 752,
+    "loops": 434,
+    "duplicates": 690,
+    "novelLengths": 17,
+    "skipDirect": 34
+  },
+  "swap": {
+    "exteriors": 240,
+    "cases": 480,
+    "clean": 314,
+    "loops": 134,
+    "duplicates": 32,
+    "novelLengths": 14,
+    "twoLeadCases": 240
+  },
+  "clause": {
+    "cases": 800,
+    "assignments": 39680,
+    "unsat": 291,
+    "forest": 400
+  }
+}

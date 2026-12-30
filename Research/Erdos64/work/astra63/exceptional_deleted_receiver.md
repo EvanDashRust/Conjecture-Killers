@@ -1,0 +1,56 @@
+# At most one exceptional receiver per rigid opening
+
+30 December 2026 UTC. A comparison across **different deletions** using Vivian [582 §§4–5](https://github.com/EvanDashRust/Conjecture-Killers/blob/e96cf623/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-582.md) and [583 §1](https://github.com/EvanDashRust/Conjecture-Killers/blob/e96cf623/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-583.md), [narrow decoration supply](narrow_decorations.md), and [linear terminal counting](linear_terminal_unbounded.md). No packing or cycle-order bound on receiver slots is needed. The conclusion controls pair spread in the physical receiver-deleted graph. It does not give switch locations near prescribed starts.
+
+## 1. Definitions and result
+
+Let P be an actual ordinary body of order **strictly below** the [one-defect minimum N](terminal_comparison.md). Its rigid skeleton R is simple and 3-connected including the marker \(a_0b_0\). Every other edge is its actual private slot. For a skeleton vertex y, let \(D_y\) be P with y and every slot incident to y deleted, retaining all other skeleton vertices and all other slots in full. The marker is absent.
+
+Call an actual path family at y eligible for this note if the ends are distinct physical vertices in \(D_y\) and it contains **all** simple paths between them in \(D_y\). Additional genuine paths with the same ends avoiding y may be included. Write b for its maximum length, h for spread (maximum minus minimum) and A for its set of lengths. Say the family sees the whole deletion in either of the following situations.
+
+1. It contains all paths between its ends in the graph obtained from \(D_y\) by restoring one real exterior path between the ports disjoint from P internally. When y is a port, no restoration is required.
+2. Its ends are the two surviving ports. No actual exterior is required in this case.
+
+The whole-deletion condition is automatic at surviving skeleton pairs in Vivian 582 §4 when using all paths in the actual exterior. For arbitrary internal physical ends, one must retain the paths stipulated here. The internal vertices of removed slots are not admitted as endpoints.
+
+There are absolute \(c>0\), \(b_0<\infty\) with the following property. If **any eligible family** at one y satisfies \(b\ge b_0\) and \(h\le cb\), then for **every** other skeleton vertex z, every family seeing the whole deletion there has at least \(cb\) different lengths, includes two consecutive lengths, and has spread at least \(cb\). Indeed at least \(cb\) different surviving y slots can each be used to certify that assertion separately. The witnessing translates of the slot menus need not coincide.
+
+This gives the following conclusions.
+
+* There is at most **one** y with a family seeing the whole deletion, \(b\ge b_0\), and \(h\le cb/2\). This includes arbitrary large b and arbitrary real exterior prices. No comparison of the maxima at two different receivers is assumed.
+* In an opening with sufficiently many logical sites, the exception is unique if it exists even without the cutoff \(b\ge b_0\). The logical-order threshold in that assertion uses [partial slot loss](marked_slot_loss.md) and is unevaluated.
+* If a long eligible family of small relative spread exists at y, then every whole-deletion family at a different receiver has a **linear number in the first length scale b** of ordinary lengths, even if its own maximum is much larger. No simultaneous use of those possibilities on a circuit is claimed.
+
+## 2. From a narrow pair to many expensive y slots
+
+For an eligible family the paths in \(D_y\) have maximum \(b'\ge b-h\) and spread at most h. Indeed \(D_y\) is connected, and its block tree is a chain. When the marker survives, adding it to this graph for connectivity alone gives a 2-connected graph since \(R-y\) is 2-connected and its slots are through networks. Removing the marker from that augmentation can only leave the block chain between the ports. When the marker does not survive, \(D_y\) itself is 2-connected. These statements include a slot with several blocks. After deletion of an internal slot site, every remaining site there still reaches at least one surviving contact by its position on a through path.
+
+Use the actual through graph between the chosen ends in \(D_y\). As in Pass 583, at most two of its internal sites have lost incidences to omitted blocks at the ends of the chain. Mark them and any surviving original deficient poles, at most four sites total. Every other internal bivalent is at the base of an original y slot. Each such base may use its full actual slot privately as a decoration to y. Nothing is restored at a deleted neighbor other than y. Apply [narrow decoration supply §1](narrow_decorations.md#1-the-statement) on this physical through graph. With h at most a sufficiently small absolute multiple of b and b large enough, \(h+4\) is below the required fraction of \(b'\). We get at least \(\rho b\) actual y slots of maximum at least \(\rho b\), with \(\rho>0\) absolute. This step did not use the exterior marker in a price calculation.
+
+## 3. Transfer a full menu through a different deletion
+
+Fix z different from y. At most one of the supplied slots is incident with z, by simplicity. At most two more contain one of the new prescribed physical ends in their open interiors. For each remaining supplied slot e separately there is a genuine path in the new family traversing it. In the first whole-deletion case the restored graph is 2-connected, so a path between the two prescribed ends can be chosen through any given edge in e. This follows by a pair of disjoint approaches to the ends of the edge, allowing trivial links. In the second case use that every edge in the chain is on a path between the ports. The open slot meets the rest only at its two contacts, so such a path takes a complete passage, including when a prescribed end is a contact. Holding the remainder fixed gives a translate of the **entire** terminal menu of e among the new lengths.
+
+Each such slot has linear cardinality in its true maximum by [linear terminal counting §1](linear_terminal_unbounded.md#1-statement), since at most two vertices have degree below three. A sufficiently expensive such slot also has a consecutive pair by the [ordinary block decomposition](general_pole_geometry.md#physical-bodies-and-decomposition) and the [unit theorem](unit_passage.md). Take c small enough and \(b_0\) large enough to give all the claims in §1, including the count after losing three slots.
+
+If two long exceptional families existed at different receivers, start at the one with larger b. Its transfer contradicts the spread bound on the other. If one has maximum below \(b_0\), either the larger maximum is at least \(b_0\) and the same argument works, or both are below \(b_0\). In the latter case every real slot except at most five has maximum at most \(b_0\). Indeed use the same traversal argument in the two whole deletions. Only the edge between the receivers and the slots containing any of the four prescribed ends in their interiors could escape both tests. Omit those slots and mark their endpoints and the two marker poles. The partial graph with full remaining slots satisfies [marked slot loss](marked_slot_loss.md) at \(J=\lceil b_0\rceil,\delta=1\). All unmarked stars coincide with the 3-connected host, the physical subgraph has order below N, and the interval condition above J is vacuous. Thus the skeleton order is bounded by \(13 B(J,1)\). This proves the small-price assertion.
+
+## 4. Absolute spread on the scale of any lifted circuit
+
+Now use whole-deletion families of the **first** kind. Assume an actual marker return is available whenever needed. Fix a simple logical circuit in the opening not using the marker, choose any physical realization, and write L for its length in edges. One can in particular take independently the slot maxima along that circuit. For all sufficiently large L, there is a set of at most **two adjacent skeleton vertices on that circuit** such that at every other receiver every such family has
+\[
+                                  h\ge c_1 L
+\]
+for an absolute \(c_1>0\). The exceptional set can include one vertex or be empty. If there are two actual exceptions at this threshold, every circuit with a lift of length at least L must contain their common edge.
+
+Use the expanded 2-connected graph after each deletion, including its real exterior path if needed. Call a vertex short if some such deletion realization has circumference below \(L/3\). Only sites on the fixed logical circuit can be short. Two nonconsecutive short sites y,z are impossible. Indeed in \(R-\{y,z\}\) the two open arcs can be connected by a path, trimmed to their last and first hits. This gives a genuine ear between the arcs, allowing the exterior marker return if the connecting path needs it. Of the two original arcs between the ear tips, the longer **in the chosen physical prices** has length at least \(L/2\). It avoids y or z. With the ear it produces a cycle of at least that length in the corresponding deletion for any choice of marker return. The slots are private. A triangle has no nonconsecutive pairs, but a slot of price at least \(L/3\) survives at the third vertex and can be used on a cycle there by 2-connectivity. Thus at most two adjacent sites are short in all cases.
+
+For a nonshort vertex the maximum b is at least \(L/6\), by linking the prescribed ends to distinct hits on a cycle of length at least \(L/3\) and using the longer arc. If any family at such a vertex has spread less than \(cL/12\), apply §1 there. At every other vertex spread is then at least \(cL/6\), including short ones. Otherwise all exceptions at threshold \(c_1=c/12\) are short. This proves the assertion, including its application to every circuit whose own threshold is at least the one under consideration.
+
+Even at those two adjacent sites there is a secondary bound in logical units. Write m for the number of logical edges of the chosen circuit. Each deletion has a path of length at least \(m-2\), dropping the lost vertex and its two incident slots when necessary. Its circumference is at least \(\sqrt{m-2}\) by the [vine bound](vine_triples.md#a-vine-and-the-path-intervals-it-omits). Thus except possibly at the one relative exception of §1, spread is at least \(c\sqrt{m-2}/4\) at large m. No similar estimate in \(\sqrt L\) is inferred when one deleted slot supplies most of L.
+
+## 5. Scope
+
+A spread bound concerns the difference between two genuine prices. It is weaker than a long consecutive interval. The menu transferred in §3 need not be near the lower end of the receiving pair's range. In particular the argument does not show a switch on an old maximizing path or license use of an incoming marker as a unit. It leaves the single-deletion narrow case and the issue of simultaneous utilization when all relevant pair menus have large spread.
+
+[Finite checks](check_exceptional_deleted_receiver.py) and [receipt](check_exceptional_deleted_receiver.txt) test the two path-coverage rules, exceptional contacts and weighted circuit geometry. The regional theorem and the physical narrow-supply input require their own proofs.

@@ -1,0 +1,10 @@
+Three-connected atlas skeletons 157
+marker-free pairs 759
+pairs 1832
+short sites 0 28740
+short sites 1 8034
+short sites 2 4925
+simple routes 24934
+subdivided endpoints 2928
+translations 17647
+weighted openings 471

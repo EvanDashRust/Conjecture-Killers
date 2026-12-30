@@ -1,0 +1,5 @@
+tested price thresholds 690
+alpha, h, log2 test price [('1/8', 17, 430), ('1/9', 17, 436), ('1/21', 19, 527), ('1/40', 20, 590), ('1/57', 21, 638), ('1/128', 22, 717), ('1/2048', 26, 1046), ('1/65537', 32, 1594), ('1/1000000000', 47, 3645)]
+physical pair inequalities 5060
+first-hit placements 6673
+power-image tests 19060

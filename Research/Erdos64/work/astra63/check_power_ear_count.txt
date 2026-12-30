@@ -1,0 +1,7 @@
+cut growth 203
+cut one coset 625
+fixed 10785
+longer path 3364
+mixed 553
+residue growth 744
+residue one coset 3225

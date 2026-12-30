@@ -1,0 +1,3 @@
+Local cycle-forest fixtures 1600; priced private middles 3087; simultaneous replacements 3087; branching centers 1290.
+Grouped Menger fixtures 1600; extracted vertex-disjoint paths 3979; cut bins 3702; trivial intersections 2362.
+Whole-source quota flow fixtures 1000; extracted paths 2763; omitted source groups 108; trivial target contacts 1615.

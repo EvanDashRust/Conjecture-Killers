@@ -1,0 +1,3 @@
+ordered two-rail traces 16000
+wire residue classes 6
+two parity runs 225

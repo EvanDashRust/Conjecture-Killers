@@ -1,0 +1,2 @@
+light chain residue tests: 2800
+sweep prices and marker parities: 6000

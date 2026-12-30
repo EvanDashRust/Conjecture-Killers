@@ -1,0 +1,22 @@
+Pass 576 authored synthetic graph controls, hosted JavaScript. All assertions passed. Reproduce with node check_pass_576.js. Exterior graph degree conditions and dyadic avoidance for a genuine minimum are not asserted for these structural tests.
+{
+  "hub": {
+    "cases": 800,
+    "foldClean": 120,
+    "loops": 622,
+    "duplicates": 58,
+    "foldNew": 11,
+    "starNew": 1491,
+    "goodCases": 217,
+    "goodBoth": 48,
+    "goodFoldWitnesses": 102,
+    "goodStarWitnesses": 48
+  },
+  "trim": {
+    "cases": 180,
+    "sharedNeighbor": 60,
+    "toReceiver": 36,
+    "trimmedPaths": 504,
+    "adjacentCut": 180
+  }
+}

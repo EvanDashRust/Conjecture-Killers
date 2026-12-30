@@ -1,0 +1,39 @@
+24 1 two (0, 0) four (6, 0)
+24 2 two (0, 0) four (0, 0)
+  obstruction {'four stars': 285}
+24 3 two (0, 0) four (7, 0)
+24 4 two (0, 0) four (9, 0)
+26 1 two (0, 0) four (12, 0)
+26 2 two (0, 0) four (11, 0)
+26 3 two (0, 1) four (6, 4)
+26 4 two (0, 6) four (3, 6)
+26 5 two (0, 0) four (9, 0)
+26 6 two (0, 0) four (12, 0)
+26 7 two (0, 1) four (7, 4)
+26 8 two (0, 0) four (5, 0)
+26 9 two (0, 0) four (2, 2)
+26 10 two (0, 3) four (2, 3)
+26 11 two (0, 0) four (7, 0)
+26 12 two (0, 6) four (6, 9)
+26 13 two (0, 0) four (3, 0)
+26 14 two (0, 0) four (4, 0)
+26 15 two (1, 0) four (6, 0)
+26 16 two (0, 0) four (8, 3)
+26 17 two (0, 0) four (4, 0)
+26 18 two (0, 0) four (8, 0)
+26 19 two (0, 3) four (3, 0)
+26 20 two (0, 1) four (9, 0)
+26 21 two (0, 0) four (1, 0)
+26 22 two (0, 0) four (0, 0)
+  obstruction {'four stars': 656, 'five stars': 6030, 'four pairwise': 36, 'five midpoint': 8, 'four live': 2}
+26 23 two (0, 6) four (2, 0)
+K4 local tests by (demands, fails) [((0, False), 81), ((1, False), 486), ((2, False), 1215), ((3, False), 1620), ((4, False), 1215), ((5, False), 432), ((5, True), 54), ((6, True), 81)]
+Petersen all orientations, smaller short-F demand count [(1, 14976), (2, 28944), (3, 13644), (4, 1467), (5, 18)]
+Petersen minimum demands [(1, 24), (2, 18), (4, 6)]
+78 counts (two, four) ((0, 0), (0, 0)) orientations 12
+78 counts (two, four) ((0, 0), (0, 2)) orientations 6
+78 counts (two, four) ((0, 0), (0, 3)) orientations 12
+78 counts (two, four) ((0, 0), (0, 624)) orientations 6
+78 counts (two, four) ((0, 0), (10, 451)) orientations 12
+Exact price-eight K4 routes checked 288
+Heawood point caps 7 relay incidence counts all two

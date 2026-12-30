@@ -1,0 +1,6 @@
+order, edge rank, angle rank 2 1 0
+order, edge rank, angle rank 3 4 0
+order, edge rank, angle rank 4 38 1
+order, edge rank, angle rank 5 728 26
+order, edge rank, angle rank 6 1768 1768
+triangle triples 4 shared-edge cycles 30

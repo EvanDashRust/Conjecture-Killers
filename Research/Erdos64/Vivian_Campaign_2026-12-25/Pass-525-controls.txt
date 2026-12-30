@@ -1,0 +1,2 @@
+{"localAlgebra":6212,"packingFixtures":400,"components":704,"crossingParents":336,"interiorShort":106,"hubFixtures":681,"projectedCircuits":681,"loopCycles":134,"parallelCycles":299,"forestFixtures":319,"physicalCycleVertices":15724,"absorptionProfiles":3336}
+All synthetic local packing, error absorption and physical hub-cycle tests passed. No dyadic-free fixture or unrestricted proof asserted.

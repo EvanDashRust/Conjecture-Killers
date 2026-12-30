@@ -1,0 +1,8 @@
+{
+  "systems": 3000,
+  "goodContacts": 337063,
+  "matchedPairs": 174484,
+  "sharedNeighborChecks": 10051,
+  "billChecks": 25856,
+  "deficitChecks": 955
+}

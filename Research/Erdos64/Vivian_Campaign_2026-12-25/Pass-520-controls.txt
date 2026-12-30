@@ -1,0 +1,2 @@
+{"relations":46305,"preferredRoots":182547,"blockFixtures":300,"stepPairs":600,"treeShapes":33,"essentialProfiles":998,"rankProfiles":200,"packingFixtures":500,"farTips":6352,"retainedFar":785,"cyclesInspected":896,"localWalkStates":121045,"nearMenus":1500,"reachableShortenings":162666,"priceCircuits":1000}
+All finite structural/arithmetic controls passed. No actual minimal graph, full local pricing or dyadic-free fixture claim.

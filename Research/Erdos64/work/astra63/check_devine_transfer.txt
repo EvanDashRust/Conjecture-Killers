@@ -1,0 +1,13 @@
+chord and length-two ordinary root counts for N=71, c>=23 (863, 832)
+chord and length-two ordinary root counts for N=79, c>=41 (927, 893)
+bivalents 2 monochrome 0 first numeric profile (168, (0, 1, 83), (0, 1, 83))
+bivalents 2 monochrome 1 first numeric profile (166, (0, 2, 81), (0, 2, 81))
+bivalents 2 monochrome 2 first numeric profile (158, (0, 3, 76), (0, 3, 76))
+bivalents 2 monochrome 3 first numeric profile (148, (0, 4, 70), (0, 4, 70))
+bivalents 2 monochrome 4 first numeric profile (136, (0, 5, 63), (0, 5, 63))
+bivalents 0 monochrome 0 first numeric profile (168, (0, 0, 84), (0, 0, 84))
+bivalents 0 monochrome 1 first numeric profile None
+bivalents 0 monochrome 2 first numeric profile (166, (0, 2, 81), (0, 2, 81))
+bivalents 0 monochrome 3 first numeric profile (164, (0, 0, 81), (0, 6, 77))
+bivalents 0 monochrome 4 first numeric profile (148, (0, 4, 70), (0, 4, 70))
+bivalents 0 monochrome 5 first numeric profile (146, (0, 2, 70), (0, 8, 66))

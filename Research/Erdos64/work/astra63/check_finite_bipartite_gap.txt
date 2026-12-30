@@ -1,0 +1,10 @@
+three pair parities (1, 1, 1)
+ceiling equality checked through N=2000
+deficit 0 lower order 128 profiles [(64, 64, 0, 0)]
+deficit 1 lower order 128 profiles [(64, 64, 0, 1), (64, 64, 1, 0)]
+deficit 2 lower order 126 profiles [(63, 63, 1, 1)]
+deficit 3 lower order 125 profiles [(62, 63, 0, 3)]
+deficit 4 lower order 123 profiles [(61, 62, 0, 4)]
+deficit 5 lower order 123 profiles [(61, 62, 0, 5), (61, 62, 1, 4)]
+deficit 6 lower order 122 profiles [(60, 62, 0, 6), (61, 61, 3, 3)]
+deficit 7 lower order 120 profiles [(59, 61, 0, 7)]

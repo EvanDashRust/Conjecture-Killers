@@ -1,0 +1,11 @@
+{
+  "controls": {
+    "connectedBare": 5626,
+    "leafCases": 4803,
+    "cyclicCases": 823,
+    "options": 2100,
+    "longCostBound": 823,
+    "bad": 0
+  },
+  "status": "All sampled local geometric assertions pass. Written activation, not unrestricted ceiling."
+}

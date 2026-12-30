@@ -1,0 +1,4 @@
+Subset error budgets 40000; weighted exceptional length tests 2000
+Private rank-one physical regions 2542; distinct-boundary longer-arc routes 2542
+Two-contact end trimming, longer-arc simple path: 500 fixtures.
+Controls passed. Fixtures test geometry/algebra only, not dyadic-free minimal graphs.

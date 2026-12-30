@@ -1,0 +1,3 @@
+{"fixtures":1000,"nonzeroMasks":5015,"packing":1222,"cover":1286}
+{"trees":10000}
+{"params":5000,"buffers":5000}

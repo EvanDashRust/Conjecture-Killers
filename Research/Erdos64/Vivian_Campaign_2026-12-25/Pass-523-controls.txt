@@ -1,0 +1,3 @@
+{"massProfiles":2165,"farLedger":10000,"shorteningProfiles":2600,"fullRanges":2080,"evenRanges":520,"unitRanges":780,"reserveOddRanges":1300,"shorteningTargets":440358,"dyadicTurnProfiles":131086,"pentagonPhysical":1000,"pentagonFactor2":55,"pentagonFactor4":945,"mixedPhysical":600,"physicalVertices":134032}
+All synthetic price, parity and genuine physical lift controls passed. No universal pentagon supply or unrestricted proof asserted.
+Mixed non-T menu profiles: 7698; two single-exception holes independently checked.

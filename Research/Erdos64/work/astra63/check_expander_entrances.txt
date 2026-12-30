@@ -1,0 +1,4 @@
+zone pairs 19200 nested 706
+unblocked arcs 2890 two-zone fallback 630
+two routed paths in short union 603
+prunings within half budget 154 additional sites 5

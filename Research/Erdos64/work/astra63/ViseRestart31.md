@@ -1,6 +1,6 @@
 # Operation Vise · restart 31
 
-30 December 2026 UTC at 08:00. **No unrestricted solution yet.** Read the [frontier](ViseFrontier.md) for quantitative statements and [restart 30](ViseRestart30.md) for the earlier sequence of results. Work on research/erdos64-astra63. Main integrated through [Vivian 530](https://github.com/EvanDashRust/Conjecture-Killers/blob/58467838/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-530.md) at 58467838. Fetch before proceeding and preserve other worktrees. The Eastern and Clarence tips are recorded on the frontier. All new theoretical arguments are written proofs using the indicated dependencies. Arithmetic receipts are standalone checks, with no claim of complete formal verification.
+30 December 2026 UTC at 08:25. **No unrestricted solution yet.** Read the [frontier](ViseFrontier.md) for quantitative statements and [restart 30](ViseRestart30.md) for the earlier sequence of results. Work on research/erdos64-astra63. Main integrated through [Vivian 531](https://github.com/EvanDashRust/Conjecture-Killers/blob/c6a0d73e/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-531.md) at c6a0d73e. Fetch before proceeding and preserve other worktrees. The Eastern and Clarence tips are recorded on the frontier. All new theoretical arguments are written proofs using the indicated dependencies. Arithmetic receipts are standalone checks, with no claim of complete formal verification.
 
 ## Comparisons
 
@@ -15,6 +15,8 @@
 5. For finite work see [six-type filtering](six_types.md), [matching supply for all seven](matching_supply.md) and [R2 cases](r2_negative.md). [Planted dependences](adjacency_barrier.md), [complete kernel control](complete_adjacency.md) and [arbitrary girth](cubic_entropy.md) obstruct the exact length-two approach even with strong finite exclusions. These examples may be chosen with a larger physical dyadic. They do not pass genuine order minimality.
 
 6. [Capped restorations](capped_decorations.md) allow arbitrary two-lead failures of bounded price or bounded interior circumference. [Simultaneous form](joint_capped_decorations.md) uses the largest ordinary through price for the logarithm. Its exceptional list and that of the failed-arm bound in item 3 may be disjoint. [Vivian 530](https://github.com/EvanDashRust/Conjecture-Killers/blob/58467838/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-530.md) exports a long side to short cycles of one optimum under the separate full-star 3-connected hypothesis. That hypothesis eliminates the two-edge obstruction from the outset.
+
+7. [Two rails with unequal power prices](power_rail_count.md) now give linearly many **actual** path lengths, even with arbitrarily repeated ends on one rail. The estimate also works for variable prices with an available dyadic complement on each private support. Use this across a cut of a longest path, and try to obtain global linear cardinality in true multi-contact components. [Exact one-lead exclusion](exact_one_lead.md) handles off-path bivalents including alternative six-cycles. [Vivian 531](https://github.com/EvanDashRust/Conjecture-Killers/blob/c6a0d73e/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-531.md) uses adaptive fan windows to charge the same short packing with weights.
 
 ## Priority
 

@@ -1,0 +1,9 @@
+admissible 23904
+block-differences 86592
+dyadic-collisions 33792
+negative-exchanges 39858
+neutral-exchanges 9125
+neutral-pairs 858
+ordered-triples 6484
+strict-scan 38398
+ties-present 20704

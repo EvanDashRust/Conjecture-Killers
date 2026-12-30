@@ -1,0 +1,3 @@
+Clean-ball arithmetic checks 1318050
+Mixed exceptional-tail checks 2000
+Restoration fractional-moment checks 2000

@@ -351,6 +351,16 @@ contradicting (4) on the **new** graph. Hence each stage more
 than halves the order of the chosen-passage graph. After \(t_0\)
 stages this contradicts (2). This establishes (1).
 
+For comparison with earlier cuts one can take
+\(W=O(L^4\log(2L))\). Indeed \(P_0,R=O(L^2)\) and the degree-mass
+condition on \(q\) costs \(O(R(R+1)\log(2P_0))\). The site failures
+cost only \(O(h\log(2L))\), and the other thresholds in (4) use
+absolute constants or \(O(R+P_0)\). The polynomial threshold used
+in (3) only enters the count through its logarithm. Since
+\(\log(2B)=O(L)\), both \(g,t_0=O(L)\), giving
+\(f=O(L^5\log(2L))\). Thus \(K\ge C L^5\log(2L)\) suffices here
+and \(\log_2(n/h_0)\le C L^5\log(2L)\) follows.
+
 All exponents and constants are absolute and unevaluated. The
 proof uses physical passages in the original host and the earlier
 one-defect comparison. It does not bound the number of neighbors

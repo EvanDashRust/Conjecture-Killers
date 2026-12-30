@@ -1,0 +1,4 @@
+nested graphs, prefixes, overshoots, outer joints, two-sided accesses 45 7209 5451 225 180
+small obstruction to unrestricted prefix bound 5 [2, 6]
+ordered color triples 80
+rooted torsos, mod-8 assignments, all-pairs congruent, short rooted tests 10 1413632 76 14499

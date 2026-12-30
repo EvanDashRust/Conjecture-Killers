@@ -1,0 +1,20 @@
+{
+  "arithmetic": {
+    "trials": 5000,
+    "intervals": 155340,
+    "unionPoints": 1720622,
+    "selectedPoints": 1400848,
+    "maxRatio": 2.568421052631579,
+    "fans": 2500,
+    "distinct": 84856
+  },
+  "geometry": {
+    "trials": 70,
+    "bodyTests": 42804,
+    "slotTests": 249804,
+    "branchPairs": 235254,
+    "branchSlots": 502620,
+    "flowCalls": 292608
+  },
+  "scope": "Finite independent covering/power arithmetic and vertex-disjoint real path geometry checks; not a certificate of large dyadic-free examples or written asymptotic parity theorem."
+}

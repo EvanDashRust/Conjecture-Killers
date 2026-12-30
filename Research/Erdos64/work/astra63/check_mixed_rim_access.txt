@@ -1,0 +1,3 @@
+exhaustive tests 129024 separators 84448
+seeded separators 1935 assignment graphs 3000
+single shared destination 10

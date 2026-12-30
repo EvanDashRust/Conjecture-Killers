@@ -194,3 +194,92 @@ There are at most \(k|H|\) exceptional records per
 class. The \(O(\log(2F))\) classes give the asserted
 exception count. In every other record the bounded
 cell count proves §1.
+
+
+## 4. Many narrow whole slots at that label
+
+Suppose \(\log(2F)=o(\sqrt g)\), as holds for
+the long periods in §1. We can keep the conclusions
+of §1 and require, uniformly over the retained
+slots, that their largest interval widths \(w_i\)
+and true minima \(d_i\) satisfy
+\[
+                           w_i+d_i=o(p_i).
+\]
+This holds on a positive fraction of t private
+slots before selecting one class and label. After
+selecting one class and label it still holds on
+\(\Omega(t/\log(2F))\) of those slots. It does not
+need a bound on the ratio of the largest and
+smallest original slot prices. Every retained slot
+can have a **second slot at its own actual label**
+of comparable maximum satisfying the inequality
+below.
+
+We give the calculation because the estimate works
+on just two arms and uses their true last parts.
+Write \(\ell_i\) for the bare approach before the slot,
+and \(J_i\) for the largest gap between consecutive
+attainable prices in the slot. By the
+[physical gap theorem](vanishing_gaps.md) applied
+to that slot, with at most its two poles deficient,
+\(J_i=o(p_i)\) uniformly. Here \(p_i\ge ct\to\infty\).
+
+Fix a dyadic class \(D\le p_i<2D\). On one group
+with the same actual label any pair gives a true
+cycle via the two approaches and the intervening
+section of P. The same pair test is possible in
+the successful fold even when actual labels differ.
+Use the latter test first for the minima. For any
+fixed \(\delta>0\), a slot with \(d_i\ge\delta D\)
+has an interval of surplus at least \(c'\delta D\)
+for large D by the estimate at a
+[whole slot](short_route_agreement.md#1-the-cost-of-a-circuit-union).
+In particular its approach cost \(o(D)\) can be paid.
+No two such positions can be within \(c'\delta D/2\),
+using both intervals and the intervening segment.
+There are \(O_\delta(1+t/D)=O_\delta(1)\) per class.
+Summing and taking a slow diagonal allows us to
+discard \(o(t)\) positions and retain \(d_i=o(p_i)\)
+uniformly.
+
+In each dyadic price class and at each actual label
+used in that class partition the t-passage into cells
+of diameter at most \(\sqrt t\), with \(O(\sqrt t)\)
+cells. Designate a greatest-maximum slot j in each
+nonempty cell of that group. Every other i in it
+satisfies \(p_i\le p_j\). The end slots, both
+approaches and the intervening segment form a
+genuine simple cycle with bare cost
+\[
+                      a_{ij}=\ell_i+\ell_j+|i-j|.
+\]
+Writing the positions themselves as i,j in this
+formula, \(a_{ij}=o(D)\). Either \(w_i<J_j-1\) or
+\[
+                 2w_i < p_i-p_j+2d_j+a_{ij}.                 \tag{1}
+\]
+Indeed in the latter test take \([l,l+w_i]\)
+inside slot i. Its translates by the menu at j
+cover the whole hull when \(w_i\ge J_j-1\).
+Thus the upper price \(l+w_i+p_j+a_{ij}\)
+is strictly less than twice \(l+d_j+a_{ij}\)
+by dyadic avoidance. Use \(l\le p_i-w_i\)
+to obtain (1).
+
+This proves \(w_i=o(D)\) for each nondesignated
+slot. By §3 there are \(O(\sqrt t\log(2F))=o(t)\)
+designations across all classes and labels. Omit
+them as charged starts, keeping them as actual
+witnesses for (1). The claimed counts follow.
+The test concerns widths without a fixed power
+saving in that slot's own price. In particular it
+does not turn mere width failure at large relative
+scale into the hypothesis of the stopping theorem.
+
+
+The [finite controls](check_station_mesh.py) and
+[output](check_station_mesh.txt) include distinct
+hyperedge choices with repeated labels and tests
+of the interval absorption used in (1). The
+asymptotic incidence bounds are written.

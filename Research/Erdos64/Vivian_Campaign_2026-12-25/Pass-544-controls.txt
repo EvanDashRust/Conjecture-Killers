@@ -1,0 +1,10 @@
+{
+  "groupings": 1600,
+  "retainedStarts": 24279,
+  "neutralPairTests": 30000,
+  "conflictGraphs": 700,
+  "independentRecords": 6758,
+  "intervalCovers": 1200,
+  "candidatePairs": 62498,
+  "angularTests": 500
+}

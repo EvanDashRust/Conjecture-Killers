@@ -1,0 +1,8 @@
+survivors of partial tests at one shared end 7
+survivors of both-end meeting test 0
+cycle link assignments 3 729
+cycle link assignments 4 6561
+terminal-band patterns reaching one of the theta tests 12
+weighted ladders satisfying the end tests 14209
+interval pairs 9409
+lead redistributions 3000

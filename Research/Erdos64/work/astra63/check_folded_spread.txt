@@ -1,0 +1,4 @@
+lead triples 2916 independent packet routes 3630
+integer overlap tests 160
+large exact thresholds 311 matched labels and phases 89
+fair-choice local tests 2340

@@ -1,0 +1,19 @@
+{
+  "controls": {
+    "graphs": 600,
+    "subtrees": 19009,
+    "boundaryEdges": 695552,
+    "witnesses": 19005,
+    "projectionCollisions": 22,
+    "conditionalBudget": 15962,
+    "layerProfiles": 15988,
+    "armGraphs": 1000,
+    "arms": 4691,
+    "residualComponents": 4403,
+    "rootChecks": 4070,
+    "longestChecks": 8674,
+    "neighborBudgetChecks": 1000,
+    "recurrence": 1000
+  },
+  "scope": "Independent DFS ancestor/boundary, genuine conditional power projections, maximal arm residual path and recurrence controls. Synthetic graphs may contain dyadics or fail minimality."
+}

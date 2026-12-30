@@ -1,0 +1,4 @@
+rooted tree arrival cases 157560
+ordered donor supports, parity diagonals 27488 768
+K4 edge and transition parity assignments 262144
+individual separators, joint support pairs, trivial links 810 2015 208

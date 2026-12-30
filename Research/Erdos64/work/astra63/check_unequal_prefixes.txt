@@ -1,0 +1,1 @@
+common prefixes in 8000 trials [('foreign stops', 65598), ('last hit interior', 28290), ('paired', 2847), ('single extended', 10440), ('verified paths', 24081)]

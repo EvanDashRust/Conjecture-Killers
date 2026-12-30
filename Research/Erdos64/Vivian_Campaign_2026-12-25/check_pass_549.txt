@@ -1,0 +1,26 @@
+{
+  "results": {
+    "full": {
+      "cases": 67979,
+      "paths": 3702887,
+      "g1": 67573,
+      "g2": 406,
+      "four": 0
+    },
+    "oneGate": {
+      "cases": 43312,
+      "paths": 2687145,
+      "g1": 42863,
+      "g2": 449,
+      "four": 0
+    },
+    "lobes": {
+      "cases": 19968,
+      "paths": 3776709,
+      "g1": 18179,
+      "g2": 783,
+      "four": 1006
+    }
+  },
+  "status": "All tested universal coordinate-independent one-ear gain certificates or real bare four-cycles passed. No full formal proof or absolute ceiling claimed."
+}

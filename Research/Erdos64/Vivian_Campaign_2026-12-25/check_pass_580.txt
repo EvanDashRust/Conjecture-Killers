@@ -1,0 +1,12 @@
+Independent synthetic restoration checks — Pass 580
+{
+  "graphs": 350,
+  "pendants": 1822,
+  "fullGateStars": 26093,
+  "directDecorations": 12973,
+  "branchDecorations": 12893,
+  "exceptionGates": 227,
+  "distinctDecorations": 25866,
+  "privateInteriorVertices": 51572
+}
+All checks passed in hosted JavaScript. Constructed graphs may contain dyadic cycles; this is structural coverage only, not a verification of the narrow-decoration theorem.

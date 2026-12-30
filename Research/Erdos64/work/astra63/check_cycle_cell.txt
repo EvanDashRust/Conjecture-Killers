@@ -1,0 +1,3 @@
+rooted four-contact sets 52360
+admitting assignments 2856
+distinct assignments 5984

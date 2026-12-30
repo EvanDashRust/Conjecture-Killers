@@ -1,0 +1,4 @@
+physical turns, ordered viable parallel tests 38 80
+turn multisets [(4, 126), (8, 1287), (16, 20349)] exceptional counts [1, 1, 1]
+marking and edge-budget patterns 259
+overloaded incidence samples 500

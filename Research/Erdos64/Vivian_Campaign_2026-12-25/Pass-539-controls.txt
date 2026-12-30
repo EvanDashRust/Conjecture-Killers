@@ -1,0 +1,3 @@
+Pass 539 self-authored V8 finite controls.
+{"packs":500,"nontrivial":1,"intervalIntegers":285891,"residueChecks":1000,"additiveChecks":331,"sectionBudgets":20000,"scaleChecks":30,"thinScale":5,"result":"PASS"}
+Synthetic dense menu sums, constant-copy residues, additive gains and exact scale arithmetic only; these do not check the real two-track structural proof or Lean.

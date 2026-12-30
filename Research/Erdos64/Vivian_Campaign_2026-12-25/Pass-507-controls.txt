@@ -1,0 +1,14 @@
+Vertex types 102; leaf types 88; resource keys 36
+Tree catalogue 609; counts {"starNodes":1908,"doubleNodes":9341,"centers":274,"stars":505,"doubles":90,"single":14,"maxLeaves":4}
+Component sizes {"1":14,"2":109,"3":212,"4":210,"5":64}
+Combined cap-five component catalogue 9733
+Odd-cap thin-end root {"e0":1,"e1":1,"counts":{"bases":9733,"baseReject":9584,"direct":1839,"final":437,"degree":437,"conn":0,"surv":0},"samples":[]}
+Odd-cap thin-end root {"e0":1,"e1":3,"counts":{"bases":9733,"baseReject":9689,"direct":635,"final":166,"degree":166,"conn":0,"surv":0},"samples":[]}
+Mixed 4/5 {"overlap":false,"types":93,"leaves":68,"resources":29,"cat":253,"stats":{"single":39,"stars":201,"doubles":13,"starNodes":1029,"doubleNodes":7137,"maxLeaves":4},"count":{"bases":59,"direct":826,"final":240,"degree":236,"conn":0,"seamCut":2,"surv":2,"cycles":1809,"paths":1005},"samples":[{"ids":[],"lim":6,"adj":[[[4,0],[2,2],[3,1]],[[4,0],[2,2],[3,1]],[[5,2],[0,2],[1,2]],[[5,1],[0,1],[1,1]],[[0,0],[1,0]],[[2,2],[3,1]]]},{"ids":[],"lim":6,"adj":[[[4,0],[2,2],[3,1]],[[4,0],[2,2],[3,1]],[[5,2],[0,2],[1,2],[3,3]],[[5,1],[0,1],[1,1],[2,3]],[[0,0],[1,0]],[[2,2],[3,1]]]}]}
+Mixed 4/5 {"overlap":true,"types":36,"leaves":22,"resources":16,"cat":12,"stats":{"single":6,"stars":6,"doubles":0,"starNodes":168,"doubleNodes":398,"maxLeaves":2},"count":{"bases":4,"direct":43,"final":18,"degree":17,"conn":0,"seamCut":0,"surv":1,"cycles":51,"paths":15},"samples":[{"ids":[],"lim":5,"adj":[[[3,0],[4,2],[1,2],[2,1]],[[3,0],[0,2],[2,3]],[[4,1],[0,1],[1,3]],[[0,0],[1,0]],[[0,2],[2,1]]]}]}
+Exact root fixtures h=2 candidates=7 surviving weighted cycles=0
+Exact root fixtures h=4 candidates=33 surviving weighted cycles=25
+Exact root fixtures h=8 candidates=68 surviving weighted cycles=64
+Exact root fixtures h=16 candidates=132 surviving weighted cycles=128
+Exact root fixtures h=32 candidates=260 surviving weighted cycles=256
+Exact root fixtures h=64 candidates=516 surviving weighted cycles=512

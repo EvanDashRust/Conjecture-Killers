@@ -1,0 +1,19 @@
+Independent synthetic prescribed-root and receiver tree-budget checks — Pass 585
+{
+  "attempted": 650,
+  "completedRootedGraphs": 277,
+  "properTransits": 9417,
+  "prescribedRootFans": 5309,
+  "singlePrefixChecks": 5309,
+  "disjointFanChecks": 6035,
+  "fanTight": 0,
+  "fanMaxRatio": 1.25,
+  "sharedRootPairChecks": 10728,
+  "global2connGraphs": 400,
+  "globalDiameterChecks": 7605,
+  "treeTests": 18352,
+  "validSignedTreeTests": 7917,
+  "intervalDyadicTests": 7174,
+  "mixedPackingTests": 4542
+}
+All checks passed in hosted JavaScript. Synthetic networks may contain dyadic cycles. These are geometric and arithmetic tests, not a census of minimal counterexamples or a proof of the cited terminal-omission and marked-region theorems.

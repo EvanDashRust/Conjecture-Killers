@@ -1,0 +1,1 @@
+let cases=0;for(let d=4;d<=100;d++)for(let z=1;z<=100;z++)for(let h=1;h<=Math.floor(4*z/(d-3));h++){let bound=4*(h+z);if((d+1)*h>bound)throw Error("degree-tail");if(bound>4*(1+4/(d-3))*z+1e-8)throw Error("neighbor-tail");cases++}console.log(JSON.stringify({cases,result:"PASS"}));

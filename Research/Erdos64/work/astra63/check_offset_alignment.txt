@@ -1,0 +1,6 @@
+weighted carry trials 311040
+tag tests 4940
+independent-index candidates [48, 528, 3024, 14160]
+sampled six-bit requests passed 10000
+example word failure bounds (first log2) (-687194509.36, 7.152557373463209e-07)
+finite controls only; no graph or full asymptotic certification

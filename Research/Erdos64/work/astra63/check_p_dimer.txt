@@ -1,0 +1,4 @@
+switches {'nested': 6, 'same arm': 11310, 'inversion': 148}
+pivot minimum 2 misses through nine [3, 9]
+pivot minimum 3 misses through nine [5]
+nested thresholds through 1000 repetitions

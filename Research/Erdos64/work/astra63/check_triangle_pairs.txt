@@ -1,0 +1,4 @@
+menus 15
+length 4 nonweak_multisets_passing_charge 3053
+length 8 nonweak_multisets_passing_charge 319682
+weak_sequences_of_length_at_least_two 22634

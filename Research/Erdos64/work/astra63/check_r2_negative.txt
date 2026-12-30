@@ -1,0 +1,12 @@
+two-negative physical range 19 31
+double 40
+exception 5
+link 168
+negative 2
+odd_terminal_cases 2079
+ordinary 234
+packets 36
+pivot 341
+rigid 5
+second 16
+special 2

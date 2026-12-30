@@ -1,0 +1,5 @@
+interval pairs 23409 forbidden positive overlap 12376 including identical 136 allowed touching 969
+rank trimming conflicts 185643
+angular endpoint checks 416020
+bad intervals in common-axis tests 3450
+weak bill exponents 499

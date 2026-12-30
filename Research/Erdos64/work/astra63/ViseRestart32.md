@@ -1,6 +1,6 @@
 # Operation Vise · restart 32
 
-30 December 2026 UTC at 09:39. **Open.** This branch has no complete proof or checked counterexample. Start from [the frontier](ViseFrontier.md), then [restart 31](ViseRestart31.md) for earlier comparison details. Use research/erdos64-astra63 in the existing checkout. Fetch before advancing, retain any local modifications, and never rewrite remote history. The latest main review reached [Vivian 536](https://github.com/EvanDashRust/Conjecture-Killers/blob/831fd95c/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-536.md). Eastern unification at fb78a85e, Eastern front 55ced8de and Clarence 83e99751 have had no changes in the reviewed material.
+30 December 2026 UTC at 09:47. **Open.** This branch has no complete proof or checked counterexample. Start from [the frontier](ViseFrontier.md), then [restart 31](ViseRestart31.md) for earlier comparison details. Use research/erdos64-astra63 in the existing checkout. Fetch before advancing, retain any local modifications, and never rewrite remote history. The latest main review reached [Vivian 536](https://github.com/EvanDashRust/Conjecture-Killers/blob/831fd95c/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-536.md). Eastern unification at fb78a85e, Eastern front 55ced8de and Clarence 83e99751 have had no changes in the reviewed material.
 
 ## Keep the comparisons distinct
 
@@ -13,6 +13,8 @@ Read [linear ordinary cardinality](linear_terminal_unbounded.md) first. For a gr
 [Linear minimum pricing](cardinality_prices.md) uses this at every raw child and at every relevant three-contact shore. Even when prices have unrelated scales, densely occupied windows plus separate unit steps start a true interval of width K on a bounded number of large terms. Endpoint location is paid by the still larger terms left unreserved. The heavy count is now constant when the net number of units is controlled. The binary obstruction gives \(D\le M\le K\le CD\) with D the largest actual bare circuit count increased to three. Also every raw gap is \(O(D)\). The [older maximum estimate](nearly_linear_prices.md) still carries logarithms. The density premise has been checked independently within the team as a written proof. The tests cover only individual reductions. No complete formal certification is claimed.
 
 Consequently the **growing sparse-menu** scenario of Vivian 535 without prior deletion is impossible under these inputs. The labels in a deleted-apex problem can create many low sites. Do not use this linear theorem there without accounting for them.
+
+[Clipped route prices](clipped_routes.md) now give \(O(K)\) summed cost after at most constantly many exceptional slots on every logical circuit. The same holds on any simple path at a proper or enclosed opening. The real ring at N has circumference \(O(R)\). [Linear spans](linear_rim_spans.md) use that constant exception count and the donor to force linear-size crossing families on a fixed pair of arcs. They can share high vertices at unrestricted degree. On a physical longest cycle the proof is shorter still.
 
 ## Reusable advances
 

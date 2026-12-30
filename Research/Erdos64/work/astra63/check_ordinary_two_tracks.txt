@@ -1,0 +1,10 @@
+online steps 87367
+weighted displacements 1939
+covers 2584
+suffix choices 61831
+endpoint assignments 13385
+own bypass 8850
+crossed moving track 72282
+shared moving track 57534
+guard in bypass 42394
+future guard 9412

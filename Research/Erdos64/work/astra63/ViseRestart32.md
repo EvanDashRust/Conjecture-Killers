@@ -1,6 +1,6 @@
 # Operation Vise · restart 32
 
-30 December 2026 UTC at 09:47. **Open.** This branch has no complete proof or checked counterexample. Start from [the frontier](ViseFrontier.md), then [restart 31](ViseRestart31.md) for earlier comparison details. Use research/erdos64-astra63 in the existing checkout. Fetch before advancing, retain any local modifications, and never rewrite remote history. The latest main review reached [Vivian 536](https://github.com/EvanDashRust/Conjecture-Killers/blob/831fd95c/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-536.md). Eastern unification at fb78a85e, Eastern front 55ced8de and Clarence 83e99751 have had no changes in the reviewed material.
+30 December 2026 UTC at 09:57. **Open.** This branch has no complete proof or checked counterexample. Start from [the frontier](ViseFrontier.md), then [restart 31](ViseRestart31.md) for earlier comparison details. Use research/erdos64-astra63 in the existing checkout. Fetch before advancing, retain any local modifications, and never rewrite remote history. The latest main review reached [Vivian 537](https://github.com/EvanDashRust/Conjecture-Killers/blob/3993d4c6/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-537.md). Eastern unification at fb78a85e, Eastern front 55ced8de and Clarence 83e99751 have had no changes in the reviewed material.
 
 ## Keep the comparisons distinct
 
@@ -16,6 +16,10 @@ Consequently the **growing sparse-menu** scenario of Vivian 535 without prior de
 
 [Clipped route prices](clipped_routes.md) now give \(O(K)\) summed cost after at most constantly many exceptional slots on every logical circuit. The same holds on any simple path at a proper or enclosed opening. The real ring at N has circumference \(O(R)\). [Linear spans](linear_rim_spans.md) use that constant exception count and the donor to force linear-size crossing families on a fixed pair of arcs. They can share high vertices at unrestricted degree. On a physical longest cycle the proof is shorter still.
 
+Vivian 537 gives the physical part independently and an interpolation for bare edges on proper routes. Our enclosed route bound is stronger on its common scope.
+
+[Two-track ordinary lengths](ordinary_two_tracks.md) gives \(t=O(1+f)\) for the largest linkage total t with f+1 different totals, under actual compatibility in the marked rigid opening. For repeated positions use [the suffix correction](ordinary_repeated_vines.md), [dense weighted rails](dense_weighted_rails.md), [weighted bypasses](weighted_repeated_vines.md) and [tripod linkages](ordinary_track_blocks.md). Every nonplain advance now offers linearly many ordinary prices, without signed arithmetic.
+
 ## Reusable advances
 
 * [Nearly linear pricing](nearly_linear_prices.md), [bare count](bare_count_prices.md) and [width descent](hereditary_width.md) control real physical choices. [A width threshold](width_exit_threshold.md) dispenses with local cardinality qualifications for very small width. Signed excess, raw V and width are three different tests. [Fan descent](hereditary_fans.md) outputs genuine blocks with no repeated private fan at the chosen fraction of their scale.
@@ -28,4 +32,4 @@ Consequently the **growing sparse-menu** scenario of Vivian 535 without prior de
 
 ## Next attacks
 
-Seek the upper bound \(R=O(D)\) and force simultaneous physical alternatives on the remaining genuine terminal routes. The two-track analogue, unary steps and binary-density argument need separate checks. For finite work try to force the polygon hypothesis or use its failure, specifically the concentration of short links. Avoid assuming ambient stars in a label fold or a simple cycle in a disconnected even support. All new proof claims are written, with local test receipts only.
+Seek the upper bound \(R=O(D)\) and force simultaneous physical alternatives on the remaining genuine terminal routes. Use the ordinary movement result to bound the total cost of small variable steps. For alignment the current obstruction is parity-changing transitions in the middle of long plain lists. A step forced odd by a bare four-port bipartite skeleton deserves separate attention. For finite work try to force the polygon hypothesis or use its failure, specifically the concentration of short links. Avoid assuming ambient stars in a label fold or a simple cycle in a disconnected even support. All new proof claims are written, with local test receipts only.

@@ -1,0 +1,3 @@
+Pass 538 self-authored V8 finite controls.
+{"switchGraphs":360,"switchRoutes":4155,"swaps":8601,"spectralGaps":60688,"cycleChecks":41264,"reserveChecks":280,"hullChecks":1120,"budgetChecks":25000,"result":"PASS"}
+Synthetic integer sets, actual graph route switching, and arithmetic only. The structural and donor comparison inputs and Lean are not independently verified by these controls.

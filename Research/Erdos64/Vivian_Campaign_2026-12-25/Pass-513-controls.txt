@@ -1,0 +1,4 @@
+Independent synthetic ordinary-chain fixtures 1800, negative-surplus 866, cutoff-qualified 682, raw V-failure occurrences 1891.
+Exact large-integer endpoint-loss cutoff checks 80.
+Disjoint dirty-ball fixtures 1796, private raw-label occurrences 190370, small-minimum branches 911, large-minimum branches 885.
+Independent enclosed ring ledger 6000, gap absorption 3000, aggregate cycle-mass controls 3000.

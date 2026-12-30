@@ -1,0 +1,11 @@
+{
+  "topological": {
+    "total": 100,
+    "rails": 4836,
+    "banks": 14508,
+    "spokes": 23315,
+    "incident": 43524,
+    "comparisons": 191754
+  },
+  "scope": "Independent physical incidence, slot-clearance and surviving-block controls; not a dyadic-free construction, asymptotic certificate, or independent replay of the parallel wiring checks."
+}

@@ -45,6 +45,17 @@ def threshold():
             assert N - K - 3 >= 12 * L
             lower = F(9 * t, 10) * (N - K - 3) - 18 * t - 24 * t * L
             assert lower >= max(20 * M, ub + 24 * M)
+            # Additional path-scale tests (mixed_path_concentration.md).
+            s = 4 * j
+            b = 1 << s
+            bound = 10**90 * B**14 * (s + 1) ** 2
+            assert b >= bound
+            early = 10**34 * B**4 * (s + 1) * F(b, bound)
+            assert early <= F(15, 1000) * lam * b / 64
+            assert early * 540 * B * 3 * s / b <= F(1, 10**6)
+            late = 5 * 10**32 * B**4 * b * F(2 * s + 3, 1 << (2 * s))
+            assert late <= F(15, 1000) * lam / 32
+            assert late * 260 * B < F(1, 10**6)
             cases += 1
     print("threshold combinations", cases)
 

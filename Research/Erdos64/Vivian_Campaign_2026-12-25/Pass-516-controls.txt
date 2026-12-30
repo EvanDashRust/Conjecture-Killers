@@ -1,0 +1,4 @@
+Singleton crossing repair 900 fixtures; 3257 actual private returns (2467 crossed donor links, 1317 direct, 1413 odd receivers); donor length 54806.
+Multi-contact arc matchings 2500 cycles, 4064 eligible arcs, retained length 32728.
+Weighted quota arithmetic 4000 licensed cases. Bipartite profile minima 128,128,126,125,123,123,122,120.
+Distinct actual donor-start selection 5000 fixtures with both arc costs and nonzero difference.

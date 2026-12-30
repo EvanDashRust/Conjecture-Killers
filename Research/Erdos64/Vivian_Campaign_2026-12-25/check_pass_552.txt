@@ -1,0 +1,16 @@
+{
+  "controls": {
+    "weightedCases": 12000,
+    "weightedPairs": 59691,
+    "nonbaseMaximum": 4111,
+    "badHalf": 0,
+    "bareOriginalDyadic": 4524,
+    "bareCases": 2340,
+    "duplicates": 2292,
+    "foldedCycles": 48,
+    "liftedLinks": 48,
+    "successLowZ": 0,
+    "successOneDefect": 0
+  },
+  "status": "All checked half-price and fold-lifting identities pass. Written strict-comparison reduction, not an unrestricted ceiling."
+}

@@ -1,0 +1,2 @@
+{"fixtures":1000,"paths":5428,"cycles":1671,"branchRuns":2456,"strings":5560,"separate":624,"zeroPort":2436,"offPathAttachments":286,"pricedEdges":35981,"charged":16245,"externalNeighbors":17129}
+All synthetic incidence and targeted physical-cut checks passed. No dyadic-free or full local-price verification asserted.

@@ -1,0 +1,3 @@
+Graphs, cutoffs, high-edge short lifts, cutoffs increasing packing 1798 6358 26515 114
+Contractions, feedback edges, depth cuts, charged pairs 1530 5169 36288 23188
+Numerical cutoff checks 8000

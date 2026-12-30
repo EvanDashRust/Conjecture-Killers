@@ -26,6 +26,8 @@ The new [uniform mesh theorem](circumference_mesh.md) uses **the union of low ro
 
 [Insulated receivers](occupied_bypass.md) and [the spread test](occupied_tail_spacing.md) give a further rigidity statement. If the largest of the offered route scores at a compulsory arm is w, almost every such arm needs no bypass of its already occupied receiving site with old score cost at most \(\min(w,T)^{.001}\). For bounded logical lengths, almost every arm has many equally expensive or more expensive companions at its own label in a polylogarithmic score interval.
 
+At bb45cb3a the mesh theorem is checked in, with a second written review. [Pass 545](https://github.com/EvanDashRust/Conjecture-Killers/blob/5da85d75/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-545.md) has the occupied signed bill and conflict-tolerant entropy. [Switch paths](macroscopic_switch_arms.md) have an independent donor test and the [crossing exclusion](crossing_switch_arms.md). [The subcubic girth calculation](explicit_subcubic_loss.md) has a stronger loss constant without order hypotheses. These target separate obstructions.
+
 ## Next attacks
 
 1. Exploit the concentration now located at the rim. Attack the compulsory expensive on-rim case directly. Labels on C cannot be treated as free exterior vertices. For a genuinely repeated label in the interior of a short path, the activity of its last step may be essential.

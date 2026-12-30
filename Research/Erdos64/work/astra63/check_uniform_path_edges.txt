@@ -1,0 +1,3 @@
+uniform scale and subcubic loss arithmetic passed
+shortcut cycles with two labeled or direct links 1156
+physical label interchanges 960 including parity-aligned tests 91

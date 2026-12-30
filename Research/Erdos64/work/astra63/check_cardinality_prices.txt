@@ -1,0 +1,3 @@
+price-window pair tests 169824
+uneven scale and small-term checks 384
+independent actual sum ranges 1360

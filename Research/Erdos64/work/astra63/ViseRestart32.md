@@ -1,10 +1,18 @@
 # Operation Vise · restart 32
 
-30 December 2026 UTC at 09:15. **Open.** This branch has no complete proof or checked counterexample. Start from [the frontier](ViseFrontier.md), then [restart 31](ViseRestart31.md) for earlier comparison details. Use research/erdos64-astra63 in the existing checkout. Fetch before advancing, retain any local modifications, and never rewrite remote history. The latest main review reached [Vivian 535](https://github.com/EvanDashRust/Conjecture-Killers/blob/7d7f31c8/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-535.md). Eastern unification at fb78a85e, Eastern front 55ced8de and Clarence 83e99751 have had no changes in the reviewed material.
+30 December 2026 UTC at 09:24. **Open.** This branch has no complete proof or checked counterexample. Start from [the frontier](ViseFrontier.md), then [restart 31](ViseRestart31.md) for earlier comparison details. Use research/erdos64-astra63 in the existing checkout. Fetch before advancing, retain any local modifications, and never rewrite remote history. The latest main review reached [Vivian 535](https://github.com/EvanDashRust/Conjecture-Killers/blob/7d7f31c8/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-535.md). Eastern unification at fb78a85e, Eastern front 55ced8de and Clarence 83e99751 have had no changes in the reviewed material.
 
 ## Keep the comparisons distinct
 
 \(N_2,N,N_3\) refer to minimum orders of a dyadic-free graph with minimum degree two and at most two, one, zero bivalents, respectively. Each can be infinite. Only finiteness of N or \(N_3\) gives an unrestricted counterexample by the doubling argument. Physical circumference is at least 41 at any such witness by [the finite computation](paid_extended.md). M is the largest **logical opened circumference** in a physical derivation. It is distinct from Clarence's M, which is \(N_2\). The universal claims about sequences of ordinary bodies below N need separate arguments at any single finite minimum. No unconditional numerical ceiling has been obtained.
+
+## New linear estimates
+
+Read [linear ordinary cardinality](linear_terminal_unbounded.md) first. For a graph within N, \(m=O(k+z+1)\) with arbitrary degree, genuine terminal maximum m, number of lengths \(k+1\) and number z of nonfull vertices. The [two repeated](repeated_power_tripods.md) [contact configurations](mixed_power_tripods.md) allow charging a cut through the interval spanned by the assigned foot and every powered foot. If that interval has little saving, clipping at the first or last pole and folding exterior labels gives an alternative path with many actual high power ears of large diameter and a unit step. The last prices are at fixed physical exits. The proof uses no simultaneous restoration at two copies of a label.
+
+[Linear minimum pricing](cardinality_prices.md) uses this at every raw child and at every relevant three-contact shore. Even when prices have unrelated scales, densely occupied windows plus separate unit steps start a true interval of width K on a bounded number of large terms. Endpoint location is paid by the still larger terms left unreserved. The heavy count is now constant when the net number of units is controlled. The binary obstruction gives \(D\le M\le K\le CD\) with D the largest actual bare circuit count increased to three. Also every raw gap is \(O(D)\). The [older maximum estimate](nearly_linear_prices.md) still carries logarithms. The density premise has been checked independently within the team as a written proof. The tests cover only individual reductions. No complete formal certification is claimed.
+
+Consequently the **growing sparse-menu** scenario of Vivian 535 without prior deletion is impossible under these inputs. The labels in a deleted-apex problem can create many low sites. Do not use this linear theorem there without accounting for them.
 
 ## Reusable advances
 
@@ -16,4 +24,4 @@
 
 ## Next attacks
 
-Seek a global linear count through an arbitrary pair of terminals without the component-multiplicity term. This would improve the interval loss at scale H to \(O(H)\) in a large family of actual chains. It would still leave the problem of producing compatible choices that reach a prescribed power. For finite work try to force the polygon hypothesis or use its failure, specifically the concentration of short links. Avoid assuming ambient stars in a label fold or a simple cycle in a disconnected even support. All new proof claims are written, with local test receipts only.
+Seek the upper bound \(R=O(D)\) and force simultaneous physical alternatives on the remaining genuine terminal routes. The two-track analogue, unary steps and binary-density argument need separate checks. For finite work try to force the polygon hypothesis or use its failure, specifically the concentration of short links. Avoid assuming ambient stars in a label fold or a simple cycle in a disconnected even support. All new proof claims are written, with local test receipts only.

@@ -1,0 +1,3 @@
+rooted paths 686545 layers 25200 new visits 4909
+marks with multiplicity 186771 full-star checks 23118
+recurrence checks 111384

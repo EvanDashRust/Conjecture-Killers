@@ -30,3 +30,7 @@ For sufficiently small fixed \(\delta\), [private rigid descent](private_rigid.m
 * Keep the finite first witness independent. The internal physical floor is 41 for circumference with at most two bivalents, \(N_2\ge41,\ N_3\ge N\ge42\). East's \(15e\le28n\) is only for the unrestricted order-then-edges minimum. \(K=O(M)\) and \(R=O(M\log^C(2M))\) do not give an absolute bound on M. A contradiction for an unbounded sequence below N does not settle the finite minimum.
 
 The [descent controls](check_dense_private_descent.py) and [translated-menu checks](check_local_congruence_gate.py) run with standard Python and match the committed receipts. The [earlier checks](ViseRestart37.md#integration-and-controls) are also saved. No active search process is required for a restart.
+
+## Verification at the checkpoint
+
+An independent hostile review of [the descent at 3191eb4a](https://github.com/EvanDashRust/Conjecture-Killers/commit/3191eb4a) found no material gap in (2)–(5) assuming the named inputs, including the full-star test, strict descent by occurrence, and disjointness of stopped open interiors. The superlinear count is a volume obligation only. All nine recent controls reproduced their saved outputs at [81f9e00f](https://github.com/EvanDashRust/Conjecture-Killers/commit/81f9e00f). They cover the middle sweep, forward tripods, prime restriction, global routing, isolated tails, block marks, two movable sites, local congruence and the descent ledger. Neither review nor finite replay verifies all upstream proofs.

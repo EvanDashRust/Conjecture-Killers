@@ -1,0 +1,5 @@
+table shifts and type pairs 85708
+deepest-node and cycle-offset checks 1058
+synthetic fused simple cycles 11289
+bipartite blocks, noncycles, color choices 477 461 39922
+step-six price tests 6667

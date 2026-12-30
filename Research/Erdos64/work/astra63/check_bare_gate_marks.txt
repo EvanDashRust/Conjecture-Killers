@@ -1,2 +1,7 @@
 {'trees': 435, 'admissible': 47583}
 Exploratory rooted atlas cases and failures 62 0
+4 6 [87, 900]
+5 8 [324, 4724]
+6 9 [2208, 36306]
+6 9 [571, 9114]
+6 10 [1401, 24166]

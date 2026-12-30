@@ -36,3 +36,43 @@ for g in nx.graph_atlas_g():
         cases+=1
         failures+=int(count<2)
 print("Exploratory rooted atlas cases and failures", cases, failures)
+
+# Subdivisions with all strands of length 1, 2 or 3 on five explicit cores.
+# In the path search b holds the used vertices and l is one shifted by path length.
+# A bit for the same path length twice is never sufficient.
+from itertools import product
+
+def test(g):
+ E=list(g.edges())
+ n=g.number_of_nodes()
+ cycles=[set(frozenset(ee) for ee in zip(c,c[1:]+c[:1])) for c in nx.simple_cycles(g)]
+ cycles=[[i for i,e in enumerate(E) if frozenset(e) in c] for c in cycles]
+ counters=[0,0]
+ for p in product((1,2,3),repeat=len(E)):
+  if sum(p)<len(p)+2:continue
+  if any((k:=sum(p[i] for i in c))&(k-1)==0 for c in cycles):continue
+  adj=[[] for _ in range(n+sum(p)-len(p))]
+  j=n
+  for ((x,y),d) in zip(E,p):
+   for t in list(range(j,j+d-1))+[y]:
+    adj[x].append(t);adj[t].append(x);x=t
+   j+=d-1
+  counters[0]+=1
+  for s in range(j):
+   if j-n-(s>=n)<2:continue
+   seen=[0]*j
+   new=[(s,1<<s,1)]
+   good=set()
+   while new and len(good)<2:
+    u,b,l=new.pop()
+    if u>=n:
+     if seen[u] & ((l<<1)|(l<<2)|(l>>1)|(l>>2)):
+      good.add(u)
+     seen[u]|=l
+    new.extend((v,b|(1<<v),l<<1) for v in adj[u] if not (b>>v)&1)
+   if len(good)<2:
+    raise AssertionError((E,p,s,good))
+   counters[1]+=1
+ print(n,len(E),counters)
+for g in [nx.complete_graph(4),nx.wheel_graph(5),nx.circular_ladder_graph(3),nx.complete_bipartite_graph(3,3),nx.wheel_graph(6)]:
+ test(g)

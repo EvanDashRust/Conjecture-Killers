@@ -1,0 +1,5 @@
+chains 2400
+nonempty double images 3392
+reflected even choices 38924
+saturation tests 17170
+unit and translation sets 8190

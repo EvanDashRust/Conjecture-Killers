@@ -1,0 +1,20 @@
+{
+  "geometry": {
+    "graphs": 500,
+    "modules": 1353,
+    "firstInterior": 916,
+    "firstChordEnd": 437,
+    "options": 5412,
+    "rootedStates": 1353,
+    "absence": 500
+  },
+  "mesh": {
+    "total": 2000,
+    "nonempty": 1889,
+    "checked": 498759,
+    "general": 1000,
+    "regular": 1000,
+    "noMixed": 224
+  },
+  "scope": "Independent actual rooted support and restricted finite sumset controls; synthetic geometries may contain dyadics."
+}

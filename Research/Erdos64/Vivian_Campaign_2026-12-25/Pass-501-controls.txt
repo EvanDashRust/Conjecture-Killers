@@ -1,0 +1,7 @@
+Component catalogue: 29 (singleton 10, pair 19)
+{"componentNodes":12,"componentReject":143,"directNodes":228,"cycleReject":255,"pathReject":104,"finalGraphs":63,"lowDegree":63,"not3conn":0,"survivors":0}
+Survivor samples []
+No admissible single-band short-root graph in the necessary-condition census.
+Exhaustive local end topology tests 374; equal-parity cases 12
+Ordered 3-connected-local phase-zero fixtures 1000; complete route choices 781818; odd-band tests 489; rounded equality hits 53
+All supplementary controls passed.

@@ -1,0 +1,3 @@
+Pass 538 addendum finite controls (self-authored V8).
+{"perms":1000,"zigs":992,"tailCases":992,"partitions":2000,"cycles":2422,"cycleVertices":31008,"result":"PASS"}
+Tests are synthetic path reconstructions and price arithmetic, not a graph comparison or Lean certification.

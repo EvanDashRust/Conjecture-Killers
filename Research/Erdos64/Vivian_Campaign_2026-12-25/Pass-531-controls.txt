@@ -1,0 +1,3 @@
+{"fixtures":557,"successfulWindows":422,"failedWindows":338,"duplicateOpenings":156,"cycleOpenings":182,"nontrivialSpokeFixtures":546}
+{"instances":2500,"longWindows":19128,"shortLow":11520,"shortHigh":11530,"shortSuffixes":7975}
+{"cuts":380364,"quotaInstances":1800,"claim":"cut >= D - E/alpha; under-served weight <= 8E"}

@@ -1,0 +1,39 @@
+{
+  "clean": {
+    "graphs": 1000,
+    "orig": 34285,
+    "surv": 12159,
+    "twoneighbors": 341,
+    "middles": 3756,
+    "external": 9893,
+    "removed": 18029,
+    "links": 28271,
+    "repeated": 4488,
+    "loopCycles": 3289,
+    "conditionalGood": 92
+  },
+  "extension": {
+    "total": 1500,
+    "extensions": 13004,
+    "untouched": 9013,
+    "classes": [
+      1201,
+      7791,
+      18
+    ],
+    "alternative": 3948,
+    "collisions": 3561,
+    "loops": 3,
+    "simpleProj": 4005,
+    "boundChecks": 1002
+  },
+  "connector": {
+    "trials": 600,
+    "returns": 1439,
+    "connectors": 308,
+    "deleted": 5120,
+    "lost": 2055,
+    "checks": 8610
+  },
+  "scope": "Independent actual-path combinatorial tests on synthetic graphs; they may have dyadic cycles and are not eligible counterexamples. Actual projections are checked under their indicated assumptions."
+}

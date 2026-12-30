@@ -1,0 +1,4 @@
+End-quarter systems 4760
+Gap class ordered comparisons 50326
+Unit change 1 cycles 100 fewest paired turns 71 minimum width 4374 powers [1048576]
+Unit change 2 cycles 100 fewest paired turns 71 minimum width 4414 powers [1048576]

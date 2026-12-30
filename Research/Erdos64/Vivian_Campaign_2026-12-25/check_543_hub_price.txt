@@ -1,0 +1,10 @@
+{
+  "binPartitions": 1800,
+  "projectedPaths": 14280,
+  "projectedCycles": 11073,
+  "armsLifted": 144214,
+  "onRimTargets": 1551,
+  "marginTests": 30000,
+  "diffusePairTests": 29283,
+  "degeneracyCharges": 30000
+}

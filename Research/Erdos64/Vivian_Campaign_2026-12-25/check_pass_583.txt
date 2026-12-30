@@ -1,0 +1,18 @@
+Independent synthetic exact hierarchy and receiver-deletion controls — Pass 583
+{
+  "trees": 3000,
+  "eligibleTrees": 453,
+  "eligibleSubpieces": 18365,
+  "positiveParallelNodes": 603,
+  "linearChecks": 18365,
+  "logChecks": 4833,
+  "selectedParallelNodes": 397,
+  "smallRuns": 1504,
+  "mixedExactRunChecks": 1000,
+  "expandedBodies": 190,
+  "markerRestoredConnectivity": 2215,
+  "terminalCores": 1706,
+  "missingInternalContactChecks": 363,
+  "coresWithTails": 358
+}
+All checks passed in hosted JavaScript. Synthetic expanded bodies may contain dyadic cycles; the tests check actual structural contacts and the exact clean-charge combinatorial premise, not the existence of a minimal counterexample.

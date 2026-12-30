@@ -1,0 +1,13 @@
+Pass 572 authored JavaScript controls, hosted JS. All assertions passed. Reproduce with node check_pass_572.js. Synthetic physical graph identities only: the raw bodies need not be dyadic-free, and no assertion of admissible minimum-order graphs is made.
+{
+  "full": 420,
+  "one": 420,
+  "commonReceiverCases": 140,
+  "withRepeatedContacts": 377,
+  "crossSharedContacts": 104,
+  "wholeNewLengthCount": 95,
+  "oneNewLengthCount": 413,
+  "disjointTwoHubPathPairs": 349,
+  "commonWholeNewLengths": 3,
+  "commonOneNewLengths": 79
+}

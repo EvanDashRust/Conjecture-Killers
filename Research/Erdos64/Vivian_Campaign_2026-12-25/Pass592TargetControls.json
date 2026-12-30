@@ -1,0 +1,11 @@
+{
+  "geometry": {
+    "trials": 600,
+    "returns": 1612,
+    "connectors": 328,
+    "deleted": 5908,
+    "lost": 2730,
+    "checks": 7429
+  },
+  "scope": "Independent finite hitting-set geometry; not a proof of the dyadic-free hypothesis."
+}

@@ -1,0 +1,3 @@
+strong pairs with a center 10
+admissible fixed-center assignments 93
+admissible triangle positions and charges 160

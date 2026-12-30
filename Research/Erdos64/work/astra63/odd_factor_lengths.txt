@@ -1,0 +1,110 @@
+23 10 7 spoiled 2 3 4 5 6 7 | sufficient 42 blocked-at-most 6 exits 8 nodes 275454
+25 11 8 spoiled 2 3 4 5 6 7 13 | sufficient 32 blocked-at-most 7 exits 8 nodes 210831
+27 11 7 spoiled 2 3 4 5 6 9 10 11 12 | sufficient 28 blocked-at-most 9 exits 10 nodes 453945
+29 11 6 spoiled 2 3 4 5 6 7 8 9 10 11 12 | sufficient 35 blocked-at-most 11 exits 12 nodes 3521047
+31 11 6 spoiled 2 3 4 5 6 7 8 9 10 11 13 | sufficient 23 blocked-at-most 11 exits 12 nodes 2221552
+33 11 6 spoiled 2 3 4 5 6 7 8 9 10 11 15 | sufficient 23 blocked-at-most 11 exits 12 nodes 3402011
+35 12 7 spoiled 2 3 4 5 6 7 8 9 10 11 12 | sufficient 20 blocked-at-most 11 exits 12 nodes 2064782
+37 13 8 spoiled 2 3 4 5 6 7 8 9 10 11 | sufficient 18 blocked-at-most 10 exits 12 nodes 1727292
+39 13 9 spoiled 2 3 4 5 6 7 8 12 13 | sufficient 17 blocked-at-most 9 exits 10 nodes 972534
+41 15 10 spoiled 2 3 4 5 6 7 8 9 10 11 | sufficient 18 blocked-at-most 10 exits 12 nodes 2347559
+43 15 10 spoiled 2 3 4 5 6 7 8 9 13 14 | sufficient 18 blocked-at-most 10 exits 12 nodes 3104452
+45 15 10 spoiled 2 3 4 5 6 7 8 12 13 16 | sufficient 19 blocked-at-most 10 exits 12 nodes 4497871
+47 16 10 spoiled 2 3 4 5 6 7 8 9 10 11 12 13 14 | sufficient 19 blocked-at-most 13 exits 14 nodes 9115529
+49 16 10 spoiled 2 3 4 5 6 7 8 9 10 11 12 13 | sufficient 20 blocked-at-most 12 exits 14 nodes 11855459
+51 17 10 spoiled 2 3 4 5 6 7 8 9 10 11 12 14 15 16 | sufficient 20 blocked-at-most 14 exits 16 nodes 18937756
+53 18 12 spoiled 2 3 4 5 6 7 8 9 10 11 12 13 | sufficient 20 blocked-at-most 12 exits 14 nodes 15258937
+55 18 12 spoiled 2 3 4 5 6 7 8 9 10 11 12 | sufficient 20 blocked-at-most 11 exits 14 nodes 22032666
+57 19 12 spoiled 2 3 4 5 6 7 8 9 10 11 14 15 | sufficient 20 blocked-at-most 12 exits 16 nodes 48909474
+59 20 13 spoiled 2 3 4 5 6 7 8 9 10 11 12 13 | sufficient 20 blocked-at-most 12 exits 16 nodes 40931956
+61 20 14 spoiled 2 3 4 5 6 7 8 9 10 11 12 | sufficient 19 blocked-at-most 11 exits 14 nodes 15882147
+63 21 15 spoiled 2 3 4 5 6 7 8 9 10 11 | sufficient 17 blocked-at-most 10 exits 14 nodes 3775310
+65 22 15 spoiled 2 3 4 5 6 7 8 9 10 11 | sufficient 17 blocked-at-most 10 exits 16 nodes 9605029
+67 22 16 spoiled 2 3 4 5 6 7 8 9 10 11 12 | sufficient 16 blocked-at-most 11 exits 14 nodes 2825518
+69 23 16 spoiled 2 3 4 5 6 7 8 9 10 11 | sufficient 16 blocked-at-most 10 exits 16 nodes 8761890
+71 23 16 distinct | sufficient 16 blocked-at-most 14 exits 16 nodes 187155
+73 23 16 distinct | sufficient 16 blocked-at-most 14 exits 16 nodes 156929
+75 23 16 distinct | sufficient 16 blocked-at-most 14 exits 16 nodes 186985
+77 23 16 distinct | sufficient 16 blocked-at-most 14 exits 16 nodes 160983
+79 23 16 distinct | sufficient 16 blocked-at-most 14 exits 16 nodes 137575
+81 23 16 distinct | sufficient 16 blocked-at-most 14 exits 16 nodes 187361
+83 23 16 distinct | sufficient 16 blocked-at-most 14 exits 16 nodes 163697
+85 23 16 distinct | sufficient 16 blocked-at-most 14 exits 16 nodes 161967
+87 23 16 distinct | sufficient 16 blocked-at-most 14 exits 16 nodes 156169
+89 23 16 distinct | sufficient 16 blocked-at-most 14 exits 16 nodes 170733
+91 23 16 distinct | sufficient 16 blocked-at-most 14 exits 16 nodes 163861
+93 23 16 distinct | sufficient 16 blocked-at-most 14 exits 16 nodes 185997
+95 23 16 distinct | sufficient 16 blocked-at-most 14 exits 16 nodes 201675
+97 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 213785
+99 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 264909
+101 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 283673
+103 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 282917
+105 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 311539
+107 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 282501
+109 23 16 distinct | sufficient 16 blocked-at-most 14 exits 16 nodes 207471
+111 23 16 distinct | sufficient 16 blocked-at-most 14 exits 16 nodes 210521
+113 23 16 distinct | sufficient 16 blocked-at-most 14 exits 16 nodes 206889
+115 23 16 distinct | sufficient 16 blocked-at-most 14 exits 16 nodes 252067
+117 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 314923
+119 23 16 distinct | sufficient 16 blocked-at-most 14 exits 16 nodes 216279
+121 23 16 distinct | sufficient 16 blocked-at-most 14 exits 16 nodes 254035
+123 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 315777
+125 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 272297
+127 23 16 distinct | sufficient 16 blocked-at-most 14 exits 16 nodes 274981
+129 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 223251
+131 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 256915
+133 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 257975
+135 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 286399
+137 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 272263
+139 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 262379
+141 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 268913
+143 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 262757
+145 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 337751
+147 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 345211
+149 23 16 distinct | sufficient 16 blocked-at-most 14 exits 16 nodes 229517
+151 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 309203
+153 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 354013
+155 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 235437
+157 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 303545
+159 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 276281
+161 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 368761
+163 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 306155
+165 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 323645
+167 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 326407
+169 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 354927
+171 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 375963
+173 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 361139
+175 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 261553
+177 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 275161
+179 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 277123
+181 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 264873
+183 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 276029
+185 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 302959
+187 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 287023
+189 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 302675
+191 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 343973
+193 26 18 distinct | sufficient 18 blocked-at-most 16 exits 18 nodes 951215
+195 26 18 distinct | sufficient 18 blocked-at-most 16 exits 18 nodes 1118681
+197 26 18 distinct | sufficient 18 blocked-at-most 16 exits 18 nodes 982085
+199 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 415585
+201 26 18 distinct | sufficient 18 blocked-at-most 16 exits 18 nodes 822179
+203 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 371285
+205 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 342437
+207 26 18 distinct | sufficient 18 blocked-at-most 16 exits 18 nodes 1005939
+209 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 354917
+211 27 19 distinct | sufficient 19 blocked-at-most 17 exits 18 nodes 905033
+213 27 19 distinct | sufficient 19 blocked-at-most 17 exits 18 nodes 759811
+215 26 18 distinct | sufficient 18 blocked-at-most 16 exits 18 nodes 983379
+217 26 18 distinct | sufficient 18 blocked-at-most 16 exits 18 nodes 912699
+219 26 18 distinct | sufficient 18 blocked-at-most 16 exits 18 nodes 941837
+221 26 18 distinct | sufficient 18 blocked-at-most 16 exits 18 nodes 873005
+223 27 19 distinct | sufficient 19 blocked-at-most 17 exits 18 nodes 1059721
+225 26 18 distinct | sufficient 18 blocked-at-most 16 exits 18 nodes 1163585
+227 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 330865
+229 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 323601
+231 24 17 distinct | sufficient 17 blocked-at-most 15 exits 16 nodes 343731
+233 26 18 distinct | sufficient 18 blocked-at-most 16 exits 18 nodes 884023
+235 26 18 distinct | sufficient 18 blocked-at-most 16 exits 18 nodes 872953
+237 26 18 distinct | sufficient 18 blocked-at-most 16 exits 18 nodes 896633
+239 26 18 distinct | sufficient 18 blocked-at-most 16 exits 18 nodes 800471
+109 rows passed

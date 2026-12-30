@@ -1,0 +1,3 @@
+finite adjacent certificates 726 first (67, 10, 2, 5524) last (319, 11, 1, 139428)
+direct subset sum checks 1954
+parity identities 800

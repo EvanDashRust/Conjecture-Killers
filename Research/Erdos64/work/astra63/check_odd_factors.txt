@@ -1,0 +1,11 @@
+241 through 1199: 480 integer width tests
+Distance rows 109
+Direct subset checks 49947260
+k b r prefixes joint_tests max_depth suffix_states
+9 3 2 412 192 17 803
+11 4 2 6548 2921 28 8826
+13 4 2 34130 19780 24 8610
+15 5 3 18785 8546 12 16613
+17 6 4 12763 5196 9 40626
+19 7 4 3492 365 12 351456
+21 8 6 33227 11184 9 476825

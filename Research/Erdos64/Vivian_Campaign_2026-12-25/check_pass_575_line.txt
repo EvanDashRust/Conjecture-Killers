@@ -1,0 +1,8 @@
+Pass 575 synthetic line implication controls. All assertions passed; reproduce node check_pass_575_line.js. Coordinates and exact lengths only; no actual body or dyadic-free host assertion.
+{
+  "instances": 600,
+  "unsat": 64,
+  "walks": 128,
+  "witnessEdges": 980,
+  "largestRatio": 0.8888888888888888
+}

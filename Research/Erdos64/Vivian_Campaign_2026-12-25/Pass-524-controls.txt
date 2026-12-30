@@ -1,0 +1,2 @@
+{"sectorFixtures":100,"turns":100,"evenTurns":34,"fullTurns":66,"pathVertices":5299010,"discardedShortening":35405,"cyclePriceProfiles":1800,"pureParityProfiles":1200,"rowProfiles":775,"rowNonzeroWitnesses":775}
+All synthetic actual-turn, parity and incomplete-row polynomial controls passed. No dyadic-free fixture, cell supply or unrestricted theorem claimed.

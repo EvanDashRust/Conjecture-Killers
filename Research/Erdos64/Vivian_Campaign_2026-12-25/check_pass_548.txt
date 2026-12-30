@@ -1,0 +1,10 @@
+{
+  "distinct_port_cases": 9264,
+  "directed_paths": 720048,
+  "structurally_biconnected_or_small_cases": 3012,
+  "single_vertex_cases": 12,
+  "exploratory_repeated_tip_cases": 61122,
+  "exploratory_directed_paths": 3976550,
+  "exploratory_failures": [],
+  "status": "All distinct-tip gains have gcd 1 or 2. Repeated tips remain unproved in general. Written reduction, not full Lean."
+}

@@ -1,0 +1,3 @@
+Ordered coordinate patterns 16807
+Primary ties, two-sign ties (15, 45)
+Cross-step path and lead tests 10000

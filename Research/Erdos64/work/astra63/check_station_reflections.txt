@@ -1,0 +1,3 @@
+Forced-reflection tests: 52728
+Translation and class-count identities: 700
+Marker chains, signs and rank rounding: 53834

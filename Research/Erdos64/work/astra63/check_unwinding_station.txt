@@ -1,0 +1,2 @@
+nested prefix deletions: 8932
+paired power and congruence tests: 1683

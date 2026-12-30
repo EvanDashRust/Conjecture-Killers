@@ -1,0 +1,2 @@
+regions, distinct pairs, shared v 3300 738 594
+unions, triple augmentations, residual demands 1200 248 4552

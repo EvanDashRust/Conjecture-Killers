@@ -1,0 +1,29 @@
+Pass 578 authored synthetic graph, approximate metric and integer allocation controls. All assertions passed; reproduce node check_pass_578.js. No actual minimum graph or global ceiling assertion is tested by these controls.
+{
+  "spreadReceipt": {
+    "graphs": 500,
+    "triples": 12632,
+    "cyclesChecked": 37896,
+    "tight": 2238,
+    "smallSpreadTriples": 0,
+    "linkCases": 466
+  },
+  "treeReceipt": {
+    "blockTests": 450,
+    "pairTests": 7892,
+    "strictErrors": 2906,
+    "largestError": 3,
+    "branchBlockTests": 895
+  },
+  "metricReceipt": {
+    "cases": 371,
+    "centerCases": 300,
+    "powerPairs": 184360,
+    "leafChecks": 4444,
+    "maxW": 11,
+    "smallerEdges": 7529
+  },
+  "budgets": 10000,
+  "lowCases": 987,
+  "selectedNarrow": 987
+}

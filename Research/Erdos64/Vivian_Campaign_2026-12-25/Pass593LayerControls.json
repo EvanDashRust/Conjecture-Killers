@@ -1,0 +1,12 @@
+{
+  "controls": {
+    "tests": 1000,
+    "patterns": 56556,
+    "squares": 3622,
+    "closed": 19273,
+    "links": 52934,
+    "cleared": 13330,
+    "finalChecks": 7055
+  },
+  "scope": "Synthetic actual path arithmetic and maximal arm clearing; not a minimum census."
+}

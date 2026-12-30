@@ -1,0 +1,5 @@
+Length 10 periodic distance tests passed
+Length 14, spacing three, three odd placements ruled out
+Length 18 index caps 1 5 possible odd words 0
+Length 20 index caps 3 5 possible odd words 30
+Joint tests 2470

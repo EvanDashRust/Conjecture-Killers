@@ -1,0 +1,4 @@
+last-hit tests {'self': 480, 'hub': 540, 'shared': 2240, 'ordered': 630, 'overlap': 2240}
+last-hit orders 46232
+switch length 3 surviving hit offsets []
+switch length 5 surviving hit offsets [1]

@@ -1,0 +1,3 @@
+complementary pairs, strict penalty savings, H-free components 39751 5304 158
+single rethreadings, multiple components, repeated sites, strict savings 2197 1564 1953 639
+rejected disconnected words 1803

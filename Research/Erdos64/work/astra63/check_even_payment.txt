@@ -1,0 +1,10 @@
+free penalty tests 15658
+hard optimizers 3253
+long cycles 13353
+paid arm pairs 110
+safe pairs 289
+triple cases 1694
+unsafe violations of full spacing 1342
+triple-contact cycle lengths [10, 15]
+unsafe spacing control lengths [5, 5, 6, 13, 14, 15]
+100 branches of length three, fixed labels, score 300

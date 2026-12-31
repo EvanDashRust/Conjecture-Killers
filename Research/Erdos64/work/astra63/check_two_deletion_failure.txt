@@ -1,0 +1,11 @@
+Q (0, 5, 6, 7, 8, 9, 1, 4, 2, 3) components [[0, 5, 6, 7, 8, 9], [1, 2, 3, 4]]
+omissions 0 counts [(2, 1)]
+omissions 2 counts [(2, 36), (3, 6), (4, 3)]
+omissions 4 counts [(1, 61), (2, 115), (3, 34)]
+omissions 6 counts [(1, 123), (2, 87)]
+omissions 8 counts [(1, 45)]
+greatest number on an actual P-end path 6
+2 disconnected, all improve by deleting two 0
+4 disconnected, all improve by deleting two 8
+6 disconnected, all improve by deleting two 336
+8 disconnected, all improve by deleting two 21888

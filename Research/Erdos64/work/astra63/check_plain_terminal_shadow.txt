@@ -1,0 +1,3 @@
+positions: odd parts through 249
+H=24 admissible station sets 399
+midpoint identities through row 54, strides through 32

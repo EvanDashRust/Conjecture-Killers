@@ -1,0 +1,10 @@
+pole 3 7 gain 0 starts [1, 1, 1]
+pole 7 380208 gain 6 starts [3, 2, 2]
+pole 7 439472 gain 4 starts [2, 2, 3]
+pole 8 48641120 gain 9 starts [3, 2, 2]
+pole 8 91311172 gain 5 starts [3, 3, 3]
+assemblies 750
+families with rank loss 17
+literal powered lifts 10754
+no power 2609
+weighted assignments 54770

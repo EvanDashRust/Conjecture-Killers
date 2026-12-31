@@ -1,0 +1,9 @@
+hosts 623
+tests 45378
+second_folds 99780
+collisions 625
+restrictions 109635
+transfer 10
+forest_trials 139
+payment_cases 4800
+Finite folding, inheritance, pruning and slack checks passed.

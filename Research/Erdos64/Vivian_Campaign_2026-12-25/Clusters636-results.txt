@@ -1,0 +1,3 @@
+Pass 636 deterministic JavaScript controls (hosted execution, 31 December 2026 UTC)
+{"covers":6000,"paths":11068,"batches":11068,"triples":15000,"scales":20000}
+All assertions passed. Tests cover minimal open interval covers / closed depth, disjoint color and price batches, simple bypass routing, the three-leaf nonexact pair identity and scale/price guard selection. They do not validate the cited asymptotic graph lemmas or constitute a formal Lean proof.

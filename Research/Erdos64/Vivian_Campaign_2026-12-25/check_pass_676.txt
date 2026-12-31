@@ -1,0 +1,2 @@
+{"aggregateCases":320,"pairCount":1249,"excCount":1426,"selectedCount":1249,"bigCount":807,"smallCount":442,"componentCount":1847,"aggregateLabels":2872,"lowTotal":3486,"scope":"structural aggregate packing only"}
+{"ballCases":120,"ballPairs":518,"ballVertices":29239,"controlledEdges":3934,"isolations":518,"maxBoundary":48,"scope":"private balls, actual cut cover and restored-side construction; not proof of four-ear combinatorial hypothesis"}

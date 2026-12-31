@@ -1,0 +1,4 @@
+full-menu 330
+full-radius 380
+geometry 710
+strictly-above 710

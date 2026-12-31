@@ -1,0 +1,4 @@
+rigid cases, nonempty expansions, high ports, exact common turns 38 65 12 36
+advance intervals and disjoint charging 74987
+direct-only runs 6
+PASS finite checks only

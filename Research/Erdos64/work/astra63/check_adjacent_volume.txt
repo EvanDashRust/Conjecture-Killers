@@ -1,0 +1,4 @@
+real terminal movement and middle-component tests 1178 929
+independent short-span replacements 15612
+telescoping payments 98387
+PASS local geometry and arithmetic only

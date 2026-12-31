@@ -1,0 +1,13 @@
+{
+  "cases": 120,
+  "outliers": 450,
+  "uncoveredZero": 299,
+  "uncoveredOneSame": 245,
+  "uncoveredOneDouble": 245,
+  "oneColNeighbor": 2385,
+  "oneColDirect": 439,
+  "anyEarlierCover": 1252,
+  "sameColumnPhase": 11770,
+  "mixedTriple": 1264,
+  "parityStates": 4096
+}

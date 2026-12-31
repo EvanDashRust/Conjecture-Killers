@@ -1,0 +1,12 @@
+three-copy spectra 1400
+three-copy connectivity 570
+three-pole single-copy fusions 24
+two-color union bounds 6400
+cross-color collisions 4140
+same-color collisions 7380
+end-strip inequalities 19984
+secondary unary tests 17138
+separate entropy windows 523
+late two-fan corrections 20000
+exact-cell excess inequalities 10201
+exact words passing path test 5152

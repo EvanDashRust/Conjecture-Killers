@@ -1,0 +1,15 @@
+gain 1 all triples hit
+gain 3 all triples hit
+gain 5 all triples hit
+gain 7 basis pairs 0 possible exceptional shifts []
+gain 9 all triples hit
+gain 11 all triples hit
+gain 13 all triples hit
+gain 15 basis pairs 0 possible exceptional shifts []
+gain 17 basis pairs 0 possible exceptional shifts []
+gain 19 all triples hit
+gain 21 basis pairs 11 possible exceptional shifts [0]
+gain 23 basis pairs 0 possible exceptional shifts []
+gain 25 all triples hit
+gain 27 all triples hit
+gain 29 all triples hit

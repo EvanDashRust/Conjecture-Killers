@@ -1,0 +1,1 @@
+{'cuts': 1372, 'pairs': 1573, 'levels': 1372, 'separated': 6358, 'artificial_splits': 63250}

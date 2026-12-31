@@ -1,0 +1,6 @@
+linked 3694
+no crossing 2
+open connected piece 1696
+positive distance tests 3068
+subgraphs 956
+varying maxima 11

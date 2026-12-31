@@ -1,0 +1,4 @@
+height cells 127500
+reserve cases [(0, 115311), (1, 244188), (2, 54264), (3, 74613)]
+signed relays 10000
+scale exclusions 165

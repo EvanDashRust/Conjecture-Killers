@@ -1,0 +1,5 @@
+equal-price signatures 396
+radius matches 500
+suffix boundary tests 500
+temporal interval covers 500
+using unassigned-bin cover 495

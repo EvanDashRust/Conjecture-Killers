@@ -1,0 +1,8 @@
+Pass 662 hosted JS finite sumset arithmetic controls. 80 deterministic mixed primitive chains, middle interval bitsets, real join count translations and interval cycle checks. No independent proof of third-margin or marked-slot-loss, no graph census or repository scripts executed.
+
+{
+  "chains": 80,
+  "intervalBits": 376102,
+  "joinChecks": 240,
+  "cycleTests": 240
+}

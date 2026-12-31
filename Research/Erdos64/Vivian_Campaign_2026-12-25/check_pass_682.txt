@@ -1,0 +1,11 @@
+{
+  "testedBlocks": 433,
+  "exactPairs": 180,
+  "smallestBivalent": 4,
+  "configs": 552565,
+  "full": 2455,
+  "exact": 4,
+  "forks": 4,
+  "local": 16,
+  "dyadic": 16
+}

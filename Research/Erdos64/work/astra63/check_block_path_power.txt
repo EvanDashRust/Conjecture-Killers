@@ -1,0 +1,5 @@
+chains 375
+formal_transit 16028
+local_checks 35770
+paths 3750
+stationary 867

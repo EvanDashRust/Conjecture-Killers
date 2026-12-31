@@ -1,0 +1,7 @@
+bands 605
+departures 3953
+even sets 44059
+minimum trees 700
+multigraphs 800
+replacement checks 18167
+restored sites 45038

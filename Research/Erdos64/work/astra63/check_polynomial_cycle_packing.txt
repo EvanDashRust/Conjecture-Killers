@@ -1,0 +1,10 @@
+Polynomial cycle-packing controls
+cyclic separation with partial last bin  732
+descending threshold, deletion and sample exponents  4412
+joint order and deficiency estimate  2334
+one large host split into the maximum number  10
+samples retaining complete original cycles and stars  33040
+short circuits with genuine endpoint pairings  50362
+surgeries yielding multiple circuits  30682
+unspaced short-segment obstruction  1
+All assertions passed

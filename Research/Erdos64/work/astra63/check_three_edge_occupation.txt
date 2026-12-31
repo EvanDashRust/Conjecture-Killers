@@ -1,0 +1,4 @@
+three-edge classifications {'one bin excluded': 9, 'two bin proxies': 162, 'three bins': 162, 'local variable': 396}
+bounded proxy tables 3149
+two-step signed checks 21904
+OK. No finite coverage or asymptotic comparison certification.

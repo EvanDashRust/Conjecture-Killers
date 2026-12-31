@@ -1,0 +1,5 @@
+weak order strings 29520
+two-step cap tests 63504
+direct cap residue failures repaired by detoured reference 2997
+variable station-origin corrections 2000
+OK. No finite test for asymptotic graph inputs.

@@ -1,0 +1,7 @@
+signed pairs 30000 mixed signs 15546
+three cuts for two-axis families 5000
+two forward swaps retain the two prescribed pairs
+square-free bijections without a short star, thresholds 6448
+inter-anchor intervals 6424
+guard and constant checks
+OK. No finite test of the comparison, spacing theorem, or full coverage.

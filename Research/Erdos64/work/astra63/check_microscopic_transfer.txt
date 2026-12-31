@@ -1,0 +1,4 @@
+changed exterior rings 5000 rank differs 2495
+residue lengths and signed changes OK
+sampling through twenty intervals OK
+OK. No geometric or asymptotic comparison proof by computation.

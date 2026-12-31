@@ -1,0 +1,5 @@
+interlacing color checks 39528
+one-skip layouts 10000
+localized endpoint windows 14414
+arbitrary-subinterval negative control OK
+OK. No comparison assumptions checked by enumeration.

@@ -1,0 +1,4 @@
+all monotone pole sequences through nine pairs 9841
+long sampled sequences 271
+common pole negative control: disjoint matching stays at one
+OK. No validation of the geometric inputs by enumeration.

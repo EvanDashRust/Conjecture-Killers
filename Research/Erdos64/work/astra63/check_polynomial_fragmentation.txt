@@ -1,0 +1,3 @@
+bounded-height forests 300 removed 2628
+label restrictions 10000 duplicates detected 32083 full degree checks 19689
+split trials 588 duplicated 1522 pole charges 11944

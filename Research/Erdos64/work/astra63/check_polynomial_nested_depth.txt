@@ -1,0 +1,3 @@
+parity-price checks 10586 positive windows 18 odd-only 30 mixed 30
+half-unit positions 625591 cap parity pairs 229500 sparse three-position tests 500
+synthetic raw trees 50 with high joins 45 physical shores 347 nested pairs 991 depth at least two 413

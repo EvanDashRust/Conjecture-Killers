@@ -1,10 +1,12 @@
 # Operation Vise · frontier on 31 December 2026 UTC
 
-**Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart63.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
+**Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart64.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
 
 ## Decision sheet
 
-* **Current alternatives.** [Restart 63](ViseRestart63.md) covers [nested shortcut pressure](gap_lamination.md), [simultaneous bounded obstructions](path_rank_profiles.md), the [four-bivalent window](shared_closure.md), and the separate [rounded-degree comparison](rounded_demand.md) with its new [parity cut](projection_parity.md). The last density bound is specific to this auxiliary minimum.
+* **Interval and degree tests.** [Restart 64](ViseRestart64.md) gives a [cycle-rank test](rank_intervals.md) for variable intervals with [split offers](split_turns.md), the [normalized terminal comparison](normalized_profiles.md) and the [rounded-four classification](rounded_four.md). The latter still excludes a strict lower window as a hypothesis. [Geodesic activation](geodesic_activation.md) gives an opening diameter bound with no degree restriction.
+
+* **Previous alternatives.** [Restart 63](ViseRestart63.md) covers [nested shortcut pressure](gap_lamination.md), [simultaneous bounded obstructions](path_rank_profiles.md), the [four-bivalent window](shared_closure.md), and the separate [rounded-degree comparison](rounded_demand.md) with its new [parity cut](projection_parity.md). The last density bound is specific to this auxiliary minimum.
 
 * **Current distance bound.** [Near-quadratic length](distance_nearly_quadratic.md) and [sparse damage](nearly_quadratic_sparse_stars.md) upgrade the exponent below. At arbitrary degree, the distance at a rigid opening is \(O_\eta(w+M^{1/2+\eta})\) for each \(\eta>0\). [Restart 62](ViseRestart62.md) gives the exact comparison, [logical order bound](unrestricted_log_volume.md) and [two failed rank certificates](edge_half.md).
 

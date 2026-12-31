@@ -1,0 +1,29 @@
+outer=3 working, visited=100000 maximum=105
+outer=3 working, visited=200000 maximum=105
+outer=3 working, visited=300000 maximum=105
+outer=3 working, visited=400000 maximum=105
+outer=3 working, visited=500000 maximum=105
+outer=3 working, visited=600000 maximum=105
+outer=3 working, visited=700000 maximum=105
+outer=3 working, visited=800000 maximum=131
+outer=3 working, visited=900000 maximum=131
+outer=3 working, visited=1000000 maximum=131
+outer=3 working, visited=1100000 maximum=131
+outer=3 working, visited=1200000 maximum=131
+outer=3 working, visited=1300000 maximum=131
+outer=3 working, visited=1400000 maximum=131
+outer=3 working, visited=1500000 maximum=135
+outer=3 working, visited=1600000 maximum=135
+outer=3 working, visited=1700000 maximum=135
+outer=3 working, visited=1800000 maximum=135
+outer=3 working, visited=1900000 maximum=135
+outer=3 working, visited=2000000 maximum=135
+outer=3 working, visited=2100000 maximum=135
+outer=3 working, visited=2200000 maximum=135
+outer=3 working, visited=2300000 maximum=135
+outer=3 working, visited=2400000 maximum=135
+outer=3 working, visited=2500000 maximum=135
+outer 3 nodes 2560953 max sites 135 max depth 35
+children 2560952 cycle refusals 277922367 mark refusals 245377188 longer path refusals 759588
+verified outer=3 nodes=2560953 max sites=135 depth=35
+children=2560952 cycles=277922367 marks=245377188 longer=759588

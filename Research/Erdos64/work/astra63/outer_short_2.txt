@@ -1,0 +1,11 @@
+outer=2 working, visited=100000 maximum=80
+outer=2 working, visited=200000 maximum=80
+outer=2 working, visited=300000 maximum=80
+outer=2 working, visited=400000 maximum=80
+outer=2 working, visited=500000 maximum=85
+outer=2 working, visited=600000 maximum=96
+outer=2 working, visited=700000 maximum=103
+outer 2 nodes 713785 max sites 103 max depth 29
+children 713784 cycle refusals 69757506 mark refusals 51384785 longer path refusals 290471
+verified outer=2 nodes=713785 max sites=103 depth=29
+children=713784 cycles=69757506 marks=51384785 longer=290471

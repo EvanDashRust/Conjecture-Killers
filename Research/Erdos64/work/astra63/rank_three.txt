@@ -1,0 +1,18 @@
+outer=3 working, visited=100000 maximum=137
+outer=3 working, visited=200000 maximum=137
+outer=3 working, visited=300000 maximum=137
+outer=3 working, visited=400000 maximum=137
+outer=3 working, visited=500000 maximum=141
+outer=3 working, visited=600000 maximum=141
+outer=3 working, visited=700000 maximum=141
+outer=3 working, visited=800000 maximum=141
+outer=3 working, visited=900000 maximum=145
+outer=3 working, visited=1000000 maximum=145
+outer=3 working, visited=1100000 maximum=145
+outer=3 working, visited=1200000 maximum=145
+outer=3 working, visited=1300000 maximum=145
+outer=3 working, visited=1400000 maximum=148
+outer 3 nodes 1403553 max sites 148 max depth 41
+children 1403552 cycle refusals 150652154 mark refusals 174624595 longer path refusals 156821 earlier patterns 359349
+verified outer=3 nodes=1403553 max sites=148 depth=41
+children=1403552 cycles=150652154 marks=174624595 longer=156821 earlier=359349

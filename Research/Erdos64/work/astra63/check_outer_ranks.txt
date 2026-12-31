@@ -1,0 +1,7 @@
+all 25 level pairs, 105 listed moves, 10 strict rises
+35 coherent ranks, 210 initial query orders
+row 4, paired receipts agree, 889546 nodes, 105 sites, depth 31
+row 3, paired receipts agree, 1403553 nodes, 148 sites, depth 41
+row 2, paired receipts agree, 713785 nodes, 103 sites, depth 29
+row 1, paired receipts agree, 185477 nodes, 88 sites, depth 29
+all shorter rows plus five-position nodes 3304471

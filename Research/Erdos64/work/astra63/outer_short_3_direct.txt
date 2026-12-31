@@ -1,0 +1,4 @@
+outer 3 nodes 2870842 max sites 111 max depth 33
+children 2870841 cycle refusals 312165340 mark refusals 274471609 longer path refusals 818171
+verified outer=3 nodes=2870842 max sites=111 depth=33
+children=2870841 cycles=312165340 marks=274471609 longer=818171

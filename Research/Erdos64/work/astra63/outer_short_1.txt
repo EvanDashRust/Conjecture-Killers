@@ -1,0 +1,5 @@
+outer=1 working, visited=100000 maximum=88
+outer 1 nodes 185477 max sites 88 max depth 29
+children 185476 cycle refusals 16961119 mark refusals 15659902 longer path refusals 321928
+verified outer=1 nodes=185477 max sites=88 depth=29
+children=185476 cycles=16961119 marks=15659902 longer=321928

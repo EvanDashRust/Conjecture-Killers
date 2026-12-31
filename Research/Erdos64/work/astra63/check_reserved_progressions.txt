@@ -1,0 +1,4 @@
+full 2174
+miss 1826
+parameter sets 500
+real cycles 12500

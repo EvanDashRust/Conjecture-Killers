@@ -1,0 +1,10 @@
+1 neither, one, both 0 0 1
+2 neither, one, both 0 0 2
+3 neither, one, both 1 2 3
+4 neither, one, both 4 8 12
+5 neither, one, both 28 56 36
+6 neither, one, both 168 336 216
+7 neither, one, both 1508 2456 1076
+8 neither, one, both 12064 19648 8608
+traversal cases 46233 polynomial cases 873
+two three-vertex paths plus universal site, max 4, no partition

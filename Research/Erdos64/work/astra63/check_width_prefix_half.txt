@@ -1,0 +1,6 @@
+two-scale suffix placements: 30462
+binary row and suffix counts: 29997
+independent prefix additions: 800
+adaptive fork histories: 2187
+complementary simultaneous truncations: 9660
+PASS: arithmetic checks only

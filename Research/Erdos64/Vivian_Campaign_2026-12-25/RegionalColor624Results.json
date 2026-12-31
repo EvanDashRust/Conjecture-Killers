@@ -1,0 +1,19 @@
+{
+  "stats": {
+    "graphs": 1239,
+    "markings": 34426,
+    "individualGapChecks": 90562,
+    "positiveH": 18029,
+    "strictAlpha": 7710,
+    "erasureChecks": 280166,
+    "secondModulusChecks": 102754,
+    "residueChecks": 36058,
+    "markedHighCases": 3957
+  },
+  "boundaryStats": {
+    "pairs": 2194,
+    "positiveHNonzero": 968,
+    "degreeChecks": 2194,
+    "goodPathChecks": 1693
+  }
+}

@@ -1,0 +1,4 @@
+chains 4000
+growth transitions 40023
+joined pairs 13089
+residual clusters 4246

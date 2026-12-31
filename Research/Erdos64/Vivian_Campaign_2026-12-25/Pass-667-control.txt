@@ -1,0 +1,23 @@
+{
+  "graphs": 92,
+  "highGraphs": 31,
+  "shores": 314,
+  "nested": 285,
+  "sameClass": 93,
+  "distinctClass": 192,
+  "series": 25,
+  "seriesHigh": 7,
+  "parallel": 34,
+  "parallelExact": 14,
+  "rigid": 133,
+  "rigidHigh": 29,
+  "rigidRoutes": 270,
+  "compatibleExpanded": 21,
+  "incompatibleExpanded": 4,
+  "allBareAsideMarked": 108,
+  "cutCriterion": 113,
+  "capFactor": 133,
+  "skippedNonpole": 11,
+  "clockConstants": 1000,
+  "adaptiveChecks": 10000
+}

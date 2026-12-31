@@ -1,0 +1,9 @@
+closed prefixes 2110
+endpoint equalities 210
+graphs 1808
+internal departures 2726
+longest chain 11
+nonempty suffix trials 1488
+priced chains 14264
+sink arrival bounds 1780
+suffix trials 55355

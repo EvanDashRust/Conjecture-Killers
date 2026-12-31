@@ -1,0 +1,5 @@
+subset reductions 51883
+earlier and later signs, repeated Q images (78, 66, 78)
+two middle positions with corrected cost 734766
+tested origins and bin exceptions (185469, 77030)
+PASS finite arithmetic controls only

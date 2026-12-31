@@ -1,0 +1,2 @@
+{"cases":65300,"states":150934,"linearCases":32650,"linearStates":75469,"linearSentinel":215,"linearPair":2795,"fixedCases":6830,"rankMax":138,"groupMax":67,"nestedCases":6020,"zeroBCases":14354,"tIdent":2797,"tFull":213,"targetCases":160,"scope":"finite binary states, constant Schur responses, actual cut-port pairing. No physical cycle supply or arithmetic power capture proved by controls"}
+{"gridCases":1795,"gridValues":260747,"scope":"two coprime repeated-step banks, actual integer subset counts; no physical residue supply asserted"}

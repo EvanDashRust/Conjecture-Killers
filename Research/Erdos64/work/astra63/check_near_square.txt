@@ -1,0 +1,9 @@
+eligible child offsets = 10000
+helper doublings = 200
+installed interval covers = 3000
+integer modular inequalities = 12500
+lifted positive grids = 500
+ordered entry traversals = 7200
+reversed weak overlaps = 3186
+stale contacts and scans = 20000
+Strong matching, end-access geometry and grid join checks passed.

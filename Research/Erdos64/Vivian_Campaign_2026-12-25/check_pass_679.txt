@@ -1,0 +1,1 @@
+{"scaleCases":42,"editCases":42,"progressionCases":42,"exactLogIdentities":6,"descent":1000,"residueChecks":1348123,"scope":"strict scale inequalities, symbolic log balances, exact finite crossing and residues; no evaluation of signed constants or graph existence"}

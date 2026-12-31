@@ -1,0 +1,112 @@
+{
+  "graphs": 66,
+  "nested": 312,
+  "nonempty": 225,
+  "referencePairs": 1638,
+  "crossCaps": 4057,
+  "leafCross": 2,
+  "bypassOnlyLeafCases": 2,
+  "partitionReal": 1638,
+  "serialCapCycles": 102,
+  "serialWithMiddle": 59,
+  "unitLadders": 57,
+  "partitionCounts": [
+    {
+      "u": 2,
+      "raw": 2,
+      "ordinary": 1,
+      "exotic": 0,
+      "examples": []
+    },
+    {
+      "u": 3,
+      "raw": 10,
+      "ordinary": 0,
+      "exotic": 0,
+      "examples": []
+    },
+    {
+      "u": 4,
+      "raw": 45,
+      "ordinary": 2,
+      "exotic": 0,
+      "examples": []
+    },
+    {
+      "u": 5,
+      "raw": 208,
+      "ordinary": 0,
+      "exotic": 0,
+      "examples": []
+    },
+    {
+      "u": 6,
+      "raw": 1015,
+      "ordinary": 6,
+      "exotic": 0,
+      "examples": []
+    },
+    {
+      "u": 7,
+      "raw": 5262,
+      "ordinary": 0,
+      "exotic": 0,
+      "examples": []
+    },
+    {
+      "u": 8,
+      "raw": 28980,
+      "ordinary": 24,
+      "exotic": 2,
+      "examples": [
+        {
+          "a": 4,
+          "P": [
+            [
+              0,
+              3,
+              4,
+              7
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "a": 4,
+          "P": [
+            [
+              0,
+              3,
+              4,
+              7
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "u": 9,
+      "raw": 169176,
+      "ordinary": 0,
+      "exotic": 0,
+      "examples": []
+    }
+  ],
+  "arithmeticWitnesses": 300,
+  "badResidueControls": 1
+}

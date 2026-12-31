@@ -1,0 +1,5 @@
+density refinements 3000
+layouts -1 3276
+layouts 0 3276
+layouts 1 3276
+nested threshold tests 3000

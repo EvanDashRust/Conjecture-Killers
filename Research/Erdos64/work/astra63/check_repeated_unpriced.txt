@@ -1,0 +1,2 @@
+weakly ordered systems 1000 remaining records checked in affine covers 27157
+tied staircase systems 25

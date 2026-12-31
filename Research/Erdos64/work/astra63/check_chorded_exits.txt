@@ -1,0 +1,11 @@
+reduced 1 {'square or octagon': 32, 'tested': 92}
+complete through circumference 31, chords 1
+  signed lower bound 0 cases 1 [(2, 4)]
+  signed lower bound 1 cases 2 [(4, 5), (4, 9)]
+  signed lower bound 3 cases 2
+  signed lower bound 4 cases 135
+
+reduced 2 {'square or octagon': 736, 'tested': 8580}
+complete through circumference 31, chords 2
+  signed lower bound 3 cases 2
+  signed lower bound 4 cases 1264

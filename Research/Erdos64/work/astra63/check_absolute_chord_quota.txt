@@ -1,0 +1,13 @@
+Local checks passed. No proof verification or order bound.
+NetworkX 3.7
+bounded degree inequalities 48
+entropy successful trajectories 34138
+leaf cases after distance tests 2
+leaf configurations 1814
+projections 5828
+projections with seeds 2837
+quotient cycles 1975
+retained cycles 2080
+retention masks 2644
+slot inequalities 80
+trees containing repeated physical copies 26

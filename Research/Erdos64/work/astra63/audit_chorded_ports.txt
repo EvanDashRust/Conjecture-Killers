@@ -1,0 +1,17 @@
+Python 3.14.7
+chords 1 forbidden [2, 6, 14]
+gap lists 49 legal markings 10103
+worst arity counts {1: 20, 2: 24, 3: 3, 4: 2}
+arity above two {(4, 10): 4, (5, 6): 3, (5, 8): 3, (6, 11): 3, (6, 12): 4}
+chords 1 forbidden [2, 6]
+gap lists 49 legal markings 25079
+worst arity counts {1: 20, 2: 23, 3: 3, 4: 2, 5: 1}
+arity above two {(4, 10): 4, (4, 11): 3, (5, 6): 3, (5, 8): 3, (6, 11): 5, (6, 12): 4}
+chords 2 forbidden [2, 6, 14]
+gap lists 149 legal markings 11238
+worst arity counts {1: 149}
+arity above two {}
+chords 2 forbidden [2, 6]
+gap lists 149 legal markings 36961
+worst arity counts {1: 149}
+arity above two {}

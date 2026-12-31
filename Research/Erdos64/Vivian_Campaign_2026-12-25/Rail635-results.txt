@@ -1,0 +1,9 @@
+{
+  "increasing": 2493,
+  "decreasing": 2492,
+  "geometry": 4985,
+  "windows": 8539,
+  "groupsChecked": 12572,
+  "billChecks": 2372,
+  "descentChecks": 1
+}

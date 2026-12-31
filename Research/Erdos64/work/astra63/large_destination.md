@@ -1,0 +1,84 @@
+# Macroscopic private components force a single opposite receiver with a linear affordable menu
+
+31 December 2026 UTC. This attacks case 1 of [the private component trichotomy](whole_component_bill.md#3-a-trichotomy-at-all-exterior-labels), allowing **arbitrarily many labels**. After the extremal selection, take a slow cutoff for the large destinations. All remaining component interiors have one core serving the other labels at small cost. With the large destinations outside the core, the sublinear costs in that core permit a short terminal test near the far end of a much longer passage. This uses a multiple-label extension of the final-tile comparison in [the one-apex argument](apex_suffix_tile.md).
+
+## 1. Setting and claim
+
+Use [the extremal sparse opening](extremal_sparse_root.md) with the original raw price cutoff H, \(p_X/H\to\rho\), and the [changed reference and ordinary tests](one_foot_folds.md#1-statement). In particular L has two flanks P,Q, the real unit reserve g, the absent marker e, and a common translation of \(o(H)\). Choose the reference sufficiently cheap that its cost including either reserve option is below \(H/(10\rho)\) and \(H/128+o(H)\). This is allowed by the choice of \(\lambda\) in the extremal proof. Every terminal template of minimum cost below \(H/(2\rho)\) has nonbare bill \(o(H)\), uniformly. Every linkage menu is counted ordinarily through \(0.95H\) with multiplicity at most two against the original sparse parity.
+
+Let Z be an \(o(H)\)-site cut containing the marker and reserve ends. Suppose \(\Omega(H)\) different components W off L and Z have different designated contacts \(x\in L-Z\), and the largest proper price between **any** two different contacts of each W is at least \(\delta H\), with \(\delta>0\) fixed. Contacts can be on L or in Z. Use true slots incident with W and the true internal slots. No bound on the number of contacts or their degrees is imposed.
+
+After passage to a subsequence keep \(\Omega(H)\) of the W with x on one flank P. There is a **single site** y of the other flank Q such that for each of these W there are \(\Omega(H)\) different proper x,y prices below \(H/128\), with uniform coefficient. Every slot inside W or to a contact other than y is bare. The interior with x is bipartite, and there is no other Q contact. The two flanks must both be nontrivial.
+
+The conclusions concern W at the fixed macroscopic threshold \(\delta\). Small constants below may depend on \(\delta\) and on the original hypotheses. Any chosen linear subfamily of the W's is also eligible to start this argument.
+
+## 2. A common small set paying for all the high destinations
+
+Keep the starts on P. For a contact z other than x write \(b(x,z)\) for the largest proper x,z price through W. Put \(m_W=\max_z b(x,z)\), so \(m_W\ge\delta H/2\) by reaching a largest passage from x at its first internal hit and taking the more expensive half. The open physical interior is connected by the slot geometry. Every such cost is \(O(H)\).
+
+For fixed \(\tau>0\) we claim that off \(o(H)\) W's every z with \(b(x,z)\ge\tau H\) belongs to a **single bounded list**. This is the high-price calculation of [Vivian 630 §5](https://github.com/EvanDashRust/Conjecture-Killers/blob/a8d10039/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-630.md) with a simultaneous cover.
+
+For on-L z choose a maximal list with different W and all pairs of L tips disjoint. The list has bounded size by [the disjoint-span and monotone order bound](deep_stem_cut.md#1-two-packing-facts), using physical upper prices and the \(O(H)\) arbitrary path bill. Delete the used W's and those whose x is a used tip. All remaining high on-L destinations must be among the used tips. This is valid even when a destination could also have served as another start.
+
+For off-L z greedily take pairs of W's with a common such high z, never repeating a W or a z. Their two paths meet only at z and together give a proper L-ear. Again the list has bounded size. Delete the used W's. Every still unlisted z can be high on at most one remaining W, so discarding those records costs at most \(|Z|\). This proves the claim.
+
+Choose \(\tau\downarrow0\) slowly and let Y denote the resulting list of large destinations (in this note the letter Y for a set of sites does not denote the containing raw). Require \(|Y|\le H^{1/4}\). Remove starts lying in Y. At the same time keep the fixed bounded list \(Y_0\) and exclusions for threshold \(\delta/8\), including \(Y_0\) in Y. All the labels in Y are actual sites in \(L\cup Z\), and
+\[
+              \max_{z\notin Y,\ z\ne x} b(x,z)=o(H)
+\]
+uniformly, using zero on an empty list. The labels in Y will remain distinct in all physical passages.
+
+## 3. The core of the remaining destinations
+
+For each W call \(z\notin Y,\ z\ne x\) a low destination. Temporarily identify all the low destinations of W to a sink q **as a connectivity test only**, omitting the high destinations. Retain W and x with all associated edges to x and q, but no edges among contacts. Use the union T of all simple x,q paths as a core. Any repeated edges at q can be treated individually with their actual destinations recorded. Without any low destination take \(T=\{x\}\). All x,q paths have price \(o(H)\) because each ends at its first low contact. Put b equal to the largest such price, or zero.
+
+Every neighbor in W of a low destination lies on T, since one can approach it from x inside W and finish at q. Every component D of \(W-T\) has a unique joint v in \(T-\{q\}\), possibly x. Indeed W with x is connected, no D sees q and two different joints would put its connecting path into the core. Every v in \(T-\{q\}\) has an approach from x within T missing q of price at most b, or trivial at x.
+
+Each D has at least two other contacts, all in Y, by 3-connectivity of R. Test the fold of all these labels in D, retaining v. As in [the chamber test](extremal_folded_apices.md#2-chambers-in-the-same-rigid-opening), failure opens a power between different actual Y sites, allowing v internally. Taking one failure per W gives \(O(|Y|\log H)=o(H)\) W's by the fixed-power projection. Discard them. Success means exactly two Y contacts each with a single incidence and one or two incidences at v. Each choice from v to one contact has an available cost \(o(H)\) avoiding the other contact by the bounded damage and short-minimum argument of [one-foot folds §1](one_foot_folds.md#1-statement).
+
+We need two uniform consequences.
+
+1. Every Y contact incident with a retained W has an x approach of price \(o(H)\) through that W. A direct slot at T can be reached via the indicated approach of cost at most b, then taken at minimum \(o(H)\). In a hanging D use its cheap turn after the same approach to its joint. In particular for an off-L label we can keep an independent second W giving a cheap access, except for \(|Y|\) records at labels with just one W. All witnesses before the singleton discard remain available.
+2. All direct slots from \(T-\{q\}\) to Y have maximum \(o(H)\), and **every** proper v-to-Y turn through a hanging D has maximum \(o(H)\), after removal of \(o(H)\) W's.
+
+For the direct statement attach the approach at T. If the receiving site is on L this path can replace the corresponding L interval, including across the reserve. Otherwise use a second W to the same receiving site, obtaining a P replacement. The containing terminal template is affordable at minima, below \(H/(2\rho)\), so [extremal suppression](extremal_sparse_root.md#4-range-of-the-conclusion) applies even if a single direct slot was in question.
+
+For the other assertion of item 2 suppose a linear list has turns of maximum at least \(\epsilon H\) for fixed \(\epsilon>0\). Choose one D per offending W and keep its approach to v of cost \(o(H)\). Repeat [the two-label comparison](one_foot_folds.md#2-making-the-two-sparse-tests-agree) on these records. The only change is a fixed additional shift from x to v on every tested path through D. On P or off L we obtain sparse ordinary prices of the D turns through \(0.9H\), using a different W if a second off-L access is needed. With both labels on Q, all but \(O(|Y|)\) pairs have at least one inverted choice against some other record. That choice has a sparse ordinary test. The other has a sparse parity test using the two prefixes. Thus the union of the two D menus is sparse in **one common parity** through \(0.9H\). All supports of extensions remain outside that D except at the designated entrance and exit. By [the simultaneous-turn bound](extremal_folded_apices.md#3-two-simultaneous-turns), each pair of labels supplies at most eight such D's, costing \(O(|Y|^2)=o(H)\) W's. This proves item 2 by diagonalization.
+
+The core has logical circumference at most \(2b\) off q, since every internal circuit in the core has two disjoint x,q approaches upon making the artificial edge xq available for 2-connectivity. The approaches may not need or use the edge xq, since each ends on the circuit, the sources are distinct and the paths are disjoint. Equivalently, work in its individual through blocks. Every edge internal to T is on an x,q path and has maximum at most b. We have obtained these small bounds only **within** the core. Large passages ending via Y are still possible.
+
+## 4. A terminal section with only boundedly many destinations
+
+Take a proper x-to-contact maximizer of price \(m=m_W\). Its endpoint belongs to Y since \(m\ge\delta H/2\). It consists of a simple path R' from x in \(T-\{q\}\), then a direct slot to Y or one turn through a single D. No excursion through a D can return to the core. This last part costs \(o(H)\), and all edges of R' have maximum \(o(H)\). Fix \(0<\lambda<\min(\delta/32,1/1024)\). Take the shortest suffix in steps of the full route beginning at an R' site u with actual cost at least \(\lambda H\). Its cost is
+\[
+                             t=\lambda H+o(H).
+\]
+In particular it contains at least one R' step. The original prefix to u costs at least \(\delta H/4\).
+
+There is an alternative cheap prefix to u. Use indices on R' starting at zero from x. Any connection off R' inside \(T-\{q\}\) between two sites of R' spans at most \(2b\) steps by closing on the path. A direct rail step spans one. If the index j of u is at most \(4b+10\), take the original prefix at minima. Otherwise take in T an x,q path through the site of index \(i=j-\lceil3b+3\rceil\). Stop at its first R' hit of index at least i. This hit is before j by the span bound and the preceding hit. Follow R' from there to u at minima. This is simple and costs \(o(H)\), using at most b approach steps and \(O(b+1)\) further steps.
+
+Keep the following logical subgraph.
+
+* Keep the R' suffix beginning at u with its internal chords, and all components off R' in \(T-\{q\}\) touching that suffix but no earlier R' site, with their incident edges to it.
+* Restore the hanging D's meeting the kept core at their joint, and all actual edges to Y from these or from the kept core. No edge among the labels is used. There are no low exits to restore. Indeed any connection off R' from an R' suffix site to q would give an x-to-low passage with prefix of cost at least \(\delta H/4>b\). This excludes direct incidences and ones in the kept components alike.
+* Remove u and all labels temporarily. Use the component containing the next R' site. Restore u and just the actual labels touching this component with all their edges into it. Restore whole true slots.
+
+Both prefixes to u miss the open piece. The second prefix has no earlier visit to an R' suffix site, and cannot enter a kept off-path component, since entry from outside would require such a visit. The core approaches also use no D. Hence a proper u-to-label path in the piece extends with **either** prefix, in particular with the expensive original prefix. The old suffix remains in the piece since its R' sites after u and any used D are connected without u or labels. The open physical region is connected as in §1. The only internal sites that could have lost stars are the first \(2b+2\) logical positions on the R' suffix. Indeed any further incidence from that suffix into an omitted part in T would supply a chord or a connection back to an earlier R' site, impossible by the span bound. Interior sites of retained components off R' have no such omitted incidences. This counts damaged sites, regardless of the number of omitted edges.
+
+Every proper u-to-label price there is at most t by extension with the old prefix. The maximum over those contacts is exactly t, and the maximum between any two contacts is at most \(2t\) by first hit. Each retained label is reachable by a proper u-to-label path. Consequently each belongs to the **fixed bounded list** \(Y_0\), since extension by the expensive prefix gives maximum at least \(\delta H/4\).
+
+Apply [the prescribed-entrance theorem](proper_terminal_count.md#1-statement) with u as entrance, at most \(1+|Y_0|\) contacts and \(o(H)\) interior low sites. We obtain at least \(c_\delta H\) different prices to some one label, each at most t. Extend now by the cheap prefix. The resulting prices from x are at most \(\lambda H+o(H)<H/128\) on proper passages in W.
+
+## 5. The receiver and the whole component
+
+If this receiving site were on P, replacement on P would contradict the ordinary linkage count. Off L, a second cheap arrival to the same site from another W gives the same contradiction, by §3. Hence it lies on Q. Take a linear family with the **same** receiver y since the choices lie in \(Y_0\). A trivial receiving flank would be a degree-three pole, impossible. Use [the sign selection](dense_receiver_concentration.md#2-choosing-the-ordered-records-at-the-cutoff) to keep a linear list with one chosen price per W, so both signs in that test are injective. Omit the negligible parity exceptions and keep the central half, keeping the outer quarters as reference witnesses as in [the parity-bypass argument](receiver_bipartite_core.md#2-an-odd-bypass-would-change-many-individual-parities).
+
+The full b of that earlier argument need not be small here. Instead, **every contact** has a cheap access from x: low destinations by definition, high ones by §3. Thus another Q contact is impossible by the same inversion test against the earlier or later reference records. For each off-L label keep the records sharing that label with another central W, deleting at most \(|Z|\) records having any singleton off-L label. Pairing with that record's fixed cheap passage is valid regardless of later discards. At every \(z\ne x,y\), all **cheap** proper x,z passages of cost \(o(H)\) have one parity. This follows for P labels by using them directly as bypasses, and for off-L labels by pairing, then applying the fixed parity of these P bypasses. A contradictory sequence only needs one pair of violating cheap prices in one W at a time.
+
+Every T edge and every low exit is on such a cheap proper passage, even at true maxima. Thus all these slots are bare, by unit variation. Every direct slot from T to a different high label than y is also bare, by §3 and the same argument. Within any hanging D, every edge apart from y incidences lies on a proper turn from its joint to another high label different from y. To see this, use the [auxiliary contact argument](receiver_bipartite_core.md#3-every-edge-except-the-slots-to-y) inside D with v as entrance. After deleting an interior site every remaining component has an incidence to v or a label other than y by 3-connectivity. Thus the artificial last site joined to v and the eligible exits gives a 2-connected graph. Restore the actual last incidence and prepend the T approach. The resulting passage is cheap at all prices by §3, so all these edges are bare too. The same two-arc argument with this completion shows \(D+v\) bipartite. Indeed an odd cycle there admits two disjoint approaches from v and the artificial last site, giving two cheap turns of opposite parity to the same label.
+
+Finally \(T-\{q\}\) is bipartite by the same cycle argument using x and q, since each core edge is on an x,q path and both arc choices end by the same q incidence, hence the same actual low destination. This includes the singleton case. Each D attaches only at its own joint, proving bipartiteness of \(W+x\) and the remaining assertions.
+
+The proof allows other long **prices** ending at a label different from y. It excludes nonbare slots to those labels by visits at small cost. A large all-bare path and many incidences to the single occupied y remain possible under these deductions.
+
+[Controls](check_large_destination.py) and [receipt](check_large_destination.txt) cover prefixes avoiding the kept portion and the expensive suffix comparison at several exit labels. The extremal and fold arguments are separate written inputs.

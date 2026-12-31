@@ -1,0 +1,2 @@
+{'chord words': 1050, 'diagonal collision equalities': 4608, 'largest generated chord word': 992, 'role arrays': 256, 'tripod price lists': 2892}
+price and trace controls passed

@@ -1,0 +1,3 @@
+one-label jump checks through 10000
+{'arcs lifted': 3335, 'distinct endpoints': 200, 'same endpoint': 200}
+physical cycle assembly controls passed

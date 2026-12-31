@@ -1,0 +1,51 @@
+# Concentration at real receivers for power and dense passages of unbounded cost
+
+31 December 2026 UTC. This extends [Vivian 629 §2](https://github.com/EvanDashRust/Conjecture-Killers/blob/9deb54d7/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-629.md) to **repeated Q tips** in a necessary concentration test. The new bound is a tail in the number of different receivers, not a bound on the load of the largest one.
+
+## 1. Result
+
+Use the two-track setting of [affordable bands](affordable_bands.md) at cutoff H. Thus e and g are disjoint, P and Q are oriented from e to g, the held linkage costs at most \(H/8\), the total number of linkage prices through H is \(o(H)\), and the path-maximum and short-minimum conditions there apply. Take private rungs from different P sites to Q sites, with possible repetitions of **only** their Q tips. Require privacy of all offered supports off these ends and the use of whole slots. For every rung allow one of the following data:
+
+* a power price through \(H/64\), including one and two,
+* at least two prices forming a set of cardinality at least c times its own maximum through \(H/64\), with c fixed positive,
+* a fixed price bounded by a constant D.
+
+In the second case the **offered** maximum is at most \(H/64\). More prices can be physically available than are used in these tests. Then with \(\eta>0\) fixed, all but \(\eta H\) rungs are received at a bounded number of Q sites, with a bound allowed to depend on the sequence and \(\eta\). Equivalently every list in which each reception count is \(o(H)\) uniformly has size \(o(H)\). The equivalence is the [heaviest-first argument](receiver_concentration.md#1-statement). The third type follows from [the short case](private_receiver_concentration.md), so we treat a linear contrary list of just one of the other two types.
+
+## 2. Choosing the ordered records at the cutoff
+
+Only \(o(H)\) different Q sites occur by taking one rung per receiver in the [matching theorem](https://github.com/EvanDashRust/Conjecture-Killers/blob/9deb54d7/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-629.md). The inversion selection there still leaves a linear nondecreasing list. Here is the check with repeated contacts.
+
+Use increasing P ranks to break Q ties in [the displacement calculation](ordinary_repeated_vines.md#2-deleting-inversions). All partners are **strict** inversion partners of their pivot. Within one partner list, prices are counted by [power rails](power_rail_count.md) or [dense rails](dense_weighted_rails.md) with weights one. Each allows repeated Q ends. In a hypothetical displacement of linear size each Q multiplicity is still little-oh of that size. Thus the same fixed number of ordered rectangles as in the matching theorem exists, never splitting a Q tie. The count-critical end on X and the prescribed end on Y are the same for all their local crossings. A rectangle with small **maximum crossing bill** is obtained by joining the alternating rectangles through skipped ones. This uses only strict separation of actual ranges between rectangles. Thus a linear displacement contradicts the affordable crossing count with the pivot fixed, exactly as in the matching proof.
+
+For the remaining ordered pivot blocks use alternate ones if needed to separate shared boundary Q sites. Their local maximum rung bills sum to \(O(H)\) by true simultaneous linkage. The \(O(1)\) bills above \(H/8\) cost only \(o(H)\) records by the displacement test. Use boundedly many batches of total bill at most \(H/4\) on the rest. All variable blocks have excess cardinality at least a fixed positive constant times their displacement, hence cost \(o(H)\) records in aggregate. In single-price blocks the displacements are bounded, and every other pivot has a different Q end by the strict inversion partner. This gives the required nondecreasing list, discarding \(o(H)\) rungs overall.
+
+Write x for the physical P coordinate of each marked tip. Select a linear subfamily and one price \(p_x\) per member so that
+\[
+                       x+p_x,\qquad x-p_x
+\]
+are separately injective within each Q group. At a power use the given price. A collision would close to twice the larger power on the actual P gap. For the other case choose independently and uniformly in each offered menu. If their maxima are \(m_i\le m_j\), a collision in either sign requires the P coordinates to differ by at most \(m_j\), and has probability at most \(2/(c m_j)\) conditional on the choice at i. Charge this pair at j, breaking ties once. There are at most \(2m_j\) different competing P coordinates. Hence some choice has only \(O_c(n)\) conflicts on n records. Keep an independent set of linear size, for example by taking vertices earlier than all neighbors in a random ordering and using the arithmetic-harmonic mean inequality. Only the selected physical price is used henceforth.
+
+## 3. Shared resources without a bound on the lengths of the rungs
+
+Use the [six-foot vertex cut](six_foot_transversal.md#4-meaning-for-two-available-tracks). Omit the \(o(H)\) rungs with a marked P start or with an open interior meeting this cut. This need not omit any rungs merely because their **Q** end is in the cut. Each remaining component off the rails and the cut now contains interiors of at most five retained rungs, since their P starts are different. Direct rungs need no interior.
+
+As a result **any** list of \(o(H)\) disjoint paths off the rails meets only \(o(H)\) retained rung interiors. Indeed splitting at the cut leaves at most the original number of paths plus the size of the cut in nonempty pieces. Each piece is in just one such component. This extends to boundedly many lists of this kind. In particular there is no aggregate cost requirement in the [interference rule](private_receiver_concentration.md#1-interference-over-a-list). We use this cut only for counting intersections. All resource and routing tests are still performed on the original uncut opening.
+
+## 4. Excluding one large displacement between contacts
+
+Redo [the resource rank test](receiver_concentration.md#3-no-resource-spans-a-linear-number-of-ranks) on the surviving linear list. A resource spanning a linear number of ranks again has a representative of cost at most \(H/16\) spanning a linear number. After omitting rung interiors that it meets, and partially covered end groups, the intervening list is still linear. The interfering list is \(o(H)\) by §3. The Q groups number \(o(H)\), with sublinear maximum size.
+
+With a Q bypass use the two rungs from each group, one fixed at the first retained tip and one variable, to detour on P through the freed Q site. With a P bypass use consecutive pairs of Q groups to detour through P, fixing one rung and varying the one in the larger group. For an inverting passage use the latter test with one further rung as guard from the last group, reversing the rails first if necessary. In these tests the moving prices are constant plus one of \(x+p_x,-x+p_x\). Thus the prices are distinct for the moving choices. The total of the excess cardinalities is linear, allowing losses of two per group, the omitted partial groups and at most two further groups. No single detour costs more than \(H/32\) in rungs.
+
+Here we **cannot** pay for every rung in the original list. Instead take just the used group tests. Their maximum added rung bills sum to \(O(H)\), since the detours can all be used at those maxima at once on one true linkage, without any price cutoff for this estimate. Partition these tests into boundedly many batches of summed rung maxima at most \(H/4\). In each batch leave every other detour straight. The held rails, the one representative and the optional guard add at most \(H/8+H/16+H/64\). Thus all actual choices in a batch are affordable. Integer addition of their local menus contradicts the sparse cutoff. This proves that **every** resource has rank span \(o(H)\).
+
+Use [the affordable section and connectivity checks](receiver_concentration.md#4-a-section-where-every-price-is-affordable), now using §3 here at each interference test of [the shared-component argument](private_receiver_concentration.md#3-all-supplementary-uses-in-the-ordered-argument). In the selected section the **entire** local linkage menu is affordable after extension. The ordering proof uses exactly the two injectivities of §2 within each group, including in the [moving-contact correction](ordinary_repeated_vines.md#5-a-moving-contact-with-a-freely-chosen-suffix). It no longer needs a common price or a variation in the designated menu. This final contradiction proves §1.
+
+## 5. The surviving prices at one receiver
+
+On the [changed sparse path](sparse_opening_volume.md#2-the-new-base-and-the-same-exceptional-slots), use the linkage cutoff as H here, with the raw cutoff \(2H\). At a fixed Q receiver, let the rung prices be those chosen in §2. Going forward from the first mark along P, taking a rung and going **back toward that mark** on Q is a terminal route omitting g. It costs at most \(H/8+H/64\) before the common exterior translation. Thus at all but \(o(H)\) of these starts, \(x+p_x\) has one fixed parity after the Q and exterior shifts are accounted for. Indeed all these values are distinct. In particular for power prices above one, almost all the contributing P coordinates at a single such receiver agree modulo two.
+
+In the dense case an even stronger test is available without fixing the representative prices. For any linear family at one receiver the number of offered prices of the required parity at x must be \(o(m_x)\) on all but \(o(H)\) records, uniformly after diagonal selection, where \(m_x\) is the individual maximum. Otherwise for some fixed \(\alpha>0\) a linear set of x's contributes at least \(\alpha m_x\) appropriate values each in \([x+1,x+m_x]\), before adding the common offsets. Select disjoint such intervals greedily by decreasing \(m_x\). Threefold enlargements cover the others, so their total lengths are \(\Omega(H)\) by distinct integral x. This gives a linear count in the prescribed parity below the original cutoff.
+
+[Finite checks](check_dense_receivers.py) and [receipt](check_dense_receivers.txt) cover simultaneous sign selection, the price charges in the batches and the final disjoint intervals.

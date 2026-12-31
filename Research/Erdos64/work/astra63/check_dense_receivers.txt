@@ -1,0 +1,3 @@
+starts in 2000 sign tests 62694
+batches in 2000 bill tests 48725
+starts in 2000 interval tests 159571

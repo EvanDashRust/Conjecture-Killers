@@ -1,0 +1,2 @@
+three occupied layouts, exterior layout [9009, 9009, 9009, 819]
+geodesic graphs, distant returns (12958, 4416)

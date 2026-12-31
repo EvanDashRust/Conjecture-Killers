@@ -1,0 +1,3 @@
+two-connected fixtures 2000 assigned green starts 4412
+pendant inequalities 12000
+prefix conflict lists 128

@@ -1,0 +1,4 @@
+forest sample bounds through d=9999
+interrupted reverse paths with both endpoint options 1000
+largest count of early choices 926
+OK. No claim of model realisability or end-to-end verification.

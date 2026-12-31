@@ -1,0 +1,11 @@
+Whole-bin and tight ladder controls
+conflict thinning under capped visits  500
+inclusion-minimal partial covers  455
+joint pair degree tests  9
+laminar omission and fresh-price recursion  4020
+merger and opposite-terminal prune  180
+ordinary and low-pole collision tests  245
+reversal at new path coordinates  1500
+two offers with one possible conflict  38816
+unqualified shadow collision rejected  1
+All assertions passed

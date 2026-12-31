@@ -1,0 +1,8 @@
+Uniform station and nested parity controls
+actual nested detour choices  34104
+cap and rounded payment coordinates  5850
+complete common parity masks  192
+frequent positive menu and absorption  2035
+monotone parent gcd along a chain  24972
+nonunit-step obstruction retained  1
+All assertions passed

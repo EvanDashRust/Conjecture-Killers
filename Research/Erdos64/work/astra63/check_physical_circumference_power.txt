@@ -1,0 +1,4 @@
+equal classes 63
+separate caps 14308
+target 18 7641
+target 9 7359

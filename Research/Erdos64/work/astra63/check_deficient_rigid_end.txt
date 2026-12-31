@@ -1,0 +1,3 @@
+indexed pairs of complementary arrivals 24560
+band residue samples 500
+reversed common order negative control OK

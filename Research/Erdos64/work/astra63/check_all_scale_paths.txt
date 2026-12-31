@@ -1,0 +1,5 @@
+blocks 7223
+genuine bypasses 540
+graphs 1050
+merged-label tests 867
+physical interior stars 12200

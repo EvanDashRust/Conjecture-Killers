@@ -1,0 +1,5 @@
+pivots 6912
+protruding reversals 14607
+simultaneous paths 2323
+swaps used 5497
+tie charges 1695

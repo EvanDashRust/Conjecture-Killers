@@ -1,0 +1,13 @@
+SEEDS 1 1 1
+SEEDS 2 6 6
+SEEDS 3 37 24
+SEEDS 4 293 187
+SEEDS 5 1505 815
+KNOWN 5 810 TODO 5
+SOLVED 5 210 012340123401234011230110000000 variant 7 nodes 4942 children 4941 visits 883580219 rank 203 depth 16 order 89
+FAIL 5 50 time nodes 584
+FAIL 5 272 time nodes 37
+FAIL 5 402 time nodes 209
+FAIL 5 399 time nodes 160
+PROGRESS 5 5/5 seconds 144.162
+ROW 5 reps 815 ordered 1505 closed 0 nodes 5932 children 5927 visits 3899976036 queries 123415 cycle 32520490 longer 295140 rank 279 depth 28 order 145 seconds 144.163

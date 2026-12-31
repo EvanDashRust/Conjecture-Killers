@@ -1,0 +1,4 @@
+all nine present 216
+failed near-spanning test 580
+formal shifts 1552
+quotient valuations 12736

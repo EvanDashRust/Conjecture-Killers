@@ -1,0 +1,4 @@
+Six-cycle bounded endpoint controls 11 34
+Directional lower counts {3: 4, 5: 5, 6: 6, 7: 6, 9: 7, 10: 8, 11: 8, 12: 9, 13: 9, 14: 10, 15: 10, 17: 11, 18: 12, 19: 12, 20: 13}
+Nonnegative covering inequalities 57
+Upper density at most 1812501552/3076923047 strictly below 59/100

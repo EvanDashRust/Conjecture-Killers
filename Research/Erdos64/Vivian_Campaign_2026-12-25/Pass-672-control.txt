@@ -1,0 +1,15 @@
+{
+  "colorLists": 509,
+  "coveredPairs": 21978620,
+  "maxColorings": 32,
+  "greedyTrials": 800,
+  "rankTrials": 5000,
+  "rankAccepted": 264,
+  "rankPathChecks": 300,
+  "monotoneChecks": 1000,
+  "physicalRailFixtures": 100,
+  "freshSourceChecks": 100,
+  "matchingChecks": 100,
+  "componentCharges": 1200,
+  "starChoices": 100
+}

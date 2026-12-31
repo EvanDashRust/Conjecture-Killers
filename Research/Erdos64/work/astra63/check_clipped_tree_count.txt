@@ -1,0 +1,3 @@
+conflict graphs 34167
+seven-leaf stars 6206
+tree intersections 21029

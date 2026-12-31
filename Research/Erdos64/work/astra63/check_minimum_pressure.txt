@@ -1,0 +1,8 @@
+changing-cost overlaps 500
+cluster stages 16946
+crossing cycles 4
+increasing odd prefixes 24
+nested paths 8
+odd branch and term lifts 4000
+ordered matching partitions 46233
+stabbed-edge descents 10000

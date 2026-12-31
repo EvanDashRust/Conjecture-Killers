@@ -1,0 +1,3 @@
+anchored cluster inequalities 8000
+sorted subsets 13375
+weighted schedules 5913

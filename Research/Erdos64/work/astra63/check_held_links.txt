@@ -1,0 +1,6 @@
+sites 2 parity trials 3
+sites 3 parity trials 192
+sites 4 parity trials 300
+sites 5 parity trials 300
+four-ear orders ['01456273', '01456723', '04156273', '04156723', '04516237', '04561237']
+8000 margin checks

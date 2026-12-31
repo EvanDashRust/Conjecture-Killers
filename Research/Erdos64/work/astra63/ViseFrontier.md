@@ -1,8 +1,12 @@
 # Operation Vise · frontier on 31 December 2026 UTC
 
-**Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart75.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
+**Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart76.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
 
 ## Decision sheet
+
+* **Conditional logical ceiling and finite restrictions.** [Restart 76](ViseRestart76.md) gives [the odd-window test](relative_interval_slots.md#7-half-density-on-moving-windows-suffices) at the opening realizing M. An asymptotic half density with an error is insufficient for this argument. Separately [the triangle count](triangle_density_rank.md) requires \(22s\ge n+36\) in every cubic counterexample, with s vertices off triangles. [Half-integral weights](half_cut_rank.md) and [mixed turn data](mixed_turn_rank.md) give a rank-two exclusion and numerical rank-four controls. At radius six [row six](sixth_ranks.md) is complete. Rows five through one remain separate.
+
+* **Hereditary and boundary costs.** [Prices at every opening](all_opening_moments.md) have superlinear moments after a specified largest-child exception at maxima. [Actual boundary names](all_boundary_names.md) are paid once per component even at arbitrary ambient order. [High-center families](hub_cycle_families.md) may have a dyadic total with a repeated center.
 
 * **Every physical scale.** [Restart 75](ViseRestart75.md) records [coverage in blocks and terminal intervals](all_scale_paths.md), [the cut charging each label](relative_path_cut.md), and [a relative signed estimate](local_steiner.md). With z low sites and k disjoint paths each carried inside a block, coverage is \(O(n((1+z+k)/n+1/N)^\delta)\) even at unrestricted ambient order. [Small tests](folded_star_cover.md) can merge boundary names, but every multi-block region used on a real circuit avoids them. No numerical exponent or first-obstruction ceiling.
 

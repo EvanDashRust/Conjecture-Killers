@@ -1,0 +1,15 @@
+short triples 792 rim orders 4091
+order 3 graphs 1 X-no-step 0 anchor-tests 0
+order 4 graphs 0 X-no-step 0 anchor-tests 0
+order 5 graphs 1 X-no-step 0 anchor-tests 0
+order 6 graphs 2 X-no-step 3 anchor-tests 15
+order 7 graphs 5 X-no-step 7 anchor-tests 42
+order 8 graphs 12 X-no-step 12 anchor-tests 84
+order 9 graphs 29 X-no-step 29 anchor-tests 219
+order 10 graphs 84 X-no-step 40 anchor-tests 340
+order 11 graphs 230 X-no-step 95 anchor-tests 856
+order 12 graphs 778 X-no-step 144 anchor-tests 1420
+order 13 graphs 2575 X-no-step 266 anchor-tests 2796
+order 14 graphs 9584 X-no-step 438 anchor-tests 4931
+order 15 graphs 35941 X-no-step 801 anchor-tests 9492
+totals 49242 1835 20195 survivors 0

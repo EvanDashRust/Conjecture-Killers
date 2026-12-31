@@ -1,0 +1,2 @@
+Windows 600 distinct forced positions 24528 discarded starts 1051
+Fair-choice tail inequalities 16800

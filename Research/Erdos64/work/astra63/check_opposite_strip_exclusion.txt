@@ -1,0 +1,3 @@
+Inverted-rank estimates 60000
+Independent 2p packets 14551
+Free-rail reserve layouts 36

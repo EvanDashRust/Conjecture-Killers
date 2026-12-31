@@ -1,0 +1,4 @@
+prescribed-end four-link orders checked 3
+envelope entries, full steps, peeled full steps, cores 270224 71575 43798 846
+nonidentity full layouts, multiple suppressions 1956 121
+mixed states unchanged, star, rung, both 2440 1170 692 1711

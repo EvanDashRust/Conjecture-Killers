@@ -1,0 +1,10 @@
+{
+  "capLedgers": 30000,
+  "cubicCharge": 30000,
+  "balancedFixtures": 125,
+  "graphs": 1500,
+  "nonemptyLocal": 1725,
+  "rawShells": 3000,
+  "positiveRestrictionLoss": 8,
+  "protectedCases": 3000
+}

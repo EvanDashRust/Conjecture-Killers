@@ -1,0 +1,7 @@
+blocks 538
+glued 340
+missing 4406
+multiple 234
+outer 607
+strict 1666
+terminal 13353

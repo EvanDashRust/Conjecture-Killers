@@ -1,0 +1,6 @@
+cycle 501
+inversion_rank 10413
+restorations 6845
+sparse_cuts 320
+terminal 2481
+strict exponent comparisons passed

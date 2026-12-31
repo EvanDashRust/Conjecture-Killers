@@ -1,0 +1,17 @@
+{
+  "graphs": 80,
+  "defectGraphs": 27,
+  "highGraphs": 29,
+  "classes": 235,
+  "components": 636,
+  "rootSingleton": 27,
+  "rootNontrivialDefect": 49,
+  "shoreChecks": 713,
+  "nestedChecks": 1319,
+  "ringEqualities": 235,
+  "seedChecks": 574,
+  "ringIntervalChecks": 20,
+  "greedyChecks": 100,
+  "syntheticStop": 50,
+  "marginChecks": 70000
+}

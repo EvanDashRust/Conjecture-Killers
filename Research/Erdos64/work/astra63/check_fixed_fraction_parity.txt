@@ -1,0 +1,2 @@
+weighted hulls 2500 left sites 6048 interior sites 6461 no loss 0
+dyadic contact families 12000

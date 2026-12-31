@@ -1,0 +1,2 @@
+synthetic systems checked 5000
+packed paths, cut size, affected, multi-affected trials 6379 7049 903 36

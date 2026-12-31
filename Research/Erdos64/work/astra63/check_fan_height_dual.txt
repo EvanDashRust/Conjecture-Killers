@@ -1,0 +1,3 @@
+Helper bypasses 83590
+Ordered rows 28754 examples needing three colors 1000
+Minimum-link graph samples 1000 compulsory bridges 1435

@@ -1,0 +1,1 @@
+distinct abstract reserve-end and pivot combinations checked 7020

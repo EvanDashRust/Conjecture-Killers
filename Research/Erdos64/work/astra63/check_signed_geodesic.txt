@@ -1,0 +1,11 @@
+distance cut ranges = 434
+heavy lists = 980
+label metrics = 300
+nonempty Z = 729
+partitions = 1350
+proper returns = 1625
+red blue partitions = 8392
+three-edge pairs = 85
+tile paths = 3830
+unary companion routes = 102
+All finite geometry, compatibility and cut tests passed.

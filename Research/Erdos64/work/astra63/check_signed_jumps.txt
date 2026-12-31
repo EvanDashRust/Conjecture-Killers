@@ -1,0 +1,13 @@
+cores = 155
+cover systems = 3000
+forced shortenings = 40452
+near-label tests = 20000
+off label = 13840
+on labels = 14932
+overlap layouts = 1344
+residual matching tests = 3000
+shared joins = 849
+shortenings with companion = 40452
+through routes = 1544
+two off guards = 11087
+All finite route, coverage and locality controls passed.

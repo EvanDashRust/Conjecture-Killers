@@ -1,0 +1,7 @@
+strings 3..2048, cycles 6..2048, parent costs and links [1, 2, 4]
+articulation tests 3980
+block sums 971
+cost tests with block premise 552
+marked cases 1990
+pruned vertices 594
+pruning failures without block premise 1

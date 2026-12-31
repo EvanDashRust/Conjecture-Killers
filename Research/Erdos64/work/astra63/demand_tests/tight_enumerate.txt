@@ -1,0 +1,36 @@
+>A tight_geng.exe -Cfd2D2 n=3 e=3
+>Z 1 graphs generated in 0.00 sec
+credit: 1 graph records of which 0 first failures, pairs - odd 3 0 0 - remaining 0 short 0 full 3 first 0 second 0
+>A tight_geng.exe -Cfd2D3 n=4 e=5
+>Z 0 graphs generated in 0.00 sec
+>A tight_geng.exe -Cfd2D4 n=5 e=6
+>Z 0 graphs generated in 0.00 sec
+>A tight_geng.exe -Cfd2D5 n=6 e=8
+>Z 0 graphs generated in 0.00 sec
+>A tight_geng.exe -Cfd2D6 n=7 e=9
+>Z 2 graphs generated in 0.00 sec
+credit: 2 graph records of which 0 first failures, pairs - odd 6 24 12 - remaining 0 short 24 full 18 first 0 second 0
+>A tight_geng.exe -Cfd2D7 n=8 e=11
+>Z 2 graphs generated in 0.00 sec
+credit: 2 graph records of which 0 first failures, pairs - odd 12 32 12 - remaining 0 short 24 full 30 first 2 second 0
+>A tight_geng.exe -Cfd2D8 n=9 e=12-13
+>Z 0 graphs generated in 0.00 sec
+>A tight_geng.exe -Cfd2D9 n=10 e=14-16
+>Z 0 graphs generated in 0.01 sec
+>A tight_geng.exe -Cfd2D10 n=11 e=15-18
+>Z 0 graphs generated in 0.09 sec
+>A tight_geng.exe -Cfd2D11 n=12 e=17-21
+>Z 4 graphs generated in 0.11 sec
+credit: 4 graph records of which 0 first failures, pairs - odd 24 128 112 - remaining 0 short 114 full 150 first 0 second 0
+>A tight_geng.exe -Cfd2D12 n=13 e=18-24
+>Z 7 graphs generated in 2.29 sec
+credit: 7 graph records of which 0 first failures, pairs - odd 70 280 196 - remaining 0 short 201 full 335 first 10 second 0
+>A tight_geng.exe -Cfd2D13 n=14 e=20-27
+>Z 2 graphs generated in 5.14 sec
+credit: 2 graph records of which 0 first failures, pairs - odd 12 80 90 - remaining 0 short 72 full 110 first 0 second 0
+>A tight_geng.exe -Cfd2D14 n=15 e=21-30
+>Z 1 graphs generated in 40.75 sec
+credit: 1 graph records of which 0 first failures, pairs - odd 3 36 66 - remaining 0 short 36 full 69 first 0 second 0
+>A tight_geng.exe -Cfd2D15 n=16 e=23-33
+>Z 4 graphs generated in 168.88 sec
+credit: 4 graph records of which 0 first failures, pairs - odd 24 192 264 - remaining 0 short 170 full 308 first 2 second 0

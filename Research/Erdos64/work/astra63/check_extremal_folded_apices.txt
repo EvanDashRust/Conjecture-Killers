@@ -1,0 +1,8 @@
+bridge 1048
+child gate 237
+child linkage 15
+gate 2135
+split 9763
+Accepted graph tests, excluding forced example 13198
+Explicit marker-bridge child-linkage example passed
+Both turn-pair conclusions passed

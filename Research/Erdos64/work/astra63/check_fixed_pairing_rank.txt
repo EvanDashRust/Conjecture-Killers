@@ -1,0 +1,7 @@
+invertible 20335
+mixed 2790
+pair 11069
+probe_states 19126
+responses 4647
+rings 600
+single 52368

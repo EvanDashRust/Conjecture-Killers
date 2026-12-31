@@ -1,0 +1,6 @@
+directed_bills 1972
+group_budgets 3540
+head_tests 700
+tail_paths 1563
+tail_transfers 689
+target_tests 700

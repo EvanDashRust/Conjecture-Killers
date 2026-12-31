@@ -1,0 +1,5 @@
+conflicts 26138
+crowded_directions 1409
+exhaustive_orderings 32054
+profiles 32854
+sampled_large 800

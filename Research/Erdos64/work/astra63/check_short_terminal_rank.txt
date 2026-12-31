@@ -1,0 +1,11 @@
+available_arcs 88172
+damage_block_tests 24000
+external_promotions 15805
+geometric_steps 112500
+local_promotions 324
+path_systems 4096
+positive_systems 3834
+pruning_steps 4844
+quantile_steps 15336
+surviving_color_arcs 581
+trimmed_chains 14671

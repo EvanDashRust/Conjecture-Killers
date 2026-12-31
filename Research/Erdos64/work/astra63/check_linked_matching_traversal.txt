@@ -1,0 +1,12 @@
+direct_crosschecks 1088
+equality 338
+exhaustive 33856
+extendable_supports 221993
+graphs 36266
+node_well_linked 2430
+nontrivial_cuts_at_1 824
+nontrivial_cuts_at_2 308
+nontrivial_tip_cuts 1132
+sampled 2410
+tight_cut_controls 18
+trivial_tip_cuts 2566

@@ -1,0 +1,4 @@
+clique_turns 37846
+orientations 500
+private_arms 4219
+targeted_roles 5400

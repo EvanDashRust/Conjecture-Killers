@@ -1,0 +1,6 @@
+boundary_budgets 25000
+corner_pairs 132056
+minimal_bases 1633
+restored_edge 1440
+strict_subcorners 3120
+tight_unions 23597

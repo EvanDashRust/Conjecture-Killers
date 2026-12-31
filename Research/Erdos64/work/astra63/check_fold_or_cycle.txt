@@ -1,0 +1,6 @@
+Exact small-row match 3 nodes 5
+Exact small-row match 5 nodes 5
+Exact small-row match 6 nodes 106
+Exact small-row match 7 nodes 295
+Exact small-row match 9 nodes 170
+Depth-first pruning controls 6780 nontrivial 3084

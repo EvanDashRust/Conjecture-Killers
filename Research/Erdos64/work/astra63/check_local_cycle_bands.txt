@@ -1,0 +1,7 @@
+Local checks passed, NetworkX 3.7
+checkpoint tests 4999
+ear resets 23426
+growth and slot tests 120
+primitive lists 1108
+short-class tests 1230
+star pruning tests 896

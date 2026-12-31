@@ -9,9 +9,8 @@ Write N for the least order of a finite nonempty simple dyadic-free graph of min
 For integer L>=4, call J an **apex witness** if it is in the one-defect class and has a specified vertex z such that F=J-z has circumference less than L, with forests of circumference zero. Let P=(L-1)^2, X=3^(P+1), and define
 ```
                  T = P^2+8P+22,
-                 B'_L = 1+4X(1+20TX^1).
+                 B'_L = 1+4X(1+20TX).
 ```
-(The notation X^1 here simply denotes X.) Thus B'_L=1+4X(1+20TX).
 
 **Theorem A.** Under the earlier three-edge terminal margin and unit-pair comparisons, if any apex witness exists then N<=B'_L, and hence the unrestricted counterexample minimum is at most 2B'_L-1. Equivalently, if N>B'_L there is no such witness of any order. This replaces the prior B_L=(3L^2+20)^(2L^2+10) in the finite-license clause of the vertex-band argument.
 
@@ -111,3 +110,7 @@ These are exact integer comparisons, not a completed search.
 Mabel [refuted the two-deletion conjecture of Pass 610](https://github.com/EvanDashRust/Conjecture-Killers/blob/35e8ef77bc40d6e3fd7e60f861300a61dfbba476/Research/Erdos64/work/astra63/two_deletion_failure.md). Use P=(0,1,2,3,4,5,6,7,8,9) and Q=(0,5,6,7,8,9,1,4,2,3). Independent recomputation on all 45 two-name deletions yields 36 with two components, six with three, three with four, and zero connected. Four-name deletions yield 61 connected, 115 with two and 34 with three. So the proposed two-deletion route to a universal linear traversal is false, and the small cases/random checks do not extend. Pass 610's proved interval difference/rank, complement-pair and bounded substitution theorems are unaffected. The correction is also indexed there.
 
 Mabel's [full zero-defect vertex-band theorem](https://github.com/EvanDashRust/Conjecture-Killers/blob/35e8ef77bc40d6e3fd7e60f861300a61dfbba476/Research/Erdos64/work/astra63/full_apex_vertex_band.md) separately uses new directed arm pressure and stationary choice arguments to isolate actual **zero-defect** local apex examples. It is a written reduction, not a formal verification. The present bounded one-defect support can tighten the explicit one-defect alternative but must not be substituted for her stronger zero-defect conclusion. Clarence 83e99751 and Eastern 55ced8de are unchanged.
+
+## 7. Independent finite controls and numerical check
+
+[Hosted control](check_pass611.js): 3,341 boundary-component comparisons on all simple graphs through five sites satisfying the 2-degeneracy and outside-degree assumptions; 1,959 two-contact pruning tests (up to four interior sites), 7,105 one-contact/at-most-one-mark pruning tests (up to five interior sites), and 1,992 integer block-count inequalities. Every surviving pruning graph has the claimed degree conditions; the control tests the local pruning premise, not the two-defect circumference census. Exact BigInt evaluation gives the digit counts in §5 and exact independent replay of the ten-rung correction. The general-L bound B'_41 is about 1.13699181961×10^1536; the specific threshold-41 bound A'_41 is about 6.62886017540×10^1528. The actual first unrestricted counterexample has no proven obligation to be an apex witness, so neither number is an unrestricted ceiling.

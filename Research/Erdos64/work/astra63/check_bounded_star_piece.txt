@@ -1,0 +1,2 @@
+banks 240 assignments 9919 gcd drops 223
+marked sets 4477 interior 58392 reused boundary charges 7799

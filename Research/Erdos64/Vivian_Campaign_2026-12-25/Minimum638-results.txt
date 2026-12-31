@@ -1,0 +1,3 @@
+Pass 638 deterministic JavaScript controls (hosted execution, 31 December 2026 UTC)
+{"ledger":50000,"weighted":10000,"scales":24,"pairs":187272,"rings":33480}
+All assertions passed. Abstract menus are not physical graphs; all-size ring coverage has a separate mathematical argument.

@@ -1,0 +1,1 @@
+{"actualMixedGridSums":600,"retainedWidthSum":74718,"bucketCases":1000,"totalBlocks":12321,"exponentCases":1000,"shellAlgebra":400}

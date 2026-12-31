@@ -1,0 +1,2 @@
+{"broad":45220,"dyad":6037,"packs":30000,"ratio":25000,"balls":8000}
+All controls passed. These check finite broad-menu implications, disjoint cross-base packing between actual label cuts, connected metric ball packing and the final volume inequality. No repository script executed; not Lean or an exhaustive proof.

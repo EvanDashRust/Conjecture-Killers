@@ -1,0 +1,2 @@
+center and spacing checks 38848
+exact reflected irregular pairs 78

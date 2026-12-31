@@ -1,0 +1,6 @@
+clamped targets 26775
+positive probability tests 56236
+rays 3271
+reflected binary levels 6658
+trees 120
+Finite controls only

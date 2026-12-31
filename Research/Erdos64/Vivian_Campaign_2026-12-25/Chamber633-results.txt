@@ -1,0 +1,10 @@
+{
+  "graphs": 2000,
+  "cycles": 2000,
+  "compressed": 1,
+  "weightedTests": 4000,
+  "pairTransfers": 4000,
+  "peelCases": 5000,
+  "peelSteps": 14630,
+  "emptyWitnesses": 6984
+}

@@ -1,0 +1,2 @@
+exchanges 12000 residual edges 67914
+disjoint triples 2754

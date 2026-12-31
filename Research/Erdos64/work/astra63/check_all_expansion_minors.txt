@@ -1,0 +1,5 @@
+fillings 10000
+majority_masks 35116
+median_visits 5385
+root_routes 500
+tree_turns 65641

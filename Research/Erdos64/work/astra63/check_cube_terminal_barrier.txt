@@ -1,0 +1,5 @@
+two_point 8959
+correlations 327680
+constant_choices 5
+two_deletions 16072
+moduli 18192

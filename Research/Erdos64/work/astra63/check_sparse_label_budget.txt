@@ -1,0 +1,3 @@
+shared-tail coordinate identities: 15876
+greedy covering checks: 1400 candidates: 72788 surviving starts: 3635
+PASS: arithmetic and interval selection only

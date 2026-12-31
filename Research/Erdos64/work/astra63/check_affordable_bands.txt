@@ -1,0 +1,4 @@
+approach joins 5000, requiring loop erasure 4697
+interference triples 10000
+pairing exchanged False realizations 29784 independent nonzero choices 1518
+pairing exchanged True realizations 23544 independent nonzero choices 1422

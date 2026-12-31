@@ -1,0 +1,21 @@
+{
+  "ext": {
+    "trials": 1600,
+    "subsets": 96000,
+    "smallCore": 86328,
+    "bigCore": 5551,
+    "noCore": 4121,
+    "exactChecks": 1600
+  },
+  "phys": {
+    "trials": 1600,
+    "slots": 13569,
+    "disconnectedSlotInteriors": 2755,
+    "physicalSites": 37695,
+    "cuts": 352000,
+    "badSlots": 2012250,
+    "zeroAnchorSides": 337902,
+    "extraChecks": 2112000
+  },
+  "inequalities": 4972
+}

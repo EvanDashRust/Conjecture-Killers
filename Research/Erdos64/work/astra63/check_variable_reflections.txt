@@ -1,0 +1,3 @@
+binary word triples 540672
+served, tested, transferred 36116 97963 36107
+involution tests including centers 32904

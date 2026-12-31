@@ -1,0 +1,9 @@
+1 1 minimum seen marks, highest edge cut, highest stack 1 1 2
+2 2 minimum seen marks, highest edge cut, highest stack 2 2 4
+3 6 minimum seen marks, highest edge cut, highest stack 3 3 6
+4 24 minimum seen marks, highest edge cut, highest stack 3 5 8
+5 120 minimum seen marks, highest edge cut, highest stack 4 6 10
+6 720 minimum seen marks, highest edge cut, highest stack 4 7 12
+7 5040 minimum seen marks, highest edge cut, highest stack 5 9 14
+8 40320 minimum seen marks, highest edge cut, highest stack 5 10 16
+PASS DFS controls only

@@ -1,0 +1,5 @@
+changed 1547
+full_windows 250
+lifts 2251
+pairs 704
+stationary 541

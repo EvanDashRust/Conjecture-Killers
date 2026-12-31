@@ -1,0 +1,4 @@
+C alphabet and block thresholds: matched
+bridge cases, block child / marked continuation / ordered compatible pairs: 8 3 31
+independent explicit word tests by fixture: [405, 70105, 33530, 5893, 145698]
+two pentagons, six mark sites, four unmarked lows, intermark lengths: [1, 3, 4, 5, 7, 8, 9]

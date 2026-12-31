@@ -1,0 +1,3 @@
+C symbols and 32768 terminal table comparisons matched
+{'joined comparisons': 177037, 'paired witnesses': 51763, 'parallel': 1868, 'serial': 2118}
+literal geometric sample passed

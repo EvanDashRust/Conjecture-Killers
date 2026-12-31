@@ -1,0 +1,5 @@
+alphabet 208 indices 3792
+root triples 7956 directed transmissions 47992 least empty -1402
+unilateral checks 662 margin 65
+literal strings 28 end contexts 63312 margin 62
+tagged tree inequalities passed

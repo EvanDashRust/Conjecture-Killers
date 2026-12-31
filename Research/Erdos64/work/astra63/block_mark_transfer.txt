@@ -1,0 +1,29 @@
+order 3
+blocks 1 rooted tests 6 search nodes 66 passed
+order 4
+order 5
+blocks 1 rooted tests 10 search nodes 200 passed
+order 6
+blocks 2 rooted tests 24 search nodes 462 passed
+order 7
+blocks 6 rooted tests 84 search nodes 1273 passed
+order 8
+blocks 8 rooted tests 128 search nodes 1806 passed
+order 9
+blocks 16 rooted tests 288 search nodes 5067 passed
+order 10
+blocks 34 rooted tests 680 search nodes 13265 passed
+order 11
+blocks 111 rooted tests 2442 search nodes 47192 passed
+order 12
+blocks 362 rooted tests 8688 search nodes 170670 passed
+order 13
+blocks 1222 rooted tests 31772 search nodes 655687 passed
+order 14
+blocks 4624 rooted tests 129472 search nodes 2786941 passed
+order 15
+blocks 19542 rooted tests 586260 search nodes 13040203 passed
+order 16
+blocks 77598 rooted tests 2483136 search nodes 57418409 passed
+order 17
+blocks 277479 rooted tests 9434286 search nodes 230422782 passed

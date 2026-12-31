@@ -1,0 +1,4 @@
+closed entries 24
+forbidden masks in hex and upper scores
+0/-3 ff80ff/-1 1f001f1/-1 1ff81ff/1 3c003c3/-1 3ff03ff/1 6f806fe/-2 7000707/-1 7800787/1 7c007c7/2 9c009c9/-2 c000c0c/-1 dc00dcd/0 df00dfd/1 e000e0e/1 ff00fff/3 10001011/-1 13801393/1 16f816ff/0 18001819/2 1c001c1d/4 20002022/2 27002727/4 30003033/5
+first symbols 14 allowed transitions 74

@@ -1,0 +1,17 @@
+ordinary inserted=8434 retained=7353
+ordinary ordered pairs=54066609 cover queries=211743
+ 1 489 742 280 104 11 4 0 0 0 0
+ 1 413 779 395 156 29 6 0 0 0 0
+ 1 413 779 395 156 29 6 0 0 0 0
+ 1 446 828 554 250 67 18 0 0 0 0
+one exempt inserted=199 retained=183
+one exempt series=1345599 parallel=33489 cover queries=2820
+ 1 46 30 9 0 0 0 0 0 0 0
+ 1 46 28 21 1 0 0 0 0 0 0
+two exempt allowed series choices=932 max=-1
+blind positive=1 max=1 unexpected=0 masks=1002 0 0 0
+all closure tests passed
+tree values=2592 triples=5764 transmissions=34176 min empty=-1455
+through links=7021 high=12 contexts=365286 margins=166,-4
+unary rows=19 contexts=476 least=149
+tree tests passed

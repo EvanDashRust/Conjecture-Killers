@@ -1,0 +1,3 @@
+{'examined': 640, 'naive test fails': 39, 'survived': 43, 'with B': 3, 'with C': 2}
+example of a false full through comparison (((2, 0, 2, 1),), (0, 0), False, 2, 8, [6], [])
+physical shape checks passed

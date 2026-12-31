@@ -1,0 +1,3 @@
+tile charges, union components, matched power identities 214588 12744 7578
+single dyadic range checks 80190
+PASS elementary price coordinates only

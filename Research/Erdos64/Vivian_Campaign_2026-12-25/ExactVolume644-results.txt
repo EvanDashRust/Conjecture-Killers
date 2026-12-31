@@ -1,0 +1,2 @@
+{"cores":12000,"aggregates":1500,"maxN":1914,"maxDep":4,"intervalSystems":10000,"retentionSystems":10000}
+All checks passed. Authored abstract exact decomposition, greedy interval and finite Boolean retention controls; not an exhaustive graph census or Lean proof.

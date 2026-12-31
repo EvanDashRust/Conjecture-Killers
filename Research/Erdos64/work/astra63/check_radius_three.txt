@@ -1,0 +1,4 @@
+verified full decision tree
+tree {'depth': 40, 'leaves': 6641, 'sites': 44, 'states': 22590}
+selected levels {1: 84, 2: 2026, 3: 20480}
+closed branches by shortest closing cycle {4: 58836, 8: 271364, 16: 20422}

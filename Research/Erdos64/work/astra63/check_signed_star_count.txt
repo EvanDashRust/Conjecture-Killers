@@ -1,0 +1,3 @@
+all conflict graphs on 6 ordered indices 32768
+larger random conflict graphs 2500
+seven-leaf stars 9000 including exact pairs 1755

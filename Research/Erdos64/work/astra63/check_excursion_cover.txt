@@ -1,0 +1,6 @@
+closures 1559
+extra_passages 1302
+graphs 1500
+intervals 29802
+ordinary_excursions 257
+selected 10864

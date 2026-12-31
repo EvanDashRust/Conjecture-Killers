@@ -1,0 +1,4 @@
+Parallel role comparisons 128 admissible bit words [5, 5, 3, 1, 0]
+Translation, bounded reverse, injectivity, earlier socket and collision identities [1000, 4560, 42570, 492, 46239]
+One-sided middle tests 33676
+PASS

@@ -1,0 +1,17 @@
+{
+  "graphs": 90,
+  "rootMenus": 134,
+  "gaps": 127,
+  "earChecks": 678,
+  "shorteningEars": 234,
+  "tilings": 127,
+  "tileGeodesics": 730,
+  "tileMenuProducts": 127,
+  "tileDeficitChecks": 127,
+  "transversals": 127,
+  "binPairMenger": 225,
+  "orderedSwaps": 40,
+  "reverseCycles": 40,
+  "rankChecks": 500,
+  "thetaWarnings": 14
+}

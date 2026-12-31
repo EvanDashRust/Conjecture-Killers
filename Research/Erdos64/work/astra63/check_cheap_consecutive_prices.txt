@@ -1,0 +1,6 @@
+old ends on path 0 30691
+old ends on path 1 54475
+old ends on path 2 2789
+serial intervals 360
+two-connected inputs 11617
+Local tests only

@@ -1,0 +1,6 @@
+forward paths 7035
+instances 3500
+multiple pivots 1442
+reflected paths 7034
+same second tip 78096
+ties omitted 21061

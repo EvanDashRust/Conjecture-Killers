@@ -1,0 +1,4 @@
+8 systems, charged terms, negative tests: (1600, 8067, 414)
+20 systems, charged terms, negative tests: (1600, 7899, 504)
+50 systems, charged terms, negative tests: (1600, 7849, 516)
+PASS interval and parity charges only

@@ -1,0 +1,4 @@
+R=16 n=14 B=5 H=None starts=1 clauses=2553 checked=83 all UNSAT
+R=16 n=23 B=None H=48 starts=13 clauses=165776 checked=979 all UNSAT
+R=32 n=32 B=32 H=None starts=1 clauses=39689 checked=10368 all UNSAT
+R=32 n=47 B=None H=96 starts=25 clauses=1567550 checked=52088 all UNSAT

@@ -1,0 +1,2 @@
+Two-label inputs {'spare': 23403, 'power': 1012, 'impossible': 18, 'trimmed': 186}
+Projected recurrent residues 4185

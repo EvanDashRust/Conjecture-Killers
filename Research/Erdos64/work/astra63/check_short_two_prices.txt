@@ -1,0 +1,4 @@
+clamped to zero 10553
+clamps 32000
+parity selections 318078
+Finite controls only

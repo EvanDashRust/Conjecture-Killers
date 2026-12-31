@@ -1,0 +1,3 @@
+exponent tests 10000
+normalized slack at least 7/900
+pooled integer comparisons 1040

@@ -1,0 +1,5 @@
+batches 858
+dirty_sides 1250
+examples 130
+intact_stars 9875
+potential_scales 1000

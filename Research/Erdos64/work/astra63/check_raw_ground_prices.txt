@@ -1,0 +1,4 @@
+nodes 32208
+omitted 48237
+roots 12329
+trees 90

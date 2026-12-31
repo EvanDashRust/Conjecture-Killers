@@ -1,0 +1,3 @@
+rejected loaded-star path [8, 17, 16, 9, 25, 24, 13]
+{'all marks bivalent': 37418, 'extra fixtures': 1001, 'marked cases': 173037, 'marks through degree two': 138200, 'paired leaves': 28, 'selected forest tests': 45338, 'small square-free graphs': 8597, 'surviving rich sites': 2, 'triangle components': 138}
+served checks passed

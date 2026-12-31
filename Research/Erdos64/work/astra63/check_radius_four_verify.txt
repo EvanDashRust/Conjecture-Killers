@@ -1,0 +1,3 @@
+verified nodes 25036 largest order 54 deepest recursion 17
+children, cycle refusals, marked refusals 25035 1029216 497143
+full physical-path verification passed

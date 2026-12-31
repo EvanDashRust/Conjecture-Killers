@@ -1,0 +1,2 @@
+{'ABC': 12, 'U graphs with contact counts': 1806551, 'adjacent neighbors': 6, 'dyad exit to m': 6, 'rich adjacent': 6, 'shared label': 6, 'shared neighbor': 6, 'surviving U components': 6, 'two A': 6, 'two B': 24, 'two C': 24}
+U graph and local price controls passed

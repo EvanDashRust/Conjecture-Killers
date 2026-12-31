@@ -1,0 +1,12 @@
+{
+  "cases": 240,
+  "states": 10476,
+  "optionalMajor": 161,
+  "sentinelMajor": 79,
+  "cliqueCases": 118,
+  "independentCases": 122,
+  "outliers": 1222,
+  "maxColors": 13,
+  "maxGroups": 51,
+  "largestH": 17
+}

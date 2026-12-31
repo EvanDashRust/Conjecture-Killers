@@ -1,0 +1,5 @@
+two-edge projection multipliers 5669
+nonbridge real openings 30266
+parallel-pair closures 14930
+bridges charged 4470
+all assertions passed

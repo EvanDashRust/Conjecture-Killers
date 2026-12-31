@@ -1,0 +1,7 @@
+physical test trees 1400
+disjoint batches with one outside pole 11846
+private hanging approaches 5163
+linear chains of blocks 12797
+collinear triples 45822
+true terminal routes, disjoint after cutting shared sites 9141
+all assertions passed

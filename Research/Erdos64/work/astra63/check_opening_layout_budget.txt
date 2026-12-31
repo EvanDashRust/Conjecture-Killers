@@ -1,0 +1,4 @@
+first 106
+nodes 1935
+repeated 559
+requests 5052

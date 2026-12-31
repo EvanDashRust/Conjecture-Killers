@@ -1,0 +1,5 @@
+exact nonadjacent product bounds checked through order 29
+complete junction systems 6
+independent list checks 2976
+distinct abstract transitions in selected cycles 23011
+all assertions passed

@@ -1,0 +1,49 @@
+SEEDS 1 1 1
+SEEDS 2 6 6
+SEEDS 3 37 24
+SEEDS 4 293 187
+SEEDS 5 1505 815
+KNOWN 5 774 TODO 41
+SOLVED 5 87 012340123401234010120101000000 variant 9 nodes 153 children 152 visits 48210982 rank 15 depth 12 order 61
+SOLVED 5 79 012340123401234012340101000000 variant 9 nodes 510 children 509 visits 152338248 rank 27 depth 13 order 69
+SOLVED 5 28 012340123401234012130121000000 variant 9 nodes 365 children 364 visits 286014592 rank 24 depth 17 order 90
+SOLVED 5 55 012340123401234001230001000000 variant 9 nodes 1278 children 1277 visits 286869313 rank 44 depth 16 order 82
+SOLVED 5 89 012340123401234011230001000000 variant 9 nodes 1148 children 1147 visits 243866942 rank 29 depth 13 order 69
+SOLVED 5 97 012340123401123011230001000000 variant 9 nodes 1215 children 1214 visits 166578343 rank 46 depth 15 order 76
+SOLVED 5 67 012340123401203012030100000000 variant 6 nodes 386 children 385 visits 241100679 rank 17 depth 22 order 118
+SOLVED 5 84 012340123401234012130101000000 variant 12 nodes 585 children 584 visits 112223996 rank 20 depth 13 order 64
+SOLVED 5 227 012340123401234011120111000000 variant 6 nodes 879 children 878 visits 196927310 rank 24 depth 12 order 67
+SOLVED 5 232 012340123401123011120111000000 variant 9 nodes 631 children 630 visits 229732085 rank 24 depth 14 order 71
+SOLVED 5 59 012340123401234012030100000000 variant 7 nodes 786 children 785 visits 302642059 rank 30 depth 22 order 119
+FAIL 5 50 time nodes 1316
+FAIL 5 92 time nodes 776
+FAIL 5 111 time nodes 1124
+SOLVED 5 241 012340123401123011220110000000 variant 6 nodes 553 children 552 visits 184873870 rank 40 depth 15 order 70
+FAIL 5 170 time nodes 610
+FAIL 5 210 time nodes 1711
+SOLVED 5 334 012340123401234012030000000000 variant 9 nodes 764 children 763 visits 68285503 rank 82 depth 13 order 78
+SOLVED 5 238 012340123401123011230110000000 variant 7 nodes 1584 children 1583 visits 263494640 rank 69 depth 15 order 75
+SOLVED 5 364 012340123401234012130000000000 variant 9 nodes 654 children 653 visits 44021162 rank 72 depth 9 order 70
+FAIL 5 272 time nodes 1569
+FAIL 5 275 time nodes 450
+SOLVED 5 375 012340123401234011230000000000 variant 9 nodes 1007 children 1006 visits 73683104 rank 107 depth 10 order 64
+FAIL 5 291 time nodes 2043
+SOLVED 5 338 012340123401234001230000000000 variant 12 nodes 1318 children 1317 visits 150220642 rank 123 depth 12 order 94
+SOLVED 5 381 012340123401234000120000000000 variant 9 nodes 2267 children 2266 visits 268079887 rank 163 depth 11 order 81
+FAIL 5 297 time nodes 1640
+FAIL 5 330 time nodes 99
+SOLVED 5 413 012340123401234000100000000000 variant 9 nodes 1106 children 1105 visits 86803512 rank 40 depth 11 order 58
+SOLVED 5 593 012340123401234001000010000000 variant 8 nodes 2077 children 2076 visits 159581834 rank 71 depth 11 order 54
+FAIL 5 337 time nodes 93
+SOLVED 5 632 012340123401234000110000000000 variant 9 nodes 761 children 760 visits 77192396 rank 48 depth 12 order 70
+SOLVED 5 676 011200112001120000000000000000 variant 8 nodes 3 children 2 visits 1669 rank 2 depth 1 order 17
+SOLVED 5 736 001120011200112000000000000000 variant 8 nodes 17 children 16 visits 81246 rank 4 depth 4 order 30
+SOLVED 5 505 012340123401234000010000000000 variant 12 nodes 2528 children 2527 visits 276146465 rank 115 depth 11 order 74
+FAIL 5 399 time nodes 50
+FAIL 5 402 time nodes 59
+FAIL 5 502 time nodes 1603
+FAIL 5 589 time nodes 1143
+FAIL 5 617 time nodes 696
+FAIL 5 644 time nodes 876
+PROGRESS 5 41/41 seconds 91.4293
+ROW 5 reps 815 ordered 1505 closed 0 nodes 38433 children 38392 visits 9394783811 queries 712513 cycle 138693662 longer 2060432 rank 1696 depth 22 order 119 seconds 91.4324

@@ -1,0 +1,2 @@
+allocations, articulation systems, cutoff budgets 20000 5000 7164
+PASS threshold arithmetic and finite exchanges only

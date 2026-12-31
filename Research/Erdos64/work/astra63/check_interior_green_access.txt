@@ -1,0 +1,3 @@
+all 59049 ternary edge states on five sites, A=2 B=1 [57185, 37905, 0]
+random 5000 on nine sites, A=3 B=2 [4911, 3750, 3758]
+totals count eligible families, two nonempty cuts, and rank at least two

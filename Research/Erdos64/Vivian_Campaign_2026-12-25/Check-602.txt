@@ -1,0 +1,20 @@
+{
+  "matched": {
+    "graphs": 1000,
+    "edgesRestored": 1139,
+    "exactExpansions": 1000,
+    "setDistanceTests": 20000
+  },
+  "pairStats": {
+    "trials": 1800,
+    "paths": 953,
+    "cycles": 847,
+    "intervalPoints": 707925
+  },
+  "rings": {
+    "trials": 50,
+    "arms": 33500,
+    "physicalVertices": 520192,
+    "dyadics": 50
+  }
+}

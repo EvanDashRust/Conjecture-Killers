@@ -1,0 +1,12 @@
+X split partners 1384
+full crossing partners 47158
+inversion trials 15000
+large blocks 4380
+pivot X ties 27741
+pivot Z ties 42057
+second-rail full crossing partners 49695
+second-rail pivot ties 64498
+second-rail split partners 1485
+separated blocks 40
+strict split layouts 4000
+systems 4340

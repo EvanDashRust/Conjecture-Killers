@@ -63,3 +63,5 @@ The union of the new brackets and its complement have boundedly many intervals. 
 ## 5. The half estimate
 
 Split these intervals at the boundedly many above-w path slots as in §2, keeping one physical realization of the remaining portions. For fixed-list intervals use the same bound \(D_*=o(n)\) for the chosen powers of every fixed label. With at most l labels there the summed budget is \(o(n)\). On every complementary interval use D for all labels, again with summed budget \(hD=o(n)\). Apply [the simultaneous power test](receiver_power_scales.md#2-density-at-every-price-scale) separately on each interval, with parameter four. In particular this permits labels that occur on the interval itself. Each count is at most half the number of physical sites plus \(o(n)\). Only boundedly many intervals are used, and their physical site counts sum to at most \(n+O(w)\). The result contradicts the supposed excess after choosing the fixed losses sufficiently small. This proves (1).
+
+[Small checks](check_mixed_half.py) and [receipt](check_mixed_half.txt) test finite parts of the argument. The limiting statements and graph comparisons are written arguments.

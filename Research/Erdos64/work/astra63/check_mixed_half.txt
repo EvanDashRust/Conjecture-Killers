@@ -1,0 +1,4 @@
+exterior_routes 7056
+median_tie_checks 7920
+ordered_pivots 3276
+residue_fills 3072

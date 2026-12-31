@@ -1,0 +1,7 @@
+entropy_fibers 89969
+permutations 46232
+reversal_intervals 623482
+reversal_reserves 1380
+reverse_guard_paths 4000
+six_leaf_trees 4500
+swaps 623482

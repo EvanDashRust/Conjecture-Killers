@@ -1,8 +1,10 @@
 # Operation Vise · frontier on 31 December 2026 UTC
 
-**Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart70.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
+**Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart71.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
 
 ## Decision sheet
+
+* **Independent changes on one cycle.** [Restart 71](ViseRestart71.md) gives [polynomially many private, independently selectable savings](polynomial_switches.md) on every cycle above the specified physical order threshold, with many marks retained. [Reserved arcs](reserved_arcs.md) limits their interval width and bounds all disjoint unit supports. [Fixed outside pairing](fixed_pairing_rank.md) controls a linear chain of binary switch states. Reaching a prescribed power and meeting the threshold remain separate issues. [Marked blocks](marked_block_payment.md) and [rigid pieces](rigid_mark_payment.md) give different finite restrictions on high-degree incidence.
 
 * **Short cycles through two marks.** [Restart 70](ViseRestart70.md) gives a power saving in the [diameter of every two-connected physical graph](biconnected_diameter.md) of order \(n\le2N\) with \(O(n^{1-\epsilon})\) low sites, and of [either order minimum](polynomial_three_paths.md). After [sparse deletions even at high degree](excursion_cover.md), every pair of vertices or edges on a common cycle still has [one short common cycle](two_prescriptions.md) on this scale. Holding both while adjusting remains open.
 

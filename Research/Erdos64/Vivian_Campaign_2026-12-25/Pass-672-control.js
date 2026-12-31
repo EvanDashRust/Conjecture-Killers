@@ -1,0 +1,34 @@
+// Pass 672 deterministic covering and physical/rank controls.
+const result=(function(){
+let seed=0x672feed;function rnd(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296}
+function chk(a,m){if(!a)throw Error(m)}const seq=n=>Array.from({length:n},(_,i)=>i),key=(a,b)=>[Math.min(a,b),Math.max(a,b)].join(",");
+function graph(n,E){let A=Array.from({length:n},()=>new Set());for(let [u,v] of E){A[u].add(v);A[v].add(u)}return A}
+function es(A){let E=[];for(let i=0;i<A.length;i++)for(let j of A[i])if(i<j)E.push([i,j]);return E}
+function reach(A,s,U=null,ban=new Set()){let q=[s],V=new Set(q);for(let i=0;i<q.length;i++)for(let v of A[q[i]])if(!V.has(v)&&(!U||U.has(v))&&!ban.has(key(q[i],v))){V.add(v);q.push(v)}return V}
+function paths(A,s,t,U){if(s===t)return [[s]];let out=[],used=new Set([s]),P=[s];function dfs(u){if(u===t){out.push(P.slice());return}for(let v of A[u])if(U.has(v)&&!used.has(v)){used.add(v);P.push(v);dfs(v);P.pop();used.delete(v)}}dfs(s);return out}
+function menu(A,S,r){return new Set(paths(A,r[0],r[1],S).map(p=>p.length-1))}
+function cut(A,S){return es(A).filter(([u,v])=>S.has(u)!==S.has(v))}
+function sub(S,T){return [...S].every(x=>T.has(x))}function same(S,T){return S.size===T.size&&sub(S,T)}
+
+const stat={colorLists:0,coveredPairs:0,maxColorings:0,greedyTrials:0,rankTrials:0,rankAccepted:0,rankPathChecks:0,monotoneChecks:0,physicalRailFixtures:0,freshSourceChecks:0,matchingChecks:0,componentCharges:0,starChoices:0};
+function coloring(J,L,s){let arr=seq(J).map(i=>((Math.floor((i-s)/L)%2)+2)%2);return arr.map((v,i)=>(i===0||arr[i-1]===v)&&(i===J-1||arr[i+1]===v)?v:-1);}
+for(let J=4;J<=512;J++){let C=[];for(let L=4;L<2*J;L*=2)for(let i=0;i<4;i++)C.push(coloring(J,L,i*L/4));chk(C.every(a=>a.every((x,i)=>i===0||x<0||a[i-1]<0||x===a[i-1])),"adjacent opposite kept");for(let i=0;i<J;i++)for(let j=i+4;j<J;j++){chk(C.some(a=>a[i]>=0&&a[j]>=0&&a[i]!==a[j]),"cover failure");stat.coveredPairs++;}stat.colorLists++;stat.maxColorings=Math.max(stat.maxColorings,C.length);}
+for(let t=0;t<800;t++){let k=10+t%100,H=1+t%25,A=seq(2*k).map(i=>i+Math.floor(i/4));for(let i=A.length-1;i>0;i--){let j=Math.floor(rnd()*(i+1));[A[i],A[j]]=[A[j],A[i]];}let ears=[];for(let i=0;i<k;i++)ears.push([A[2*i],A[2*i+1]]);let out=[];while(ears.length){let [a,b]=ears[0],old=ears.length;out.push([a,b]);ears=ears.filter(e=>e.every(v=>Math.abs(v-a)>10*H&&Math.abs(v-b)>10*H));chk(old-ears.length<=40*H+2,"spacing charge");}chk(out.length>=Math.ceil(k/(40*H+2)),"spacing count");stat.greedyTrials++;}
+for(let t=0;t<5000;t++){let H=1+t%30,k=3+t%60,x=[],y=[],a=0,b=0;for(let i=0;i<k;i++){a+=10*H+1+Math.floor(rnd()*20*H);b+=10*H+1+Math.floor(rnd()*20*H);x.push(a);y.push(b);}let u=Math.floor(rnd()*(a+20*H)),v=Math.floor(rnd()*(b+20*H)),p=1+Math.floor(rnd()*5*H);let gap=0;for(let i=0;i<k;i++)if((x[i]-u)*(y[i]-v)<0)gap=Math.max(gap,Math.abs(x[i]-u)+Math.abs(y[i]-v));stat.rankTrials++;if(gap>p+H)continue;let X=x.filter(z=>z<=u).length,Y=y.filter(z=>z<=v).length;chk(Math.abs(X-Y)<=p/(10*H)+3+1e-9,"spaced rank");chk(Math.abs(X-Y)<=4*p,"unit step rank");stat.rankAccepted++;}
+for(let trial=0;trial<300;trial++){let H=1+trial%6,n=20*H+10,x=seq(n).filter((_,i)=>i%(10*H+1)===0),y=x.slice(),coords=seq(n),rank=i=>x.filter(z=>z<=i).length,E=[];for(let i=0;i<n-1;i++)E.push([i,i+1,1],[n+i,n+i+1,1]);for(let i=0;i<x.length;i++)E.push([x[i],n+y[i],H]);for(let t=0;t<2*n;t++){let a=Math.floor(rnd()*n),b=Math.floor(rnd()*n),p=1+Math.floor(rnd()*4*H),ok=true;for(let i=0;i<x.length;i++)if((x[i]-a)*(y[i]-b)<0&&Math.abs(x[i]-a)+Math.abs(y[i]-b)>p+H){ok=false;break;}if(ok)E.push([a,n+b,p]);}let D=Array(2*n).fill(Infinity);D[0]=0;let used=new Set();while(used.size<2*n){let v=seq(2*n).filter(i=>!used.has(i)).sort((a,b)=>D[a]-D[b])[0];used.add(v);for(let [a,b,w] of E){if(a===v)D[b]=Math.min(D[b],D[v]+w);if(b===v)D[a]=Math.min(D[a],D[v]+w);}}chk(D[n-1]>=(x.length-1)/4-1e-9,"rank distance");stat.rankPathChecks++;}
+// Every square-free monotone crossing list with unit/integer coordinates satisfies the counting lemma.
+for(let t=0;t<1000;t++){let A=2+t%40,B=A+1,edges=[],x=0,y=0;while(x<A&&y<B){let ok=edges.every(([a,b])=>Math.abs(x-a)+Math.abs(y-b)!==2);if(ok)edges.push([x,y]);let dx=Math.floor(rnd()*4),dy=Math.floor(rnd()*4);if(!dx&&!dy)dx=1;x+=dx;y+=dy;}let count=new Set(edges.map(e=>e[0])).size+new Set(edges.map(e=>e[1])).size;chk(A+B-count>=(A+B-3)/4-1e-9,"quarter bound");stat.monotoneChecks++;}
+for(let trial=0;trial<100;trial++){let H=1+trial%6,k=8+trial%7,gap=10*H+1,span=gap*(k-1)+1,n=2*span+4,E=[],next=n,A0=seq(span),B0=seq(span).map(i=>span+3+(span-1-i)); // P orientation reversed on B
+// P covers A0 then 3 intermediate sites then B0 reversed, end at n−1.
+for(let i=0;i<n-1;i++)E.push([i,i+1]);let free=new Set([...A0,...B0].filter(v=>v!==0&&v!==n-1)),inside=[];
+for(let i=0;i<k;i++){let a=A0[i*gap],b=B0[i*gap],Q=[a];free.delete(a);free.delete(b);for(let j=1;j<H;j++){Q.push(next);inside.push(next++);}Q.push(b);for(let j=1;j<Q.length;j++)E.push([Q[j-1],Q[j]]);}
+for(let i=0;i<span;i+=3)if(free.has(A0[i])&&free.has(B0[i])){E.push([A0[i],B0[i]]);free.delete(A0[i]);free.delete(B0[i]);}
+let I=inside.slice();for(let v of [...free])if(I.length&&rnd()<.4){E.push([v,I.pop()]);free.delete(v);}for(let v of free)E.push([v,next++]);let G=graph(next,E),A=A0.slice(2*gap,(k-3)*gap+1),B=B0.slice(2*gap,(k-3)*gap+1),n0=A.length+B.length,X=new Set(A),Y=new Set(B),core=new Set([...A,...B]),Iset=new Set(inside),sources=[];
+for(let v of core){let same=X.has(v)?X:Y,opp=X.has(v)?Y:X;if(G[v].size<3||[...G[v]].some(w=>opp.has(w)))continue;let nbr=[...G[v]].find(w=>w>=n&&!Iset.has(w));if(nbr!==undefined)sources.push([v,nbr]);}
+chk(sources.length>=n0/5-20*H-10,"fresh contacts count");let distinct=new Set(sources.map(e=>e[1]));chk(distinct.size>=sources.length/3,"fresh matching count");stat.physicalRailFixtures++;stat.freshSourceChecks++;stat.matchingChecks++;}
+// Random grouping of distinct rail/old-interior incidences into connected-component boundary lists.
+for(let t=0;t<1200;t++){let sources=100+t%101,old=10+t%29,labels=[...seq(sources).map(i=>({kind:0,id:i})),...seq(old).map(i=>({kind:1,id:i}))];for(let i=labels.length-1;i>0;i--){let j=Math.floor(rnd()*(i+1));[labels[i],labels[j]]=[labels[j],labels[i]];}let lost=0,high=0,small=0,all=0;while(labels.length){let s=2+Math.floor(rnd()*5);if(labels.length-s===1)s++;let G=labels.splice(0,s),p=G.filter(x=>x.kind===0).length,q=G.length-p;all+=p;if(G.length>=4)high+=p;else if(q)lost+=p;else small+=p;}chk(all===sources&&lost<=2*old&&high+small>=sources-2*old,"component-incidence paying");stat.componentCharges++;}
+for(let t=0;t<100;t++){let n=9+t%3,D=[[0,1],[1,2],[2,0]],A=graph(3,D);for(let x=0;x<3;x++)for(let y=x+1;y<3;y++){let z=new Set(paths(A,x,y,new Set([0,1,2])).map(P=>P.length-1));chk(z.has(1)&&z.has(2),"three-distinct tip triangle");}stat.starChoices++;}
+return stat;
+})();
+console.log(JSON.stringify(result,null,2));

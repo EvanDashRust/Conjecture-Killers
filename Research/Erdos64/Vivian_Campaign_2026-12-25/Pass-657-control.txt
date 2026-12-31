@@ -1,0 +1,15 @@
+Pass 657 independent hosted JavaScript control, 2026-12-31 UTC.
+All labelled simple graphs of orders 3 through 6 generated; square-free inputs retained for the arithmetic and lift tests. Larger examples generated deterministically (1,500 random square-free attempts and 150 subdivided-forest fixtures). Operation subsets are deterministic samples except the parity optimization, exhaustively compared over all available forest-edge subsets when <=12 links. Fixtures need not be dyadic-free. No repository code executed. No Lean proof or exhaustive conjecture search.
+
+{
+  "graphs": 10244,
+  "eligible": 51,
+  "densityIdentities": 51,
+  "deletionSuppression": 86668,
+  "forestParity": 86642,
+  "matchingContractions": 31036,
+  "cycleLifts": 39316,
+  "nonemptyX": 62467,
+  "nonemptyS": 18232,
+  "forestCycles": 26
+}

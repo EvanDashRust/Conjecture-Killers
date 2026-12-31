@@ -1,0 +1,6 @@
+order 4 root skeletons, no bridge, bridge, shared, closing cycles, trivial, options 1 1 4 4 8 8 24
+order 5 root skeletons, no bridge, bridge, shared, closing cycles, trivial, options 6 18 24 24 72 72 288
+order 6 root skeletons, no bridge, bridge, shared, closing cycles, trivial, options 180 864 744 720 3648 3552 22560
+reflected paired runs 229600
+mixed movements, tested coordinates, sampled binary hits 3046423 291256
+PASS finite controls only

@@ -1,0 +1,3 @@
+submodular pairs 40000
+part sizes checked with one and two outside incidences 45144 45441
+inverted cuts 10692 adjacent neighborhood tests 221

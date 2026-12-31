@@ -1,0 +1,5 @@
+graphs 1790 proper off-path substitutions 19 one-contact prefix checks 10681
+scale separations 600
+nested second-level cutoff identities 1032
+long-component charge and scale checks 12138 48552
+OK; no verification of the cited all-order hypotheses

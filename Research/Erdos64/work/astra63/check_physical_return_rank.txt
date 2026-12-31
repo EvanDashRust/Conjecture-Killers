@@ -1,0 +1,5 @@
+bin extrema 60600
+selected route choices 2000 total marks, off-original dirty [31184, 4269]
+small-arm K4 residue tests 292
+colliding image pairs 3632
+OK. No asymptotic comparison or geometric proof by computation.

@@ -1,0 +1,5 @@
+good weighted child configurations 26366 with an empty color 18449
+cumulative-color trees 200 levels 1013 repeat charges 4737
+integer donor, origin and endpoint placements 30240
+leading coefficient comparisons 360
+OK; no graph existence, analytic dependency or formal verification claim

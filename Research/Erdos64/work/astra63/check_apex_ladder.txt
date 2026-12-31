@@ -1,0 +1,14 @@
+alternating ordered paths = 700
+charged inner extra contacts = 14960
+image thinnings = 1200
+internal nonbridge shortcut = 560
+loss comparisons = 8
+one end leaf = 1378
+one final leaf = 374
+positive-growth arithmetic = 13000
+proper passage replacements = 14983
+recurring signed endpoints = 12000
+same-end double offers = 688
+valid auxiliary degree lists = 3952
+valid powers at collisions = 163294
+Apex ladder and signed interpolation controls passed.

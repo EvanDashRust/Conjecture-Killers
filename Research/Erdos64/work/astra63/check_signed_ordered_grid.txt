@@ -1,0 +1,5 @@
+full positive grid tests = 520
+ordered rung lists = 21964
+signed rank blocks = 22060
+simultaneous reserves = 26000
+Ordered price grid and signed rung checks passed.

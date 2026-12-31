@@ -1,0 +1,2 @@
+{"total":33866,"exact":99,"noDyadic":46,"recursive":99,"cycleCheck":99}
+All checks passed. Every simple graph on two through six labeled vertices was screened with terminals 0 and n−1; exact-core cases replay decomposition and degree inequalities. Finite controls, not a proof of the comparison inputs.

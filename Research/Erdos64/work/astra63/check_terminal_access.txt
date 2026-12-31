@@ -1,0 +1,7 @@
+all_graphs_through_five 1098
+common_price_caps 16020
+cuts_using_nonterminals 340
+larger_graphs 350
+minimum_majority_cuts 6606
+opposite_side_tests 540
+weighted_end_losses 5058

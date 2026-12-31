@@ -1,0 +1,8 @@
+cycle_allowances 9990
+edge_torso_choices 429666
+preserved_pendant_systems 715
+pruning_thresholds 10000
+raw_minimum_bills 20000
+rejected_pendant_systems 535
+three_connected_graphs 1795
+two_touch_components 65040

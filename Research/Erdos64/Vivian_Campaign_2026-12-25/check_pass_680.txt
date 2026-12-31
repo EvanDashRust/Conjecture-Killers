@@ -1,0 +1,2 @@
+{"trimCases":3545,"trimBanks":9487,"trimKept":59037,"rejected":6455,"scope":"finite no-four-witness interval trimming"}
+{"railCases":160,"opCases":1103,"switchCases":355,"sameCases":748,"unitSupports":49665,"stateChecks":640,"oddSwap":83,"scope":"actual lane swaps, rank freeing, and simultaneous unit supports; no analytic or forbidden-cycle claim"}

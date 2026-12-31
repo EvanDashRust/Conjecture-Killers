@@ -1,0 +1,10 @@
+chains 612
+charged_twice 989
+coincident 33
+cycles 4981
+defect 22
+four 152
+high 36
+interior 32
+shared 482
+shores 433

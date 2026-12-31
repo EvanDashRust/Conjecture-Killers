@@ -1,0 +1,6 @@
+Shell payments 97473 top-half tests 16000
+Serial quotas 46795 large-placement separations 20090
+Three-site parity tests 2352 blocks 70
+Single-site duplications 14
+Fresh donor arithmetic 3696
+Forward-entropy extra-arm credits 5148

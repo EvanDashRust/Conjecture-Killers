@@ -1,0 +1,4 @@
+three-contact completions (single, repeated): [159, 547]
+two-arm access fixture pairs: 762
+stem cut trials: 300 surviving indices: 1078 actual cut sites: 349
+PASS: logical controls only

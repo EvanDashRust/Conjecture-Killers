@@ -1,0 +1,4 @@
+proper-contact systems, prefix extensions, largest proper length: (120, 1855, 6)
+bounded-difference placements at preceding power: 4979325
+first-hit and disjoint continuation tests: 2400
+PASS: finite geometry and arithmetic only

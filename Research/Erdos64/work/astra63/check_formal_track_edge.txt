@@ -1,0 +1,7 @@
+admissible bare remainders: 800
+marker compatible / third cut: [797, 3]
+disjoint linkages: 4438 using marker: 1798
+cases adding a false four-cycle: 653 largest tested total: 6
+three reflected spacers: 503594
+balanced-cycle interval placements: 8088
+PASS: finite graph geometry and arithmetic checks only

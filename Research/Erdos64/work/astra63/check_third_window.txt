@@ -1,0 +1,6 @@
+m, ordinary spans, pair counts (11, 0, [2, 0])
+m, ordinary spans, pair counts (43, 2, [29, 0])
+m, ordinary spans, pair counts (171, 18, [3599, 812])
+m, ordinary spans, pair counts (683, 82, [225279, 81420])
+all disjoint single-surviving m=11 matchings checked 55
+power rows 4^3 through 4^399 checked

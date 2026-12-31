@@ -1,0 +1,3 @@
+orders through 5 [1099, 4269, 613, 796, 1873, 3297]
+combined [1400, 10477, 651, 1991, 3848, 4200]
+graphs, packings, dyadic-free, full rank losses, smaller rank losses, signed checks

@@ -1,0 +1,3 @@
+licensed triples low, narrow high, separated high [60000, 60000, 10525]
+exact ambient suffix tests, empty overlaps 47890 30500
+PASS finite licenses and reflected coordinates only

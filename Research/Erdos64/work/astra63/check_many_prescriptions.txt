@@ -1,0 +1,10 @@
+covered_links 14104
+cuts 340
+disjoint_cells 1331
+edits_2 22
+edits_4 47
+rank_across 484
+rank_same 9222
+retained 3530
+separations 340
+single_receiver 365

@@ -1,0 +1,7 @@
+all small unions 32738
+budgets 500
+exact 32931
+greedy steps 1129
+nontrivial sparse 907
+sparse 907
+subgroup averages 40946

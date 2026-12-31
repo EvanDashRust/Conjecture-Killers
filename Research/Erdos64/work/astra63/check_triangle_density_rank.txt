@@ -1,0 +1,5 @@
+cycle families 12668
+eligible turn systems 5427
+eligible with logical power 999
+physical realizations 4254
+quotients 1310

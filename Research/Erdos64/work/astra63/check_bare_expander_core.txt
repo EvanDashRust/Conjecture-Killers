@@ -1,0 +1,4 @@
+adaptive offers 59100 stops 2085 small final gcd 240
+disjoint triples 148712
+residue reductions 82095
+surviving divisor menus 41

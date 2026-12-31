@@ -1,0 +1,4 @@
+joint_laws 9548
+local_colors 1000
+marginal_laws 9548
+scale_samples 6

@@ -1,0 +1,5 @@
+H=1009, n=100, maximum consecutive grid length for steps 1..12: 3
+H=10007, n=1000, maximum consecutive grid length for steps 1..12: 4
+H=100003, n=10000, maximum consecutive grid length for steps 1..12: 4
+central boxes 250
+cyclic additions 66074

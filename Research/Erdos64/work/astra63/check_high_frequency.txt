@@ -1,0 +1,3 @@
+ordinary intervals of width >= 50 H - 1 60
+residue transforms 300
+short signed variations 1000

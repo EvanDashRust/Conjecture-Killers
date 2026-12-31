@@ -1,0 +1,3 @@
+central blocks 100
+divisor tests 10000
+nonunit grids 70

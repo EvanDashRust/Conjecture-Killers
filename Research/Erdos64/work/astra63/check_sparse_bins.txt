@@ -1,0 +1,9 @@
+W order 1 full tests 0 survivors by order and two lengths {}
+W order 2 full tests 4 survivors by order and two lengths {(2, 3, 3): 4}
+W order 3 full tests 12 survivors by order and two lengths {}
+W order 4 full tests 16 survivors by order and two lengths {}
+W order 5 full tests 20 survivors by order and two lengths {}
+single interior alternatives {1: [5, 7], 2: [4, 6]}
+even-arm direct error repaired by detour 399
+star visits, pair images and same-origin checks 4800
+OK. No asymptotic, order-comparison or graph certification by computation.

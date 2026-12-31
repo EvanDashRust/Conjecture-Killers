@@ -1,0 +1,13 @@
+All finite geometry checks passed. No assertions about physical realizability.
+3-connected atlas graphs 157
+atlas open regions 5172
+confined substitutions 86
+high-cut examples 11
+high-entry wheel tests 11
+lexicographic maximizers 99
+marked subsets tested 36269
+prescribed pairs with omitted multiplicity 1 1359
+prescribed pairs with omitted multiplicity 2 5216
+prescribed pairs with omitted multiplicity 3 5504
+sharp examples 1
+strictly smaller than maximum total score 12

@@ -1,0 +1,7 @@
+least observed width divided by t^2 at tested steps 0.75
+All finite controls passed. No test of physical realizability or asymptotic inputs.
+equal-span reversals 658008
+nested paired reversals 6960
+outside-label shortening tests 12036
+small reverse maxima 640
+synthetic subset sums 180

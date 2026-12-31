@@ -1,0 +1,5 @@
+all classes have shift intervals 4096 2187 period 8957952
+sample position classes, forced pair events, special types 6 102 210
+separate special-block endpoint comparisons 185886
+ordinary mixed forbidden-price deletions 9828
+well-separated sampled window centers 630

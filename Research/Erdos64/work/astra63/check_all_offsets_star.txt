@@ -1,0 +1,1 @@
+original distances excluded, other offsets forced, reverse coincidences 375 12750 375

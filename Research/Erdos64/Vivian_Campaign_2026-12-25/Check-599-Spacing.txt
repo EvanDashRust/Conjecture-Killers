@@ -1,0 +1,7 @@
+{
+  "tests": 2200,
+  "occupied": 231670,
+  "holes": 165186,
+  "levelChecks": 26226,
+  "imageChecks": 613544
+}

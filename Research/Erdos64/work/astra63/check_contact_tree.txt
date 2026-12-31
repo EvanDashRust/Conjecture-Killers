@@ -1,0 +1,6 @@
+admissible patterns 461
+blocks 10
+leaf cases 6532
+parallel approaches 710
+peripheral leaves 9165
+words 1022

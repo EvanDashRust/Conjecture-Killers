@@ -1,0 +1,15 @@
+{
+  "checks": 1718,
+  "duplicate": 362,
+  "merged": 1356,
+  "chains": 864,
+  "twoBlocks": 576,
+  "bothLeaf": 200,
+  "longTail": 48,
+  "shortCases": 40,
+  "through": 8,
+  "productive": 24,
+  "shortSolved": 6,
+  "neutral": 2,
+  "priceBounds": 14057
+}

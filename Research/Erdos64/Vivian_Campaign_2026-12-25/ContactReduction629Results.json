@@ -1,0 +1,10 @@
+{
+  "spanFamilies": 10000,
+  "rectangleGroups": 72604,
+  "contactInstances": 5000,
+  "contactRounds": 12128,
+  "maxRounds": 4,
+  "coverRecords": 178659,
+  "batchTests": 20000,
+  "tripodTests": 20000
+}

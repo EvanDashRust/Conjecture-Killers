@@ -1,0 +1,5 @@
+arithmetic_lifts 10394
+inputs 329
+large_banks 40
+pivot_lists 2177
+representations 7675

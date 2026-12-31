@@ -1,0 +1,5 @@
+bounded residues 18222
+large moduli 3601
+paired image collisions 190
+pruned configurations 193801
+Finite checks only

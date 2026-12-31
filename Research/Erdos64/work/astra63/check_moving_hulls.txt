@@ -1,0 +1,4 @@
+four-jump shifts 128
+nested pairs 2002
+trimmed families 1300
+triple comparisons 5280

@@ -1,0 +1,2 @@
+ordered groups 1000 paired layouts 16707
+central whole-group bounds 1000

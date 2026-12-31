@@ -1,0 +1,8 @@
+bottlenecks 729
+extra projection 5
+full branches 688
+immediate 683
+initial fans 5908
+paired site 804
+three distinct 5833
+three leaves 278

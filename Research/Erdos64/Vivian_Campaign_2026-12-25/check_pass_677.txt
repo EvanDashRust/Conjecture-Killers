@@ -1,0 +1,2 @@
+{"tests":32650,"states":136094,"heldCases":2585,"maxGroups":48,"maxRank":144,"largeCases":500,"zeroCalls":7704,"zeroRows":19641,"zeroGroups":13789,"unaryWitness":4980,"leafWitness":13425,"laminarFixture":160,"scope":"exact finite binary circuit and tree-order controls"}
+{"arithCases":300,"progressionCases":282,"rounds":422,"maxDepth":5,"progressionStates":12146,"scope":"exact finite subset choices, not asymptotic thresholds or dyadic capture"}

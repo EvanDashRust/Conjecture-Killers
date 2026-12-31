@@ -1,0 +1,3 @@
+generator families 32767
+coherent, through-toggle, tree-toggle 10400 15920 5520
+recurrent power residues 81844

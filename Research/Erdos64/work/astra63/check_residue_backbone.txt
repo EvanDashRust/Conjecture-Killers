@@ -1,0 +1,6 @@
+nested graph tests 6
+paths realizing divisor 960
+maximal sides 94
+shrunk graphs and losses 1793 321
+image collision checks 72
+exponent and divisor guards passed

@@ -1,0 +1,3 @@
+graphs, maximal sets, minimal-price sets 1400 31 102
+discarded supports in three-round fold tests 20000
+nonempty interval claims exercised 599

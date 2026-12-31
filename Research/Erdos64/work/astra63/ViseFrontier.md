@@ -1,6 +1,15 @@
 # Operation Vise · frontier on 31 December 2026 UTC
 
-**Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart43.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
+**Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart44.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
+
+## Decision sheet
+
+* **Actual finite minima.** Circumference at least 41 with at most two bivalents under [the finite check](paid_extended.md), \(N_2\ge41,\ N_3\ge N\ge42\). [Eastern density](eastern_audit.md) gives \(15e\le28n\) for the unrestricted order-then-edge minimum. The logical minimum needs its own [pinned comparison](pinned_density.md). No absolute ceiling for M or order here.
+* **Expansion.** At \(n\le N\) with \(\alpha\ge n^{-1/1000}\), [large physical examples](relative_expander_damage.md) need more than \(10^{-5}\alpha n\) low sites at any maximum degree. [Fixed terminal thresholds](terminal_scale_matching.md) and [direct exposure](direct_exposure.md) force many bounded two-contact pieces at sublinear deficit. Without the N comparison, [connected vertex-transitive examples](transitive_limit.md) have bounded order by a written argument under review, with no computed threshold.
+* **Logical obstruction.** \(K=O(M)\), \(R=O(M\log^C(2M))\). The [expanding logical core](bare_expander_core.md) is bare with a common transit divisor after small deletion under its price-range, simultaneous-choice and menu hypotheses. Large prices can still occur at the deletion or off the core. Nonexpanding openings still face the occupied-receiver alternative below.
+* **Next.** Try two successive stages with a stable common divisor on the *logical* graph. The missing point is closure using true arm residues and actual volume despite lost sites. Independently test how to force short-cycle overlap without symmetry and reduce an isolated finite minimum.
+
+## Detailed results and dependencies
 
 **Least pieces.** [The arbitrary-degree extraction](bounded_star_piece.md) bounds every inclusion-minimal physical set with few exposed sites in its precise order scope. [One-joint attachments](bounded_joint_through.md) and [the robust interior](pocket_torso.md) together supply [the prescribed edge switch](three_port_buffer.md) or small menus combining to give the required interval. A bounded piece with several contacts still needs an exclusion or a way to join it to others. [Restart 43](ViseRestart43.md) gives the proof map, the general [high-vertex alternative](joint_expander.md) and the [common unit choices](joint_label.md).
 

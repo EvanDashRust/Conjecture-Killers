@@ -1,8 +1,11 @@
 # Operation Vise · frontier on 31 December 2026 UTC
 
-**Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart67.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
+**Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart68.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
 
 ## Decision sheet
+
+* **Every two-contact chain.** [Restart 68](ViseRestart68.md) records a [polynomial saving on nesting at the unrestricted minimum](true_nested.md), including the case with a cutvertex. At order n every class of edges in series has size \(O(\sqrt{n\log(2+n)})\) if edges are minimized second. There are also [polynomial depth by travel cost](polynomial_nested_depth.md), [serial counts](vertex_nesting.md) and [vertex fragmentation](polynomial_fragmentation.md). Many side branches can still remain.
+* **Signed estimates.** At arbitrary degree [interval excess](signed_global_tradeoff.md) is at least \(\gamma d-O(p2^{-c\sqrt{\log p}})\) for true ordinary bodies below N of terminal distance d and maximum p. [First logical lengths](first_over.md) and [visiting large slots](signed_marker.md) need no width upper bound. [Late binary layers](fork_exposure.md) require two new large slots except opposite a unit, on almost every ray under the specified height condition.
 
 * **Finite tests.** [Restart 67](ViseRestart67.md) gives [paths across every high quartet](bipartite_bank.md), [both signs at high turns](opposite_signs.md) and [degree tails](marked_dose_tail.md) under their respective hypotheses.
 

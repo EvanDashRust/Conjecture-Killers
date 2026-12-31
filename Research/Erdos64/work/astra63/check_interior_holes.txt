@@ -1,0 +1,4 @@
+simulated rows and interior slices 600 1800
+two unit-budget implications 5424
+geometric boundary sums 11275
+PASS finite arithmetic only

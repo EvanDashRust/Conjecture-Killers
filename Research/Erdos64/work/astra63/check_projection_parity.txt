@@ -1,0 +1,2 @@
+incidence tests by minimum error [(0, 930), (2, 336), (4, 164), (6, 61), (8, 9)]
+numeric rows 99728

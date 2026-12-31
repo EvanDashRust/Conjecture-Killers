@@ -1,0 +1,2 @@
+{"allocations":20000,"pairChecks":2941050,"sampleChecks":59997,"scales":20}
+All controls passed. These cover assigned-load inequalities, base-seven arm arithmetic, cycle/closure band inequalities and digit-sum counts; not an exhaustive graph census or Lean proof.

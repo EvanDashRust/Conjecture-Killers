@@ -1,0 +1,6 @@
+centers 2304
+chosen paths 1815
+four-step erasures 196
+four-step failures 100
+inputs 439
+two-step failures 18

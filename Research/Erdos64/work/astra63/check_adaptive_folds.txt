@@ -1,0 +1,3 @@
+selection stages, classified, discarded: 1976 101311 40439
+split paths: 194874
+PASS selection arithmetic and path identities only

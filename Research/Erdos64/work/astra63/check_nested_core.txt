@@ -1,0 +1,10 @@
+actual_paths 154402
+complete_chord_lists 1950
+median_splits 15600
+opposite_side_tests 112112
+outer_triples 5399
+rail_damage_samples 1500
+rail_samples 1600
+strict_crossings 36058
+translated_codes 26755
+wing_tests 6374

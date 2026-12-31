@@ -1,0 +1,4 @@
+diameter cuts: steps, targets, fills (1463, 14268, 1463)
+walk families, represented paths, endpoint charges (486, 2498, 494)
+third-term placements and dyadic windows (73808, 1604)
+PASS arithmetic and abstract menu tests only

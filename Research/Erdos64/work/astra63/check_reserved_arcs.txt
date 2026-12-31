@@ -1,0 +1,5 @@
+additions 19754
+crossings 3000
+decreases 28265
+groups 74670
+lifts 2808

@@ -1,0 +1,5 @@
+even increment checks 19299
+admissible bin masks 2741
+same child collisions 7505
+subdivision rounds 45037
+finite arithmetic passed

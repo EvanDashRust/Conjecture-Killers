@@ -1,8 +1,10 @@
 # Operation Vise · frontier on 31 December 2026 UTC
 
-**Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart74.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
+**Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart75.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
 
 ## Decision sheet
+
+* **Every physical scale.** [Restart 75](ViseRestart75.md) records [coverage in blocks and terminal intervals](all_scale_paths.md), [the cut charging each label](relative_path_cut.md), and [a relative signed estimate](local_steiner.md). With z low sites and k disjoint paths each carried inside a block, coverage is \(O(n((1+z+k)/n+1/N)^\delta)\) even at unrestricted ambient order. [Small tests](folded_star_cover.md) can merge boundary names, but every multi-block region used on a real circuit avoids them. No numerical exponent or first-obstruction ceiling.
 
 * **Radius at least six, independent of order.** [Restart 74](ViseRestart74.md) records [a verified radius-five exclusion](outer_short_proof.md) and [the fixed-sphere estimate](sparse_sphere_paths.md). For \(n\le2N\) and polynomially sparse degree losses there are new [physical circumference](physical_circumference_power.md), [cycle packing](polynomial_cycle_packing.md) and [2-connected path packing](block_path_packing.md) power savings without a maximum-degree bound. The exponents are unevaluated. These estimates leave both logical volume and the first finite minimum open.
 

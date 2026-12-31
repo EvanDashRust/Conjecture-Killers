@@ -1,0 +1,7 @@
+permutations 46232
+straddling exchanges 392
+new reserves in one flank 168
+new reserves to the tail 168
+tail reversals 48
+tail detours 8
+all finite routings and rank checks passed

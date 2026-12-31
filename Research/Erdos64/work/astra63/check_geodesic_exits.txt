@@ -1,0 +1,3 @@
+suffix positions 13722
+weighted prefix and exit checks 82332
+first eligible hit strictly beyond threshold vertex 27251

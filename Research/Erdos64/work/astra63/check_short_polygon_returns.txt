@@ -1,0 +1,5 @@
+crossing pairs 1145376
+digons 21848
+exterior walks 87380
+gap tests 16512
+paired returns 4802

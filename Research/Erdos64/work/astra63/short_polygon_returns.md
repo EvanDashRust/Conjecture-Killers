@@ -1,0 +1,51 @@
+# Bounded returns using an adjustable turn at a specified polygon
+
+31 December 2026 UTC. This addresses the turn issue after [Vivian 600](https://github.com/EvanDashRust/Conjecture-Killers/blob/8dbc4afb/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-600.md#6-checks-scope-and-further-assembly). We add **3-connectivity of the physical graph**. There is no maximum-degree or minimum-order hypothesis. We force the passage to use a prescribed side of the cell, with freedom to choose the actual pair of incident edges there.
+
+## 1. Statement
+
+Fix B and \(\epsilon>0\). In a finite simple 3-connected dyadic-free graph G of order n, take pairwise vertex-disjoint connected sets C of order at most B. In each C distinguish at most two separating sites D and partition the remainder into nonempty parts A and L with no physical edge between those parts in C. Require the following property of each cell.
+
+* For every \(a\in A,\ l\in L\), some nonconstant menu of simple a,l paths within C has difference gcd a power of two, allowing one.
+
+A **return** is an actual simple path with one end in A, one in L, and nonempty open part entirely outside C. There exists \(b=b(B,\epsilon)\) such that **all but at most \(\epsilon n\) cells have a return of length at most b**. Joining this return to the prescribed menu gives simple cycles sharing the same exterior, with a genuine power-of-two difference gcd. Their lengths need not be dyadic. The constants are unevaluated. The proof uses the [degree-tail limit theorem](tight_shore_limit.md) and [dyadic-step projection](DyadicStepProjection.md).
+
+Apply this to each shortest chorded polygon, shortest within its own induced graph as in [the local classification](chorded_exits.md#2-local-exit-lemma). Choose **any one gap** between successive chord endpoints. Let D be the ends of that gap, A its open arc and L the rest off D. There are either two chord ends or four interlaced chord ends, and the gaps have length at least two. Every \(a\in A,l\in L\) belong to opposite open arcs of some chord, even if l itself is a different chord endpoint. This follows by reading the endpoint order \(1212\) in the two-chord case. No chord hits A. The [four actual paths](short_chorded.md#5-short-local-choices-for-erdős-gyárfás) give lengths
+\[
+                i+j,\quad s+t-i-j,\quad i+1+t-j,\quad s-i+1+j
+\]
+for chord arcs of lengths s,t with positions i,j measured from one common end. The second pair sums to two more than the first. In particular the contact on the far side need not be a previously nominated port. Apply the theorem four times with \(\epsilon/4\), or choose an offending gap in each failing cell. All but \(\epsilon n\) of the polygons admit this test at **each gap separately**.
+
+In any simultaneous contraction of the C's to cells, allowing other disjoint connected cells as well, the return gives a simple quotient circuit through the indicated cell, possibly a digon. Shorten the exterior walk in the quotient to a simple path between the cells of the two exterior neighbors. If they are the same use the trivial path. Keep both original seams to C. In each other cell join the two contacts simply, using a trivial passage when equal. This preserves the chosen adjustable turn. The original return before shortening already gives the stated physical length bound. If all cells have order at most B, the shortened lift also has bounded length. No simultaneous use of two visits to a cell is asserted.
+
+## 2. Reduction to two short paths to the removed sites
+
+If the result fails, take a sequence with more than \(\epsilon n\) marked failing cells and the forbidden return bound tending to infinity. The orders grow, since in a fixed graph deleting D leaves a connection between A and L and a minimal such connection avoids every other site of C. Take the cutoffs \(Y_i\) of [the conditioning argument](tight_shore_limit.md#5-conditioning-after-a-hub-deletion), marking their remaining neighbors. Discard the \(o(n)\) failing cells meeting \(Y_i\), and record the rest and their roles in the local limit of \(F_i=G_i-Y_i\). Connected cells of bounded order can be recorded by finitely many edge and vertex marks. The root belongs to a recorded cell with probability bounded below.
+
+Every such limiting cell has **no finite return in F**. A finite return is visible in a finite-radius ball and would contradict the increasingly long exclusions in the original graphs. The component cannot have the unmarked law, by [the one-ended, 3-connected conclusion](tight_shore_limit.md). In the marked law every infinite component of \(F-D\) contains a mark. So does every finite component of \(F-D\). Indeed if such a component lacks a mark, all its original stars except the incidences to D are seen inside it. In the finite graphs the same sites after deletion of D would have no way out. There are other surviving sites since the orders grow, contradicting 3-connectivity. This works also when F itself is finite.
+
+The components in \(F-D\) meeting A are different from those meeting L. Otherwise a shortest path from A to L in \(F-D\) is a return. On either side take a path to a mark in the same component, trimming at its last visit to C. This gives two disjoint paths from the required opposite sides, missing C afterwards. A path of length zero to a mark is allowed. There is some fixed radius and path bound at which a positive fraction of the original roots have both witnesses, by countable exhaustion and local transfer.
+
+Thin to a positive multiple of n instances with cells and both paths disjoint in \(F_i\). Indeed a maximal disjoint family of sublinear size could cover only a negligible fraction of the roots within that fixed distance, by [the neighborhood estimate in §2](tight_shore_limit.md#2-small-sets-and-all-their-local-neighborhoods). More precisely only the neighborhood of a negligible **set** needs to be negligible. No finite moment of the order of a ball is assumed. At the last marks append the actual edges to \(Y_i\). The resulting pair of labels for a cell must be distinct, since otherwise the two arms give the forbidden bounded return.
+
+## 3. Project once, or use another member as the return
+
+Two different retained instances cannot have the same unordered label pair. If they did, use the two arms of the first and the two arms and any one internal path of the second. These form a bounded return for the first cell. Its simplicity follows from disjointness off the two different actual labels. No price comparison is needed for this step.
+
+The surviving pairs therefore form a simple graph on \(Y_i\). Give each edge the path realizing its two arms together with the chosen menu in its own cell. This adds a fixed constant to that menu, preserving its difference gcd. All these lengths are bounded by a constant, the supports of different edges are disjoint off \(Y_i\), and each simple cycle of the graph on \(Y_i\) lifts with independent choices to a simple physical cycle. Apply [dyadic-step projection](DyadicStepProjection.md) with singleton trees of radius zero and that fixed menu bound. There are only \(O(|Y_i|)=o(n)\) edges, contrary to the linear selection. This proves §1.
+
+## 4. The precise exception to packing the returns away from a sparse set
+
+Consider any sequence as above with at least \(\epsilon n\) cells, where \(n\to\infty\). Call a cell support its entire C together with a chosen return. Under (1) of [the degree-tail theorem](tight_shore_limit.md#1-statement) on the entire vertex set, there are linearly many disjoint supports of bounded size. This follows directly from §1 with \(\epsilon/2\) and the neighborhood thinning in §2. Both conclusions can be required away from a given sublinear number of sites in this case.
+
+Here is a statement at arbitrary degrees, including what can go wrong with the last assertion. Suppose \(W_i\) are sets of \(o(n)\) physical sites, and at least \(\epsilon n\) cells have no return in \(G_i-W_i\) up to lengths tending to infinity. Passing to a subsequence, take \(Y_i\supset W_i\) as in §2. Then there are \(\Omega(n)\) of the cells with two bounded arms to \(Y_i\), private off \(Y_i\), all ending in one of only \(O(|Y_i|)\) different unordered pairs. All but \(o(n)\) of these instances have at least one label in \(W_i\).
+
+Indeed §2 goes through unchanged in \(F_i\). Keep only one instance per different-label pair for the projection in §3. The number of distinct such pairs is \(O(|Y_i|)\). Equal labels are now possible, but the common label must be in \(W_i\). Every different-label pair entirely off \(W_i\) can occur only once since otherwise the return built in §3 avoids \(W_i\). This proves the claim. Pair up instances at each repeated pair, dropping one if necessary. Together with the equal-label cases this supplies linearly many bounded witnesses with disjoint supports **off** \(Y_i\). In a paired instance one cell supplies the return to the other. Each such cycle uses at most two sites of \(Y_i\).
+
+In particular, a failure to pack linearly many disjoint bounded returns forces this concentration alternative along a subsequence. Take a maximal disjoint family for each of an increasing sequence of length cutoffs, requiring its covered order to be sublinear by choosing the failure rates sufficiently small compared to the cutoffs. The union of the supports supplies \(W_i\). Conversely, no inference of a disjoint packing through a repeated pair of high sites is justified by that alternative.
+
+## 5. Scope
+
+The argument uses the real 3-connectivity only where indicated, in particular to prevent a finite unmarked piece behind D in the residual local limit. A graph obtained just by contracting many bounded cells need not have this connectivity. The theorem uses the original physical host even for an application to a quotient. Passing to a **new** combined cell requires checking the partition and all its relevant internal pairs again. The result does not assert that successive small cycles lift at their quotient lengths.
+
+The [finite controls](check_short_polygon_returns.py) and [receipt](check_short_polygon_returns.txt) exercise the gap contacts, the paths forming a repeated-pair return and the effect of shortening a projected exterior walk. The limiting proof and its routing dependencies are written arguments.

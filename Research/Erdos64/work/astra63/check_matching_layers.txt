@@ -1,0 +1,3 @@
+full-cycle and path polynomials 60
+even supports, positive rank trials, linear partitions 11700 329 530
+PASS binary unit weights and formal one-variable runs only

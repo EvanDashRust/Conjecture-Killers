@@ -1,0 +1,9 @@
+crossing0 29230
+crossing1 32736
+disjoint0 22464
+disjoint1 34402
+joint 8950
+lifted 389495
+nested0 23408
+nested1 34402
+words 33254

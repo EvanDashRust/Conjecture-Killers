@@ -1,0 +1,10 @@
+base, full and shortened checks 25 orders through 10100
+r 4 nonconstant even parity patterns 6
+r 8 nonconstant even parity patterns 126
+r 12 nonconstant even parity patterns 2046
+r 16 nonconstant even parity patterns 32766
+names 20 omissions 0 tested 1
+names 20 omissions 2 tested 190
+names 72 omissions 0 tested 1
+names 72 omissions 2 tested 2556
+names 72 omissions 4 tested 1028790

@@ -1,0 +1,2 @@
+{"rec":20000,"phases":30000,"span":11625}
+All controls passed. Numeric checks of near-full cutoff odd local/global witness retention, phase span surrogate, and unit-pair shortening in scarce parity; not a full theorem or Lean verification.

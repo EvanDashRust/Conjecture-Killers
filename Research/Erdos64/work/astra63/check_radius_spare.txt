@@ -1,0 +1,20 @@
+defect distance 1 nodes 101997 max sites 52 max depth 19
+children 101996 cycle refusals 3868935 mark refusals 2938954
+verified nodes 101997 largest order 52 deepest recursion 19
+children, cycle refusals, marked refusals 101996 3868935 2938954
+full physical-path verification passed
+defect distance 2 nodes 110825 max sites 66 max depth 21
+children 110824 cycle refusals 4239229 mark refusals 2821390
+verified nodes 110825 largest order 66 deepest recursion 21
+children, cycle refusals, marked refusals 110824 4239229 2821390
+full physical-path verification passed
+defect distance 3 nodes 92938 max sites 50 max depth 19
+children 92937 cycle refusals 3589759 mark refusals 1949376
+verified nodes 92938 largest order 50 deepest recursion 19
+children, cycle refusals, marked refusals 92937 3589759 1949376
+full physical-path verification passed
+defect distance 4 nodes 29821 max sites 51 max depth 16
+children 29820 cycle refusals 1122335 mark refusals 572990
+verified nodes 29821 largest order 51 deepest recursion 16
+children, cycle refusals, marked refusals 29820 1122335 572990
+full physical-path verification passed

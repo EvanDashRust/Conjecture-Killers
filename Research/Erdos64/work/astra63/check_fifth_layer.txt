@@ -1,0 +1,5 @@
+outer 5 nodes 112110 max sites 84 max depth 22
+children 112109 cycle refusals 10422982 mark refusals 2687516
+verified nodes 112110 largest order 84 deepest recursion 22
+children, cycle refusals, marked refusals 112109 10422982 2687516
+full physical-path verification passed

@@ -1,0 +1,46 @@
+{
+  "periodicModels": [
+    {
+      "mod": 21,
+      "powers": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        11
+      ],
+      "maxArm": 20
+    },
+    {
+      "mod": 63,
+      "powers": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "maxArm": 56
+    }
+  ],
+  "periods": 2,
+  "modChecks": 16317,
+  "parents": 280,
+  "records": 280,
+  "roles": 1042,
+  "duplicateLabelEndpoints": 140,
+  "rareSites": 4955,
+  "maxSpan": 16382,
+  "physicalCycles": 280,
+  "regroupCases": 260,
+  "peeled": 5,
+  "marginalChecks": 12054,
+  "collisionBounds": 32350,
+  "capCases": 240,
+  "capStates": 9524,
+  "cellClosures": 480,
+  "oddMod": 126,
+  "evenMod": 114
+}

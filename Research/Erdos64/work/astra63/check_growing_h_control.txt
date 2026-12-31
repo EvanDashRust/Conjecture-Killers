@@ -1,0 +1,5 @@
+modulus 384 thickened set 49 minimum cyclic run 3
+modulus 768 thickened set 91 minimum cyclic run 5
+modulus 1536 thickened set 175 minimum cyclic run 9
+modulus 3072 thickened set 343 minimum cyclic run 17
+PASS arithmetic example only

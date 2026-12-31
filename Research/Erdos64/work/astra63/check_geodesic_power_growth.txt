@@ -1,0 +1,3 @@
+connected graphs, connected W, closed shortest ears, inequalities 770 11735 21819 103917
+later-cut label edges, far, near 3281 1193 1072
+stage exponents, weighted loss and mesh rescaling passed

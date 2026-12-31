@@ -1,0 +1,4 @@
+power tables, opposite-unit shifts, nonconflicting shifts 5600 241912 121067
+location and multiplicity tests 2000
+nonplain prefix choices 575
+even-correction windows 2376

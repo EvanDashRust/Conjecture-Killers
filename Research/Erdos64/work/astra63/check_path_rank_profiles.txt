@@ -1,0 +1,2 @@
+cycles, doubled cycles, restriction tests, polynomial restrictions [1800, 1101, 12600, 478]
+diagonal coefficient checks 15000

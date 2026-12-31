@@ -1,0 +1,4 @@
+first opening at marked poles, tested, forced square 18693 62
+one band at lead neighbors, exterior hole tests, resulting octagons 4154 1
+multiband positional and residue tests 17360
+binary series doubling and residues 131068 200

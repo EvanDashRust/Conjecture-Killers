@@ -1,8 +1,10 @@
 # Operation Vise · frontier on 31 December 2026 UTC
 
-**Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart61.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
+**Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart62.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
 
 ## Decision sheet
+
+* **Current distance bound.** [Near-quadratic length](distance_nearly_quadratic.md) and [sparse damage](nearly_quadratic_sparse_stars.md) upgrade the exponent below. At arbitrary degree, the distance at a rigid opening is \(O_\eta(w+M^{1/2+\eta})\) for each \(\eta>0\). [Restart 62](ViseRestart62.md) gives the exact comparison, [logical order bound](unrestricted_log_volume.md) and [two failed rank certificates](edge_half.md).
 
 * **Width and distance.** [Logical distance](width_distance_power.md) is \(O_\epsilon(w+M^{2/3+\epsilon})\) at every ordinary rigid opening. A [large physical minimum](physical_width_minimum.md) with comparable or smaller width forces linear binary depth or high circumference. [Sharp defect density](half_defect_girth.md) upgrades the low-vertex fraction below to one third, or one half at minimum degree two. The [packing polynomial](dyadic_slack_rank.md) gives a strict [cycle window](third_window.md). [Restart 61](ViseRestart61.md) gives the current proof map.
 

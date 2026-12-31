@@ -1,0 +1,3 @@
+rank configurations: 21844
+chain layouts: {'common': 1969, 'different': 2046, 'including endpoint tie': 3350}
+all finite order and two-path checks passed

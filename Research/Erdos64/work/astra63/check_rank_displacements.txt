@@ -1,0 +1,8 @@
+candidates 36073
+chosen 3027
+exponents 500
+meetings 621
+nongood 7894
+returns 1180
+routings 12506
+swaps 1226

@@ -1,0 +1,15 @@
+{
+  "smallGraphs": 433,
+  "smallRootMenus": 6423,
+  "largeGraphs": 120,
+  "largeRootMenus": 720,
+  "exactMenus": 180,
+  "nonconstantMenus": 7203,
+  "equalParallelDeletion": 240,
+  "antipodalChecks": 15147,
+  "specialConfigs": 2530,
+  "squareFreeSpecial": 1524,
+  "minimumRefSpecial": 10,
+  "localSwapTests": 2176,
+  "largeGapArithmetic": 998
+}

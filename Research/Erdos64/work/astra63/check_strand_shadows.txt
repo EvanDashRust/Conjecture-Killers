@@ -1,0 +1,17 @@
+pendant certificate valid 11
+step 1 13
+step 2 47
+step 3 127
+step 4 297
+step 5 664
+step 6 1478
+step 7 3220
+step 8 6779
+step 9 13116
+step 10 24761
+step 11 45079
+step 12 79192
+step 13 134398
+unpaid 0
+word counts [1, 13, 48, 147, 391, 946, 2235, 5134, 11145, 22621, 43994, 83276, 151775, 268816]
+all endpoint words paid

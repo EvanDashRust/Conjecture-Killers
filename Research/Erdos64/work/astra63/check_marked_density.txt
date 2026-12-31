@@ -1,0 +1,5 @@
+Finite checks passed. No asymptotic threshold evaluated.
+degree tail tests 10000
+directed residue pairs 1364
+gcd palettes at powers of two 1048491
+marked transfers 18528

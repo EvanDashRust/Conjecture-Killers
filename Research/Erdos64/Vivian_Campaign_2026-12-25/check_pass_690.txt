@@ -1,0 +1,106 @@
+{
+  "row7": {
+    "oneStep": {
+      "all": 12463,
+      "reps": 6406,
+      "closed": 2722,
+      "attempts": 85767,
+      "visits": 86442620,
+      "options": 10279602,
+      "badCycle": 8821933,
+      "badLonger": 421519
+    },
+    "batches": [
+      {
+        "count": 100,
+        "closed": 100,
+        "nodes": 418,
+        "visits": 53724709,
+        "children": 318,
+        "maxDepth": 10,
+        "maxOrder": 64,
+        "failed": null
+      },
+      {
+        "start": 100,
+        "end": 700,
+        "closed": 600,
+        "nodes": 5452,
+        "visits": 501659929,
+        "children": 4852,
+        "maxDepth": 12,
+        "maxOrder": 74,
+        "failed": null
+      },
+      {
+        "start": 700,
+        "end": 1700,
+        "closed": 1000,
+        "nodes": 6577,
+        "visits": 384429606,
+        "children": 5577,
+        "maxDepth": 10,
+        "maxOrder": 61,
+        "failed": null
+      },
+      {
+        "start": 1700,
+        "end": 2700,
+        "closed": 1000,
+        "nodes": 5484,
+        "visits": 274612768,
+        "children": 4484,
+        "maxDepth": 10,
+        "maxOrder": 59,
+        "failed": null
+      },
+      {
+        "start": 2700,
+        "end": 3684,
+        "closed": 984,
+        "nodes": 6010,
+        "visits": 499494188,
+        "children": 5026,
+        "maxDepth": 12,
+        "maxOrder": 69,
+        "failed": null
+      }
+    ],
+    "deep": {
+      "count": 3684,
+      "closed": 3684,
+      "nodes": 23941,
+      "children": 20257,
+      "visits": 1713921200,
+      "maxDepth": 12,
+      "maxOrder": 74
+    }
+  },
+  "row6Partial": {
+    "oneStep": {
+      "p": 6,
+      "all": 6268,
+      "reps": 3364,
+      "closed": 793,
+      "attempts": 47562,
+      "visits": 23254726,
+      "options": 4966787,
+      "badCycle": 3912758,
+      "badLonger": 208853
+    },
+    "rankFirst100": {
+      "start": 0,
+      "end": 100,
+      "closed": 100,
+      "nodes": 1470,
+      "visits": 169788461,
+      "children": 1370,
+      "rankRefusals": 87,
+      "maxDepth": 11,
+      "maxOrder": 69,
+      "failed": null
+    },
+    "notComplete": true
+  },
+  "status": "Row 7 closed. Row 6 and smaller remain open."
+}

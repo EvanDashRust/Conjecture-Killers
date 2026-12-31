@@ -1,0 +1,6 @@
+deletion and two-edge hits 156
+merge and join hits 1056
+middle occupancy 1 332
+middle occupancy 3 44
+odd moments 336
+old layouts 10728

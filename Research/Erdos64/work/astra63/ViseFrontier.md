@@ -1,8 +1,11 @@
 # Operation Vise · frontier on 31 December 2026 UTC
 
-**Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart68.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
+**Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart69.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
 
 ## Decision sheet
+
+* **All physical terminal pairs.** [Restart 69](ViseRestart69.md) gives [a power saving for all successive simple-path gaps](unqualified_physical_mesh.md) at order \(n\le2N\), \(O(n^{.9})\) initial low sites and \(O(n^{.8})\) arbitrary vertex deletions. It applies at the actual unrestricted minimum. [Cycles through a fixed edge](physical_mesh.md) have the same order-relative estimate and an explicit small-edit property. [Signed deletion](apex_tiles.md#8-the-stronger-deletion-result), [physical tree approximation](physical_tree.md), and [early cutoffs](physical_cutoff.md) give separate bounds. No single prescribed high price is guaranteed.
+* **Finite high-degree alternative.** [Polynomial payment](polynomial_payment.md) gives a polynomial order bound in the stated tolerance, including the early small region with a small fraction of bivalents.
 
 * **Auxiliary floor.** The [normalized profile test](normalized_profiles.md) through order 18 now gives \(P\ge20\) in the rounded comparison. The 46 graphs gave 4,891 pairs with no failure.
 

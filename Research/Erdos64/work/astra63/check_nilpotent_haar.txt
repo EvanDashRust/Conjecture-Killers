@@ -1,0 +1,2 @@
+Disjoint hexagons with two-step connectors 98
+Quotient repeats in sixteen-step word [(0, 6), (7, 15)]

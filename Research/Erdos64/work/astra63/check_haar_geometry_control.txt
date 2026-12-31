@@ -1,0 +1,8 @@
+Abelian shortest-relation signs and placements tested 54
+Order 27 exceptional words 432 two lobes 0
+Order 125 exceptional words 0 two lobes 1
+Order 343 exceptional words 0 two lobes 1
+Order 1331 exceptional words 0 two lobes 1
+Order 2197 exceptional words 0 two lobes 1
+Order 27 exceptional words 0 two lobes 432
+Rotation endpoints checked for r = 121 through 5000

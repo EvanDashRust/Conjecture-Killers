@@ -1,0 +1,6 @@
+through order 3 graphs 8 implications 12 available conclusions 0 physical closures 0
+through order 4 graphs 72 implications 160 available conclusions 16 physical closures 40
+through order 5 graphs 1096 implications 4052 available conclusions 730 physical closures 2021
+through order 6 graphs 33864 implications 227716 available conclusions 59556 physical closures 133151
+walk horizons, s=3..10000: passed
+first-minimum exponents, 9999 rational cases: passed

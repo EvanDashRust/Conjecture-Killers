@@ -1,0 +1,4 @@
+minimum lower / upper / additive / protected: 155000 155000 68082 4395
+stack-center batches: 20000
+DFS bags and partial selections: 143072 15268
+growth and logarithmic scale powers: passed

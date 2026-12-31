@@ -1,0 +1,1 @@
+{"cappedFlowCases":650,"flowUnits":2244,"coreTests":500,"cycleOutside":28,"jointTests":416,"slotCases":200,"pathsChecked":8400,"rankRows":[[3,3,3],[5,3,2],[5,4,4],[6,3,2],[6,4,4],[6,5,4],[7,5,4],[9,7,4],[10,7,8],[11,7,4]]}

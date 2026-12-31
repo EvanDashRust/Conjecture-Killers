@@ -1,0 +1,2 @@
+{"towers":15000,"pays":15000,"ratios":20000,"packs":25000}
+All controls passed. Arithmetic checks of child volume, slot-mark payment, relative order and growing-ratio band counts; not a replay of upstream graph/width theorems or Lean proof.

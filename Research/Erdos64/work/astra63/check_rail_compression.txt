@@ -1,0 +1,3 @@
+ordered systems, shortest traversals 32811 46956
+double contacts and free bins checked 717 619969
+PASS finite route and two switch checks only

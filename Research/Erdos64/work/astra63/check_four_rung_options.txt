@@ -1,0 +1,5 @@
+Two lists of size 2 outside pairings 15 number of working choices and multiplicity [(0, 3), (1, 8), (2, 4)]
+Two lists of size 4 outside pairings 105 number of working choices and multiplicity [(1, 8), (2, 21), (3, 24), (4, 18), (5, 16), (6, 17), (8, 1)]
+Two lists of size 6 outside pairings 945 number of working choices and multiplicity [(2, 4), (3, 16), (4, 16), (5, 32), (6, 44), (7, 24), (8, 87), (9, 48), (10, 64), (11, 60), (12, 55), (13, 36), (14, 42), (15, 52), (16, 111), (17, 60), (18, 48), (19, 40), (20, 47), (21, 16), (22, 38), (24, 5)]
+Laminar matchings through nine pairs checked 6917
+No linear theorem for unrestricted permutations tested

@@ -1,0 +1,5 @@
+Positive-dimensional binary systems 11172
+Nonbase circuit color vectors tested 25954
+Selection guarantees 2353
+Including b=r>0 2078
+No unconditional supply of distinct representatives assumed

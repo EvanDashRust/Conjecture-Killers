@@ -1,0 +1,5 @@
+bipartitions 398
+families 251
+isolations 334
+links certified 1297
+The fractional dual proof, not the samples, supplies the general constant.

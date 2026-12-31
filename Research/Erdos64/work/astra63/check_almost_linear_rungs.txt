@@ -1,0 +1,7 @@
+Repeated large-circuit visits, output component count, trials
+2 2 126
+3 1 116
+4 2 122
+5 1 136
+Bin-size and rectangle floors passed
+No asymptotic exponent or recursive bound inferred from these tests

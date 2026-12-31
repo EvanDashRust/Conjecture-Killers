@@ -1,0 +1,7 @@
+{
+  "rankChecks": 10000,
+  "rateChecks": 10000,
+  "regionChecks": 20203,
+  "boundaryChecks": 68339,
+  "sumChecks": 5000
+}

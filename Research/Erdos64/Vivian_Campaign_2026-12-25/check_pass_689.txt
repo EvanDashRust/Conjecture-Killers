@@ -1,0 +1,76 @@
+{
+  "radialNodes": 57020,
+  "radialCounts": [
+    0,
+    1,
+    6,
+    37,
+    293,
+    1505,
+    6268,
+    12463,
+    21965,
+    14482
+  ],
+  "rows": {
+    "8": {
+      "sum": {
+        "all": 21965,
+        "reps": 11308,
+        "closed": 8684,
+        "attempts": 102975,
+        "visits": 199247127,
+        "options": 12774677,
+        "badCycle": 11445217,
+        "badLonger": 715480
+      },
+      "deep": {
+        "count": 2624,
+        "closed": 2624,
+        "nodes": 18296,
+        "visits": 1319120439,
+        "children": 15672,
+        "maxDepth": 20,
+        "maxOrder": 91
+      }
+    },
+    "9": {
+      "sum": {
+        "all": 14482,
+        "reps": 7364,
+        "closed": 6829,
+        "attempts": 42969,
+        "visits": 146715501,
+        "options": 5299797,
+        "badCycle": 4707151,
+        "badLonger": 438090
+      },
+      "deep": {
+        "count": 535,
+        "closed": 535,
+        "nodes": 5184,
+        "visits": 615587869,
+        "children": 4649,
+        "maxDepth": 15,
+        "maxOrder": 85
+      }
+    }
+  },
+  "row7Partial": {
+    "all": 12463,
+    "reps": 6406,
+    "oneQueryClosed": 2722,
+    "remaining": 3684,
+    "deepClosedBeforeIntentionalTimeStop": 500,
+    "notACompleteRow": true
+  },
+  "independentRow9": {
+    "reps": 7364,
+    "proofNodes": 9295,
+    "children": 1931,
+    "maxOrder": 73,
+    "maxDepth": 8,
+    "closed": 7364
+  },
+  "status": "Rows 9 and 8 closed; row 7 and below remain open."
+}

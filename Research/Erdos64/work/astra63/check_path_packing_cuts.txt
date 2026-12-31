@@ -1,0 +1,8 @@
+color_instances 12341
+explicit_four 1650
+explicit_six 8
+flow_instances 120
+local_cuts 3544
+occupied_separators 840
+private_cuts 2902
+shared_cuts 34

@@ -1,0 +1,5 @@
+instances 225
+multi_block_regions 44
+row_paths 1836
+shared_block_visits 1197
+single_block_regions 1037

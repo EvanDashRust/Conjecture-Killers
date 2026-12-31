@@ -12,9 +12,9 @@ Let G be finite, simple and dyadic-free with \(n\le2N\), N the one-defect minimu
 Write \(E_i\) for the largest \(b-2a\) over integer intervals \([a,b]\) of actual prices of simple \(s_i,t_i\) paths **inside** \(A_i\). Then
 \[
                     \sum_i(E_i)_+
-           \ll z+\sqrt{nh\log(2+n)}.                            \tag{1}
+           \ll z+\sqrt{nh\log(2+n/h)}.                            \tag{1}
 \]
-The constants are absolute with the [local comparison](true_nested.md#1-a-local-distance-charge-beyond-the-comparison) as input. In particular the sum has a fixed power saving whenever z and h do. There is no condition on the orders, widths or number of articulations of the individual regions.
+Use zero for the square-root term at \(h=0\). The constants are absolute with the [local comparison](true_nested.md#1-a-local-distance-charge-beyond-the-comparison) as input. In particular the sum has a fixed power saving whenever z and h do. There is no condition on the orders, widths or number of articulations of the individual regions.
 
 Keep only the regions with positive excess and take h to be their count for the proof. We can assume \(1\le h\le n\). Indeed a nonpositive count needs nothing, and each retained region has an interior site. Form F by deleting all their interiors and their edges. Keep all ends as terminals, even isolated ones. At most \(z+2h\) vertices of F are low, because every lost incidence at a surviving vertex was at a terminal.
 
@@ -38,10 +38,16 @@ where \(z(K)\) counts vertices below degree three in K. Moreover the distance be
 
 On a long segment use the full terminal menu of K and the two unchanged end portions. On a short segment keep its original price. Denote the best signed interval excess on each such menu by \(E_f\). The unchanged end costs are subtracted once in the excess. By [the physical signed bound through twice N](true_nested.md#1-a-local-distance-charge-beyond-the-comparison), with \(w_K\) denoting the order of K,
 \[
-             E_f\ge c_0(l-4r)-4r-C_2(z(K)+\sqrt{w_K\log(2+n)})
+             E_f\ge c_0(l-4r)-4r-C_2(z(K)+\sqrt{w_K\log(2+w_K)})
 \]
 on long segments, while short segments cost at most \(8r\).
-By Cauchy–Schwarz and the common volume bound, with \(Z=z+\sqrt{n h\log(2+n)}\),
+Indeed the width in the local signed estimate cannot exceed \(w_K\). With b long segments we have
+\[
+ \sum_K\sqrt{w_K\log(2+w_K)}
+ \le\sqrt{n\sum_K\log(2+w_K)}
+ \le\sqrt{nb\log(2+n/b)}\ll\sqrt{nh\log(2+n/h)}
+\]
+by Cauchy–Schwarz and concavity, interpreting the empty case separately. The last comparison uses \(b=O(h)\) and monotonicity of \(v\log(2+n/v)\) for positive v. Hence with \(Z=z+\sqrt{n h\log(2+n/h)}\),
 \[
                     \sum_{f\in T}(c_1 l_f-E_f)_+\ll Z            \tag{2}
 \]

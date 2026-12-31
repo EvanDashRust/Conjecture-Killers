@@ -1,0 +1,10 @@
+Cycle layer and price-menu controls
+arbitrary incomplete integer pairs  251001
+designated subsets with exact parity checks  34622
+donor rounding and real menu arithmetic  684
+grouped interval sums  4000
+isolated price countercheck  16
+successful augmentations  56806
+tested even edge subsets  178530
+two-connected graph tests  483
+All assertions passed

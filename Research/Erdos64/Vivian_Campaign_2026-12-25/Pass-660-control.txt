@@ -1,0 +1,140 @@
+Pass 660 independently authored hosted JavaScript controls. Arbitrary-order separated K3,5 hereditary prefix replay using DSU (background findings independently replicated). Ladder controls: exhaustive small monotone states and deterministic larger samples, matching thinnings and direct wedge certificates. No repository scripts executed; not an unrestricted graph census or a Lean proof.
+
+{
+  "channel": [
+    {
+      "n": 3,
+      "maskCount": 15,
+      "seen": 46656,
+      "counts": {
+        "4": 46011,
+        "6": 512,
+        "8": 0
+      },
+      "bad": 133
+    },
+    {
+      "n": 4,
+      "maskCount": 63,
+      "seen": 51072,
+      "counts": {
+        "4": 48718,
+        "6": 2239,
+        "8": 78
+      },
+      "bad": 37
+    },
+    {
+      "n": 5,
+      "maskCount": 195,
+      "seen": 27750,
+      "counts": {
+        "4": 26648,
+        "6": 1062,
+        "8": 40
+      },
+      "bad": 0
+    }
+  ],
+  "ladder": {
+    "stats": {
+      "chains": 2345,
+      "nonempty": 4329,
+      "largest": 47,
+      "randomChains": 2000,
+      "matchingTrials": 3000,
+      "validMatching": 3000,
+      "zigzagSites": 100575,
+      "wedges": 3
+    },
+    "wedge": [
+      {
+        "center": 0,
+        "order": [
+          [
+            0,
+            2,
+            4,
+            6
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            7,
+            5
+          ]
+        ],
+        "route": [
+          0,
+          1,
+          7,
+          6,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "center": 1,
+        "order": [
+          [
+            6,
+            4
+          ],
+          [
+            0,
+            2,
+            5,
+            7
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "route": [
+          6,
+          7,
+          3,
+          2,
+          5,
+          4,
+          0,
+          1
+        ]
+      },
+      {
+        "center": 2,
+        "order": [
+          [
+            2,
+            0
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            1,
+            3,
+            5,
+            7
+          ]
+        ],
+        "route": [
+          2,
+          3,
+          5,
+          4,
+          1,
+          0,
+          6,
+          7
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+{'paths': 5230, 'ears': 59643, 'short_entire': 12540, 'extension': 935, 'cuts': 450, 'arms': 25003}

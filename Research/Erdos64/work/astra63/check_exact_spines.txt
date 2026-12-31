@@ -1,0 +1,14 @@
+Exact activation and moving-end topology, finite controls
+actual endpoint pairing after a detour  312
+covering-pair lemma on permutations  14332
+double switch restores old pairing  4
+enlarged bin exponent checks  6
+five untouched rows excluded  4114
+flexible move on freed or intact side  624
+opposite-bin query and optional guards  8
+signed middle-price identity  104
+third-bin activation directly connected  16
+third-bin split with guarded correction  16
+two decreasing classes  2055
+two reversed ranges excluded  25732
+All assertions passed

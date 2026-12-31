@@ -17,6 +17,8 @@ Cut the unprotected runs of C into \(k=O(n^{4\beta})\) disjoint bins of at most 
 \]
 Neither a degree bound nor a restriction on any unchosen family of paths is needed.
 
+The same assertion holds with smaller bins, in particular \(B'=\lfloor n^{1-4\beta}/(100T^2)\rfloor\) for \(T=\lceil n^\theta\rceil,\ 0<\theta\le\beta/10^6\). Use \(k=O(n^{4\beta+2\theta})\) instead of \(O(n^{4\beta})\) for the number of bins. Keep B as an upper bound on the volume per bin or short path. All estimates below allow this increase in k. In particular \(k^3n^{1-20\beta}=O(n^{1-8\beta+6\theta})\) still costs \(O(n^{1-\beta/50})\), as does \(k^3Q^3\).
+
 Discard every member of length above Q, costing \(O(n/Q)\). Use just the remaining matching. Every local comparison below uses at most six bins and at most six paths of lengths at most B, so has order below \(20B\le\min(V,n^{1-\beta/20})\), and price difference within V. A bin with a used two-point interval is never a singleton.
 
 ## 2. A freed interval cannot face five bad paths

@@ -1,0 +1,7 @@
+networkx 3.7
+all visible 524
+cut reconstructions 2599
+cut versus exact packing 1230
+general 1239
+nontrivial retained lengths 422
+pair exchanges 4084

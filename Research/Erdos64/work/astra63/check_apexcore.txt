@@ -1,3 +1,4 @@
-closed rows, last circumference, visits: 19 24 17465849
+closed rows, last circumference, visits: 20 25 37587763
 full endpoint and spare budgets: 2816
+spare first, last circumference and visits 27 127874686
 PASS ledger and pruning arithmetic only

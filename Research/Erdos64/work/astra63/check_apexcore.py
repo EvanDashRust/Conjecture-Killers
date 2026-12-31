@@ -23,4 +23,15 @@ for l in range(1,9):
             assert reject==(after<=1)
             tests+=1
 print("full endpoint and spare budgets:",tests)
+continuation = {}
+for name in ("apexleaf.txt","apexleaf_continuation.txt"):
+    for line in Path(name).read_text().splitlines():
+        *v,flag=line.split()
+        assert flag=="CLOSED" and len(v)==11
+        c,n,dead,e,t,a,f,size,depth,q,direct=map(int,v)
+        assert c not in continuation and c&(c-1) and n==1+e+t+a+f
+        assert 0<dead<=n and c<=size<=128 and depth<256
+        continuation[c]=n
+assert sorted(continuation)==[i for i in range(3,max(continuation)+1) if i&(i-1)]
+print("spare first, last circumference and visits",max(continuation),sum(continuation.values()))
 print("PASS ledger and pruning arithmetic only")

@@ -1,0 +1,8 @@
+graphs, tested boundary pairs 1043 1008164
+cycle lengths [4, 5, 6, 7, 8, 9, 10, 11, 12]
+dilation coefficients in x, indexed by u degree [0, 0, 0, 0, 120, 108, 106, 127, 121, 108, 106, 127, 0]
+second split coefficients [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+cycle lengths [3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+dilation coefficients in x, indexed by u degree [0, 0, 0, 0, 0, 108, 106, 127, 126, 107, 109, 120, 120]
+second split coefficients [0, 0, 0, 1904, 1800, 1800, 1800, 0, 120, 120, 120, 0, 0]
+PASS boundary identities and two explicit controls only

@@ -1,0 +1,6 @@
+extra leaf 46
+label changed 422
+one incidence at joint 2698
+one-defect comparison 9
+two incidences at joint 7686
+first overshoot tests 30000

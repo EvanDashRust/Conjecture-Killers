@@ -1,0 +1,16 @@
+{
+  "graphs": 75,
+  "rootMenus": 236,
+  "cutoffs": 1636,
+  "splits": 6226,
+  "geodesic": 6226,
+  "translatedMenus": 6226,
+  "lowSiteBounds": 6226,
+  "stripDegreeBounds": 6226,
+  "squareFreeBanks": 177,
+  "closureMenus": 75,
+  "closureCutoffs": 445,
+  "markedEdgePaths": 300,
+  "physicalOrderInequalities": 9998,
+  "explicitGapWitnesses": 11
+}

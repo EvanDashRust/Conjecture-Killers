@@ -1,0 +1,9 @@
+{
+  "chains": 2000,
+  "triples": 1622,
+  "cycles": 85398,
+  "paths": 340215,
+  "stationPairs": 141871,
+  "physicalAdjustments": 425613,
+  "disjointBlockTests": 6869
+}

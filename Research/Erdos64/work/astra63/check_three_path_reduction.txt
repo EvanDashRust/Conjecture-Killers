@@ -1,0 +1,7 @@
+P 520
+R 1782
+S 1020
+chains 350
+repeated 1045
+same 920
+strict 2847

@@ -1,0 +1,123 @@
+{
+  "rows": {
+    "11": {
+      "p": 11,
+      "count": 2397,
+      "closed": 2304,
+      "visits": 144341108,
+      "attempts": 15893,
+      "options": 2480089,
+      "badCycle": 2267418,
+      "badLonger": 175431
+    },
+    "12": {
+      "p": 12,
+      "count": 1794,
+      "closed": 1748,
+      "visits": 164297140,
+      "attempts": 11308,
+      "options": 1923046,
+      "badCycle": 1756006,
+      "badLonger": 145339
+    },
+    "13": {
+      "p": 13,
+      "count": 550,
+      "closed": 530,
+      "visits": 111105860,
+      "attempts": 5260,
+      "options": 1050813,
+      "badCycle": 985050,
+      "badLonger": 56187
+    },
+    "14": {
+      "p": 14,
+      "count": 174,
+      "closed": 173,
+      "visits": 24216798,
+      "attempts": 1054,
+      "options": 184252,
+      "badCycle": 166789,
+      "badLonger": 15415
+    },
+    "15": {
+      "p": 15,
+      "count": 42,
+      "closed": 42,
+      "visits": 9049131,
+      "attempts": 307,
+      "options": 56989,
+      "badCycle": 52216,
+      "badLonger": 4234
+    },
+    "16": {
+      "p": 16,
+      "count": 36,
+      "closed": 36,
+      "visits": 5552596,
+      "attempts": 141,
+      "options": 24222,
+      "badCycle": 20669,
+      "badLonger": 3377
+    }
+  },
+  "deep": {
+    "11": {
+      "cases": 93,
+      "nodes": 538,
+      "children": 445,
+      "visits": 160430624,
+      "maxOrder": 94,
+      "maxDepth": 15,
+      "closed": true
+    },
+    "12": {
+      "cases": 46,
+      "nodes": 253,
+      "children": 207,
+      "visits": 149855370,
+      "maxOrder": 93,
+      "maxDepth": 15,
+      "closed": true
+    },
+    "13": {
+      "cases": 20,
+      "nodes": 115,
+      "children": 95,
+      "visits": 41266655,
+      "maxOrder": 92,
+      "maxDepth": 14,
+      "closed": true
+    },
+    "14": {
+      "cases": 1,
+      "nodes": 4,
+      "children": 3,
+      "visits": 254398,
+      "maxOrder": 68,
+      "maxDepth": 3,
+      "closed": true
+    }
+  },
+  "row10": {
+    "p": 10,
+    "all": 9753,
+    "reps": 5120,
+    "closed": 4786,
+    "attempts": 32862,
+    "visits": 186590943,
+    "options": 4613428,
+    "badCycle": 4161360,
+    "badLonger": 352632
+  },
+  "row10deep": {
+    "count": 334,
+    "closed": 334,
+    "nodes": 2072,
+    "visits": 392202958,
+    "children": 1738,
+    "maxDepth": 15,
+    "maxOrder": 89
+  },
+  "status": "All seven rows 16..10 closed. Row17 previously closed. Rows9..1 remain."
+}

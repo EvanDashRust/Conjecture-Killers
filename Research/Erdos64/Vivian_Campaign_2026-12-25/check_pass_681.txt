@@ -1,0 +1,1 @@
+{"cases":500,"arms":94782,"shortArms":94782,"scope":"synthetic coordinate charge, not existence of actual paths"}

@@ -4,7 +4,7 @@
 
 ## 1. The selection
 
-Start with one circuit visiting each switch twice. Each has exactly two allowed pairings in this test, the original pairing and one other. Use the symmetric binary matrix A of the displayed reference, with diagonal one for incoming-to-incoming changes and off-diagonal one for alternating pairs in the initial circuit. A set of changes gives one circuit if and only if its principal matrix is nonsingular. Empty counts as nonsingular. In a physical application the paths realizing different states at different switches must be private as in the cited test.
+Start with one circuit visiting each switch twice. Each has exactly two allowed pairings in this test, the original pairing and one other. Use the symmetric binary matrix A of the displayed reference, with diagonal one for incoming-to-incoming changes and off-diagonal one for alternating pairs in the initial circuit. A set of changes gives one circuit if and only if its principal matrix is nonsingular. Empty counts as nonsingular. If consecutive visits give a carrier loop, subdivide it with a formal degree-two marker when counting circuits. This does not change either the paired transitions or any physical price. In a physical application the paths realizing different states at different switches must be private as in the cited test.
 
 Let r be the binary rank. There are disjoint groups of **one or two switches**, numbering at least
 \[

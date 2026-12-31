@@ -1,0 +1,7 @@
+connected 9336
+scale_steps 31939
+scales 5319
+separate 11368
+step_1 303
+step_2 242
+step_4 255

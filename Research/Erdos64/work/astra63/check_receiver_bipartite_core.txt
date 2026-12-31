@@ -1,0 +1,4 @@
+P parity bypasses 208824 Q inversion pairs 93947
+augmented contact graphs 6424 covered edges 54343 terminal-parity coherent 1006
+large-divisor local tests 20000 fixed-bin increasing pairs 9757
+short-return local distances 154640 interval-cover examples 2000

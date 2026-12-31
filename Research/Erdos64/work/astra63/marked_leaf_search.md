@@ -77,3 +77,23 @@ apexleaf 21 31 0 5 20000000
 The last completed row covered 2,880,212 of 2,880,212 issued tasks, with 75,081,323 visits including the root. A worker reached the diagnostic limit in the subsequent row for 28. The process returned a failure status for that incomplete frontier. Its earlier completed rows are independent, with fresh counters, task lists and the worker limits reset at each circumference. No conclusion about 28 or above follows from this run.
 
 Combining with the earlier completed spare-first ledger through 20 gives an exclusion through **27**. Thus in the full and one-defect classes, deleting any one vertex must leave circumference at least 28. This uses the same order-free two-defect screen through 40. There is no claim of an unrestricted ceiling.
+
+## 8. Complete spare-first row at 28 and a vertex packing consequence
+
+The independent restart of [the same source](apexleaf.cpp) used
+
+~~~text
+apexleaf 28 31 0 5 140000000
+~~~
+
+At circumference 28 all 7,971,664 issued tasks completed, with 300,359,467 recursive visits below the root, 300,359,468 including it. The largest stored order was 107 and recursion depth 18. The [continuation](apexleaf_continuation.txt) includes just the completed row from this run at this checkpoint. [Ledger checks](check_apexcore.txt) account for 428,234,154 visits cumulatively through 28, including the root of each nonpower row. The direct insertion audit was not run at 28. This is a computational search result subject to the reduction of §§1–3 and [the two-defect screen through 40](paid_extended.md), with no new formal certificate.
+
+Thus deleting any one vertex of a dyadic-free full or one-defect graph leaves circumference at least **29**. This conclusion holds at arbitrary order by the application of §5. It is independent of the later rows.
+
+There is also the following **unconditional starting threshold** for the vertex-transversal argument, under the written inputs and these finite computations. There exist finite constants \(K,C\) such that in every finite simple dyadic-free graph G, if Z contains every site below degree three and hits every cycle of length in \([29,K]\), then
+\[
+                            |V(G)|\le C|Z|.
+\]
+Consequently a maximal vertex-disjoint packing of cycles in that band has cardinality at least \((|V(G)|/C-z)/K\), with z the number of low sites. For the latter apply the inequality with Z consisting of those sites and the packing vertices.
+
+Use [the marked-limit argument](apex_one_defect_band.md#4-what-comparisons-the-marked-limit-actually-uses) for its assertion (1), now with \(L=29\). Every one-defect comparison in the marked case, after removal of its distinguished site, would have a physical base of circumference below L. This is excluded at **every order** by the row just completed together with its predecessors, so no order pruning or maximal family of exceptions is needed. In the unmarked case every nonbridge block still has at least three bivalents by the stronger two-defect screen. Thus the [branching argument](apex_one_defect_band.md#5-returning-to-genuine-cycles) applies unchanged, with its available length cap of 40 still valid. This proves the consequence including the final absorption of the additive constant. The value of K is not computed. Raising the starting threshold to 41 still requires more work.

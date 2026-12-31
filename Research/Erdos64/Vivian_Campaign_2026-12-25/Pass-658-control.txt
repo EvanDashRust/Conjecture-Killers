@@ -1,0 +1,401 @@
+Pass 658 independent hosted JS finite routing controls, 2026-12-31 UTC. Tables exhaustive in the specified ordered bin layouts, not a full graph census. Graph connectivity via explicit adjacency and traversal. No repository code executed and no Lean proof.
+
+{
+  "triangle": [
+    [
+      0,
+      false
+    ],
+    [
+      1,
+      false
+    ],
+    [
+      2,
+      false
+    ],
+    [
+      3,
+      true
+    ],
+    [
+      4,
+      false
+    ],
+    [
+      5,
+      true
+    ],
+    [
+      6,
+      true
+    ],
+    [
+      7,
+      true
+    ]
+  ],
+  "wedges": [
+    {
+      "center": 0,
+      "word": "GGBB",
+      "yes": false
+    },
+    {
+      "center": 0,
+      "word": "GBGB",
+      "yes": false
+    },
+    {
+      "center": 0,
+      "word": "GBBG",
+      "yes": false
+    },
+    {
+      "center": 0,
+      "word": "BGGB",
+      "yes": false
+    },
+    {
+      "center": 0,
+      "word": "BGBG",
+      "yes": true
+    },
+    {
+      "center": 0,
+      "word": "BBGG",
+      "yes": true
+    },
+    {
+      "center": 1,
+      "word": "GGBB",
+      "yes": false
+    },
+    {
+      "center": 1,
+      "word": "GBGB",
+      "yes": false
+    },
+    {
+      "center": 1,
+      "word": "GBBG",
+      "yes": false
+    },
+    {
+      "center": 1,
+      "word": "BGGB",
+      "yes": false
+    },
+    {
+      "center": 1,
+      "word": "BGBG",
+      "yes": true
+    },
+    {
+      "center": 1,
+      "word": "BBGG",
+      "yes": true
+    },
+    {
+      "center": 2,
+      "word": "GGBB",
+      "yes": false
+    },
+    {
+      "center": 2,
+      "word": "GBGB",
+      "yes": false
+    },
+    {
+      "center": 2,
+      "word": "GBBG",
+      "yes": false
+    },
+    {
+      "center": 2,
+      "word": "BGGB",
+      "yes": false
+    },
+    {
+      "center": 2,
+      "word": "BGBG",
+      "yes": true
+    },
+    {
+      "center": 2,
+      "word": "BBGG",
+      "yes": true
+    }
+  ],
+  "six": {
+    "order": [
+      [
+        2,
+        0
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        10,
+        8
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        11,
+        7
+      ]
+    ],
+    "works": true
+  },
+  "five": {
+    "order": [
+      [
+        2,
+        0
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        9,
+        7
+      ]
+    ],
+    "works": true
+  },
+  "common3": {
+    "a": 3,
+    "b": 3,
+    "total": 1296,
+    "witnesses": {
+      "4": 1259,
+      "6": 32
+    },
+    "bad": 5,
+    "examples": [
+      {
+        "p": [
+          2,
+          1,
+          0
+        ],
+        "R": [
+          [
+            2,
+            4,
+            0
+          ],
+          [
+            6,
+            10,
+            8
+          ],
+          [
+            16,
+            14,
+            12
+          ]
+        ]
+      },
+      {
+        "p": [
+          2,
+          1,
+          0
+        ],
+        "R": [
+          [
+            4,
+            2,
+            0
+          ],
+          [
+            6,
+            8,
+            10
+          ],
+          [
+            16,
+            14,
+            12
+          ]
+        ]
+      },
+      {
+        "p": [
+          2,
+          1,
+          0
+        ],
+        "R": [
+          [
+            4,
+            2,
+            0
+          ],
+          [
+            6,
+            10,
+            8
+          ],
+          [
+            16,
+            14,
+            12
+          ]
+        ]
+      },
+      {
+        "p": [
+          2,
+          1,
+          0
+        ],
+        "R": [
+          [
+            4,
+            2,
+            0
+          ],
+          [
+            8,
+            6,
+            10
+          ],
+          [
+            16,
+            12,
+            14
+          ]
+        ]
+      },
+      {
+        "p": [
+          2,
+          1,
+          0
+        ],
+        "R": [
+          [
+            4,
+            2,
+            0
+          ],
+          [
+            8,
+            6,
+            10
+          ],
+          [
+            16,
+            14,
+            12
+          ]
+        ]
+      }
+    ],
+    "evenSets": 15
+  },
+  "common4": {
+    "a": 4,
+    "b": 3,
+    "total": 31104,
+    "witnesses": {
+      "4": 31041,
+      "6": 63
+    },
+    "bad": 0,
+    "examples": [],
+    "evenSets": 42
+  },
+  "common34": {
+    "a": 3,
+    "b": 4,
+    "total": 82944,
+    "witnesses": {
+      "4": 82463,
+      "6": 471,
+      "8": 8
+    },
+    "bad": 2,
+    "examples": [
+      {
+        "p": [
+          2,
+          1,
+          0
+        ],
+        "R": [
+          [
+            6,
+            4,
+            2,
+            0
+          ],
+          [
+            8,
+            10,
+            14,
+            12
+          ],
+          [
+            22,
+            20,
+            18,
+            16
+          ]
+        ]
+      },
+      {
+        "p": [
+          2,
+          1,
+          0
+        ],
+        "R": [
+          [
+            6,
+            4,
+            2,
+            0
+          ],
+          [
+            10,
+            8,
+            12,
+            14
+          ],
+          [
+            22,
+            20,
+            18,
+            16
+          ]
+        ]
+      }
+    ],
+    "evenSets": 63
+  },
+  "extension5": {
+    "tested": 120,
+    "survivors": 0
+  }
+}

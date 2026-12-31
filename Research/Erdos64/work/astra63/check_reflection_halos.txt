@@ -1,0 +1,4 @@
+word/threshold checks of directed widths, union and boundary costs: 14322
+anti-mirrored continuous words with exact positive overlap: 6138
+noisy tests at allowed error limit (length, errors): [(262144, 4), (262144, 4), (262144, 4), (262144, 4)]
+PASS: elementary arithmetic only; no maximal-operator bound checked

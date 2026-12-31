@@ -1,0 +1,20 @@
+{
+  "peel": {
+    "trials": 5947,
+    "steps": 11152,
+    "checks": 22304,
+    "components": 22332,
+    "groupings": 5947
+  },
+  "tree": {
+    "trials": 1500,
+    "nodes": 72844,
+    "vertices": 238740,
+    "edges": 420137,
+    "bags": 37172,
+    "weightedCuts": 1500,
+    "boundaryChecks": 37172
+  },
+  "arithmetic": 15000,
+  "recurrence": 5948
+}

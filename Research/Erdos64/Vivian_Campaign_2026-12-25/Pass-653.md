@@ -1,0 +1,101 @@
+# Pass 653 — a far-rooted access trichotomy and the reduction of cross-escape links
+
+31 December 2026 UTC. **Unrestricted Erdős #64 remains open.** Mabel's new [three-tip traversal](https://github.com/EvanDashRust/Conjecture-Killers/blob/aa4cb856828c8f0676dee74246c7cb89b5dbadca/Research/Erdos64/work/astra63/three_tip_path.md) and [far-ear isolation](https://github.com/EvanDashRust/Conjecture-Killers/blob/aa4cb856828c8f0676dee74246c7cb89b5dbadca/Research/Erdos64/work/astra63/far_ear_isolation.md) are important genuine improvements: when L<=d^(2-epsilon), rather than the older 3/2 exponent, a linear bank of long returning ears with a far-height witness can be separated to private full sides with two original low contacts. Only the individually folded high-aperature case remains there. Her new [signed high-frequency reserve](https://github.com/EvanDashRust/Conjecture-Killers/blob/aa4cb856828c8f0676dee74246c7cb89b5dbadca/Research/Erdos64/work/astra63/high_frequency_reserve.md), [small paired differences](https://github.com/EvanDashRust/Conjecture-Killers/blob/aa4cb856828c8f0676dee74246c7cb89b5dbadca/Research/Erdos64/work/astra63/small_signed_intervals.md), [signed reserve growth](https://github.com/EvanDashRust/Conjecture-Killers/blob/aa4cb856828c8f0676dee74246c7cb89b5dbadca/Research/Erdos64/work/astra63/signed_reserve_growth.md), [terminal cap prefix](https://github.com/EvanDashRust/Conjecture-Killers/blob/aa4cb856828c8f0676dee74246c7cb89b5dbadca/Research/Erdos64/work/astra63/terminal_cap_prefix.md), [short-price localization](https://github.com/EvanDashRust/Conjecture-Killers/blob/aa4cb856828c8f0676dee74246c7cb89b5dbadca/Research/Erdos64/work/astra63/short_price_localization.md), and [distant loss window](https://github.com/EvanDashRust/Conjecture-Killers/blob/aa4cb856828c8f0676dee74246c7cb89b5dbadca/Research/Erdos64/work/astra63/distant_loss_window.md) provide genuine positive-menu consequences of signed counts. We combine these with the actual direct access proofs of Passes 649–652. Two new points: balance the source mass at genuinely far anchors, and show that a linear outgoing far-cross network alone reduces to Mabel's far-return case by a three-tip star decomposition. A separate rich-label selection uses the new signed reserve to localize a large bank of actual label-specific menus.
+
+## 1. Far-source quotas with overlapping target types
+
+Use the genuine ordinary logical setting of [shortest-route escapes](https://github.com/EvanDashRust/Conjecture-Killers/blob/aa4cb856828c8f0676dee74246c7cb89b5dbadca/Research/Erdos64/work/astra63/shortest_route_escapes.md#5-logical-version-without-the-signed-test): shortest logical geodesic P of length d->infinity, coordinate f(v)=dist(s,v), damage z=o(d), root terminal physical width w=O(d), L the longest logical simple path. There are r=Omega(d) pairwise vertex-disjoint true logical escape paths B_i, starting at distinct original P tips x_i, with no further P tip except possibly their final vertex, and endpoint f-coordinate difference at least rho*d, rho>0 fixed.
+
+Expand the actual comparison, retaining genuine private physical slots. Let Q contain all d+1 original logical P anchors and all damaged anchors. Every degree-below-three physical site lies in Q. In each B_i choose exactly
+
+    b0 = floor(rho*d/8)
+
+different surviving logical anchors v with |f(v)-f(x_i)|>=rho*d/2. These exist: the 1-Lipschitz height along B_i must pass through at least rho*d/2 distinct heights beyond that threshold, with only z+2=o(d) possible actual affected anchors. Choose any b0 of them. Denote their union by A and their groups by A_i; all remaining surviving logical anchors on the B_i form Z. Every escape anchor is thus in A, Z or Q. In particular m=|A|=r*b0=Theta(d^2), q=|Q|=O(d), independent of physical slot sizes.
+
+In G-Q use an inclusion-maximal packing W of vertex-disjoint [29,K] cycles with absolute constants C,K from [Pass 649](Pass-649.md). Keep the original marked-band dependency and local real-component cut stated there; it is not an independently verified absolute vertex ceiling. Define two kinds of target group:
+
+* one capacity-one group per complete packed cycle in W;
+* one capacity-one singleton for every actual site in Z.
+
+These groups may overlap (a Z site can belong to a packed cycle). Use unit capacity at every physical vertex, so one site cannot support two simultaneously assigned routes. Edges entering A or leaving any target site are prohibited in the directed network; a source already in W gives a zero-length route. Source group A_i has cap ceil(b0/K). Integral flow therefore yields genuine paths whose interiors miss every original escape anchor and Q, each ending at a target group.
+
+The capped direct cut still gives
+
+    flow >= (m/C-q)/K = Omega(d^2).                         (1)
+
+Indeed a minimum cut of size t is realized by deleting Q, split-arc sites, all sites of cut source groups, and all sites of cut target groups. A singleton costs one, a cycle at most K, a cut source group costs b0<=K ceil(b0/K). Overlaps can only reduce the cost. We have |H|<=q+Kt. A surviving component with an original source and a surviving W site would yield a path to the first site in W union Z, truncated at its last source before that first hit. The latter source is not in a cut group, and no deleted target group can absorb the end. This would contradict the network cut. Thus source-bearing surviving components miss W and all original A sites are in H or those components; the original local band bound yields m<=C|H|. It is not necessary for W and Z to be disjoint.
+
+## 2. Three kinds of end, and why they are actual
+
+Classify every selected route by its actual endpoint. If this is a Z anchor, classify it as cross-escape or self-return according as its original escape is different or the same; do so even if it was assigned to a cycle group rather than a singleton. Otherwise it is a genuine distinct cycle target (possibly a zero-length contact at the assigned source site). A capacity-one target group ensures no two routes classified as cycle contacts use the same cycle. Paths cannot enter another A site, so a nontrivial path cannot end at a different selected far anchor. The three classes together contain the entire flow.
+
+For any cross-escape path both ends are original logical anchors and its open interior avoids **all expanded escape paths**. To enter the interior of an escape slot one must enter at a pole, which would be a forbidden internal anchor. If the slot is incident to the source, traversing it would end at the other pole of that same escape, so it is not a cross-escape path. Similarly at the destination. It also misses all logical P anchors by Q. It projects to a simple genuine logical cross-escape connector: no private logical slot can be exited at the same pole on a simple path between anchors, and logical sites cannot repeat.
+
+The same-escape return either lies wholly inside a slot between consecutive anchors of its escape or is a proper return off the expanded escape. The former yields a genuine nonbare slot whenever a selected target arc gives a new internal route; without a marked edge a single bare edge may also be selected by the flow. Do not count bare edges as length-changing menus. A cycle contact can be physically local within an escape slot or outside all escapes; its whole target cycle might touch other anchors, so a single contact is not automatically a length-changing through passage.
+
+Every chosen route has a distinct actual start at a far anchor. Since each group capacity is O(d), at least one of the following holds, with Omega(d) distinct originating escape groups in the chosen category:
+
+* Omega(d^2) actual bounded-cycle contacts from far sources;
+* Omega(d^2) actual same-escape returns from far sources;
+* Omega(d^2) actual cross-escape links from far sources.
+
+This restores the geometric meaning of the word far after the flow: every chosen cross-route endpoint on its originating escape is itself a far logical anchor. Unlike a general root-to-cycle quota, the start has not been shifted backward by an uncontrolled prefix. We pay for the other anchors as additional targets instead of claiming they are free to delete.
+
+## 3. NEW: far-source cross links force returning ears under a subquadratic path bound
+
+We state a combinatorial reduction independently of the flow. Suppose each of s distinct original escape groups supplies one cross-escape link starting at a logical anchor at height difference >=rho*d/2 from its P root x_i. Links are mutually vertex-disjoint and their open interiors miss all escape paths and P. Ends on the receiving escapes can be arbitrary non-P anchors, including near their roots. There is no need to prove both ends far.
+
+Choose one assigned directed link per originating group. Randomly partition the escape groups into source side A and receiver side B, each independently with probability one half. An assigned link goes from A to B with probability 1/4, so some partition retains at least s/4. No selected receiver is also a selected source. Make one star per receiving path: keep the prefixes of its k distinct assigned source paths up to their far connector tips, the k connectors, and the receiving path as necessary. Because the original selected escape paths are disjoint and every connector has distinct physical tips and avoids the paths internally, these are mutually vertex-disjoint actual logical trees. Each tree has maximum degree at most three (one extra incident connector per receiving site). The prefix at every assigned A root is at least rho*d/2 long by the height change. The k assigned P roots are distinct leaves. Whenever k>=2 the tree connecting just those roots retains each of these long prefixes and has no other P contact.
+
+For a star with k>=3, use its subcubic tree spanned by the k assigned P roots. Extract at least (k-2)/6 vertex-disjoint subtrees each connecting three different assigned roots. For completeness, root this tree at an internal site, take a deepest remaining rooted subtree with at least three designated leaves; each child has at most two, hence it contains at most six. Retain three, delete the whole subtree, repeat. The residual tree remains connected to its old root until fewer than three designated leaves remain; the count follows. Each selected triple connecting subtree uses no other P contact internally. Its paths between any pair of tips contain two of the private far prefixes, of total length at least rho*d. Hence it is a genuine three-tip resource as in [Mabel's new traversal theorem](https://github.com/EvanDashRust/Conjecture-Killers/blob/aa4cb856828c8f0676dee74246c7cb89b5dbadca/Research/Erdos64/work/astra63/three_tip_path.md), without any signed or folded path inserted.
+
+Let s_large be the total number of assigned source roots in receiver stars with k>=3. The number of private three-tip resources is at least s_large/18. That traversal theorem gives for any fixed eta>0 a simple path using at least c_eta(s_large/18)^(1-eta) whole passages. Thus
+
+    L >= c'_(rho,eta) d s_large^(1-eta).
+
+In the contrary regime L<=d^(2-epsilon), take eta=epsilon/4 (0<epsilon<1). Then s_large=O(d^((1-epsilon)/(1-epsilon/4)))=O(d^(1-epsilon/2)). If s=Omega(d), there are still Omega(d) assigned roots in stars of size one or two. Each such receiver yields one simple returning P-ear:
+
+* for k=1, join the source prefix and connector to the receiver's prefix back to its own original P root;
+* for k=2, join the two source prefixes by their connectors and the actual receiving-rail segment between their tips, avoiding the receiver's own P root.
+
+These ears are pairwise vertex-disjoint and in each the original assigned far-anchor vertex is an interior witness at height difference >=rho*d/2 from one original P tip. They are long in logical length. If the receiver has a second P end, the used interior segment or prefix stops before that end; every original escape had no internal P visit.
+
+**Consequence.** The far-cross alternative of §2 is no longer an unconstrained network of inter-escape links: when L<=d^(2-epsilon), it forces Omega(d) long actual returning ears with the far-height condition. Alternatively the large-star bank already contradicts that L bound. This remains valid even if every cross-link goes to a *near* tip of its receiver; a truncation requiring both ends far would have thrown away exactly this case.
+
+Apply Mabel's [far-ear isolation](https://github.com/EvanDashRust/Conjecture-Killers/blob/aa4cb856828c8f0676dee74246c7cb89b5dbadca/Research/Erdos64/work/astra63/far_ear_isolation.md) with the true ordinary hypotheses (z=o(d), log(2+B)=d^o(1), w=O(d)). Its small logical cut separates these ears and then reduces them to private complete open sides D with two actual low contacts a,b and other neighbors in a cut S of size O(d^(1-epsilon/2)). Individual folds of S fail only at o(d) sides. A linear list of successful sides with the merged high degree at most two is incompatible with narrow width by the ordinary dense-menu/independent interval test. Thus, absent that contradiction, the residual folded sides have high degree >=3 at the merged apex and <=2 at a,b. **We have reduced one of the three original access alternatives to this much narrower high-label menu obstruction under the weaker subquadratic bound, not yet ruled it out.** In particular the new trichotomy still leaves cycle-only and self-return alternatives; neither is silently converted to this branch.
+
+## 4. NEW: triple packages concentrate the signed-rich label menus
+
+This is a separate tool for the folded high-label obstruction of §3 and for the earlier receiver systems. Work in a genuine reference path P whose independent replacements lift into an original terminal menu K_0. At distinct P tips x_i there are private off-path records D_i, with common possible receiving label set T of actual vertices **off P**. For each i and y in T let A_{iy} be any nonempty menu of actual proper x_i-to-y prices using only its own D_i and its fixed private approach. A proper path meets no other P or T site. Different records' open supports are disjoint, and their only possible shared endpoints are actual labels. No fold itself is used as a traversal.
+
+Call an edge (i,y) rich if, at a common scale H->infinity and fixed h>=1, delta>0,
+
+    h(A_{iy}-A_{iy}) has at least delta H
+           distinct values in some interval of length H.             (2)
+
+No localization of the actual positions of those alternatives is assumed. Different record-label menus can have arbitrarily different price minima and diameters. Take a maximal packing of triples of distinct records attached to distinct real labels, using only rich edges: at each chosen label y take three as-yet unused rich records and then remove those records and y from future choices. Suppose this gives p triples.
+
+Each triple is a genuine three-tip resource on P: for any two tips use a menu path in each of its two records and concatenate at the common actual off-P label. Open supports are private across resources, since chosen labels and records are all distinct. Each resulting pair-turn menu is A_{iy}+A_{jy}; it contains a translation of either individual menu on fixing the other arm, so inherits (2). If either constituent menu has a unit pair, that pair is inherited as well. The three-tip traversal theorem applies using any choices at unit path length at least one; for every fixed eta>0 it selects at least c_eta p^(1-eta) such resources on one actual terminal path. Fix the selected order and pair of tips at every resource. The selected turn menus now vary **independently**, since actual resources and remaining path supports are private. No further label allocation or simultaneous multi-use of a resource is involved.
+
+Let P_* bound the true terminal maxima of the original menu, so the total summed diameters of these selected menus is at most P_* (their whole positive sum lifts up to translation). By [Mabel's high-frequency reserve](https://github.com/EvanDashRust/Conjecture-Killers/blob/aa4cb856828c8f0676dee74246c7cb89b5dbadca/Research/Erdos64/work/astra63/high_frequency_reserve.md#1-statement), if p^(1-eta)/log(2+P_*) tends to infinity, the original menu contains a real progression of bounded step and width
+
+    Omega(H sqrt(p^(1-eta)/log(2+P_*))) = omega(H).           (3)
+
+All signs were used for counting, not as inserted physical prices. The two-step consequence is useful in either of these settings:
+
+* If the original K_0 has sparse signed windows at scale H, meaning sup_t |4(K_0-K_0) intersect [t,t+H]|=o(H), (3) is impossible. A bounded-step progression of width at least H in K_0 itself supplies a bounded-step progression of differences through zero and hence Omega(H) on such a signed window.
+* If the original consecutive interval width w=O(H), and these rich turn menus additionally each have a unit pair, set aside a sufficiently large **constant** number of the selected resources with unit pairs. They give an interval of length at least the bounded step of (3) minus one. Apply the high-frequency theorem to the rest and fill its progression with that independent interval. This contradicts w=O(H). An already available private filling interval of that size works too. Small consecutive width alone, with no such reserve, is not a signed-window sparsity hypothesis.
+
+In a macroscopic bank with H at its intended scale and log(2+P_*)=d^o(1), under either of these explicit contradictions the maximum p is d^o(1); otherwise some fixed positive polynomial lower bound along a subsequence would give (3), taking eta=1/2 for example. We require fixed h and delta in (2), and do not discard the actual price bound.
+
+When the maximal triple packing stops, every label not selected has rich edges to at most two still-unused records. Thus apart from at most
+
+    3p + 2|T|
+
+records, **all** rich labels of every record lie among the p chosen labels (records with no rich label are not counted as giving a choice). This is independent of the number of distinct rich choices on a single retained record. If |T|=o(d), p=d^o(1) and there are Omega(d) records with at least one rich label, then almost every such record has its entire rich-label incidence set concentrated on a subpolynomial number of actual receiving labels. If p is polynomial instead, there is the contradiction just described. This is a narrower high-label obstruction: either individual actual label menus are signed-poor despite the folded union's richness, or the rich menus are forced onto very few real hubs. Labels lying on the original P cannot be used as the middle hub of this triple construction; they remain a separate occupied-label case.
+
+Mabel's [distant loss window](https://github.com/EvanDashRust/Conjecture-Killers/blob/aa4cb856828c8f0676dee74246c7cb89b5dbadca/Research/Erdos64/work/astra63/distant_loss_window.md) and [terminal cap prefix](https://github.com/EvanDashRust/Conjecture-Killers/blob/aa4cb856828c8f0676dee74246c7cb89b5dbadca/Research/Erdos64/work/astra63/terminal_cap_prefix.md) help obtain actual signed-rich choices in subpieces when the label count or last cost is controlled. The present statement does not infer label richness just from density of a union of many different destination menus. Achieving that inference or solving the sparse individual-menu alternative is a specific next task.
+
+## 5. Independent controls and scope
+
+The standalone JS checks the mixed target cut using exhaustive real cut constants and integral flow in 700 synthetic finite graphs (2,794 units, 160 cases where target types overlap). It checks 450 directed star systems, obtaining 1,376 receiver stars, 84 vertex-disjoint triple subtrees and 1,292 returning resources across those tests; actual path supports, roots, and length lower bounds are checked. It also checks maximal rich triple packing incidence accounting on 600 independent bipartite fixtures. These controls verify combinatorial bookkeeping, not the upstream marked-band, three-tip traversal or Fourier results. The graph implications invoke those stated written dependencies. No unrestricted circumference/order ceiling, solution, genuine counterexample, or end-to-end Lean proof is asserted.

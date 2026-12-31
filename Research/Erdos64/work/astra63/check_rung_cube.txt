@@ -1,0 +1,5 @@
+All targets through order five, selected targets at orders six to eight
+Subcube symmetric differences and connected supports tested 34616
+Weighted span checks 1254
+Prefix recurrences in both directions 57344
+No asymptotic lower bound asserted

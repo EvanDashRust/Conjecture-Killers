@@ -1,0 +1,7 @@
+base 191
+chart 44307
+paths 69
+nonzero 62
+pairs 13199
+trees 538
+No limiting-law assertion or terminating LP level evaluated

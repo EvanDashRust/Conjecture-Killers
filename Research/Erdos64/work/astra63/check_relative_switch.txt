@@ -1,0 +1,4 @@
+Stationary dominance on graphs, endpoint sets, lengths 2,4,6 814 8158
+Tree groups, tested contacts, individual forbidden ordered pairs 1012 15360 110596
+Power calibration and terminal and interior turn payments 12684
+No large projection or global exclusion evaluated

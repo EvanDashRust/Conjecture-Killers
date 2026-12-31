@@ -1,0 +1,3 @@
+All graph and diagonal combinations through five sites 33866 positive bounds 5161 nonconstant degree ties 1944
+Ordered tests with even size and optional homogeneous rows 2250 positive bounds 99
+No unrestricted permutation lower bound tested

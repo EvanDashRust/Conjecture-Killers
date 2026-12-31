@@ -1,0 +1,6 @@
+Simple parity-preserving layer paths checked 117992
+Chord sets forcing all q shifts 784
+Dyadic equivalences under common exterior price 2196
+Dyadic closure on repeated label pairs 2188
+Bernoulli hit probabilities for degree scales 2..4096 and numerical budgets L=4..10 passed
+No global finite census or compact-limit claim checked

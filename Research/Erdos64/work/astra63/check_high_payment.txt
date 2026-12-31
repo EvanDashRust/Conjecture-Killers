@@ -1,0 +1,4 @@
+ordinary and capped cost at all splits in 0..200 each: passed
+internal split at 8,8 with L=8: -4 -2
+paid sites tested 160800
+common-label tests 52208

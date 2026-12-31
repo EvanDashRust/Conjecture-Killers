@@ -1,0 +1,8 @@
+open-set order 1 graphs, crossings, direct, internal 4 5 4 1
+open-set order 2 graphs, crossings, direct, internal 144 216 184 32
+open-set order 3 graphs, crossings, direct, internal 12544 20088 17928 2160
+old to new cuts sampled, inherited arms, direct trials 408 29 3714
+ladder connector placements 4950
+continuation placements 5460
+fixed expansion scale tests 27
+PASS finite controls only

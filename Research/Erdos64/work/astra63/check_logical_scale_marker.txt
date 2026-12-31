@@ -1,0 +1,4 @@
+synthetic full hosts 350 maximum order 40
+two-contact sides 3444
+three-socket blocks with connected exterior 1626
+PASS geometry only

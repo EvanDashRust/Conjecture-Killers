@@ -1,0 +1,4 @@
+power classes, cyclic label visits, maximum visits: 1572 35105 136
+directional loss bounds: 1000
+two-image coincidences: 153
+exponent separations: passed

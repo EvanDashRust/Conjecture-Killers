@@ -1,0 +1,3 @@
+exact tests 18960
+large interval 15056 low run 14944
+ordered edge deletions 1391 square-free 56

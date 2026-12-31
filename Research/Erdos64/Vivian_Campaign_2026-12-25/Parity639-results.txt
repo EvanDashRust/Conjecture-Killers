@@ -1,0 +1,3 @@
+Pass 639 deterministic JavaScript controls (hosted execution, 31 December 2026 UTC)
+{"paths":1474,"menus":4996,"prefixes":69884,"aggregates":4996}
+All assertions passed. Finite shortest-parity path and menu-reserve checks; actual asymptotic graph lemmas remain written dependencies.

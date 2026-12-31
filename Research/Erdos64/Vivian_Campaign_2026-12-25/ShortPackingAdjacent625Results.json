@@ -1,0 +1,10 @@
+{
+  "directedBanks": 246606,
+  "heavyThinnings": 246606,
+  "lightThinnings": 246606,
+  "firstHitTests": 14000,
+  "shells": 3989,
+  "positiveDeficit": 4,
+  "nestedPartitions": 1250,
+  "chargeTests": 10000
+}

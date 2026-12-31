@@ -1,0 +1,13 @@
+{
+  "nonDyadicExamples": 5659,
+  "actualDyadics": 6341,
+  "examples": 1849,
+  "duplicate": 6165,
+  "dyadic": 5275,
+  "railOnly": 858,
+  "cutOnly": 2531,
+  "twoArm": 1110,
+  "addedEdge": 776,
+  "sameLabelInBoth": 142,
+  "caps": 800
+}

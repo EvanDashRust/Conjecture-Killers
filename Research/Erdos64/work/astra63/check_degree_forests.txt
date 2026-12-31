@@ -1,0 +1,4 @@
+forest rows 27 cycles 1146 deletion tests 27
+bforest rows 26 cycles 1270 deletion tests 656
+bfpath rows 22 cycles 1132 deletion tests 170
+half_evo rows 19 cycles 2110 deletion tests 0

@@ -1,0 +1,6 @@
+[('avoid', 8594), ('folds', 125564), ('graphs', 33864), ('power lifts', 22320), ('tight', 200)]
+pieces 2 ordered patterns 10
+pieces 3 ordered patterns 8
+pieces 4 ordered patterns 0
+pieces 5 ordered patterns 0
+pieces 6 ordered patterns 0

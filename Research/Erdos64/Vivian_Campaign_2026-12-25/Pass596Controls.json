@@ -1,0 +1,29 @@
+{
+  "trim": {
+    "sides": 4090,
+    "legal": 3727,
+    "trivial": 159,
+    "smallCompare": 204,
+    "trimTwice": 3,
+    "paths": 3727,
+    "powerOpens": 3698
+  },
+  "core": {
+    "trials": 1000,
+    "sets": 30000,
+    "weightedPaths": 9501,
+    "modules": 20636,
+    "groups": 4314,
+    "repeatedPower": 5910,
+    "exponents": {
+      "K": 28,
+      "otherMarks": 30.25,
+      "damageThreshold": 39.5,
+      "dirtyProduct": 43.75,
+      "cycleSupply": 44.75,
+      "sideCount": 38.5,
+      "mixedTargetCount": 9.25
+    }
+  },
+  "scope": "Independent finite trimming and weighted physical boundary controls; synthetic examples may contain dyadics. Prior joint and unit comparisons are written dependencies."
+}

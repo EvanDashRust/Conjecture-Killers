@@ -2,6 +2,8 @@
 
 31 December 2026 UTC. This extends [the bounded-degree shore proof](../shore_push/BoundedDegreeShoreReturns.md) and its [two-ended exclusion](../shore_push/VertexSeparatorLimit.md). We use their written finite routing proofs. Only the graphs in which those routing programs run need a fixed maximum degree. The physical host and its infinite local limit can have unbounded degrees. There is no comparison at a least counterexample.
 
+The [older degree-tail theorem](integrable_ends.md) already proves hyperfiniteness and at most two ends, even for 2-connected hosts and integrability measured on the induced degrees. Thus one can take those conclusions directly from that proof and apply the vertex-pair argument in §4 here. Sections 2–4 below give an alternate derivation in the present 3-connected setting. The conditioning step in §5 is used for [prescribed polygon returns](short_polygon_returns.md).
+
 ## 1. Statement
 
 Let \(G_i\) be finite simple 3-connected dyadic-free graphs. Let \(U_i\) have order \(n_i\to\infty\). Assume that the number of sites of \(U_i\) with a neighbor outside \(U_i\) is \(o(n_i)\), and that

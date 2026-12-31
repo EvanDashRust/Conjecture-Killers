@@ -2,6 +2,8 @@
 
 31 December 2026 UTC. This result uses no comparison at an Erdős–Gyárfás minimum. The two main ingredients are the [small-set extraction with bounded degrees](minimum_star_piece.md) and the short-cycle and infinite-strip arguments cited in §5.
 
+There is also a [short proof and review](transitive_limit_audit.md). The stronger [bounded-degree 3-connected theorem](bounded_degree_three_connected.md) written in this project on 23 December already implies this conclusion with the elementary separator argument and the mean degree bound. The following proof uses a different chain of earlier results.
+
 ## 1. Result
 
 There is an absolute finite \(n_0\) such that **every finite connected simple vertex-transitive graph of order at least \(n_0\) and degree at least three contains a simple cycle of length a power of two**. Consequently there are at most finitely many connected vertex-transitive counterexamples up to isomorphism, including connected Cayley graphs without any assumption of solubility. This is a written asymptotic argument. It gives no evaluated \(n_0\), and does not settle the remaining finite instances.

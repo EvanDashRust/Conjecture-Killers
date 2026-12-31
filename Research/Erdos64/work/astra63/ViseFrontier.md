@@ -1,8 +1,10 @@
 # Operation Vise · frontier on 31 December 2026 UTC
 
-**Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart66.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
+**Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart67.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
 
 ## Decision sheet
+
+* **Finite tests.** [Restart 67](ViseRestart67.md) gives [paths across every high quartet](bipartite_bank.md), [both signs at high turns](opposite_signs.md) and [degree tails](marked_dose_tail.md) under their respective hypotheses.
 
 * **Current conclusions.** [Restart 66](ViseRestart66.md) records [logical shortenings](quantitative_strip_partition.md), [transfer to actual minimum prices and gaps](rank_transfer_mesh.md) without a binary height term, [internal high-degree concentration](concentrated_excess.md) with the corrected [virtual positions](rounded_leaf_barrier.md) and [simultaneous four-edge arms](private_payer_arms.md). There is an actual power saving for physical minima and gaps when w has one. No unrestricted circumference or order ceiling.
 

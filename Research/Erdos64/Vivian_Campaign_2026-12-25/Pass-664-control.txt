@@ -1,0 +1,14 @@
+Pass 664 independently written finite graph controls, actual physical cut/track/terminal menu identities and mode tests. Synthetic cubic fixtures with K4-minus-edge replacements (not dyadic-free), exact simple paths, no repository scripts or Lean verification.
+
+{
+  "graphs": 81,
+  "shoreCount": 280,
+  "nestedPairs": 171,
+  "emptyV": 64,
+  "nonemptyV": 107,
+  "leafTests": 113,
+  "throughRich": 111,
+  "bypassRich": 43,
+  "sharedPortCases": 62,
+  "trackPairs": 838
+}

@@ -1,0 +1,5 @@
+n,full,empty,tested,sums,min reps: 64 12 12 2048 36 0
+n,full,empty,tested,sums,min reps: 512 96 96 131072 512 2
+period,forward sizes,backward sizes: 8192 4096 4096
+period,forward sizes,backward sizes: 16384 8192 8192
+PASS primary pattern and full cells only

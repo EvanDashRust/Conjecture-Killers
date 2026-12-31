@@ -1,0 +1,4 @@
+paired origins, forbidden maxima, excluded coincidences (8800, 3080, 1848)
+valid rows, sign links, doubly linked sites (11588, 7089, 398)
+descending chains and links (10000, 79808)
+PASS finite local identities only

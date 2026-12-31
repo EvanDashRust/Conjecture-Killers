@@ -1,0 +1,12 @@
+Pass 661 hosted JavaScript arithmetic controls (independent). Exhaustive finite integer menu tests K=3..9 and deterministic synthetic endpoint-compression scenarios, including actual finite sumset endpoint bitsets. No repository code executed; not a census of real graph pieces or proof of compactness/Lean.
+
+{
+  "menus": 501,
+  "primitiveInterval": 388,
+  "badRatio": 125,
+  "compressed": 391,
+  "low": 249,
+  "high": 142,
+  "dyadicFree": 46,
+  "offsetChecks": 547246
+}

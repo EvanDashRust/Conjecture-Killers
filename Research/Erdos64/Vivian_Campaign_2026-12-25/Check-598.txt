@@ -1,0 +1,25 @@
+{
+  "imageStats": {
+    "trials": 2500,
+    "buckets": 160603,
+    "paired": 81464,
+    "selected": 21169,
+    "physicalPaths": 68126,
+    "physicalCycles": 13338,
+    "conflictsRemoved": 481
+  },
+  "packetStats": {
+    "trials": 2500,
+    "terms": 59800,
+    "identities": 2500
+  },
+  "foldStats": {
+    "trials": 1500,
+    "throughPaths": 11363,
+    "offComponents": 389,
+    "duplicatePaths": 692,
+    "distinctLabelUnfolds": 5204,
+    "oldCycles": 1724
+  },
+  "arithmetic": 23694
+}

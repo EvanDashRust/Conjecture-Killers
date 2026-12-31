@@ -1,0 +1,9 @@
+accepted groups 4859
+changed depths 1822
+discarded private hits 1320
+external cycle traversals 2784
+graphs 700
+groups 6179
+last available layers 65
+shared ancestors 1624
+verified stars 16300

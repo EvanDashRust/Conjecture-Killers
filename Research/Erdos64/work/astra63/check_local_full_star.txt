@@ -1,0 +1,7 @@
+Logarithmic mark charge and finite cutoff checks
+large-side count including small N  260625
+log potential expansion  660
+one clean side order  20850
+shared cutoff charges  660
+synthetic clipped star covers  600
+All assertions passed

@@ -1,0 +1,83 @@
+positive branches 11
+{1} 1
+{1,2} 2
+{2,3} 1
+{2,3,4} 2
+{3,4,5} 1
+{2,3,4,5} 2
+{1,4,5,6} 2
+{3,4,5,6} 1
+{2,5,6,7} 1
+{3,4,6,7,8} 1
+{2,4,5,7,8,9} 1
+symbols 19
+{} -1
+{0} 1
+{1} 0
+{0,1} 2
+{1,2} 1
+{2,3} 0
+{1,2,3} 2
+{2,3,4} 1
+{1,2,3,4} 2
+{3,4,5} 0
+{0,3,4,5} 2
+{2,3,4,5} 1
+{1,4,5,6} 1
+{3,4,5,6} 0
+{2,5,6,7} 0
+{2,3,5,6,7} 1
+{3,4,6,7,8} 0
+{1,3,4,6,7,8} 1
+{2,4,5,7,8,9} 0
+length 2 states 19 mask pairs 19
+length 3 states 65 mask pairs 65
+length 4 states 143 mask pairs 140
+length 5 states 211 mask pairs 207
+length 6 states 239 mask pairs 230
+length 7 states 249 mask pairs 236
+length 8 states 249 mask pairs 232
+length 9 states 224 mask pairs 209
+length 10 states 181 mask pairs 170
+length 11 states 141 mask pairs 131
+length 12 states 103 mask pairs 95
+length 13 states 66 mask pairs 62
+length 14 states 39 mask pairs 37
+length 15 states 25 mask pairs 23
+length 16 states 16 mask pairs 15
+length 17 states 8 mask pairs 8
+length 18 states 3 mask pairs 3
+length 19 states 2 mask pairs 2
+length 20 states 1 mask pairs 1
+length 21 states 0 mask pairs 0
+odd prime 3
+height 1 children 8 roots 8
+height 2 children 25 roots 8
+height 3 children 31 roots 4
+height 4 children 19 roots 2
+height 5 children 2 roots 0
+odd prime 5
+height 1 children 16 roots 6
+height 2 children 22 roots 1
+height 3 children 0 roots 0
+odd prime 7
+height 1 children 21 roots 5
+height 2 children 6 roots 0
+odd prime 11
+height 1 children 29 roots 2
+height 2 children 6 roots 0
+odd prime 13
+height 1 children 23 roots 2
+height 2 children 4 roots 0
+odd prime 17
+height 1 children 6 roots 2
+height 2 children 1 roots 0
+odd prime 19
+height 1 children 2 roots 0
+all nonpowers pooled
+height 1 children 8 roots 8
+height 2 children 28 roots 10
+height 3 children 45 roots 9
+height 4 children 37 roots 6
+height 5 children 3 roots 0
+No depth-five tree satisfies the stated conditions.

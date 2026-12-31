@@ -1,0 +1,27 @@
+inductive ceiling 2 symbols 19
+strand length 2 words 19
+strand length 3 words 65
+strand length 4 words 149
+strand length 5 words 243
+strand length 6 words 290
+strand length 7 words 298
+strand length 8 words 288
+strand length 9 words 256
+strand length 10 words 205
+strand length 11 words 157
+strand length 12 words 112
+strand length 13 words 70
+strand length 14 words 41
+strand length 15 words 27
+strand length 16 words 17
+strand length 17 words 8
+strand length 18 words 3
+strand length 19 words 2
+strand length 20 words 1
+strand length 21 words 0
+pooled height 1 branches 207 roots 255
+pooled height 2 branches 815 roots 599
+pooled height 3 branches 632 roots 239
+pooled height 4 branches 171 roots 42
+pooled height 5 branches 18 roots 0
+No height-five tree with individually nonpower strand lengths.

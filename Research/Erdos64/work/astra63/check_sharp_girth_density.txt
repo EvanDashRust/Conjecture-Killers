@@ -1,0 +1,6 @@
+Finite density and directed-closure checks passed.
+acyclic cut sides 84
+alternating connector colors 45760
+closing gap tests 5120
+crossing charges 7824
+uniform subdivision ratios 91

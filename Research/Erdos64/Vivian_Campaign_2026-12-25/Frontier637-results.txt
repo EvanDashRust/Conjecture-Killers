@@ -1,0 +1,3 @@
+Pass 637 deterministic JavaScript controls (hosted execution, 31 December 2026 UTC)
+{"ledger":50000,"packets":12506,"model":24,"modelPairs":313632}
+All assertions passed. Arithmetic and abstract menu countercontrols only; no graph realization, asymptotic proof replay or Lean certificate.

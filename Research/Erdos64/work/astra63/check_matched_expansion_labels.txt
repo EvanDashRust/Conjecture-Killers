@@ -1,0 +1,7 @@
+crossing checks 9970
+failures of uncapped f/3 1
+omitted incidences 886
+prune inequalities 16000
+restored graphs 2160
+small cuts 1051817
+volume instances 8000

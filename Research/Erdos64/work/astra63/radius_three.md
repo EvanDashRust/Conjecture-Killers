@@ -46,7 +46,9 @@ Two properties will suffice at any \(0\le i<K\).
 * Every site outside \(H_{i+1}\) has at most one neighbor in \(H_i\), by the length-two projection.
 * A simple path of length \(4,8,16\) between different \(H_i\) sites with its open part outside \(H_{i+1}\) is impossible by maximality. A return at the same label with distinct internal sites and the same length is already a forbidden physical cycle.
 
-Consequently a partial graph made of actual sites outside \(H_{i+1}\), using their actual edges and one artificial center o adjacent only to sites with a contact in \(H_i\), has no cycle of any of the three lengths. An alleged cycle through o uses just two real incidences. They either have the same label or different labels, and both cases are covered. No folded graph is used as a smaller degree comparison.## 3. Choosing the levels as the proof proceeds
+Consequently a partial graph made of actual sites outside \(H_{i+1}\), using their actual edges and one artificial center o adjacent only to sites with a contact in \(H_i\), has no cycle of any of the three lengths. An alleged cycle through o uses just two real incidences. They either have the same label or different labels, and both cases are covered. No folded graph is used as a smaller degree comparison.
+
+## 3. Choosing the levels as the proof proceeds
 
 Assume some v stays outside \(H_K\). Its distances to the \(H_i\) are nonincreasing and take values in \(\{1,2,3\}\). Thus on an interval of at least \(7Q\) consecutive indices they are constant. If the interval is \([a,b]\), choose a shortest path from v to \(H_a\). Its distance labels remain unchanged throughout this interval. Indeed any decrease along this path would decrease the distance from v. Take just its last open site of level one and o to start the strategy of §1.
 

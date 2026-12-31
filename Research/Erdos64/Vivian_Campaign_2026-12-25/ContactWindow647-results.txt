@@ -1,0 +1,2 @@
+{"cover":20000,"window":20000,"width":643276,"fold":12000}
+All controls passed. Finite interval-cover, integer-window, relative shortening and multi-contact interval deletion checks; no repository script executed, no Lean proof.

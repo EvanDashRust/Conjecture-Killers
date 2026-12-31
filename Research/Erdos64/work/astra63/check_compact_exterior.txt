@@ -1,0 +1,9 @@
+fan_checks 6372
+new_end 1955
+nonempty 1871
+old_end 865
+old_merger 1200
+pair_checks 2040
+records 2820
+residue_checks 382240
+witnesses 6372

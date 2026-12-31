@@ -1,0 +1,7 @@
+matching_steps 495
+pops 1633
+pushes 3840
+scalar_layers 23895
+sparse_graphs 96
+stack_trials 160
+through_removed 1611

@@ -54,3 +54,4 @@ cycle 152736 17 28 16
 cycle 1542736 17 27 16
 cycle 245 9 15 8
 cycles 22 families 32 rank 5 degree 3 order 3 principal order 3
+bonus lists through nine 66188

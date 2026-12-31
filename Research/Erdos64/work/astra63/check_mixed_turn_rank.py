@@ -94,3 +94,19 @@ assert verify("prism",prism,a)[0]>=2
 eight=[(0,3),(0,6),(0,7),(1,4),(1,5),(1,6),(2,4),(2,5),(2,7),(3,6),(3,7),(4,5)]
 b=[(2,2,3),(3,2,2),(4,2,2),(2,2,4),(5,3,2),(5,3,3),(3,5,2),(3,5,2)]
 assert verify("joint",eight,b)[1]
+
+
+
+from itertools import combinations_with_replacement
+checked = 0
+for j in range(3,10):
+    for gains in combinations_with_replacement(range(j+1),j):
+        # Minimal original width one per summand. A gain of zero is no extra.
+        bits=1
+        for t in gains:
+            bits=bits | (bits<<1) | (bits<<(1+t))
+        need=j+sum(t>0 for t in gains)
+        mask=(1<<(need+1))-1
+        assert bits&mask==mask
+        checked+=1
+print("bonus lists through nine",checked)

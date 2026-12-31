@@ -184,3 +184,43 @@ To verify this, take the marked bound first for exact intervals with common posi
 All forest and prefix estimates apply verbatim. We get (5) at the true scale \(p_e\). Choosing T after the ordinary marked bound and then requiring \(\epsilon_0\le1/(2T)\) gives (6) with no holes on all the retained edges. The original positive fraction remains unchanged. No auxiliary slot or graph enlargement was used.
 
 One may also mix (6) and (4) in the same opening, including slots of (4) with \(p_e/l_e\) unbounded. First fix the exact-donor comparison constants to include the positive fraction in (6). Use the assigned scales \(p_e\) or \(l_e\) respectively. Every nominal interval has span and nominal excess at least a fixed positive fraction of its assigned scale, which is all the payment requires. A missing fraction tending uniformly to zero relative to the number of integers in the aperture is allowed as well, after truncating overly wide apertures at a bounded multiple of their lower ends **only if the resulting missing count still has the required bound**. Alternatively for apertures with \(u_e\gg l_e\) use \(u_e\) as the assigned scale and retain a central subinterval of bounded ratio greater than \(\theta\), losing only an absolute factor depending on the chosen ratio in the fraction missing. This subinterval can be chosen with lower endpoint at least \(L_0\) when \(u_e\) is sufficiently large.
+
+## 7. Half density on moving windows suffices
+
+There is a stronger version of §§5–6. Keep the same threshold order, mark and price bounds and either type of nominal interval, but **drop the bound on its total number of holes**. Put \(r_e=l_e\) in the donor case (4), \(r_e=p_e\) in (6), so for one fixed \(0<\gamma_0\le1\) the nominal intervals obey
+\[
+                          u_e-2l_e\ge\gamma_0 r_e .
+\]
+As before \(P=\max r_e\le C_1 n^q\). The new sufficient condition for a small fixed \(\epsilon_0>0\) is
+\[
+     |A_e\cap I|\ \ge\ |I|/2 \quad
+     \text{for every integer subinterval }I\subseteq[l_e,u_e]
+     \text{ of odd cardinality } |I|\ge\epsilon_0 r_e .          \tag{7}
+\]
+Here \(|I|\) counts integers. No fixed strict margin above half is needed. The order bound follows as before. The proof uses a common odd size within each price class. We specify the costs since an arbitrary half-density estimate on the entire interval would not be sufficient.
+
+Use the same fixed ratio A as in the [layer recurrence](nonisolated_layer.md#4-the-block-count-in-a-prefix), for \(\eta=\kappa/(2q)\). Put \(\sigma=\gamma_0/10\). At scale s take a simple logical circuit balanced for \([s,As)\). Thus at least two designated edges are in this class and none have scale reaching As. For each represented class \([v,Av)\) with \(v=s,s/A,s/A^2,\ldots\), let
+\[
+                          h_v=1+2\lfloor \sigma v/2\rfloor .
+\]
+It is the largest odd integer no greater than \(1+\sigma v\), with \(h_v\ge \sigma v/2\) and \(h_v-1\le\sigma v\). In particular \(h_v\ge\epsilon_0 r_e\) for edges in this class once \(\epsilon_0\le\sigma/(2A)\). It fits in their nominal intervals. Each such menu has a true value among both the first and the last \(h_v\) positions. Its successive gaps inside that interval are at most \(h_v\), since a missing block of \(h_v\) integers is impossible.
+
+Choose two of the top edges, 1 and 2. The actual pair sum contains every integer between
+\[
+              l_1+l_2+h_s-1,\qquad u_1+u_2-(h_s-1).
+\]
+Indeed any such target has at least \(h_s\) consecutive integer possibilities for the first variable, with the second in its prescribed interval. Restrict to exactly \(h_s\) of them. More than half the choices work for the first variable by (7) and oddness, and more than half for the second by the reflected window. At least one works for both. This step never requires two choices in a single slot.
+
+The resulting interval has width at least \(2(\gamma_0-\sigma)s\). Every further designated menu, restricted to its own nominal interval, has successive gaps at most \(1+\sigma s\). Thus its translates of the present interval overlap or abut. The width cannot decrease. The total losses at either end after adding all designated slots are at most \(\sigma\sum r_e\), counting the first pair's one trim and at most \(h_v-1\) for each subsequent edge. Consequently the obtained full interval has signed excess at least
+\[
+                             (\gamma_0-3\sigma)\sum r_e.
+\]
+Adding the fixed choices at the other edges gives (4) of [the layer payment](nonisolated_layer.md#3-a-consequence-for-incomplete-menus), with \(\gamma_0\) in place of its \(\gamma\). Cuts, forests, even-set averaging and the recurrence give (5) here. Their constants are uniform for \(\epsilon_0\le\sigma/(2A)\).
+
+Now choose T as in §5, then decrease \(\epsilon_0\) further to at most \(1/T\). The remaining designated edges after deleting scales at least T pass (7) even on each singleton. Their nominal intervals are exact. The fully covered marked bound therefore finishes the proof, including the genuine order check for any donor copies.
+
+In fact only one odd window size per class, tested at every location, is needed on the scale partition starting with T. Below T use singleton windows. Above T use \(h_v\) at the class starting at \(v=T A^j\), \(j\ge0\). All the recurrence calls for \(h(T)\) use just this grid of classes, and the singleton rule suffices to absorb the unclassified smaller designated terms in a balanced circuit.
+
+An asymptotic estimate of \( |I|/2-o(|I|)\) on eligible odd windows does not by itself give the intersection used here. For instance both menus could omit just the middle member and otherwise be complementary under reflection. The condition in (7) is an integer inequality.
+
+[Odd-window controls](check_half_layer.py) and the [receipt](check_half_layer.txt) exercise every supported pair of small integer windows in the test range, translated menus at multiple scales, and the layer and top-price exponents. They include separate negative controls for equal halves at even cardinality and for dropping a single required point at odd cardinality.

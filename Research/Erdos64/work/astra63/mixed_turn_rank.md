@@ -71,3 +71,28 @@ The three odd sites are \(0,1,5\). Every local triple satisfies \(a_{ij}\le a_{i
 These examples disprove the unqualified interval-sum implication even for nonnegative charge data. They do not disprove the version where each \(a_{ij}-1\) is the actual shortest distance in a three-pole. The second example fails that strict metric condition, for instance at site 2. Genuine physical pieces could supply additional prices or additional cycles. The examples have no physical existence claim.
 
 [Exact check](check_mixed_turn_rank.py) and [full interval receipt](check_mixed_turn_rank.txt). The verifier uses no external packages. It forms every sum by literal independent additions, checks every simple quotient cycle and evaluates the two polynomial orders. Search used a bounded integer feasibility experiment. The displayed controls are independently replayed by the verifier. No completeness claim for the search is needed or made.
+
+
+## 4. Two adjacent exceptions and cuts
+
+If the minority class consists of two adjacent vertices, delete the edge joining them in the quotient, retaining all sites. The rank drops by at most one, and the capacity stays n since the two resulting bivalents still count one each. At either of these bivalents there is just one turn left. Its incidence charges can be chosen in the same integer or strict-half-integer class as at all the other sites. Thus every remaining circuit is priced with integral edge charges and \(2r'\ge n\), contradicting [the interval theorem](rank_intervals.md#1-from-actual-intervals-to-a-dyadic).
+
+More generally delete any edges while retaining minimum degree two. Let \(b'\) be the number of exceptional **trivalent** sites still present, choosing the minority class anew in each component. Exactly the same proof as (1), choosing the two local charges at every bivalent as above, gives
+\[
+              r'-b'\le\lfloor(n-1)/2\rfloor.
+\]
+Thus every such deletion must have rank loss plus the remaining exceptional count at least two. In particular deleting any set of bridges of pairwise disjoint ends has no rank loss, even when splitting the graph into several components. The stated tests all concern the original single-visit turn menus.
+
+
+## 5. Extra turns or gaps above the selected intervals
+
+Allow arbitrary nonnegative integer bonuses \(g_{ij}\) at each turn, requiring the extended independent intervals \([a_{ij},2a_{ij}-1+g_{ij}]\). Write \(g_C\) for their sum on C. Then \(2s_C\le j-1-g_C\). By [the half-cut bound](half_cut_rank.md#5-cubic-mixtures), if the alternating rank is \(2k\) and there is no physical dyadic, some nonempty family F satisfies
+\[
+     n-l(F)+|F|+\sum_{C\in F}g_C \ \le\ 2k-2 .
+\]
+Indeed \(\deg P\ge r-k\) and every nonempty score is bounded as above. Thus at rank four **two distinct sites offering one extra unit at every turn suffice**. The inequality charges one unit for each such site whether missed or used, and the family itself costs at least one. Without those bonuses and at rank four, a maximizing F is either one circuit on n or \(n-1\) sites or two circuits on all n sites, and \(P=(1+t)^{r-2}\) by (1) with the half-cut valuation.
+
+The turns need not supply the whole extra interval separately. For example, let \(\gamma_v\) bound below the length of every quotient circuit visiting v. If a turn at v offers, in addition to the original interval, any single price from \(2a_{ij}\) through \(2a_{ij}+\gamma_v-1\), that turn can pay one bonus. For one circuit, order the extra choices by nonincreasing gain t above the corresponding original upper endpoint. Thus \(1\le t\le j\). Use the intervals obtained by taking the first i extras at their fixed new prices and keeping the old intervals everywhere else. The upper endpoint rises by \(t_i\) at step i. The new interval joins the preceding one if \(t_i\le j-i+1\), since the remaining old widths total at least \(j-i\). This holds at the first step. At a first failure, the previous \(i-1\) steps have already gained at least
+\((i-1)(j-i+2)\ge j\), enough to cover all requested bonuses. This uses only one real turn per site in any test.
+
+The final verifier check tests all 66,188 sorted lists of these extra gains at lengths three through nine, including absence of an extra price. It uses old width one throughout. The proof permits larger widths.

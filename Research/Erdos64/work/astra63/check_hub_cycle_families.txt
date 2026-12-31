@@ -1,0 +1,7 @@
+Hall selections verified 1000
+distinct components allocated 2765
+checked endpoint residues 7478
+dyadic multisums 2396
+theta menus 361
+fixed-end unit menus 29
+all assertions passed

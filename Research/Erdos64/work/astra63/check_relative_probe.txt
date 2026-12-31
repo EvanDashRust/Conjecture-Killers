@@ -1,0 +1,6 @@
+Relative probe controls
+exact stabilization with a proper residue set  97
+full residue coverage lifted to physical sums  4403
+relative probe and matching strict exponents  8
+six-choice signed variation identities  6050
+All assertions passed

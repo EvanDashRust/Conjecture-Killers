@@ -1,0 +1,8 @@
+Common odd window controls
+below-half obstruction  3
+even cardinality obstruction  4
+layer geometric sums  405
+multi-scale translated interval and signed surplus  900
+top-price clipping exponents  16
+two top slots, arbitrary valid end sets  216629
+All assertions passed

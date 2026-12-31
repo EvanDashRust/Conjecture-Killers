@@ -1,0 +1,5 @@
+Closed-support comparison controls
+menu correction by telescoping  650
+padded anchor tests  140
+two-port bound on a private expansion  976
+All assertions passed

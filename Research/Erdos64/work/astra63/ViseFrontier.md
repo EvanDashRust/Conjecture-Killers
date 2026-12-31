@@ -1,10 +1,12 @@
 # Operation Vise · frontier on 31 December 2026 UTC
 
-**Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart65.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
+**Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart66.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
 
 ## Decision sheet
 
-* **Current conclusions.** [Restart 65](ViseRestart65.md) gives the [physical rounded quota](rounded_quota.md) and its [high-degree consequences](high_payment.md). At every ordinary rigid opening below N, the [logical diameter](unbounded_fan_diameter.md) is \(O_\eta(M^{1/2+\eta}+w\log^3(2+M))\), with [intrinsic control at visible cuts](visible_cuts.md). These bounds do not give an unrestricted ceiling.
+* **Current conclusions.** [Restart 66](ViseRestart66.md) records [logical shortenings](quantitative_strip_partition.md), [transfer to actual minimum prices and gaps](rank_transfer_mesh.md) without a binary height term, [internal high-degree concentration](concentrated_excess.md) with the corrected [virtual positions](rounded_leaf_barrier.md) and [simultaneous four-edge arms](private_payer_arms.md). There is an actual power saving for physical minima and gaps when w has one. No unrestricted circumference or order ceiling.
+
+* **Diameter and first quota.** [Restart 65](ViseRestart65.md) gives the [physical rounded quota](rounded_quota.md) and its [high-degree consequences](high_payment.md). At every ordinary rigid opening below N, the [logical diameter](unbounded_fan_diameter.md) is \(O_\eta(M^{1/2+\eta}+w\log^3(2+M))\), with [intrinsic control at visible cuts](visible_cuts.md). These bounds do not give an unrestricted ceiling.
 
 * **Interval and degree tests.** [Restart 64](ViseRestart64.md) gives a [cycle-rank test](rank_intervals.md) for variable intervals with [split offers](split_turns.md), the [normalized terminal comparison](normalized_profiles.md) and the [rounded-four classification](rounded_four.md). The latter still excludes a strict lower window as a hypothesis. [Geodesic activation](geodesic_activation.md) gives an opening diameter bound with no degree restriction.
 

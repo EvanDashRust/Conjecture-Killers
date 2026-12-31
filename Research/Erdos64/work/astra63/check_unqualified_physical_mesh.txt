@@ -1,0 +1,6 @@
+both final splices 248585
+cross 10000
+disjoint 10000
+one local walk 250640
+outside closure 124
+separating rows 36

@@ -1,0 +1,4 @@
+dyadic reserve and omitted classes 2176
+exact small menu and extension controls 273
+separated spatial, tile and deletion scales 6256
+OK; bounds sampled for arithmetic only

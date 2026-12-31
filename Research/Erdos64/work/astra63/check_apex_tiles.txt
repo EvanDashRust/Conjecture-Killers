@@ -1,0 +1,5 @@
+strict primitive residue increases 152104
+near-hull interpolation trials 320
+endpoint residue and return-period checks 29213
+target positioning bounds 1308
+OK; finite controls only, no check of the upstream graph theorems

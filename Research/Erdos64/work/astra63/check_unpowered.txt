@@ -1,0 +1,6 @@
+four-position groups and extra-certificate groups: (51490, 53718)
+two-local-contact charge survivors: 56
+high-shell payments: 20432
+dyadic floor checks: 8204
+one-complement collision identities: 47239
+PASS: arithmetic checks only

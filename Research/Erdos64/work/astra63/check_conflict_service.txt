@@ -1,0 +1,5 @@
+minimal covers and reverse-overlap traversals: 2472
+paired-power images: 13702
+congruence and tied component tests: 14
+binary pole trees and largest expected loss: (16384, Fraction(1, 1))
+PASS: elementary finite checks only

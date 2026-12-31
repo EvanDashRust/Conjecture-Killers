@@ -1,0 +1,35 @@
+# Retaining the number of service offers when a pole recurs
+
+31 December 2026 UTC. This strengthens [bounded fold conflicts](bounded_fold_conflicts.md) at the same hypotheses. In its exponential-price alternative one must not simply put each long power at the repeated pole on the rail: a witness allowed there could visit the opposite pole internally. A second split below the unused side avoids that problem.
+
+## 1. The form we need
+
+Use exactly the setting of [§1 there](bounded_fold_conflicts.md#1-assumptions-and-conclusion), with q and r fixed. There is an actual through path P of length \(t=b-o(b)\), and at least \(t-o(t)\) power offers to actual outside labels, with the following properties.
+
+* Ordinary offers have different internal origins, with the matching conflict convention of [narrow decorations](narrow_decorations.md#2-a-path-with-near-total-service).
+* Additional offers are at at most \(2q\) exceptional origins of P, allowed to repeat many times. They are private even from all ordinary offers. At each one of these origins, its offers to labels in a single class have **different powers**.
+* Every arm meets P only at its own origin and misses all other exterior labels. Privacy of open supports is meant away from the origins and exterior labels. A fixed power is chosen on each offered path.
+
+An origin from the second group is not used as an ordinary origin. In this count each extra offer pays for just one missing position, though that position itself need not supply an arm. This result is for a count of images, not for substitutions at the positions being paid for.
+
+## 2. Avoiding a second visit to the rail
+
+Use the same preparatory deletions and the complete finite splitting tree of [bounded conflicts §§2–3](bounded_fold_conflicts.md#2-preparing-a-splitting-tree). There is a fixed set H of at most \(2q\) sites meeting every bad block. The expected losses from marks, stopped parts, paid nodes and bad nodes containing a site of H internally are \(o(b)\). We make one further selection in the same random experiment.
+
+Fix \(v\in H\). When v is a pole of a visited split, in the selected side there is at most one child nonbridge block retaining v. Along a realization, the nodes with v as a pole form at most two such chains. Indeed the first pole occurrence is either at an original chain joint or end, or when v passes from a block interior to a joint of a selected chain. It can be at a joint of two nonbridge blocks just once. It cannot subsequently become an interior site again.
+
+Consider a visited **bad free** split with poles \(v,u\). In either of its two possible sides, test before the fair choice whether that side contains a bad free descendant with poles \(v,u'\) for **some** \(u'\ne u\). This is a test in the complete decision tree. If neither side has one, u is the last distinct opposite pole for this chain of bad free nodes. If exactly one side has one, there is probability one half that this side is left unused, in which case there is no later different opposite pole on the selected chain. The expected number of visits to such one-sided decisions per chain is at most two, by conditioning successively on reaching each decision. If both sides have one, the unused side always contains one. This argument does not require all later blocks to be free or bad.
+
+Hence, except for a bounded expected number of **different** opposite poles, every such u can be represented by a visited occurrence whose unused side contains the indicated strict descendant. A chain with no next different opposite pole can repeat its last pole pair many times but loses only one opposite position on that account. Take the fair realization also paying these additional exceptions, still with total losses \(o(b)\). For positions belonging to several such chains, assign each missing position to just one chain, losing the finitely many positions in H. Ordinary offers at any of these missing positions can simply be left unused. The other ordinary offers are provided by the good free nodes and the unmarked bivalents exactly as in the previous proof.
+
+For a missing position u now assigned to v, take the indicated bad free descendant in the **unused side**, with poles \(v,u'\). It misses u because it is in the old side and u, as an old pole, could occur in it only as a pole. Thus it meets the chosen P only at v. Use one of its own through sides with its internal bivalent decorations. As in [the pole comparison](bounded_fold_conflicts.md#3-bad-blocks-and-the-pole-obstruction), merge v and those exterior contacts. The other pole \(u'\) can be pruned if a leaf. This gives a power to a label from v, or a conflict missing v.
+
+The unused sides chosen for different missing positions are different: a split with both poles in H pays no such position. Their interiors are disjoint from each other and the other through choices. In particular the test inside a strict descendant is free to visit \(u'\), which is **not** on P. The conflicts missing v have disjoint open interiors, so at most q more positions are lost. All other outputs are the required additional offers. Two equal powers at the same v with final labels in one class are excluded by the genuine doubled cycle or the within-class conflict prohibition. This proves §1.
+
+## 3. A large bare prefix at an ordinary offer
+
+For clarity we record a version of the last gain argument with a second scale T, where \(T\ge c_1 t\), for any fixed positive \(c_1\). In a family of \(\Omega(t)\) ordinary offers whose last decorating prices are \(o(T)\), the powers cannot all exceed \(\delta T\) for fixed \(\delta>0\). The same holds with prices \(O(D)+o(T)\) in place of \(o(T)\), where D is the respective supplying free maximum, or zero at an own decoration.
+
+Keep one in each matched pair. For a power at least \(\delta T\), the bound \(4D^2\) on the bare prefix gives \(D=\Omega(\sqrt T)\). The laminar selection of [narrow decorations §4](narrow_decorations.md#4-a-dense-chain-with-true-lengths-and-maxima-distinguished) gives a list of size \(w=\Omega(\sqrt T)\) and scale \(D_0=\Omega(\sqrt T)\), with \(w^2/D_0\to\infty\). Indeed in the positive-fraction linear-size case there are linearly many nested intervals on scale t, and the displayed lower bound on the individual D gives \(t=\Omega(\sqrt T)\). In the other case the number of leaves is \(O(t/\sqrt T)\) and the surviving maxima are \(o(t)=o(T)\). The same chain and variation selection yields the stated bounds.
+
+The fixed-modulus shortening gives two end prices \(O_H(D_0)+o(T)\). In each of the \(q+1\) disjoint sublist tests of [bounded conflicts §5](bounded_fold_conflicts.md#5-actual-last-prices), the number n of independent gains is a fixed positive fraction of w. Thus the baseline is \(o(nD_0)\) since \(nD_0=\Omega(T)\) and \(w,D_0\to\infty\). The gain estimate and final residue choice are unchanged and contradict the packing bound. This part uses only ordinary offers. Additional offers at a repeated origin need no such shortening test.

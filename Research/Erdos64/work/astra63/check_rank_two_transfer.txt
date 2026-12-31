@@ -1,0 +1,9 @@
+Two-lobe placements over primes 31 through 499 21832
+d/c 0 charge/c 2 cases 85
+d/c 0 charge/c 4 cases 85
+d/c 0 charge/c 8 cases 85
+d/c 0 charge/c 16 cases 10661
+d/c 1 charge/c 4 cases 85
+d/c 1 charge/c 8 cases 85
+d/c 1 charge/c 16 cases 85
+d/c 1 charge/c 32 cases 10661

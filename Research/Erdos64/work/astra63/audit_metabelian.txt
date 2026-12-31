@@ -1,0 +1,5 @@
+Integer certificates 621 branches 610 merged collisions 1053 depth 5
+No cycle of length 4 half paths 6 endpoints 6
+No cycle of length 8 half paths 24 endpoints 24
+No cycle of length 16 half paths 384 endpoints 337
+Sharpness tour verified on 1560 vertices

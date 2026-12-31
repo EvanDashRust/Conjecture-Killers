@@ -1,0 +1,2 @@
+nodes 25036 max sites 54 max depth 17
+children 25035 cycle refusals 1029216 mark refusals 497143 tests with lookahead 15005111

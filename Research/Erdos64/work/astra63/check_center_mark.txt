@@ -1,0 +1,6 @@
+nodes 148598 max sites 85 max depth 24
+children 148597 cycle refusals 7309143 mark refusals 5202449 tests with lookahead 187487120
+verified nodes 148598 largest order 85 deepest recursion 24
+children, cycle refusals, marked refusals 148597 7309143 5202449
+full physical-path verification passed
+maximum distance to a chosen deficient site 14

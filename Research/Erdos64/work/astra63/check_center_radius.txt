@@ -1,0 +1,24 @@
+eccentricity 1
+nodes 2 max sites 2 max depth 1
+children 1 cycle refusals 0 mark refusals 1 tests with lookahead 4
+verified nodes 2 largest order 2 deepest recursion 1
+children, cycle refusals, marked refusals 1 0 1
+full physical-path verification passed
+eccentricity 2
+nodes 18 max sites 14 max depth 6
+children 17 cycle refusals 83 mark refusals 106 tests with lookahead 1018
+verified nodes 18 largest order 14 deepest recursion 6
+children, cycle refusals, marked refusals 17 83 106
+full physical-path verification passed
+eccentricity 3
+nodes 631 max sites 21 max depth 10
+children 630 cycle refusals 11823 mark refusals 7328 tests with lookahead 138202
+verified nodes 631 largest order 21 deepest recursion 10
+children, cycle refusals, marked refusals 630 11823 7328
+full physical-path verification passed
+eccentricity 4
+nodes 25036 max sites 54 max depth 17
+children 25035 cycle refusals 1029216 mark refusals 497143 tests with lookahead 15005111
+verified nodes 25036 largest order 54 deepest recursion 17
+children, cycle refusals, marked refusals 25035 1029216 497143
+full physical-path verification passed

@@ -1,0 +1,6 @@
+cap_cycles 33600
+image_collisions 1278
+packets 1000
+paired_offers 57120
+residue_hits 16000
+stationary 5321

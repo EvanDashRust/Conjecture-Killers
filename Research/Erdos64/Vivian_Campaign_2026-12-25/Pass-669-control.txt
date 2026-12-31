@@ -1,0 +1,22 @@
+{
+  "graphs": 90,
+  "defectGraphs": 30,
+  "highGraphs": 32,
+  "seriesClasses": 268,
+  "components": 723,
+  "ordinaryBlocks": 663,
+  "exceptionBlocks": 55,
+  "rootSingleton": 30,
+  "rootBridge": 0,
+  "bridgeFreeComponents": 693,
+  "identificationRings": 13,
+  "offsetMinusOne": 30,
+  "ringEqualities": 268,
+  "componentEqualities": 693,
+  "priceBounds": 268,
+  "seedCases": 30,
+  "intervalCases": 30,
+  "exceptionCases": 10,
+  "absorptionCases": 30,
+  "algebraCases": 2857
+}

@@ -1,8 +1,10 @@
 # Operation Vise · frontier on 31 December 2026 UTC
 
-**Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart60.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
+**Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart61.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
 
 ## Decision sheet
+
+* **Width and distance.** [Logical distance](width_distance_power.md) is \(O_\epsilon(w+M^{2/3+\epsilon})\) at every ordinary rigid opening. A [large physical minimum](physical_width_minimum.md) with comparable or smaller width forces linear binary depth or high circumference. [Sharp defect density](half_defect_girth.md) upgrades the low-vertex fraction below to one third, or one half at minimum degree two. The [packing polynomial](dyadic_slack_rank.md) gives a strict [cycle window](third_window.md). [Restart 61](ViseRestart61.md) gives the current proof map.
 
 * **Two new restrictions.** The [high-girth argument](marked_girth_density.md) gives sharp limiting average degree three even after deleting a sublinear set of exceptional vertices to reach growing girth. At least \(3/11-o(1)\) of all vertices have degree below three under this hypothesis. For sublinear width at [unrestricted logical degree](unrestricted_rail_alternative.md), either many smaller ordinary width failures exist or branching survives to every fixed depth. [Restart 60](ViseRestart60.md) explains the remaining rate and finite issues.
 

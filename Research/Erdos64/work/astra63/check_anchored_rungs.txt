@@ -1,0 +1,5 @@
+actual giant splices 1080
+balanced 90
+surviving cut tests 40608
+two cuts 90
+No global expansion hypothesis or asymptotic threshold checked

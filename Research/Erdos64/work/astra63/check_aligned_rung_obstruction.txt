@@ -1,0 +1,6 @@
+Required parity 0 blocked choices per incoming pattern {(0, 0): 256, (0, 1): 256, (1, 0): 256, (1, 1): 256}
+At most one omission, blocked patterns 68
+Required parity 1 blocked choices per incoming pattern {(0, 0): 256, (0, 1): 256, (1, 0): 256, (1, 1): 256}
+At most one omission, blocked patterns 68
+Aligned bipartitions tested 46233
+No asymptotic lower coefficient inferred

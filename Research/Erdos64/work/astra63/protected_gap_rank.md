@@ -51,3 +51,6 @@ Suppose an open path includes some disjoint subintervals in their present traver
 If the last contact of each nonfinal row and the first of each noninitial row are all on distinct chosen links, the test applies with all internal gaps protected between rows and the formal outside gap as the one exception. Thus there is an insertion preserving all existing path material outside these rows. Each installed link gives two new rungs. If each top and bottom row has bounded order, repeated insertions can retire the used rows and retain the previous gains. The exposed-contact condition must be rechecked after changes of order.
 
 The hypothesis is not automatic. With two rows carrying a nested stack of links in opposite orders, the two contacts at their common boundary may be on the same link for every nonempty sublist. The theorem does not assert that the required exposed positions can always be supplied from arbitrary two orders.
+
+
+[The checks](check_protected_gap_rank.py) and [receipt](check_protected_gap_rank.txt) include the color identities on actual disconnected layouts, the Boolean degree and the guaranteed size via explicit subset evaluation.

@@ -79,3 +79,28 @@ At this stage (3) gives a subfamily carrying at least half that mass with each
 Indeed there are at least \(L_j/(1.5H_j)\) small circuits and each costs at most \(1.5H_j\) marks in the discard. Each of their disjoint shores contains at least \(H_j\) full names and misses at least \(H_j\) full names. The boundary of the corresponding set of full names in Z is at most \(5\lambda_i\). The argument works for arbitrarily large fixed h. It gives no assurance of a prescribed relation of j to the original n.
 
 All charges in this note are for actual paths or numerical cut inequalities. No universal linear rung bound is inferred at this point.
+
+
+[The finite controls](check_rung_cut_profile.py) and [receipt](check_rung_cut_profile.txt) test the cut projection, minimum isolations and two-color max-flow bound on small systems. An extension with prescribed exterior edges appears in [the anchored insertion](anchored_rung_splice.md).
+
+
+## 6. Marked rungs and extra ambient routing
+
+The same proof only needs the cut lower bound **for sets separating marked tips**. It also permits ambient paths outside both rails. Here is a precise version.
+
+Let B be any graph containing the two disjoint rails, and let m designated mutually disjoint rungs have fixed distinct contacts on the rails, with their open interiors and edges outside B. For the counting graph X take B with each designated rung represented by its own single edge, and one formal P closing edge. Allow parallel edges. Assume X has maximum degree at most a fixed \(\Delta\). Mark for example the m P contacts of the designated rungs, one per rung. Suppose that whenever an edge cut of X puts s or more of these marked vertices on each side, it has size at least
+\[
+                            c(\log_2(2s))^{3+\eta}
+\]
+for fixed \(c,\eta>0\). It suffices to have this condition at all sufficiently large s, with constants then depending on the threshold. Under these hypotheses a simple path in B and the designated rungs between the prescribed P ends traverses at least \(c' m\) of them, with \(c'>0\) depending only on these fixed data. Take \(m\ge2\).
+
+First, with no extra edges and X the suppressed two-rail graph, §2 applies word for word. Even in the presence of other undistinguished rungs, the initial argument may use just the m designated names, measuring every distance for that step by rank in **that** sublist. An initial circuit simply expands along real rail segments through the intervening sites. Mark only the designated rungs surviving the initial selection. During promotion the isolating cuts still see every retained mark of the circuit on its own side, and all marks on any other active circuit on the opposite side. A designated rung subsequently retired can be used as an unmarked step. All physical lifts of the final cycle use an included designated rung whole. This remains true on removing the formal edge or using the longer-by-marks arc between the two extreme P contacts, since the ends of that arc are on P and the tails along P use no designated edge.
+
+For extra ambient edges the only change is to replace (2) by a vertex-disjoint guarantee of \(\sum\lambda_i/(4\Delta)\). Here the \(\lambda_i\) still count edge cuts. For detail, use a fractional path packing with **vertex** capacities one, including the endpoints. Use paths between different terminal sets, the small circuits and the one set consisting of every large circuit. The dual assigns nonnegative vertex lengths with every such path of total length at least one. Give each edge the sum of the lengths of its two ends. These edge lengths total at most \(\Delta\) times the dual cost and every required path has length at least one. The half-ball calculation in §2 now applies in X starting from the entire corresponding terminal set at distance zero in each test. A radius below one half misses the other terminal sets. The half-balls of distinct sets have disjoint open interiors on each edge. This gives the fractional lower bound \(\sum\lambda_i/(2\Delta)\). Use the same two-color argument and the vertex version of Menger, with distinct endpoints and paths disjoint there too. Shortening to consecutive terminal hits loses no member and preserves disjointness. Thus the promotion bounds change by just a fixed factor, absorbed in the starting threshold. No unbounded-degree extension is inferred from this argument.
+
+For an application to a weighted two-rail system, suppose the marked-cut hypothesis holds on the **full** bounded-degree routing graph with one marked P site per possible rung and with the same constants. Every sublist of m rung names inherits the hypothesis using the other rungs in B, since a cut meeting the smaller count requirement still meets it on the whole list. If each genuine P-end path may discard J rung weights and the total of the remaining nonnegative rung weights is at most U, write \(w_1\ge w_2\ge\cdots\) in decreasing order. Then
+\[
+                   w_j\le\frac{2U}{c' j}
+       \quad\text{whenever } j\ge\max(2,2J/c').
+\]
+Indeed apply the theorem to those j marked names, of which at least \(c' j\) will occur on one such path. Summing gives an \(O(U\log(2m))\) cost outside the first \(O(J+1)\) names. This conclusion requires only logarithmic edge separation of the marked sets, in contrast to a linear linkage rate. It does not guarantee a constant fraction of the total weight on one path of a general nonuniform assignment.

@@ -1,0 +1,4 @@
+cases 1227
+disconnected 22475
+guarantees 949
+No claim that the exposed-contact test is necessary for an insertion

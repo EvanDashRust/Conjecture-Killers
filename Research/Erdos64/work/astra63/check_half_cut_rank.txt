@@ -1,0 +1,6 @@
+cut-only tests 21861
+multigraph trials 224
+permutation determinants 1259
+sharp nonzero loss 8665
+signed valuation tests 21861
+simple graphs through five 1099

@@ -1,0 +1,6 @@
+activated 30000
+extensions 10014
+localizations 420
+palettes 2000
+rectangles 1008
+steps 2000

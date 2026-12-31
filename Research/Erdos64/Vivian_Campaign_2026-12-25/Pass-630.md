@@ -1,0 +1,109 @@
+# Pass 630 — quadratic private collars or inflated true passages; eliminating affordable dense shared receivers
+
+31 December 2026 UTC. **Unrestricted problem OPEN.** We combine [Pass 629](Pass-629.md) with Mabel's new [private stem cut](https://github.com/EvanDashRust/Conjecture-Killers/blob/d5b68cffac0203e931ba7df16a1ce42a63397787/Research/Erdos64/work/astra63/private_stem_cut.md) and [private receiver concentration](https://github.com/EvanDashRust/Conjecture-Killers/blob/d5b68cffac0203e931ba7df16a1ce42a63397787/Research/Erdos64/work/astra63/private_receiver_concentration.md). The new bounds are on genuine regions with distance from a real boundary, and on variable-price dense menus at shared off-rail receivers. Neither identifies boundary vertices nor counts a traversal visiting a shared receiver twice.
+
+## 1. Statements
+
+Use the comparable-scale sparse-prefix opening of Pass 629, with actual changed reference path L, disjoint rails P,Q, real reserve g, the incoming marker e excluded, ordinary linkage prefix cutoff H, reference linkage cost <=H/8, and every actual simple logical path of total maximum O(H). All physical comparisons are below the one-defect order minimum N. We write Z for the sparse set, including the ends of e,g.
+
+After sparse cuts and subselection there are Omega(H) different private components W with distinct assigned surviving rail feet x, at most ten surviving rail contacts C_W, an incidence to Z, and a shortest proper logical access from x through W to a label z in Z. The assigned foot is a **minimum among all surviving contacts of W** for this access distance, not just a minimum among candidates for one assignment. Denote the length by l_W and the chosen actual access by A. Every such access has logical length o(H) uniformly and true minimum cost o(H). Either a linear bank has l_W tending uniformly to infinity, or there is a true macroscopic receiving site of private bounded bare cross approaches as in Mabel's theorem.
+
+In the long-access case we retain Pass 629's exclusion of all proper rail powers, rail maximum
+\[
+ b_W < T_H=\lceil H^{2/3}\log(2+H)\rceil
+\]
+(take b_W=0 at one foot), and absence of sufficiently dense menus from the **new assigned x** to any other surviving rail foot. For the particular selected actual z let p_{W,z} be the greatest possible proper physical price from any surviving rail contact of W to z. Write B_W=9b_W+p_{W,z}. The following conclusions are new.
+
+* For every fixed C, if B_W <= C l_W as l_W grows, then every logical distance layer between l_W/4 and l_W/2 contains Omega_C(l_W) distinct W sites. Consequently |W| >= c_C l_W^2. Conversely along a sequence with |W|/l_W^2 -> 0 and l_W -> infinity, B_W/l_W -> infinity. If b_W=O(l_W), p_{W,z}/l_W -> infinity, and if there is only one foot this is an expensive genuine path from the original x to the same z. Constants are unevaluated and are conditional on the written sparse-detour theorem.
+* A linear list of private proper x-to-z menus of at least two choices, relative cardinality >=c times their maximum, and maximum <=H/64 is impossible when z is either off the reference path or on the same flank as x. Repeated z's, a variable true price, and lack of a unit difference are allowed. All such records count o(H).
+* In a linear list with B_W/l_W -> infinity and little enough remaining cut damage after restoring z, the proper-terminal comparison forces a dense menu **at x to this actual z**. If z is not on the opposite flank, all but o(H) such records have menu maximum >H/64 and their destinations lie among boundedly many actual labels. The same high-price concentration holds for the expensive sublist with opposite-flank receivers. No conclusion eliminates one giant shared receiver or the unaffordable full menu.
+
+The second result is an ordinary-price version of the shared-star argument; the first result measures a local size expense even if the only return to the rails is an exact bare passage or there is just one such rail foot.
+
+## 2. Simultaneously keep actual minimum entrances and exclude dense rail destinations
+
+Use the common cuts of private_stem_cut §§2–3 and Pass 629 §§4–5. For the initial off-L cut, include the six-foot transversal and the sparse marks of Pass 628; the long stems persist after arbitrary further specified sparse cuts. As in private_stem_cut §2 every component meeting a surviving rail foot can be made adjacent to Z by adding only o(H) further rail sites. In particular we can make this enlargement before starting the bounded-contact covers of Pass 629. Choosing one stem per retained component gives a linear bank of distinct W and distinct protected rail feet. The rail power and high-price covers of Pass 629 §4 cost only sparse rail marks and dropped W's and leave the resulting whole W's unchanged. Their conclusions apply to **all pairs** of surviving contacts. Subsequent deletions of rail contacts preserve those conclusions.
+
+For each W let the exterior labels be C_W together with its actual neighbors in Z. The contact graph argument of private_stem_cut §3 shows that some surviving rail contact has a proper route through W of length at most 2r+1 to Z, where r=o(H) is the maximum logical distance to L in the original opening. Indeed every interior site is at distance at most r from some exterior label by the first exit of its route to L. The contact graph joining pairs at distance <=2r+1 by proper passages is connected. It has a cut from C_W to the nonempty Z-label side. Thus the shortest proper access from **any minimizing surviving contact** to Z has length o(H). Its true minimum is o(H) by the small-logical-size minimum theorem used in private_stem_cut.
+
+Fix the relative-density threshold c_1 small enough for the proper-terminal count with eleven labels (and for the ten-label count). To get both the minimizing contact and the absence of dense rail menus, interleave the following two tests. A record always has its protected surviving rail foot, distinct across records. If a test retains only a subfamily, it retains a positive fraction of H along the subsequence in use.
+
+1. Match the W's to their minimizing rail contacts. If the matching is o(H), mark all matched rail tips, discard matched W's and records losing their protected foot. Every remaining W has lost at least one minimizing contact by maximality. Recompute because Z has grown.
+2. If instead the matching is linear, take its linear subfamily and assign the matched x's, keeping these as the new distinct protected feet. If a linear subfamily has no dense proper menu from these x's to any other surviving rail contact, stop on it. Otherwise take the still linear offending subfamily and apply exactly the dense-destination test of Pass 629 §5. Same-side lists are o(H), so the linear offending part is cross-side. Mark both tips of its maximal sparse endpoint matching and set aside the matched W's (and those losing their protected foot), as in Pass 629. Every remaining offending W loses at least one rail contact. Return to test 1.
+
+Each nonterminal step costs only o(H) records in the subfamily being processed and at least one surviving contact in every remaining W. There are at most ten such steps: the preserved distinct protected foot cannot vanish except in records explicitly discarded. A one-foot record's minimum assignment is its unique foot and the no-dense test is vacuous. The two alternatives in each test exhaust the possibilities by subselection. In particular no unbounded loss factors or repeated dependence on the sizes of cut neighborhoods are needed. The labels which become newly marked are real rail sites; the open W supports are preserved. We do **not** require the shortest entrance to be the original stem, though the old stem still gives an unbounded path in W.
+
+Apply private_stem_cut §4 to these actual shortest accesses. Its short-access alternative uses only their private interiors, distinct starts and sparse receiver set. In the absence of that alternative keep a linear bank with l_W -> infinity uniformly. The same proof of nonbare-cost dominance in that section gives nearly bare shortest accesses after subselection if desired, but the layer argument below only uses exact logical shortestness.
+
+## 3. The quadratic layer lemma
+
+Work in a single W. For each v in W let d(v) be distance to a label of Z using only W internally; all these distances are finite. For a surviving rail foot y put d(y)=min_{v adjacent to y in W}(1+d(v)). Thus l=d(x)=min_{y in C_W}d(y). In particular every W neighbor of any surviving rail contact has d(v)>=l-1. On every W edge the difference of d is at most one. Take a shortest proper access
+\[
+ A=(x,v_{l-1},v_{l-2},\ldots,v_1,z),\qquad d(v_i)=i.
+\]
+Choose an integer k in [l/4,l/2] with k>=2. Form X_k from the vertices of W with d>=k and **all** surviving rail contacts, keeping precisely the edges inside W or between that part of W and C_W; use the actual slots. Take its connected component containing x. It contains v_k by A. Define the scalar coordinate Phi(v)=min(l,d(v)) for W sites and Phi(y)=l at **every** retained rail contact. This coordinate is 1-Lipschitz on every edge of X_k: for the contact edges use the minimum property d(v)>=l-1. Therefore
+\[
+             \operatorname{dist}_{X_k}(x,v_k)=l-k.
+\]
+The upper bound is realized by the corresponding subpath of A. Merely selecting the shortest approach for an arbitrarily assigned foot would not guarantee this lower bound. It could create a shortcut through a different rail contact. The controls give an explicit path example.
+
+The only vertices losing any incidence of the original completed logical skeleton R in X_k are its at most ten rail contacts and the W sites satisfying d=k. To see this, a site of W with d>k cannot meet a label in Z (it has d>1), cannot have a W edge to d<k, and all the other original neighbors of W belong to C_W. It also misses neither of the marker endpoints inside W, since they are in Z. Taking the connected component adds no lost incidence on the kept vertices of the induced region. The full true expansions of kept slots are used. In particular the number of damaged sites is at most
+\[
+                    10+|\{v\in W:d(v)=k\}|.
+\]
+
+Let b(X_k) be the maximum physical size of a genuine simple x,v_k passage in this region. Split one such passage at its visits to the retained rail sites. Each complete passage between consecutive visits is proper through W and contributes at most b_W. There are at most |C_W|-1<=9 of these segments. The last segment from its last rail visit y to v_k stays entirely in W after y. Append the suffix (v_{k-1},...,v_1,z) of A. This is a true proper y,z passage, since the appended W sites have strictly smaller d than every W site which was retained in X_k, and z is an omitted actual label. The extension uses independent complete true slots. Thus the maximum contribution of the last segment is at most p_{W,z}, even if the best y differs from x. Consequently
+\[
+                      b(X_k)\le 9b_W+p_{W,z}=B_W.                \tag{1}
+\]
+No maximum on an artificial merged cut is used.
+
+Apply [sparse logical detour](https://github.com/EvanDashRust/Conjecture-Killers/blob/d5b68cffac0203e931ba7df16a1ce42a63397787/Research/Erdos64/work/astra63/sparse_logical_detour.md#statement) to X_k, which is a genuine connected subgraph of R, with its real physical slot expansion below N. The endpoints are x,v_k. If B_W/l<=C and some such layer is o(l) on a sequence with l->infinity, then the damaged site count is o(dist), whereas (1) is O(dist), contradicting that theorem. This proves a uniform positive lower proportion c(C) for every such layer for all sufficiently large l, by the countersequence characterization of failure. There are at least l/5 such disjoint layers eventually. Their union lies in W, so the stated quadratic bound follows, with a changed constant.
+
+Conversely, if |W|/l^2->0, choose the least populated layer in the interval, of size o(l). The same distance and damage computation gives b(X_k)/l->infinity directly; hence B_W/l->infinity. If b_W=O(l), the genuine proper rail-to-this-z maximum p_{W,z} must grow faster than l. In the one-foot case the expensive route is necessarily from the prescribed x. The inference does not say the expensive route follows the shortest access or that different expensive routes to z can be used at once.
+
+## 4. An ordinary dense shared-arm transfer without unit differences
+
+Here is the new counting step. In the two-rail setting let the considered records have distinct x on a single flank P, private true W interiors, and actual receiving labels z outside L in a sparse set. Let A_x be a genuine menu of proper paths from x to z, with
+\[
+ |A_x|\ge2,\qquad |A_x|\ge c p_x,\qquad p_x=\max A_x\le H/64.
+\]
+The individual possible paths may overlap within their own W; no simultaneous choices share W interiors. Omit singleton receiving groups (o(H) records) and keep one anchor record per other group, not counted as a moving record. At least half the non-singleton records are moving records. Their anchor tips are distinct and separate from all moving tips. The genuine links on P through z between two different group members have independent menu sums A_i+A_j, each with maximum p_i+p_j and
+\[
+       |A_i+A_j|\ge |A_i|+|A_j|-1
+                    \ge (c/2)(p_i+p_j),\qquad |A_i+A_j|\ge 2.
+\]
+When a path uses z, it uses exactly one such link, not two links through z. Its two arms have disjoint W interiors, even when one or both are non-anchor members. Independent choices on links used by distinct groups are genuine.
+
+First all arm maxima on these retained groups are o(H), uniformly. Otherwise pair the particular macroscopic arm with another at its z, use that single proper P-return and keep the other rail fixed. Its total price is at most H/8+2H/64, and it supplies Omega(H) distinct ordinary prices from the one dense menu alone, contrary to sparse linkage. Thus every indicated paired maximum is o(H).
+
+The unrestricted ordinary length count of the group traversal system is linear in the number of moving records. We spell out why the unit difference assumed in [dense star arms](https://github.com/EvanDashRust/Conjecture-Killers/blob/d5b68cffac0203e931ba7df16a1ce42a63397787/Research/Erdos64/work/astra63/dense_star_arms.md) can be dispensed with here.
+
+* On a cut separate moving tips and anchors, orienting each crossing subfamily as in its §2. The two-rail count there is the ordinary weighted dense induction and applies to the sum menu R_i=A_i+A_anchor. In the same-hub signed case, use the direct turn between pivot and moving tip, not a repeated anchor. The signed set contains l_f+r-2i+l_e-R_e as in that proof: these are at least (c/2)max R_e distinct prices within a constant multiple of max R_e of the ordered center. The two-rail induction uses this density and strict distinctness of groups where required, not a unit step or parity. Its single-tie and ordinary induction count remains as written. All weights may be one.
+* Every nonempty subsystem of records has signed savings whose difference gcd is bounded by a constant (at most 4/c), since the savings from even one actual anchor link include a dense integer menu. The greedy disjoint-span diameter proof of Pass 629 §3 applies: spans with disjoint closed ranges cannot share an anchor, and the corresponding single changes are simultaneously available through different receivers. The fixed-density diameter bound holds for every subsystem.
+* After deleting records straddling a median cut, each group's remaining moving tips and its anchor lie on just one side, so the two systems are independently available including their direct two-moving-tip turns. The median-residue argument of dense weighted rails §5 uses the two diameters, the gcd and independent addition, not equality of the gcd to one (use the bounded gcd in the constant). This is the same ordinary bounded-gcd modification as Pass 629 §3, now with real grouped turns. Thus the full traversal system has Omega(number of moving records) different ordinary lengths.
+
+For affordability, apply the extremal-subword reduction of prefix_ear_transfer §1 to any already simple rail-end traversal, giving each actual pair link its true maximum p_i+p_j. A retained subword can only keep or omit entire links, so it never visits a receiver twice. If the traversal bill were Omega(H), we could extract one with bill in [t/3,t] for fixed t=alpha H and sufficiently small alpha. All maxima were o(H) and the original rail portions cost <=H/8. Add the independently chosen dense pair menus: their sum gives at least 1+sum(|A_i+A_j|-1)=Omega(t) distinct affordable prices, keeping the other flank fixed. Contradiction. Therefore **every** such traversal has link bill o(H) uniformly, and the full ordinary menu of this system is affordable. The unrestricted lower count just proved forces o(H) moving records, hence o(H) records in total. This avoids any need to get both parities or a unit change within an individual arm. The reserve is already reflected in the sparse ordinary linkage prefix.
+
+For z on the same flank, use Pass 629 §3 directly: the path is a true proper same-side ear with private open support, even when the z's repeat. With maximum at most H/64 the single-ear ordinary prefix first implies every maximum is o(H), after which §3 applies. If the designated z is on the opposite flank, this grouped one-path argument is unavailable; we do not treat that case as a shared outside hub.
+
+## 5. Combining thin collars and the restored-label comparison
+
+Restore exactly the selected actual label z in W, treating it and C_W as the at most eleven external terminals, with every incident true slot to them retained. Omit all other Z labels, and let d'_W count distinct W sites with an actual incidence to one or more omitted labels. Put p=max(b_W,p_{W,z}); p<=B_W<=10p. In particular p/l->infinity in the thin-collar case of §3.
+
+The proper_terminal_count inequality of Pass 629 §6 on this region gives at x
+\[
+ p\le C_1\left(\sum_{y\in C_W\cup\{z\},y\ne x}|A_{xy}|
+                    +d'_W+100\log(2+p)\right).
+\]
+As in Pass 629, open physical low sites are bounded by the **distinct** W sites counted in d'_W; the actual restored slot interiors have full degrees. For fixed sufficiently small eta, if d'_W<eta p and p is large, some actual y has |A_xy|>=c_2 p with max A_xy<=p and at least two choices. The no-dense rail property at the reassigned x excludes every y in C_W, because such menus are unchanged by restoring z. Hence y=z and we get a true dense A_xz, with maximum >=c_2 p. In the thin branch its maximum is superlinear in l, despite a shortest access of true minimum o(H). This conclusion is about the **same selected z** and not a new proxy terminal.
+
+On a linear bank of such thin, low-remaining-damage records, §4 rules out a linear subbank with z off L or on the same flank and max A_xz<=H/64. Thus among those target types all but o(H) members are high-price. To locate high-price receivers, the following elementary charge works regardless of density. Separate source flanks. At targets on L take one high-price record per distinct label; tips are disjoint since the surviving starts lie outside Z. At targets off L keep only receiving groups containing at least two high-price records (singleton high-price groups cost o(H)), and take one proper ear per group by pairing two such records at their common off-L label. Their W interiors and actual receivers are distinct between groups. Every constructed proper ear has true maximum >=H/64. On the full L their intervals have a disjoint packing of bounded size because a simultaneous substitution would pay >=H/64 per ear. Stab the intervals by boundedly many points; at each point the two ordered tip lists contain a monotone sublist of square-root cardinality. Alternating rails in that order, or reversing one side, gives a single simple real path paying >=H/64 per used ear. The O(H) arbitrary-path bound therefore bounds the total number of such selected receivers absolutely along the sequence, as in Pass 629 §4. In this test all paths realizing chosen maxima are private, including the chosen shared receiver inside its single ear.
+
+In summary a long private region with small rail maxima and modest price to its selected receiver needs a quadratic number of logical sites in its own shortest-access length. A thin region needs inflated true prices, and either many distinct damaged sites after retaining the chosen label or a dense menu to that label. The resulting affordable dense menus cannot pay a linear supply of same-flank/off-L starts; the high-price exception forces concentration on boundedly many receiving labels. Opposite-flank affordable menus, exceptionally damaged regions, the quadratic-volume alternative, and macroscopic receiving labels all remain real cases. Neither a bound on maximum logical circumference nor an absolute vertex ceiling follows without eliminating them.
+
+## 6. Controls and scope
+
+Run [Collar630.js](Collar630.js) with Node. [Receipt](Collar630-results.txt) records 3,500 synthetic connected W's, 11,382 layer tests, 12,587 independent path-tail checks, 330,938 potential-edge checks and 10,000 grouped-menu arithmetic cases. A concrete shortcut shows why the minimum-foot selection is required. These verify local incidence, path extension, price splitting, and menu-sum arithmetic, not the upstream limiting theorems. No new Lean proof, no unrestricted solution.
+
+Latest team heads checked: Mabel d5b68cffac0203e931ba7df16a1ce42a63397787; Clarence 83e99751b8085c296490ca4aa04f5306bbf27ccf; Eastern 55ced8de339b97fe1ba9069918c8357455269cb4.

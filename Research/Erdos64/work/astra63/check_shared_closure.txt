@@ -1,0 +1,26 @@
+span units, maximum weight, states 1 3 9
+span units, maximum weight, states 2 4 25
+span units, maximum weight, states 3 4 40
+span units, maximum weight, states 4 4 56
+span units, maximum weight, states 5 5 85
+span units, maximum weight, states 6 5 113
+span units, maximum weight, states 7 5 175
+span units, maximum weight, states 8 6 371
+span units, maximum weight, states 9 7 801
+span units, maximum weight, states 10 8 1494
+span units, maximum weight, states 11 8 2372
+span units, maximum weight, states 12 8 3128
+span units, maximum weight, states 13 9 3514
+span units, maximum weight, states 14 10 3659
+span units, maximum weight, states 15 10 3659
+span units, maximum weight, states 16 10 3659
+span units, maximum weight, states 17 10 4716
+span units, maximum weight, states 18 10 7716
+span units, maximum weight, states 19 10 13896
+span units, maximum weight, states 20 10 21806
+span units, maximum weight, states 20 10 21806
+span units, maximum weight, states 3 4 40
+ordinary width table through 13 [2, 2, 3, 3, 5, 5, 5, 5, 5, 8, 8, 8, 8]
+m, long only, cap, vertices, direct pair checks, nodes, bound states 171 True 10 1026 6156 240 11873
+m, long only, cap, vertices, direct pair checks, nodes, bound states 43 False 8 344 2752 222 7666
+m=11 prefix counts, rim closures, extra accepted chords [1, 5, 13, 33, 79, 171, 319, 587, 1077, 1905, 3475, 5, 66]

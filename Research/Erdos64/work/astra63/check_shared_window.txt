@@ -1,0 +1,5 @@
+span units, maximum weight, states 3 4 40
+span units, maximum weight, states 18 10 7716
+span blocks, excluded block gaps, maximum occupied 19 [8, 16, 17] 8
+cyclic far-edge words 20433
+short and far span sets verified

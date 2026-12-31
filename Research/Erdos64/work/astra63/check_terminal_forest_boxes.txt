@@ -1,0 +1,4 @@
+synthetic terminal forests 90
+disjoint layouts and both local pairings 1620
+explicit individual routes checked 8496
+all assertions passed

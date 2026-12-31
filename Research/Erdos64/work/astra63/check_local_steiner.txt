@@ -1,0 +1,5 @@
+isolated centers 403
+large single loads 246
+off-tree assignments 22208
+segments 874
+ties 5180

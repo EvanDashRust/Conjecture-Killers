@@ -1,0 +1,4 @@
+local checks only
+alternating paths 16369
+count transitions 199488
+fork checks 233450

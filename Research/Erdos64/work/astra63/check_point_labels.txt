@@ -1,0 +1,4 @@
+explicit paths in one, two or three repeated occurrences 6048
+covered residues from varying even subgroups 6304
+cross-group and exterior edge charges 24871
+repeated-name obstruction on one bin retained

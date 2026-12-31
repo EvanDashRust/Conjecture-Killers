@@ -1,0 +1,4 @@
+all labeled graphs through five 1099
+additional sampled graphs 360
+separator constructions, rank implications, nonminimal-size cuts 529069 15270537 75175
+fixed exponent inequalities passed

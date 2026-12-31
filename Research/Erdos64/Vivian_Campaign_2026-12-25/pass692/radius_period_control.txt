@@ -1,0 +1,1 @@
+{"connectivity":256,"progression":767,"bands":65025}

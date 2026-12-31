@@ -9,3 +9,4 @@ private-parent cost candidates checked: 215984
 internal four-link counts surviving the charge: [1, 2, 4]
 middle-band pressure, 33..1999: passed
 all 15 nonempty branch-length supports in 1..4: passed
+virtual end tests, including unequal residues: 4581 2036

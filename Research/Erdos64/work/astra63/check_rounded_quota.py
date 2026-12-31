@@ -146,6 +146,22 @@ def parent_and_bands():
     print("middle-band pressure, 33..1999: passed")
 
 
+def opposite_potentials():
+    tests = varying = 0
+    for h in range(7,1025):
+        phases = [i for i in range(h) if (2*i)%h == 0]
+        for a,b,c in product(phases,repeat=3):
+            # a and b in one class, c in the other. No equality is imposed.
+            ac,bc = (c-a-2)%h,(c-b-2)%h
+            assert (1+a+ac+1-c)%h == (1+b+bc+1-c)%h == 0
+            assert (2*(ac-bc))%h == 0
+            assert (ac-bc)%h not in (1,2,3)
+            tests += 1
+            varying += (ac!=bc)
+    assert varying
+    print("virtual end tests, including unequal residues:", tests, varying)
+
+
 def phase():
     for lengths in powerset(4):
         lengths = [i + 1 for i in lengths]
@@ -166,3 +182,4 @@ if __name__ == "__main__":
     strings()
     parent_and_bands()
     phase()
+    opposite_potentials()

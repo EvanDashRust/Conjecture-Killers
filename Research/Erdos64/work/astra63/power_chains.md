@@ -42,7 +42,7 @@ Thus all assumptions of [the two-image calculation](plain_parity_images.md#1-dat
 \]
 Each map is injective. For example an equal plus image at different sites gives a dyadic at twice the larger power on a physical pair. Both sets have size \(n-o(n)\) and lie in an interval of length \(2n+o(n)\). Choose a power \(S=o(n)\) greater than \(10(H+\max L_I+1)\). F is disjoint from each of
 \[
-                         G+S,\qquad G+2S,\qquad G+S-2 .
+                         G+S,\qquad G+2S,\qquad G+S+2 .
 \]
 For the last set a collision gives a pair of reference cost \(S+2\), with separation greater than every block span, and one reduction gives S. For the first two the unmodified pair already gives the power.
 

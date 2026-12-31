@@ -1,0 +1,3 @@
+three-contact exterior tests 10075
+mixed endpoint roles 5
+candidate boxes, winners, multiple-winner tests 78015 6761 2096

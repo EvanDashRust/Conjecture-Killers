@@ -1,0 +1,80 @@
+# One-arm pressure with distant losses
+
+31 December 2026 UTC. Complement to [mixed pressure](mixed_distant_pressure.md). The same-axis comparison uses fixed exterior tails with only sparse **ends**, even when their internal sites are very numerous. A prescribed station of a maximizing path need not be revisited in an alternative contributing to the signed count.
+
+## 1. Setup
+
+Take the true minimum-total three-fan and ordinary physical comparison setting of [the cut comparison](fan_distant_truncation.md#1-data), with all numerical and contact hypotheses specified here instead. Use logical path bound \(L\le n^{2-\epsilon}\), \(0<\epsilon<1/4\), and maximum slot price B. Write
+\[
+ T_0=\lceil n^{1-\epsilon/8}\rceil,\quad
+ H\asymp\max(w,n^{1-\epsilon/32}),\quad
+ R_*=H\log^2(2H),\quad T\ge100R_* .
+\]
+Thus \(T_0=o(H)\), \(R_*\le T/100\), \(L\le H^{2-\epsilon/8}\) eventually and \(w=O(H)\), with \(\log(2+B)=H^{o(1)}\). All scales tending to infinity can be rounded outwards. Higher-order logarithmic factors here are chosen for convenience.
+
+Use a connected open component W off the arms, C and a cut S away from them. Restore all of its own contact incidences to form \(B_W\), using no edge between contacts. Assume \(|S|=O(T_0)\). There is no limit on its number of contacts with the fan or C. Take an assigned ordinary X contact x at actual 1-Lipschitz height at least \(cn\) away from C and v. Here and below \(T=o(n)\). Change the height for local clipping to
+\[
+               g(a)=\operatorname{dist}_{B_W\cup X}(x,a)
+\]
+in logical steps, adding the **entire** rail X for this distance only. Keep all contacts of g-height at most T, with the S contacts therein allowed internally and the rest as terminals A. Keep W with all internal edges. This gives \(W^+\), with its true slots, and the comparison has only \(O(T_0)\) newly marked internal sites at S. All labels omitted at distance greater than T remain available for lost-star tests at their original incidences.
+
+Suppose A lies wholly on X, contains at least two but only \(o(R_*)\) sites, and some proper passage between two of them in \(W^+\) has physical price at least \(8R_*\). A proper passage has no other terminal visit but can use the internal S sites. Assume a fixed choice of lifts of the X portion within distance T on either side of x gives total uplift \(O(H)\), meaning actual length minus logical length. In the application we trim just the bounded number of X slots above the original width. Every retained X contact has g-height equal to its logical X distance from x. In fact every shortest path of length at most T from x in \(B_W\cup X\) avoids all other arms, C and v, by the assumption on A and the ambient height gap. Any shortcut of an X interval would shorten the fan. This argument works also for the sites of X itself within those T steps.
+
+Let K consist of all true lengths between the extreme sites a,b of A, using \(W^+\) and the fixed X lift between a and b. Then
+\[
+                  \sup_c |4(K-K)\cap[c,c+H]|\gtrsim H .         \tag{1}
+\]
+When the total number of original contacts including omitted ones is \(O(T_0)\), there is also an independent-reserve option in the sense that this **same** box, when used for a reserve instead, has a consecutive interval of width tending to infinity. Indeed reach a longest proper passage from x, using the longer half if x is not an endpoint. The resulting proper passage from x has length at least \(4R_*\). Apply [mixed pressure §5](mixed_distant_pressure.md#5-obtaining-an-independent-run) to its proof for a long proper passage, which requires no distinction of the two terminal axes. All A contacts can be reached outside the open part on X from the marker. The large slot on a proper A passage can be used between a,b by appending the two fixed outer tails.
+
+
+## 2. Selecting a long portion with genuine stars
+
+Orient X so b is at least as far as a from x. Distances \(s_-=d_X(a,x)\), \(s_+=d_X(x,b)\) are logical. We will keep only **some** fixed X tails as actual edges in the measured graph V, in addition to \(W^+\). Split each tail at all its contacts. Each resulting chain has only bivalent internal sites in V. The number of these chains is \(O(|A|)=o(R_*)\). The rest of V uses the genuine full slots. In particular the chains are not treated as ordinary slots.
+
+If \(s_-+s_+\le R_*\), take a longest proper passage and keep the two fixed outer tails to a,b, omitting the rail interval between its tips. Take a longest physical a,b path Q in V. It has at least \(8R_*\) steps by this witness. All the chains together have length at most \(R_*+O(H)\). Throughout the first \(4R_*\) steps of Q the g-height is at most \(5R_*+O(1)\), since a has height at most \(R_*\). Thus \(\Omega(R_*)\) sites there are outside the chains.
+
+If \(s_-+s_+>R_*\), keep **only** the fixed X tail from a to x. Use a longest physical a,b path Q in V **subject to visiting x**. Such a path exists: take that whole tail and any proper x,b passage. The two portions from x on Q have lengths at least \(s_-\) and \(s_+\), respectively, since even an arbitrary real a,x or x,b passage here avoids the other arms and C. Put \(r=\lfloor R_*/8\rfloor\). The part of Q within r physical steps of x includes at least \(r+\min(s_-,r)\) steps, with g-height at most \(r+1\). At most \(\min(s_-,r)+O(H)\) of its sites can be on the fixed tail. Indeed the tail sites at those heights lie in the last \(\min(s_-,r+1)\) logical edges of that tail up to one endpoint and their extra physical cost is \(O(H)\). This leaves \(\Omega(R_*)\) sites outside the chains here too. This is a two-sided count; one whole direction from x might follow the fixed tail.
+
+Assume (1) fails with left side \(o(H)\). The sum of the nonbare maxima on the true slots used by Q is \(o(H)\), and the same holds uniformly for nonbare maxima on any single proper Q-ear avoiding chain interiors. Use the independent substitutions and subdivision into H-windows in [distant losses §2](distant_loss_window.md#2-per-bin-bookkeeping). A substitution skipping x remains in K. The entire length of Q is polynomial in H since every slot traversal and chain projects to actual logical steps bounded in all by L, with extra cost \(o(H)+O(H)\). For bookkeeping along physical passages extend g between logical ends with steps of magnitude at most one and no overshoot. A chain is a succession of actual rail lifts so uses their corresponding g values. All genuine logical sites in the preceding counts now cost just one position up to \(o(H)\) exceptions for true nonbare choices. We therefore have \(\Omega(R_*)\) genuine bare-bare internal stations, away from chain vertices and other damage, in the indicated portions.
+
+## 3. Bins with a positive supply fraction
+
+Use successive bins of H physical positions on Q, with the usual shorter remainder. In the constrained case split also at x to make x the first site of a bin, allowing one further shorter remainder. For source use only full bins not meeting the \(3H\) physical neighborhood of x in that case. All bins can be destinations. No bin can have x in its open interior.
+
+Let \(N(q)\) count full bins having some site of g-height at most q. At \(q=6R_*\) there are \(\Omega(R_*/H)\) such bins by §2. For some radius q from \(6R_*\) to \(8R_*\) we have
+\[
+                       N(q+24H)\le 2N(q).
+\]
+Indeed the growth range in increments \(24H\) has order \(\log^2 n\) while the count is at most polynomial. At this radius take the indicated source bins with height at most q somewhere. Every site of the bins is far in g from the omitted labels, and all bins within g-distance \(20H\) of a source site belong to a set of \(O(N(q))\) destinations (allowing the short remainders).
+
+
+A positive fraction of the total source sites are genuine bare-bare stations. Indeed the total occupation by the chains in these bins is \(O(R_*)\), since their g-heights are at most \(8R_*+H\) and this confines them to that many logical steps on each side of x with \(O(H)\) extra cost. The other original damage and true nonbare sites cost \(o(H)+O(T_0+|A|)\), and short or excluded bins cost \(O(H)\). If the total number of sites is much larger than this bound the assertion follows. Otherwise use the \(\Omega(R_*)\) genuine sites of §2, part of this same selection up to the indicated losses.
+
+## 4. Charging only the genuine stations
+
+Repeat [distant losses §§2–5](distant_loss_window.md#2-per-bin-bookkeeping) on these bins, with the genuine stations as starts. Here are the modifications.
+
+* Ignore every chain site, every contact and every internal S site as a start. In the logical V off Q omit all open components containing any of these sites. Their number is \(O(|A|+|S|)=o(R_*)\): an open bivalent chain lies wholly on Q or misses it. To pay their assignments in aggregate, assign the sites incident to them to one such component each. In each source bin keep one representative per used component. If a components were used in that bin, the original number of such sites in the bin is at most \(4a+o(H)\) by [the longest-section tree estimate](tree_normalization.md#an-ordinary-terminal-count). The chosen bin section is indeed longest since a substitution inside it does not skip x. The \(o(H)\) is uniform by the signed sparsity on K. Project every representative to all other **source bins** met by its component. Apply [the noncrossing discard](short_price_localization.md#2-few-destination-bins) just on these bins. It uses only the four-price cancellation on the actual end path with no constraint to visit x, and loses \(o(H)\) representatives per bin. No component can now have representatives in four source bins in order, since the first-to-third and second-to-fourth projections would cross. This discard also handles a repeated owner of both projections. Hence at most \(O(|A|+|S|)+o(N(q)H)=o(N(q)H)\) representatives were used in total, which pays all the indicated omitted assignments.
+* Every remaining open component has full original stars after restoring the omitted labels. Its logical Q contacts can include a chain endpoint, but its internal sites do not meet any chain. At a nonbare slot used by Q, physical remnants connect to genuine unused components only through the two logical ends. At a fixed tail edge the discarded alternative lifts were never part of V.
+* The number of omitted labels on the fan or C need not be small. Apply [the per-bin far-label cut](mixed_distant_pressure.md#6-arbitrarily-many-distant-contacts-on-rails) using the current exponent \(\epsilon/8\). For X, all such labels are outside the two extreme retained X contacts by the equality of g with X distance at the relevant positions. Use the two outside X portions as separate rails. These and the other two open arms, C minus e and v are disjoint from the measured Q except possibly at ends, which can be trimmed. Indeed Q meets the fan only inside the retained X hull. Thus only \(O(H^{1-\epsilon/16})\) labels on those rails need to be treated per source bin outside \(o(H)\) additional lost starts there. Labels off the fan already cost \(O(T_0)\). As in that cut, use only the unmarked open components still under consideration, with their own incidences. The cutting calculation does not delete any Q site from a physical price comparison.
+* A genuine station selected in a source bin has no direct incidence to an omitted exterior label, by the g-distance. The long-destination cut works unchanged: a Q retouch of physical price above \(4H\) uses more than \(3H\) logical steps in its genuine open part by §2. Its span exceeds \(4H\) unless it straddles the compulsory x, in which case the ends are still separated from the source bin by at least two full bin widths. The crossing lists from that source bin into the two exterior ranges are thus between disjoint logical tracks, as required. Low-core approaches and short last prices put all other destinations within g-distance \(20H\) as in the cited proof.
+* The one-joint folds and short-price tests use only complete original stars in the retained open components, the actual slots and the original simple dyadic-free comparison. In particular at a candidate joint on Q the two neighbors in the exterior are available as its two logical Q neighbors, even if one leads into a chain. At an internal joint use a low-core passage. The two other labels have single incidences each, hence at least two exterior neighbors. Thus [the external linkage test](mixed_distant_pressure.md#2-the-ordinary-terminal-test-from-a-hanging-part) excludes the surviving two distant labels: each would be at g-distance at least \(46H\), but its true terminal test has distance \(o(H)\).
+* In [short-price localization](short_price_localization.md) all membership and signed estimates use K with **no** constraint to visit x. Longestness is used for single-bin comparisons, and in the two-bin calculation restoring the original middle. Bins were split at x, so these replacements preserve it even when it is the endpoint of a bin. The same observation supplies the tree estimates used for the initial losses.
+
+The result is \(o(N(q)H)\) assignments, contradicting §3. This proves (1).
+
+
+
+
+
+## 5. An internal reserve even for arbitrarily many omitted rail contacts
+
+In the setting of §1, suppose \(100R_*\le T\) and \(|A|=o(R_*)\) as there, with no limit on omitted contacts on the arms or C. The reserve conclusion still holds.
+
+Take the logical core on A in \(W^+\) and let u be an open core site within core distance \(R_*\) of x. Thus \(g(u)\le R_*\). A direct incidence to an omitted contact is impossible there. A part hanging off that core at u with an internal S site can be charged to one of \(O(T_0)\) marked sites, using one such charge per affected joint. Any other hanging part D has all its exterior neighbors in u and the omitted labels. These labels have g-height above T.
+
+If there is a fan or C label b among them, use the fixed approach from x to u in the core. Such an approach misses all other A sites by the first-hit argument. A passage through D to b makes a terminal route, by using the relevant X interval for a b on X, the two prefixes for a b on another open arm, or the X prefix ending by this passage for a different C site. Include all omitted incidences at D and keep the two exterior approaches. Include also the arms and C minus the marker as exterior, with u and b left out of the exterior set in the thinness test. All non-S labels lie on this bounded path cover. A shortest u,b path off the exterior still exists through D and crosses height \(T/2\) inside the original comparison. Any access to the exterior encounters u or one of the omitted labels first, so a middle site has distance \(\gtrsim T\) from the ends and exterior in this graph. This is impossible by [sparse thinness with exterior damage](fan_thinness.md#uncharged-losses-at-exterior-sites), since only S sites cost extra damage. The height g is used only up to those first hits.
+
+Otherwise all such labels are in S and number \(O(T_0)\). The genuine one-contact comparison in [mixed pressure §5](mixed_distant_pressure.md#5-obtaining-an-independent-run) applies. The joint is accessible outside D via the core and fan. Its intrinsic distance to the nearest other contact is \(o(H)\), contradicting the same g bound.
+
+Consequently in that ball all core losses cost \(o(R_*)\) sites, including the actual terminals A. If all core slots had bounded maximum J, that core would contain a proper path from x of logical length at least \(4R_*/J\) by §1. As in the cited reserve proof, apply marked slot loss to balls with the next layer marked, over radii from \(\lfloor R_*/(10J)\rfloor\) to \(\lfloor R_*/(5J)\rfloor\). Their orders absorb the \(o(R_*)\) term by the path (if the entire path is captured there are at least its many sites). Thus volume grows by a fixed exponential factor at each step. This contradicts [log volume](unrestricted_log_volume.md) since \(\log |G|=o(H)\) by the path and slot bounds. Therefore a slot of diverging maximum occurs on a genuine proper A passage, which gives the run as claimed.

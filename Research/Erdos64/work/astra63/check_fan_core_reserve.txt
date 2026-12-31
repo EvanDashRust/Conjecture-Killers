@@ -1,0 +1,5 @@
+participating axes, occupied axes, successful layouts
+2 1 936
+3 1 378
+3 2 324
+total 1638

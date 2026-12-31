@@ -1,0 +1,3 @@
+Aggregate pruning incidences 110185 after discards 20289
+Two-sided compulsory-visit layouts 22897
+Outer windows 900 interior reassigned sites 49814

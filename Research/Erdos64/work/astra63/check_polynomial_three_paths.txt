@@ -1,0 +1,9 @@
+cap_phases 273141
+gcd_1 835
+gcd_2 65
+independent_pairs 35859
+positive_spacings 2629
+primitive_packets 4000
+same_portal 24045
+spacing_hits 6911
+turns_at_portal 1636

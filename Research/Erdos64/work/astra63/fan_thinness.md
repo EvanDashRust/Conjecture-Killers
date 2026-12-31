@@ -139,3 +139,7 @@ In §5 do the forest and two-entrance cuts without dropping whole damaged compon
 * Use the whole real a,b menu avoiding S as before. In the height bins skip the damaged starts and the representatives of damaged components, with the uniform tree-count charge in the cited proof. All actual one-joint pieces still used have intact interiors, so even the test lifting a whole menu in §4 of this note has only its original three possible damaged sites. The orientation and assembly make no further degree comparisons.
 
 This establishes the extension. An a,b passage reaching one high site still exists by its original ear, whether or not the side has any S exits.
+
+### Uncharged losses at exterior sites
+
+In §8 there is **no need to count damage in F or at the two ends of X**. Indeed these sites are at distance at least d from h. None occurs in the test graphs of §3. Once the first cuts have been taken they are ordinary contacts of no component under study, by §2. Their only possible appearance in a retained resource is as a label in \(S_0\), thus as a marked contact, never an internal vertex. The sparse-damage accounting in §8 therefore applies unchanged to all remaining sites. Any route used along F itself uses edges present in G. This allows additional exterior paths not part of Q to be kept with just their path edges and the actual incidences being tested. They still count toward the size of the path cover of F.

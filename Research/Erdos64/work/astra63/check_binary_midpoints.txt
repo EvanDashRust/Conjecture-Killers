@@ -1,0 +1,5 @@
+Cyclic binary sets checked, orders 2 through 16: 65812
+Cyclic Fourier identities: 1000
+Transfer to both cyclic midpoint solutions: 2728
+Self and paired shifts, normalizations, reflection windows and distances: [12000, 4000, 153195, 3063900]
+PASS

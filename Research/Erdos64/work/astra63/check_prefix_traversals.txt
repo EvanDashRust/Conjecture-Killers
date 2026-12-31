@@ -1,0 +1,3 @@
+Unweighted words and verified reductions: 46230 125577
+Weighted words and verified reductions: 20000 67704
+PASS

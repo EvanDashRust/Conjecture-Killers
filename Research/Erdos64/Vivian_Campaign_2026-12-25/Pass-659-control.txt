@@ -1,0 +1,17 @@
+Pass 659 independent hosted JS graph geometry controls, 2026-12-31 UTC. Deterministic generated sparse graphs and long synthetic rails, arbitrary edge/vertex damage. Geometry, core, approach, count, and concatenation checks only. Fixtures need not be dyadic-free; not a proof of upstream activation/slot/price theorem. No repository code executed; no Lean claim.
+
+{
+  "graphs": 440,
+  "geodesics": 440,
+  "quasiPaths": 53,
+  "intervals": 495,
+  "goodTubes": 147,
+  "badTubes": 348,
+  "coreDirect": 146,
+  "joints": 144,
+  "coreDamage": 415,
+  "clusterChecks": 2019,
+  "privateEars": 122,
+  "combinedPaths": 72,
+  "missingSteps": 0
+}

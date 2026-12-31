@@ -1,0 +1,2 @@
+{"success":24886,"stopped":15114,"subsets":726669,"fanControls":24886}
+All controls passed. The abstract boundary systems either peel with the stated incidence, orientation, forest and leaf bounds or exhibit a nonempty boundary-full obstruction. These are not exhaustive graph or one-defect comparison proofs.

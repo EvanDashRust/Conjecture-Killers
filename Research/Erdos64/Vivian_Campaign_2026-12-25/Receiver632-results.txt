@@ -1,0 +1,8 @@
+{
+  "intervalTests": 10000,
+  "absorbTests": 333486,
+  "rawTests": 509794,
+  "largeTests": 8,
+  "coverTests": 10000,
+  "quantiles": 1001
+}

@@ -1,0 +1,1 @@
+{"densityCases":500,"goodTotal":17499,"badTotal":239,"graphs":180,"pairChecks":61220,"degenerate":18483,"thetaChecks":3218,"maxLowBound":5.1,"maxVolumeRatio":0.9275240888144114,"scope":"finite structural controls only; no signed-charge or dyadic-free input tested"}

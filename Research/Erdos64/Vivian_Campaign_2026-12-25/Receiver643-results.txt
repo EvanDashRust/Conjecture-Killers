@@ -1,0 +1,2 @@
+{"images":360144,"intervals":30000,"bands":13}
+All controls passed. The tests check image multiplicity without a fresh-span restriction, enlarged owner intervals and digit-free periodic receiver bounds. They do not establish the graph comparison inputs or an unrestricted solution.

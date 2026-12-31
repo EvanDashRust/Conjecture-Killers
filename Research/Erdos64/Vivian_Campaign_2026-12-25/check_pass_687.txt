@@ -1,0 +1,162 @@
+{
+  "direct": [
+    {
+      "r": 2,
+      "max": 5,
+      "nodes": 13
+    },
+    {
+      "r": 3,
+      "max": 5,
+      "nodes": 16
+    },
+    {
+      "r": 4,
+      "max": 10,
+      "nodes": 2482
+    },
+    {
+      "r": 5,
+      "max": 12,
+      "nodes": 24775
+    },
+    {
+      "r": 6,
+      "max": 17,
+      "nodes": 71782,
+      "counts": [
+        0,
+        1,
+        6,
+        37,
+        293,
+        1505,
+        6268,
+        12463,
+        21965,
+        14482,
+        9753,
+        2397,
+        1794,
+        550,
+        174,
+        42,
+        36,
+        16,
+        0
+      ]
+    }
+  ],
+  "frontier": {
+    "results": [
+      {
+        "order": 72,
+        "closed": true,
+        "minSurvive": 0,
+        "chosen": 5
+      },
+      {
+        "order": 71,
+        "closed": true,
+        "minSurvive": 0,
+        "chosen": 5
+      },
+      {
+        "order": 70,
+        "closed": true,
+        "minSurvive": 0,
+        "chosen": 5
+      },
+      {
+        "order": 74,
+        "closed": true,
+        "minSurvive": 0,
+        "chosen": 10
+      },
+      {
+        "order": 73,
+        "closed": true,
+        "minSurvive": 0,
+        "chosen": 10
+      },
+      {
+        "order": 72,
+        "closed": true,
+        "minSurvive": 0,
+        "chosen": 10
+      },
+      {
+        "order": 71,
+        "closed": true,
+        "minSurvive": 0,
+        "chosen": 10
+      },
+      {
+        "order": 70,
+        "closed": true,
+        "minSurvive": 0,
+        "chosen": 10
+      },
+      {
+        "order": 74,
+        "closed": true,
+        "minSurvive": 0,
+        "chosen": 15
+      },
+      {
+        "order": 73,
+        "closed": true,
+        "minSurvive": 0,
+        "chosen": 14
+      },
+      {
+        "order": 72,
+        "closed": true,
+        "minSurvive": 0,
+        "chosen": 7
+      },
+      {
+        "order": 72,
+        "closed": true,
+        "minSurvive": 0,
+        "chosen": 7
+      },
+      {
+        "order": 71,
+        "closed": true,
+        "minSurvive": 0,
+        "chosen": 5
+      },
+      {
+        "order": 71,
+        "closed": true,
+        "minSurvive": 0,
+        "chosen": 5
+      },
+      {
+        "order": 70,
+        "closed": true,
+        "minSurvive": 0,
+        "chosen": 6
+      },
+      {
+        "order": 70,
+        "closed": true,
+        "minSurvive": 0,
+        "chosen": 6
+      }
+    ],
+    "paths": 4652351,
+    "options": 30400,
+    "badCycle": 30136,
+    "badLonger": 0,
+    "closed": 16
+  },
+  "witness": {
+    "order": 72,
+    "edges": 87,
+    "cyclesOriented": 1752,
+    "powers": 0,
+    "visited": 70638
+  }
+}

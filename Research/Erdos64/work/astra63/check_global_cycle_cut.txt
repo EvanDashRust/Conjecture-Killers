@@ -1,0 +1,7 @@
+Ordered-bin surgery controls
+central incidence counts  1999
+sampled two or more neighbors  2998
+splice sign inequality  50362
+splice with at least one mismatch  48616
+split preserving all but four comparisons  7793
+All assertions passed

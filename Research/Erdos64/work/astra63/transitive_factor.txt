@@ -1,0 +1,16 @@
+k 10 singles [5] doubles [] odd after two visits []
+  no even triangle, initial quadrilateral signatures 1
+k 12 singles [3, 5, 6] doubles [] odd after two visits []
+  no even triangle, initial quadrilateral signatures 3
+k 14 singles [5, 7] doubles [] odd after two visits [7]
+  no even triangle, initial quadrilateral signatures 13
+  a 7 last row, short spectra (8, 195)
+k 18 singles [5, 9] doubles [6] odd after two visits [9]
+  a 9 quad count 0 rank caps and demand (0, 5, 6)
+k 20 singles [7, 10] doubles [] odd after two visits []
+k 22 singles [9, 11] doubles [] odd after two visits []
+k 24 singles [7, 9, 11, 12] doubles [8] odd after two visits []
+k 26 singles [9, 11, 13] doubles [] odd after two visits []
+k 28 singles [9, 11, 13, 14] doubles [] odd after two visits []
+k 30 singles [9, 11, 13, 15] doubles [] odd after two visits [15]
+  a 15 quad count 28 rank caps and demand (4, 7, 12)

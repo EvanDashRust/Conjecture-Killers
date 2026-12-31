@@ -37,3 +37,6 @@ credit: 4 graph records of which 0 first failures, pairs - odd 24 192 264 - rema
 >A tight_geng.exe -Cfd2D16 n=17 e=24-36
 >Z 18 graphs generated in 2649.19 sec
 credit: 18 graph records of which 0 first failures, pairs - odd 180 1080 1188 - remaining 0 short 787 full 1657 first 4 second 0
+>A tight_geng.exe -Cfd2D17 n=18 e=26-39
+>Z 5 graphs generated in 6920.38 sec
+credit: 5 graph records of which 0 first failures, pairs - odd 75 360 330 - remaining 0 short 249 full 516 first 0 second 0

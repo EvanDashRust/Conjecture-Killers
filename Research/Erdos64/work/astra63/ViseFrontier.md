@@ -4,6 +4,8 @@
 
 ## Decision sheet
 
+* **Auxiliary floor.** The [normalized profile test](normalized_profiles.md) through order 18 now gives \(P\ge20\) in the rounded comparison. The 46 graphs gave 4,891 pairs with no failure.
+
 * **Every two-contact chain.** [Restart 68](ViseRestart68.md) records a [polynomial saving on nesting at the unrestricted minimum](true_nested.md), including the case with a cutvertex. At order n every class of edges in series has size \(O(\sqrt{n\log(2+n)})\) if edges are minimized second. There are also [polynomial depth by travel cost](polynomial_nested_depth.md), [serial counts](vertex_nesting.md) and [vertex fragmentation](polynomial_fragmentation.md). Many side branches can still remain.
 * **Signed estimates.** At arbitrary degree [interval excess](signed_global_tradeoff.md) is at least \(\gamma d-O(p2^{-c\sqrt{\log p}})\) for true ordinary bodies below N of terminal distance d and maximum p. [First logical lengths](first_over.md) and [visiting large slots](signed_marker.md) need no width upper bound. [Late binary layers](fork_exposure.md) require two new large slots except opposite a unit, on almost every ray under the specified height condition.
 

@@ -47,7 +47,7 @@ Consequently it would suffice to prove the four-way alternative on 2-connected d
 
 ## 3. Finite comparison
 
-The [separate graph generation](demand_tests/tight_enumerate.c) through order 17 found 41 isomorphism classes of 2-connected dyadic-free graphs with \(c\le3\), all at equality three. All 4,126 unordered choices of two terminals passed. In order of first applicable test, the counts were 1,428, 2,680, 18 and zero. Thus **\(P\ge19\)** if P is finite. Indeed \(G-v\) in §2 would give a failing pair at order \(P-1\). This floor is only for the auxiliary comparison. No stronger floor for an actual minimum-degree-three counterexample is being inferred.
+The [separate graph generation](demand_tests/tight_enumerate.c) through order 18 found 46 isomorphism classes of 2-connected dyadic-free graphs with \(c\le3\), all at equality three. All 4,891 unordered choices of two terminals passed. In order of first applicable test, the counts were 1,677, 3,196, 18 and zero. Thus **\(P\ge20\)** if P is finite. Indeed \(G-v\) in §2 would give a failing pair at order \(P-1\). This floor is only for the auxiliary comparison. No stronger floor for an actual minimum-degree-three counterexample is being inferred.
 
 To reproduce the [log](demand_tests/tight_enumerate.txt), use nauty geng 2.9.3 and a 32-bit setword. An example build from a configured nauty source directory uses the following flags and files, with the new C source put alongside them.
 
@@ -55,7 +55,7 @@ To reproduce the [log](demand_tests/tight_enumerate.txt), use nauty geng 2.9.3 a
 cc -O3 -DWORDSIZE=32 -DPREPRUNE=creditprune -DOUTPROC=reporttight \
   -o tight_geng tight_enumerate.c geng.c nauty.c nautil.c naugraph.c \
   schreier.c naurng.c gtools.c gutil1.c gutil2.c
-for n in $(seq 3 17)
+for n in $(seq 3 18)
 do
     m=$(( (3*n-2)/2 ))
     ./tight_geng -Cfd2 "$n" "$m:0"

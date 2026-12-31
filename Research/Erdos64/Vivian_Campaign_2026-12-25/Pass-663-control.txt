@@ -1,0 +1,44 @@
+Pass 663 hosted JS finite arithmetic control at rho=7/16. Bounds checked exactly on integers; the written threshold residue and linear arguments cover larger values and all rho>3/7. No repository scripts executed; no compactness or Lean verification.
+
+{
+  "strings": 15939498,
+  "cycles": 15828863,
+  "parents": 252324,
+  "fourNetworks": 1000,
+  "parentBad": 0,
+  "string5": [
+    [
+      3,
+      1
+    ]
+  ],
+  "string3": [
+    [
+      2,
+      0
+    ]
+  ],
+  "possibleE": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30,
+    32
+  ]
+}

@@ -1,0 +1,6 @@
+core states 152
+four-contact lift checks 23544
+mandatory pair states 36
+one-bank parity tests 8
+pair tests 224
+two matrix entries 512

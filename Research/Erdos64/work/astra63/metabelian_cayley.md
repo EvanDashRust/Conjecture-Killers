@@ -2,6 +2,8 @@
 
 31 December 2026 UTC. Computer-assisted finite argument with independent integer certificates. No assumption on order, minimality, girth or maximum degree. All conclusions about counterexamples concern particular families. The unrestricted conjecture remains separate.
 
+**Prior work.** [Andy Casafranca, 29 November 2026](https://doi.org/10.5281/zenodo.24641531) and [InfinitySpeed, 12 December 2026](https://doi.org/10.5281/zenodo.25130231) already report the sharp bound of 32 for metabelian Cayley graphs, with additional refinements. Casafranca also reports a result for solvable groups of derived length at most three. The two deposited abstracts were located after the calculation below. Their separate certificates have not been replayed here. This note gives an independent argument and local certificates.
+
 **Theorem.** Every simple undirected Cayley graph of degree at least three on a metabelian group has a simple cycle of length 4, 8, 16 or 32. The bound is sharp even for finite connected cubic graphs. The proof of the upper bound works also for infinite groups.
 
 Here metabelian means that the group has a normal abelian subgroup with abelian quotient, equivalently that its commutator subgroup is abelian. For context, [Burkhart, Theorem 1.1 and Corollary 1.4](https://arxiv.org/abs/2611.05060) prove Erdős–Gyárfás for finite odd-order groups and finite nilpotent groups. The lemma on lifting figure eights in that paper uses odd order. The following proof allows arbitrary torsion in an abelian voltage group, and uses no external theorem about Cayley graphs.

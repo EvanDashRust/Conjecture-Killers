@@ -20,7 +20,7 @@ The proof is a written deduction under the earlier finite and limiting arguments
 
 ## Independent finite theorem
 
-[Metabelian Cayley graphs](metabelian_cayley.md) at [7a905969](https://github.com/EvanDashRust/Conjecture-Killers/commit/7a905969). Every simple undirected Cayley graph of degree at least three on a metabelian group has a simple cycle of length 4, 8, 16 or 32. The bound is sharp on a finite connected cubic example of order 1560. Two implementations replayed the same 621-node integer certificate for the small obstructions in abelian lifts. The 1560-vertex graph was checked by direct depth enumeration and independently by disjoint equal-length half paths. It contains an explicit simple 32-cycle. No claim of an unrestricted counterexample or formal theorem is made.
+[Metabelian Cayley graphs](metabelian_cayley.md) at [7a905969](https://github.com/EvanDashRust/Conjecture-Killers/commit/7a905969). Every simple undirected Cayley graph of degree at least three on a metabelian group has a simple cycle of length 4, 8, 16 or 32. This bound was already reported by [Casafranca](https://doi.org/10.5281/zenodo.24641531) and [InfinitySpeed](https://doi.org/10.5281/zenodo.25130231). Our independent calculation demonstrates sharpness on a finite connected cubic example of order 1560. Two implementations replayed the same 621-node integer certificate for the small obstructions in abelian lifts. The 1560-vertex graph was checked by direct depth enumeration and independently by disjoint equal-length half paths. It contains an explicit simple 32-cycle. No claim of an unrestricted counterexample or formal theorem is made.
 
 ## Priorities and checks
 

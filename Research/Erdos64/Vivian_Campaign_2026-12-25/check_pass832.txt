@@ -1,0 +1,1 @@
+{"hosts":1081,"bodies":311,"contactClasses":21,"contactPairs":0,"explicitCrosses":3,"nestWitnesses":6,"interleavings":584,"banks":2524,"chords":3114,"earBodies":202}

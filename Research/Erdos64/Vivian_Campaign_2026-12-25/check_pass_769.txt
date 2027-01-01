@@ -1,0 +1,4 @@
+same-band cycles with >=4 cells 32000 short-A 29204
+three-cell allowed-spectrum control {"types":[[1330,100],[1090,466],[1090,466]],"spectrum":[1035,1193,1351,2165,2323,2481]}
+distance-two arc packing controls 6720
+PASS

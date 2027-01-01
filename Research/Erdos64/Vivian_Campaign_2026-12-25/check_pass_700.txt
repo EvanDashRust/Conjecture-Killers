@@ -1,0 +1,3 @@
+Pass 700 — deterministic hosted JavaScript geometry and band controls
+{"fixtures":180,"evenStates":2316,"mixedSites":460,"mixedTurns":431,"privateParts":167,"bandTests":1397,"bandForbidden":22,"arithmeticTests":2929,"fusedPaths":120,"fusedCycles":120,"ownerChecks":240}
+All checks passed. Synthetic short menu/cycle fixtures may contain dyadics; the 22 resonant band witnesses include deliberately constructed real 64-cycles. Controls test the exclusions, not an unrestricted proof or Lean replay.

@@ -4,6 +4,22 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## The opposing jaw
+
+**The target is one induced region.** The [fixed-slope selection](opposing_blocks.md#3-a-fixed-slope-for-a-bounded-ratio) gives many such 2-connected blocks K, measuring d **in K**. Take \(0<\gamma<a<1/2,\ J>(1-\gamma)/(a-\gamma),\ \gamma(J-1)<1,\ n\ge4\lceil R^J\rceil\) at a 2-connected minimum. At the ordinary cutvertex use a lobe order for n. For large R we get
+\[
+  \frac{c R}{\log(2R)}\le v=|K|,\qquad
+  \alpha(K)\ge c_\gamma R^{-(1-\gamma)}v^{-\gamma},
+             \qquad d=o(v),\quad d\ll_\gamma\alpha(K)v .
+\]
+A fixed positive ratio \(v/R^{(1-\gamma)/(a-\gamma)}\) at arbitrarily large R would suffice. Instead the [block test](block_ratio.md) forces that ratio to tend to zero. The unresolved difference of exponents is \((1-a)/(a-\gamma)\), approaching one. For near-full coverage, [the improved lower order](opposing_blocks.md#2-almost-all-sites-at-the-improved-lower-size) is \(R^{1-\nu}\) for arbitrarily small fixed \(\nu>0\), with weaker control of defects. These size improvements use the strict-order [detour comparison](radial_uniform_detour.md) and genuine [serial replacements](serial_neighborhood.md). [Cubic examples](opposing_blocks.md#5-why-short-cycle-tests-and-extremality-alone-leave-a-full-power) show why testing just prescribed short lengths will not suffice.
+
+There is now a separate [strict transfer](expander_beyond_half.md) under the [uniform path estimate](radial_uniform_all.md) and the armed part of [the moment comparison](moment_deletion.md). For \(0<\delta\le1/4\) as in that estimate, put \(\zeta=(\delta/4)^2/(32\cdot10^5),\ a_*=1/(2-\zeta)>1/2\). Then \(\alpha(X)\ll d/u+u^{-a_*}\) at the same physical order guard as below. The [strict block transfer](expander_subquadratic_escape.md) additionally uses the fixed-modulus input. Under these extra dependencies, use \(a_*\) in the [partition](expander_subquadratic_partition.md) and the fixed-slope result. The limiting order gap becomes \(1-\zeta\). The constants are unevaluated. The proof for every fixed \(a<1/2\) below is independent of this transfer.
+
+Three lower tests are available. [Preserved block order](radial_uniform_inverse.md) under small vertex deletions gives a qualifying region at square order under the strict transfer, even at bounded defect-to-cut ratio. [Reverse width](expander_reverse_width.md) works with a treewidth lower bound and a smaller initial defect count. [A width neighborhood](expander_width_ball.md) failing the test can require many separated branches. [One simultaneous decomposition](shared_tree_moment.md) bounds all bag powers of order p for \(2<p<1/(1-a_*)\) in total by \(O_p(n)\) at either physical minimum. [The converse descent](shared_tree_descent.md) obtains one expanding region from a violation of the moment bound using only elementary splitting and the small one-defect comparison. None of these tests has yet been forced on an unrestricted minimum.
+
+The [alternating-contact proof](crossed_stars.md) supplies a linear interval on a rail with many independent dense arms to few labels when no one label has linear occupancy and through prices have a linear cap. It needs no nearby mate at an arm. [Short signed service](shared_signed_service.md) and [a direction supported on a whole contact system](radial_uniform_support.md) are additional tools. In the [Broken Chain passes through 823](https://github.com/EvanDashRust/Conjecture-Killers/tree/53d02607/Research/Erdos64/Vivian_Campaign_2026-12-25), see also [separation of the lock contacts](radial_uniform_lock.md) and the [cost of every mixed contact](shared_gap_charges.md).
+
 ## Finite-order scope update
 
 The [new expansion theorem](expander_half.md) avoids both disputed asymptotic inputs. For **every fixed \(0<a<1/2\)**,

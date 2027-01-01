@@ -74,6 +74,36 @@ def rank_case(X, Y):
                 if not v:
                     continue
                 witness = basis[(v&-v).bit_length()-1]
+                # Replace the per-level edge count also by one contiguous
+                # path in the band, as in the weak fixed-window version.
+                graph = nx.Graph(witness)
+                off = nx.restricted_view(graph, Y, [])
+                good = False
+                for piece in nx.connected_components(off):
+                    if not piece & D:
+                        continue
+                    if max(depth[x] for x in piece) <= u:
+                        continue
+                    faces = {y for y in piece & D if depth[y] == 1 and any(r in Y for r in graph[y])}
+                    if not faces:
+                        continue
+                    for first in faces:
+                        route = [first]
+                        while depth[route[-1]] < u+1:
+                            curr = route[-1]
+                            opts = [x for x in graph[curr] if x not in Y and x not in route]
+                            assert len(opts) == 1
+                            route.append(opts[0])
+                        start = max([j+1 for j,x in enumerate(route) if depth[x] == u//2] or [0])
+                        segment = route[start:-1]
+                        assert len(segment) >= u/2
+                        assert all(x in D and u//2 < depth[x] <= u for x in segment)
+                        good = True
+                        break
+                    if good:
+                        break
+                assert good
+                C["contiguous band paths"] += 1
                 for ell in range(u//2+1, u+1):
                     e = next(e for e in witness if
                              ((depth[e[0]] == ell and e[0] in D and depth[e[1]] == ell-1) or

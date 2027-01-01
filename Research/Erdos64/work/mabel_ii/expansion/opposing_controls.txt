@@ -1,0 +1,13 @@
+alternating pairs 7776
+ambient graphs 172
+bin colorings 19683
+closed sides 2508
+common hubs 9747
+cubic rings 4
+exact slopes 572
+induced nonbridge blocks 2510
+induced ring separators 500
+physical path systems 660
+private joints charged 286
+rational phase tests 1980
+two-label sides 56

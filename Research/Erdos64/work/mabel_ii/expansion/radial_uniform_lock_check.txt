@@ -1,0 +1,8 @@
+full gap not always available = 436
+local references = 5
+locks tested = 1692
+opposite incidence pairs = 3568
+shared foot at a long lock = 80
+sharp boundary distances = 1563
+short lock = 1128
+PASS finite physical threshold tests. No analytic bound checked.

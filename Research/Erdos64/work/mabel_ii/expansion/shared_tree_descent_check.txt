@@ -1,0 +1,4 @@
+five exponent choices, including sub-half and strict
+weak split inequalities 50000
+stage recurrences 50000
+private pair payments 125247

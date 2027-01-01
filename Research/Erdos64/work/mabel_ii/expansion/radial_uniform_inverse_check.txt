@@ -1,0 +1,8 @@
+centroid at a block tests = 1123
+deletion families = 1400
+local references = 8
+recursive split budgets = 14921
+sharp displaced marks = 814
+surviving distinct pairs = 39873
+terminal charges = 500
+PASS finite cut accounting and physical contact geometry, no asymptotic verification.

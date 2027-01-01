@@ -1,7 +1,7 @@
 flat early components = 1746
 independent projected demands = 3959
 labels with no added connector = 79
-local references = 14
+local references = 16
 restored two-distance cuts = 800
 split initial parts = 581
 strict earlier-level bottleneck failures = 1

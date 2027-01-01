@@ -1,0 +1,10 @@
+dirty_counts 500
+gap_supports 3105
+improved_separations 53
+noncongruent_palettes 158
+numeric_start_scales 3
+parallel_triples 3160
+rigid_comparisons 32768
+rigid_small_entries 162
+separated_contacts 4541
+PASS. Finite spectral and incidence identities only.

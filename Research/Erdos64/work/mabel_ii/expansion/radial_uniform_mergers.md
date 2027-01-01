@@ -101,3 +101,35 @@ Here \(h(r,t)\) counts actual new joins beyond depth t relative to that inner ba
 Indeed for one residue of r modulo t take the joint map of the individual class parities used in §4, one system per r with \(Y=B_r(v)\) connected. The total rank is at most the sum h of those ranks. At every r choose a basis consisting of h(r,t) of its classes. The same representative carries simple witnesses for all of these, spending t separate climbing edges per class between levels r and \(r+t\). These edges are disjoint within r by the distinct reached components, and between r by the level bands in the fixed residue. Thus \(th\ll z+w((h/w)\ln(2+w/h))^b\) and \(h\ll z/t+w t^{-q}\ln^p(2t)\). Sum over the t residues to obtain (5).
 
 Consequently after dropping \(O(z)\) of the largest delays among **all** these merger occurrences over all inner radii, the remaining delays have bounded aggregate moments \(O_\alpha(w)\) at every \(0<\alpha<p\). This version records only the actual first connection through a layer and allows the connecting path itself to be arbitrarily long compared with that layer number.
+
+## 8. What a large first layer at few labels forces
+
+At an ordinary or one-defect order minimum let Y be any nonempty proper set of h labels, \(m=|E(Y,V-Y)|\). Every component off Y has a label by connectedness. Then at the first layer \(U_1\), except for \(O(h)\) **sites**, the connected components have one or two sites each. In particular
+\[
+        k_1\ge m/2-O(h),\qquad
+         k_t=O\big(h+n t^{-q}\ln^p(2t)\big)\quad(t\ge1).          \tag{6}
+\]
+No connectedness of Y is imposed. Thus for any fixed positive \(\epsilon\), when \(h=o(n)\) but \(m\ge\epsilon n\), a positive fraction of n distinct component joins must occur through a bounded number of distance layers, with the bound depending only on \(\epsilon\) and the uniform constants.
+
+Here are the finite charges. A site outside Y with two neighbors there gives a length-two projection. The projection is simple by square exclusion and dyadic-free by lifting, so \(O(h)\) sites suffice by the linear edge bound. The entire incidence count from these sites to Y is \(O(h)\) as well, by applying that edge bound to their union with Y. Hence \(|U_1|\ge m-O(h)\).
+
+In \(X[U_1]\) take a maximal vertex-disjoint packing of two-edge paths and let R be its covered sites. Extend each by one actual edge to Y at each end. Equal labels give a square, and distinct labels give a length-four projection. These open parts are disjoint and a repeated pair would give an octagon. Thus \(|R|=O(h)\). Outside R the first layer has maximum degree at most one within itself. Each site there touching R gives a length-two path between a member of Y and a member of R. The order of that projection on \(Y\cup R\) is \(O(h)\), so there are only \(O(h)\) such sites. Together with their at most one additional neighbor apiece and R, this pays all components having more than two sites. The first estimate follows.
+
+Finally \(k_\infty=O(h)\) by [the earlier-neighbor component charge](shared_cut_returns.md#2-consequences-for-weak-vertex-separators). Explicitly remove a vertex of degree at most three and use a 2-degeneracy ordering of the remainder from strict ordinary comparison. In each component outside this vertex and Y its earliest site needs an earlier Y neighbor or an edge to the removed vertex, except possibly at the one global low site. Each Y label can pay at most two later neighbors and the removed site pays at most three. A vertex of degree at most three exists, since otherwise deleting any vertex would leave a smaller witness. Restoring the vertex creates at most one extra component. Apply (1), allowing at most \(h-1\) omitted mergers, to obtain the second estimate in (6). A bounded merger depth does not bound the number of vertices on the paths making the connection.
+
+## 9. A separate fixed-window proof using only the weak path estimate
+
+The growth criterion of §5 has a route independent of the uniform power exponent and the ordinary multiplicative margin. Use just the uniform weak path statement of [Vivian 806](https://github.com/EvanDashRust/Conjecture-Killers/blob/8ddf53e7/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-806.md) with its finite-test inputs. For this use one can work directly on \(B_T(Y)\) in §4, without minimizing any quotient representative.
+
+At each \(u=2^j t<T\), choose \(k_u-k_T\) different level-u classes with nonzero parity in \(B_T(Y)\). There is one witnessing simple cycle for each. Its excursion to a different class reaches level \(u+1\). Follow it from the chosen class. Take its vertices strictly between the last visit to level \(\lfloor u/2\rfloor\) before its first visit to level \(u+1\), and that first upper visit. These vertices form **one contiguous path** of at least \(u/2\) sites in the same actual nonbridge block as the witness. They are at levels \(\lfloor u/2\rfloor+1,\ldots,u\) and in the specified class. Thus the paths, not only their charged edges, are disjoint over all the classes and scales. This uses no prescribed disjointness of the witness cycles themselves.
+
+Write S for their total order and m for their number. The sums in §3 give
+\[
+                         S\ge D/4,\qquad m\le2D/t.
+\]
+For the second inequality each depth r contributes at most \(\sum_{2^j t<r}2^j\le 2(r-1)/t\) to the count. These paths remain in genuine nonbridge blocks of any containing graph. Thus at any later horizon J, applying the weak theorem to \(B_J(Y)\) gives for every \(\eta>0\),
+\[
+                  D/4\le\eta |B_J(Y)|+
+                         C_\eta(1+|S_J(Y)|+D/t),
+\]
+absorbing the old possible low site and the bounded order ratio into \(C_\eta\). Take \(t\ge 16C_\eta\), and D large enough at this fixed \(\eta\). If \(D\ge\alpha |B_T(Y)|\) and the later volume is still at most M times this initial size, choose \(\eta\le\alpha/(32M)\). Each intervening sphere then carries \(\Omega_{\eta}(D)\) sites. This proves the fixed-window criterion with a window constant depending on \(\alpha,M\) through these finite-test coefficients, even if the power law is set aside. The same extraction works with the component counts of §6 or with the rank-selected nonexceptional mergers of §2 on a disconnected label set for a fixed final host.

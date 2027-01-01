@@ -70,6 +70,15 @@ expander_growth_checks PASS
 radial_uniform_components_check PASS
 radial_uniform_gap_check PASS
 shared_gap_checks PASS
+opposing_controls PASS
+expander_slab_checks PASS
+radial_uniform_lock_check PASS
+radial_uniform_support_check PASS
+shared_signed_service_check PASS
+expander_width_checks PASS
+radial_uniform_inverse_check PASS
+shared_tree_moment_check PASS
+shared_tree_descent_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 74 failed 0
+Replays 83 failed 0

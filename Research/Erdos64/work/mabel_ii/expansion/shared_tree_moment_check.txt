@@ -1,0 +1,7 @@
+exact coefficient inequalities for four test constants
+carried 5266
+deletions 1123
+exterior 5139
+graphs 181
+steps 633
+width_prices 2826

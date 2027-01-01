@@ -1,0 +1,7 @@
+all earlier cut profiles = 4007
+disjoint radial steps = 4673
+edge-minimum support tests = 749
+local references = 7
+nonzero quotient maps = 471
+simultaneous minimum parity centers = 12537
+PASS finite support and simultaneous layer geometry.

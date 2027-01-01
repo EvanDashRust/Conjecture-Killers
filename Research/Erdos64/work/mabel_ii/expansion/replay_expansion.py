@@ -31,7 +31,10 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "expander_visit_checks","radial_uniform_burst_check","radial_uniform_depth_check",
       "radial_uniform_detour_check","shared_label_check","shared_mark_rate_check",
       "shared_weighted_check","expander_growth_checks","radial_uniform_components_check",
-      "radial_uniform_gap_check","shared_gap_checks"]
+      "radial_uniform_gap_check","shared_gap_checks",
+      "opposing_controls","expander_slab_checks","radial_uniform_lock_check",
+      "radial_uniform_support_check","shared_signed_service_check",
+      "expander_width_checks","radial_uniform_inverse_check","shared_tree_moment_check","shared_tree_descent_check"]
 
 
 def run(script):

@@ -1,0 +1,3 @@
+Gate clocks {'paid delay vertices': 168, 'slabs': 36, 'component choices': 24}
+Tree contacts {'separate linkages': 720, 'three-gate unions': 24}
+Exact strict gains 400

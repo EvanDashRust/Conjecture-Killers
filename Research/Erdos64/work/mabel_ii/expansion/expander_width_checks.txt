@@ -1,0 +1,4 @@
+Exact bag and mark tests {'blocks': 273, 'ordered sides': 4975}
+Simultaneous outward tests {'private charges': 224, 'connected roots': 20}
+Disconnected root trees {'admissible': 6756, 'blocked': 829}
+Strict scale margins 500

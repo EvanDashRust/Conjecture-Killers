@@ -1,0 +1,3 @@
+Four-contact geometry: 2964 cyclic layouts; 988 alternating; 1976 nonalternating.
+Actual common-cycle splice: 1232 physical pairing combinations verified as one simple cycle.
+Exact ordered-subchain capture arithmetic: 30 parameter instances, even choice distribution 15,15,0. All controls passed.

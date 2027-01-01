@@ -113,25 +113,30 @@ function exactKit(){
 
 const K=exactKit(),R=load("p802sevenAll"),states=R.states,keys=new Map(states.map(o=>[o.key,o.id])),wanted=new Set(R.prod),found=new Set,raw=new Map,stats={pairs:0,cuts:0,subsetReject:0,nodes:0,assignments:0,duplicates:0,traced:0,accepted:0,missing:0},audit={patterns:0};
 const lookups=K.pat.map(P=>new Map(P.map((m,i)=>[m.map(x=>x.join(",")).join(";"),i])));
-function literal(A,B,a){let d=A.g.length,e=B.g.length,p=d+e-2*a,out=Array(K.pat[p].length).fill(0);
- for(let i=0;i<a;i++)for(let j=i+1;j<a;j++)if(A.g[i]===A.g[j]&&B.g[i]===B.g[j])return null;
- let R=K.pat[d],S=K.pat[e],T=[3,4,8,16],lookup=lookups[p];
- for(let i=0;i<R.length;i++)if(A.V[i])for(let j=0;j<S.length;j++)if(B.V[j]){
-  let X=R[i],Y=S[j],x=X.flat().filter(v=>v<a).sort((x,y)=>x-y),y=Y.flat().filter(v=>v<a).sort((x,y)=>x-y);if(x.join(",")!==y.join(","))continue;audit.patterns++;
+const traceCache=new Map, lenCache=new Map,convCache=new Map,cycleCache=new Map;
+function lengths(m){if(lenCache.has(m))return lenCache.get(m);let L=[];for(let i=0;i<16;i++)if(m>>i&1)L.push(i);lenCache.set(m,L);return L}
+function rawSum(x,y,k){let key=((x*65536+y)*8+k);if(convCache.has(key))return convCache.get(key);let z=0;for(let l of lengths(x))for(let m of lengths(y))if(l+m+k<16)z|=1<<(l+m+k);if(convCache.size<500000)convCache.set(key,z);return z}
+function cycleBad(x,y,k){let key=x*8+k,z=cycleCache.get(key);if(z===undefined){z=0;for(let l of lengths(x))for(let t of [3,4,8,16])if(t-l-k>=0&&t-l-k<16)z|=1<<(t-l-k);cycleCache.set(key,z)}return !!(z&y);}
+function traceTables(d,e,a){let key=d+","+e+","+a;if(traceCache.has(key))return traceCache.get(key);let p=d+e-2*a,R=K.pat[d],S=K.pat[e],lookup=lookups[p],open=[],closed=[];
+ let A=R.map(X=>X.flat().filter(v=>v<a).sort((x,y)=>x-y)), B=S.map(Y=>Y.flat().filter(v=>v<a).sort((x,y)=>x-y)),ak=A.map(x=>x.join(",")),bk=B.map(x=>x.join(","));
+ for(let i=0;i<R.length;i++)for(let j=0;j<S.length;j++){
+  let X=R[i],Y=S[j],x=A[i];if(ak[i]!==bk[j])continue;
   let L=new Map,M=new Map,cross=new Map;for(let [u,v] of X){L.set(u,v);L.set(v,u)}for(let [u,v] of Y){M.set(d+u,d+v);M.set(d+v,d+u)}for(let u of x){cross.set(u,d+u);cross.set(d+u,u)}
   let S1=new Set([...L.keys(),...M.keys()]),seen=new Set,ends=[],loops=0,comp=0;
   function walk(u){let prev=-1,v=u;while(!seen.has(v)){seen.add(v);let w=[L.get(v),M.get(v),cross.get(v)].filter(t=>t!==undefined&&t!==prev)[0];if(w===undefined)return v;prev=v;v=w;}return -1;}
   function par(v){return v<d?v-a:v-2*a;}
   for(let u of S1)if(!cross.has(u)&&!seen.has(u)){let v=walk(u);if(v<0)throw Error("open trace");ends.push([par(u),par(v)].sort((x,y)=>x-y));comp++}
   for(let u of S1)if(!seen.has(u)){if(walk(u)!==-1)throw Error("closed trace");loops++;comp++}
-  if(loops&&!(loops===1&&comp===1))continue;
-  let dest=loops?-1:lookup.get(ends.sort((x,y)=>x[0]-y[0]||x[1]-y[1]).map(x=>x.join(",")).join(";"));
-  if(!loops&&dest===undefined)throw Error("literal family missing");
-  for(let l=0;l<16;l++)if(A.V[i]>>l&1)for(let m=0;m<16;m++)if(B.V[j]>>m&1){let z=l+m+x.length;if(loops){if(T.includes(z))return null;}else if(z<16)out[dest]|=1<<z;}
+  if(loops){if(loops===1&&comp===1)closed.push([i,j,x.length]);continue;}
+  let dest=lookup.get(ends.sort((x,y)=>x[0]-y[0]||x[1]-y[1]).map(x=>x.join(",")).join(";"));if(dest===undefined)throw Error("literal family missing");open.push([i,j,x.length,dest]);
  }
- let g=A.g.slice(a).concat(B.g.slice(a).map(x=>x+100)),emap=new Map;g=g.map(x=>{if(!emap.has(x))emap.set(x,emap.size);return emap.get(x)});return {g,V:out};
+ let o={open,closed,p};traceCache.set(key,o);audit.tables=(audit.tables||0)+1;audit.tablePatterns=(audit.tablePatterns||0)+open.length+closed.length;return o;
 }
-
+function literal(A,B,a){let d=A.g.length,e=B.g.length;
+ for(let i=0;i<a;i++)for(let j=i+1;j<a;j++)if(A.g[i]===A.g[j]&&B.g[i]===B.g[j])return null;
+ let t=traceTables(d,e,a),out=Array(K.pat[t.p].length).fill(0);for(let [i,j,k] of t.closed)if(A.V[i]&&B.V[j]){audit.patterns++;if(cycleBad(A.V[i],B.V[j],k))return null;}
+ for(let [i,j,k,l] of t.open)if(A.V[i]&&B.V[j]){audit.patterns++;out[l]|=rawSum(A.V[i],B.V[j],k);}
+ let g=A.g.slice(a).concat(B.g.slice(a).map(x=>x+100)),emap=new Map;g=g.map(x=>{if(!emap.has(x))emap.set(x,emap.size);return emap.get(x)});return {g,V:out};}
 function masks(n){let out=[];for(let m=0;m<(1<<n);m++)out.push(Array.from({length:n},(_,i)=>i).filter(i=>m>>i&1));return out}
 const subsets=Array.from({length:8},(_,d)=>masks(d)),pairbits=Array.from({length:8},(_,d)=>{let A=Array.from({length:d},()=>Array(d).fill(0)),i=0;for(let a=0;a<d;a++)for(let b=a+1;b<d;b++)A[a][b]=A[b][a]=1<<i++;return A});
 const pop=m=>{let k=0;while(m){m&=m-1;k++;}return k;};
@@ -149,7 +154,7 @@ let t0=Date.now(),cursor=0,stop=false;for(;cursor<states.length;cursor++){let A=
  variantCache.clear();if(cursor%100===0)console.log(JSON.stringify({cursor,...stats,patterns:audit.patterns,elapsed:Date.now()-t0}));
  if(false){stop=true;break;}
 }
-console.log(JSON.stringify({cursor,complete:!stop,stats,patterns:audit.patterns,found:found.size,wanted:wanted.size,equal:!stop&&found.size===wanted.size}));store("p802sevenAudit",{cursor,stop,stats,audit,found:[...found],wanted:wanted.size,equal:!stop&&found.size===wanted.size});
+console.log(JSON.stringify({cursor,complete:!stop,stats,patterns:audit.patterns,found:found.size,wanted:wanted.size,equal:!stop&&found.size===wanted.size}));store("p802sevenAudit2",{cursor,stop,stats,audit,found:[...found],wanted:wanted.size,equal:!stop&&found.size===wanted.size});
 
-if(!load("p802sevenAudit").equal)throw Error("independent production set incomplete");
+if(!load("p802sevenAudit2").equal)throw Error("independent production set incomplete");
 }

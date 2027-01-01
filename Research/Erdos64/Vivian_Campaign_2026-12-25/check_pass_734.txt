@@ -1,0 +1,6 @@
+Expanded forest types k=2..15: 45, 165, 495, 1287, 3003, 6435, 12870, 24310, 43758, 75582, 125970, 203490, 319770, 490314; total 1307494
+All 66 parallel-contact spectra: unique exception (5,2),(10,5).
+Far-port quotient triangles: 4 cases; survivors contain at least two decagons.
+Exact degree recurrence, convexity, 6 endpoint weights and triangle charges verified.
+Independent-set cross-check: 6222 triangle-free max-degree-four graphs among 33867 labeled graphs of order 1..6.
+Full coverage port charges 4392; all finite controls passed.

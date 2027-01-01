@@ -1,0 +1,3 @@
+Pass 719 deterministic hosted JavaScript controls
+{"orientations":82440,"incidenceChecks":531,"fixture":100,"trianglePaths":402,"privateSites":6030,"loopChecks":30,"parallelChecks":30,"arith":5000}
+Generic graph geometry and arithmetic; not a dyadic-free census or Lean proof.

@@ -1,0 +1,3 @@
+Attachment geometry: 168419 ordered label pairs; allowed adjacent pairs {"3":3,"5":10,"6":6}; 29 potential three-site extensions all obstructed.
+Core slope 1056, centroid deficit 1056, leaf/pocket charge 1056 numerical/algebraic checks.
+Actual nested donor route checks: 288 paths and 1152 nonzero arc choices. All controls passed.

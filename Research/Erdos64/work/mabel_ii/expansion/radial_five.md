@@ -142,3 +142,5 @@ At an arbitrary root in a connected graph, take any shortest-path spanning tree.
           +\sum_{\text{mergers }v}(p_v-1)-1\right)+25z ,
 \]
 with \(p_v\) the actual inward degree. This counts jump-three mergers as well. The [two-event bound](two_events.md) eliminates them from its incident-edge count at a larger constant. The independent-direction statement (1) itself concerns **every** simple-cycle basis, regardless of rooting. It does not reach a uniform lower fraction for all larger cutoffs.
+
+[The contact refinement](radial_five_classes.md) works with the incidence rank of actual short classes. [The local checks](radial_five_check.py) and [receipt](radial_five_check.txt) test both ranks, including dependent pentagons and all three piece forms. The two proofs are analytical.

@@ -1,0 +1,12 @@
+Order comparison control: 2-connected, high independent, four spokes, two unpaid
+Wheel control: free pairing works, prescribed opposite pairing fails
+all selected stars 2696
+barrier and packing 4688
+hereditary class 0 23
+hereditary class 1 18
+multiple tokens at a foot 1170
+nonempty least S 345
+orientation 1372
+several high labels 4
+uniform even choices 528
+Direct simple-path packings, twin matchings and all least barriers agree

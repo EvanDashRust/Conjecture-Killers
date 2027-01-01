@@ -12,6 +12,18 @@ radial_pole_check PASS
 shared_extremal_check PASS
 shared_fold_check PASS
 shared_components_check PASS
+check_minimum_support PASS
+expander_quotient_checks PASS
+radial_five_check PASS
+radial_filtration_check PASS
+shared_turns_check PASS
+check_signed_power PASS
+expander_binary_checks PASS
+radial_marked_check PASS
+shared_pairing_check PASS
+shared_cut_returns_check PASS
+shared_escape_check PASS
+expander_switch_checks PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 16 failed 0
+Replays 28 failed 0

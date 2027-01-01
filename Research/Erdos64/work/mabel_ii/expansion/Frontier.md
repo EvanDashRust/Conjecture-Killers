@@ -6,6 +6,23 @@
 
 ## New unrestricted pressure
 
+[The pathwidth charge](pathwidth_charge.md) strengthens [Vivian 798](https://github.com/EvanDashRust/Conjecture-Killers/blob/df1315bd/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-798.md) to arbitrary degrees with a power independent of pathwidth. In any 2-connected region of order v at most the ordinary minimum with z marked sites containing every low site, pathwidth p off the marks implies \(v\le A^{\delta^{-p}}(1+z)\). In particular every block in the simultaneous selection below must have private pathwidth at least \((\ln\ln R)/\ln(1/\delta)-O(1)\). A bounded pathwidth on one such block at all scales would suffice for a ceiling.
+
+
+**A change in exponent after arbitrary vertex deletion.** Let \(0<\delta\le1/4\) be available in [all-scale paths](../../astra63/all_scale_paths.md#1-the-result), \(\tau=\delta/4,\ \beta=1/2+\tau^2/10^5\). For a graph of order \(v\le2N\), delete h sites and prescribe one pair per selected remaining component. [Signed power](signed_power.md) gives
+\[
+    \sum_{i=1}^m(c d_i-E_i)_+\ll z+v^{1-\beta}(1+h+m)^\beta .
+\]
+Here z counts original low sites in those components before deletion, d uses actual distance after deletion and E uses actual consecutive path prices. This improves the earlier exponent below 1/2 on the deletion fraction to one strictly above it. [The rank transfer](robust_rank.md) yields a linear second moment of minimum cycle basis lengths even after deleting \(n^\zeta\) **arbitrary** sites in a true minimum, for every \(\zeta<(2\beta-1)/(2\beta)\). [The price proof](moment_apex.md), [assembly](moment_deletion.md), [rational controls](check_signed_power.txt) and [support optimization](minimum_support.md) separate the assumptions. The exponent is unevaluated. The proof of the bound after deletion was checked for coincident starts of arms. [Both ends are omitted](moment_apex.md#3-the-matching) before charging their disjoint open paths.
+
+At zero deletion cost [the stronger basis tail](expander_basis_moment.md) is
+\[
+        g_L\le \tau_L\ll n L^{-q}\ln^{2q-1}(2L),
+              \qquad q=1+1/(1-\delta)>2 .
+\]
+This pays [the repeated openings](radial_filtration.md), [real short paths at an entire cut](shared_cut_returns.md), and [the order of returns at high sites](shared_turns.md). A single fixed L with \(C D_L L^{-q}\ln^{2q-1}(2L)<1\) using [the computable opposing coefficient](radial_rank_cutoff.md) would suffice for a ceiling. This has not been shown. [The branch with odd divisibility](expander_short_modulus.md) applies the robust rank to the expander proof. Its price cutoff alone does not give full stabilization.
+
+
 [Most vertices in expanding blocks](extremal_banks.md) now joins the two sides at a variable scale. Fix \(a<1/3\) positive, or use a stronger available partition exponent below. For \(0<\eta,\mu<1/4\) and \(n\ge4s,\ s=\lceil R^{(1+2\eta)/a}\rceil\), almost the entire minimum lies in the disjoint private parts of genuine 2-connected regions K. The omitted fraction is
 \(O(R^{-\eta\log_2(6/5)}+R^{-\mu}\sqrt{\ln R})\). Each region has order v, internal expansion and marked count z satisfying
 \[
@@ -13,10 +30,9 @@
         \alpha(K)\ge c/(R^{1+\eta}\ln s),\qquad
         2\le z\le2+vR^{-1+\mu}.
 \]
-All nonmarked stars are full. A smaller block with \(v<R^{1-\mu}\) is necessarily an ordinary two-terminal body. The count uses [Vivian 794](https://github.com/EvanDashRust/Conjecture-Killers/blob/26f702c9/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-794.md) on one ambient host at a time. [Ambient extremality](ambient_extremal.md) gives the internal lower bound from the **exterior** count. [Disconnected examples](disconnected_side.md) pass any prescribed finite list of small dyadic tests, and [component entropy](shared_components.md) quantifies repeated use of a label.
+All nonmarked stars are full. A smaller block with \(v<R^{1-\mu}\) is necessarily an ordinary two-terminal body. [The stronger block count](expander_bank_return.md) allows the lower size \(R^{(q-1)/q-\mu}\) at omission cost \(O(nR^{-\mu}\ln^{(q-1)/q}(2R))\) for that step. [The review](shared_review.md) explains why a hinge seeing its own exterior label has to be included in the tested set. The original count uses [Vivian 794](https://github.com/EvanDashRust/Conjecture-Killers/blob/26f702c9/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-794.md) on one ambient host at a time. [Ambient extremality](ambient_extremal.md) gives the internal lower bound from the **exterior** count. [Disconnected examples](disconnected_side.md) pass any prescribed finite list of small dyadic tests, and [component entropy](shared_components.md) quantifies repeated use of a label.
 
-[Disjoint adjustable cycles at every fixed depth](crossing_packing.md) give \(n\le C_K(1+|X_K|+\nu(E_K))\) for every root and fixed K, where \(X_K\) counts jump sizes above K and \(E_K\) horizontal heights above K. Here \(\nu\) counts a matching. For any fixed number of trees the long-edge witnesses can remain on the same adjustable simple cycle. This also works inside each block above. [The upper bound on cycle lengths in a minimum basis](basis_moment.md) gives
-\(\tau_L\ll n(\ln(2L)/L)^{1/(1-\delta)}\), with \(\delta>0\) from all-scale paths decreased to at most 1/4. In particular a strictly higher than first length moment is linear. [An elementary estimate](radial_five.md) gives \(\tau_5\ge1+n/54\) at an ordinary order-then-edge minimum. The lower coefficient for growing L remains uncontrolled.
+[Disjoint adjustable cycles at every fixed depth](crossing_packing.md) give \(n\le C_K(1+|X_K|+\nu(E_K))\) for every root and fixed K, where \(X_K\) counts jump sizes above K and \(E_K\) horizontal heights above K. Here \(\nu\) counts a matching. For any fixed number of trees the long-edge witnesses can remain on the same adjustable simple cycle. This also works inside each block above. [An elementary estimate](radial_five.md) gives \(\tau_5\ge1+n/54\) at an ordinary order-then-edge minimum. The lower coefficient for growing L remains uncontrolled.
 
 
 [Only two event types are needed](two_events.md). At any root, for a set S whose closed neighborhood contains no merger of jump at least five and no horizontal edge of mandatory height greater than two, one has
@@ -34,6 +50,8 @@ for every nonempty proper S in the true minimum. This theorem imposes no triangl
 
 * [The strongest current expansion rates](expander_network_review.md) improve the upper estimate to \(o(n^{-a_*}\lceil\log_2(2n)\rceil^{29a_*})\), where \(a_*=1/(3-2\delta)\) for the [endpoint exponent](expander_endpoint.md) with the all-scale \(\delta\) decreased to at most 1/10. Alternatively use \(a_*=(1+2\beta)/3\) with [the block path input](expander_block_input.md). These rates use unevaluated constants. The [low-site ratio must diverge](expander_escape.md) at the corresponding power below the endpoint on growing 2-connected regions of vanishing low-site density.
 * [Single-apex tests](shared_extremal.md) reduce concentration at a sparse set of labels with relative inverse size R to orders \(O_\alpha(\ln^3 R)\) at each fixed positive incidence fraction \(\alpha\). [The logical comparison](shared_core.md) constrains the sum of the inverse price cutoffs needed to sustain such concentration. Neither argument yet rules it out.
+
+* [A root-independent test](radial_free_edges.md) gives \(|U|\le69|\partial U|+23|D|\) with D the U sites incident to some ambient edge outside both triangles and pentagons. [The marked variant](radial_marked.md) handles repeated attachments to one deleted site. [Weighted selection](shared_escape.md) can preserve prescribed families of actual connected supports. [Star pairing](shared_pairing.md) covers every even choice of spokes at a noncutvertex by simple cycles mutually disjoint off that vertex. No choice of how the pairs match is inferred.
 
 ## Other restrictions
 

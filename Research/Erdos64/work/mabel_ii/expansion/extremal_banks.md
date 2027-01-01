@@ -54,7 +54,7 @@ Let \(l_j\) be the total order left uncovered by the chosen U after round j, and
 \[
                 l_j\le 2 Q_j,\qquad Q_j=r_j(B_0+D_j).            \tag{3}
 \]
-Indeed remove the chosen interiors and all their exterior labels from each original \(I_i\). Any remaining set T in it has exterior contained in \(A_i\) and the removed **labels** inside \(I_i\). No site of T sees a chosen interior, or it too would have been removed. Summing these exterior bills gives at most \(B_0+D_j\), since the original \(I_i\) are disjoint. By maximality every nonempty T has exterior rate greater than \(s^{-\gamma}/r_j=e^{-1/4}/r_j\). To cover the other unchosen sites add at most \(|Y|+D_j\). This proves (3) for large R.
+Indeed remove the chosen interiors and all their exterior labels from each original \(I_i\). The whole remainder T in it has exterior contained in \(A_i\) and the removed **labels** inside \(I_i\). No site of T sees a chosen interior, or it too would have been removed. Summing these exterior bills gives at most \(B_0+D_j\), since the original \(I_i\) are disjoint. By maximality every nonempty T has exterior rate greater than \(s^{-\gamma}/r_j=e^{-1/4}/r_j\). To cover the other unchosen sites add at most \(|Y|+D_j\). This proves (3) for large R.
 
 For \(j\ge1\) the new exterior bill is at most \((l_{j-1}-l_j)/r_j\). Hence
 \[

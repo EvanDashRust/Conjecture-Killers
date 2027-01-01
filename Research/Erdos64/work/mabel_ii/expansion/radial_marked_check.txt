@@ -1,0 +1,10 @@
+approach_masks 17
+chord 22
+clean_rows 5
+isolated_patterns 6
+ordered_triples 29
+ordered_turns 57
+pentagon 140
+positive_balance 43
+theta 36
+weak_34 2

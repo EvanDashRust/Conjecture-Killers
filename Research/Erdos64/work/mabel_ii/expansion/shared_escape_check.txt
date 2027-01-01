@@ -1,0 +1,5 @@
+expansion at a minimum 14954
+minimal weighted regions 270
+strict packing loss 91
+weighted split 126710
+Connected-support packing and weighted split inequality passed

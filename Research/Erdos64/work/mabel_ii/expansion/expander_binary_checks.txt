@@ -1,0 +1,2 @@
+Graph columns {'one contracted site': 4550, 'columns': 61689, 'subspaces': 5023, 'doubled steps': 773, 'nontrivial contractions': 473, 'four-site case': 25, 'prisms': 96}
+Bounded-depth XOR rows 650800

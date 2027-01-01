@@ -1,0 +1,8 @@
+cycles 11898
+depth 5
+factor_needed 70
+finite_external 1275
+global_thresholds 4167
+graphs 371
+openings 1822
+profile_tests 24049

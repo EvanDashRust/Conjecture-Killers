@@ -13,7 +13,10 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "expander_power_checks","radial_check","radial_cycle_check","shared_check",
       "check_ambient_extremal","check_basis_moment","expander_fan_checks",
       "radial_pole_check","shared_extremal_check","shared_fold_check",
-      "shared_components_check"]
+      "shared_components_check","check_minimum_support","expander_quotient_checks",
+      "radial_five_check","radial_filtration_check","shared_turns_check",
+      "check_signed_power","expander_binary_checks","radial_marked_check",
+      "shared_pairing_check","shared_cut_returns_check","shared_escape_check","expander_switch_checks"]
 
 
 def run(script):

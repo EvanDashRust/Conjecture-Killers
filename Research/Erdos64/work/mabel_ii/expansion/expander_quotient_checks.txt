@@ -1,0 +1,2 @@
+Representative tests {'graphs': 55, 'supports': 2564, 'shared incidences': 1664, 'bridges retained': 4, 'loop segments': 149, 'minima': 1061, 'maps': 539, 'used portions': 3767, 'ears': 1572, 'thirds': 190, 'short isolation': 11, 'unrestricted displacement fails': 6}
+Power and logarithm identities 1000

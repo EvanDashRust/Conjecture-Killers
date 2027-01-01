@@ -1,0 +1,2 @@
+Exact minima {'ears': 3119, 'graphs': 450, 'loops': 762, 'maps': 831, 'optima': 1538, 'parallel': 1352, 'preserved': 5443}
+Subdivided tests {'deep departures': 566, 'ears': 321, 'loops': 5, 'optima': 14, 'parallel': 14, 'preserved': 321}

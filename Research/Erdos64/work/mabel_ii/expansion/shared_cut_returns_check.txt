@@ -1,0 +1,7 @@
+cuts 1332
+cycles 919
+nonzero forest discard 465
+paths 2407
+rank comparisons 11358
+shared foot 843
+Cut ranks, threshold discards and contour paths passed

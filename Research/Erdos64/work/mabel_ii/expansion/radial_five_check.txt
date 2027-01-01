@@ -1,0 +1,9 @@
+classes 1239
+dependent_pentagons 302
+full_nodes 5
+graphs 957
+rejected_first 486
+seams 192
+shared_paths_0 498
+shared_paths_1 432
+shared_paths_2 227

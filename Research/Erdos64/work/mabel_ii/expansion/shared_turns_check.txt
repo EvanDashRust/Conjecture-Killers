@@ -1,0 +1,13 @@
+Folded ladder, global classes 1, local classes at the seam 2, rank 1
+High-hub fixture, compulsory MST edge load 12, tour edge load at most 2
+at most three exceptional centers 987
+atlas 538
+center orders 4521
+hops 1 9695
+hops 2 6119
+hops 3 653
+paid centers 139
+random 48
+splits with a local separation 987
+thresholds 1572
+Local ranks, return prices, cyclic tours and edge use passed

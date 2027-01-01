@@ -1,0 +1,2 @@
+mixed-band transition controls 35000 allowed spectra 140 all satisfy largest-scale budget
+PASS

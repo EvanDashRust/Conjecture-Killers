@@ -1,0 +1,1 @@
+{"groups":2993,"signatures":975,"exactReplacementPairs":2018,"crossChecks":6054,"individualMenusInsufficient":222,"recordsMax":77,"metricSets":2474,"biconnected":468,"fanTests":7073}

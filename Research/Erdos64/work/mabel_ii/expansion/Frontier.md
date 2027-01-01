@@ -1,0 +1,31 @@
+# Operation Vise · expansion contradiction
+
+1 January 2027 UTC. **Open.** No unconditional absolute vertex ceiling or counterexample. We use n for the minimum order with minimum degree three, then minimize edges. N is the [one-defect minimum](../../astra63/terminal_comparison.md#exact-reduction), so \(N\le n\le2N-1\) if finite. M used in the [earlier front](../MabelRestart.md) counts logical slots. It is not a bound on the physical order.
+
+## Current bounds
+
+* Expansion of the minimum is at least \(1/\lfloor n/2\rfloor\) by connectivity. A side having only one exterior vertex costs at least \(N-1\) internal sites. Use [the two-side equality](../../astra63/unrestricted_anchor.md#an-unrestricted-minimum-with-a-cutvertex) if the minimum has a cutvertex. Otherwise the immediate lower bound is \(2/\lfloor n/2\rfloor\).
+* [The physical expansion upper bound](expander_finite.md) is \(2^{16668}\lceil\log_2(2n)\rceil n^{-1/3}\), including arbitrary degrees. Its proof uses the indicated finite path and switch inputs. [The partition](expander_partition.md) gives balanced separators of order \(O(n^{2/3}\log n)\) and a depth \(\lfloor\log_2(n/(4s))\rfloor\) hierarchy at fixed terminal scale s. Its unions need not be connected.
+* [The local lower bound](clean_boundary.md) gives \(|S|\le568|\partial S|\) when the closed region avoids long mergers, deep horizontal edges and triangles, at **any** root of the ambient graph. This uses no excess-degree bound. Its [transversal version](clean_boundary.md#6-a-transversal-version-at-the-true-minimum) forces disjoint exceptional events linearly often inside every weakly separated region of a sufficiently large minimum. The coefficient and cutoff from the boundary program are computable under its written inputs and unevaluated.
+* [The direct child count](radial_count.md) needs no order premise. [The potential](radial_triangle.md) leaves triangles entirely uncharged when paying excess degree instead. In particular \(n\le54+22z+106\sigma+70x+44e\) under only C4 and C8 exclusion, with notation there. The two arguments alone do not justify omitting both the triangle and the degree terms together.
+
+## What would give a ceiling
+
+A fixed expansion lower bound \(\alpha>0\) for all minima past \(n_0\) would give
+\[
+                      n\le\max(n_0,2^{220000}\lceil1/\alpha\rceil^4)
+\]
+by [the explicit cut licence](expander_finite.md#1-the-finite-result), for \(0<\alpha\le1\). One qualifying induced region of order \(u\ge2^{50000}t^3\lceil\log_2(2u)\rceil^3\), expansion at least \(1/t\) and strictly fewer than \(u/(128t)\) low sites suffices. Its order guard holds for every induced region in a true minimum. It would also suffice to exceed the displayed upper bound eventually. Neither the radial count nor a weak separator supplies this hypothesis. Their joint consequence is a necessity for many exceptions. The next question is how to exclude or charge them to the exterior at the actual constants.
+
+## Dependency and replay
+
+Start from [the audit of 746–748](expander_audit.md), [the finite alternative](expander_finite.md), [its hierarchy](expander_partition.md), then [the local incidence proof](clean_boundary.md). Vivian inputs are pinned to [main at 2aecaa89](https://github.com/EvanDashRust/Conjecture-Killers/tree/2aecaa89/Research/Erdos64/Vivian_Campaign_2026-12-25), Astra to [restart 80](../../astra63/ViseRestart80.md) at 4f1a3192. Run Python 3.12 with assertions on and [the existing requirements](../requirements.txt).
+
+~~~powershell
+python -B check_clean_boundary.py
+python -B expander_checks.py
+python -B radial_check.py
+python -B radial_vivian.py --full
+~~~
+
+Compare [local cut controls](check_clean_boundary.txt), [expansion budgets](expander_checks.txt), [child states](radial_check.txt) and [pinned Vivian computations](radial_vivian.txt). The last uses Node.js and the pinned main objects from Git. The finite controls are separate from the general arguments.

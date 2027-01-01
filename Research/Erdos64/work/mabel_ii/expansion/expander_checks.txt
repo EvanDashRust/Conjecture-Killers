@@ -1,0 +1,7 @@
+Integer routing budget cases 216
+Period through 2000, maximum cut expense and pruning ceilings PASS
+Cut licence and potential constants PASS
+Path fixtures 33 paths 2376 switches 7906 nonanchor contacts 1683
+Forest trials 1000 full stars / remote ends / windows including losses 61487 17899 13057
+Hierarchy trials 1000 leaves / levels / repeated names 12282 3989 917564
+Checks passed

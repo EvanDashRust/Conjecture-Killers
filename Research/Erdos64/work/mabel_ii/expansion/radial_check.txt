@@ -1,0 +1,13 @@
+Local masks before filters 1106
+b i j flag parent minimum count
+0 0 0 0 -3 -2 1
+0 0 1 0 6 9 2
+0 0 2 0 3 10 4
+0 1 1 0 5 6 4
+0 1 1 1 15 18 2
+0 1 2 0 6 11 32
+0 2 2 0 11 12 82
+1 0 0 0 -3 -2 1
+1 0 1 0 6 9 2
+1 1 1 0 11 20 2
+Rooted controls {'deep': 15187, 'fixtures': 2801, 'flags': 56, 'height1': 3575, 'height2': 4019, 'long': 5958, 'otherTriangles': 314, 'short': 6315, 'sites': 92768}

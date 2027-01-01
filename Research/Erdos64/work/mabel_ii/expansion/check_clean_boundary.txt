@@ -1,0 +1,13 @@
+arithmetic 311150
+atlas 80
+cut 12206
+extra 18487
+groups 9147
+heavy 1975
+large 90
+partial 5061
+positive 1616
+regions 22103
+roots 1225
+rows 323
+stars 69669

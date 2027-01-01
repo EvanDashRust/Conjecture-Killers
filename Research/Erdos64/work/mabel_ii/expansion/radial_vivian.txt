@@ -1,0 +1,15 @@
+Commit 2aecaa89e4b484338410a10fb93d8075d47c7c0d
+Pass 782 matches archived output
+Pass 783 matches archived output
+Pass 784 matches archived output
+Pass 785 matches archived output
+Pass 791 matches archived output
+Pass 792 matches archived output
+primary complete=True states=6174 expanded=6174 winner=None steps=2548613 accepted=11510 joinPairs=19056051 countRejects=18609217 strongJoins=4934 starNew=2214 joinNew=3959
+depths settled=True iterations=16 maxInterior=18
+Verified fixed-point inequalities for every recorded star and join
+physical checked=6174 records=2069379 maxOrder=24
+deficit-four cases=8470 winner=None
+literal stars candidates=2548613 accepted=11510 records=1579697
+literal joins joins=4934 records=2171454
+independent joins pairs=19056051 countRejects=18609217 orbits=6379 accepted=4577 rejected=1802 records=2032367 maxOrder=23

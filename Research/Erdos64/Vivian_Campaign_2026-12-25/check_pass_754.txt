@@ -1,0 +1,1 @@
+{"even":219,"odd":281,"conflicts":281,"desc":200,"splits":19,"constructedSplit":19,"ancestorShift":19,"parityClose":0,"comparisons":121784010,"scope":"finite periodic-track crossing controls, not an unrestricted graph census"}

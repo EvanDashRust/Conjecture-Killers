@@ -1,0 +1,4 @@
+closed repeat 312
+distinct extremes 3528
+shift bounds 2080
+weighted intervals 153546

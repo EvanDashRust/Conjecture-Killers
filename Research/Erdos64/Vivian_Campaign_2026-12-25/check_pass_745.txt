@@ -1,0 +1,1 @@
+{"overlaps":3000,"components":3864,"forestBounds":3864,"smallNonrobust":23,"openNonrobust":8067,"pathTransfers":3840,"trim":4126,"collisionTwo":65,"collisionWitness":1,"scope":"synthetic substitutions and exposure identities; no proof replay of deep sources"}

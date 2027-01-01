@@ -1,0 +1,1 @@
+PASS: 160 physical route/pentagon layouts; 4096 maximal five-label matching controls; exact short-odd-cycle packing and excess-sensitive certificates.

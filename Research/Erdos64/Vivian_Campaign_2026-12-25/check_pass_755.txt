@@ -1,0 +1,1 @@
+{"transversals":11046,"repaired":464,"periodic":277974,"shiftEdges":550537,"unresolved":1777,"triples":30000,"crossings":19290,"constant":10710,"scope":"synthetic finite partition and crossing controls, not a graph-order census"}

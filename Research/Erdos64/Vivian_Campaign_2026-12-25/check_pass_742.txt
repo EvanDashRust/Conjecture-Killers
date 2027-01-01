@@ -1,0 +1,1 @@
+{"residue":714,"repeat":76709,"mixed":726,"margins":120,"cuts":5100,"deletion":168,"scope":"synthetic only; Mabel's written inputs not independently certified"}

@@ -1,0 +1,1 @@
+{"graphs":500,"rings":2,"pairs":4,"shores":7,"ledger":1000,"tax":1000}

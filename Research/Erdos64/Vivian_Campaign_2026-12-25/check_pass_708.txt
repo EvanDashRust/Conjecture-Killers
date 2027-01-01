@@ -1,0 +1,3 @@
+Pass 708 deterministic hosted JavaScript controls
+{"trials":310,"inactiveEdges":1125,"inactiveInterior":1046,"segmentBlocks":79,"cutVertices":2687,"stripChecks":363,"midpointChecks":201,"haloStripChecks":363,"forcedInactive":70,"arith":5000}
+Generic graph geometry and arithmetic; not a dyadic-free census or Lean proof.

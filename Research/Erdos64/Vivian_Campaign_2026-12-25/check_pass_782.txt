@@ -1,0 +1,6 @@
+Dominator pair disjoint geodesic tests: 32827
+Dominator subtree geodesic prefix tests: 221615
+Inward closure checks: 37491
+Root-free parent-group merge equivalences: 12725
+Integer sumset tests: 10000
+Small odd cyclic independent shift-set tests: 2654

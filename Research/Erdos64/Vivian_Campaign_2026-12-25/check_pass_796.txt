@@ -1,0 +1,36 @@
+Pass 796 deterministic literal root and local carving controls; native Dot run Jan 1 UTC.
+{
+  "screens": [
+    {
+      "triple": false,
+      "calls": 1145,
+      "attempts": 3400,
+      "reject": 2256,
+      "full": 0
+    },
+    {
+      "triple": true,
+      "calls": 14,
+      "attempts": 105,
+      "reject": 92,
+      "full": 0
+    }
+  ],
+  "stats": {
+    "fixtures": 1601,
+    "triangles": 1057,
+    "long": 5948,
+    "deep": 3433,
+    "baseEdges": 50324,
+    "cutChecks": 49651,
+    "localQuotients": 51252,
+    "atomPairs": 1841,
+    "refinements": 13180,
+    "rootTriple": 35,
+    "rootNoTriple": 1566,
+    "isolatedLong": 2873,
+    "maxCut": 5,
+    "maxLocal": 5
+  }
+}
+The all-scale exclusive resource and slot debit arguments are analytic; no new independent full carving closure or Lean proof.

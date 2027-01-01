@@ -1,0 +1,3 @@
+Pass 716 deterministic hosted JavaScript controls
+{"menus":4000,"gapWitnesses":613,"marginTests":5000,"cycles":100,"chainVisits":166,"outsidePortionChecks":100}
+Generic graph geometry and arithmetic; not a dyadic-free census or Lean proof.

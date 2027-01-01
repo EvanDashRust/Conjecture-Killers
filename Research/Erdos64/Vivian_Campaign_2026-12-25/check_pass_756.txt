@@ -1,0 +1,1 @@
+{"seq":12000,"admiss":4952,"constant":4538,"near":414,"cross":7048,"slot":3000,"scope":"synthetic pair sequences and slot-budget arithmetic only"}

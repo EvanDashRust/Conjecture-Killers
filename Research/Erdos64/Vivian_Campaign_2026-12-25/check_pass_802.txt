@@ -57,5 +57,31 @@
       "equal": true
     }
   },
-  "widthSevenIndependentReplay": "Running; separate full-bank literal replay not yet complete."
+  "widthSevenIndependentReplay": {
+    "complete": true,
+    "stats": {
+      "pairs": 1326006,
+      "cuts": 5286931,
+      "subsetReject": 77729952,
+      "nodes": 12047008,
+      "assignments": 382592,
+      "duplicates": 334996,
+      "traced": 47596,
+      "accepted": 38919,
+      "missing": 0
+    },
+    "patterns": 15180703,
+    "tablePatterns": 22283,
+    "tables": 34,
+    "productions": 12977,
+    "wanted": 12977,
+    "equal": true
+  },
+  "widthSevenEarlierDirectLiteralPrefix": {
+    "cursor": 155,
+    "found": 5685,
+    "missing": 0,
+    "patternVisits": 9515375,
+    "capped": true
+  }
 }

@@ -1,0 +1,1 @@
+{"hosts":910,"trees":312,"treeContacts":652,"intervalRecords":3125,"medianNodes":1630,"sideChecks":42,"nestedSkipped":129}

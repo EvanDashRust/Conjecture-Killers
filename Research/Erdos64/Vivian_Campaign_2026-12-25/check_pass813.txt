@@ -1,0 +1,4 @@
+Pass 813 native deterministic JS replay, 2027-01-01.
+Replay: node check_pass813.js
+{"hosts":420,"hostVertices":27572,"Wsites":24236,"blocks":8700,"terminalPairs":2100,"positiveGaps":1837,"cutSites":11169,"longContactPairs":1837,"exteriorComponents":1837,"cycleSites":34022,"activationCuts":7348,"minimaxReturns":1837,"altitudeChecks":1837}
+Synthetic 2-connected geometry only; minimum depth, altitude and exposure checks; no dyadic-free graph census or formal proof certification.

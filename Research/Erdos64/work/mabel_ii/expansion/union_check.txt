@@ -1,0 +1,8 @@
+crossing covers 1400
+endpoint necessity tests 12372
+external matched labels 1062
+minimal two-cell examples 4
+passing configurations 70
+seed interval advances 2970
+smaller full graphs 1409
+two assigned covers 966

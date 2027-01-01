@@ -1,0 +1,69 @@
+# Long private paths leaving every compact expander
+
+1 January 2027 UTC. This is a lower test on an induced bounded-rate expander inside the ambient graph, even when the expander itself has a **positive fraction of degree losses**. The physical paths are paid in a neighborhood of that expander. No expansion lower bound is assumed for the ambient graph.
+
+## 1. Statement and proof route
+
+Let G be simple, dyadic-free and 2-connected at order \(n\le2N\) for the numerical one-defect comparison strictly below N. Suppose \(d(G)\le1\) sites have degree below three. Let X be induced in G, of order h, with \(\alpha(X)\ge\epsilon_0>0\) fixed, and \(L=\lceil\log_2(2h)\rceil\). For large h put
+\[
+                               r=\lfloor h/L^{200}\rfloor .
+\]
+Then at least \(c_{\epsilon_0}h\) vertex-disjoint paths of order at least \(c_{\epsilon_0}r\) exist in \(G-X\), each starting next to a different vertex of X. In particular they lie inside \(B_r^G(X)\). With the [uniform path exponent](radial_uniform_all.md#1-statement-and-order-convention) \(\delta>0\), put \(p=1/(1-\delta)\). Then
+\[
+                        n\gtrsim_{\epsilon_0}
+                           h\,r^p\gtrsim h^{1+p}/L^{200p}.       \tag{1}
+\]
+If several such neighborhoods at the same scale are disjoint their individual bills add, up to a fixed constant. The path construction itself uses only strict local comparisons and the geometric, modular and arithmetic ingredients specified below.
+
+Use [the compact outside-passage rules](expander_compact_offers.md#1-statement) at h, giving an actual P in X, exceptional sites Z containing \(X-P\), and a bounded s with an odd factor. Its genuine 3-connected skeleton T has bag size \(\Omega_{\epsilon_0}(h)\) by [the physical centroid argument](expander_physical_bags.md#2-bags-with-physical-masses). Each P link has opening of order at most \(m_0=2\lceil4/\epsilon_0\rceil\) including its internal hanging groups. Here an **opening** excludes the two poles. Write \(g=s/\gcd(s,2)\). The rule for transits is divisibility by g and a common residue modulo s. Every T link has nonempty opening since a direct edge is impossible at \(g\ge3\). The argument will produce a power spoke on any link with neither an expensive private approach nor a forbidden external correction.
+
+## 2. The long paths and the remaining openings
+
+Remove from the reference set P all the first groups attached **at T anchors**, calling the resulting set \(P^*\). It still contains all the link openings, including the parts hanging at their internal sites. Take the components W of \(G-(V(P^*)\cup Z)\), keeping their actual contacts on \(P^*\). A site of P in W belongs to a first group at an anchor, and W has that anchor as an actual \(P^*\) contact. For a T edge f denote its poles by a,b and its opening by \(O_f\). In this paragraph only use W with an edge into \(O_f\). Call W private at f if its only \(P^*\) contacts lie in \(O_f\cup\{a,b\}\). Private components used in this way at different links are different. Their only possible X sites lie in first groups at the two poles of f.
+
+There are two ways a link f can pay a long path.
+
+* In a private W there is a simple path starting at the W end of an incidence into \(O_f\), entirely in W and of order at least r.
+* At some incidence from a site of \(O_f\) into a nonprivate W there is no approach of length at most r starting with this edge and continuing through W to a \(P^*\) contact outside \(O_f\cup\{a,b\}\).
+
+In the second case choose a shortest such approach without the cost restriction, which exists by connectivity. For every paying f keep one such witness and the first \(\lfloor r/3\rfloor\) sites in W. These prefixes are disjoint. For the second type, if two prefixes from different f met, their union with the two initial incidences would give an approach between their different openings of length at most \(2\lfloor r/3\rfloor\). After erasing repetitions the prescribed first edge remains, since the first \(P^*\) site is not visited again. This contradicts the choice. Private prefixes do not meet any of the other types. Their distinct initial neighbors in the openings are private as well. Among the retained sites at most \(m_0\) lie in P: a first group at a third pole would give a route to that pole by spending at most \(m_0\) further edges, contrary to the second test, and is impossible in the private case. The two possible first groups at a,b together have order at most \(m_0\). Thus even after requiring the final paths to lie outside X, a longest consecutive outside portion has order \(\gtrsim_{\epsilon_0} r\). Its first site has a neighbor in P, the preceding site on the prefix or the original entry site, with these neighbors different across the list. Hence it suffices to show that a matching of paying edges of size \(\Omega(h)\) exists.
+
+On every other link f take its entire region in P with poles, and adjoin all its private W with all incidences into this region. Call the enlarged graph \(J_f\). These graphs are disjoint off their common poles. Every simple path in each has length at most \(4(m_0+3)r\). Indeed every private W has maximum path length at most \(2r\), by reaching a proposed longest path from one prescribed neighbor of \(O_f\) at its first hit and taking the longer half. There are at most \(m_0+2\) sites of the P region on the proposed path. Splitting at those visits proves the bound. No physical order estimate by this length is being made. Set aside the links with \(J_f\) of order at least \(N/4\); there are only \(O(1)\) since their openings are private and \(n\le2N\). Set aside any with an original low site internally at a cost of at most one more. All subsequent link comparisons then have strict order, including a temporary folded site and one identification.
+
+## 3. Which vertices can see a different opening
+
+Let K be the union of all simple a,b paths in \(J_f\), with their edges. Every such path is a test of [rule 1](expander_compact_offers.md#1-statement) using a single suppressed link and first groups at its poles. Its internal P visits lie in \(O_f\) or those two first groups, and the rest lie entirely off \(P\cup Z\). The rule gives congruence of all its lengths modulo s, and divisibility by g. This K is a through core in the sense of [the zero-position spoke lemma](expander_zero_spoke.md#1-data); the completion by the pole edge is 2-connected. Components outside K attach to one of its sites. To check this, two different contacts on a through graph have vertex-disjoint approaches from the two poles to those contacts in some order, by the completed graph or directly by the two-path criterion through the contacts. In the completion a use of the added pole edge is impossible since each pole is itself a source. A passage through the off-core component would then be on an a,b path. Discard any attached parts at the poles.
+
+Flag an internal site of K if it has a direct incidence to a nonprivate W, or a part hanging at that site in \(J_f\) has such an incidence. An actual edge to a nonprivate W can only leave from a P site in \(O_f\). We claim that on any a,b passage, each internal site i from which one can approach a flag in K off this passage has position divisible by g, measured from a. This includes a flag at the site itself.
+
+To see this, join i to the actual external incidence, continuing inside the nonprivate W to a \(P^*\) site outside \(O_f\cup\{a,b\}\) at cost at most r from that incidence, by §2. All sites on the approach before entering W are in \(J_f\), off the passage except at i, with the designated hanging part used if necessary. If this joining path enters a first group at an anchor other than a,b, stop at the first such entry and instead end at that anchor within its group. This costs at most \(m_0\) further edges. The resulting path uses first groups at only a,b and possibly its terminal anchor. That anchor is outside the two original poles. Otherwise the path ends either at such an anchor directly or at an internal site of a different opening \(O_{f'}\).
+
+At a different anchor take the two possible a-side and b-side starts of the f passage. Both are usable. At an internal site of a different link take a through passage of that link in P reaching the site or its joint, with the short hanging approach if needed. The resulting joining path meets these two passages just at the two indicated stations. In fact it stays in the chosen private parts of \(J_f\) until taking the nonprivate excursion, and stops at the first outside contact with \(P^*\). The second opening is disjoint from both its private interior parts and the joining W. All four end choices except for at most one are usable by [the finite four-choice test](../two_links.md#1-a-finite-four-choice-theorem), counting a repeated starting vertex as unusable. In either case there is a fixed other start with **both** f starts usable. Suppressing the extra first groups at anchors does not change the test: the remaining anchor connections persist and carry the same giant off a bounded number of sites.
+
+Each test is a simple path with open sites in P only in the allowed openings and groups, and with cost at most \(D r\) by the path bound on \(J_f\) and the bounded size of the other opening. In particular the direction comparison uses the same off-passage approach for either start. Let l be the length of the chosen a,b passage. Subtract its two corrected test values, both zero by rule 1. This gives
+\[
+                  2i-l-\phi(a)+\phi(b)=0\bmod s .
+\]
+But \(l=\phi(a)+\phi(b)\bmod s,\ 2\phi(a)=0\). Therefore \(2i=0\bmod s\), which proves the flag rule.
+
+## 4. The remaining power spokes and the one-site exception
+
+At every unflagged bivalent of K use its direct edge to Z if available, or a part hanging at that site with a label edge to Z. Such a decoration exists. The site is full counting Z and its attached components, since its unflagged status excludes every nonprivate contact, and no original low site was retained internally. If a nonempty attached component there did not see Z, all its own sites would be full in the attachment with its joint. Pruning the joint if a leaf gives a one-defect contradiction at the strict component order. Every retained decoration has all its internal sites full counting its actual incidences to Z; different ones are private.
+
+Fold the Z ends of these decorations to a single auxiliary site, keeping the through graph and one chosen decoration per unflagged bivalent. A duplicate or a new dyadic gives a power-length path between two distinct physical Z sites. A same-label return would already violate dyadic exclusion in G. For every such path its open part lies in \(J_f\), so its length is \(O_{\epsilon_0}(r)\). On a matching of failed f these paths are disjoint off Z, even if an open part meets a pole. At a fixed power the projection on Z is simple by doubling and dyadic-free by true lifts. Its order \(|Z|=O(h/L^7)=o(N)\), so it has at most \(2|Z|\) edges by strict comparison. The ends of a maximal matching therefore cover all failed f at cost \(O(|Z|L)=o(h)\) anchors. Original low and large-order exceptions from §2 cost \(O(1)\) more.
+
+Every remaining unpaid link passes the [zero-position spoke test](expander_zero_spoke.md#1-data). The fold only has to be full at the sites stated there. Obtain a power w with \(2^{\nu_2(s)}\mid 2w\) and an arm to a specific site \(z\in Z\), on a chosen through passage, with the actual final incidence restored. Record
+\[
+                        (z,\ w\bmod s,\ \phi(a)+i\bmod s),
+\]
+where i is its station position from the chosen end a. Once again reversing the direction of the underlying passage negates the corrected position, using its price congruence.
+
+If the same record occurs on two links, take opposite signs with different usable starting ends by the four-choice theorem. Those arms and prefixes give a simple path between the two starting anchors with corrected price \(2w\bmod s\), meeting Z only at the shared endpoint of the two arms. Each enlarged region is private outside its poles, including any assigned first-group sites. These paths therefore use only the two indicated P openings and at most the first groups of their poles within P. All their prices fit \(D r\). The corrected price agrees with arbitrarily large powers modulo s, by the two-part qualification and periodicity at the odd part. This contradicts [the one-site rule](expander_compact_offers.md#1-statement). Thus only \(O_{\epsilon_0}(|Z|)=o(h)\) more unpaid links occur.
+
+Taking the paid members of a maximal matching and all the other charged anchor covers leaves no edge of T. More precisely if a maximum matching of the paying links had size \(o(h)\), its endpoints together with the preceding exceptions and both ends of the remaining unpaid links would be an \(o(h)\)-site vertex cover of T, inconsistent with its bag size. In fact there is a matching of size \(\Omega_{\epsilon_0}(h)\). The prefixes of §2 prove the disjoint path assertion.
+
+Apply the uniform path estimate to these disjoint paths in the original 2-connected G. At \(j\gtrsim h\) such paths, \(jr\ll n(j/n)^\delta\), giving (1). At several disjoint neighborhoods take their paths together before applying the same inequality. No minimum-order comparison on a graph augmented by formal links was made.
+
+## 5. Controls
+
+Run `python -B expander_compact_checks.py` with NetworkX. The [script](expander_compact_checks.py) computes the small matching table of the [spoke lemma](expander_zero_spoke.md), tests 86 possible missing positions at the first four scales, checks 790,272 three-orientation tests and 585 additive subgroups, and verifies disjoint witness prefixes in 17 shared components. [Receipt](expander_compact_checks.txt). The tests do not certify the entire protected-access proof.

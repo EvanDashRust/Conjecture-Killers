@@ -4,6 +4,12 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## New tests to try first
+
+* Try to force the [whole-cell matching test](matching_union.md#4-bounded-contacts-and-large-numbers-of-cells) or the [overlapping-carrier test](shared_fractional_cells.md). For a proposed small-boundary tiling check [essential endpoints](port_exhaustion.md) and [price overlap](price_overlap.md). A single unusually small union suffices to stop an iteration, so record every coefficient decrease.
+* For the large receiver use [the middle bound](central_gap.md) and [ordinary savings checks](central_gap_check.txt) after [Vivian 830–832](https://github.com/EvanDashRust/Conjecture-Killers/tree/f7c34335/Research/Erdos64/Vivian_Campaign_2026-12-25). Use a true longest path and assign one intermediate label to each discarded component in §4. For a prescribed cycle read [the disjoint approaches](radial_packet_returns.md), [the price version](radial_near_arms.md) and [the longest-cycle return](shared_longest_rail.md). The latter requires hubs outside the cycle.
+* To bound loss at actual junctions read [variable arms](shared_variable_roots.md) before [the total charge](shared_tree_joints.md). For compact expanding subgraphs use [stabilization](expander_compact_offers.md), [universal zero stations](expander_zero_spoke.md) and [outside approaches](expander_outside_arms.md). The case where necessary volume is much larger than the square of the contact count remains the target.
+
 ## Opposing jaw restart
 
 1. Seek a lower witness in [the new fixed-slope family](opposing_blocks.md). Check [the original selector](ambient_extremal.md) and [block-ratio §5](block_ratio.md#5-a-smaller-search-scale-for-the-ambient-side) first. Only the actual degrees in the selected induced block enter d. The family charges membership in another selected boundary separately. The size improvement uses [a fixed donor on any sublist](serial_neighborhood.md), [guarded detour](radial_uniform_detour.md) and the [contact count](expander_bank_return.md). The unconditional ceiling is still open.

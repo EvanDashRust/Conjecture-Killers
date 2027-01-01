@@ -1,0 +1,7 @@
+collision_bounds 600
+crossed_identities 448
+disjoint_spans 8769
+interval_updates 271
+on_cycle_images 3511
+radius_reductions 10782
+simple_routes 1344

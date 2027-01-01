@@ -1,0 +1,11 @@
+Atlas through seven sites and ten edges, plus targeted synthetic fixtures
+core checks 3574
+flow augmentations 1863
+flow reversals 170
+networks 942
+off-cycle hub pairs 188
+on-cycle hub pairs 221
+physical fan arms 2316
+residual frontier tests 10415
+simultaneous lifted arcs 8652
+All checks passed

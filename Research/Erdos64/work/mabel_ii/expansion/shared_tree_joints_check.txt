@@ -1,0 +1,6 @@
+arms 1816
+blocks 1044
+cells 11411
+covered_marks 45424
+geodesic_segments 12469
+private_components 7119

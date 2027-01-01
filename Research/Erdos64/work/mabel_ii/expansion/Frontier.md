@@ -4,6 +4,20 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## The opposing jaw, second selection
+
+[Matching across physical cuts](matching_union.md) now allows a second minimization over **unions of whole regions**. The outside expansion survives rounding a cut back to these regions by a constant factor. A vertex in the chosen cut cover is paid for only once, even when its edges reach many regions. The low count in the restored induced graph is at most the cut price plus the original low count. [Fractional carriers](shared_fractional_cells.md) permit overlapping tests and give a separate repeatable induction with explicit coefficient decay.
+
+For pieces of order comparable to T and a bounded number of inside contacts, a crossing matching larger than \(k^{1-\gamma}\) on each union of k pieces up to \(k\asymp T^{(1-a)/(a-\gamma)}\) suffices, provided there are at least this many pieces. This is the [small-union test](matching_union.md#4-bounded-contacts-and-large-numbers-of-cells). It would give the required induced block directly. There is no such lower bound yet for the general partition. With s sites outside a disjoint ordinary two-terminal covering, [the finite deletion test](port_exhaustion.md) leaves one ring or at most \(6s\) strings, with no degree bound. On a string, the intervals from [largest gap to maximum price](price_overlap.md) of sufficiently costly positions have bounded overlap, even without comparing the maxima to one another.
+
+For [Broken Chain through Pass 832](https://github.com/EvanDashRust/Conjecture-Killers/tree/f7c34335/Research/Erdos64/Vivian_Campaign_2026-12-25), the new [middle-contact and saving bound](central_gap.md) gives
+\[
+                   \boxed{P\le2a+11(P-b)+e}
+\]
+for every pair of consecutive terminal prices \(a<b\) in a 2-connected receiver of order strictly below N with at most \(e\le1\) extra bivalents. P is the true maximum. This is independent of the uniform path powers. In particular the top gap costs \(P\le2a+e\). Other gaps may still have a large upper tail. [Checks](central_gap_check.txt) reproduce the individual geometric tests.
+
+[Adjustable returns](radial_packet_returns.md) and [short approaches](radial_near_arms.md) apply to specified real cycles. In the [large-arm case](shared_large_arms.md), [a top interval](shared_longest_rail.md) follows for a longest cycle with sufficiently many arms to off-cycle labels. Shared sites on the reference cycle are a separate issue. [Outside arms](expander_outside_arms.md) restrict even induced expanders with large damage. The [shared-boundary charge with joints](shared_tree_joints.md) works also for disconnected physical tests, with a logarithmic loss. These are separate lower tests. No unrestricted matching or order conclusion is claimed.
+
 ## The opposing jaw
 
 **The target is one induced region.** The [fixed-slope selection](opposing_blocks.md#3-a-fixed-slope-for-a-bounded-ratio) gives many such 2-connected blocks K, measuring d **in K**. Take \(0<\gamma<a<1/2,\ J>(1-\gamma)/(a-\gamma),\ \gamma(J-1)<1,\ n\ge4\lceil R^J\rceil\) at a 2-connected minimum. At the ordinary cutvertex use a lobe order for n. For large R we get

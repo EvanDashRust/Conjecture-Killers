@@ -1,0 +1,10 @@
+M 1 maximum compatible pairs 0
+M 2 maximum compatible pairs 0
+M 4 maximum compatible pairs 2
+M 8 maximum compatible pairs 9
+M 16 maximum compatible pairs 22
+M 32 maximum compatible pairs 46
+Spoke tests {'trials': 2577124, 'missing positions': 86}
+Corrected phases {'three choices': 790272, 'large power returns': 1265}
+Stable subgroup tests {'adaptive offers': 2284, 'subgroups': 585}
+Outside distance tests {'private prefixes': 204, 'shared components': 17}

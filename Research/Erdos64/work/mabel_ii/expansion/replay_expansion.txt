@@ -85,6 +85,13 @@ expander_terminal_checks PASS
 shared_tree_contacts_check PASS
 shared_tree_carriers_check PASS
 radial_return_check PASS
+central_gap_check PASS
+union_check PASS
+radial_packet_check PASS
+expander_compact_checks PASS
+shared_fractional_cells_check PASS
+shared_tree_joints_check PASS
+shared_longest_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 89 failed 0
+Replays 96 failed 0

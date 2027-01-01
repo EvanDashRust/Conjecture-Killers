@@ -1,0 +1,1 @@
+{"covers":1200,"sites":221620,"robust":10847,"highHub":370,"maxRadius":15,"scope":"synthetic distance covers only; not a replay of bounded-radius input"}

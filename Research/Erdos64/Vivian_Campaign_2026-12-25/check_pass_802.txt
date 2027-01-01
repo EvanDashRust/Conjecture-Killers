@@ -1,0 +1,61 @@
+{
+  "primary": {
+    "states": 1628,
+    "complete": true,
+    "cursor": 1628,
+    "stats": {
+      "pairs": 1326006,
+      "cuts": 5286931,
+      "attempts": 47596,
+      "accepted": 38919,
+      "nodes": 12047008,
+      "prunes": 44480196,
+      "duplicates": 334996
+    },
+    "productions": 12977,
+    "by": {
+      "3": {
+        "states": 1,
+        "max": 1
+      },
+      "4": {
+        "states": 2,
+        "max": 2
+      },
+      "5": {
+        "states": 7,
+        "max": 15
+      },
+      "6": {
+        "states": 89,
+        "max": 18
+      },
+      "7": {
+        "states": 1529,
+        "max": 19
+      }
+    },
+    "uniqueOrders": true
+  },
+  "widthSixRegression": {
+    "states": 90,
+    "productions": 297,
+    "exactKeysAndProductions": true,
+    "independentLiteral": {
+      "stats": {
+        "pairs": 4095,
+        "cuts": 15477,
+        "subsetReject": 150170,
+        "nodes": 110023,
+        "assignments": 8859,
+        "duplicates": 7214,
+        "traced": 1645,
+        "accepted": 1529,
+        "missing": 0
+      },
+      "patterns": 299283,
+      "equal": true
+    }
+  },
+  "widthSevenIndependentReplay": "Running; separate full-bank literal replay not yet complete."
+}

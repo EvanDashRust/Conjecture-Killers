@@ -1,0 +1,3 @@
+Pass 699 — deterministic hosted JavaScript geometry controls
+{"cases":280,"slots":945,"blockChecks":128,"chainChecks":489,"activeChains":101,"activeWithoutBridge":12,"inactiveChains":388,"parityBasisChecks":3871,"cutChecks":71,"portChecks":1046,"dfsChecks":1356,"legalDeletes":81,"cutPathChecks":1225,"radialChecks":1213,"mixedChecks":280}
+All checks passed; 81 legal deletion countercontrols show why the owner bound needs actual minimality. Synthetic examples may contain dyadic cycles. This is not an exhaustive proof or Lean replay.

@@ -1,0 +1,22 @@
+// Synthetic geometry controls for Pass 826. Exact linkage signatures, not a census.
+'use strict';
+let seed=8262027;
+const rnd=n=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed%n};
+function assert(ok,msg){if(!ok)throw Error(msg)}
+function adj(n,es){let a=Array.from({length:n},()=>new Set());for(const [u,v] of es)if(u!==v){a[u].add(v);a[v].add(u)}return a}
+function clean(a,B,u,v){let out=[];function go(p,seen){let x=p.at(-1);for(const y of a[x])if(!seen.has(y)){if(y===v){out.push([...p,y]);continue}if(B.has(y))continue;seen.add(y);p.push(y);go(p,seen);p.pop();seen.delete(y)}}go([u],new Set([u]));return out}
+function records(n,es,b){let a=adj(n,es),B=new Set(Array.from({length:b},(_,i)=>i)),paths=[];for(let u=0;u<b;u++)for(let v=u+1;v<b;v++)for(const p of clean(a,B,u,v)){let mask=0;for(const x of p.slice(1,-1))mask|=1<<(x-b);paths.push({u,v,mask,tag:u+':'+v+':'+(p.length-1)})}
+if(paths.length>80)return null;
+let family=new Set([""]),deg=Array(b).fill(0),tags=[];
+function dfs(i,used){for(let j=i;j<paths.length;j++){let p=paths[j];if((used&p.mask)||deg[p.u]>=2||deg[p.v]>=2)continue;deg[p.u]++;deg[p.v]++;tags.push(p.tag);family.add(tags.slice().sort().join('|'));if(tags.length<b)dfs(j+1,used|p.mask);tags.pop();deg[p.u]--;deg[p.v]--;}}
+dfs(0,0);return {full:[...family].sort().join(';'),singles:[...new Set(paths.map(p=>p.tag))].sort().join(';'),npaths:paths.length};}
+function cross(n,b,inside,outside){let colored=Array.from({length:n+2},()=>[]);for(const [es,flag] of [[inside,1],[outside.map(([u,v])=>[u<b?u:n+u-b,v<b?v:n+v-b]),2]])for(const [u,v] of es){colored[u].push([v,flag]);colored[v].push([u,flag]);}let lengths=new Set();for(let s=0;s<colored.length;s++){function dfs(x,vis,len,flags){for(const [y,f] of colored[x]){if(y===s&&len>=3){if((flags|f)===3)lengths.add(len);continue}if(y<=s||vis.has(y))continue;vis.add(y);dfs(y,vis,len+1,flags|f);vis.delete(y)}}dfs(s,new Set([s]),1,0)}return [...lengths].sort((x,y)=>x-y).join(',')}
+let groups=0,signatures=0,exactReplacementPairs=0,crossChecks=0,individualMenusInsufficient=0,recordsMax=0;
+for(let b=2;b<=4;b++){let seen=new Map(),sing=new Map();for(let t=0;t<1000;t++){let n=b+1+rnd(5),es=[];for(let i=b+1;i<n;i++)es.push([i,b+rnd(i-b)]);for(let i=0;i<b;i++){es.push([i,b+rnd(n-b)]);for(let j=b;j<n;j++)if(rnd(100)<17&&!es.some(([u,v])=>u===i&&v===j))es.push([i,j])}
+for(let i=b;i<n;i++)for(let j=i+1;j<n;j++)if(rnd(100)<13&&!es.some(([u,v])=>(u===i&&v===j)||(u===j&&v===i)))es.push([i,j]);let rec=records(n,es,b);if(!rec)continue;groups++;recordsMax=Math.max(recordsMax,rec.npaths);let known=seen.get(rec.full);if(known){exactReplacementPairs++;for(let q=0;q<3;q++){let out=[];for(let i=0;i<b+2;i++)for(let j=i+1;j<b+2;j++)if(rnd(100)<32)out.push([i,j]);assert(cross(n,b,es,out)===cross(known.n,b,known.es,out),'crossing cycle lengths mismatch');crossChecks++;}}else{seen.set(rec.full,{n,es});signatures++}let old=sing.get(rec.singles);if(old!==undefined&&old!==rec.full)individualMenusInsufficient++;else if(old===undefined)sing.set(rec.singles,rec.full);}}
+let metricSets=0;
+for(let m=5;m<=16;m++)for(let K=1;3*K<m;K++)for(let mask=1;mask<(1<<m);mask++){let B=[];for(let i=0;i<m;i++)if(mask>>i&1)B.push(i);if(B.length<2)continue;let ok=true;for(let x of B)for(let y of B)if(Math.min(Math.abs(x-y),m-Math.abs(x-y))>K)ok=false;if(!ok)continue;metricSets++;assert(B.some(x=>B.every(y=>(m+y-x)%m<=K)),'circular arc containment failed');}
+function connected(a,skip){let x=a.findIndex((_,i)=>i!==skip),seen=new Set([x]),q=[x];for(let i=0;i<q.length;i++)for(let y of a[q[i]])if(y!==skip&&!seen.has(y)){seen.add(y);q.push(y)}return seen.size===a.length-(skip<0?0:1)}
+let biconnected=0,fanTests=0;
+for(let t=0;t<600;t++){let b=3+rnd(5),n=b+1+rnd(6),es=[];for(let i=0;i<b;i++)es.push([i,(i+1)%b]);for(let i=b+1;i<n;i++)es.push([i,b+rnd(i-b)]);for(let i=0;i<b;i++)if(rnd(100)<70)es.push([i,b+rnd(n-b)]);for(let i=0;i<b;i++)for(let j=b;j<n;j++)if(rnd(100)<18)es.push([i,j]);for(let i=b;i<n;i++)for(let j=i+1;j<n;j++)if(rnd(100)<20)es.push([i,j]);let a=adj(n,es);if(!connected(a,-1)||a.some((_,i)=>!connected(a,i)))continue;biconnected++;let B=new Set(Array.from({length:b},(_,i)=>i));for(let u of B)if([...a[u]].some(v=>v>=b))for(let f=b;f<n;f++){fanTests++;assert([...B].some(v=>v!==u&&clean(a,B,u,v).some(p=>p.includes(f))),'clean prescribed-vertex passage missing')}}
+console.log(JSON.stringify({groups,signatures,exactReplacementPairs,crossChecks,individualMenusInsufficient,recordsMax,metricSets,biconnected,fanTests}));

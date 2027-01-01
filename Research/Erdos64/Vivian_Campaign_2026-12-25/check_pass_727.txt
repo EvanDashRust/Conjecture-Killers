@@ -1,0 +1,1 @@
+PASS: 128 actual route layouts; 4096 joint high-P matched budgets; 4096 triangle-specific triple-matching controls; exact 2148X-6c_R-1086E_R-1059E_W >= 1341u-311931b.

@@ -1,0 +1,3 @@
+Pass 701 — deterministic hosted JavaScript optional-detour controls
+{"fixtures":120,"candidates":1066,"direct":402,"straddle":418,"small":246,"dirtyLoss":7,"largeLoss":70,"selected":1020,"unfolds":246,"greedyChecks":120,"conflictChecks":176,"optionalLifts":120,"arith":3859,"intervalChecks":24408,"actualBand":1,"protected":284}
+All checks passed, including one literal 1024-cycle assembled from protected banks on two length-430 BFS branches. These synthetic fixtures may contain dyadics; this verifies local geometry and arithmetic, not an unrestricted proof or Lean replay.

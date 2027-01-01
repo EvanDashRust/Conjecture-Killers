@@ -1,8 +1,10 @@
 # Operation Vise · frontier on 1 January 2027 UTC
 
-**Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart77.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
+**Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart78.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
 
 ## Decision sheet
+
+* **Growth and the surviving radius-six case.** [Restart 78](ViseRestart78.md) combines a near-quadratic bound on the number of [disjoint small balls](thin_balls.md) at either minimum with the independent progress on radius six. At the sole possible minimum of row five, [the joint test](sixth_fan.md) leaves eleven arrangements. A [forced region](sole_destination.md) has only one exit destination and [all through paths to its horizontal boundary](short_boundary.md) have length at most five. The row remains open.
 
 * **Spheres and mixed turns.** [Restart 77](ViseRestart77.md) gives a bound of \(\exp(C r^3)\) for the order of [any path in a distance sphere](radius_height.md), without a comparison minimum. At radius six a five-site outer path [forces one minimum pattern](sixth_bank.md) and a degree-four vertex meeting two triangles. This leaves arbitrary degrees and the shorter rows open. In the different setting of turn-interval pricing, [two parity exceptions](two_turn_table.md) force every combination of turns on nearly spanning families and [an exact radical](two_turn_radical.md).
 

@@ -1,0 +1,4 @@
+Pass 819 native deterministic JS replay, 2027-01-01.
+Replay: node check_pass819.js
+{"rings":120,"blocks":568,"reassemblies":120,"cycleVisits":59908,"singletonDefects":60,"arithmeticCases":15000,"largeOrderCases":7458}
+Synthetic physical ring geometry and exact symbolic price/order slack; no dyadic-free graph census or formal proof certificate.

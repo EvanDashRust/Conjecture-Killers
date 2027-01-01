@@ -1,0 +1,1 @@
+{"trees":1800,"classes":18418,"chains":405660,"midpoints":1588,"exponents":251}

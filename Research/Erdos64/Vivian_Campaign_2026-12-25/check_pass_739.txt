@@ -1,0 +1,3 @@
+Pocket geometry: 3633 eligible connected donors, 15876 disjoint-donor pairs; 1388 nested, 14488 separated. 510 actual chain paths, 4590 independently chosen arcs.
+Expansion slope 589, regeneration arithmetic 589, closure inverse 589 checks passed.
+All deterministic controls passed; no graph census or end-to-end proof of the imported terminal theorem.

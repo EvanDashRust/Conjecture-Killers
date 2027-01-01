@@ -1,0 +1,3 @@
+Pass 704 — deterministic hosted JavaScript transverse tube and fresh radial block controls
+{"fixtures":140,"tubeChecks":140,"branchVisits":325,"chains":751,"zones":536,"tails":751,"bigZones":150,"activationChecks":15237,"delayedZones":536,"cheapPivots":413,"spanChecks":140,"arithmetic":5000,"midpointTubes":140,"batchArithmetic":4874}
+All checks passed. Synthetic graphs may contain dyadics; checks are of actual geometry and algebra, not the analytic theorem inputs or a Lean/exhaustive proof.

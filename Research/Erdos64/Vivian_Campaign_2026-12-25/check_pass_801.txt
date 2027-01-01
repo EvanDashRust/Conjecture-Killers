@@ -1,0 +1,1 @@
+{"hosts":620,"vertices":31103,"slabs":7790,"cuts":7170,"cutEdges":132201,"cutCoverSites":51929,"maxK":8,"maxEdgeLoad":120,"maxCoverLoad":28,"maxDegree":121,"blocks":14908,"bridges":14578,"rounds":5393,"paths":4112,"pathSites":16311,"blockSegments":2461,"discardedSites":4905,"coverCrossings":33514,"descendantChecks":26332,"finalComponents":9357,"hubFixtures":124}

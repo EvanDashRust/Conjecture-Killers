@@ -1,0 +1,1 @@
+{"half":8000,"quarter":4000,"desc":2350,"cycles":9650,"forward":9031,"reverse":619,"comparisons":4018634,"nodes":6270111,"binary":7231,"scope":"synthetic periodic-track controls, actual cycle reconstructions, no graph-order census"}

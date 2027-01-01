@@ -1,0 +1,25 @@
+Palette 5/9/10, k >= 2, G=8, A candidates 5,9,10,17,18,19,20,21, calls 244, exhausted memo states 205
+Palette 17/18/19/20/21, k >= 3, G=19, A candidates 9,10,17,18,19,20,21,33,34,35,36,37,38,39,40,41,42, calls 4985, exhausted memo states 4716
+Palette 5/9/10/17/18/19/20/21, k >= 3, G=19, A candidates 9,10,17,18,19,20,21,33,34,35,36,37,38,39,40,41,42, calls 30026, exhausted memo states 28738
+Parallel 17/17: candidates 20, multiplicity 4, extra 1, F-degree 5
+Parallel 17/18: candidates 16, multiplicity 3, extra 1, F-degree 6
+Parallel 17/19: candidates 8, multiplicity 2, extra 1, F-degree 5
+Parallel 17/20: candidates 6, multiplicity 2, extra 1, F-degree 6
+Parallel 17/21: candidates 0, multiplicity 1, extra 0, F-degree 6
+Parallel 18/18: candidates 13, multiplicity 2, extra 1, F-degree 7
+Parallel 18/19: candidates 6, multiplicity 2, extra 1, F-degree 6
+Parallel 18/20: candidates 9, multiplicity 2, extra 1, F-degree 7
+Parallel 18/21: candidates 0, multiplicity 1, extra 0, F-degree 7
+Parallel 19/19: candidates 0, multiplicity 1, extra 0, F-degree 4
+Parallel 19/20: candidates 0, multiplicity 1, extra 0, F-degree 5
+Parallel 19/21: candidates 0, multiplicity 1, extra 0, F-degree 6
+Parallel 20/20: candidates 0, multiplicity 1, extra 0, F-degree 6
+Parallel 20/21: candidates 0, multiplicity 1, extra 0, F-degree 7
+Parallel 21/21: candidates 0, multiplicity 1, extra 0, F-degree 8
+15 exact contact caps and all rational probability/weight controls passed.
+Port sets rooted at 0, L=17: 560
+Port sets rooted at 0, L=18: 136
+Port sets rooted at 0, L=19: 153
+Port sets rooted at 0, L=20: 171
+Port sets rooted at 0, L=21: 190
+1210 port sets; 6 sharper 19/20/21 weights; all controls passed.

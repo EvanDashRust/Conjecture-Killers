@@ -1,0 +1,5 @@
+Actual idom jump/multiple-parent equivalence: 28447
+Shallow-LCA equivalence: 75873
+Individual synthetic run charges: 48349
+Exact summed weighted ledger checks: 5781
+Absolute four-per-shallow-block charges: 5781

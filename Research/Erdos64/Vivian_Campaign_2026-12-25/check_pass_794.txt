@@ -1,0 +1,22 @@
+Pass 794 deterministic native geometry controls, Jan 1 UTC.
+{
+  "hosts": 357,
+  "regions": 1247,
+  "vertices": 23618,
+  "marks": 10034,
+  "hull": 18785,
+  "bank": 19129,
+  "paths": 6149,
+  "trimmedPaths": 4447,
+  "blockSegments": 4346,
+  "discardedSites": 9886,
+  "blocks": 9490,
+  "special": 5703,
+  "chains": 386,
+  "multiChains": 130,
+  "chainBlocks": 3531,
+  "bypasses": 130,
+  "interiorStars": 6710,
+  "families": 357
+}
+Fixtures are not asserted dyadic-free. Prior all-scale/signed/width inputs not independently rerun by these structural tests.

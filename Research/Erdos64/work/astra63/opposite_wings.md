@@ -24,8 +24,7 @@ If the two maxima sum to nine or ten this contains 32. The pair was arbitrary, p
 
 Within one \(H_x\) use depth measured from x, with x at zero and every mark at three. This equals three minus height. Every edge is on a simple x-to-mark path by [the edge coverage proof](short_boundary.md#4-every-edge-is-involved), which used only the full boundary property and thus applies to each of the four sources. When \(m_x=3\), no horizontal edge is possible, since every such path is shortest.
 
-Depth-one vertices have just the root above them. Each depth-two site has a unique parent since two would make a square with x. Every depth-three site is a mark, since any path covering an incidence at it must finish there. Suppose one has two different parents P and Q. The parents have different parents themselves by square exclusion. Q has at least two children since it has degree at least three, a unique parent, no horizontal edge and no outside exit at depth two.
- Follow the root path to P, go through the shared child to Q, and take a different child of Q. This is a simple five-edge path to a mark, impossible. Thus every site other than x has a unique parent and \(H_x\) is a tree. Every vertex at depth one or two has at least two children. Every leaf needs at least two distinct horizontal exits for its full degree.
+Depth-one vertices have just the root above them. Each depth-two site has a unique parent since two would make a square with x. Every depth-three site is a mark, since any path covering an incidence at it must finish there. Suppose one has two different parents P and Q. The parents have different parents themselves by square exclusion. Q has at least two children since it has degree at least three, a unique parent, no horizontal edge and no outside exit at depth two. Follow the root path to P, go through the shared child to Q, and take a different child of Q. This is a simple five-edge path to a mark, impossible. Thus every site other than x has a unique parent and \(H_x\) is a tree. Every vertex at depth one or two has at least two children. Every leaf needs at least two distinct horizontal exits for its full degree.
 
 If all \(m_x\le4\), every simple x-to-mark path is nondecreasing in depth with at most one horizontal edge. Indeed an upward step would require at least five edges in total. In particular every horizontal edge occurs as the sole horizontal step of some such path.
 
@@ -50,3 +49,25 @@ Indeed any two disjoint paths from different groups give a 16-cycle. The ascents
 Nor can two disjoint ascending paths from the same group exist. Take a path of any different nonempty group. If it misses both, use it with either one. Otherwise follow it up to its first contact with their union, then take the suffix of the path met. This gives a path from the other group disjoint from the untouched one. The argument includes a first contact at the initial site. By directed vertex Menger, allowing cuts at either end, absence of two disjoint paths implies a single common vertex. All paths here take strictly increasing heights. In the tree case the cut cannot be at height zero since each leaf has two different outside neighbors.
 
 This is a restriction on actual first hits and simultaneous resources. It does not force that common vertex to be the original height-four parent or identify the old endpoints of two different branches.
+
+## 5. Only heights three and four survive in the tree case
+
+In the depth-three tree of §2 fix v as in §3. Every common vertex in §4 has height at least three. Moreover, if a common vertex has height three then **each leaf has a forced height-two site for all its exits and ascents**, and these sites are different for sibling leaves.
+
+To see this, take two different exit edges whose inside ends have tree distance \(d\in\{0,2,4\}\). Take arbitrary admissible ascents from their exterior ends. If their first common vertex has height h, the two initial pieces up to that vertex together with the exit edges and tree path form a simple cycle of length
+\[
+                           d+2+2h .
+\]
+The ascents avoid the entire descending part. In case d is zero the two exterior ends are distinct by simplicity. Consequently the forbidden first meetings among heights zero through four include
+
+| Inside relation | Forbidden h |
+|---|---|
+| Same leaf | 1, 3 |
+| Different siblings | 0, 2 |
+| Different child groups | 1 |
+
+Height zero cannot be common to everything since one leaf has two distinct neighbors. A common site at height one would give a first meeting at one between different child groups by choosing distinct exterior ends, again possible by the two exits per leaf.
+
+Suppose a common site has height two. Any two paths from sibling leaves must then first meet at one. Fix one path from a sibling. All exits of the other leaf must therefore rise through its height-one vertex. Two different exits of that leaf give a square. This excludes height two.
+
+Finally suppose a common site has height three. For two distinct exits of one leaf the first meeting must occur at height two, since zero is impossible and one and three are forbidden. Comparing choices with a fixed path from a different exit shows that the height-two vertex is forced for the leaf, even as the paths vary. If two siblings had the same forced vertex, the preceding height-two argument using just those siblings would give a square. This proves the assertion. No fixed choice of simultaneous ascending parents is needed for this local cycle test.

@@ -12,4 +12,8 @@ The [exploratory solver](sixth_fork.cpp) adds lower bounds from exposed paths, h
 
 ## Next attack
 
-In the five-versus-three case start from the forced four or more leaves and eight or more exits under a depth-one site. Separate according to the height of their common vertex. Compare the short cycles closed below that vertex with the exterior degree demands above it. For maxima at most four, use the prohibition of any upward step on every covered path to classify horizontal edges. Do not assume a constant final edge across different parent assignments. The surviving arrangements are still 1, 4, 15, 18 and 35.
+In the five-versus-three case start from the forced four or more leaves and eight or more exits under a depth-one site. [Section 5](opposite_wings.md#5-only-heights-three-and-four-survive-in-the-tree-case) now leaves only heights three and four. At three every leaf has its own forced height-two site distinct from those of its siblings. Compare the short cycles closed below that vertex with the exterior degree demands above it. For maxima at most four, use the prohibition of any upward step on every covered path to classify horizontal edges. Do not assume a constant final edge across different parent assignments. The surviving arrangements are still 1, 4, 15, 18 and 35.
+
+## Late integration
+
+The verification fetch for ad373a66 brought main to 11270586. [Vivian Pass 696](https://github.com/EvanDashRust/Conjecture-Killers/blob/11270586/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-696.md) localizes the thin-ball cost to the activation radius of actual bypasses. It reports conditional growth with exponent 8/7 up to a logarithm and a cumulative estimate (13) for disjoint thin intervals. These claims need a separate audit. The activation scale remains variable. No new absolute circumference ceiling or numerical floor follows here. Her reference to eleven open entries predates the six closures at restart 79.

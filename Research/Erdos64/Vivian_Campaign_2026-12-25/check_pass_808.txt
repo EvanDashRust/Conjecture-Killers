@@ -1,0 +1,1 @@
+{"hosts":337,"vertices":61842,"balls":337,"ballSites":17928,"exposure":1401,"blocks":5301,"chains":328,"chainBlocks":3859,"active":6,"delayed":322,"activeBlocks":45,"delayedBlocks":3814,"physicalCycles":6,"openPathSites":3714,"actualBypasses":328,"adaptiveGap":4525}

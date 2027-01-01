@@ -1,0 +1,4 @@
+Pass 812 native deterministic JS replay, 2027-01-01.
+Replay: node check_pass812.js
+{"hosts":420,"hostVertices":27572,"Wsites":24236,"blocks":8700,"terminalPairs":2100,"positiveGaps":1837,"cutSites":11169,"longContactPairs":1837,"exteriorComponents":1837,"cycleSites":34022,"activationCuts":7348}
+Synthetic 2-connected host geometry only; no dyadic-free claim, graph census, or independent proof of finite-test inputs.

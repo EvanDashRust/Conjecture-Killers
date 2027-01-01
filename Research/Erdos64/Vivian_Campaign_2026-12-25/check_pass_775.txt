@@ -1,0 +1,5 @@
+near-chord group inequality through 10000 and exact d4 group 4
+binary translate-bank differences 2016 maximum shift 973674 block K 1048576
+large-scale chord/intercell coefficient 0.043671875 threshold 0.047619047619047616
+boundary coefficient 5.518948590313946e-10
+PASS

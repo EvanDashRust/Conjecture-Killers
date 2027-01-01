@@ -1,0 +1,1 @@
+{"heights":11,"differenceMasks":474917,"quartetCycles":13,"maxHeight":20,"randomBanks":300,"bankRecords":6480,"siblingPathComponents":868,"siblingCycleComponents":5212,"physicalSites":69004,"affineBanks":150,"affineOrbits":4934,"affineC8":4374,"affineC16":560}

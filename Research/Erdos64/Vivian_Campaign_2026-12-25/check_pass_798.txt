@@ -1,0 +1,26 @@
+Pass 798 deterministic corridor geometry controls Jan 1 UTC.
+{
+  "hosts": 322,
+  "vertices": 24722,
+  "treeEdges": 48478,
+  "badCuts": 7656,
+  "noncubic": 5850,
+  "extraMarks": 323,
+  "offBranches": 12728,
+  "offLeaves": 18872,
+  "maxOff": 45,
+  "special": 14363,
+  "corridors": 390,
+  "corridorSites": 9442,
+  "exposure": 826,
+  "removed": 16106,
+  "bags": 9421,
+  "width": 2,
+  "descents": 237,
+  "paths": 237,
+  "pathSites": 8616,
+  "components": 237
+}
+Special strip probe (inconclusive, stopped at state cap): {"limit":7,"cursor":688,"states":35005,"joins":1685013,"accepted":140913,"uniqueTransitions":71976,"cycle":null,"stop":true}
+Random strip probe (inconclusive): {"trials":4000,"attempts":838140,"longest":6,"cycle":null}
+No exhaustive special-strip state claim.

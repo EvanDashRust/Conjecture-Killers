@@ -1,0 +1,3 @@
+Pass 705 — deterministic hosted JavaScript activation union and private halo controls
+{"depthFixtures":240,"unionChecks":1320,"averages":240,"haloFixtures":80,"longSegments":320,"haloSites":41837,"variableWidths":80,"disjointChecks":320,"cutoffChecks":320,"closureFixtures":180,"closureComps":548,"activeSegments":1098,"gapChecks":548,"parityStates":3304,"inverseChecks":5000}
+All checks passed. Synthetic graphs may contain dyadics; these validate finite isolation, gap and parity accounting, not an unrestricted proof or Lean replay.

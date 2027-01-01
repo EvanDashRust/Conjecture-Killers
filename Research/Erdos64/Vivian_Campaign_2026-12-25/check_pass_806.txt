@@ -1,0 +1,1 @@
+{"hosts":499,"vertices":51003,"blocks":15048,"usedBlocks":7012,"paths":7012,"pathSites":14024,"oldLows":24960,"syntheticMarks":109,"marks":33263,"keptNodes":54712,"branchDegree":54579,"usedLowOccurrences":21570,"chainHosts":350,"chainRegions":2850,"chainBlocks":13408,"chainPathSites":10558}

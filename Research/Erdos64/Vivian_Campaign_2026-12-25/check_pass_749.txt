@@ -1,0 +1,1 @@
+{"partitions":203,"motifs":72,"marked":15401,"leafChecks":59616,"radiusOne":22,"overlapChecks":3000,"scope":"finite marked-pattern and arithmetic controls only; not an unrestricted counterexample census"}

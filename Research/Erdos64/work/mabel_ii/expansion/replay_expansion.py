@@ -16,7 +16,10 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "shared_components_check","check_minimum_support","expander_quotient_checks",
       "radial_five_check","radial_filtration_check","shared_turns_check",
       "check_signed_power","expander_binary_checks","radial_marked_check",
-      "shared_pairing_check","shared_cut_returns_check","shared_escape_check","expander_switch_checks"]
+      "shared_pairing_check","shared_cut_returns_check","shared_escape_check","expander_switch_checks",
+      "check_bonds","check_price_batches","check_gap_support",
+      "radial_labels_check","radial_hex_check","radial_cells_check","radial_cells_audit",
+      "shared_activation_check","shared_private_check","shared_rotations_check","shared_transfer_check"]
 
 
 def run(script):

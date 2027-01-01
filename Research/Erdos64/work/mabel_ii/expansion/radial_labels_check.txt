@@ -1,0 +1,10 @@
+activated_menus 6
+boundary_rows 61
+coefficient 10553628875759765625000000
+label_pair_tests 942
+one_clean 342
+overlap_tests 78
+raw_rows 1002
+special_rows 4
+to_label 393
+to_mark 261

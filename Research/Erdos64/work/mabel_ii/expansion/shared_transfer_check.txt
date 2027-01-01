@@ -1,0 +1,5 @@
+all cycles follow full passages 779
+first hits 1250
+physical subgraphs 180
+physical theta cycles 10000
+Two direct first hits, optional central visit and independent arms passed

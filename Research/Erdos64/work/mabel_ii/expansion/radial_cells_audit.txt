@@ -1,0 +1,4 @@
+children 7161
+completed_lists 6008
+matrices 402
+terminal_bijections 1156

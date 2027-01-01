@@ -30,7 +30,7 @@ def compatible(a, b):
     return all(x + y not in FORBIDDEN for x in a for y in b)
 
 
-def local_rows():
+def local_rows(ignore_paths=False):
     for kind in ("pentagon", "theta", "chord"):
         g = nx.Graph()
         if kind == "pentagon":
@@ -74,7 +74,7 @@ def local_rows():
                         if any(u in high and v in high for u, v in K.edges):
                             continue
                         M = {v for v in K if base[v] == 2 and v not in S}
-                        if any(prices(K, u, v) & FORBIDDEN for u, v in combinations(M, 2)):
+                        if not ignore_paths and any(prices(K, u, v) & FORBIDDEN for u, v in combinations(M, 2)):
                             continue
                         R = {u: frozenset().union(*(prices(K, u, x) for x in M)) for u in S}
                         P = {frozenset((u, v)): prices(K, u, v) for u, v in combinations(S, 2)}

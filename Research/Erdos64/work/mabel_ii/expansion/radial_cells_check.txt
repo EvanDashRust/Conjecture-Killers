@@ -1,0 +1,16 @@
+adjustable_profiles 14
+bank 13
+blocked_cells 4
+blocked_ports 12
+calls_3 245
+calls_5 1881
+calls_6 5038
+groups_2 105
+groups_3 560
+max_order 20
+max_radius 7
+one_adjustable 38
+parallel_matchings 59208
+terminals_3 32
+terminals_5 332
+terminals_6 792

@@ -1,0 +1,1 @@
+Price batches {'adaptive residue trials': 78, 'batch extractions': 200, 'chosen optional switches': 1668, 'scale bands': 910, 'signed-growth steps': 966, 'stable pairs': 1175, 'sumset cases': 43434, 'threshold formulas': 5, 'zero groups': 3127}

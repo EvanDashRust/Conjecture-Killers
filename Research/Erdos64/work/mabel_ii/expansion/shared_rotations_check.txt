@@ -1,0 +1,8 @@
+height 2 order 126 spokes 4 cycle lengths [3, 44, 45, 46, 47, 48, 76, 77, 78, 79, 80]
+height 3 order 282 spokes 8 cycle lengths [3, 44, 45, 46, 47, 48, 76, 77, 78, 79, 80, 108, 109, 110, 111, 112]
+height 4 order 594 spokes 16 cycle lengths [3, 44, 45, 46, 47, 48, 76, 77, 78, 79, 80, 108, 109, 110, 111, 112, 140, 141, 142, 143, 144]
+extensions 236
+forced first hits 611
+independent gate masks 276
+single endpoint masks 276
+Forced inclusions and all designated tree-cut masks passed

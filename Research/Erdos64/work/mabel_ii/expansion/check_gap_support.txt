@@ -1,0 +1,1 @@
+Gap support {'adjacent': 241, 'class forests': 459, 'coarse paths': 947, 'cycle anchors 1': 122, 'cycle anchors 2': 266, 'cycle anchors 3': 1025, 'exit tests': 62946, 'graphs': 157, 'heavy links': 1587, 'separate': 230, 'subdivisions': 157}

@@ -1,0 +1,7 @@
+Two-label control, actual length counts [(3, 16), (10, 120), (11, 240), (12, 120)]
+32 independent realizations over 8 pairs, exclusive first-hub packing number 1
+both cuts nonempty 224
+extended paths to first cut 126
+tests 1076
+verified last cuts 239
+Directed starting set, both return cores and full-star inheritance passed

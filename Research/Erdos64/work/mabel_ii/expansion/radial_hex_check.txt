@@ -1,0 +1,6 @@
+balanced_3 32
+balanced_4 128
+junction_final 0
+junction_first 1
+larger_hex_controls 16368
+literal_candidates 159

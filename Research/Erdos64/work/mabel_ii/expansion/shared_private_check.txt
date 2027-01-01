@@ -1,0 +1,2 @@
+{'colored splits': 1990, 'separate terminal pairs': 37108}
+Block contraction, separated terminals and tree-degree charge passed

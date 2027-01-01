@@ -24,6 +24,17 @@ shared_pairing_check PASS
 shared_cut_returns_check PASS
 shared_escape_check PASS
 expander_switch_checks PASS
+check_bonds PASS
+check_price_batches PASS
+check_gap_support PASS
+radial_labels_check PASS
+radial_hex_check PASS
+radial_cells_check PASS
+radial_cells_audit PASS
+shared_activation_check PASS
+shared_private_check PASS
+shared_rotations_check PASS
+shared_transfer_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 28 failed 0
+Replays 39 failed 0

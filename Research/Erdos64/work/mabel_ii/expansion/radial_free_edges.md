@@ -61,6 +61,8 @@ Every site in \(U-(D\cup Y)\) keeps its entire star in H. In particular for its 
 
 ## 5. Distinct labels
 
+[The explicit matching proof](radial_labels.md) now gives an evaluated coefficient at every order. The earlier conclusion here uses the finite boundary program independently.
+
 Use the [boundary certificate](../../astra63/boundary_certificate.md#result) at \(1/70\), sparsity parameter 2, and denote its computable outputs by C,k. At an ordinary order-then-edge minimum G with \(n>2k-1\), for every region A one has
 \[
                  |A|\le C\big(|\partial_G A|+\tau(F[A])\big)

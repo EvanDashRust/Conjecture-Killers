@@ -1,0 +1,1 @@
+All layer cuts {'bonds': 8549, 'graphs': 538, 'laminar tests': 760, 'pairs': 45602, 'roots': 3677, 'series classes': 5762, 'small bonds': 4585, 'two-contact sides': 1758}

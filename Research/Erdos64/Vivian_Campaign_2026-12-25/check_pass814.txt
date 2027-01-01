@@ -1,0 +1,4 @@
+Pass 814 native deterministic JS replay, 2027-01-01.
+Replay: node check_pass814.js
+{"hosts":420,"hostVertices":22116,"Wsites":18683,"blocks":8125,"terminalPairs":2100,"positiveGaps":1673,"cutSites":8475,"longContactPairs":1673,"exteriorComponents":1673,"cycleSites":31043,"activationCuts":6692,"separatorPairs":37621,"defectFreeInteriors":37621,"threeConnectedHosts":400,"threeConnectedRegions":3200,"threeConnectedBlocks":6026}
+Synthetic physical separation and local block-count tests only; no dyadic-free or formal certification claim.

@@ -1,0 +1,1 @@
+{"cuts":28392,"ratios":162,"hub":240,"forests":2358,"scope":"synthetic controls; not a counterexample census or verification of Mabel inputs"}

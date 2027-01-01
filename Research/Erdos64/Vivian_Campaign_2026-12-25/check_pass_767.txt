@@ -1,0 +1,4 @@
+holey two-shift connectivity controls 2560
+disjoint-window total mismatch controls 2560
+dense residue segment checks 537234 power-grid capture checks 10000
+PASS

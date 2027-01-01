@@ -1,0 +1,4 @@
+Pass 818 native deterministic JS replay, 2027-01-01.
+Replay: node check_pass818.js
+{"hosts":330,"rootPairs":2080,"gaps":1871,"minimalLocks":1871,"unlockedNeighbors":2015,"physicalCycles":2015,"cutoffLocks":6282,"deficitChecks":8153}
+Synthetic actual path-lock geometry; no dyadic-free graph census, finite additive theorem proof, or formal proof certification.

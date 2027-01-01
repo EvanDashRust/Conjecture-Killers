@@ -1,0 +1,13 @@
+charged kernel losses = 112
+cuts inspected = 3330
+disconnected-source fixtures = 950
+disjoint climbed edges = 44200
+exceptions at disconnected sources = 1214
+individual clock exposures = 4614
+local references = 19
+rank filtration tests = 3658
+retained bases at selected horizons = 12026
+shared-label components = 478
+source-free disjoint branches = 1393
+staggered sphere counts = 1301
+PASS local activation and disjoint layer controls. No asymptotic verification.

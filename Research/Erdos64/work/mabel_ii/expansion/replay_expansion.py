@@ -30,7 +30,8 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "check_ratio_frames","expander_ear_checks","expander_projection_checks",
       "expander_visit_checks","radial_uniform_burst_check","radial_uniform_depth_check",
       "radial_uniform_detour_check","shared_label_check","shared_mark_rate_check",
-      "shared_weighted_check"]
+      "shared_weighted_check","expander_growth_checks","radial_uniform_components_check",
+      "radial_uniform_gap_check","shared_gap_checks"]
 
 
 def run(script):

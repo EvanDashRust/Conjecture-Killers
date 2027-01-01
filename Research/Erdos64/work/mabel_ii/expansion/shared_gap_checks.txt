@@ -1,0 +1,9 @@
+different_label_paths 2013
+gap_graphs 180
+monochromatic_cycles 624
+multiple_contact_folds 404
+opposite_sphere_folds 435
+opposite_sphere_prices 909
+preserved_switches 18079
+shared_label_cycles 815
+PASS. Mixed rank, geometry and portal substitutions only.

@@ -1,0 +1,4 @@
+Ancestral support {'new ears': 420, 'ancestral pair identities': 1400, 'both on retired parts': 23, 'smaller return graph': 1400}
+Deleted-site tests {'separate common returns': 120, 'single physical cycles': 16, 'shared pole cycles': 8}
+Repeated projection {'paid route changes': 13950, 'two lifts': 250}
+Fixed-exponent margins {'middle': 32725, 'upper': 33106, 'complete ladders': 191}

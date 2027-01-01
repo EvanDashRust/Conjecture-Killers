@@ -1,10 +1,10 @@
 # Paying for a bounded ratio of low sites on a large block
 
-1 January 2027 UTC. This is a transfer for the [new expansion rates](expander_seven_fifteenths.md). Its additional fixed-parameter input is [the bounded-price logical region theorem](../../astra63/marked_slot_loss.md), only with a constant price cap and no interval tests above it. We specify that reliance separately from the finite-test upper rate, which needs no such input. The additional fixed-modulus comparison can use [two parity runs](../../astra63/terminal_runs.md) even if a uniform ordinary multiplicative margin is unavailable. Long paths in the working groups require no estimate in this version. The [alternative using prescribed sites](shared_mark_groups.md#5-application-to-a-bounded-stable-modulus) keeps §§2–3 and replaces §4 without the fixed-cap marked theorem. Its needed shore threshold also follows from the [computable leaf score](shared_mark_scores.md#3-actual-open-shores).
+1 January 2027 UTC. This is a transfer for the [new expansion rates](expander_half.md). Its additional fixed-parameter input is [the bounded-price logical region theorem](../../astra63/marked_slot_loss.md), only with a constant price cap and no interval tests above it. We specify that reliance separately from the finite-test upper rate, which needs no such input. The additional fixed-modulus comparison can use [two parity runs](../../astra63/terminal_runs.md) even if a uniform ordinary multiplicative margin is unavailable. Long paths in the working groups require no estimate in this version. The [alternative using prescribed sites](shared_mark_groups.md#5-application-to-a-bounded-stable-modulus) keeps §§2–3 and replaces §4 without the fixed-cap marked theorem. Its needed shore threshold also follows from the [computable leaf score](shared_mark_scores.md#3-actual-open-shores).
 
 ## 1. Result
 
-Let N be a numerical cutoff, finite or infinite, with no nonempty simple dyadic-free graph of minimum degree two or more and at most one bivalent of order strictly below N. Let X be simple dyadic-free of order \(2\le u\le2N\) with d low sites, meaning vertices of degree below three. Take any fixed \(0<a<7/15\) and constants \(c,\beta>0\). At \(u\to\infty\) assume X has a 2-connected block of order \(\ge\beta u\), \(d=o(u)\), and a vertex expansion lower bound \(\alpha\ge c u^{-a}\). Then under the stated inputs,
+Let N be a numerical cutoff, finite or infinite, with no nonempty simple dyadic-free graph of minimum degree two or more and at most one bivalent of order strictly below N. Let X be simple dyadic-free of order \(2\le u\le2N\) with d low sites, meaning vertices of degree below three. Take any fixed \(0<a<1/2\) and constants \(c,\beta>0\). At \(u\to\infty\) assume X has a 2-connected block of order \(\ge\beta u\), \(d=o(u)\), and a vertex expansion lower bound \(\alpha\ge c u^{-a}\). Then under the stated inputs,
 \[
               \boxed{d/(\alpha u)\longrightarrow\infty.}           \tag{1}
 \]
@@ -16,7 +16,7 @@ To check the constant, use the N-free two-site test of [terminal runs](../../ast
 
 ## 2. What the arithmetic gives when the mark ratio is bounded
 
-First suppose X itself 2-connected. Suppose (1) fails, so \(d\le C\alpha u\) on a subsequence. By the [explicit estimate](expander_finite.md), \(\alpha\to0\). Write \(t=\lceil1/\alpha\rceil,\ k=u/t,\ L=\lceil\log_2(2u)\rceil\). Thus \(d=O(k)\). For \(t<u^{1/4}\) one can use the [original transfer](../third_escape.md) with \(t^3L^4=o(u)\), making the comparisons of §4 below also at \(u=2N\). Otherwise use the [trial construction](four_ninths.md#4-physical-return-budget-and-comparison) and [the weighted activations](expander_seven_fifteenths.md) with a fixed exponent between \(\max(a,6/13)\) and \(7/15\), at \(t\le C' u^a\). We recall exactly what is used.
+First suppose X itself 2-connected. Suppose (1) fails, so \(d\le C\alpha u\) on a subsequence. By the [explicit estimate](expander_finite.md), \(\alpha\to0\). Write \(t=\lceil1/\alpha\rceil,\ k=u/t,\ L=\lceil\log_2(2u)\rceil\). Thus \(d=O(k)\). For \(t<u^{1/4}\) one can use the [original transfer](../third_escape.md) with \(t^3L^4=o(u)\), making the comparisons of §4 below also at \(u=2N\). Otherwise use the [trial construction](four_ninths.md#4-physical-return-budget-and-comparison) and [the growing cycle proof](expander_half.md) with a fixed exponent between \(\max(a,6/13)\) and \(1/2\), at \(t\le C' u^a\). We recall exactly what is used.
 
 All working graphs have at least \(u-o(u)\) sites and expansion at least \(1/(4t)\), with \(q=O(fL^2)\) explicit deletions Q, \(qL=o(k)\), \(O(tq)=o(u)\) implicit losses U and at most \(q/3\) surviving sites seeing U. The stable modulus H has an odd factor by the preliminary cycle range. The construction accepts an initial closing path through ordinary suppressed parts of at most two groups and possibly one additional exterior vertex, between different usable anchors. Its length is \(O(t)\). As in [the initial-contacts proof](expander_two_fifths.md#2-choosing-the-integer-and-the-first-contacts), put the closing path into the reservation before installing arithmetic. After forbidding the used exterior label the previously-used-label count increases by at most one. The verified [budget](four_ninths.md#4-physical-return-budget-and-comparison) accommodates this and the \(O(t)\) ordinary losses. With the closing path only, all target lengths in \([2M_0,M_1]\) in the correct residue are available as genuine cycles. For the bounded-H tests one may select the power after the closing path, since \(M_1/M_0=L^2\to\infty\). In the optional phase for unbounded H choose the dyadic first as there.
 
@@ -48,14 +48,14 @@ For a 2-connected block of order at least \(\beta u\) the [sole-joint argument](
 
 ## 5. A smaller search scale for the ambient side
 
-Use the [ambient selection](ambient_extremal.md) in an ordinary minimum. Fix \(0<\gamma<a<7/15\), \(\lambda\ge8\). Take any inclusion-minimal nonempty U of size \(u\le n/2\) with \(|\partial_G U|\le u^{1-\gamma}/\lambda\), if one exists. Then
+Use the [ambient selection](ambient_extremal.md) in an ordinary minimum. Fix \(0<\gamma<a<1/2\), \(\lambda\ge8\). Take any inclusion-minimal nonempty U of size \(u\le n/2\) with \(|\partial_G U|\le u^{1-\gamma}/\lambda\), if one exists. Then
 \[
                    u=O_{a,\gamma}(\lambda^{1/(a-\gamma)}),\qquad
                    u=o(\lambda^{1/(a-\gamma)})\quad(\lambda\to\infty).
 \]
 Indeed otherwise on a sequence with u growing, \(\theta=u^{-\gamma}/\lambda\ge c u^{-a}\) so \(u\theta\to\infty\) and \(\theta\to0\). By [the hinge calculation](ambient_extremal.md#2-an-almost-spanning-genuine-block) the closure \(G[U\cup\partial_G U]\) has an induced 2-connected block on \(u-o(u)\) sites, with internal expansion at least \((2^\gamma-1)\theta/12\) and at most \(2u\theta\) low sites. This contradicts (1). The argument does not require the open side to be connected. When \(u\theta\) stays bounded one has \(u=O(\lambda^{1/(1-\gamma)})\) directly. That case can still have a small genuine separator.
 
-For any fixed \(0<b<7/15\) take a slightly larger a, and put \(\lambda=n^{b-\gamma}\) for \(0<\gamma<b\). The [upper estimate](expander_seven_fifteenths.md) gives a qualifying side at sufficiently large n. One gets
+For any fixed \(0<b<1/2\) take a slightly larger a, and put \(\lambda=n^{b-\gamma}\) for \(0<\gamma<b\). The [upper estimate](expander_half.md) gives a qualifying side at sufficiently large n. One gets
 \[
            n^{(b-\gamma)/(1-\gamma)}
            \ \le\ u\ \le\ o(n^{(b-\gamma)/(a-\gamma)}).

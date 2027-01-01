@@ -66,6 +66,10 @@ radial_uniform_detour_check PASS
 shared_label_check PASS
 shared_mark_rate_check PASS
 shared_weighted_check PASS
+expander_growth_checks PASS
+radial_uniform_components_check PASS
+radial_uniform_gap_check PASS
+shared_gap_checks PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 70 failed 0
+Replays 74 failed 0

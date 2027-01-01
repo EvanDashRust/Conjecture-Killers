@@ -1,0 +1,1 @@
+PASS: 192 real path layouts; 4096 multigraph maximal-matching budgets; 18521 square-free 4x4 bipartite controls, 7025 path-free; exact 324X >= 194u - 37422b.

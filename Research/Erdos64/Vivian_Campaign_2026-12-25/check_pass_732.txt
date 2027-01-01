@@ -1,0 +1,1 @@
+PASS: 4105 dyadic triangle bad/good counts; 131835 pentagon forbidden-band cases; 8199 homogeneous dyadic pentagon lifts; 10 actual fifteen-site port paths; 4096 forest port controls; 3940 partial packing arithmetic cases.

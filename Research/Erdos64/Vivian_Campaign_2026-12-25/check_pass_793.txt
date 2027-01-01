@@ -1,0 +1,59 @@
+Pass 793 deterministic native run Jan 1 UTC.
+{
+  "profiles": 896,
+  "byType": [
+    512,
+    384
+  ],
+  "compatibleEdges": 69120,
+  "rootSeeds": [
+    {
+      "seed": "0,8,16",
+      "candidates": 72,
+      "counts": [
+        0,
+        1,
+        72,
+        960,
+        1024,
+        0,
+        0
+      ],
+      "bad5": 0,
+      "good5": 0
+    },
+    {
+      "seed": "0,2,8",
+      "candidates": 264,
+      "counts": [
+        0,
+        1,
+        264,
+        11328,
+        110592,
+        20480,
+        0
+      ],
+      "bad5": 20480,
+      "good5": 0
+    }
+  ],
+  "twoBranch": {
+    "seed": "0,2,8",
+    "candidates": 56,
+    "counts": [
+      0,
+      1,
+      56,
+      0,
+      0,
+      0,
+      0
+    ],
+    "bad5": 0,
+    "good5": 0
+  },
+  "tripleCache": 3200
+}
+Example literal witness: {"five":[[0,2,8],[0,3,12],[4,6,16],[8,20,22],[12,20,23]],"witness":{"len":16,"stars":[[0,2,8],[0,3,12],[8,20,22]],"paths":[[24,11,25],[22,10,4,1,0,3,9,20,42],[30]]}}
+Separate literal old-path insertion replay: three-U seed counts at sizes 1..5 = 1,72,480,256,0; two-U seed = 1,264,9856,69120,0. No search cap. Compact checker requires only pair/triple tree routes.

@@ -1,0 +1,4 @@
+Pass 810 native deterministic JS control, 2027-01-01 20:02 UTC.
+Replay: node check_pass810.js (or any ordinary compatible JavaScript runtime).
+{"hosts":1200,"even":5898,"circuits":5918,"exactCycles":3512,"exactFree":550,"allNegative":836,"halls":892,"positiveMulti":57}
+Abstract weighted quotient tests only; no graph census, formal verification, or physical realization assertion.

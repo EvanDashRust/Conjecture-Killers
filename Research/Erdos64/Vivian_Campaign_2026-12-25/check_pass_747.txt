@@ -1,0 +1,1 @@
+{"bad":38,"good":11962,"chains":1200,"loss":1200,"inherit":23139,"overlap":13228,"farPairs":104279,"balls":18487,"scope":"synthetic cut arithmetic and metric separation, not a replay of the conditional expander input"}

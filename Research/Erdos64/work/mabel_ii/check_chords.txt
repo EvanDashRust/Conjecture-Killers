@@ -1,0 +1,4 @@
+Four-rung simple lifts with all independent lengths 9920
+Words checked 349440 surviving 4192 needing two deletions 700
+Inversion and independent closing tests {'blocks': 82238, 'left': 28119, 'lifts': 61854, 'max_blocks': 18, 'multiple': 4313, 'right': 54119, 'shared': 24419}
+Exact shortcut sweeps 4000

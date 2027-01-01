@@ -1,0 +1,8 @@
+actual fixed sums 80000
+all reduction intervals 157147
+reverse arithmetic 14400
+signed and carried checks 21108
+simultaneous rotation entries 33600
+six positions 4000
+small power checks 21864
+two-sign directions 254

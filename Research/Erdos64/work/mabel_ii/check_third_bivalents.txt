@@ -1,0 +1,11 @@
+congruent 46
+congruent blocks 32
+congruent low charge K4 rows 50
+equality orders 8
+exceptional real chains 3
+lead and identification rows 18
+literal equality cycles 10548
+literal equality passages 56
+networks in atlas 253
+parallel pairs 129
+surviving K4 rows 8

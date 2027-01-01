@@ -1,0 +1,4 @@
+Atlas blocks 538 outside forests 126611 deleted edges 30439 repair toggles 85502
+Complete even spaces 3475 outcomes 31108
+Triple-free sets 77967 tree splits 237504 real pair lifts 224478 even requests 260475
+Prism sharp at 2/3. Cube has a crossing four-edge lift.

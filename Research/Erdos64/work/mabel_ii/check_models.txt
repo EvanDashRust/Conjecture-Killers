@@ -1,0 +1,6 @@
+Arithmetic progression {'both': 615, 'overlap': 439, 'single': 31266}
+Multiples {'all_types': 1485, 'grid': 7683, 'pure': 495}
+Two basic prices {'axis_u': 166, 'axis_v': 260, 'changed': 874, 'rectangles': 17941, 'two_strips': 260}
+Jump order {'instances': 25738, 'repeated': 83063}
+Dense thresholds {'lower': 56, 'period_three': 9, 'strip': 17543}
+Effective inequalities {'layer': 125249, 'residues': 125249}

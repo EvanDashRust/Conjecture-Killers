@@ -1,0 +1,5 @@
+All two-set cuts 33516 loss increases 825 double loss tight 294 empty residual 2898
+Remote witness placements {'lower': 5920, 'strict': 28470, 'two_guards': 8000, 'upper': 609760}
+Integer smooth-weight checks {'exact_cancel': 143052, 'pairs': 196788, 'placements': 11520, 'sign_change': 26868}
+Nested reflection licenses {'contractions': 472, 'lower': 239429, 'reflections': 15000, 'retained': 15237, 'triples': 30000, 'upper': 5558}
+Synthetic maximizing trees {'cuts': 11555, 'multi': 7070, 'stopped': 6942}

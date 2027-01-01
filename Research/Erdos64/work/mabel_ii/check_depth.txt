@@ -1,0 +1,7 @@
+2-connected atlas graphs 538 endpoint pairs 10789
+nonempty sets of internal marks 318025 equalities 5249
+three-label exit systems 2248 sharp perimeters 42
+weighted systems 43602 marked height >=4 7440 tight at height >=4 0
+openings 2202 split choices including recursive 2304
+weighted marker pairs of degree three with two exceptional slots 4
+integer series, base prices 1..64, induction through 4096, order through 255

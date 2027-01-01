@@ -1,0 +1,3 @@
+Edge subsets and split incidences {'atlas': 22, 'cases': 171148, 'deletions': 3005, 'feasible': 14763, 'proper': 9538, 'restart': 66, 'splits': 3218}
+Occupied joins 1936 accepted at arbitrary marked positions 1296 negative controls failing one or both sides 640
+Independent replacement supports 1700 full triples in simple components 2121

@@ -1,0 +1,3 @@
+Ten-site two-deletions checked 90
+Sharp and opposite orientations through m=15, simple cycles 202679
+Additional cubic and higher-degree checks {'full': 470, 'graphs': 338, 'largest': 6, 'matchings': 41269, 'miss_one': 21, 'tests': 641429, 'zero': 491}

@@ -1,0 +1,2 @@
+two square bijections {'aligned': 8, 'crossed': 16}
+rational lift checks {'extra cut condition': 62, 'forced split sites': 12, 'ladder forced split sites': 21, 'needs correction': 151, 'nonzero lifted columns': 2699, 'paired': 350, 'partial': 96, 'perfect': 540}

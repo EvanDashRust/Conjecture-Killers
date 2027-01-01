@@ -1,0 +1,5 @@
+Price interval allocation {'eroded': 79185, 'restored': 51587, 'sums': 9010, 'windows': 927631}
+Short mixed menu added to an even progression 2032
+Dyadic interior placements 52001
+Single moving size to all windows 218454
+Single-count negative controls 9 guard equalities 6930

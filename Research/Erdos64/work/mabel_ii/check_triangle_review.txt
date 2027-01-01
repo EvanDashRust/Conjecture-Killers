@@ -1,0 +1,4 @@
+24-bit row check 18 second valuation 13 families 54 last cases [(8, 3, ((7, 3),)), (14, 4, ((13, 4),))]
+7 []
+13 [('explicit dyadic', 26), ('matchings', 26), ('triples', 52)]
+[('positive rank sharp', 8929), ('valuation cases', 24122)]

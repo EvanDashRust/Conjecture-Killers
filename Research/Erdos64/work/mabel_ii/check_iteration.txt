@@ -1,0 +1,4 @@
+Two-exit pairs 225 legal oriented assignments 750
+Paired projections 600 actual circuit lifts 1899 including double edges 859
+Two-hub skeletons 8, circuits 89410 using both hubs 87370 complete interval sums 250747
+Integer exponent checks 100

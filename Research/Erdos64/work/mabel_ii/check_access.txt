@@ -1,0 +1,4 @@
+All path-pack optima = exact circulation = integral vertex dual 3906 including overlapping terminal sets 3351
+Boundary losses charged to dual units 17626
+Second-pass rethreadings 16373 detours 20164 simple cyclic pairs 13373
+Donor comparisons over exact rationals 89100

@@ -1,0 +1,2 @@
+Atlas routing instances 2982 feasible 1765 all minima 2642 with shared interior 18
+Constructive circuit removal {'cyclic': 13140, 'deletions': 38223, 'dropped': 22343, 'endloops': 11934, 'feasible': 17994, 'joins': 96080, 'loops': 4925}

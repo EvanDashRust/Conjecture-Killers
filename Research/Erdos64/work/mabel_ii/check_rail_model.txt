@@ -1,0 +1,4 @@
+actual order edges degrees 25946 26043 [(2, 25752), (3, 194)]
+cycles by number of leads [(0, 1415), (2, 26656)]
+independent pair and rail prices 10368 different pair totals 1040
+triple target 512 traversable triples 0

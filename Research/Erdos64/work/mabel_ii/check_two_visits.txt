@@ -1,0 +1,7 @@
+independent physical cycles 1600
+outside rank condition 30
+passed rank 190
+rank deletions 45199
+rank lost 12
+same link twice 170
+with cut vertices 66

@@ -1,0 +1,1 @@
+physical and arithmetic checks [('connected supports', 66200), ('double visits', 52021), ('forced at a turn', 370252), ('literal cycles', 492003), ('pairing inputs', 9842), ('positive rank valuations', 2631), ('splices', 2160), ('supports with loops', 43262)]

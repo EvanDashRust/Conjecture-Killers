@@ -1,0 +1,6 @@
+consecutive pairs 66712
+eligible clocks 11339
+ordered image pairs 268846
+sparse bounds 145330
+variation intervals 268846
+weighted steps 7813

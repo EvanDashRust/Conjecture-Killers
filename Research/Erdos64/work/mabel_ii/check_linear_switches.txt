@@ -1,0 +1,2 @@
+witnesses [('adaptive switches', 2079), ('paired levels', 210), ('realized totals', 28458), ('recursive lists', 1050), ('single', 840), ('zero sum batches', 60006)]
+primitive length-D lists missing D unit steps 2585

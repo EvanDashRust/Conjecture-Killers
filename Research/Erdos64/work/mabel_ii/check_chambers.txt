@@ -1,0 +1,3 @@
+Odd cut bounds {'candidates': 1314716, 'd_connected': 719552, 'sharp_cuts': 318, 'sharp_matchings': 72, 'tight': 54}
+Alternative pairs {'cycles': 27743, 'same_pair': 84, 'size_3': 6295, 'size_4': 9355, 'size_5': 6231, 'size_6': 4368, 'size_7': 1260, 'size_8': 234}
+Atlas through seven vertices {'already_exact': 103635, 'graphs': 157, 'multiple': 188, 'retreated': 6152, 'test': 193703, 'two': 109787}

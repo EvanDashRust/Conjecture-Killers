@@ -1,0 +1,51 @@
+# A four-edge strengthening for actual rigid hosts
+
+1 January 2027 UTC. Combining the graph argument with [the density-sum criterion](thirds.md) yields a **strictly above one quarter** alternative in the full-range, dispersed ceiling. There is also a path estimate for every fixed number of designations without a degree bound. The graph hypotheses for three, four and more edges differ.
+
+## 1. Fixed k on a path family
+
+Use the [path theorem](path_packing.md) with \(\nu_k\) denoting the maximum number of designated edges covered by edge-disjoint simple cycles each containing at least k designations, \(k\ge3\) fixed. Its path-family conclusion holds with constants depending only on k:
+\[
+                \sum_{P\in\mathcal P}|E(P)\cap F|
+                         \le K_k |\mathcal P|+C_k\nu_k.          \tag{1}
+\]
+For example use \(D=41k,\ K_k=10000k,\ C_k=4(K_k+1)\). In the far case a strip cut by at most 40 incidences now has k designated edges on one segment. In the local case discard at most eight length-D coordinate intervals. One remaining consecutive range has more than \(1000k\) coordinates, enough for three disjoint buffers of \(D+1\) coordinates on each side of a central **subpath** with \(3k\) designations. The same proof of mutual connectivity uses *all* vertices on that subpath. Thus a 3-connected torso keeps the whole subpath unchanged. By [Locke's path covering theorem](https://www.sciencedirect.com/science/article/pii/0095895682900363) ten cycles cover each path edge at least four times. Some cycle therefore contains at least k of those designations. Expand it as in the original proof. The same averaging and splitting prove (1).
+
+Write \(u_k\) for the fractional packing optimum with unit edge capacities and reward \(|F\cap C|\) on each qualifying cycle C. For the [disjoint-ear estimate](path_packing.md#4-a-useful-extension-to-disjoint-ears) one can replace the right side by \(O_k(p+u_k)\) for all k, or \(O_k(p+\nu_k)\) for k equal to three or four. Indeed choose h and \(M_0\) there using \(K_k\) in place of 10000, and bin capacity \(L=100kM_0\). With b bins, the number of distinct nonloop pairs is at most \(kb+L u_k\). Greedily remove edge-disjoint cycles of length at least k in the simple projection until its circumference is below k. The remainder has at most kb edges by the longest-path endpoint argument in every subgraph. Lift each removed cycle separately via distinct bins and actual ears. At any bin the total number of uses in the family is at most L by the number of incident contacts. Hence giving each lifted cycle weight \(1/L\) respects all capacities. The remaining argument charges at most \(M_0((k+1)b+Lu_k)\) after deleting the heavily used disjoint bin pairs. Since \(b\le p+2j/L\) the term in j is absorbed.
+
+For k equal to four instead keep a bipartite subgraph of at least half the distinct nonloop pairs. Every nonempty closed trail in that simple projection uses at least four edges. Run the uniform even-set argument **in the actual union** of those ears and bin paths. At most \(b+2\nu_4\) pairs were kept. This gives the integral version for four.
+
+## 2. Four on a matching
+
+Now assume \(c(G-S)\le b(1+|S|)\) for all S, with b fixed. This holds with \(b=2\) on every restored rigid host in the stated physical setting by [the component count](transversal.md#1-statement). We have
+\[
+                \operatorname{matching}(F)\ll_b 1+\nu_4 .        \tag{2}
+\]
+Use the [transversal proof](transversal.md#2-connecting-a-set-of-sites-to-itself). Its attachment count (3) still holds. Every circuit on the cut labels uses at least two separate paths each supplying **two** designations, so the projected cycles pay \(\nu_4\). Use the component bound here and in (6), in place of the three-designation argument for components retaining a mark. Use §1's integral four-edge ear bound at (4). The path-pair induction is unchanged, starting with \(p_{2K_4}=O(\nu_4)\) by (1). This proves (2) with no maximum degree constraint.
+
+The unrestricted version for four fails by the [replicated triangles](obstructions.md#2-even-very-strong-connectivity-language-cannot-replace-dispersion). Even for the component hypothesis one cannot take the threshold arbitrarily high. Start with an m-cycle on \(x_i\), add vertices \(a_i\) and two more vertices u,v, and add \(x_i a_i,a_i u,a_i v\) at every i, with \(m\ge4\). Designate the matching of the \(x_i a_i\). This graph is 3-connected. Removing both u,v leaves a connected comb on the cycle. If at least one hub survives, every surviving \(a_i\) reaches it and every remaining cycle segment has a surviving \(a_i\) unless at least three deletions were made. The other hub if present reaches it too. Removing one cycle edge gives a 2-degenerate graph by peeling the cycle in order, then the \(a_i\). The argument in [transversal §1](transversal.md#1-statement) gives the required component bound. Yet each used designation on a cycle needs a separate incidence at u or v, so at most four are possible. The auxiliary graph contains squares, and no physical counterexample is proposed.
+
+For every fixed k at bounded maximum degree \(\Delta\) one instead has \(|F|=O_{k,\Delta}(1+u_k)\). In the attachment bound just count every active site by a private incidence into S, of which there are at most \(\Delta |S|\). The other component count is immediate from the degree bound. Use the fractional ear estimate in §1 and the unchanged induction, then a maximal matching. This establishes an LP result for every fixed k in this more restrictive host.
+
+## 3. Prefix growth at the density sum
+
+Let \(A,B\subseteq[0,t]\). Suppose A has lower density \(\alpha>0\) on each window up to an additive \(o(t)\) error, B has lower density \(\beta>0\) on every prefix through a fixed positive fraction of t up to the same type of error, and B has all fixed residue classes at \(o(t)\) cost. Then
+\[
+               |(A+B)\cap[0,t]|
+                       \ge \min(1,\alpha+\beta)t-o(t).           \tag{3}
+\]
+To verify, let U be the reflection in t of the holes on the left. A violation by a positive fraction gives \(|A|+|U|\ge(1-\beta+\eta)t\) for some fixed \(\eta>0\). Apply [the three-set proof](thirds.md#4-return-to-an-integer-including-sparse-residue-representatives) to \(U,A,B\). U need not have small gaps. Here are the details to avoid that use in §4 there.
+
+On the position axis the conditional density a of A is at least \(\alpha\) almost everywhere, by the all-window hypothesis and differentiation. The reflected U density has average more than \(\max(0,1-\alpha-\beta)\) by a fixed amount. Thus on a set of positive measure **both** densities are positive and their sum exceeds \(1-\beta\) by a fixed amount. Take the Lebesgue point in that set. Only the positive-means argument in [thirds §4](thirds.md#4-return-to-an-integer-including-sparse-residue-representatives) is now needed, giving \(t\in U+A+B\). This contradicts the definition of U. The same proof with any fixed positive fraction of t in place of t gives the corresponding prefix estimate. A fixed lower bound on \(\beta\) suffices even with no control near the far end of B.
+
+Summing in another all-window set preserves the cheap residue condition, since an initial \(o(t)\) price of that set translates residues of the previous sum. Thus (3) iterates on prefixes up to density one. For a fixed number k of summands with common all-window density \(\alpha>1/k\), combine the last \(k-2\) by (3), then apply (1) of [thirds](thirds.md#1-a-single-exact-target) to the first pair and the resulting third set. This works on translated windows of the first two lists and actual prefixes of the others. Only the last list needs every fixed residue cheaply. The same reasoning permits unequal fixed positive densities whose sum exceeds one. No use is made of a sum of two different traversals of a single slot.
+
+## 4. Back to the ceiling
+
+In the full-range variant of [the layer theorem](layers.md) at the maxima of genuine derivations, the large-band condition may be weakened to **any fixed \(\alpha>1/4\)** in [thirds (3)](thirds.md#6-a-one-third-alternative-for-the-layer-theorem), subject to the unchanged star and marker qualifications. Here are the exact substitutions.
+
+1. Use (2) for the full skeleton and the four-edge LP. In a band with at least four selected terms, use two translated windows of size \(t+1\), \(t=\lfloor s/100\rfloor\), and the last two prefixes, in §3 above. The resulting price interval goes from \(2+t\) to \(p_1+p_2-t\), by testing every target separately. Fixed residue representatives on the last slot are cheap by [cheap consecutive prices](../astra63/cheap_consecutive_prices.md#1-statements) and the small initial gap. The limiting proof gives a fixed error tolerance and fixed starting scale exactly as in [thirds §6](thirds.md#6-a-one-third-alternative-for-the-layer-theorem). Additional terms of the same band add their full hulls, by the resulting interval width and small gaps. One may take \(c=\gamma/10\) in the signed bill for any \(0<\gamma\le 1/2\), decreasing a fixed \(\gamma\) first if necessary.
+2. Keep the same compatible **pair** test in each short-return group. The projected simple graph on hubs and tree pieces is bipartite, so every cycle there already has at least **four** spokes, exactly enough. Thus (7)–(11) of [layers](layers.md) go through with the new matching constant. No three-arm arithmetic is required in this variant, and the short-price and comparison checks remain the same.
+3. The extensive hypotheses of the [one-label theorem](many_scales.md) and [multi-label application](several_hubs.md) have **not** been lowered to a quarter. When using those to control a particular star family, retain their own stronger hypotheses.
+
+For general k at bounded logical degree the slot cardinality and charged margin alone give the large-band bill, once k is a sufficiently large fixed number. On r comparable slots their summed maxima are at least rs, their extremal margin is a fixed fraction of this and uneven interpolation loses \(O(s)\). This is a separate aggregate bound, not an unconditional way around the fixed short-scale cutoff. The repository already has [an independent, stronger bounded-degree ceiling](../astra63/bounded_degree_ceiling.md) in the qualified class.

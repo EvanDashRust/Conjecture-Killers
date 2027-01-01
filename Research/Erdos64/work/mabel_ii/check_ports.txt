@@ -1,0 +1,4 @@
+Parity-cap instances 2355 feasible 1267 all optimal routings 1648
+Minima with interior sharing 31 using an optional pair 213
+Parity-preserving circuit removal {'deletions': 29808, 'dropped': 7953, 'endloops': 11936, 'inputs': 8000, 'joins': 78923, 'loops': 6056, 'retained_optional': 24093}
+Genuine attachments checked 33130

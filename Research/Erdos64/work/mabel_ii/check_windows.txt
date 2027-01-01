@@ -1,0 +1,4 @@
+short stars: symbolic pair ranges 708527 and exact sums through m=32
+odd window tests 180 failing exact half 180 successful two-end triple fills 60
+private serial geometry: expansions 64 skeleton cycles 832 physical cycles 20970
+synthetic geometry only, no minimum-degree or dyadic-free claim

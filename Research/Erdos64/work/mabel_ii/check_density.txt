@@ -1,0 +1,8 @@
+finite-quotient coset inequalities tested 59830
+proper small cyclic critical pairs (distinct sets) 15806
+strict threshold obstruction and widening, 56 periodic systems
+translation/runs double counts 49104
+slab and halo controls: 4000 cases, total positions 95757
+dyadic square energies (integer numerators) 8177
+floating multiplier grid peak (diagnostic only) 6.419056
+valid joint detours 5575 false totals on repeated-label controls 277

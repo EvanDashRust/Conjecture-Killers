@@ -1,0 +1,4 @@
+Atlas biconnected tests 28278 two-contact sets 892
+Rigid graphs 157 ordered marker / first choices 1391 incompatible partners 554 triple checks 59364
+Physical graphs 24 price tuples 10752 all cycles independently enumerated 10944
+Serial join and terminal margin tests 21934

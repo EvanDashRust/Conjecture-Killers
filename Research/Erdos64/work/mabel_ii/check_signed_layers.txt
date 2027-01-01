@@ -1,0 +1,1 @@
+signed square systems {'balanced': 5069, 'discarded short cycles': 2272, 'layers': 4582, 'one omission': 58, 'sharp loss': 192}

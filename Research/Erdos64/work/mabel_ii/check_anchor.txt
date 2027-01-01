@@ -1,0 +1,4 @@
+minimum integral cover by connectivity, size {(3, 2): 222227, (3, 3): 17568, (3, 4): 10903, (4, 2): 168442, (4, 3): 5530, (5, 2): 88174, (5, 3): 360, (6, 2): 65100}
+reference cycles 578304 critical separator cases 8398 by size, pivots {(3, 3): 2733, (4, 2): 5665}
+need four despite separate approaches 5238
+sharp weighted cover, prism and four-connected strip cycles 168208 both anchors 5017 no rungs among those 1568

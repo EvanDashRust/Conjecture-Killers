@@ -1,0 +1,1 @@
+finite controls [('actual ring lengths', 12432), ('admissible gaps', 10832), ('empty middle', 406), ('final inequalities', 1999), ('high gaps', 1504), ('hole thresholds', 1302525), ('low gap', 127), ('mixed cycle tests', 281124), ('small ends', 384), ('split outer', 27), ('word exclusions', 4)]

@@ -1,0 +1,3 @@
+Signed connected supports 4532 all circuits odd 40 largest all-odd size 7
+Constructed supports {'bridges_lost': 9465, 'correction': 56, 'cycles': 666, 'external': 174, 'links': 60459, 'retained': 30666, 'rollback': 261, 'span_branch': 460, 'stab_branch': 206}
+Parity sums 12321 even lifts hitting a power 30802 odd misses 30803

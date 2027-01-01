@@ -1,0 +1,3 @@
+Finite part through diameter 37 {'checked_by_flow': 461, 'menus': 6709, 'rays': 191016, 'sharp_at_w': 51}
+Residues and explicit orders {'arithmetic_progression': 2949, 'difference': 1486, 'double_u': 134, 'double_v': 500, 'mix_0_1': 53, 'mix_1_0': 53, 'mix_1_1': 54, 'redundant': 5921, 'six': 388056, 'sum': 2949, 'triples': 401361, 'two_down': 213, 'two_up': 321}
+Last misses {'flow': 41, 'witnesses': 997}

@@ -1,0 +1,10 @@
+actual labels 916
+actual price hits 525
+first-crossing bounds 7228
+greedy disjoint choices 27436
+literal power cycles 480
+ordered multiset tests 59672
+per-price selections 3876
+two-entry tests 135156
+use at least three labels 28193
+use different powers 20565

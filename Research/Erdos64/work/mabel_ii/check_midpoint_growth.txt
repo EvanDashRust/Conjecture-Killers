@@ -1,0 +1,6 @@
+cyclic subsets 65812
+interval equalities 108
+iterated images 262948
+negative controls 2
+product subsets 65792
+two-lift pairs 64990

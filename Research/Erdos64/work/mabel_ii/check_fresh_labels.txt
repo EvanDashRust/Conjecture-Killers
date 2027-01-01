@@ -1,0 +1,8 @@
+copies 80819
+families 144
+full stars 30478
+optional physical cycles 3420
+separate implicit losses 15937
+shallow tree charges 620
+signature thresholds 14072
+three or more actual labels 1732

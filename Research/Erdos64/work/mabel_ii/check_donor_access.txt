@@ -1,0 +1,5 @@
+extremal donor states [('broken states', 592), ('charged', 35), ('intact', 4815), ('states', 778)]
+arc differences [(1, 285), (2, 219), (4, 15)]
+alternating lengths with failed two-step and successful four-step exits 4
+directed ordering [('edits', 35), ('failed stages', 8), ('orders', 48)]
+physical chain tests [('cycles', 24), ('edits', 5), ('orders', 4), ('simultaneous switches', 28247)]

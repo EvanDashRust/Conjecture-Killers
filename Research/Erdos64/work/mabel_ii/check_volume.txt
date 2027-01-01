@@ -1,0 +1,8 @@
+rooted cuts 41695 nontrivial first light portions 106
+multi-site groups 9618 two-stage target routes 41588
+rigid choices 1391 two-unit equalities forcing square 6 flank increases 24
+closed three-site portions 80 unequal contact maxima 0
+two-side detours 2460 old-contact charges 354
+pairs with shared new contacts 1028 including identical pairs 214
+threshold pairs 126208 entropy inequalities 33410
+binary history sets 65808

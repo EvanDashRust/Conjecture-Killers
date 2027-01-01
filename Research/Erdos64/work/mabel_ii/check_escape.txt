@@ -1,0 +1,4 @@
+literal exits [('graphs', 538), ('same external label', 28430), ('sole anchor', 446715), ('two anchors', 487420)]
+through choices at both ends [('full residue menus', 96), ('paths', 12240)]
+preorder with one endpoint charged [('bags', 12502), ('charged links', 18265), ('graphs', 750), ('intact stars', 120755)]
+two-image counts [('paired collisions', 6389), ('served sites', 277374)]

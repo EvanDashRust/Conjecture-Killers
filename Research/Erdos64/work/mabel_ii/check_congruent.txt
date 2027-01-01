@@ -1,0 +1,10 @@
+completed networks 12341
+congruent 102
+exceptional unary pairs 4
+external lengths 12
+external simple cycles 2048
+internal simple cycles 36
+larger modulus 33
+nested square stages 62
+residue transitions 5467
+square free 43

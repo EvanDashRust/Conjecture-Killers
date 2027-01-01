@@ -1,0 +1,4 @@
+Exhaustive suffix steps 33451 tight 15088
+Telescoping at different heights {'coincident': 57, 'common': 5000, 'depth': 8371, 'last_trim': 2039, 'maximum': 6, 'trims': 653}
+Three-center reflection charges {'orders': 6, 'triples': 2034}
+Periodic weak-density controls 6 mixed pairs 13997760

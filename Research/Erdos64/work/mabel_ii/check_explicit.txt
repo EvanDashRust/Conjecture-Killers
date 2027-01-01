@@ -1,0 +1,3 @@
+Permitted incidence tables {'choices_2': 11, 'choices_3': 74, 'choices_4': 191, 'models': 276}
+Uniform even weights {'graphs': 494, 'marked': 4940, 'direct_graphs': 152} minimum sampled 3/32 cube 1/16
+Parity correction {'lifted': 12370, 'hosts': 355, 'sharp_prisms': 10}

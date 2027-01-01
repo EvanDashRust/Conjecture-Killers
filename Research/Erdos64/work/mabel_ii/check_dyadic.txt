@@ -1,0 +1,6 @@
+Exact normalized descents {'depth_sum': 7175, 'surviving_24': 184, 'terminating': 2039}
+Alternating offsets in exact drops {'drops': 195758, 'max_in_one_pair': 30, 'pairs': 20000}
+Irrational cutoff roundings 16368 positive dyadic pairs 8128 rational control 1/2
+Actual sumset choices on synthetic arms {'arm_tests': 15000, 'extra_shift': 13875, 'tiny_residual': 854}
+Finite digit certificates {'carries': 102401, 'leading': 9998, 'unwinding': 5000}
+Dyadic endpoint controls {'instances': 5, 'pairs': 43400}

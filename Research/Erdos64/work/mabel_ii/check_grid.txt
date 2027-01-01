@@ -1,0 +1,7 @@
+negative controls and station windows passed
+two-part 4 period 0 stations 1 variables 29 clauses 60 verified RUP steps 1
+two-part 8 period 0 stations 5 variables 190 clauses 513 verified RUP steps 10
+two-part 16 period 0 stations 19 variables 991 clauses 2699 verified RUP steps 82
+two-part 16 period 48 stations 11 variables 631 clauses 1768 verified RUP steps 41
+two-part 32 period 0 stations 39 variables 3883 clauses 11108 verified RUP steps 8169
+two-part 32 period 96 stations 23 variables 2442 clauses 7201 verified RUP steps 1999

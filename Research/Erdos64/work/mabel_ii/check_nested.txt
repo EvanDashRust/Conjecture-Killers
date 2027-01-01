@@ -1,0 +1,3 @@
+Designed carriers {'carrier_paths': 444, 'cases': 5, 'colorings': 496, 'extended': 30, 'linkage': 30, 'long_extension': 0, 'matching': 0, 'mixed': 201, 'on_carrier': 201, 'repeated': 0, 'subsets': 87296, 'zero_length': 25}
+Exhaustive edge assignments {'carrier_paths': 688, 'cases': 7290, 'colorings': 2656, 'extended': 14894, 'linkage': 21222, 'long_extension': 0, 'matching': 6002, 'repeated': 24, 'subsets': 58320, 'zero_length': 21222}
+Seeded openings and marked regions {'carrier_paths': 1275, 'cases': 2500, 'colorings': 3568, 'extended': 6957, 'linkage': 8620, 'long_extension': 214, 'matching': 1662, 'repeated': 77, 'subsets': 973232, 'zero_length': 7092}

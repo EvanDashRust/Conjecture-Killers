@@ -1,0 +1,3 @@
+Directional cuts {'gain': 516, 'gcd': 131, 'minus': 2388, 'plus': 2409, 'shifted': 4480, 'tight_misses': 49}
+Translated-window misses 34156 tight complement bounds 0
+Asymmetric finite window tests 270 single-boundary misses 25

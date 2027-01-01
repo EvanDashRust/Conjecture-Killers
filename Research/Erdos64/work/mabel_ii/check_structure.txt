@@ -1,0 +1,10 @@
+integrality_gap qualifying columns 128 exact duality 7
+ladder_full qualifying columns 198 exact duality 7
+ladder_open qualifying columns 0 exact duality 0
+small_full_ratio qualifying columns 10 exact duality 3
+wheel_spokes_plus_one qualifying columns 120 exact duality 3
+three-boundary triangle copies r=3..8, maximum matching hits = 3
+3-connected atlas graphs 157 component tests 15371
+simple terminal paths 399613 internal edge pair systems 32586
+containing triangle 32375 complete bipartite with four-cycle 211
+joint, witness edge, at least two exit labels 212884

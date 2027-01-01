@@ -1,0 +1,4 @@
+guard patterns 8 failures requiring a hole 4 position pairs 20060
+binary cell recursions 262144 tight 0 need extra errors 36864
+rounded cells 527 corrected sites 390 large shift sets 167
+dyadic square losses 3657

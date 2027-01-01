@@ -1,0 +1,11 @@
+atlas through 7 vertices, 3-connected 157 triples 62616 independent 5074 adjacent 57542
+good 56287 common end (including trivial cuts) 6326 remaining cuts 3 nonstar fours 186612 exactly three good 64861
+capped cubic ladders r=2..11: full supports all, opened maximum 2
+wheel with one designated rim edge, n=6,8,16,32,64: fractional opt 3
+seeded cubic graphs order 8..16, perfect matching LPs 822 full 771 integrality gaps 218
+smallest full ratio 3/4 largest fractional/integer 7/5 one-edge removals with no triple 0
+integrality_gap m 7 integral 5 fractional 7
+ladder_full m 7 integral 7 fractional 7
+ladder_open m 7 integral 0 fractional 0
+small_full_ratio m 4 integral 3 fractional 3
+wheel_spokes_plus_one m 17 integral 3 fractional 3

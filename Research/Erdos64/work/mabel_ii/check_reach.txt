@@ -1,0 +1,13 @@
+Small-gain checks 4106240 strictly below diameter 129525 equalities 3045
+Extremal small-gain families 4677
+Two-step explicit disjoint routes 25456
+m 4 last miss above m by k {2: 9, 3: 5}
+m 5 last miss above m by k {2: 16, 3: 8, 4: 6}
+m 6 last miss above m by k {2: 25, 3: 13, 4: 10, 5: 7}
+m 7 last miss above m by k {2: 36, 3: 18, 4: 14, 5: 11, 6: 8}
+m 8 last miss above m by k {2: 49, 3: 25, 4: 17, 5: 13, 6: 11, 7: 9}
+m 9 last miss above m by k {2: 64, 3: 32, 4: 23, 5: 19, 6: 16, 7: 12, 8: 10}
+m 10 last miss above m by k {2: 81, 3: 41, 4: 27, 5: 23, 6: 20, 7: 17, 8: 13, 9: 11}
+m 11 last miss above m by k {2: 100, 3: 50, 4: 34, 5: 25, 6: 22, 7: 19, 8: 16, 9: 14, 10: 12}
+Directed cuts 35662 cut below k 6642 beyond improved bound 6005
+Sparse lower certificates 4851

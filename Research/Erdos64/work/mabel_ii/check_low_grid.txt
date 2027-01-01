@@ -1,0 +1,6 @@
+binary midpoint collisions 285600
+doubled target 945
+parity cosets 21845
+row thresholds 35
+single label 945
+translated hits 14621

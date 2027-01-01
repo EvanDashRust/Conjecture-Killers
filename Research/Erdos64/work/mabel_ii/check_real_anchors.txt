@@ -1,0 +1,3 @@
+decomposition vs true cycles, prices and scores {'anchors': 22793, 'covered cycles': 85613, 'different homes': 13348, 'invisible': 35169, 'parallel': 425, 'rigid': 332, 'triangle': 854, 'two-connected nonrigid graphs': 381, 'visible': 139176}
+cubic completions at 6,8,10,12,14 columns
+four disjoint matchings at 1 through 5 marks per limb

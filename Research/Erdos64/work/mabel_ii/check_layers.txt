@@ -1,0 +1,2 @@
+Actual weighted graphs {'arrows': 25837, 'longest': 14334, 'max_n_over_q': 1.25, 'oriented_triangles': 1, 'separated': 41870, 'ties': 14279, 'triangles': 360}
+Endpoint contraction stress {'depth': 18, 'powers': 21339, 'previous_inside': 533062}

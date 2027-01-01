@@ -1,0 +1,3 @@
+indicator {'circuits': 35246, 'even_sets': 23378, 'independent': 23405, 'multicircuit': 11394, 'series': 1013, 'supports': 439}
+saturation {'extensions': 10683, 'instances': 8808, 'interior_conflicts': 4256, 'old_exceptional': 2080, 'unused': 47614}
+check_stems {'lifts': 1664, 'same_mate': 987, 'shared': 1792}

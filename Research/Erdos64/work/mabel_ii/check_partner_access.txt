@@ -1,0 +1,5 @@
+Atlas blocks 538 cycle metric tests 489455 exception lists 129669 pairings 9655
+Wheel: 36 cheap pairs, 0 triple cycles
+Signed differences with exceptional edges 375918
+Unequal-shift rays 49670 reflections 46332 exact rational tails 75057
+Cutoff and spacing controls 62073

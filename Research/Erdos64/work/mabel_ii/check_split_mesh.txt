@@ -1,0 +1,9 @@
+actual split paths 38921
+consecutive minima 109240
+fixed designated edges 138670
+graphs 142
+hidden gap above local 95
+negative controls 2
+newly visible 54399
+no new edges 54746
+partitions 2864

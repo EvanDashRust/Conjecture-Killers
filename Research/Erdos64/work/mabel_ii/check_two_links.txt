@@ -1,0 +1,5 @@
+deletion census [('graphs', 199), ('incident', 35518), ('local tests', 55087), ('one bad', 879), ('pairs', 105246), ('small extremal tests', 9), ('tests', 4092027), ('triangle sides', 57)]
+sharp size thresholds 16
+wheel prescribed matching pairs 676
+three usable signs, fixed missing corner [('pairs', 359626), ('positive gain', 307194), ('tight gain', 31122)]
+literal cycles via one label 69660

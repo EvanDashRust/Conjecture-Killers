@@ -1,0 +1,8 @@
+damaged cores 1956
+disjoint paths 8644
+feasible networks 4018
+infeasible 942
+level certificates 8036
+levels 80598
+positive tolls 1022
+two directions 2056

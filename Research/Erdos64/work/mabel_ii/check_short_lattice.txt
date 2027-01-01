@@ -1,0 +1,1 @@
+short-cycle integer span [('actual cycles', 52128), ('atlas', 173), ('disjoint crossings', 2832), ('doubled', 10456), ('full lattice', 591), ('intersecting crossings', 46), ('sharp blowups', 6), ('vertex cut below three', 16)]

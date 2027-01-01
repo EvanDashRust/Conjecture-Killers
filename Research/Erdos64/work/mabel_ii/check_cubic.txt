@@ -1,0 +1,3 @@
+Two adjacent layers {'paths': 127044, 'rectangles': 9122}
+Small signed coordinates {'moves': 13916, 'small_targets': 4000}
+Scale and Fourier bounds {'arcs': 76882, 'thresholds': 9998, 'two_layer': 71566}

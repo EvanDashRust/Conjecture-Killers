@@ -1,0 +1,3 @@
+parallel pair controls 70000 allowed cases 6
+coefficient at P256 0.04572916666666671
+PASS

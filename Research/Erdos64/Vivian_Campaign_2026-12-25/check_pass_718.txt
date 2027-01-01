@@ -1,0 +1,3 @@
+Pass 718 deterministic hosted JavaScript controls
+{"twoStage":1091,"twoStagePrivate":3273,"strongDensity":5000,"fixtures":360,"duplicateWitnesses":1553,"loops":167,"liftChecks":1037,"triples":1000,"boundaryArithmetic":1000,"arithmetic":5000}
+Generic graph geometry and arithmetic; not a dyadic-free census or Lean proof.

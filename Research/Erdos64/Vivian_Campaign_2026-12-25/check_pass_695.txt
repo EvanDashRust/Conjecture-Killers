@@ -1,0 +1,1 @@
+{"balls":2200,"chains":3866,"regions":99,"edges":366,"algebra":150}

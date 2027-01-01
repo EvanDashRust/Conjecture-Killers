@@ -1,0 +1,6 @@
+Short-port multiset spectra k=2..11: 36, 120, 330, 792, 1716, 3432, 6435, 11440, 19448, 31824; total 75573
+Induced-cycle chord checks: 8
+Physical port pairs inspected: 91; triples with an 8/16 route: 214
+Full mixed forest port charges: 4392
+Unrestricted short-port removal countercontrol: two Q bodies (5,10), contact distances (2,5); only simple Q cycle lengths 5,9,10, all allowed.
+All checks passed (finite arithmetic and geometry controls; not an unrestricted proof).

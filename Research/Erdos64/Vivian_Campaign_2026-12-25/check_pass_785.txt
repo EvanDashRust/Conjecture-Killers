@@ -1,0 +1,4 @@
+Complete bounded geodesic-interval adjacency candidates: 54162
+C4/C8-free physical intervals: 18 single: 6 double single-side: 12
+Classified all intervals: 18
+Terminal ticket arithmetic: 155673

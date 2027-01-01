@@ -2,6 +2,8 @@
 
 1 January 2027 UTC. **OPEN.** This is a conditional analytic advance, not a new radius exclusion or an end-to-end verified proof of #64. We use Mabel's written bounded-body theorem and weighted-expander theorem, which have not been independently fully replayed. The main gain is that a linear number of small two-contact bodies can be converted into a genuine expander of independently variable physical path lengths. This avoids trying to route through an arbitrary bank of cycles with four or more contacts.
 
+Relation to earlier work: [Pass 448](Pass-448.md) already gives a written conditional bound for the minimum qualifying core used there, at arbitrary degree, by a different clean-ball assembly argument. [Passes 449](Pass-449.md)–[450](Pass-450.md) already use the bounded shores globally, retaining actual contact labels. Here the separate contribution is the local ball/region count, complete-chain contraction with exact physical menus and expansion, and an alternative weighted-expander obstruction for the tunably low-deficit region of Pass 740; it should not be advertised as the first qualifying-core ceiling.
+
 ## 1. Scope and exact inputs
 
 Let N be the least order of a nonempty simple graph avoiding all simple cycles of length $$2^j,\ j\ge2$$, of minimum degree at least two and with at most one bivalent vertex. The host H is such a graph, of order N (or an ordinary minimum satisfying the same comparison licenses); all actual graphs below are induced unless stated otherwise. Let U be a proper nonempty region, W its closed neighborhood in H, and write

@@ -1,0 +1,1 @@
+PASS: 128 physical path layouts; 4096 maximal triple-matching controls; 4096 maximal two-edge path controls; exact 736X >= 442u - 88532b; threshold 957/736 > 13/10.

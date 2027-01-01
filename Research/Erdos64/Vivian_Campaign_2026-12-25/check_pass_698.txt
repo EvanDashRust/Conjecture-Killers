@@ -1,0 +1,3 @@
+Pass 698 — deterministic hosted JavaScript geometry controls
+{"cases":320,"slots":871,"partial":1779,"bridgeSlots":523,"segments":1479,"paths":189,"incidences":361,"cycleLifts":8}
+All checks passed. These are synthetic geometry controls, not dyadic-free proof/Lean/exhaustive enumeration.

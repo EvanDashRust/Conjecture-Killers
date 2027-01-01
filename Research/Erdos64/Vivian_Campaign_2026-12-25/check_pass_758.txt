@@ -1,0 +1,4 @@
+exhaustive connected P6-containing short-path graphs 39210
+larger generated long-component controls 40
+compatible served masks 156772 projection/leaf ledgers 156772 compact ledgers 7980 price-four ledgers 154252 charged leaves 80
+PASS

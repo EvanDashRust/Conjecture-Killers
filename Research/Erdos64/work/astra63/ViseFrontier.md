@@ -1,8 +1,10 @@
-# Operation Vise · frontier on 31 December 2026 UTC
+# Operation Vise · frontier on 1 January 2027 UTC
 
-**Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart76.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
+**Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart77.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
 
 ## Decision sheet
+
+* **Spheres and mixed turns.** [Restart 77](ViseRestart77.md) gives a bound of \(\exp(C r^3)\) for the order of [any path in a distance sphere](radius_height.md), without a comparison minimum. At radius six a five-site outer path [forces one minimum pattern](sixth_bank.md) and a degree-four vertex meeting two triangles. This leaves arbitrary degrees and the shorter rows open. In the different setting of turn-interval pricing, [two parity exceptions](two_turn_table.md) force every combination of turns on nearly spanning families and [an exact radical](two_turn_radical.md).
 
 * **Conditional logical ceiling and finite restrictions.** [Restart 76](ViseRestart76.md) gives [the odd-window test](relative_interval_slots.md#7-half-density-on-moving-windows-suffices) at the opening realizing M. An asymptotic half density with an error is insufficient for this argument. Separately [the triangle count](triangle_density_rank.md) requires \(22s\ge n+36\) in every cubic counterexample, with s vertices off triangles. [Half-integral weights](half_cut_rank.md) and [mixed turn data](mixed_turn_rank.md) give a rank-two exclusion and numerical rank-four controls. At radius six [row six](sixth_ranks.md) is complete. Rows five through one remain separate.
 

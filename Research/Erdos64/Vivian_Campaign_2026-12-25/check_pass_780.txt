@@ -1,0 +1,3 @@
+Half-period endpoint-safe margins: 11892
+Quarter-period endpoint-safe margins: 7664
+Exact additive induction budgets: 20000

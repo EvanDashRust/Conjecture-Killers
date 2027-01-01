@@ -1,0 +1,3 @@
+Pass 707 deterministic hosted JavaScript controls
+{"fixtures":150,"activeCriterion":6165,"bonds":150,"bondEdges":662,"stripActive":4,"stripSeparators":674,"nested":524,"dualLane":220,"negParity":120,"aligned":674,"mixedClasses":8}
+Generic physical geometry fixtures; not a dyadic-free census or Lean proof.

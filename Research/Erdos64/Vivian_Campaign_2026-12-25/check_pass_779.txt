@@ -1,0 +1,4 @@
+Odd shift-cycle edges: 4194303
+Half-/quarter-period complementary-price arithmetic: 732
+Actual cyclic arc orientation and endpoint separation: 454948
+Three-distinct-residue parity assignments: 32

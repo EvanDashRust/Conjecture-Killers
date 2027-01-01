@@ -1,0 +1,4 @@
+Pass 811 native deterministic JS replay, 2027-01-01.
+Replay: node check_pass811.js
+{"hosts":500,"vertices":49758,"blocks":14549,"terminalPairs":3000,"routeBlocks":13499,"cleanNonbridge":1173,"dirtyNonbridge":11252,"routeBridges":1074,"consecutiveBridges":79,"syntheticLeafMarks":6859}
+Synthetic block-tree geometry only, with intentionally added marks in test leaf blocks; no dyadic-free or counterexample census assertion.

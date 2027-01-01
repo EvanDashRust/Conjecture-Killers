@@ -112,3 +112,5 @@ For a nonempty connected set A in a larger graph of minimum degree at least thre
                        52\sigma+25x+16e+16t_1+7t_{23}.           \tag{7}
 \]
 All other terms here are measured **inside that graph**. No loss is charged per incidence of a boundary name. More generally any original deficient sites of A cost eight each. This has no implication that the four exceptional quantities are small in a weakly separated region. Rather, at every choice of root their weighted sum must reach \(|A|-7|\partial A|-36\). A separator alone therefore cannot use the old factor of radius to account for the unmarked volume.
+
+The [control script](radial_check.py) and [receipt](radial_check.txt) test both displayed radial bounds at actual roots, and provide the [triangle elimination](radial_triangle.md) table. The latter proof pays an explicit excess term. The [separate expansion argument](clean_boundary.md) eliminates excess degree while retaining triangles.

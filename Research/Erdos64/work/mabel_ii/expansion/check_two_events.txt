@@ -1,0 +1,11 @@
+atlas 86
+block_occurrences 4076
+branches_with_triangles 2433
+certified_blocks 3667
+continuing_binary 2358
+cuts 2555
+large_splits 559
+mergers 3518
+nonempty_omissions 1751
+padding_sites 1219
+rooted_3_low 1091

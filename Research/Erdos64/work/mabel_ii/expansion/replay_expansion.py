@@ -1,0 +1,51 @@
+"""Replay the quantitative controls. Optional C and Node.js certificates."""
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+import os
+import argparse
+import difflib
+import subprocess
+import sys
+
+
+HERE=Path(__file__).resolve().parent
+CORE=["check_clean_boundary","check_two_events","expander_checks",
+      "expander_power_checks","radial_check","radial_cycle_check","shared_check"]
+
+
+def run(script):
+    cmd=[sys.executable,"-B",script+".py"]
+    if script=="radial_vivian":cmd.append("--full")
+    result=subprocess.run(cmd,cwd=HERE,capture_output=True,encoding="utf-8",
+                          env=dict(os.environ,PYTHONUTF8="1",OPENBLAS_NUM_THREADS="1"))
+    old=(HERE/(script+".txt")).read_text(encoding="utf-8-sig")
+    new=result.stdout
+    match=not (result.returncode or result.stderr.strip()) and old.strip()==new.strip()
+    if not match:
+        delta="\n".join(difflib.unified_diff(old.strip().splitlines(),new.strip().splitlines()))
+        return False,result.stderr+delta[:2000]
+    return True,""
+
+
+def main():
+    arg=argparse.ArgumentParser()
+    arg.add_argument("--full",action="store_true")
+    arg.add_argument("--jobs",type=int,default=2)
+    args=arg.parse_args()
+    names=CORE+(["check_shallow_spare","radial_vivian"] if args.full else [])
+    failures=0
+    with ThreadPoolExecutor(max_workers=args.jobs) as pool:
+        jobs={n:pool.submit(run,n) for n in names}
+        for name,j in jobs.items():
+            ok,log=j.result()
+            print(name,"PASS" if ok else "FAIL",flush=True)
+            if not ok:
+                failures+=1
+                print(log,flush=True)
+    print("Replays",len(names),"failed",failures)
+    return failures
+
+
+if __name__=="__main__":
+    if not __debug__:raise RuntimeError("Enable assertions")
+    sys.exit(int(bool(main())))

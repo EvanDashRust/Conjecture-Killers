@@ -1,0 +1,16 @@
+Price-16 contest control, dyadics {4: 0, 8: 0, 16: 1}
+Count atlas accepted 3900
+Count atlas tried 54701
+Count growth 240
+Count price 4 7133
+Count price 8 36
+Count profiles 4380
+Role P3 middle 277
+Role common 1496
+Role component direct 324
+Role component via Q 58
+Role mate competition 2
+Role same competition 114
+Role three through Q 16
+Role triangle 36
+Local path, reservation, distinct-label and repair checks passed.

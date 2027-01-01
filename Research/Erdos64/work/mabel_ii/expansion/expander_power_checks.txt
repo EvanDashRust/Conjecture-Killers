@@ -1,0 +1,5 @@
+Connected fixtures 145 circuits 2021 deleted-edge diameter checks 6913 bypass ears 1816 edges with series mates 440
+Wheel cycles beyond the short cutoff 20775
+Mixing matrices 35 exact dyadic steps 503 disjoint path traversals 901
+Moving contacts with repeated buffer sites before trimming 1328 provisional completions 1440 simultaneous layouts 7680
+Checks passed

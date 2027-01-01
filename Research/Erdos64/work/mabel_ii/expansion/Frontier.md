@@ -2,12 +2,26 @@
 
 1 January 2027 UTC. **Open.** No unconditional absolute vertex ceiling or counterexample. We use n for the minimum order with minimum degree three, then minimize edges. N is the [one-defect minimum](../../astra63/terminal_comparison.md#exact-reduction), so \(N\le n\le2N-1\) if finite. M used in the [earlier front](../MabelRestart.md) counts logical slots. It is not a bound on the physical order.
 
+## New unrestricted pressure
+
+[Only two event types are needed](two_events.md). At any root, for a set S whose closed neighborhood contains no merger of jump at least five and no horizontal edge of mandatory height greater than two, one has
+\[
+                          |S|\le111505|\partial S|
+\]
+for every nonempty proper S in the true minimum. This theorem imposes no triangle, degree-bound or radius restriction. The collective version counts only **distinct** long-merger vertices and a vertex cover of the deep horizontal edges. It uses a computable but unevaluated boundary coefficient. [The block count](arbitrary_shallow.md) and [the bivalent entrance](shallow_pole.md) with [the hand closure](radial_pole.md) supply the geometry. An [independent replay](check_shallow_spare.txt) checks the alternative small-radius proof. [Clipped-tree checks](check_two_events.txt) cover the actual change of root.
+
 ## Current bounds
 
 * Expansion of the minimum is at least \(1/\lfloor n/2\rfloor\) by connectivity. A side having only one exterior vertex costs at least \(N-1\) internal sites. Use [the two-side equality](../../astra63/unrestricted_anchor.md#an-unrestricted-minimum-with-a-cutvertex) if the minimum has a cutvertex. Otherwise the immediate lower bound is \(2/\lfloor n/2\rfloor\).
 * [The physical expansion upper bound](expander_finite.md) is \(2^{16668}\lceil\log_2(2n)\rceil n^{-1/3}\), including arbitrary degrees. Its proof uses the indicated finite path and switch inputs. [The partition](expander_partition.md) gives balanced separators of order \(O(n^{2/3}\log n)\) and a depth \(\lfloor\log_2(n/(4s))\rfloor\) hierarchy at fixed terminal scale s. Its unions need not be connected.
 * [The local lower bound](clean_boundary.md) gives \(|S|\le568|\partial S|\) when the closed region avoids long mergers, deep horizontal edges and triangles, at **any** root of the ambient graph. This uses no excess-degree bound. Its [transversal version](clean_boundary.md#6-a-transversal-version-at-the-true-minimum) forces disjoint exceptional events linearly often inside every weakly separated region of a sufficiently large minimum. The coefficient and cutoff from the boundary program are computable under its written inputs and unevaluated.
-* [The direct child count](radial_count.md) needs no order premise. [The potential](radial_triangle.md) leaves triangles entirely uncharged when paying excess degree instead. In particular \(n\le54+22z+106\sigma+70x+44e\) under only C4 and C8 exclusion, with notation there. The two arguments alone do not justify omitting both the triangle and the degree terms together.
+* [The direct child count](radial_count.md) needs no order premise. [The potential](radial_triangle.md) leaves triangles entirely uncharged when paying excess degree instead. In particular \(n\le54+22z+106\sigma+70x+44e\) under only C4 and C8 exclusion, with notation there. The stronger result above uses 2-connected blocks of a padded graph and high-vertex independence at an edge-minimized order minimum.
+
+## Other restrictions
+
+* For every fixed L, [the rank theorem](radial_rank.md) forces a linear number of independent cycle directions beyond L. [The effective version](radial_rank_cutoff.md) keeps a separate coefficient for each L. [A sharp example](radial_cycle_check.txt) explains the short-cycle adjustment width.
+* [The stronger expansion power](expander_power.md) gives \(O(n^{-a})\) with \(a=1/(3-\delta/32)>1/3\) using the prior, unevaluated [disjoint-path exponent](../../astra63/all_scale_paths.md). This gives a [balanced separator](expander_power_partition.md) of size \(O(n^{1-a})\). The [adversarial review](expander_review.md) includes an overlap failure and its correction. This asymptotic result gives no finite value for its order threshold.
+* A weakly separated induced region must be dense. In particular [the strict deficit bound](shared_strict.md) gives \(|\partial A|\ge |A|/412002\) if \(e(A)\le4|A|/3\). [Folding a sparse set of labels](shared_fold.md) reduces the high-incidence escape to genuine single-apex pieces at explicitly bounded orders for each fixed tolerance. These are separate tests. The expansion contradiction still requires a way to exclude dense internal regions carrying the two surviving event types.
 
 ## What would give a ceiling
 
@@ -19,13 +33,20 @@ by [the explicit cut licence](expander_finite.md#1-the-finite-result), for \(0<\
 
 ## Dependency and replay
 
-Start from [the audit of 746–748](expander_audit.md), [the finite alternative](expander_finite.md), [its hierarchy](expander_partition.md), then [the local incidence proof](clean_boundary.md). Vivian inputs are pinned to [main at 2aecaa89](https://github.com/EvanDashRust/Conjecture-Killers/tree/2aecaa89/Research/Erdos64/Vivian_Campaign_2026-12-25), Astra to [restart 80](../../astra63/ViseRestart80.md) at 4f1a3192. Run Python 3.12 with assertions on and [the existing requirements](../requirements.txt).
+Start from [the audit of 746–748](expander_audit.md), [the finite alternative](expander_finite.md), [its hierarchy](expander_partition.md), then [the audit of the mandatory hull](radial_audit.md) and [the joint incidence proof](two_events.md). Vivian inputs are pinned to [main at 2aecaa89](https://github.com/EvanDashRust/Conjecture-Killers/tree/2aecaa89/Research/Erdos64/Vivian_Campaign_2026-12-25), Astra to [restart 80](../../astra63/ViseRestart80.md) at 4f1a3192. Run Python 3.12 with assertions on and [the existing requirements](../requirements.txt).
 
 ~~~powershell
 python -B check_clean_boundary.py
 python -B expander_checks.py
+python -B expander_power_checks.py
+python -B shared_check.py
+python -B radial_cycle_check.py
 python -B radial_check.py
+python -B check_two_events.py
+python -B check_shallow_spare.py
 python -B radial_vivian.py --full
 ~~~
 
-Compare [local cut controls](check_clean_boundary.txt), [expansion budgets](expander_checks.txt), [child states](radial_check.txt) and [pinned Vivian computations](radial_vivian.txt). The last uses Node.js and the pinned main objects from Git. The finite controls are separate from the general arguments.
+Compare [local cut controls](check_clean_boundary.txt), [expansion budgets](expander_checks.txt), [child states](radial_check.txt) and [pinned Vivian computations](radial_vivian.txt). The spare replay compiles the pinned C source with ziglang 0.14.1 or the compiler selected by the CC environment variable. The last uses Node.js and the pinned main objects from Git. The finite controls are separate from the general arguments.
+
+For the checked run use `python -B replay_expansion.py --full --jobs 3` from this directory. The [driver](replay_expansion.py) compares all nine outputs with the committed receipts. [Full replay](replay_expansion.txt) passed on 1 January 2027 UTC.

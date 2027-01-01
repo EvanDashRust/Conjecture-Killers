@@ -1,0 +1,8 @@
+Atlas {'cases': 2601, 'chains': 507, 'down': 2477, 'markers': 2651, 'moves': 27862, 'strict': 5, 'up': 13397}
+Sharp family L 6 blocks 1 all cycles 11 diameter 5
+Sharp family L 6 blocks 4 all cycles 32 diameter 11
+Sharp family L 6 blocks 11 all cycles 116 diameter 25
+Sharp family L 10 blocks 1 all cycles 135 diameter 9
+Sharp family L 10 blocks 4 all cycles 336 diameter 21
+Sharp family L 10 blocks 11 all cycles 840 diameter 49
+First-visit interval schedules 68010 unsafe revisit missing [8, 9]

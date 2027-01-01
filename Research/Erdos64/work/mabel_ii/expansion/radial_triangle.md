@@ -110,3 +110,5 @@ Finally \(B_U+B_S\le2e+3x+\sigma_X\). Outside \(11|S_3|\), the coefficients on t
 ## 5. Scope
 
 The calculation leaves three escape terms in place of the four in Pass 791. In particular triangles cannot by themselves support arbitrarily long weakly separated corridors with sublinear remaining exceptions. A dense region of long jumps or deep horizontal edges can still evade the bound. All statements are on actual induced regions, and no conversion of radial growth into arbitrary-set expansion is made here.
+
+Run `python -B radial_check.py` for the [table and physical controls](radial_check.txt). The separate audit of the original source is [here](radial_audit.md).

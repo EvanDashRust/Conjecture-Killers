@@ -1,0 +1,4 @@
+Pass 820 native deterministic JS replay, 2027-01-01.
+Replay: node check_pass820.js
+{"rings":90,"surgeryVariants":875,"cycleVisits":138400,"nonTriangle":45,"triangle":45,"fringeWitnesses":12936,"mixedFringeExcluded":12040,"arithmeticSets":400}
+Synthetic graph cycle surgery and abstract fringe arithmetic; no dyadic-free census, class ceiling, or formal certificate.

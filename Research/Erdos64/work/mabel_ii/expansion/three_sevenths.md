@@ -1,6 +1,6 @@
 # Vertex expansion smaller than the three-sevenths rate
 
-1 January 2027 UTC. This uses [a missing range of signed shifts](signed_shift_gap.md) on the *original* trial graph, [the one-end construction](expander_shield.md), and [independent batches with an internal choice](expander_activation.md). It gives an unconditional asymptotic **upper** estimate on expansion under the stated physical order guard. It is not a lower estimate on the order of the first failure of the conjecture.
+1 January 2027 UTC. This uses [a missing range of signed shifts](signed_shift_gap.md) on the *original* trial graph, [the one-end construction](expander_shield.md), and [independent batches with an internal choice](expander_activation.md). It gives an asymptotic **upper** estimate on expansion under the stated physical order guard. A uniform rate independent of the first finite witness requires the qualification in [the frontier](Frontier.md#finite-order-scope-update) following the audit in Vivian 804. It is not a lower estimate on the order of the first failure of the conjecture.
 
 ## 1. Result and parameters
 

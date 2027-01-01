@@ -4,6 +4,14 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## Finite-order scope update
+
+**The stronger power rates below are conditional as estimates independent of the first witness.** [Vivian 804](https://github.com/EvanDashRust/Conjecture-Killers/blob/3a5be188/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-804.md) locates a uniformity issue in the older all-scale exponent and the ordinary multiplicative margin feeding the signed slope. A denial along unbounded orders below a fixed N can become vacuous at finite N. Absorbing all orders up to \(2N\) need not furnish a constant usable to bound N itself. This warning applies throughout this directory to claims using those engines, including rates in the basis moment, robust rank, bank selection, price-gap and expander refinements. The finite controls are unchanged. [Vivian 806](https://github.com/EvanDashRust/Conjecture-Killers/blob/3a5be188/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-806.md) supplies a separate qualitative fallback. The [explicit physical estimate](expander_finite.md) uses independent finite inputs and gives the conservative upper bound
+\[
+                    \alpha(G)\le 2^{16668}\lceil\log_2(2n)\rceil n^{-1/3}.
+\]
+The unconditional lower bound for all sides remains of order \(1/n\). No cutoff for the first obstruction has been deduced.
+
 ## Current gap
 
 [The three-sevenths bound](three_sevenths.md) gives the strongest asymptotic rate in this update. With \(0<\delta\le1/4\) from [all-scale paths](../../astra63/all_scale_paths.md#1-the-result), set \(\beta=1/2+(\delta/4)^2/10^5\), \(\rho=(1-\beta)/(2-\beta)<1/3\). At either physical minimum
@@ -13,7 +21,7 @@
 \]
 In particular \(a=3/7\) is available, and so is a slightly larger, unevaluated exponent. This uses the [short signed changes](signed_shift_gap.md), [heavy-link cycle](gap_support.md), [stable prices](stable_palette.md) and [offset accounting](expander_activation.md). [Finite price checks](check_price_batches.txt) and [graph tests](check_gap_support.txt) cover the local operations. The independent [compressed expansion estimate](expander_compressed.md) and [two-fifths result](expander_two_fifths.md) use different arithmetic budgets.
 
-Connectivity gives only \(1/\lfloor n/2\rfloor\) on all sides, and \(2/\lfloor n/2\rfloor\) at a 2-connected minimum. A cutvertex attains the former. The expansion lower bounds in this record address selected internal regions or sides avoiding particular configurations. A global eventual lower bound \(c n^{-3/7}\) with fixed \(c>0\), or the comparable rate on one growing 2-connected region with sufficiently few low sites, would suffice. The bounds above still allow the region sizes needed for failure. The explicit cutoff below uses its own, weaker, numerical estimate.
+Connectivity gives only \(1/\lfloor n/2\rfloor\) on all sides, and \(2/\lfloor n/2\rfloor\) at a 2-connected minimum. A cutvertex attains the former. The expansion lower bounds in this record address selected internal regions or sides avoiding particular configurations. With the stated upstream uniformity, a global eventual lower bound \(c n^{-3/7}\) with fixed \(c>0\), or the comparable rate on one growing 2-connected region with sufficiently few low sites, would suffice. The bounds above still allow the region sizes needed for failure. The explicit cutoff below uses its own, weaker, numerical estimate.
 
 ## New unrestricted pressure
 

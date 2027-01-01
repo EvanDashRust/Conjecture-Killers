@@ -2,6 +2,8 @@
 
 1 January 2027 UTC. The [frontier](Frontier.md) separates proved implications from outstanding premises. The unrestricted vertex ceiling is open. Work only on research/erdos64-mabel-ii-expansion. This directory is Research/Erdos64/work/mabel_ii/expansion. The earlier three-edge front remains on its own branch. Refresh origin/main and origin/research/erdos64-astra63 without moving another researcher's worktree.
 
+**First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** The improved powers use an earlier asymptotic path exponent and multiplicative slope whose finite uniformity requires a separate proof. The explicit one-third rate and the qualitative marked bounds are separate routes.
+
 ## Frozen inputs
 
 * Astra is included at 4f1a319211d98f46e67c367a7af6d2ab3ade29e9. Start with [Vise restart 80](../../astra63/ViseRestart80.md), [Astra's frontier](../../astra63/ViseFrontier.md), [the two physical minima](../../astra63/terminal_comparison.md#exact-reduction), [the expander argument](../../astra63/bare_expander_core.md) and [the marked radius theorem](../../astra63/radius_N.md).

@@ -1,0 +1,4 @@
+batches 145
+leaves 114433
+nonempty weight classes 2918
+weighted trees 1274

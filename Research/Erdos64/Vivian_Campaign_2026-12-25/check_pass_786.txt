@@ -1,0 +1,31 @@
+row 2 0 0 tested 128 added 21 valid 6 profiles 1 order lower 26 max 26 infeasible 0
+row 2 0 1 tested 388 added 60 valid 6 profiles 2 order lower 28 max 28 infeasible 0
+row 2 0 2 tested 1021 added 134 valid 0 profiles 0 order lower Infinity max 0 infeasible 0
+row 2 0 3 tested 2517 added 267 valid 0 profiles 0 order lower Infinity max 0 infeasible 0
+row 2 1 0 tested 545 added 81 valid 27 profiles 3 order lower 26 max 30 infeasible 0
+row 2 1 1 tested 1858 added 250 valid 46 profiles 5 order lower 28 max 32 infeasible 0
+row 2 1 2 tested 5989 added 663 valid 14 profiles 2 order lower 34 max 34 infeasible 0
+row 2 1 3 tested 17446 added 1545 valid 6 profiles 1 order lower 36 max 36 infeasible 0
+row 2 2 0 tested 1288 added 168 valid 60 profiles 3 order lower 32 max 34 infeasible 0
+row 2 2 1 tested 5479 added 660 valid 160 profiles 5 order lower 30 max 36 infeasible 0
+row 2 2 2 tested 21119 added 2068 valid 172 profiles 4 order lower 34 max 38 infeasible 0
+row 2 2 3 tested 74220 added 5835 valid 144 profiles 2 order lower 38 max 40 infeasible 0
+row 3 0 0 tested 538 added 57 valid 15 profiles 2 order lower 28 max 34 infeasible 0
+row 3 0 1 tested 2172 added 210 valid 24 profiles 3 order lower 32 max 36 infeasible 0
+row 3 0 2 tested 7211 added 587 valid 6 profiles 1 order lower 38 max 38 infeasible 0
+row 3 0 3 tested 19998 added 1323 valid 6 profiles 1 order lower 40 max 40 infeasible 0
+row 3 1 0 tested 1704 added 144 valid 24 profiles 3 order lower 32 max 36 infeasible 0
+row 3 1 1 tested 7339 added 528 valid 52 profiles 5 order lower 34 max 38 infeasible 0
+row 3 1 2 tested 27297 added 1640 valid 60 profiles 3 order lower 36 max 40 infeasible 0
+row 3 1 3 tested 83914 added 4167 valid 84 profiles 2 order lower 40 max 40 infeasible 0
+row 3 2 0 tested 3097 added 243 valid 6 profiles 1 order lower 38 max 38 infeasible 0
+row 3 2 1 tested 14860 added 990 valid 60 profiles 3 order lower 36 max 40 infeasible 0
+row 3 2 2 tested 60854 added 3307 valid 128 profiles 2 order lower 40 max 42 infeasible 0
+row 3 2 3 tested 218694 added 9585 valid 264 profiles 2 order lower 42 max 44 infeasible 0
+row 3 3 0 tested 5366 added 318 valid 6 profiles 1 order lower 42 max 42 infeasible 0
+row 3 3 1 tested 25347 added 1344 valid 84 profiles 2 order lower 40 max 40 infeasible 0
+row 3 3 2 tested 102672 added 4782 valid 264 profiles 2 order lower 42 max 44 infeasible 0
+row 3 3 3 tested 365846 added 15183 valid 996 profiles 3 order lower 44 max 48 infeasible 0
+sum 1078907 2720
+C12 admissible matching subsets: 11 maximum shared pairs: 2
+C12 all-private collar subsets: 179 maximum edges: 4 max patterns: 24

@@ -1,0 +1,4 @@
+Pass 815 native deterministic BigInt rational control, 2027-01-01.
+Replay: node check_pass815.js
+{"tests":80,"blocks":90160,"roundingMoves":89180,"roundedFractionals":240,"strictReplacementTests":80,"abstractInteriorIntervalTests":80}
+Abstract triples only; exact fractional invariants and strict target arithmetic, no physical dyadic-free pole census or formal proof.

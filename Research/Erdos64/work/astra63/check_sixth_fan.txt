@@ -1,0 +1,6 @@
+stage 1 total 27 proved 22 unpaid [0, 1, 2, 3, 9]
+nodes, DFS 1671 447578520
+stage 2 total 47 proved 43 unpaid [0, 1, 2, 3]
+nodes, DFS 6001 1653390871
+stage 3 total 73 proved 62 unpaid [1, 4, 7, 8, 15, 18, 21, 22, 35, 38, 39]
+nodes, DFS 3846 1503026295

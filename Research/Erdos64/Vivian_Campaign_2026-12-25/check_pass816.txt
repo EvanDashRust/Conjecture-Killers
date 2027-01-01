@@ -1,0 +1,4 @@
+Pass 816 native deterministic JS replay, 2027-01-01.
+Replay: node check_pass816.js
+{"rings":120,"components":538,"cycleVisits":35128,"crossCycleVisits":32112,"pairCuts":12079,"permutations":120,"abstractBanks":198,"retainedWithReceiver":1392798,"retainedWithoutReceiver":1372503,"completeShiftFamilies":198}
+Actual synthetic ring geometry plus abstract arithmetic families only; no physical dyadic-free witness or formal proof certificate.

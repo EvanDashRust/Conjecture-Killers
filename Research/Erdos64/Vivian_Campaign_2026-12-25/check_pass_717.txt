@@ -1,0 +1,3 @@
+Pass 717 deterministic hosted JavaScript controls
+{"fourWitness":394,"eightWitness":8450,"overlapChecks":2214,"fixtures":220,"induced":397,"chordSplits":164,"outerMoves":397,"gapCrossings":159,"thetaChecks":159,"arith":5000}
+Generic graph geometry and arithmetic; not a dyadic-free census or Lean proof.

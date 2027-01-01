@@ -1,0 +1,1 @@
+{"walks":127170,"strip":115902,"centers":6400,"layers":1600,"packing":4940,"residual":205,"star":100,"metric":47522}

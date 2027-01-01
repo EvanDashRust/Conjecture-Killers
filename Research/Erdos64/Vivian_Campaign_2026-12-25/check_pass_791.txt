@@ -1,0 +1,22 @@
+Pass 791 deterministic literal controls; native Dot run 2027-01-01 UTC.
+{
+  "fixtures": 1800,
+  "balls": 900,
+  "vertices": 38588,
+  "edges": 45099,
+  "long": 1174,
+  "deep": 2057,
+  "triangles": 1715,
+  "high": 4991,
+  "fringes": 118,
+  "fringe_vertices": 124,
+  "max_fringe_union": 8,
+  "max_fringe_indices": 3,
+  "max_hull_distance": 3,
+  "bag_tests": 38588,
+  "edge_tests": 45099,
+  "low_defect_tests": 3,
+  "fringe_triangle_tests": 0,
+  "bipartite_controls": 691
+}
+No assertion of independent rooted-order search replay or full Lean proof.

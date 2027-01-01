@@ -1,0 +1,3 @@
+Short markers {'rooted tests': 4408, 'short moves': 27304, 'layers': 7227}
+Joint incidence payments {'tree charges': 775, 'component graphs': 775, 'actual bridges': 751}
+Power margins 400

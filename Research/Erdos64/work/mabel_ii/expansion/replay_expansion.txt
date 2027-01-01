@@ -92,6 +92,11 @@ expander_compact_checks PASS
 shared_fractional_cells_check PASS
 shared_tree_joints_check PASS
 shared_longest_check PASS
+expander_cubic_checks PASS
+minor_checks PASS
+radial_central_check PASS
+shared_circular_check PASS
+expander_joint_checks PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 96 failed 0
+Replays 101 failed 0

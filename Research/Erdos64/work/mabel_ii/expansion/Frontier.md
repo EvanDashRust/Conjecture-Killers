@@ -4,6 +4,20 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## The opposing jaw, average physical cost
+
+For **any** simple minor J with M vertices of a physical minimum of order n, put \(t=n/M\). The [minor criterion](minor_lower.md) bounds the cost \(f_k(J)\) of separating J into groups of size at most k, counting both deleted vertices and every repeated exterior name. For \(1<p<1/(1-a)\),
+\[
+          f_k(J)\ll_p M(t/k^{p-1})^{1/p}.
+\]
+The [simultaneous version](minor_lower.md#4-a-simultaneous-opposition-test-with-reuse-across-scales) sums over all dyadic k, allowing *unrelated* obstructing minors. A violation would supply a genuinely expanding induced region at exponent a by the elementary physical descent. In particular minimum degree at least three in J forces girth at most \((2/(p-1)+o(1))\log_2 t\) at growing t. For \(a<1/2\), p can approach two from below. Under the additional strict transfer one can take \(p>2\). No graph attaining the opposite minor-size condition has been forced.
+
+The [two- and three-interface restriction](three_port_cover.md) uses arbitrary degree on all the remaining sites. For pieces sharing one scale between the largest price gap and the maximum at every turn, and satisfying the stated cost ratios, the number covered is bounded linearly by the number of **distinct uncovered neighbors** plus one. Large unassigned chambers with just a few contacts cannot pay that count. For four or more interfaces the extra condition uses sums on two genuinely disjoint tracks.
+
+[Short residue lists](expander_cheap_residues.md) by local cycle growth and [covered losses](expander_covered_exits.md) give a [supercubic order requirement](expander_cubic_arms.md) at every fixed-rate expanding subgraph of order h in a 2-connected minimum. With \(Q=1/(1-\beta)>2\) as specified there, this is \(n\gtrsim h^{1+Q}/\log^{203Q}(2h)\), even with a positive fraction of low sites inside the subgraph. [At polynomial scales](expander_joint_compact.md) the bill adds for disjoint expanding sets without requiring their neighborhoods disjoint. These tests use the separate uniform and modular inputs.
+
+The [retained-ear argument](radial_central.md) strengthens the receiver bound below to \(P\le2a+3(P-b)+2e\). The [cycle version](shared_circular_strict.md) concerns actual gaps near the maximum cycle length. [The explicit fallback](radial_cubic_menu.md) has \(P\le80k^2\lceil\log_2(2k)\rceil\) for positive terminal cardinality excess k. [Many independent copies](shared_large_packets.md) are available on separate returns in the indicated alternative. [Vivian 834](https://github.com/EvanDashRust/Conjecture-Killers/blob/e0fec82d/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-834.md) gives synthetic safe price windows, so no general closure by density and individual gap bounds alone is inferred.
+
 ## The opposing jaw, second selection
 
 [Matching across physical cuts](matching_union.md) now allows a second minimization over **unions of whole regions**. The outside expansion survives rounding a cut back to these regions by a constant factor. A vertex in the chosen cut cover is paid for only once, even when its edges reach many regions. The low count in the restored induced graph is at most the cut price plus the original low count. [Fractional carriers](shared_fractional_cells.md) permit overlapping tests and give a separate repeatable induction with explicit coefficient decay.

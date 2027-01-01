@@ -1,0 +1,3 @@
+Colored physical returns {'returns': 4165, 'repeated names': 1581, 'erasures': 1581}
+Induced expansion margins {'cuts': 15233, 'maximizers': 70}
+Incidence choices {'orientations': 140, 'witness arcs': 5370}

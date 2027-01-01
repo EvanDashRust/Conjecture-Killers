@@ -4,6 +4,12 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## At the average cost of a branch set
+
+* Start with [opposing descent](shared_tree_descent.md) and [the minor extraction](minor_lower.md). The key extra charge in the descent is the sum of *all* outgoing intersections at a bag. The constant term for \(m_0\) in that theorem must be fixed before comparing a sequence. Check [the low-arity cover](three_port_cover.md) against the actual contacts of any proposed cells. [Controls](minor_checks.txt) include contraction and two-path tests.
+* [Short residues](expander_cheap_residues.md), [covered incidence loss](expander_covered_exits.md), [the compact test](expander_cubic_arms.md), then [the joint test](expander_joint_compact.md) give stronger costs at a width witness. The joint test requires a polynomial relation between the graph and the tested scale. The low-site count of any proposed physical support still needs to be measured.
+* Use [the full retained graph](radial_central.md) for terminal savings, [the circular restriction](shared_circular_gap.md) followed by [its improvement](shared_circular_strict.md) for a longest cycle. Keep [the synthetic obstruction](https://github.com/EvanDashRust/Conjecture-Killers/blob/e0fec82d/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-834.md) in view before trying to close the argument by isolated price estimates.
+
 ## New tests to try first
 
 * Try to force the [whole-cell matching test](matching_union.md#4-bounded-contacts-and-large-numbers-of-cells) or the [overlapping-carrier test](shared_fractional_cells.md). For a proposed small-boundary tiling check [essential endpoints](port_exhaustion.md) and [price overlap](price_overlap.md). A single unusually small union suffices to stop an iteration, so record every coefficient decrease.

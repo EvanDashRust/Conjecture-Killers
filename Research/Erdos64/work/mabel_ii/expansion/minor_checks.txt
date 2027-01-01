@@ -1,0 +1,8 @@
+bridge components 2054
+external occurrences 12366
+joint four-port cycles 1022
+lifted single circuits 146
+model edge intersections 2562
+pieces 6331
+projected digons 92
+simultaneous scale tests 980

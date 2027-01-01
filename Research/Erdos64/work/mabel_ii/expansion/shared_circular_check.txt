@@ -1,0 +1,8 @@
+crossing components 144
+exact rational implications 68
+excluded coordinate ranges 1
+offset records 777
+simple alternating cycles 19281
+small components 173
+tested gaps 740
+tree cases 160

@@ -1,0 +1,18 @@
+2-connected atlas through seven sites and nine edges, plus synthetic graphs
+at least four contacts 8
+compulsory long segments 4
+longest Q 1133
+mixed tripod reversals 2
+nontrivial interval groups 355
+one-ear additions 1855
+optional long segments 48
+ordered interval groups 2227
+paired crossing arms 8
+silent contacts 46
+spare and run inequalities 90302
+tail minimizations 40600
+tested gaps 1389
+tree contact sets 825
+tripod pivots 8
+whole retained paths 2491
+All checks passed

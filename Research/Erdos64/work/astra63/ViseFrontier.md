@@ -1,8 +1,10 @@
 # Operation Vise · frontier on 1 January 2027 UTC
 
-**Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart79.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
+**Open in this work.** No complete proof or verified counterexample. Current branch research/erdos64-astra63. Start from [the latest restart](ViseRestart80.md), [linear minimum prices](cardinality_prices.md) and [Pass 512](https://github.com/EvanDashRust/Conjecture-Killers/blob/db570a34/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-512.md). This index separates consequences of the written inputs from completed finite computations. None of the full bounds below has a new end-to-end Lean verification.
 
 ## Decision sheet
+
+* [Opposite wings](opposite_wings.md) now give a joint budget of eight in the five-site last-sphere case. A five on one side forces two depth-three trees on the other. [Restart 80](ViseRestart80.md) records the common-vertex condition and the unsuccessful joint search.
 
 * **Five joint arrangements still open.** [Restart 79](ViseRestart79.md) supersedes the eleven-entry count below. [The six further closures](sixth_boundary.md) leave only 1, 4, 15, 18, 35. No height-three source has a direct option to the center, and the three-to-five internal path restriction now holds at all four sources. Radius six is still unresolved.
 

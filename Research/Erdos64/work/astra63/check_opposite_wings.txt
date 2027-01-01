@@ -1,0 +1,4 @@
+arithmetic survivors 26
+cycle prices 7776
+layered graphs 2500
+vertex intersections 35084

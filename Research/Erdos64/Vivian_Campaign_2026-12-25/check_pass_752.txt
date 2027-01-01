@@ -1,0 +1,1 @@
+{"even":887,"odd":913,"conflicts":1440,"desc":360,"splits":0,"comparisons":60884879,"scope":"synthetic crossing-condition controls, not a graph-order census"}

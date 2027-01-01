@@ -1,0 +1,5 @@
+common by height 0 patterns 0
+common by height 1 patterns 0
+common by height 2 patterns 0
+common by height 3 patterns 127
+common by height 4 patterns 147520

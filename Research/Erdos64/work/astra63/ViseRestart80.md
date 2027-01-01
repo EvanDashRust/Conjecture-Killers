@@ -17,3 +17,5 @@ In the five-versus-three case start from the forced four or more leaves and eigh
 ## Late integration
 
 The verification fetch for ad373a66 brought main to 11270586. [Vivian Pass 696](https://github.com/EvanDashRust/Conjecture-Killers/blob/11270586/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-696.md) localizes the thin-ball cost to the activation radius of actual bypasses. It reports conditional growth with exponent 8/7 up to a logarithm and a cumulative estimate (13) for disjoint thin intervals. These claims need a separate audit. The activation scale remains variable. No new absolute circumference ceiling or numerical floor follows here. Her reference to eleven open entries predates the six closures at restart 79.
+
+[First-meeting control](check_exit_meetings.py) and [counts](check_exit_meetings.txt) enumerate nested partitions for a fixed choice of parents on eight labelled exit arms. At each height the block containing the first label is peeled off, testing the crossing pairs at that height. This uses only the pairwise cycle exclusions in §5. Abstract survivors at heights three and four do not certify physical realizability.

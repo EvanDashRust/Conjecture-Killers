@@ -1,0 +1,1 @@
+{"hosts":788,"gaps":728,"bodyChecks":1037,"ordinaryPriceBodies":61,"sameV":21,"crossUV":40,"smallV":12,"greedyIntervals":12,"coveredSites":24,"shortPatchChecks":690,"jointPatchBanks":294,"topGaps":185,"topCompatible":197,"middleChecks":728}

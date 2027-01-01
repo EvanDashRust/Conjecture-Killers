@@ -1,0 +1,3 @@
+Pass 712 deterministic hosted JavaScript controls
+{"pathPacking":260,"tailChecks":97,"fixtures":140,"eligibleChecks":260,"packingChecks":140,"coverChecks":11554,"cutAvgChecks":260,"lowNeighborChecks":40,"arith":5000,"scaleChecks":5000}
+Generic graph geometry and arithmetic; not a dyadic-free census or Lean proof.

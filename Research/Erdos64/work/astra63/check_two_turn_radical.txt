@@ -1,0 +1,4 @@
+nonsingular principal 761
+principal determinant and correction 2000
+radicals with all states 16
+symmetric extensions 16384

@@ -1,0 +1,4 @@
+two-body spectra 50000 allowed 3947
+compatible rectangle cluster controls 2000
+abstract saturated hierarchy level arithmetic 40
+PASS

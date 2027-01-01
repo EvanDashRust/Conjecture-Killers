@@ -1,0 +1,3 @@
+Pass 703 — deterministic hosted JavaScript activation geometry and arithmetic controls
+{"serialFixtures":180,"pivotChecks":1468,"activationChecks":423,"bridgePivots":299,"highPivots":1151,"pathFixtures":250,"curveChecks":4762,"monotoneChecks":1063,"blockSplits":3489,"wholeBlock":425,"chargeChecks":2000,"ampChecks":3000}
+All checks passed. Synthetic region and geodesic fixtures may contain dyadics. These test one-joint exterior equivalence, actual block splits, monotonicity and charge algebra, not the analytical inputs or an unrestricted proof.

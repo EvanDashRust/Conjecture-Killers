@@ -1,0 +1,1 @@
+{"hosts":540,"vertices":57042,"eligible":54481,"bad":39818,"selected":3987,"removed":35831,"coverSites":100361,"pathSites":26727,"radiusRange":16144,"maxPickedRadius":199,"distinctRadii":1328,"zeroBad":61}

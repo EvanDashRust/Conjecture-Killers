@@ -1,0 +1,4 @@
+exact coordinate loss ledgers 6000
+transport window controls 3710 distinct started chains 6845
+weighted dense gap checks 583293
+PASS

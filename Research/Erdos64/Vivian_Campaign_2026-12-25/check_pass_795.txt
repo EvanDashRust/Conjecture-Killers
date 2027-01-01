@@ -1,0 +1,116 @@
+Pass 795 deterministic native exact replay Jan 1 UTC.
+{"prefixes":98,"classes":49,"bijections":392,"candidateChecks":14960,"coverage":392}
+{
+  "by": {
+    "1,3": {
+      "cases": 4,
+      "covered": 16,
+      "best": 0
+    },
+    "1,4": {
+      "cases": 2,
+      "covered": 4,
+      "best": 0
+    },
+    "0,4": {
+      "cases": 8,
+      "covered": 64,
+      "best": 2
+    },
+    "1,2": {
+      "cases": 6,
+      "covered": 24,
+      "best": 2
+    },
+    "0,3": {
+      "cases": 8,
+      "covered": 128,
+      "best": 4
+    },
+    "2,0": {
+      "cases": 3,
+      "covered": 4,
+      "best": 4
+    },
+    "0,2": {
+      "cases": 8,
+      "covered": 96,
+      "best": 5
+    },
+    "1,1": {
+      "cases": 4,
+      "covered": 16,
+      "best": 6
+    },
+    "1,0": {
+      "cases": 2,
+      "covered": 4,
+      "best": 6
+    },
+    "0,1": {
+      "cases": 3,
+      "covered": 32,
+      "best": 6
+    },
+    "0,0": {
+      "cases": 1,
+      "covered": 4,
+      "best": 8
+    }
+  },
+  "total": {
+    "calls": 38051,
+    "reject": 182881,
+    "attempts": 199732,
+    "coverage": 392
+  },
+  "best": 8,
+  "witness": {
+    "prefix": 0,
+    "weight": 4,
+    "y": 0,
+    "mp": 0,
+    "candidate": 192,
+    "X": 3,
+    "best": 8,
+    "witness": [
+      [
+        15,
+        23
+      ],
+      [
+        15,
+        24
+      ],
+      [
+        16,
+        25
+      ],
+      [
+        16,
+        26
+      ],
+      [
+        17,
+        27
+      ],
+      [
+        17,
+        28
+      ],
+      [
+        18,
+        29
+      ],
+      [
+        18,
+        30
+      ]
+    ],
+    "calls": 19329,
+    "reject": 101676,
+    "attempts": 110533,
+    "aborted": false
+  }
+}
+All prefix-resource bijections were literally checked, no search cap/abort. Actual template paths screened C4/C8/C16.

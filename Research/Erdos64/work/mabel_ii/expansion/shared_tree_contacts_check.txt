@@ -1,0 +1,4 @@
+chosen 802
+folds 1350
+powers 1440
+repeated 450

@@ -20,6 +20,20 @@ Three lower tests are available. [Preserved block order](radial_uniform_inverse.
 
 The [alternating-contact proof](crossed_stars.md) supplies a linear interval on a rail with many independent dense arms to few labels when no one label has linear occupancy and through prices have a linear cap. It needs no nearby mate at an arm. [Short signed service](shared_signed_service.md) and [a direction supported on a whole contact system](radial_uniform_support.md) are additional tools. In the [Broken Chain passes through 823](https://github.com/EvanDashRust/Conjecture-Killers/tree/53d02607/Research/Erdos64/Vivian_Campaign_2026-12-25), see also [separation of the lock contacts](radial_uniform_lock.md) and the [cost of every mixed contact](shared_gap_charges.md).
 
+## Geometric restrictions on a lower witness
+
+The [square theorem](physical_squares.md) applies when the opposite arcs of one real cycle are separated by distance m in **both** directions. Under the guarded path and representative inputs, every enclosing side S then has
+\[
+      |\partial S|+z\gtrsim m\quad\text{or}\quad
+        |S|\gtrsim m^{2+\sigma},\qquad
+          \sigma=\delta^2/(4(1-\delta)).
+\]
+Here z counts original low sites. The proof [traces an arc through actual cycles](square_trace.md) and retains one long simple path after deleting loops. The square may be generated entirely by short cycles. An independent deletion version of the estimate pays for removed vertices even at high degree. In particular every component of the part above a distance level meets that level in a set of small ambient diameter. [The packing version](square_packing.md) works across **all roots** with overlapping return paths. It bounds the number of separated exceptions and gives a local volume alternative at almost every site. This controls metric separation, with no conclusion on the size of an individual layer.
+
+In [the selected blocks](opposing_blocks.md), a growing actual boundary b is a [robust set of terminals](expander_extremal_contacts.md). At the stronger inputs, the original side order divided by \(b^{2+\eta}\) tends to infinity, \(\eta=(\delta/4)^2/(8\cdot10^5)\). This measures order against **boundary size**, not against inverse expansion. The [concentration alternative](expander_terminal_majority.md), [width test](expander_width_carrier.md), [allocation](expander_terminal_area.md) and [short connected support](expander_terminal_support.md) isolate the outstanding degree losses when attempting to shrink the support. [Shared labels](shared_tree_contacts.md) and [the aggregate bound](shared_tree_carriers.md) restrict paying for many near-square tests with the same labels.
+
+For [Vivian 824–826](https://github.com/EvanDashRust/Conjecture-Killers/tree/c2e1e2e9/Research/Erdos64/Vivian_Campaign_2026-12-25), the [new parity threshold](radial_exchange.md) works in the actual residual after removing the fixed strips. The [return count](radial_return.md) pays all components with bounded clean prices at once and gives many disjoint initial portions of long returns. Disjointness of their completions is not claimed. These results still allow a single large component.
+
 ## Finite-order scope update
 
 The [new expansion theorem](expander_half.md) avoids both disputed asymptotic inputs. For **every fixed \(0<a<1/2\)**,

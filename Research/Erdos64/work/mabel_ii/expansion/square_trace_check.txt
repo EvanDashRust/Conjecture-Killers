@@ -1,0 +1,7 @@
+erased walk steps 31166
+exact exponent tests 800
+localized events 67809
+physical layer cycles 4566
+retained checkpoints 2040
+simple physical traces 24
+square events 10312

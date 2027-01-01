@@ -1,0 +1,4 @@
+labels_used 2316
+low_occurrence_pairs 2958
+total_incidence_pairs 9975
+unions 250

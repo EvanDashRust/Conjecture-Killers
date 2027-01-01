@@ -1,0 +1,10 @@
+2-connected graph atlas through 7 sites and 12 edges, nonunit gaps
+Plus explicit terminal fixtures k=3,4,6,9,13 at unit and triple scale
+central sites 14795
+gaps 1718
+graphs 327
+minimum exchanges 6260
+mixed stages 12973
+stages 15365
+whole-graph counterexamples 10
+All checks passed

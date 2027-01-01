@@ -1,0 +1,6 @@
+Projection retention {'terminal sets': 32, 'actual sites': 367, 'distinct projections': 192}
+Ambient terminal tests {'real boundaries': 1648, 'protected contacts': 2336}
+Damage matching {'short disjoint paths': 758, 'actual narrow layers': 119}
+Area assignment {'residual lists': 7791, 'simultaneous assignments': 805, 'partial allocations': 34}
+Exact terminal exchanges {'averaging rounds': 33, 'mixed terminal sets': 5}
+Rational carrier margins 500

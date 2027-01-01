@@ -1,0 +1,13 @@
+2-connected atlas through 7 sites, 11 edges, plus synthetic fixtures
+deletion-critical fixtures 39
+exact subtree charges 41
+folded bodies 773
+graphs 221
+initial portions 447
+multiple distinct exit prices 1940
+rooted calls 27452
+shared prefix completions 61
+strict bipartition gain 77
+terminal pairs 4241
+tight nontrivial heights 6641
+All checks passed

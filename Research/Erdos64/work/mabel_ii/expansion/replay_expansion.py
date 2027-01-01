@@ -34,7 +34,9 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "radial_uniform_gap_check","shared_gap_checks",
       "opposing_controls","expander_slab_checks","radial_uniform_lock_check",
       "radial_uniform_support_check","shared_signed_service_check",
-      "expander_width_checks","radial_uniform_inverse_check","shared_tree_moment_check","shared_tree_descent_check"]
+      "expander_width_checks","radial_uniform_inverse_check","shared_tree_moment_check","shared_tree_descent_check",
+      "square_trace_check","radial_exchange_check","expander_terminal_checks","shared_tree_contacts_check",
+      "shared_tree_carriers_check","radial_return_check"]
 
 
 def run(script):

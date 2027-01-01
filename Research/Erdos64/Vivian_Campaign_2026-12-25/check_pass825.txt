@@ -1,0 +1,1 @@
+{"hosts":550,"tests":251,"lexPairs":483,"shortcutEars":425,"stripDescents":232,"descentSteps":232,"maxDepth":5,"terminalGeodesic":251,"unionBounds":935,"crossStripEars":12}

@@ -1,0 +1,1 @@
+{"hosts":300,"cuts":31500,"anchorEdges":848094,"kept":2248853,"exposed":1808210,"stripEdges":5943,"bands":1885138}

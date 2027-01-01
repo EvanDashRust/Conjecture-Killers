@@ -1,0 +1,4 @@
+Pass 822 native deterministic JS replay, 2027-01-01.
+Replay: node check_pass822.js
+{"partitions":1200,"roundingMoves":33839,"uniqueScaleTests":418,"forcedAlignment":418,"missingSmallerWitness":0,"twoPieceRings":140,"twoPieceVariants":420,"duplicateSuppression":140,"cycleChecks":9872}
+Synthetic actual two-piece geometry and abstract arithmetic only; no dyadic-free graph census or formal proof certificate.

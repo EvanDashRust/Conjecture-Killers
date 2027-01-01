@@ -1,0 +1,67 @@
+# The bounded-modulus return test without marked slot loss
+
+1 January 2027 UTC. This replaces the last local order step of [the block-ratio transfer](block_ratio.md#4-actual-labels-at-the-remaining-groups). It uses [the path bound from prescribed sites](shared_mark_depth.md), [the finite torso argument](shared_mark_torso.md), [terminal runs](../../astra63/terminal_runs.md), [the ordinary unit change](../../astra63/spare_unit.md), and the independent finite weak path test of [Pass 806](https://github.com/EvanDashRust/Conjecture-Killers/blob/3a5be188/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-806.md#2-uniform-weak-all-scale-path-coverage-in-arbitrary-g). This proof does not use the marked logical slot theorem. Its hypothesis is on **whole anchor-to-label path menus**, available in the application because it suffices for one of two arms at a common label to have all residues.
+
+## 1. A fixed-modulus assertion on physical components
+
+Let X be a simple 2-connected dyadic-free graph of order \(u\le2N\), with a numerical one-defect cutoff N as in [the path lemma](shared_mark_depth.md#1-statement). Along a sequence with \(u\to\infty\), let \(d=o(u)\) count sites of degree below three. Take a set Y of \(o(u)\) physical sites. Use any list of distinct components W of \(X-Y\), each of order \(o(u)\) uniformly, and choose for each one **one** exterior neighbor x as its anchor. The anchor may be shared by many components. Fix an integer \(h\ge2\).
+
+Suppose that for every listed W and every exterior neighbor \(v\ne x\) of W, the prices of simple \(x,v\) paths with nonempty interior entirely in W miss some residue modulo h. The missing residue can depend on W and v. Then
+\[
+                         \boxed{\sum_W |W|=o(u).}                  \tag{1}
+\]
+There is no bound on the number of different v at a component, on the degrees of x or v, or on the number of times the same v may serve. We can replace the common asymptotic size requirement by a partition of the listed W into a bounded number of batches, each of total order at most \(u/3\), since this is all the order slack used below. In this alternative we assume that every listed W has at least two exterior neighbors, as holds at the indicated size by 2-connectivity.
+
+## 2. One component and its true two-contact sets
+
+Form \(H_W\) on W, the chosen x and one formal site y. Keep all W edges, keep its incidences to x, and represent every other exterior incidence by a link to y. Keep only one edge after coincidences, recording the possible original last labels. Add \(xy\) for connectivity. This is a simple 2-connected graph. Deleting x or y leaves a connected graph since W sees both. After deleting an internal site every surviving component of W sees x or y, or the deleted site would separate X. No dyadic exclusion is imposed on \(H_W\). Every simple x-to-y path other than the edge itself opens to an actual passage to any label assigned to its last incidence.
+
+Let L denote the original low sites in W. A shore here is a nonempty connected set \(U\subseteq W-L\) with exactly two distinct exterior neighbors in **X**. There cannot be fewer neighbors for any nonempty connected subset of \(W-L\). Its original stars are full and the order including a possible single joint is below N, so keeping and possibly pruning that joint contradicts comparison. For two contacts the same order license holds since \(|W|+2<N\) eventually.
+
+Every shore has a proper traversal between its contacts. In fact its open transmission is an ordinary block chain, with at most two leaf leads, as in [the local order construction](../../astra63/terminal_scale_matching.md#2-a-local-order-bound). Keep just the edges meeting U. Each contact has at most two incidences into U by the one-defect test at the other contact after pruning if needed. A branch at one joint violates the same comparison. After deleting any leaf leads the two remaining terminals are distinct and of degree at least two. Two leads cannot have the same internal neighbor. That neighbor would have another neighbor by fullness, and the hanging ordinary part would give the forbidden sole-joint comparison. If there is only one lead, its next site is internal and therefore distinct from the other exterior contact. There is a nonbridge block since an open vertex of a chain of bridges alone could not be full.
+
+Every shore misses a residue modulo h on its own proper traversal. Indeed choose a site of U and a simple x-to-y path in \(H_W\) through it, by 2-connectivity. Open the last incidence to a specific real label v. This simple path with its ends outside U visits U once between its two distinct contacts. To enter and leave through one contact would repeat it. A second visit would likewise require repetition. Replacing the passage by an arbitrary proper traversal preserves the same exterior and the same final label, including when v is itself a contact. Thus full residue coverage would contradict §1.
+
+Use the [N-free two-site version of terminal runs](../../astra63/terminal_runs.md#terminal-runs-at-arbitrary-degree-with-fixed-incidences) on the connected trimmed pole, retaining its true two terminals. Its order is strictly below N, so the required two-site test holds. At order larger than the fixed threshold for h the two runs of h steps, one of either parity with difference two, would together give every residue modulo h. Adding back the leads preserves full coverage. We conclude
+\[
+                            |U|\le B_h                              \tag{2}
+\]
+with a constant depending only on h. In the torso argument this bound will be invoked only on sets having two actual exterior sites, never from a count of two after the merger at y.
+
+## 3. Placing one site in each minimal shore
+
+Take all inclusion-minimal shores in W. They are pairwise disjoint. For intersecting shores, the union has at least two outside neighbors and each component of the intersection has at least two as well. Exterior-neighbor submodularity forces the intersection to have exactly two, contradicting minimality for two different sets.
+
+Each contact of a minimal shore has **exactly two** incidences there. The upper bound was proved above. With one, remove its sole neighbor a in U. The remaining set is nonempty, since a singleton full set cannot have just two neighbors. Each remaining component has exterior contained in a and the other contact. This contradicts minimality. Nor can an exterior contact x' of a minimal shore lie in another minimal shore. The two neighbors of x' in the first would be the two exterior contacts of the second. Each would then have two neighbors in the second, necessarily the two exterior contacts of the first. This is a four-cycle. The supports of different minimal shores thus have disjoint interiors and may meet only at their contacts.
+
+Choose one interior site per minimal shore and call the set of chosen sites \(M_W\). Every x-to-y path of \(H_W\) visits at most \(h-2\) of them. Open it to a real x-to-v path as above. At each visited shore it traverses the whole two-contact passage. The two bivalent contacts and full interior give two choices differing by one by [unit change](../../astra63/spare_unit.md). They can all be chosen independently along that very same path. Consecutive portions can share one contact but its occurrence remains single. Visiting \(h-1\) chosen sites would therefore attain consecutive prices of width \(h-1\) at the **fixed** final label, impossible.
+
+## 4. Paying for all exceptional paths only once
+
+Apply [the torso lemma](shared_mark_torso.md) to \(H_W\), with \(S_W=L\cup\{x,y\}\), M equal to \(M_W\), \(t=h-2\) and \(B=B_h\). A connected set in its small-piece test misses \(S_W\) and has no incidence to y. All its exterior neighbors are unchanged from X, so (2) applies. The resulting \(D_W\) is a subgraph through \(S_W\) with
+\[
+             \#(M_W\cap V(P))\le k_h:=20(h+B_h+1)
+\]
+for **every** simple path P in \(W-V(D_W)\). Only this inequality and a cover of \(V(D_W)\cap W\) by at most \(2+|L|\) disjoint real paths are needed.
+
+The number of components W is \(o(u)\). For any fixed b the large ones cost at most \(u/b\) in number and those meeting an original low site at most d. In each other component of order at most b, fold Y to one site. A duplicate or a forced dyadic gives a power path through that component between two different Y sites, with at most \(b+1\) edges. The order comparison is at most \(b+1<N\). At each price, including two, projection onto Y gives a simple dyadic-free graph by doubling and lifting. Its order is below N and it has at most \(2|Y|\) edges. At fixed b the total is \(o_b(u)\), and then b may increase. Thus the path covers of \(V(D_W)\cap W\) together use \(o(u)\) paths. They are pairwise disjoint in the **original** 2-connected X. The [finite weak path estimate](https://github.com/EvanDashRust/Conjecture-Killers/blob/3a5be188/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-806.md#2-uniform-weak-all-scale-path-coverage-in-arbitrary-g) gives
+\[
+                         \sum_W|V(D_W)\cap W|=o(u).
+\]
+This step does not charge a high anchor once for every path, since it has already been removed from each path cover.
+
+Partition the W into at most four batches of total order at most \(u/3\) each. This is possible eventually by greedy packing since \(\max |W|=o(u)\), or use the assumed bounded number of batches. In each batch restore all Y. The induced physical graph has order at most \(u/3+o(u)<N\), including when \(u=2N\). Mark Y and every \(V(D_W)\cap W\) of that batch, covering all old low sites and retaining every other original star. Use \(M=\bigcup_W M_W\) in the batch. A nonempty unmarked set off M with at most two outside neighbors would have a connected component contained in one W with at most two actual exterior sites. That component must be a shore and must contain a minimal one, contrary to avoidance of M. Every path off the marks lies in a single \(W-V(D_W)\). Thus [the path bound (2)](shared_mark_depth.md#1-statement) with fixed \(k_h\) bounds each batch by \(o(u)\), proving (1).
+
+## 5. Application to a bounded stable modulus
+
+In [the anchor and label test](block_ratio.md#3-paying-for-the-anchors-without-a-path-exponent), assume \(H=h\) is fixed. Keep its earlier derivation of \(|A|=o(u)\) and its admissible return query. Put \(Y=A\cup Q\cup U\), using the actual anchor, explicit and implicit deletion sets. A component W of \(X-Y\) is a component off the anchors in the working induced graph. Exclude groups seeing the implicit losses as there. Every remaining W sees one or two anchors and its other exterior sites lie in Q. The order per **group** is \(O(t)\), with \(t=o(u)\) and \(t|Q|=o(u)\).
+
+Declare a group exceptional if some W in it has an anchor x and a different exterior site v with all h residues on actual x-to-v paths internally in W. If v is the other anchor, this already contradicts the fixed path residue there. Otherwise \(v\in Q\). Choose one such record per exceptional group. Two records at the same v from different groups are impossible.
+
+For the last assertion only **one** of the two chosen starts needs to give all residues. The other group can reach that same label from either of its anchors by a path with interior in its own connected W. For two different links, [the two-link theorem](../two_links.md#1-a-finite-four-choice-theorem) gives at least three usable pairs out of four, counting coincident starts as unusable. Thus the prescribed rich start of the first has a usable partner in the second. For a one-anchor group paired with a link use the one-anchor start with all residues and either distinct link end. Two different one-anchor groups have distinct starts. The latter cases use [the single-link endpoint test](../wide_escape.md#3-using-the-same-exit-in-either-direction). The paths have different anchors, meet just at the indicated actual v, and avoid other anchors. If v is in the stable graph, the resulting anchor-to-anchor lengths already violate its path rule. Otherwise use the reserved closing-path query after choosing the correct residue for a dyadic in the available middle range. Both groups and v are omitted from the return except at the two ends. All possible initial costs are \(O(t)\), as required there. This yields one simple physical dyadic cycle.
+
+Hence at most \(|Q|\) groups are exceptional, of total order \(o(u)\). In every surviving W choose any one incident anchor. The missing-residue hypothesis of §1 now holds, so their total order is also \(o(u)\). This contradicts retention of \(u-o(u)\) sites. It replaces the bounded-modulus branch in [the low-site ratio argument](block_ratio.md) subject to its other stated working-graph, endpoint and arithmetic hypotheses.
+
+Equation (1) by itself does not apply when **only** small two-contact sets miss a residue but some larger route already has all residues. It also does not supply a uniform bound when h varies. The new argument uses precisely the freedom to test a real initial return through two groups at one repeated label.
+
+[Finite geometry checks](shared_mark_checks.py) and [receipt](shared_mark_checks.txt) include 1,097 formal exit instances, 619 compressed sets, 14,455 surviving path connectivity tests, 3,658 rooted extensions and 254 actual choices on serial synthetic bodies. The fixtures test geometry, including low sites and possible articulation transitions. They need not be dyadic-free and do not test the asymptotic inputs.

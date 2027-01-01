@@ -1,0 +1,12 @@
+accuracy_steps 62579
+exact_carries 6030
+hazard_thresholds 130
+multiple_stage_rows 119760
+negative_increments 805675
+one_stage_rows 120729
+phase_bounds 3851
+saturation_rows 306
+shifted_pairs 8
+single_power_ranges 274507
+tight_boundaries 33
+PASS. Numerical implications only. The transport constant remains an input.

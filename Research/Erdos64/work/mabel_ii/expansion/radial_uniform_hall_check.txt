@@ -1,0 +1,14 @@
+Hall subfamily and endpoint controls = 258048
+activation and tail exponent rows = 12300
+actual independent passages = 48
+dyadic-free ring choices = 262144
+full three-site forbidden allocations = 1330
+integer functional weight lists = 280158
+local references = 14
+other open regions on bypass = 30
+signed strict lists = 136639
+strict positive lists = 214067
+three-unit equality = 11
+three-unit margins = 140558
+tight projected exterior vertex bills = 1
+PASS strict bills, real crossing example, and finite exponent checks.

@@ -1,0 +1,12 @@
+artificial_exit_graphs 1097
+compressed_sets 619
+crossing_pendant_pairs 252
+distinct_pendant_charges 8499
+independent_transits 254
+new_ears 601
+rooted_extensions 3658
+several_block_paths 315
+single_block_paths 14545
+torso_inseparability 14455
+two_arc_charges 67578
+PASS. Local finite geometry only. No first-witness or limit calculation.

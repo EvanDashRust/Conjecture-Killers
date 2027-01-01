@@ -1,0 +1,11 @@
+biconnected controls = 56
+disjoint initial cut approaches = 2094
+first activation tests = 42658
+joint maps on three blocks = 210
+local references = 23
+minimal block quotient restrictions = 1133
+optimal joint representatives = 630
+rational power identities = 1096
+real first-exit cycle charges = 43120
+simultaneous token ranks = 1190
+PASS finite support and cut geometry. No asymptotic estimate checked.

@@ -1,0 +1,18 @@
+polynomial_fragmentation matches 3 recorded lines
+local_full_star matches 7 recorded lines
+folded_star_cover matches 9 recorded lines
+local_steiner matches 5 recorded lines
+signed_steiner matches 7 recorded lines
+polynomial_cycle_packing matches 10 recorded lines
+block_path_power matches 5 recorded lines
+path_packing_cuts matches 8 recorded lines
+block_path_packing matches 5 recorded lines
+terminal_forest_boxes matches 4 recorded lines
+all_scale_paths matches 5 recorded lines
+finite cycle induction rows = 16470
+finite path induction rows = 6090
+fold scale and tail budgets = 4096
+local references = 52
+replayed geometric receipts = 11
+singleton path batch bases = 36
+PASS uniform scale controls. Written graph, order and analytic inputs remain separate.

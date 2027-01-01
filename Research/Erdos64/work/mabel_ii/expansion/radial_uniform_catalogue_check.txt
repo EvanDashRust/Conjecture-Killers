@@ -1,0 +1,8 @@
+both endpoint matches = 144
+exact protected replacements = 288
+false unprotected equality = 1
+local references = 9
+old sumsets with true holes = 132
+rational slope changes = 192
+two fringe comparisons = 4008
+PASS finite price inequalities. No enumeration of all physical donors.

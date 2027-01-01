@@ -1,0 +1,10 @@
+anchors 1076
+compressed block cuts 17279
+donor clearances 1800
+joint clearances 17930
+label splits 252
+one-step failures 466
+physical closed turns 6232
+physical open turns 18560
+token systems 18
+PASS

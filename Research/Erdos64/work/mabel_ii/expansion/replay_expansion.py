@@ -21,7 +21,12 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "radial_labels_check","radial_hex_check","radial_cells_check","radial_cells_audit",
       "shared_activation_check","shared_private_check","shared_rotations_check","shared_transfer_check",
       "check_uniform_band","expander_chain_checks","expander_groups_checks","radial_local_check","radial_uniform_check",
-      "shared_margin_check","shared_margin_damage_check","shared_margin_stationary_check"]
+      "shared_margin_check","shared_margin_damage_check","shared_margin_stationary_check",
+      "check_square_ears","expander_two_prices_checks","radial_uniform_all_check",
+      "radial_uniform_hall_check","shared_margin_slope_check","shared_margin_transport_check",
+      "shared_margin_width_check","radial_uniform_serial_check",
+      "radial_uniform_turn_check","radial_uniform_catalogue_check","shared_mark_checks",
+      "check_boundary_turns","check_residue_basis"]
 
 
 def run(script):

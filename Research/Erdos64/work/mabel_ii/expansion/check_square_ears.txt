@@ -1,0 +1,12 @@
+actual adjustable cycles 1920
+ladder controls 2
+least anchored uses at 5 4
+least anchored uses at 6 4
+opened circuits 39968
+paired circuits 30
+permutations 840
+shared target neighbors 18001
+two-loss tests 35760
+weighted Hall systems 364
+weighted subset tests 2184
+PASS

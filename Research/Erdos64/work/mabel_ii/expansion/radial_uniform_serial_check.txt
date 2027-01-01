@@ -1,0 +1,10 @@
+accepted systems = 2680
+literal dyadic-free hosts = 27
+local references = 11
+necessary detour checks = 6
+power improvements = 498
+safe detour obstruction = 1
+single neighbor tests = 1626
+strict two-sided integer budgets = 4250
+triangle systems = 4823
+PASS finite expansion, shortcut and price controls. No witness computation.

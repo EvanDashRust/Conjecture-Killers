@@ -1,0 +1,4 @@
+Actual charged visits {'prescriptions': 1169, 'both nontrivial': 35, 'asymmetric': 1148}
+Rational shelf and bin tests 4879
+Tree contact tests {'families': 100, 'runs': 1004, 'repeated class centers': 451}
+Adaptive weighted steps 72

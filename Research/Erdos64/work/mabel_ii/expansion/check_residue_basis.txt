@@ -1,0 +1,7 @@
+cycle vectors 119828
+fixture graphs 4
+full rank 41
+mixed bases 480
+parity constrained 11
+physical adjustments 2936
+PASS

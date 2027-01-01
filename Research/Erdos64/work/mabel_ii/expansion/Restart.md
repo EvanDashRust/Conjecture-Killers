@@ -2,9 +2,16 @@
 
 1 January 2027 UTC. The [frontier](Frontier.md) separates proved implications from outstanding premises. The unrestricted vertex ceiling is open. Work only on research/erdos64-mabel-ii-expansion. This directory is Research/Erdos64/work/mabel_ii/expansion. The earlier three-edge front remains on its own branch. Refresh origin/main and origin/research/erdos64-astra63 without moving another researcher's worktree.
 
-**First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [five elevenths](expander_five_elevenths.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
+**First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [six thirteenths](expander_six_thirteenths.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
 ## Current restart
+
+1. Read [the two-price argument](expander_two_prices.md) after the simpler ladder below. In particular check §4 at an interior old anchor and §7 when mixing red and blue links. Apply [the longer retained passage](expander_six_thirteenths.md) at ordinary classes. The rate using only local inputs is every fixed exponent below \(6/13\). For the marked transfer see [block ratio](block_ratio.md) and its [alternative at fixed modulus](shared_mark_groups.md).
+2. For the new structural constraints use [boundary turns](boundary_turns.md), [the prescribed residue basis](residue_basis.md), [a physical cycle of nearly quadratic ear count](square_ears.md) and [its multiplicity variant](parallel_ears.md). These are separate statements. Keep track of the actual price of a crossing before using it in a signed test.
+3. [The guarded packing proof](radial_uniform_packing.md) and [all-scale transfer](radial_uniform_all.md) now give an order ledger for the earlier exponents. The [width search](shared_margin_width.md), [slope algorithm](shared_margin_slope.md) and [transport proposal](shared_margin_transport.md) are a separate effectivity investigation. The proposed proof-search termination over models of arithmetic needs independent review. The searches have neither been implemented nor run. Do not infer numerical constants from the Z3 arithmetic checks.
+4. [Vivian's main through 815](https://github.com/EvanDashRust/Conjecture-Killers/tree/f8295f5c/Research/Erdos64/Vivian_Campaign_2026-12-25) covers further angular and serial developments. [Thin-ball activation](radial_uniform_activation.md) leads to [the first-turn charge](radial_uniform_turn.md) and [the cut version](radial_uniform_cut.md). For a possible order reduction use [serial neighborhood](serial_neighborhood.md), [bridge and substitution tests](radial_uniform_serial.md) and [bounded mean order](radial_uniform_catalogue.md). A principal unresolved question is what rules out an arbitrarily long string from one bounded list of efficient types.
+
+### Earlier steps
 
 * Use [the scope of the finite test](expander_finite_test_rate.md#5-inputs-and-scope), [three rails](expander_geodesic_gap.md), [armed bins](expander_armed_only.md), [the chain proof](expander_chain_scale.md), [the aggregate link count](long_links.md) and [the price ladder](four_ninths.md#3-reaching-the-upper-scales), in that order. Extend the middle scales by [grouping incidence nodes](expander_five_elevenths.md#3-a-light-forest-inside-small-diameter-incidence-groups). [The weighted example](expander_snake.md) explains why the quadratic bound cannot simply be made linear. Check [the actual offsets](expander_activation.md) and [earlier exterior labels](optional_batches.md) before using a progression on a physical cycle. The [separate interval proof](uniform_band.md) needs just a near-doubling conclusion on the chain. [Controls](check_uniform_band.txt) test individual paths, true cycle replacements and scale inequalities.
 * The [finite local slope](shared_margin.md) and [damaged transfer](shared_margin_damage.md) are separate from that proof. The [stationary search](shared_margin_stationary.md) is conditional on transport and width data. For the circumference power use [the metric ledger](radial_uniform_metric.md), [fixed reserve](radial_uniform_reserve.md), and [restricted-domain analysis](radial_uniform_power.md). Preserve its square-order guard. For [every-edge returns](shared_all_edges.md) separate fixed-threshold packing from any use of a uniform moment.
@@ -26,7 +33,7 @@
 
 ## Reproduction
 
-Use Python 3.12 with [requirements](../requirements.txt), assertions enabled, Node.js and a C compiler. The C check used ziglang 0.14.1 installed in that environment. From this directory run
+Use Python 3.12 with [requirements](requirements.txt), assertions enabled, Node.js and a C compiler. The C check used ziglang 0.14.1 installed in that environment. From this directory run
 
 ~~~powershell
 python -B replay_expansion.py --full --jobs 3

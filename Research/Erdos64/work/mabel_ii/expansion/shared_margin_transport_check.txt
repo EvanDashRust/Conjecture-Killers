@@ -1,0 +1,9 @@
+crude active cost unsat
+normalized active gain unsat
+positive moving discrepancy unsat
+normalized persistent clips unsat
+normalized persistent payment unsat
+persistent endpoint cost unsat
+full rung unsat
+partial rung unsat
+PASS. Linear implications only. No arithmetic proof-search or graph input evaluated.

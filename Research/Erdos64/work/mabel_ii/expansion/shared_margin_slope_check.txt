@@ -1,0 +1,3 @@
+selection_rows 1200
+translation_rows 1200
+PASS. Arithmetic parameters only. No value of a, D or the final slope computed.

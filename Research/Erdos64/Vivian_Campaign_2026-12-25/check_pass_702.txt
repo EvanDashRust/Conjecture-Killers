@@ -1,0 +1,3 @@
+Pass 702 — deterministic hosted JavaScript finite linkage and arithmetic controls
+{"fixtures":90,"maxFlowChecks":180,"submodChecks":18000,"nearMinSets":45166,"remotePatches":90,"linkagePatches":180,"selectedDetours":180,"detourLifts":90,"interferenceChecks":1,"dirtyFixtures":23,"remoteFixtures":60,"successFixtures":30,"intervalFixtures":350,"intervalChecks":199467}
+All checks passed. Synthetic graphs can contain dyadics; these are finite separator/linkage, real detour and exact optional-menu controls, not an unrestricted proof or Lean replay.

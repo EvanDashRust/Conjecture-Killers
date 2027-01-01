@@ -1,0 +1,9 @@
+rounded_auxiliary_gauges 48
+support_cuts 1704
+two_defect_supports 670
+synthetic width 3 depth 1 sat
+synthetic width 3 depth 2 sat
+synthetic width 3 depth 3 sat
+synthetic width 3 depth 4 sat
+synthetic width 3 depth 5 unsat
+PASS. Restricted numerical checks only. No physical cutoff inferred.

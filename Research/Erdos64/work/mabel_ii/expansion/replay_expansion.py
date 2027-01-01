@@ -19,7 +19,9 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "shared_pairing_check","shared_cut_returns_check","shared_escape_check","expander_switch_checks",
       "check_bonds","check_price_batches","check_gap_support",
       "radial_labels_check","radial_hex_check","radial_cells_check","radial_cells_audit",
-      "shared_activation_check","shared_private_check","shared_rotations_check","shared_transfer_check"]
+      "shared_activation_check","shared_private_check","shared_rotations_check","shared_transfer_check",
+      "check_uniform_band","expander_chain_checks","expander_groups_checks","radial_local_check","radial_uniform_check",
+      "shared_margin_check","shared_margin_damage_check","shared_margin_stationary_check"]
 
 
 def run(script):

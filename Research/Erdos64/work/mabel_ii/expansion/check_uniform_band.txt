@@ -1,0 +1,14 @@
+aggregate requests 4491
+avoiding menus 19857
+chain requests 3773
+circle replacements 580
+interlacing tests 576
+link interiors 19
+longest ladder 15
+paired windows 15080
+price partitions 760
+scale ladders 1242
+shared-pole families 3
+small ears on one cycle 40
+true pole paths 3232
+PASS

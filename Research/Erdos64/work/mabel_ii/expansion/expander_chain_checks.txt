@@ -1,0 +1,4 @@
+Weighted rail tests {'pairs': 911, 'mono': 1705, 'K4': 5172, 'transitions': 862, 'simultaneous triples': 260}
+Rank prefix controls {'visible gates': 336, 'prefixes': 168}
+Signed difference and offset batches 98
+Rational scale intervals 1374

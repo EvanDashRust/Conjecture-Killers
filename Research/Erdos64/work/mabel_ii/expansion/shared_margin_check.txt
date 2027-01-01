@@ -1,0 +1,13 @@
+automatic_weights 4412
+catalog_thresholds 2211
+dropped_root_charges 1215
+hereditary_budgets 16962
+label_folds 1458
+opened_fold_cycles 578
+origin_indices 10026
+scale_bounds 24186
+seam_graphs 26
+serial_margins 7350
+simple_seam_cycles 35730
+weighted_shifts 4800
+PASS. Local identities only. No quantitative slope or order threshold inferred.

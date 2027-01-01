@@ -35,6 +35,14 @@ shared_activation_check PASS
 shared_private_check PASS
 shared_rotations_check PASS
 shared_transfer_check PASS
+check_uniform_band PASS
+expander_chain_checks PASS
+expander_groups_checks PASS
+radial_local_check PASS
+radial_uniform_check PASS
+shared_margin_check PASS
+shared_margin_damage_check PASS
+shared_margin_stationary_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 39 failed 0
+Replays 47 failed 0

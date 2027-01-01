@@ -6,22 +6,26 @@
 
 ## Finite-order scope update
 
-**The stronger power rates below are conditional as estimates independent of the first witness.** [Vivian 804](https://github.com/EvanDashRust/Conjecture-Killers/blob/3a5be188/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-804.md) locates a uniformity issue in the older all-scale exponent and the ordinary multiplicative margin feeding the signed slope. A denial along unbounded orders below a fixed N can become vacuous at finite N. Absorbing all orders up to \(2N\) need not furnish a constant usable to bound N itself. This warning applies throughout this directory to claims using those engines, including rates in the basis moment, robust rank, bank selection, price-gap and expander refinements. The finite controls are unchanged. [Vivian 806](https://github.com/EvanDashRust/Conjecture-Killers/blob/3a5be188/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-806.md) supplies a separate qualitative fallback. The [explicit physical estimate](expander_finite.md) uses independent finite inputs and gives the conservative upper bound
+[The new trial bound](expander_five_elevenths.md) gives, for **every fixed \(0<a<5/11\)**,
 \[
-                    \alpha(G)\le 2^{16668}\lceil\log_2(2n)\rceil n^{-1/3}.
+             \boxed{\alpha(X)\le C_a\big(d/u+u^{-a}\big).}
 \]
-The unconditional lower bound for all sides remains of order \(1/n\). No cutoff for the first obstruction has been deduced.
+Here X is any simple dyadic-free graph of order \(2\le u\le2N\) with d vertices below degree three. A numerical cutoff N is enough, provided the one-defect test holds strictly below it. This uses the written [finite local ingredients](expander_finite_test_rate.md#5-inputs-and-scope), with no evaluation of \(C_a\). The reduction uses [a minimum theta compared with a geodesic](expander_geodesic_gap.md), [ordinary counts inside a chain](expander_chain_scale.md) and [simultaneous comparison across many links](long_links.md). The last step pays the actual shared poles only once. For [four ninths](four_ninths.md) this suffices directly. For five elevenths cut edges of the light incidence graph and reoptimize visits inside the whole participating groups, paying only the sites they share. The [three-rail obstruction](expander_snake.md) rules out a linear light diameter using the short theta hypotheses alone. It has bivalents on subdivision. [The group checks](expander_groups_checks.txt) include direct cycle enumeration on that example. See [the finite checks](check_uniform_band.txt). A separate [near-doubling window](uniform_band.md) uses [two simple cycles](phase_route.md) to escape a power endpoint.
+
+[Vivian 804](https://github.com/EvanDashRust/Conjecture-Killers/blob/3a5be188/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-804.md) locates a uniformity issue in the older all-scale exponent and the ordinary multiplicative margin feeding the signed slope. A denial along unbounded orders below a fixed N can become vacuous at finite N. Absorbing all orders up to \(2N\) need not furnish a constant usable to bound N itself. **The new trial bound avoids both inputs.** For earlier results relying on those engines, including the basis moment, robust rank and earlier expander refinements, keep the uniformity proviso until their respective transfers have been checked. The [ordinary slope](shared_margin.md), [damaged transfer](shared_margin_damage.md), [stationary reduction](shared_margin_stationary.md) and [restricted circumference theorem](radial_uniform_power.md) give separate local repairs under their indicated written inputs. In particular the last one requires \(w^2<N\). No unrestricted use of that inequality at the minimum is licensed. [Vivian 806](https://github.com/EvanDashRust/Conjecture-Killers/blob/3a5be188/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-806.md) supplies a separate qualitative fallback.
 
 ## Current gap
 
-[The three-sevenths bound](three_sevenths.md) gives the strongest asymptotic rate in this update. With \(0<\delta\le1/4\) from [all-scale paths](../../astra63/all_scale_paths.md#1-the-result), set \(\beta=1/2+(\delta/4)^2/10^5\), \(\rho=(1-\beta)/(2-\beta)<1/3\). At either physical minimum
-\[
-       \alpha(G)=o(n^{-a}),\qquad
-       a=1/(2+\gamma),\qquad \rho<\gamma<1-\beta.
-\]
-In particular \(a=3/7\) is available, and so is a slightly larger, unevaluated exponent. This uses the [short signed changes](signed_shift_gap.md), [heavy-link cycle](gap_support.md), [stable prices](stable_palette.md) and [offset accounting](expander_activation.md). [Finite price checks](check_price_batches.txt) and [graph tests](check_gap_support.txt) cover the local operations. The independent [compressed expansion estimate](expander_compressed.md) and [two-fifths result](expander_two_fifths.md) use different arithmetic budgets.
+At either actual physical order minimum n the new result gives \(\alpha(G)=o(n^{-a})\), and a balanced separator of size \(o(n^{1-a})\), for each fixed \(a<5/11\). Apply the estimate with a slightly larger exponent. The partition at scale s costs \(O_{a,\epsilon}(n s^{-a}+d(n/s)^\epsilon)\) names counting repetitions for every \(0<\epsilon<a\). This still allows the global connectivity lower bound \(1/\lfloor n/2\rfloor\), doubled if 2-connected. A cutvertex at an ordinary minimum attains the former by the equality of the two sides.
 
-Connectivity gives only \(1/\lfloor n/2\rfloor\) on all sides, and \(2/\lfloor n/2\rfloor\) at a 2-connected minimum. A cutvertex attains the former. The expansion lower bounds in this record address selected internal regions or sides avoiding particular configurations. With the stated upstream uniformity, a global eventual lower bound \(c n^{-3/7}\) with fixed \(c>0\), or the comparable rate on one growing 2-connected region with sufficiently few low sites, would suffice. The bounds above still allow the region sizes needed for failure. The explicit cutoff below uses its own, weaker, numerical estimate.
+An eventual lower bound \(c n^{-a}\) for one such fixed a and \(c>0\) would imply an absolute ceiling. It would also suffice to find even one induced region on \(u\to\infty\) vertices with \(\alpha\ge c u^{-a}\) and \(d=o(u^{1-a})\) as the order grows. No such lower bound has been proved. For a fixed positive lower bound \(\alpha_0\le1\) above order \(n_0\), [the independent effective estimate](expander_finite.md) gives
+\[
+  \alpha(G)\le2^{16668}\lceil\log_2(2n)\rceil n^{-1/3},
+  \qquad n\le\max(n_0,2^{220000}\lceil1/\alpha_0\rceil^4).
+\]
+Only the latter inequality assumes the additional lower bound. No unconditional ceiling or exclusion of any specific large first witness follows.
+
+The [earlier three-sevenths argument](three_sevenths.md), [compressed expansion estimate](expander_compressed.md) and [two-fifths result](expander_two_fifths.md) use different arithmetic budgets. The [actual-offset accounting](expander_activation.md) is needed whenever the exterior option of a physical switch can be shorter than its internal option. [Finite price checks](check_price_batches.txt) and [graph tests](check_gap_support.txt) cover the local operations.
 
 ## New unrestricted pressure
 

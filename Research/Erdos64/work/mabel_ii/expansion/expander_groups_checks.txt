@@ -1,0 +1,3 @@
+Cubic examples 8 enumerated simple cycles 4670
+Incidence overlap {'families': 800, 'original groups': 5570, 'cycles': 11}
+Exact scale checks 49900

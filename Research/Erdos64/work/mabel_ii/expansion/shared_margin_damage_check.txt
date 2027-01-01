@@ -1,0 +1,7 @@
+assembled_paths 400
+band_parameters 4050
+bridge_charges 5586
+brute_cuts 319
+longer_assemblies 95
+physical_bands 1765
+PASS. Arithmetic and physical bands only. No claim of asymptotic verification.

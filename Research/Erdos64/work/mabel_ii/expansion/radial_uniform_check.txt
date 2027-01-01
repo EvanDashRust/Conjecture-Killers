@@ -1,0 +1,12 @@
+coupled exponent corners = 12
+earlier replay, equal classes = 63
+earlier replay, separate caps = 14308
+earlier replay, target 18 = 7641
+earlier replay, target 9 = 7359
+frequent saving membership tests = 171629
+local dependencies and anchors = 129
+spacing choices = 4096
+strict folded cutoffs = 65529
+terminal excess endpoints = 263168
+PASS finite arithmetic, reference and earlier synthetic crossing controls
+No first-witness bound or proof-assistant certification.

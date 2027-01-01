@@ -2,7 +2,13 @@
 
 1 January 2027 UTC. The [frontier](Frontier.md) separates proved implications from outstanding premises. The unrestricted vertex ceiling is open. Work only on research/erdos64-mabel-ii-expansion. This directory is Research/Erdos64/work/mabel_ii/expansion. The earlier three-edge front remains on its own branch. Refresh origin/main and origin/research/erdos64-astra63 without moving another researcher's worktree.
 
-**First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** The improved powers use an earlier asymptotic path exponent and multiplicative slope whose finite uniformity requires a separate proof. The explicit one-third rate and the qualitative marked bounds are separate routes.
+**First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [five elevenths](expander_five_elevenths.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
+
+## Current restart
+
+* Use [the scope of the finite test](expander_finite_test_rate.md#5-inputs-and-scope), [three rails](expander_geodesic_gap.md), [armed bins](expander_armed_only.md), [the chain proof](expander_chain_scale.md), [the aggregate link count](long_links.md) and [the price ladder](four_ninths.md#3-reaching-the-upper-scales), in that order. Extend the middle scales by [grouping incidence nodes](expander_five_elevenths.md#3-a-light-forest-inside-small-diameter-incidence-groups). [The weighted example](expander_snake.md) explains why the quadratic bound cannot simply be made linear. Check [the actual offsets](expander_activation.md) and [earlier exterior labels](optional_batches.md) before using a progression on a physical cycle. The [separate interval proof](uniform_band.md) needs just a near-doubling conclusion on the chain. [Controls](check_uniform_band.txt) test individual paths, true cycle replacements and scale inequalities.
+* The [finite local slope](shared_margin.md) and [damaged transfer](shared_margin_damage.md) are separate from that proof. The [stationary search](shared_margin_stationary.md) is conditional on transport and width data. For the circumference power use [the metric ledger](radial_uniform_metric.md), [fixed reserve](radial_uniform_reserve.md), and [restricted-domain analysis](radial_uniform_power.md). Preserve its square-order guard. For [every-edge returns](shared_all_edges.md) separate fixed-threshold packing from any use of a uniform moment.
+* Further work should improve the lower bound on one selected region, or force a larger internal deficit than the marks a partition can supply. Upstream [Passes 804 through 810](https://github.com/EvanDashRust/Conjecture-Killers/tree/8ddf53e7/Research/Erdos64/Vivian_Campaign_2026-12-25) are available on main. Do not count an arbitrary number of edges to one boundary site as distinct labels.
 
 ## Frozen inputs
 

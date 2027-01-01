@@ -1,0 +1,10 @@
+NetworkX 3.7
+all nontrivial classes met = 2330
+center evaluations = 6781
+connected atlas graphs = 996
+distinct turn class meetings = 1484
+isometric first turns = 3156
+short quotient bases = 4697
+shortest turn prices = 25919
+threshold tree counts = 32912
+PASS finite geometry through seven vertices. No asymptotic implication.

@@ -1,0 +1,10 @@
+arithmetic DP base widths 4095 all F(W) <= (6/5) W^(21/50)
+P 32 F(floor(8P/7)+2) 5
+P 64 F(floor(8P/7)+2) 6
+P 128 F(floor(8P/7)+2) 8
+P 256 F(floor(8P/7)+2) 9
+P 512 F(floor(8P/7)+2) 12
+P 1024 F(floor(8P/7)+2) 17
+P 2048 F(floor(8P/7)+2) 21
+exact contraction inequalities PASS
+PASS

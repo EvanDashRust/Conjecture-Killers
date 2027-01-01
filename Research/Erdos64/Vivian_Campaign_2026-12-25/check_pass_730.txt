@@ -1,0 +1,1 @@
+PASS: 128 actual path layouts; 4096 maximal mixed-anchor triple-matching and shared excess controls; exact 42696X-3576w-16260f_W-12792E_R-8838F >= 26994u-10579251b; excess-sensitive certificate verified.

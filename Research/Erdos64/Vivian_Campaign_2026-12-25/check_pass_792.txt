@@ -1,0 +1,16 @@
+Pass 792 independent literal menus and exact arithmetic; native Dot run Jan 1 UTC.
+Wu Wv 2,4,6
+Pu Pv 4,6,8
+Pu Wu 2,6
+Pu Wv 4,6,8
+W1 W2 2,4
+P W1 2,6
+{
+  "menus": 6,
+  "pathCount": 19,
+  "intervalTests": 10605,
+  "dyadicTests": 31806,
+  "evenPass": 10,
+  "oddPass": 10,
+  "bills": 149450
+}

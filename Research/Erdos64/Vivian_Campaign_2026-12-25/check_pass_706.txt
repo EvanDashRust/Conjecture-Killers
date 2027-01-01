@@ -1,0 +1,3 @@
+Pass 706 deterministic hosted JavaScript controls
+{"unionChecks":6548,"prefixChecks":7434,"frontChecks":6548,"haloChecks":1798,"halos":360,"sites":90981,"distanceChecks":2158,"arithmetic":5000}
+Generic synthetic graphs; not a dyadic-free census or Lean proof.

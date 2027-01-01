@@ -1,0 +1,1 @@
+{"fam":139389,"blocked":64,"rigid":2916,"gap":7200,"doublings":4760,"orient":14400,"palettes":7200,"scope":"finite pair-family, gap and arithmetic controls; not a dyadic-free graph census"}

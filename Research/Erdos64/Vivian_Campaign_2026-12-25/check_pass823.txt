@@ -1,0 +1,4 @@
+Pass 823 native deterministic JS replay, 2027-01-01.
+Replay: node check_pass823.js
+{"hosts":370,"pairs":970,"gaps":1113,"minExchanges":1113,"exactOriginalPairs":1111,"connectors":120,"shortConnectors":80,"strictSkews":80,"wideConnectors":40,"selfEars":9750}
+Synthetic actual path exchanges and geometry, not dyadic-free graph census or a proof of the missing receiver theorem.

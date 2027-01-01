@@ -1,0 +1,19 @@
+Maximal shift formula: 3584 radius/shift-count checks.
+Cyclic gcd: 524032 checks.
+Four-generator circulants: 35016 exact deletion cases.
+Exact sufficient exclusion cutoff; largest lengths not refused by the gcd criterion alone (odd, 2 mod 4):
+1 0 0
+2 3 0
+3 3 0
+4 7 6
+5 21 18
+6 21 18
+7 21 18
+8 21 18
+9 35 42
+12 39 42
+16 39 42
+24 93 90
+32 93 90
+64 185 186
+128 381 378

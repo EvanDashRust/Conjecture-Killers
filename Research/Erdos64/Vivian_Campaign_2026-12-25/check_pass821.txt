@@ -1,0 +1,4 @@
+Pass 821 native deterministic JS replay, 2027-01-01.
+Replay: node check_pass821.js
+{"banks":240,"menus":698,"originalTotals":106475,"shortenedTotals":428170,"lowerFringeChecks":319180,"equalRatioSubstitutions":79}
+Abstract sumset and finite fringe arithmetic; no physical pole realization or class-ceiling proof certified.

@@ -1,0 +1,1 @@
+{"hosts":160,"variants":640,"singleVariants":320,"cyclesTotal":8676,"singleCross":3864,"liftedCross":3216,"liftedInternal":1600,"openedInternal":644,"openedSame":1296,"openedCross":1920}

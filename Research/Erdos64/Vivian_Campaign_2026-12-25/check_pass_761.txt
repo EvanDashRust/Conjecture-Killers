@@ -1,0 +1,4 @@
+even-cycle barrier dimensions 23 admissible adjacency masks tested 253
+longest-path endpoint masks 322 marked survivors 23 nonmarked survivors 92 odd cycle alternatives 92
+adjacent-mark odd-cycle level controls 23
+PASS

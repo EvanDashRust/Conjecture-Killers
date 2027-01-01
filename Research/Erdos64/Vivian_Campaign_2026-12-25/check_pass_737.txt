@@ -1,0 +1,2 @@
+Structured accounting controls: 720 graph/region/cutoff cases; 2899 selected cycles, 1874 repeated high-site occurrences, 60 one-defect hosts, 52 positive-average-excess Moore checks.
+Exact cutoff arithmetic at 3999 orders; 2703 logarithmic inversion test points. All controls passed. Ma-dependent inequalities are deductions from the stated input, not a verification of the preprint.

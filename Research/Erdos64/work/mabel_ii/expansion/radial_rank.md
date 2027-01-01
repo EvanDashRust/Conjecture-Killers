@@ -16,7 +16,7 @@ Let G be dyadic-free and 2-connected, of order n with z sites below degree three
 \[
                   \boxed{n\le C_L(1+z+g_L(G)+n/N).}             \tag{1}
 \]
-The constants are unevaluated. For either hypothetical least ordinary counterexample or a one-defect minimum of order n, increasing \(C_L\) gives
+The constants are unevaluated. For the edge-minimized classes see [an effective fixed-scale coefficient](radial_rank_cutoff.md) and [a competing upper bound](radial_rank_cutoff.md#7-an-opposing-bound-with-the-same-parameter). For either hypothetical least ordinary counterexample or a one-defect minimum of order n, increasing \(C_L\) gives
 \[
                      n\le C_L(1+g_L(G))\le C_L(1+\tau_L(G)).     \tag{2}
 \]

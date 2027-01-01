@@ -81,3 +81,18 @@ The program invocation in §2 and both finite searches in §3 are necessary part
 ## 6. Missing compatibility
 
 For example (1) bounds v by \(2D_L\) if \(g_L(G)\le v/(2D_L)\). A fixed L whose classes have this incidence rank would suffice. More generally, a computable upper bound \(g_L(G)\le a v+b\) with \(a D_L<1\) gives \(v\le D_L(1+b)/(1-a D_L)\). An upper bound tending to zero as L increases does not imply this inequality, because \(D_L\) varies as well. The argument is an effective coefficient at fixed scale, not an absolute ceiling or a decision of the unrestricted first failure.
+
+## 7. An opposing bound with the same parameter
+
+At either actual minimum, \(3\le L<v\), write \(d=0\) or 1 for the number of bivalents. The ranks in [the cycle theorem](radial_rank.md#1-statements) satisfy
+\[
+ \frac{v}{D_L}-1\le g_L(G)\le\tau_L(G)
+    \le 2^{340001}\!\left(v L^{-1/3}\ln(2L)+d(v/L)^{1/6}\right).       \tag{5}
+\]
+Indeed use [the full-star partition](expander_partition.md#1-partition-statement) at \(s=L\). Start with the subgraph on Y and, separately for each group, the closed graph on \(I_i\cup A_i\) keeping just the edges incident to \(I_i\). These graphs collectively contain every edge exactly once. Every cycle on each group graph has length at most L. Identifying each local copy of a boundary vertex with its actual site in Y increases binary cycle dimension by at most one each time. The already counted short cycles have disjoint edge supports across groups and remain cycles. Thus
+\[
+                  \tau_L(G)\le \tau_L(G[Y])+\sum_i |A_i|.
+\]
+Every subgraph on Y has at most \(2|Y|\) edges by §2. This gives (5), including the repeated use of one high-degree boundary vertex at many groups.
+
+Using instead [the improved partition](expander_power_partition.md#1-result) gives \(O_\epsilon(v L^{-a}+d(v/L)^\epsilon)\), where \(a>1/3\) is given there and \(0<\epsilon<a\). At \(L\ge v\) both ranks vanish. Thus the discrepancy is present for the same cycle-space quantity, before replacing it by an incidence count on a spanning tree. The [basis moment theorem](basis_moment.md) improves the asymptotic exponent to greater than one under its written path estimates. None of these upper bounds gives the coefficient inequality of §6. At the small cutoff five there is a separate [evaluated lower bound](radial_five.md) for the cycle-space quantity.

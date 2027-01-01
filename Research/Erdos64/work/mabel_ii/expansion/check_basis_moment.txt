@@ -1,0 +1,2 @@
+Greedy cycle space {'core pieces': 623, 'crossings': 6327, 'graphs': 538, 'separate contacts': 1833, 'thresholds': 2601}
+Simultaneous switches {'choices': 256, 'fixed witnesses': 128} independent classes 4

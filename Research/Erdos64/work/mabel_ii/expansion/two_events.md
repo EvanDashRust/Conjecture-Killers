@@ -10,7 +10,7 @@ For every nonempty **proper** S whose closed neighborhood \(S\cup\partial_G S\) 
 \[
                       \boxed{|S|\le111505\,|\partial_G S|.}       \tag{1}
 \]
-In particular this holds when the exterior label set is small but some of its vertices have arbitrarily many incidences. The argument never treats an ancestor link skipping layers as a graph edge. A separate test at a new root on the graph induced by a closed region is possible by the same proof.
+In particular this holds when the exterior label set is small but some of its vertices have arbitrarily many incidences. The argument never treats an ancestor link skipping layers as a graph edge. A separate test at a new root on the graph induced by a closed region is possible by the same proof. In §§1–4 it suffices for G to be connected and simple with no square, no octagon and no adjacent high vertices, with all sites of S having degree at least three in G. The full minimum assumptions are needed again in §5.
 
 ## 2. Retaining the right part of a shortest-path tree
 
@@ -28,9 +28,9 @@ where \(z_P\) counts vertices of degree two within P.
 
 ## 3. Why a serial string cannot consume the estimate
 
-Suppose first \(N>15200\). Use the incidence forest in Y on all its blocks, including bridges, with vertex nodes for articulation sites and marked vertices. Keep each incidence between these two kinds of nodes. A vertex of P that is low in P is one of its incidences, since otherwise it is unmarked with no other block at that site. The top vertex s of P is also an incidence. Indeed either it is the marked component top or its tree edge to its parent outside P makes it an articulation.
+Use the incidence forest in Y on all its blocks, including bridges, with vertex nodes for articulation sites and marked vertices. Keep each incidence between these two kinds of nodes. A vertex of P that is low in P is one of its incidences, since otherwise it is unmarked with no other block at that site. The top vertex s of P is also an incidence. Indeed either it is the marked component top or its tree edge to its parent outside P makes it an articulation.
 
-If P has at most two incidences, (2) gives \(|P|\le15200<N\). With zero or one bivalent it would itself be a forbidden one-defect example. Thus both sites must be bivalent, including s. This is impossible by [the shallow pole theorem](shallow_pole.md). One may use either [the hand proof](radial_pole.md), which needs only C4 and C8, or [the independently replayed radius certificate](check_shallow_spare.txt). In particular we did not bound the number of successive two-contact parts merely by counting the ends of their chain.
+If P has at most two incidences, it has at most two bivalents. Zero or one is impossible by [the one-bivalent hand proof](radial_no_spare.md). Alternatively in a true minimum with \(N>15200\), (2) bounds its order by 15200 so that zero or one would contradict the one-defect comparison. With two, both incidences must be bivalent, including s. This is impossible by [the shallow pole theorem](shallow_pole.md). One may use either [the hand proof](radial_pole.md), which needs only C4 and C8, or [the independently replayed radius certificate](check_shallow_spare.txt). In particular we did not bound the number of successive two-contact parts merely by counting the ends of their chain.
 
 All nonbridge blocks therefore have at least three incidences. Both endpoints of every bridge are retained, since an endpoint without any other incident block would have degree one and hence be marked. All leaves in the forest are marked vertices. A marked singleton component can be paid separately and need not be put in the forest. Thus the number of nodes of degree at least three is at most m and their total degree at most \(3m\), by the forest degree sum. Equation (2) bounds the total order of the nonbridge blocks by \(22300m\). Every unmarked site not included in any such block has at least three incident bridges and therefore costs one more branching node. In total
 \[
@@ -42,7 +42,7 @@ For (1) there may be marked tops inside S. In fact
            |S|\le 22301m+|\{\text{tops in S}\}|
                   \le 22301(4|B|+|\{\text{tops in S}\}|)+|B|.
 \]
-To keep the slightly sharper stated coefficient, observe that every component of Y with at least one block has at least one marked leaf, and the count of nodes of degree at least three in such a tree is at most its number of leaves **minus two**. A component whose top lies in S has an edge since all sites of S keep a full star. The spare unit per such component pays for these tops in (3), giving \(|S|\le22301m\le111505|B|\). If \(N\le15200\), instead \(n\le30399\) and \(|B|\ge1\). This proves (1).
+To keep the slightly sharper stated coefficient, observe that every component of Y with at least one block has at least one marked leaf, and the count of nodes of degree at least three in such a tree is at most its number of leaves **minus two**. A component whose top lies in S has an edge since all sites of S keep a full star. The spare unit per such component pays for these tops in (3), giving \(|S|\le22301m\le111505|B|\). This proves (1).
 
 ## 4. Explicit charge per omitted incidence
 
@@ -51,10 +51,10 @@ For **arbitrary** S in G, including the whole graph, repeat the construction omi
                   |S|\le22302(4|\partial_G S|+f+
                                    |\partial_G S|+f+1)           \tag{4}
 \]
-when \(N>15200\). Indeed every component has a site outside S or an end of an omitted edge, unless there is just the one component. Its top costs one. All newly damaged sites are marked, and the retained tree still spans each component. Equations (2) and (3) use no other hypotheses. At \(S=V(G)\) the tree is intact and only the root needs to be added to the f marks. In particular
+Indeed every component has a site outside S or an end of an omitted edge, unless there is just the one component. Its top costs one. All newly damaged sites are marked, and the retained tree still spans each component. Equations (2) and (3) use no other hypotheses. At \(S=V(G)\) the tree is intact and only the root needs to be added to the f marks. In particular
 \[
           n\le 22302\left(1+2|E|+2\sum_{v\in X}(p_v-1)\right)
-                         \quad(N>15200),                           \tag{5}
+ ,                           \tag{5}
 \]
 with \(p_v\) the number of genuine inward parents. A long merger with many actual parents is not yet counted once here.
 

@@ -2,7 +2,22 @@
 
 1 January 2027 UTC. **Open.** No unconditional absolute vertex ceiling or counterexample. We use n for the minimum order with minimum degree three, then minimize edges. N is the [one-defect minimum](../../astra63/terminal_comparison.md#exact-reduction), so \(N\le n\le2N-1\) if finite. M used in the [earlier front](../MabelRestart.md) counts logical slots. It is not a bound on the physical order.
 
+[Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
+
 ## New unrestricted pressure
+
+[Most vertices in expanding blocks](extremal_banks.md) now joins the two sides at a variable scale. Fix \(a<1/3\) positive, or use a stronger available partition exponent below. For \(0<\eta,\mu<1/4\) and \(n\ge4s,\ s=\lceil R^{(1+2\eta)/a}\rceil\), almost the entire minimum lies in the disjoint private parts of genuine 2-connected regions K. The omitted fraction is
+\(O(R^{-\eta\log_2(6/5)}+R^{-\mu}\sqrt{\ln R})\). Each region has order v, internal expansion and marked count z satisfying
+\[
+        R^{1/2-\mu}\le v\le2s<N,\qquad
+        \alpha(K)\ge c/(R^{1+\eta}\ln s),\qquad
+        2\le z\le2+vR^{-1+\mu}.
+\]
+All nonmarked stars are full. A smaller block with \(v<R^{1-\mu}\) is necessarily an ordinary two-terminal body. The count uses [Vivian 794](https://github.com/EvanDashRust/Conjecture-Killers/blob/26f702c9/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-794.md) on one ambient host at a time. [Ambient extremality](ambient_extremal.md) gives the internal lower bound from the **exterior** count. [Disconnected examples](disconnected_side.md) pass any prescribed finite list of small dyadic tests, and [component entropy](shared_components.md) quantifies repeated use of a label.
+
+[Disjoint adjustable cycles at every fixed depth](crossing_packing.md) give \(n\le C_K(1+|X_K|+\nu(E_K))\) for every root and fixed K, where \(X_K\) counts jump sizes above K and \(E_K\) horizontal heights above K. Here \(\nu\) counts a matching. For any fixed number of trees the long-edge witnesses can remain on the same adjustable simple cycle. This also works inside each block above. [The upper bound on cycle lengths in a minimum basis](basis_moment.md) gives
+\(\tau_L\ll n(\ln(2L)/L)^{1/(1-\delta)}\), with \(\delta>0\) from all-scale paths decreased to at most 1/4. In particular a strictly higher than first length moment is linear. [An elementary estimate](radial_five.md) gives \(\tau_5\ge1+n/54\) at an ordinary order-then-edge minimum. The lower coefficient for growing L remains uncontrolled.
+
 
 [Only two event types are needed](two_events.md). At any root, for a set S whose closed neighborhood contains no merger of jump at least five and no horizontal edge of mandatory height greater than two, one has
 \[
@@ -16,6 +31,9 @@ for every nonempty proper S in the true minimum. This theorem imposes no triangl
 * [The physical expansion upper bound](expander_finite.md) is \(2^{16668}\lceil\log_2(2n)\rceil n^{-1/3}\), including arbitrary degrees. Its proof uses the indicated finite path and switch inputs. [The partition](expander_partition.md) gives balanced separators of order \(O(n^{2/3}\log n)\) and a depth \(\lfloor\log_2(n/(4s))\rfloor\) hierarchy at fixed terminal scale s. Its unions need not be connected.
 * [The local lower bound](clean_boundary.md) gives \(|S|\le568|\partial S|\) when the closed region avoids long mergers, deep horizontal edges and triangles, at **any** root of the ambient graph. This uses no excess-degree bound. Its [transversal version](clean_boundary.md#6-a-transversal-version-at-the-true-minimum) forces disjoint exceptional events linearly often inside every weakly separated region of a sufficiently large minimum. The coefficient and cutoff from the boundary program are computable under its written inputs and unevaluated.
 * [The direct child count](radial_count.md) needs no order premise. [The potential](radial_triangle.md) leaves triangles entirely uncharged when paying excess degree instead. In particular \(n\le54+22z+106\sigma+70x+44e\) under only C4 and C8 exclusion, with notation there. The stronger result above uses 2-connected blocks of a padded graph and high-vertex independence at an edge-minimized order minimum.
+
+* [The strongest current expansion rates](expander_network_review.md) improve the upper estimate to \(o(n^{-a_*}\lceil\log_2(2n)\rceil^{29a_*})\), where \(a_*=1/(3-2\delta)\) for the [endpoint exponent](expander_endpoint.md) with the all-scale \(\delta\) decreased to at most 1/10. Alternatively use \(a_*=(1+2\beta)/3\) with [the block path input](expander_block_input.md). These rates use unevaluated constants. The [low-site ratio must diverge](expander_escape.md) at the corresponding power below the endpoint on growing 2-connected regions of vanishing low-site density.
+* [Single-apex tests](shared_extremal.md) reduce concentration at a sparse set of labels with relative inverse size R to orders \(O_\alpha(\ln^3 R)\) at each fixed positive incidence fraction \(\alpha\). [The logical comparison](shared_core.md) constrains the sum of the inverse price cutoffs needed to sustain such concentration. Neither argument yet rules it out.
 
 ## Other restrictions
 
@@ -33,7 +51,13 @@ by [the explicit cut licence](expander_finite.md#1-the-finite-result), for \(0<\
 
 ## Dependency and replay
 
-Start from [the audit of 746–748](expander_audit.md), [the finite alternative](expander_finite.md), [its hierarchy](expander_partition.md), then [the audit of the mandatory hull](radial_audit.md) and [the joint incidence proof](two_events.md). Vivian inputs are pinned to [main at 2aecaa89](https://github.com/EvanDashRust/Conjecture-Killers/tree/2aecaa89/Research/Erdos64/Vivian_Campaign_2026-12-25), Astra to [restart 80](../../astra63/ViseRestart80.md) at 4f1a3192. Run Python 3.12 with assertions on and [the existing requirements](../requirements.txt).
+Start from [the audit of 746–748](expander_audit.md), [the finite alternative](expander_finite.md), [its hierarchy](expander_partition.md), then [the audit of the mandatory hull](radial_audit.md) and [the joint incidence proof](two_events.md). Vivian inputs are pinned to [main at 2aecaa89](https://github.com/EvanDashRust/Conjecture-Killers/tree/2aecaa89/Research/Erdos64/Vivian_Campaign_2026-12-25), Astra to [restart 80](../../astra63/ViseRestart80.md) at 4f1a3192. The subsequent combined block count also uses 794 at main 26f702c9. Run Python 3.12 with assertions on and [the existing requirements](../requirements.txt).
+
+~~~powershell
+python -B replay_expansion.py --full --jobs 3
+~~~
+
+The individual original checks can also be run directly.
 
 ~~~powershell
 python -B check_clean_boundary.py
@@ -49,4 +73,4 @@ python -B radial_vivian.py --full
 
 Compare [local cut controls](check_clean_boundary.txt), [expansion budgets](expander_checks.txt), [child states](radial_check.txt) and [pinned Vivian computations](radial_vivian.txt). The spare replay compiles the pinned C source with ziglang 0.14.1 or the compiler selected by the CC environment variable. The last uses Node.js and the pinned main objects from Git. The finite controls are separate from the general arguments.
 
-For the checked run use `python -B replay_expansion.py --full --jobs 3` from this directory. The [driver](replay_expansion.py) compares all nine outputs with the committed receipts. [Full replay](replay_expansion.txt) passed on 1 January 2027 UTC.
+For the checked run use `python -B replay_expansion.py --full --jobs 3` from this directory. The [driver](replay_expansion.py) compares all listed outputs with the committed receipts. [Full replay](replay_expansion.txt) passed on 1 January 2027 UTC.

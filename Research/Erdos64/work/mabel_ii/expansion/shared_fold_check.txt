@@ -1,0 +1,11 @@
+Atlas through order seven
+cuts meeting labels 10259
+graphs 191
+price 2 21994
+price 4 1528
+trials 36292
+Naive fold has a duplicate and C4, C8. Blockers charge {8: 1, 4: 1, 2: 1}
+Tree projected counts [(2, 27)] deleted 27
+Tree projected counts [(2, 11), (4, 7), (8, 1)] deleted 39
+Degree-band estimates and 9,300 rational retention checks passed
+25,000 partial-sum ledger inequalities passed

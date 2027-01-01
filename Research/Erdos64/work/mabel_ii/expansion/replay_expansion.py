@@ -10,7 +10,10 @@ import sys
 
 HERE=Path(__file__).resolve().parent
 CORE=["check_clean_boundary","check_two_events","expander_checks",
-      "expander_power_checks","radial_check","radial_cycle_check","shared_check"]
+      "expander_power_checks","radial_check","radial_cycle_check","shared_check",
+      "check_ambient_extremal","check_basis_moment","expander_fan_checks",
+      "radial_pole_check","shared_extremal_check","shared_fold_check",
+      "shared_components_check"]
 
 
 def run(script):

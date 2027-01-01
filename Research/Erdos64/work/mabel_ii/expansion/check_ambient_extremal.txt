@@ -1,0 +1,4 @@
+Exterior split {'orders': 341, 'tested': 449836, 'viable': 4199}
+Block inheritance {'blocks': 1799, 'graphs': 995, 'nonbridge': 1044}
+Disconnected sides {'boundary sizes': 4064, 'disjoint triangles': 190, 'graphs': 2, 'lambda at least 8': 4}
+Round budget {'contractions': 295525}

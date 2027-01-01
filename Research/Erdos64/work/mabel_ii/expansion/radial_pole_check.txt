@@ -1,0 +1,5 @@
+cubic adjacent_high=77 missing_degree=1403 simple_C4=74 simple_C8=10 tested=1564
+high_path simple_C4=103 simple_C8=165 tested=268
+high_split simple_C4=1 simple_C8=2 tested=3
+pair missing_degree=8049 simple_C4=400 simple_C8=569 tested=9018
+split missing_degree=3 simple_C4=1 tested=4

@@ -19,7 +19,7 @@ When \(d\le1,\ 1\le h\le g\), choosing \(s=\lceil(g/h)^{3/4}\rceil\) or taking T
 \[
                   |T|=O\big(Cg(h/g)^{1/4}\ln(2g/h)\big).
 \]
-In particular the incidence count of the initial labels need not be small to make \(|T|=o(g)\). The [per-component name bound](../../astra63/all_boundary_names.md) is complementary, as it preserves the distinct labels.
+In particular the incidence count of the initial labels need not be small to make \(|T|=o(g)\). Using instead [the strict exponent](expander_power_partition.md#1-result) with \(a>1/3\) there and \(s=\lceil(g/h)^{1/(1+a)}\rceil\) gives \(|T|=O(g(h/g)^{a/(1+a)})\), with unevaluated coefficient. Indeed the second partition term for \(d\le1\) is at most \(g s^{-a}\). The [per-component name bound](../../astra63/all_boundary_names.md) is complementary, as it preserves the distinct labels.
 
 ## 2. Empty-in-mass degree bands
 
@@ -79,3 +79,5 @@ In a proposed sequence of growing minima with sets of \(o(g)\) labels carrying a
 For precision, take subsequential limits of the original normalized degree sums **at each individual degree**. Their total is finite by the global degree bound. On a diagonal choose \(D\to\infty\) so slowly that \(hD^{16}\le g\), \(D^{16}=o(g)\) and the actual normalized histogram through \(D^{16}\) differs from the limit histogram there in summed absolute error \(o(1)\). Then the band \((D,D^{16}]\) costs \(o(g)\) incidences. Section 2 applies with \(\tau=o(1)\) increasing it as necessary to cover \(1/D\). The full tail above any fixed degree A off the apex is bounded, in the upper limit, by the limiting histogram sum above A, which tends to zero. The first loss count excludes incidences preserved by renaming their other ends. This version produces actual finite graphs with a common apex **simultaneously at every price**.
 
 This reduction tests the concentration escape. It leaves open the case of a large component with one repeated apex and a small, nonzero supply of damaged ordinary sites, as well as the separate case with no concentration.
+
+[Structural controls](shared_fold_check.py) and [receipt](shared_fold_check.txt) test the simultaneous projection on 36,292 graph and cut combinations, two orders of selection on a tree, and a failed direct identification with a duplicate and two dyadic cycles. They also check the threshold arithmetic in §2 and retention at 9,300 rational parameter pairs. Run `python -B shared_fold_check.py` here. The partition theorem is a written input.

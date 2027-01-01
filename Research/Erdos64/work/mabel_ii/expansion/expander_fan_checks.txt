@@ -1,0 +1,3 @@
+All grouped source tests {'instances': 4417, 'varying maxima': 28, 'cut rows': 779776, 'maximal packings': 5886, 'rank drops': 3238, 'outer witnesses': 7437}
+Marginal potentials {'nonzero delay': 578, 'marginal duals': 1172, 'hazard intervals': 47463, 'infeasible': 28}
+Exact power margins 600 pair coincidence checks 328350

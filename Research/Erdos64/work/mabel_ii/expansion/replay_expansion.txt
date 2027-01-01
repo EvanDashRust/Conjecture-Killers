@@ -5,6 +5,13 @@ expander_power_checks PASS
 radial_check PASS
 radial_cycle_check PASS
 shared_check PASS
+check_ambient_extremal PASS
+check_basis_moment PASS
+expander_fan_checks PASS
+radial_pole_check PASS
+shared_extremal_check PASS
+shared_fold_check PASS
+shared_components_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 9 failed 0
+Replays 16 failed 0

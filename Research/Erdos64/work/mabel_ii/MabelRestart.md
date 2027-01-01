@@ -1,5 +1,7 @@
 # Mabel II · restart and audit map
 
+The subsequent [expansion campaign](expansion/Frontier.md) has its own [restart](expansion/Restart.md) on research/erdos64-mabel-ii-expansion.
+
 1 January 2027 UTC. The starting commit on research/erdos64-astra63 is
 `d3dcc00a5a171aef47e0bda605aef1b78b2ed5e3`. The independent work lives on research/erdos64-mabel-ii-three-edge entirely within this folder. See [the full index](README.md) for the secondary branches, computations and prior results. This is a research record, without a claim of priority.
 

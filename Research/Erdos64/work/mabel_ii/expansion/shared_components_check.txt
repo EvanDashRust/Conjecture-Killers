@@ -1,0 +1,3 @@
+Exact nonempty-subcollection tests on 1800 incidence profiles
+284 accepted with entropy, fractional and full moment checks
+Conditional expectations checked at 1420 sampling probabilities

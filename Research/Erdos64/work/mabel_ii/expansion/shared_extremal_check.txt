@@ -1,0 +1,12 @@
+alpha 1/4 gamma 1/16 bits of S,D 4080569 3060415
+alpha 1/20 gamma 1/256 bits of S,D 4080673 3060486
+degree payments 11401
+interior split checks 24669
+minimal weighted trials 1731
+nonzero incidence losses 5204
+proper weighted trials 850
+stage 0 16499
+stage 1 8608
+stage 2 3058
+stage 3 184
+Weighted exposure, label stages and coefficient checks passed

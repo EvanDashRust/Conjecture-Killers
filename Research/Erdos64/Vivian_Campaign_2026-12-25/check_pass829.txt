@@ -1,0 +1,1 @@
+{"hosts":616,"top":87,"compatibleBodies":10,"exactPairs":9,"crossExclusions":9,"triples":0,"goodMiddle":0,"physicalPairs":0,"fanVolume":0,"singleTripods":16,"twoTripods":16}

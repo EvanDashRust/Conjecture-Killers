@@ -1,6 +1,6 @@
 # Pass 802 — exact seven-cut rooted order cap, for all leaf degrees 3–7
 
-**Primary exact closure complete.** The width-six cap 18 of Pass 799 extends to a rooted width-seven cap of **19 physical vertices** in the triangle-free branch, with no cubic assumption. The order certificate has 1,628 equality classes and 12,977 distinct productions; the dependency graph is acyclic and every state has a unique physical order. The separate seven-cut literal full-bank replay is running at publication time; only the primary exact proof and both width-six regression checks have completed. No Lean proof or unrestricted ceiling is asserted.
+**Primary exact closure and separate literal full-bank replay complete.** The width-six cap 18 of Pass 799 extends to a rooted width-seven cap of **19 physical vertices** in the triangle-free branch, with no cubic assumption. The order certificate has 1,628 equality classes and 12,977 distinct productions; the dependency graph is acyclic and every state has a unique physical order. The separate seven-cut literal full-bank replay is now complete and reproduced every production, with zero missing parents. No Lean proof or unrestricted ceiling is asserted.
 
 ## 1. Exact rooted fragment theorem
 
@@ -28,6 +28,8 @@ Primary closure:
 - An independent calculation of the production dependency graph finds no cycle; minimum and maximum physical order agree for every state and match the order of its first recorded realization.
 
 In particular the 19-site cap is on *physical fragment order*, not the number of states and not just the absence of a completed width-seven graph. The prior Pass 168 theorem used a smaller dominated cover to rule out the empty cut; we need exact equality and the production graph to bound every rooted fragment's order. The same optimized code at width six reproduces all 90 exact state keys and all 297 productions of Pass 799. The new separate literal ordered-assignment checker also reproduces the entire width-six control bank (1,645 distinct traces, 299,283 matching-pattern visits, 297 productions).
+
+The independent replay constructs alternating matching component tables by an explicit walk, independently from the primary component-table builder, computes path-family sums by literal lists of lengths, and independently enumerates chosen subsets using precomputed raw pair-compatibility masks. It checked all 1,326,006 unordered pairs and 5,286,931 pair/cut sizes, 47,596 distinct labelled joins, 38,919 accepted, and 15,180,703 nonzero pattern visits using 34 independent trace tables. All 12,977 productions were reproduced exactly; zero missing parents, no time cap reached. The earlier direct per-join literal trace prefix (155 rows, 5,685 reproduced productions, 9,515,375 pattern visits, zero missing) was capped for runtime and superseded by this full independent trace-table replay.
 
 The supplied compact order certificate records all state IDs, actual cut counts, first productions, orders and complete production list. The standalone checker independently regenerates the equality bank; the optional primary-only flag skips the second full-bank audit, not the proof of acyclic order.
 

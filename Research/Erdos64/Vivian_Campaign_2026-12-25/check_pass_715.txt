@@ -1,0 +1,3 @@
+Pass 715 deterministic hosted JavaScript controls
+{"rings":120,"cycles":2250,"menuChecks":120,"arith":5000}
+Generic graph geometry and arithmetic; not a dyadic-free census or Lean proof.

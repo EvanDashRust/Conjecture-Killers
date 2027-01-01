@@ -1,0 +1,1 @@
+{"hosts":800,"gaps":281,"pairs":1506,"shortestCycles":442,"metricPairs":8396,"fringeTests":768,"nonGlobal":8,"externalShortcuts":117,"nontrivialGaps":299,"largeGap":85,"maxGap":17}

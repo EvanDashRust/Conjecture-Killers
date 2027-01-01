@@ -1,0 +1,8 @@
+closed_tests 403
+finite_threshold_rows 500
+histogram_tables 364
+intercepted_flag_paths 62
+nonempty_ear_families 319
+reduced_rooted_components 48
+rooted_cycles 1076
+PASS. Local charges and programs only. No asymptotic threshold evaluated.

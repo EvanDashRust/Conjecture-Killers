@@ -1,0 +1,7 @@
+group_charges 700
+outer_budgets 118
+piece_budgets 944
+restored_stars 3826
+truncated_path_tests 8757
+weighted_splits 6239
+PASS. Arithmetic, stars and path truncation only. No threshold search evaluated.

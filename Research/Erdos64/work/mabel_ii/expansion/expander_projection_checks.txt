@@ -1,0 +1,1 @@
+Old and new transits {'new minimum dearer': 177, 'route changes': 21, 'covered old anchors': 1551, 'mixed pairs': 1760, 'full circuit lifts': 9520, 'fixtures': 30}

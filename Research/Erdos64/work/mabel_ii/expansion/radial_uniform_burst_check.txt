@@ -1,0 +1,10 @@
+burst and series exponents = 2045
+connected first-use projections = 1400
+disjoint outward witness charges = 3452
+doubling schedules = 2000
+genuine ambient cut pairs = 5585
+geometric size comparisons = 56545
+local references = 36
+private branch cuts = 414
+restored minimum cuts = 90
+PASS finite geometry only. Synthetic hosts are not candidate minima.

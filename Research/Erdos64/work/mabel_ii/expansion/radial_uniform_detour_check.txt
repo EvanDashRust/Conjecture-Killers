@@ -1,0 +1,12 @@
+uncapped_logical matches 4 lines
+physical_detour_diverges matches 2 lines
+bounded_ratio_surplus matches 4 lines
+binary_frontier matches 5 lines
+weighted_line matches 6 lines
+direct mesh dyadic closures = 135
+fixed donor budgets = 59160
+independent arithmetic turns = 66303
+interpolation margins = 551
+local references = 68
+matched earlier receipts = 5
+PASS numerical and local geometry controls. Written inputs remain separate.

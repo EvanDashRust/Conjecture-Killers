@@ -1,0 +1,3 @@
+Four-terminal tree checks {'price tests': 11776, 'tripod ties': 8976, 'orders': 13176, 'ordered trees': 168}
+Window controls {'simple lifts': 2000, 'disjoint substitutions': 2650}
+Fixed edge threshold tests 470

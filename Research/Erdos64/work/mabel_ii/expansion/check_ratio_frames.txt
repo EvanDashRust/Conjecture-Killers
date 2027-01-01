@@ -1,0 +1,14 @@
+atlas graphs 538
+cluster obstructions 21181
+compatible frame paths 36
+consecutive gaps 1841
+contact pairs 1098
+cut with end overlap 108
+middle-site controls 124
+nonzero star directions 3888
+price inclusions 545
+propagation tests 37048
+retained frames 108
+ring shifts 69041
+sublist clusters 21726
+PASS

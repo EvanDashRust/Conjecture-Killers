@@ -56,6 +56,16 @@ radial_uniform_catalogue_check PASS
 shared_mark_checks PASS
 check_boundary_turns PASS
 check_residue_basis PASS
+check_ratio_frames PASS
+expander_ear_checks PASS
+expander_projection_checks PASS
+expander_visit_checks PASS
+radial_uniform_burst_check PASS
+radial_uniform_depth_check PASS
+radial_uniform_detour_check PASS
+shared_label_check PASS
+shared_mark_rate_check PASS
+shared_weighted_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 60 failed 0
+Replays 70 failed 0

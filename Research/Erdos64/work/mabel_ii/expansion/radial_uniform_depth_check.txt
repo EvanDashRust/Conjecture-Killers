@@ -1,0 +1,8 @@
+exact sibling sum hits = 50000
+interpolation threshold rows = 1580
+local references = 19
+nested color families = 65536
+plain palette recurrence = 239
+profile tests = 127300
+strict vacant children = 260712
+PASS finite gap, integer offset, and profile tests. No asymptotic certification.

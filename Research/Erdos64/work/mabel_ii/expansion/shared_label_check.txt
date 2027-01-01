@@ -1,0 +1,11 @@
+actual_bipartitions 2419
+common_padding_rounds 8790
+dropped_one_joint_branches 245
+formal_cycle_bounds 39994
+multiple_last_labels 1825
+opened_incidence_choices 22888
+padded_targets 339398
+two_end_compressions 235
+two_end_connectivity 9848
+two_end_middle_extensions 23
+PASS. Physical incidences, common padding and two-terminal geometry only.

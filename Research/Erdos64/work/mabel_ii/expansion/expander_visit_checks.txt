@@ -1,0 +1,3 @@
+Minimum visits {'optimized': 918, 'strict savings': 224, 'repeated class': 118, 'minimum comparisons': 17, 'expensive jumps': 48, 'other classes': 1}
+Shortcut windows {'reversed': 5493, 'interference': 10330, 'short closures': 3503, 'combined simple cycles': 1000}
+Rational seven-fifteenths tests 6039

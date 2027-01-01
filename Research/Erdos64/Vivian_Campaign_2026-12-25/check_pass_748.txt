@@ -1,0 +1,1 @@
+{"nest":68,"cutTests":17075,"robust":1299,"clean":3392,"collision":47,"scope":"synthetic nesting and leaf trimming controls; no deep theorem replay"}

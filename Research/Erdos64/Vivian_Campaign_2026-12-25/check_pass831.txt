@@ -1,0 +1,1 @@
+{"hosts":1087,"gaps":337,"contactWindows":2004,"cleanPrices":1160,"interiorConnectors":102,"colorPairs":10,"intervalBanks":182,"earTests":575,"crossingEars":77,"noncrossingEars":498,"arithmeticBanks":1200,"alternatingBanks":75,"alternatingPairs":0,"endpointZoneChecks":25869,"stretchedAlternating":9}

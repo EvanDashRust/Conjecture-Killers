@@ -1,0 +1,11 @@
+n=1 connected 1
+n=2 connected 1
+n=3 connected 4
+n=4 connected 28
+n=5 connected 302
+n=6 connected 2106
+n=7 connected 14812
+connected total 17254 {"tree":7809,"pentagon":12,"triangleLeaves":3478,"bouquet":5955}
+served-mask controls 6894 exceptional nets 120 hub-and-leaf ledgers 6760
+constructed bouquet controls 729
+PASS

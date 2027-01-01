@@ -1,0 +1,4 @@
+exact rational contraction inequalities PASS
+independent greedy line-set controls 5000 large decompositions 2677 three-cluster 1678 base 9355
+parallel bound coefficient 0.008159722222222223 target 1/125 0.008
+PASS

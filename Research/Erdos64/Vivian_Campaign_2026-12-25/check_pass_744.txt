@@ -1,0 +1,1 @@
+{"collections":700,"selectionSteps":12420,"residues":3812,"intervals":3500,"phaseRestarts":1039,"theta":5000,"parityTriples":42240,"linkBills":253440,"scope":"finite controls of adaptive selection, bounded residue representations and old-link parity; not a proof of cited routing theorems"}

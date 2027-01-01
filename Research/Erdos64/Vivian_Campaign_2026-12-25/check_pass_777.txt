@@ -1,0 +1,3 @@
+Shifted contraction: 3 shifts; exact base, two-/three-cluster inequalities passed.
+Admissible bounded-ear arithmetic: 22962 near, 14435 far cases; savings and split bounds passed.
+Explicit threshold P>=2^192, Delta<=P/1024: exterior-halo loss < P/2.

@@ -1,0 +1,33 @@
+// Deterministic synthetic controls for Pass 824. Not a graph census.
+'use strict';
+let seed=8242027;
+const rand=n=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed%n};
+function check(ok,msg){if(!ok)throw Error(msg)}
+function graph(n,edges){const a=Array.from({length:n},()=>new Set());for(const [x,y] of edges)if(x!==y){a[x].add(y);a[y].add(x)}return a}
+function paths(a,s,t){let all=[];function dfs(p,vis){let x=p.at(-1);if(x===t){all.push(p.slice());return}for(let y of a[x])if(!vis.has(y)){vis.add(y);p.push(y);dfs(p,vis);p.pop();vis.delete(y)}}dfs([s],new Set([s]));return all}
+function exchange(P,Q){let i=0,j=0;while(i+1<Math.min(P.length,Q.length)&&P[i+1]===Q[i+1])i++;while(j+1<Math.min(P.length-i,Q.length-i)&&P[P.length-j-2]===Q[Q.length-j-2])j++;let U=P.slice(i,P.length-j),V=Q.slice(i,Q.length-j);if(U.length<2||V.length<2||U[0]!==V[0]||U.at(-1)!==V.at(-1))return null;const set=new Set(U.slice(1,-1));if(V.slice(1,-1).some(x=>set.has(x)))return null;return {U,V,prefix:P.slice(0,i),suffix:P.slice(P.length-j),M:U.length+V.length-2}}
+function bfs(a,s,forbid){let d=new Map([[s,0]]),q=[s];for(let i=0;i<q.length;i++)for(let v of a[q[i]])if(!forbid.has(v)&&!d.has(v)){d.set(v,d.get(q[i])+1);q.push(v)}return d}
+
+
+
+let hosts=0,gaps=0,contactWindows=0,cleanPrices=0,interiorConnectors=0,colorPairs=0,intervalBanks=0,earTests=0,crossingEars=0,noncrossingEars=0,arithmeticBanks=0;
+function choose(a,s,t,lo,hi){let ps=paths(a,s,t),best=null;for(const P of ps)if(P.length-1<=lo)for(const Q of ps)if(Q.length-1>=hi){let z=exchange(P,Q);if(!z)continue;let c=z.prefix.length+z.suffix.length;if(!best||z.M<best.M||(z.M===best.M&&c<best.c))best={...z,c,P,Q};}return best}
+function components(a,ban){let seen=new Set(ban),cs=[];for(let i=0;i<a.length;i++)if(!seen.has(i)){let q=[i];seen.add(i);for(let j=0;j<q.length;j++)for(let v of a[q[j]])if(!seen.has(v)){seen.add(v);q.push(v)}cs.push(q)}return cs}
+function bodyPaths(a,Z,u,v){let out=[],B=new Set(Z);function go(p,vis){for(let y of a[p.at(-1)])if(!vis.has(y)){if(y===v&&p.length>1){out.push([...p,y]);continue}if(!B.has(y))continue;vis.add(y);p.push(y);go(p,vis);p.pop();vis.delete(y)}}go([u],new Set([u]));return out}
+function firstReach(a,Z,u,R){let keep=new Set(Z),target=new Set(R.slice(1,-1)),q=[[u]],seen=new Set([u]);for(let i=0;i<q.length;i++){let p=q[i],x=p.at(-1);if(target.has(x))return p;for(let v of a[x])if(keep.has(v)&&!seen.has(v)){seen.add(v);q.push([...p,v])}}throw Error('missing connector')}
+function power(p){return p>=2&&Number.isInteger(Math.log2(p))}
+function intervalCount(intervals,S,T){let W=S+T,sel=[];for(let e of intervals)if(!sel.some(f=>f.i<=e.j&&e.i<=f.j))sel.push(e);check(intervals.length<=sel.length*(4*W+3)*(W+1),'interval packing');return sel}
+function test(a,s,t){hosts++;let ps=paths(a,s,t),lens=[...new Set(ps.map(p=>p.length-1))].sort((a,b)=>a-b),P=lens.at(-1);for(let k=1;k<lens.length;k++){let lo=lens[k-1],hi=lens[k],g=hi-lo;if(g<2)continue;let z=choose(a,s,t,lo,hi),B=z.Q.length-1,S=B-hi,T=P-B,W=S+T,H=(z.M+B-lo)/2,h=Math.ceil(H),pos=new Map(z.Q.map((v,i)=>[v,i])),R0=Math.floor(T+S/2),K=2+(T+1)*(W+1)*R0*(R0+S+2);gaps++;let ears=[];
+for(let Z of components(a,new Set(z.Q))){let sites=[...new Set(Z.flatMap(v=>[...a[v]].filter(x=>pos.has(x))))].sort((a,b)=>pos.get(a)-pos.get(b));if(sites.length<2)continue;let ns=sites.map(v=>pos.get(v));for(let i=0;i<sites.length;i++)for(let j=i+1;j<sites.length;j++){let span=ns[j]-ns[i];for(let path of bodyPaths(a,Z,sites[i],sites[j])){let r=path.length-1;if(span<H){cleanPrices++;check(r>=span-S&&r<=span+T,'short window price')}if(power(r)&&r!==span){earTests++;if(B-span+r<=lo){crossingEars++;check(span>=H&&r<=lo&&r>=z.M-B,'crossing zone')}else{noncrossingEars++;check(r>=span-S&&r<=span+T,'noncrossing price')}}}}
+for(let st=0;st<=B;st+=h){let list=sites.filter(v=>pos.get(v)>=st&&pos.get(v)<st+h);contactWindows++;check(list.length<=K,'window contact bound');if(list.length<3)continue;let u=list[0],v=list.at(-1),R=bodyPaths(a,Z,u,v)[0],cols=new Map();for(let j of list.slice(1,-1)){let E=firstReach(a,Z,j,R),r=E.length-1,off=R.indexOf(E.at(-1))-(pos.get(j)-pos.get(u));interiorConnectors++;check(r<=R0&&off>=-S-r&&off<=T-r,'connector price position');let key=r+':'+off,arr=cols.get(key)||[];arr.push({j:pos.get(j),E,r});cols.set(key,arr)}
+for(let arr of cols.values()){let keep=[];for(let u of arr)if(!keep.length||u.j-keep.at(-1).j>2*u.r+S)keep.push(u);for(let i=0;i<keep.length;i++)for(let j=i+1;j<keep.length;j++){colorPairs++;check(!keep[i].E.slice(1,-1).some(x=>keep[j].E.slice(1,-1).includes(x)),'connector overlap at distant sites')}if(keep.length)check(2*keep[0].r*Math.floor(keep.length/2)<=T,'exceeds headroom')}}
+let picked=false;for(let i=0;i<sites.length&&!picked;i++)for(let j=i+1;j<sites.length&&!picked;j++)for(let path of bodyPaths(a,Z,sites[i],sites[j])){let p=path.length-1,span=ns[j]-ns[i];if(power(p)&&p!==span&&B-span+p>=hi){ears.push({i:ns[i],j:ns[j],p,sign:p>span?1:-1});picked=true;break}}
+}
+if(g>S){for(let p of new Set(ears.map(e=>e.p)))for(let sign of [-1,1]){let group=ears.filter(e=>e.p===p&&e.sign===sign);group=[...new Map(group.map(e=>[e.i+':'+e.j,e])).values()];if(!group.length)continue;for(let e of group)for(let f of group)if(e.i<f.i&&f.i<e.j&&e.j<f.j)check(e.j-f.i<=(T+2*S)/2,'cross overlap');let sel=intervalCount(group,S,T);check(sel.length<=(sign===1?T:S),'disjoint sign reserve');intervalBanks++;}}
+}}
+for(let n=5;n<=10;n++)for(let j=0;j<180;j++){let es=[];for(let i=1;i<n;i++)es.push([i,rand(i)]);for(let i=0;i<n;i++)for(let k=i+1;k<n;k++)if(rand(100)<18)es.push([i,k]);let s=rand(n),t=rand(n-1);if(t>=s)t++;test(graph(n,es),s,t)}
+// Ladder common strip followed by a long gap cycle: many same-color connectors.
+for(let m=7;m<=10;m++){let n=2*(m+1),es=[];for(let i=0;i<m;i++){es.push([i,i+1],[m+1+i,m+2+i])}for(let i=0;i<=m;i++)es.push([i,m+1+i]);let x=m,t=n++;for(let len of [2,4*m]){let prev=x;for(let j=1;j<len;j++){es.push([prev,n]);prev=n++}es.push([prev,t])}test(graph(n,es),0,t)}
+// Synthetic interval families satisfying the exact overlap restriction.
+for(let W=1;W<=12;W++)for(let trial=0;trial<100;trial++){let S=rand(W+1),T=W-S,p=2**(2+rand(5)),es=[];for(let j=0;j<100;j++){let i=rand(400),span=Math.max(1,p-T+rand(W+1)),e={i,j:i+span};if(es.some(f=>f.i===e.i&&f.j===e.j))continue;if(es.some(f=>f.i<e.i&&e.i<f.j&&f.j<e.j&&f.j-e.i>(T+2*S)/2||e.i<f.i&&f.i<e.j&&e.j<f.j&&e.j-f.i>(T+2*S)/2))continue;es.push(e)}intervalCount(es,S,T);arithmeticBanks++}
+console.log(JSON.stringify({hosts,gaps,contactWindows,cleanPrices,interiorConnectors,colorPairs,intervalBanks,earTests,crossingEars,noncrossingEars,arithmeticBanks}));

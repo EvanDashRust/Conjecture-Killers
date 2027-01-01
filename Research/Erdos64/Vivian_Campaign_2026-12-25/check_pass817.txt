@@ -1,0 +1,4 @@
+Pass 817 native deterministic JS replay, 2027-01-01.
+Replay: node check_pass817.js
+{"banks":300,"bankPieces":7904,"clusters":1532,"containedClusterIntervals":1532,"validReplacementIntervals":35,"exactCheaperPriceTests":35,"dominatedTypeFamilies":450}
+Abstract sumset and replacement target arithmetic; no physical realization, proof of class ceiling, or independent formal certificate.

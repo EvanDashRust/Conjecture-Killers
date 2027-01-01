@@ -1,0 +1,4 @@
+Ancestor propagation arithmetic: 131328
+Equal-price pair-family orientation coverage: 1020
+Uniform linear/quadratic slot budgets: 512
+Joint half-period other-track cyclic disjoint-arc controls: 1193344

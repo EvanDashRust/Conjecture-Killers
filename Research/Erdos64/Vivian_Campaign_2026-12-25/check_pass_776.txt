@@ -1,0 +1,4 @@
+exact random half-split controls 22496
+Hamiltonian scale inequality 2^(128/25) > 864/25 PASS
+mixed-band port charge upper 0.012002766927083333 <1/64
+PASS

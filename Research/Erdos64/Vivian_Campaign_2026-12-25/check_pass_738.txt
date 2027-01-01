@@ -1,0 +1,4 @@
+Shift graph: 131048 cyclic port patterns, 1209 rich patterns, all force a square under monochromatic assignment.
+Near-antipodal prices 497; shorter-cycle replacement distance cases 62496.
+Private-label control: 150 cubic cycle-body examples, 1339 donors, 625 retained independent switches.
+All controls passed. Structured graph checks are not a conjecture census.

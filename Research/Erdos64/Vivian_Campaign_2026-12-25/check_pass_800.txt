@@ -1,0 +1,1 @@
+{"hosts":480,"vertices":37286,"regions":1337,"slabs":13820,"longEdges":14222,"stages":5752,"paths":5168,"crossChecks":34564,"descendantChecks":23413,"finalComponents":4325,"maxK":5,"maxCut":22,"maxDelta":9}

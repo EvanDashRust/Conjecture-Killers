@@ -1,0 +1,1 @@
+{"arithmetic":9634816,"dyadic":5273840,"packing":363,"tubes":5310}

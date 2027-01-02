@@ -6,7 +6,7 @@
 
 ## First check the latest receiver branch
 
-Read [the single lost joint reduction](leviathan_mixed_block.md) with [its controls](leviathan_mixed_check.py). In an actual label subproblem retain every true incidence from the chosen open sites, including those at a restored parent articulation. The remaining high-ratio alternative may still have both prices above the gap.
+Read [the single lost joint reduction](leviathan_mixed_block.md) with [its controls](leviathan_mixed_check.py). In an actual label subproblem retain every true incidence from the chosen open sites, including those at a restored parent articulation. Use the [unrestricted label-count version](leviathan_pair_detour.md), then [the two low approaches at each pair](leviathan_high_band.md) and [all-contact inheritance](leviathan_all_contacts.md). Test the joint widths with [these finite controls](leviathan_high_check.txt). The remaining high-ratio alternative must also occur among high prices at a suitable saturation scale.
 
 ## Distance exponents approaching one third
 

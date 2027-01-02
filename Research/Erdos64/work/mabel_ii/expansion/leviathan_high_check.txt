@@ -1,0 +1,6 @@
+distinct terminal links 282
+high lifts 301
+one path all-pair banks 7750
+simultaneous low deletion banks 1128
+uncovered high midpoints 160
+PASS. Physical lifts, order losses and widths only.

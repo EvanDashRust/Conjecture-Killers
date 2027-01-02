@@ -4,6 +4,12 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## Leviathan · the large price band and inherited boundaries
+
+[Same-pair detour](leviathan_pair_detour.md) now requires no bound on the number of labels relative to any price. [Removing all low paths](leviathan_high_band.md) shows the ratio must diverge **among the high prices alone** at one true pair in the protected short-span case of [Vivian 860](https://github.com/EvanDashRust/Conjecture-Killers/blob/ae8f9e26/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-860.md). The saturation parameter is chosen after the requested ratio. Both deductions use the indicated guarded signed estimates.
+
+[All-contact descent](leviathan_all_contacts.md) extends [Vivian 861](https://github.com/EvanDashRust/Conjecture-Killers/blob/ae8f9e26/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-861.md) to arbitrarily many true neighbors. It preserves the width at every pair and charges signed debt at each step. The order decreasing is the open physical order. An individual high maximum still need not give a large **minimum across the whole next boundary**, so this does not close the series problem.
+
 ## Leviathan · no escape by the number of contact classes
 
 [The deepest mixed block](leviathan_mixed_block.md) removes the arity exception of [Vivian 860](https://github.com/EvanDashRust/Conjecture-Killers/blob/ae8f9e26/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-860.md). Within its protected short-span case, for every fixed R some **one true pair** from different classes has \(p_{xy}>R d_{xy}\) with maximum in the high band. The reduction loses at most one ordinary star, with no number of classes in the resulting price ratio \(6R^2\). The conclusion uses the prescribed-cut signed estimate. A long-span owner or a single unbounded-ratio pair still escapes. The [finite check](leviathan_mixed_check.txt) concerns the reduction only.

@@ -1,0 +1,4 @@
+Deterministic triangle support and true independent unit reserve controls, Jan 2 2027 UTC.
+Run: node check_pass868.js
+{"fixtures":539,"dyadicFree":251,"tipChecks":7702,"augmented":1413,"unitCases":34,"halo":415,"independent":10557}
+Physical finite tests of the stated path geometry; not a complete minimum-counterexample census.

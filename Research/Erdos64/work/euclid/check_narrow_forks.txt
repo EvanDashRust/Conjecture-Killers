@@ -1,0 +1,2 @@
+Binary rank through depth 11. Every pair of subsets of [1,8]. Integer centers either side of powers.
+[('bad far', 194), ('bad near', 412), ('distinct price hits', 12096), ('height-leaf-rank states', 16475), ('menu pairs', 4097), ('reflections', 140192)]

@@ -87,3 +87,7 @@ In [ChordOrders](ChordOrders.md) a complete graph of six detours between four bi
 ## The wrong diameter in a volume test
 
 A free path through a 2-connected block can be much longer than its circumference. In [LocalBlockCount](LocalBlockCount.md) only a path between distinct neighbors of w is charged directly against the circumference. Outside branches may force many new bivalent sites after deletion. Restoring them in a test requires the actual S incidences. The clipping argument uses the count of those incidences after the hitting-set test, not a claim of low damage at every subproblem.
+
+## The shared center and the two stems
+
+An earlier rigid fork can reach two competing links by tracks with substantial common prefixes. The actual closing cycle omits both copies of those prefixes. Even with the correct price, using a full restored passage in **both** competing links can repeat the single merged vertex. [MixedTwins](MixedTwins.md) permits it on one side. The ordinary mesh bound only applies before this loss of incidences when the full degree hypotheses hold. An uncontrolled upper end on the restored menu also prevents removing the cap in (2) solely from the measured gap calculation.

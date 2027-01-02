@@ -196,5 +196,8 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | SquareLog | U | SquareLog §§1–4 | lower remains polylogarithmic |
 | JointDegree | U | JointBlockCount §§1–3 | uncontrolled external degree |
 | RelativeSquare | U | RelativeSquareLog §§1–3 | no common cycle, still polylogarithmic |
+| NarrowForks | U | NarrowForks §§1–7 | No guaranteed minimum proportion of large through prices in the unbounded regime |
+| MixedTwins | F | MixedTwins §§1–4 | Restored-restored collisions need not be forbidden |
+| TwinMenus | C | TwinMenus §§1–6 | Distributed holes can still coexist with vanishing relative gap |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

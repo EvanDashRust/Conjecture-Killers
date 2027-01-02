@@ -90,3 +90,7 @@ Under the finite comparison in [SquareLog](SquareLog.md) a family with maximum s
 ## Relative version
 
 [RelativeSquareLog](RelativeSquareLog.md) excludes \(L=o(\ln^2(n/|S|))\) at unbounded volume ratio after arbitrary nonempty S covering every initial low site. The common aggregate degree bound and high-degree charge in JointBlockCount are needed for the linear factor at large S.
+
+## Simultaneous earlier forks
+
+[MixedTwins](MixedTwins.md) excludes a narrow tree of linear branching depth if all eligible middle occurrences with small measured gaps also offer intervals beginning below their measured maximum and much longer than those gaps, provided the small-gap and interval conditions hold throughout the indicated middle range. Equivalently one can use (2) directly at the selected occurrence. [TwinMenus](TwinMenus.md) excludes the ordinary alternative with only \(o(q)\) absent prices in runs comparable to its largest interval width, on the stated uniform inputs and with the comparison factor of §5. Both conclusions are conditional on the narrow structure. Neither excludes faster growth of the maximum free path.

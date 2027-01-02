@@ -1,0 +1,1 @@
+[('coordinate lists', 1409375), ('cuts', 277), ('cycles', 831), ('invalid double visits', 921), ('nonzero stems', 378), ('pairs', 1970), ('reflected sites', 3026)]

@@ -2377,5 +2377,44 @@
     "selection": "every qualifying cut, greedy packing",
     "simultaneity": "all packed paths disjoint",
     "escape": "no common cycle, still polylogarithmic"
+  },
+  {
+    "id": "NarrowForks",
+    "source": "NarrowForks §§1–7",
+    "class": "U",
+    "object": "RelativeSquareLog near equality ln(n/s) ≥ λ√L",
+    "statement": "One band q ≍ √L has binary subdivision depth Ω(q), exponentially many disjoint paths of length Ω(L) and through-network circumference ≤2.2q",
+    "hypotheses_order": "Fix λ and any 0<ε<0.1 then take L sufficiently large",
+    "constants": "Scale depends on λ, depth and path constants also on ε, asymptotic finite counting",
+    "incidences": "Physical slots paid in full, excluding v from the measured network",
+    "selection": "One actual tree, paths chosen in incomparable occurrences with poles removed",
+    "simultaneity": "Ordinary raw or one common successful identification",
+    "escape": "No guaranteed minimum proportion of large through prices in the unbounded regime"
+  },
+  {
+    "id": "MixedTwins",
+    "source": "MixedTwins §§1–4",
+    "class": "F",
+    "object": "Either narrow occurrence tree with rank ≥δq",
+    "statement": "On one line an occurrence of rank ≥δq/3 has Oδ(1) measured prices a with any restored b satisfying a+b+2r dyadic, separately for Ωδ(q) r in each of two separated ranges",
+    "hypotheses_order": "Choose δ>0 and q large, follow smaller measured cardinality",
+    "constants": "Cδ=ceil(100/δ), arithmetic only",
+    "incidences": "One use of the full restored vertex per closure, measured opposite",
+    "selection": "Same reference flanks, correct d removed twice",
+    "simultaneity": "Every offending price counted, genuine path per test",
+    "escape": "Restored-restored collisions need not be forbidden"
+  },
+  {
+    "id": "TwinMenus",
+    "source": "TwinMenus §§1–6",
+    "class": "C",
+    "object": "Ordinary raw narrow tree of rank ≥δq",
+    "statement": "All but o(q) steps on every line plain. One Y has interval width w=Oδ(e)=o(q) and Ωδ(q) absent prices in runs of length Ωδ(w)",
+    "hypotheses_order": "Uniform ordinary comparison, gap, step, cardinality and run inputs, δ fixed first",
+    "constants": "Asymptotic with ordinary inputs and ε<0.1",
+    "incidences": "All raw stars before comparison, actual flank costs",
+    "selection": "Y and two lists on a common descent",
+    "simultaneity": "Prices counted once per earlier fork",
+    "escape": "Distributed holes can still coexist with vanishing relative gap"
   }
 ]

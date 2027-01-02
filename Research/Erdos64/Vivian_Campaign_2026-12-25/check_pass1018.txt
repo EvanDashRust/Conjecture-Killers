@@ -1,0 +1,7 @@
+{
+  "trees": 11520,
+  "pairs": 115200,
+  "triples": 69120,
+  "ladders": 11520,
+  "absorb": 11520
+}

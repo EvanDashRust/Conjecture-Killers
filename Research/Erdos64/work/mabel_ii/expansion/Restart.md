@@ -4,6 +4,10 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## Intermediate prices
+
+For [arbitrary fixed slopes](radial_arbitrary_slope.md), check the single-scale application of the integral separators and the strict small-block test. The original factor-two gap input precedes this proof. Use the enhanced slope only afterwards in [the two-end cover](jump_projection.md) and [the limit transfer](jump_prices.md). The two-label and many-label proper gaps have different guards. Read [the difference proof](radial_local_differences.md) and [the ordinary counts](radial_local_prices.md) separately. Added controls are [grid minima and reversals](jump_cover_check.txt) and [physical price caps](radial_local_prices_check.txt).
+
 ## Uniform scale and adjacent gaps
 
 Read [the depth proof](restart_amortized.md) with [the single threshold](restart_rate.md) before applying the [jump lemma](radial_jump_gap.md) and [strict improvement](radial_jump_strict.md). Track the chosen crossing input separately. For an approach at fixed scale use [one common base](expander_long_ear_bill.md) and [actual inward domains](expander_inward_cones.md). For loss after a true geodesic use [the cactus grammar](shared_geodesic_cactus.md), whose optional second algorithm runs with --dual. Added controls are [depth](restart_rate_check.txt), [reversals](radial_jump_check.txt), [ear histories](expander_ear_bill_checks.txt) and [cactus closure](shared_cactus_check.txt).

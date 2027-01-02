@@ -4,6 +4,14 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## Intermediate lengths and the occupied path
+
+The [arbitrary-multiple argument](radial_arbitrary_slope.md) gives all protected lengths from \(1+\epsilon\) to **any fixed multiple** of the intrinsic distance, beyond \(C_{A,c,\epsilon}(z\ln^2(2n)+n^c)\) for every fixed \(c>0\). The quantitative threshold uses \(\Psi(n)\) in place of \(n^c\). It needs the additional strict-order detour bound.
+
+For consecutive attained prices \(a<b\) at a prescribed pair, or on cycles through any given edge, [the jump transfer](jump_prices.md) now gives \(b\le(3/2+\eta)a+O_{\eta,c}(z\ln^2(2n)+n^c)\) for every fixed \(\eta>0\). A [continuous coverage argument](jump_projection.md) also gives coefficient \(5/3+\eta\) for a proper gap across all true terminal pairs, paying the true exterior cost of the least high pair. Both allow the quantitative threshold.
+
+Even when the global maximum is much larger, a [near-linear ordinary count](radial_local_prices.md) holds through ten times any attained length m polynomially large in n, at bounded low count. This counts actual prices of physical paths. None of these statements forces three independently variable transits through a repeated vertex.
+
 ## One distance threshold and all adjacent price gaps
 
 With the explicit dependencies of [the quantitative restart](restart_rate.md), including the fixed weighted multiplicative crossing, put \(l=\ln(3n)\) and \(\Psi(n)=\exp(C l^{3/4}(\ln l)^{1/4})\). Every guarded intrinsic price test at distance \(d\ge C_\epsilon z+\Psi(n)\) has the full protected interval at slopes \(1+\epsilon,2+\mu\). At bounded damage this scale also bounds the largest basis length. The new [amortized charge](restart_amortized.md) counts all earlier displacement changes, including nonmonotone scales. It does not give uniform constants in the alternative label proof.

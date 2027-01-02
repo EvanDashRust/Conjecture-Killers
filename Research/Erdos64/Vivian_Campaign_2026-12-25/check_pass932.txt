@@ -1,0 +1,1 @@
+{"pairs":23,"eligible":9,"witnessPaths":16,"flanks":20}

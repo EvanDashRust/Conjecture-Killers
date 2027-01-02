@@ -227,3 +227,5 @@ Run `python -B check_owner_orders.py`. Of the 24 rectangle permutations exactly 
 Run `python -B check_paired_rectangles.py` for all 4,480 interleavings and orientations of two individually failing rectangles on disjoint owners. Exactly 1,536 reconnect the entire route, and four interleavings succeed for all 64 internal orders. [Receipt](check_paired_rectangles.txt).
 
 Run `python -B check_owner_cycles.py` to check the explicit 27-incidence SAT witness in OwnerOrders §5. Its 1,023 nonempty supports exhaust all admissible one-ear-per-owner switches since the underlying graph is cubic. The smallest of the 62 connected switches has ten occurrences. [Receipt](check_owner_cycles.txt).
+
+Run `python -B check_owner_choices.py` for 6,485 positions with 8,639 matched pairs, 107 rectangles tested for four distinct original positions, and 200 exact subset-sampling identities. [Receipt](check_owner_choices.txt).

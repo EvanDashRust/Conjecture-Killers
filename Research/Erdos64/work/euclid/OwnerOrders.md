@@ -63,3 +63,27 @@ An eligible switch selects a nonempty subgraph in which every used owner has deg
 Thus if these names were actual component owners on a maximum route, this longer switch would already rule out the order. Each component ear has price at least two. We are testing the ordering predicate, without claiming an actual graph supplies these ears.
 
 The incidence graph is connected cubic on 18 sites. Thus eligibility is exactly nonzero membership in its ordinary binary cycle space of dimension \(27-18+1=10\). [check_owner_cycles.py](check_owner_cycles.py) enumerates all 1,023 supports by summing a basis, verifies every degree and tests the endpoint matching both by direct connectivity and by alternating traversal. There are 62 successful reconnections in total. No abstract cycle-space sum is itself lifted as a simple path. The second connectivity check at the actual order is indispensable.
+
+## 6. All actual endpoint choices, even at repeated positions
+
+At position i write \(L_i^*,R_i^*\) for the sets of **all** eligible names at the left and right tip, respectively. Their intersection is empty by the one-edge test. The Cartesian products \(L_i^*\times R_i^*\) are pairwise disjoint by the two-edge test, since each alleged duplicate could be selected at both positions. K now counts the entire universe of available names. No repeated incidence to one physical owner inflates the counts.
+
+For any subset Z of k names put \(l_i=|L_i^*\cap Z|,\ r_i=|R_i^*\cap Z|\). Then
+\[
+               \sum_i \min(l_i,r_i)\le C k^{3/2},\qquad
+               \sum_i l_i r_i\le k(k-1).                        \tag{4}
+\]
+The same C as in (1) works for the first inequality. At each position choose a matching of size \(\min(l_i,r_i)\) in its Cartesian product. Insert all the matched ordered pairs consecutively in the route order, breaking ties arbitrarily. A rectangle in this enlarged list must involve **four different positions**. Indeed two entries of a single matching cannot be adjacent corners of the rectangle, since they have both coordinates different. If opposite corners at the same position occur, the other two pairs belong to its full Cartesian product and cannot be used anywhere else. They were not chosen at that position by the matching rule. This proves the assertion. The two-row proof in §2 now applies verbatim, since all four entries of each rectangle are simultaneously selectable in the physical test. No real edge has been replaced twice in a path. The second inequality follows directly by disjointness of the products. The same reasoning explains why simply inserting an entire Cartesian product would not work.
+
+There is a further estimate for sets rather than chosen matchings. Give each of the K names a probability \(p_x\in[0,1]\) with \(T=\sum_x p_x\). Put \(a_i=\sum_{x\in L_i^*}p_x\) and \(b_i=\sum_{x\in R_i^*}p_x\). Then
+\[
+       \sum_i \min(1,a_i)\min(1,b_i)
+                  \le \frac{C}{(1-e^{-1})^2} T\sqrt{1+T}.       \tag{5}
+\]
+Indeed sample each name independently with its probability. The two ends at i use disjoint lists, so both are hit with probability at least \((1-e^{-a_i})(1-e^{-b_i})\). Use §3 on the sample and let J be its size. Cauchy gives \(\mathbb E J^{3/2}\le\sqrt{\mathbb E J\ \mathbb E J^2}\le T\sqrt{1+T}\). No independence between the tests at different positions is used.
+
+For example if m selected units each have at least d different choices on **each** end, take all name probabilities \(1/d\). Then
+\[
+                               K\gtrsim d\,m^{2/3}.              \tag{6}
+\]
+In a route with a linear number of bare links this applies to any chosen subfamily with that amount of freedom on both sides. It cannot be invoked by counting physical incidences that all enter the same open component.

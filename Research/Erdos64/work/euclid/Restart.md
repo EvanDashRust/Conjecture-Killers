@@ -6,6 +6,8 @@
 
 **Repair boundary.** [RepairLocality](RepairLocality.md) forces every added old-site edge to be local in the occurrence tree. [LongRepairs](LongRepairs.md) simultaneously forces linearly many long-range physical incidences or contacts with new vertices. The surviving repair uses long edges within bounded tree neighborhoods. Investigate those edges in the low-price selectors. Recent V1014–1015 and Mabel spread_obstruction are indexed in DependencyMap.
 
+**Stop at 10% remaining.** [OwnerOrders §6](OwnerOrders.md#6-all-actual-endpoint-choices-even-at-repeated-positions) counts all available owner choices. With d distinct choices per end one needs \(\Omega(d\,m^{2/3})\) names. §§4–5 separate simultaneous switches up to ten occurrences. Next test which further switch restrictions survive on actual incidence systems.
+
 **Route owners.** [OwnerOrders](OwnerOrders.md) gives the two-thirds exponent via the order theorem of Janzer, Janzer, Methuku and Tardos. Improve it only with additional physical restrictions, since abstract rectangle-free examples attain this exponent.
 
 **Actual model.** Start with [PhaseTree](PhaseTree.md) and run its edge-only check. [FullPhase](FullPhase.md) gives a second family with genuine large alternatives at every unary position, a finite grid certificate and exact cycle avoidance. [PhaseRepair](PhaseRepair.md) rules out sparse new exterior hubs in an induced repair. Both families have too many bivalents. Attack new edges **inside** price generators, preserving each ordinary star. Test how the forced variation of replacement slots affects the two color classes. The equal-price hexagons cannot just be declared full.

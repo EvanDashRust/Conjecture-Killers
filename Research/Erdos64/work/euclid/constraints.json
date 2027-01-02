@@ -2689,5 +2689,18 @@
     "selection": "One ear per owner",
     "simultaneity": "62 combined switches reconnect in all",
     "escape": "No bound on first reconnecting size for arbitrary incidence orders"
+  },
+  {
+    "id": "OwnerChoices",
+    "source": "OwnerOrders §6",
+    "class": "U",
+    "object": "All choices at m disjoint bare units under V1015 geometry",
+    "statement": "d distinct owner choices per end require Ω(d m^(2/3)) owners. Local matching sum bounded by C k^(3/2) on every k-name subset",
+    "hypotheses_order": "Ordered-list bound applied on each actual sample",
+    "constants": "Absolute C, exact probability inequalities",
+    "incidences": "Names counted once per endpoint",
+    "selection": "Matchings entered as tied positions only for counting",
+    "simultaneity": "Each rectangle uses four originally distinct links",
+    "escape": "Physical incidence multiplicity alone is insufficient"
   }
 ]

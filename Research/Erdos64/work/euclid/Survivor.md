@@ -136,3 +136,5 @@ For every dyadic-free supergraph of FullPhase even new edges joining two old sit
 [LongRepairs](LongRepairs.md) requires a positive fraction of the original bivalents to gain either a fresh neighbor or a chord of length greater than \(b/4096\) in the old metric. Thus keeping all added edges short inside G cannot repair the model. Long edges can still stay within the tree neighborhoods of RepairLocality.
 
 At the V1015 maximizing route, m disjoint bare links force at least a constant times \(m^{2/3}\) different owner names, including chords. The incidence examples of OwnerOrders show why the next step needs geometry beyond rectangle exclusion.
+
+OwnerOrders §6 strengthens the owner bound to \(\Omega(d\,m^{2/3})\) when all m link positions have at least d distinct available owner names at each end. The same name repeated through many incident edges counts once.

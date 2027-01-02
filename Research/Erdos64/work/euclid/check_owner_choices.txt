@@ -1,0 +1,2 @@
+positions, matched pairs, rectangles [6485, 8639, 107]
+exact probability cases 200

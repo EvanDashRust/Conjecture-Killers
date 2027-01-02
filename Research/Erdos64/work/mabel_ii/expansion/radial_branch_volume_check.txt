@@ -1,0 +1,5 @@
+identified 1148
+proper cut 20
+shared port 1088
+two leads 1108
+nodes, charged choices, small choices, depth 30614 42838 93161 16

@@ -1,0 +1,7 @@
+actual splits 1780
+blocks checked 1408
+central and small resets 4000
+repeated block contacts 1495
+stops 4000
+summation exponents 299
+OK

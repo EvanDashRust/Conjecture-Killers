@@ -1,0 +1,4 @@
+Order-seven atlas, eligible contractions 274
+128 generated nested graphs, suppressed contacts 384
+Protected cut trials 1152, private weighted passage lifts 3456
+Tree factor tests 600, total real nodes 312346, largest 999

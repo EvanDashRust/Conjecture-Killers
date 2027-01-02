@@ -1,0 +1,4 @@
+Atlas ordered end pairs 49368, largest exposed count 3
+Atlas qualifying target sets 14242, independent disjoint-flow counts 1692
+Binary witness, four exposed last edges
+Damaged-wheel target sets 54, independent disjoint-flow counts 144

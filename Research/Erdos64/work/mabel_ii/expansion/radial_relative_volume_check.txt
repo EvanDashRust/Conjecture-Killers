@@ -1,0 +1,7 @@
+charged vertices 11134
+graphs and cuts 1119
+heavy choices 733
+light choices 685
+paid extensions 1083
+separated blocks 6536
+shared cuts 151

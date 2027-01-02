@@ -104,7 +104,11 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "bank_all_prices_check",
       "expander_reserve_check","expander_sparse_check","common_price_check","four_landings_check","shared_joint_price_check",
       "shared_damaged_paths_check",
-      "radial_path_volume_check"]
+      "radial_path_volume_check",
+      "measured_blocks_check","radial_relative_volume_check","shared_three_orders_check",
+      "expander_light_check",
+      "radial_branch_volume_check","shared_fan_core_check",
+      "expander_three_paths_check"]
 
 
 def run(script):

@@ -406,6 +406,13 @@ four_landings_check PASS
 shared_joint_price_check PASS
 shared_damaged_paths_check PASS
 radial_path_volume_check PASS
+measured_blocks_check PASS
+radial_relative_volume_check PASS
+shared_three_orders_check PASS
+expander_light_check PASS
+radial_branch_volume_check PASS
+shared_fan_core_check PASS
+expander_three_paths_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 410 failed 0
+Replays 417 failed 0

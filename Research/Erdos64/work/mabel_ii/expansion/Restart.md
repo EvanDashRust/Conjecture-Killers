@@ -4,6 +4,24 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## Transverse weight
+
+For repeated separators use [the new three-path lemma](expander_three_paths.md) and [its finite controls](expander_three_paths_check.txt). The two outside path choices can be fixed first. In the colored reduction keep the two different original exterior names and allow a final change at the first hit on an inner passage. To use it inside earlier deletions, check all exterior exits of the actual open set. A marked balance only at the level of an earlier graph is insufficient. The [local slot proof](expander_local_slots.md) also allows dyadic rescaling separately in each surviving block with the indicated order test.
+
+## Stronger physical and fan lower bounds
+
+Use [the two-branch estimate](radial_branch_volume.md) after [relative volume](radial_relative_volume.md) and [logical light sides](expander_light_volume.md). The square-logarithm lower bound now has no maximum-degree restriction. In the binary case the longer free path enters its chosen side **after** using the opposite large sibling. The order guard at an actual light side differs for bodies of order comparable to N. Check [the physical controls](radial_branch_volume_check.txt).
+
+[One bounded fan test at every actual vertex](shared_fan_core.md) suffices for a polynomial cycle lower bound in the number of protected target sites. It applies with repeated interface vertices and includes an external bounded-degree result on the reduced terminal skeleton. Read [the finite tests](shared_fan_core_check.txt). Measure fan sizes **before** choosing the minimum-edge preserving subgraph. The unresolved case allows high-order fans into every large protected list.
+
+## Start with the hierarchy and the new lower tests
+
+Use [the measured reset](measured_blocks.md), [its controls](measured_blocks_check.txt), [the simultaneous path count after arbitrary deletion](radial_relative_volume.md) and [its controls](radial_relative_volume_check.txt). The reset uses the small-block estimate over all incomparable parents in the same band of **measured scales**. Every comparison charging volume to the original minimum still takes place in that minimum.
+
+For a lower witness in a rigid skeleton see [three-contact hierarchies](shared_three_orders.md) and [the audit fixtures](shared_three_orders_check.txt). Check that the children and their contacts lie wholly within the open parent before using the tracing step. The [four-side volume proof](expander_light_volume.md) extends the scale of [the old rooted argument](../side_detour.md) through twice the comparison order. The [small local support test](expander_local_slots.md) rules out a polynomial path surviving near a subpower boundary if all but subpower many anchors can have their incident slots realized at polynomial volume. [Controls](expander_light_check.txt) cover both. Retain the real price-set inclusion, avoiding any conclusion from a synthetic assigned edge length.
+
+The unsolved quantitative implication is to force in one block either a sufficiently high measured expansion with its bounded ratio, or merely a polynomial path with actual low count inside the admissible exponent from the local theorem. At first crossing the order exponents now match on polynomial scales, but the measured expansion can still be near the connectivity floor. A growth theorem must use additional geometry.
+
 ## The physical path lower test
 
 Read [the path lower bound](radial_path_volume.md), [the local price shift](radial_price_shift.md) and [their controls](radial_path_volume_check.txt). The first argument applies the strict tests also after growing a real cut. The second has a logarithm at the receiver order, with a generator price, and supplements [the order-free renewal theorem](bank_all_prices.md). Compare [Vivian 997–1001](https://github.com/EvanDashRust/Conjecture-Killers/tree/a1d0ba0fa/Research/Erdos64/Vivian_Campaign_2026-12-25), especially the separate bounded reset spacing in maximizing parallel descent. That use of renewal still needs physical continuation at rigid openings.

@@ -1,0 +1,4 @@
+three-contact cases, passage below free length, at most half 80 56 0
+four-side splices with distinct entrances 24
+omitted edge pairs 1167
+rounding and geometric budgets 140

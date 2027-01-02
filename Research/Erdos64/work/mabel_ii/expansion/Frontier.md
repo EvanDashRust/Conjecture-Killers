@@ -4,6 +4,34 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## A path meeting both sides of any real contact cut
+
+In a simple 3-connected graph, three pairwise disjoint paths of weight at least b under any nonnegative edge weights [force a simple path of weight at least \(16b/15\)](expander_three_paths.md). More generally when the neighbors of a connected open set with at least three contacts are divided into two nonempty classes, one proper passage across those classes retains at least a fifteenth of the weight of any given internal path. This applies before deleting other contacts. In a genuine rigid skeleton each selected passage can be lifted at fixed genuine prices. After one deletion the remaining graph need not be 3-connected. No iteration of the fifteenth gain under such deletions is used.
+
+## A stronger lower bound under arbitrary loss of vertices
+
+Let S be a nonempty set covering the original lows in a dyadic-free graph of order \(n\le2N\). Let \(L_S\ge2\) bound the maximum path length **entirely off S**. On the strict tests and graph-theoretic inputs of [the branching proof](radial_branch_volume.md),
+\[
+       n\le |S|\exp\big(C\sqrt{L_S\ln(2L_S)}\big).
+\]
+At both physical minima this raises the unrestricted path lower bound to order \(\ln^2 n/\ln\ln n\), with no degree cost. The same formula uses the ratio of volume to boundary and original defect count in a full-star region. The growth required to contradict the four-round bound would still be a fixed positive power, on some admissible graph.
+
+The [terminal fan theorem](shared_fan_core.md) applies inside a genuine 3-connected skeleton at **any** set of \(t\ge4\) target sites. With \(\lambda\) the largest size of a fan from one site to different targets, there is a simple cycle of length at least \(3+t^{\log_{24\lambda+1}2}/2\). In particular every polynomial target list in one such skeleton must support growing single-center fans on the path inputs. This covers repeated boundaries of bounded total incidence, including bounded-branching trees with bounded edge cuts. A small number of exterior names can still have unboundedly many incidences.
+
+## One hierarchy at every measured scale
+
+On the inputs of [the measured construction](measured_blocks.md), put \(w(F)=v\alpha(F)\) for a physical block of order v, \(0<\gamma<1/2,\ \rho=1-\gamma\). Stop on first reaching \(v/(K w(F))^{1/\rho}<R\), on one tree of genuine induced blocks, K a sufficiently large absolute constant for the chosen slope. For every sufficiently large R through the root value, all but \(O_\gamma(n/\ln^2(2R))\) different sites survive privately to the stop. The witnesses have
+\[
+  \frac{R}{\ln^8(2R)}<v<R(8K L_X)^{1/\rho},\quad
+  d\le b\ll_\gamma\alpha(F)v,\quad
+  \alpha(F)> K^{-1}R^{-\rho}v^{-\gamma},
+\]
+where b pays for **every** missing star and intersection. The refinement itself uses the original minimum and the strict small-block estimate. It does not need an expansion upper exponent.
+
+On [the path inputs](four_landings.md) this removes the entire **power gap between the order scales** at every \(R=n^\tau\), fixed \(0<\tau<1\). Each stop has \(v=n^{\tau+o(1)}\), subpower losses and bounded ratio, and every surviving chain sees all polynomial scales through its threshold. The exponent of the lower expansion guarantee tends to one. It still lacks a power relative to the target below one half. At smaller R the [ratio exclusion](mass_terminals.md) also gives the upper order \(o(R^{\rho/(A-\gamma)})\) on the stated extra inputs and after omitting high marked fractions.
+
+The [relative path lower bound](radial_relative_volume.md) now holds **inside** a full-star region even after excluding all its exposed sites. Its scale is the logarithm of the ratio of volume to true losses. In [one simple 3-connected skeleton](shared_three_orders.md), a tree of t nested three-contact parts with children and contacts internal to their parents, disjoint sibling interiors and branching through fixed k forces a path of length at least \((t/(2k))^{1/(4\log_2 k)}\). Any polynomial-size such tree in the true order would suffice. Arbitrary physical separators need not have this form. For a polynomial number of local anchors [large slots must remain expensive under every true subset replacement](expander_local_slots.md) when the path is polynomial and the boundary subpower on that scale.
+
 ## A quantitative lower bound on actual path length
 
 The [new physical block count](radial_path_volume.md) gives, for the largest number of vertices \(L_X\) in a simple path of either minimum,

@@ -1,0 +1,3 @@
+boundary bipartitions, weighted path words 2262 5343
+pairs of fan target triples 400
+tree control diameter and three path lengths 62 60

@@ -1,0 +1,1 @@
+{"caps":183,"adj":87,"expansions":366,"weights":972,"status":"PASS","scope":"exact skeleton marked-cycle substitution and adjacent-link deletion accounting; structural theorem uses cited written inputs, not fixture census"}

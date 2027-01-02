@@ -1,0 +1,1 @@
+{"fixtures":240,"levels":2161,"starChecks":2161,"pairChecks":3228,"treeRanks":2161}

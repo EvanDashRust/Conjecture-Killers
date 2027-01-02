@@ -1,0 +1,1 @@
+{"hosts":112,"cycles":5432,"through":5432,"cuts":128124,"trunc":6104,"rigid":14,"slots":147}

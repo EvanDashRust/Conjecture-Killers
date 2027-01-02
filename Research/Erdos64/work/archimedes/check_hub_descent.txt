@@ -1,0 +1,7 @@
+actual circuit lifts 1200
+central block 199
+central site 1343
+cover tests 1200
+one exterior used 476
+one-name children 1864
+small branches 1730

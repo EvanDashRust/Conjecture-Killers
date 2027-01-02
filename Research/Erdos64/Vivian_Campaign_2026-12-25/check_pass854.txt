@@ -1,0 +1,1 @@
+{"bounds":7,"pure":33866,"bridges":18400,"guard":58000}

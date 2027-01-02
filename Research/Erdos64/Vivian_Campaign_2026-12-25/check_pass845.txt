@@ -1,0 +1,1 @@
+{"triples":6144,"comparisons":26624,"localCharges":171600,"finalBills":99000}

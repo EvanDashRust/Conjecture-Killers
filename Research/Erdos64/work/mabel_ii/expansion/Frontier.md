@@ -15,6 +15,8 @@ The path is one simple physical path. There is also one maximizing descent segme
 
 For any fixed bound on the path ratio above or on forced odd interruptions per descent, a large bivalent minimum must therefore have one selected rigid opening with a positive linear bare count on **every** maximizing route, measured against C. Neither extra bound is known in general. The unrestricted path upper bound still allows quadratic growth, and the large-bare possibility remains open.
 
+On the interrupted branch there is a further [product restriction](bare_or_row.md#5-a-sharper-trade-with-the-actual-odd-interruptions). If g constant-parity blocks cover any fixed positive fraction of that row, then \(g L_{\rm path}/C^2\to\infty\). Almost all opposing maxima exceed their own block spans by a diverging factor. The added input is the two-parity count in a fixed prefix, used only after checking the minimum of the individual opposition.
+
 ## A local charge for missing prices
 
 [The bare deficit bound](bare_deficit.md) localizes the loss from half in a whole menu A. Write \(D=(p/2-(|A|-1))_+\) and w for consecutive width. At rigid occurrences y with the spread and signed excess restrictions below, take the smaller of their own D and the **fewest** bare edges on a maximizing route. Calling the largest of these numbers H, with an empty maximum zero, we obtain \(D\le C_\eta(1+w+H)\). The coefficient recurrence uses only a fixed number of increases from the ordinary linear count to half.

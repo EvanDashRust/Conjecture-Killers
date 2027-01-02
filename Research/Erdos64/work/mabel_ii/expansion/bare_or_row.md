@@ -65,3 +65,26 @@ Finally, in each sufficiently long uninterrupted run of h plain steps take a pow
 On the runs guaranteed by the square-root theorem the sum of h is \(\Theta(C)\) and the minimum retained \(h/\sqrt C\) tends to infinity. This one path thus has length \(\Omega(\sum h^2)=\omega(C^{3/2})\). The known quadratic path allowance is still larger. The interrupted alternative and the rigid large-bare alternative are both open.
 
 [Checks](bare_or_row_check.py) and [receipt](bare_or_row_check.txt) test the tree inequality, the placement of a reflected interval and the lower charge per run. The parity and square-root estimates are cited inputs.
+
+## 5. A sharper trade with the actual odd interruptions
+
+On this segment let F be one plus the number of forced odd interruptions. Write \(L_I\) for the integer span plus one of a parity block I of plain sites between those interruptions, in the parity frame of §4. Then with \(P_{\rm free}\) the length of the longest simple path,
+\[
+                 \boxed{\qquad P_{\rm free}F/C^2\to\infty .\qquad} \tag{2}
+\]
+In fact the same conclusion holds using only the number of parity blocks needed to cover any fixed positive fraction of the plain sites. This pays for concentration of the interruptions as well as their number.
+
+Write \(b_i=\max A_i\) here. For all but \(o(l)\) sites,
+\[
+                              b_i/L_I\to\infty
+\]
+uniformly by diagonal selection. Indeed [the parity images](../../astra63/plain_parity_images.md#1-data-and-claims) give \(b_i\to\infty\), a price \(Q_i+1=o(L_I)\), and vanishing odd density on every prefix through \(L_I/3\), with uniformity over those prefixes. Suppose a positive proportion have \(b_i\le K L_I\) at fixed \(K\ge1\). If \(b_i\le L_I/3\), use the entire menu. A single raw with its leads has linearly many odd prices by [fixed-fraction parity](../../astra63/fixed_fraction_parity.md#1-theorem-and-reduction) using both parities before translation. With at least two terms reserve a unit pair on the smallest. All other terms together have linear excess cardinality in \(b_i\) by raw counting, ordinary addition and the join bound. Each of these prices can be shifted to odd by the reserved pair, giving at least half as many different odd prices. Both cases contradict vanishing odd density.
+
+In the remaining range \(L_I/3<b_i\le K L_I\), the minimum is \(o(b_i)\) by the indicated odd price. Use [consecutive pairs in a fixed prefix](../prefix_runs.md#1-claim) for the serial slot, with fraction \(1/(4K)\). This again contradicts the odd density bound. This argument never sends the tested prefix fraction to zero within a fixed K.
+
+Take any g parity blocks covering a fixed positive fraction of the row. Keep only good sites there, with counts \(k_I\) per block and total \(\Omega(C)\). Their actual opposing maxima add on the same alternating free path of §4. With a common factor \(a_C\to\infty\) we have
+\[
+         P_{\rm free}\ge a_C\sum_I k_I L_I
+             \ge a_C\sum_I k_I^2\ge a_C(\sum_I k_I)^2/g .
+\]
+This proves (2) and the covering form. In particular a fixed upper bound on this product ratio would force the positive linear bare alternative. No such upper bound for the unrestricted graph is asserted.

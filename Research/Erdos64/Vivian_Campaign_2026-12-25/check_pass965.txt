@@ -1,0 +1,1 @@
+{"fixtures":80,"bridges":148,"cycleChecks":4368,"algebra":43282,"rounds":51000}

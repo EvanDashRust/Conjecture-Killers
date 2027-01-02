@@ -2,6 +2,8 @@
 
 Branch `research/erdos64-euclid-straitjacket`. Work only in this directory. Latest audited baseline and subsequent reads in [DependencyMap](DependencyMap.md). Refresh all seven remote refs without changing any collaborator's branch.
 
+**Last construction.** Read [FullPhase](FullPhase.md) and [PhaseTree](PhaseTree.md). The first serves every unary level with a genuine large alternative. Its two-color table is in `check_full_phase.py`. Look below the cap's own two terminals. Many low sites and fixed-price hexagons there fail the ordinary inputs. No unrestricted resolution or vertex bound.
+
 **Main checkpoint.** Read [TrappedProduct](TrappedProduct.md). Its §2 ambient containment test applies to all the long prices in the selected product, including re-chosen paths. Thus the direct compatible-return strategy in V1013 fails there. Audit §3's two truncations and seek a compatible product with locations outside those opposed branches. Keep [TypicalPairs](TypicalPairs.md) and [CutBalls](CutBalls.md) conditional.
 
 **Physical adversary.** Read [PhaseTree](PhaseTree.md) §§3–5. Each actual fork has two power witnesses and just ten differing prices. The ordinary open-star assumption fails in the elementary equal-price delays. Keep that hypothesis in any proposed impossibility. Replay with `python -B check_phase_tree.py` and attack replacement of these delays by full pieces carrying an independent unit.

@@ -205,3 +205,7 @@ The plain LF edge stream has SHA-256 `36ea9347f5c121ec3afe83585bdee363b2845e6fe6
 ## Cycles in the whole graph
 
 Run `python -B check_trapped_product.py` for every incompatible pair across the eligible 2-connected atlas bodies on four through six sites with two chosen ports. In 495 cases all 1,077 tested cycles stay in the original body after an exterior path is installed. Adding one missing interior incidence breaks the bound in all 495 controls. A separate 500 abstract trees with 46,430 nodes test the two-child order cutoff. [Receipt](check_trapped_product.txt). These are topological and counting checks only.
+
+## A finite residue table for all-level service
+
+Run `python -B check_full_phase.py` to verify the whole 128-symbol word, both 256-point sum covers, 12,420 ordered low-price center separations, 4,761 two-branch center tests, 32,631 opposite-color checks, 65 high targets and 262,144 rounding trials at the first grid size. [Receipt](check_full_phase.txt). The 179 equal-power controls use level distances through 30 and the proof extends that bound. This certificate is arithmetic. The large graph is specified recursively in FullPhase.

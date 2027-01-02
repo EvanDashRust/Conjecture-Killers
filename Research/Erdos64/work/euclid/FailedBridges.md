@@ -103,3 +103,7 @@ The first entrance into a body carrying a target can be at either port. A one-po
 ## Nearly equal alternatives can have different powers
 
 [PhaseTree](PhaseTree.md) shows that even with real independent closures, linearly many starts at every fixed run width, initial and internal gaps \(O(\sqrt Q)\), and power prices with both preceding values present in the main branches, the binary tree need not contradict dyadic avoidance. The terminal choices meet at actual poles. The missing ingredient is full internal degree, already violated inside the equal-length branches of hexagons. The phase \(b/4\) failed at the small power \(b/2\), despite nonzero residues modulo b.
+
+## Supplying a price at every unary step
+
+[FullPhase](FullPhase.md) removes the long fixed-length jumps between the main forks of PhaseTree. Even enforcing a real powered alternative at every one of those steps, plus complete menus of vanishing relative gap, does not preclude the tree with degree losses. The obstruction is now in the interior of each supplier. The two-arm estimate cannot be applied to the degree-two sites by assuming their missing incidences have been restored.

@@ -122,3 +122,7 @@ On [CutBalls](CutBalls.md)'s inputs, near the squared-logarithm scale a connecte
 ## Genuine cross-pair incompatibility
 
 On the tight-regime inputs, TrappedProduct selects two large actual families with a common long interval but with every ambient cycle through any cross pair confined to one smaller parent. A hypothetical survivor must therefore have at least \(t^{2-o(1)}\) pairs with this separation between available and closable prices, \(t=n/|S|\). This is a lower bound on incompatible pairs, independent of compatible demands elsewhere.
+
+## All-level physical control
+
+FullPhase serves all unary levels in the stress test while retaining the binary obstruction and exact physical cycles. Like PhaseTree it is a Level 4 object. Its high-cost alternatives are built with many low sites, so it is outside the admissible ordinary class.

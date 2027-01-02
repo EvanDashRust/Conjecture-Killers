@@ -1,0 +1,2 @@
+U,V,sum (95, 37, 256) (85, 32, 256)
+[('distinct high targets', 65), ('equal scale fork controls', 179), ('low-low fork', 4761), ('low-low ordered', 12420), ('opposite colors', 32631), ('rounded phases', 262144)]

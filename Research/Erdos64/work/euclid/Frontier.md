@@ -2,6 +2,8 @@
 
 2 January 2027 UTC. **Open.** This archive tests simultaneous physical compatibility for Erdős–Gyárfás. All constants and strict comparisons are local to their stated domains.
 
+**A genuine alternative at every intervening position.** [FullPhase](FullPhase.md) strengthens the Level 4 construction. All continuing moves now have two real leads. Every unary step has a full price list in its private alternative, with a power and its two preceding prices. The two competing lists at a binary split differ on 14 integers. The grid certificate is finite. The full family is analytical and remains underdegree inside the price generators.
+
 **A large family where no return can work.** In the guarded regime \(\ln t\gtrsim\sqrt L\), \(t=n/|S|\), [TrappedProduct](TrappedProduct.md) gives two sets of at least \(t^{1-o(1)}\) targets each. Every cross pair offers one common interval of width above \(2\log_2^2 t\). Every cycle in X through that pair is shorter than the interval's first price. This answers the return issue of Vivian 1013 on a specific large product. A compatible family elsewhere remains possible.
 
 **A physical adversary, still underdegree.** [PhaseTree](PhaseTree.md) gives a new Level 4 family with a linear-depth narrow tree, real independent opposite branches differing at just ten prices, different compulsory-looking powers, and vanishing relative gaps. The 492,388-vertex control has girth five and no dyadic cycle. It has 328,124 bivalent sites, all in strings of at most two. This is an obstruction to the price-only argument. The need for full interior degrees is decisive.

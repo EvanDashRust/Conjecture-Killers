@@ -2598,5 +2598,18 @@
     "selection": "One common parent, two disjoint target lists, all pairs",
     "simultaneity": "Cap applies to all ambient cycles regardless of realization",
     "escape": "Other compatible products can coexist"
+  },
+  {
+    "id": "FullPhase",
+    "source": "FullPhase §§1–6",
+    "class": "U",
+    "object": "Analytic Level 4 family with every continuing step on true unit leads",
+    "statement": "Full unary service, actual price witnesses, positive density of binary levels with branch difference 14, girth five, no dyadic cycle",
+    "hypotheses_order": "Explicit 256-point grid, w a power of two ≥1024",
+    "constants": "Analytical induction and finite grid certificate",
+    "incidences": "Degree-two chains at most two, many missing stars",
+    "selection": "Private cap networks with independent variations",
+    "simultaneity": "All opposite closures and internal selector cycles included",
+    "escape": "Full degree at the generators is essential"
   }
 ]

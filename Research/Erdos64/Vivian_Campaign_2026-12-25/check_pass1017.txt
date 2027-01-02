@@ -1,0 +1,6 @@
+{
+  "ranks": 5912,
+  "incPairs": 59002,
+  "decChains": 5912,
+  "gridChecks": 9500
+}

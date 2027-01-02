@@ -1,0 +1,4 @@
+literal split fixtures 19, dirty terminal paths 1886, actual localized cycles 1982
+overlap occurrences 48, maximal independent cleaning choices 1934
+bounded menu batch reserves 24, surviving bank price checks 1598
+PASS: exact dirty-loop shortening, clean projection and uniform upper-fringe reserve

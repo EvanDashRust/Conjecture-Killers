@@ -1,0 +1,8 @@
+bracketed runs 1383
+components 897
+connected price trees 1397
+connector gates 11856
+cyclic averaging 1100
+disjoint leaf tests 2832
+repeated outer name 15
+side blocks 4214

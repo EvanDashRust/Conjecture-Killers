@@ -50,3 +50,25 @@ The current mathematical task is the saturated case. The existence of many deman
 Thus E at any \(b_{\rm exp}\in(\tau/2,1/2)\) yields an absolute ceiling. Here a,b are the two linear original list sizes. It is enough to have the bound for unions produced by the proof, or for witnesses of a fixed positive fraction of the initial linear product with the same avoidance property. One can use the local network input for any **fixed** k first. There is no premise on all vertices in one matching, on routing short cycles, or on the maximum load before the two shores are made compatible. The independent physical upper bound remains open.
 
 Conversely at any fixed \(\epsilon>0\) the E estimate forces, in a surviving large candidate, such a genuinely compatible rectangle with \(a_* b_*\gtrsim_\epsilon n^{1-\epsilon}\) at this pair. The direction is a constraint on the witness. It does not force its impossibility.
+
+## Stronger conditional threshold after Mabel's path-rate update
+
+[M/radial_path_rate §6](https://github.com/EvanDashRust/Conjecture-Killers/blob/236cf814ed4d26b9329e5932d26582efacbd4e14/Research/Erdos64/work/mabel_ii/expansion/radial_path_rate.md#6-concentration-actual-expansion-and-boundary-size) gives the same upper form on arbitrary regions at every fixed \(b<1/(2-\delta)\), using its separate disjoint-path, long-chain arithmetic, majority and finite local inputs. Denote this package E+. Set
+\[
+          p=1/(1-\delta),\qquad
+          \beta=1/(1+p)=(1-\delta)/(2-\delta),\qquad
+          \lambda_*=1-2\beta=\delta/(2-\delta)>0 .
+\]
+The first calculation here now needs \(\omega>\beta\). In particular the sufficient pair threshold rises to
+\[
+                     \nu<2\xi-2\beta=2\xi-1+\lambda_* .
+\]
+At full scale a **linear** product cap at one compatible rectangle, in the sense of the quantified upper premise above on the allowed choices, would be enough. So would a cap \(O(n^{1+\epsilon})\) with fixed \(0<\epsilon<\lambda_*\). At the conservative standard scale the new threshold is \(\delta/8+\lambda_*\), with the product assumptions still required there. This is strictly stronger than E and remains a distinct guarded route.
+
+For example apply E+ with \(b=1/2+\lambda_*/4\). Any surviving minimum must have \(h=O(n^{1/2-\lambda_*/4})\). Thus [PairAllocation (2)](PairAllocation.md#3-a-full-simultaneous-choice-at-a-minimum-balanced-separator) forces a **superlinear** truly disjoint-support rectangle at one pair with
+\[
+        a_* b_*\gtrsim n^{1+\lambda_*/2},\qquad
+        \min(a_*,b_*)\gtrsim n^{\lambda_*/2},\quad
+        \max(a_*,b_*)\gtrsim n^{1/2+\lambda_*/4}.
+\]
+These counts apply also to a fixed number of changes with the local network test. Independently [SaturatedPairGeometry §4](SaturatedPairGeometry.md#4-two-simultaneously-large-systems) forces both maxima to exceed \(c_\delta\ln n\) at a common pair with the stated access counts. The two constructions can choose different pairs. No uniform polynomial bound on **the price of an individual marker** was needed.

@@ -1,0 +1,6 @@
+forced arm caps 9443
+long ladder witnesses 6
+marked pair tests 11376
+proper sides 980
+retained pieces 2440
+two-cuts compressed 1477

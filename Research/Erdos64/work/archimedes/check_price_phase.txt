@@ -1,0 +1,8 @@
+actual opposite power boxes 1698
+cyclic carry checks 1965918
+full reflected blocks 591570
+just past a power 30
+near next power 956
+opposite clusters 405277
+rejected zero-slack approximation 1
+rotating modular families 5

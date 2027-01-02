@@ -1,0 +1,8 @@
+{
+  "exchanges": 35218,
+  "bigger": 1391,
+  "zero": 31,
+  "staircases": 1008,
+  "maxPairs": 7,
+  "negative": 64528
+}

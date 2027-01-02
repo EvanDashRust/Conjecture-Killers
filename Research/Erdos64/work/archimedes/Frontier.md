@@ -2,6 +2,21 @@
 
 Independent bridge work on Erdős problem 64. **Open.** The comparison object is the minimum in the one-defect class. In every asymptotic test, a threshold must be independent of its unknown order. The first snapshot is 2 January 2027 UTC.
 
+## Operation Convergence
+
+**Target** \(\xi-\nu/2>1/2\) on a positive fraction of \(\Omega(n^{2\xi})\) cross demands. Here \(\sum m_{xy}^2=O(D n^\nu)\) for D assignments. At present no argument here gives a positive unrestricted net power. No graph-independent order ceiling follows yet.
+
+| Eligible family | Guaranteed \(\xi\) | General proved \(\nu\) | Net | Deficit | Need strictly below |
+|---|---|---|---|---|---|
+| All ordinary pairs, all cycles | 1 | 2 | 0 | \(1/2\) | 1 |
+| Adjustable product at the standard radius, guarded | \(1/2+\delta/16\) | \(1+\delta/8\) on lists trimmed to this power | 0 | \(1/2\) | \(\delta/8\) |
+| Linear adjustable lists, all cycles, local inputs | 1 | 2 | 0 | \(1/2\) | 1 |
+
+* [SaturatedPairGeometry](SaturatedPairGeometry.md) finds a common pair with **Cartesian** passage choices at a minimal subcut. At a true minimum with separator order h, one can use \(\Omega(n/h)\) and \(\Omega(n/h^2)\) distinct sites respectively. All pairs with maximum price at most J together see only \(O_J(t)\) sites behind t labels. In particular for \(h=o(\sqrt n)\) both maxima can be forced to grow. No short-price bound is included in this extraction.
+* [PairReceiverTransfer](PairReceiverTransfer.md) gives the incidence and order tests. At a real two-cut there are at most three components, with two actual series sides forced in the three-component case. The two-sided tube and shortest crossing interval tests have their own guards.
+* [TransversePrice](TransversePrice.md) under the connected detour hypothesis gives an arbitrary positive moment cost in the number of labels for large transverse distance at bounded ratio. It applies to all saturated subsets, with genuine incidence losses.
+* The unresolved case includes two large systems of alternative paths, with many shared vertices and uncontrolled gaps between prices. No example satisfying **all** minimum and dyadic conditions is known.
+
 ## Operation Chokepoint
 
 **Winning inequality:** at a crossing matching scale \(n^\xi\), charge a positive fraction at contact load \(O(n^\theta)\) with \(\xi-\theta>1/2\). The three ledgers and the ceiling calculation are in [CeilingImplication](CeilingImplication.md). **None of the three routes has yet forced the strict surplus.**

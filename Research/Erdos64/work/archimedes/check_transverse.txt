@@ -1,0 +1,3 @@
+Integer color cuts and central sites 3588 3895
+Fold comparisons, failed folds 124 112
+Empty bands checked 400

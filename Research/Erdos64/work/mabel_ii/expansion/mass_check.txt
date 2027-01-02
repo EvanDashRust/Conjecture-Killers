@@ -1,0 +1,6 @@
+attached groups 401
+centroids 190
+rational budgets 1000
+retained majorities 22647
+terminal pools 875
+tight unions 4142

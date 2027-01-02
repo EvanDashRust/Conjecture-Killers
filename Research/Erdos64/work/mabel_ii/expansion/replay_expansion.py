@@ -39,7 +39,9 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "shared_tree_carriers_check","radial_return_check",
       "central_gap_check","union_check","radial_packet_check","expander_compact_checks",
       "shared_fractional_cells_check","shared_tree_joints_check","shared_longest_check",
-      "expander_cubic_checks","minor_checks","radial_central_check","shared_circular_check","expander_joint_checks"]
+      "expander_cubic_checks","minor_checks","radial_central_check","shared_circular_check","expander_joint_checks",
+      "expander_front_checks","mass_check","quotient_check","radial_grid_check",
+      "shared_ten_verify","shared_fourteen_verify","shared_eighteen_verify","terminal_partition_check"]
 
 
 def run(script):

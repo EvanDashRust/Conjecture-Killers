@@ -1,0 +1,6 @@
+binary nodes 590
+minor boundary hits 1701
+models 140
+old edges omitted 1967
+rational endpoints 1000
+repeated marked sites 458

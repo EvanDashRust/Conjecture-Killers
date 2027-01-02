@@ -1,8 +1,14 @@
 # Restart · Operation Vise expansion contradiction
 
-1 January 2027 UTC. The [frontier](Frontier.md) separates proved implications from outstanding premises. The unrestricted vertex ceiling is open. Work only on research/erdos64-mabel-ii-expansion. This directory is Research/Erdos64/work/mabel_ii/expansion. The earlier three-edge front remains on its own branch. Refresh origin/main and origin/research/erdos64-astra63 without moving another researcher's worktree.
+2 January 2027 UTC. The [frontier](Frontier.md) separates proved implications from outstanding premises. The unrestricted vertex ceiling is open. Work only on research/erdos64-mabel-ii-expansion. This directory is Research/Erdos64/work/mabel_ii/expansion. The earlier three-edge front remains on its own branch. Refresh origin/main and origin/research/erdos64-astra63 without moving another researcher's worktree.
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
+
+## Retain the volume as well as the terminals
+
+* Begin with [the integral lower selection](mass_terminals.md), [checks](mass_check.txt), the [terminal partition](terminal_partition.md) and [the critical endpoint](terminal_endpoint.md). See [split controls](terminal_partition_check.txt). For an earlier degree argument read [the high-degree lemma](quotient_core.md) and its [verification](quotient_check.txt).
+* The endpoint uses [fixed return blocks](expander_universal_return.md), [local edge accounting](expander_edge_local.md) and [the union estimate](expander_common_front.md) even for arbitrarily overlapping tests. Remove mark-to-mark edges before the width test. Look for a minor on the opposite side of (3) of the endpoint, with k growing. Track all repeated physical labels.
+* Compare [the seven-position argument](radial_seven.md) with [the grid](radial_grid_tail.md) and the separate [cycle order test](shared_eighteen_ears.md). Replay the checked list in [the eighteen-ear receipt](shared_eighteen_verify.txt). The candidate search programs are optional discovery tools.
 
 ## At the average cost of a branch set
 

@@ -1,0 +1,4 @@
+Joint initial rank 19
+Physical anchor extensions {'pairs': 12428, 'same opening': 312, 'different openings': 9120}
+Real wave tests {'layers': 1119, 'required incidences': 2997}
+Home-edge controls {'bag trees': 200, 'cut nodes': 1741}

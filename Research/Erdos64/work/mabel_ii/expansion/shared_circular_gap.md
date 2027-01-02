@@ -129,3 +129,5 @@ By §3 the first component has at most \(2W+8\) contacts in four intervals of sp
 which proves (A). For a single missing dyadic P with no other information, taking \(W=m-P-1,\ H=m-P+1\) gives no useful bound in (A). The result concerns large gaps immediately below the upper end.
 
 [The strict sequel](shared_circular_strict.md) improves the coefficient of the maximum by an absolute amount in the thin upper range. [Run the finite controls](shared_circular_check.py) with NetworkX and Z3. The [receipt](shared_circular_check.txt) covers 68 exact rational implications, including the explicitly impossible coordinate range, 19,281 simple alternating cycles, 777 offset records and 740 tested gaps. These checks do not reprove the finite site-deficit theorem or its dependencies.
+
+[The ten-start certificate](shared_ten_ears.md) uses the inactive-site estimate to raise the leading lower bound on the predecessor to seven tenths, with an explicit additive loss in W and z.

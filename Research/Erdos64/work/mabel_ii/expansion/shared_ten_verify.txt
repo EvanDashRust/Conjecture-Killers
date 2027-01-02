@@ -1,0 +1,4 @@
+starts 10
+verified two-ear cycles 72
+verified three-ear cycles 234
+rational linear relaxation unsat

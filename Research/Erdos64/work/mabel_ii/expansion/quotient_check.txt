@@ -1,0 +1,7 @@
+disjoint tree charges 7881
+distinct endpoints 27
+earlier center charges 11691
+internal exposure tests 2800
+prunings 995
+retained systems 45
+strict rational parameters 500

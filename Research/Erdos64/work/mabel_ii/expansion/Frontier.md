@@ -1,8 +1,16 @@
 # Operation Vise · expansion contradiction
 
-1 January 2027 UTC. **Open.** No unconditional absolute vertex ceiling or counterexample. We use n for the minimum order with minimum degree three, then minimize edges. N is the [one-defect minimum](../../astra63/terminal_comparison.md#exact-reduction), so \(N\le n\le2N-1\) if finite. M used in the [earlier front](../MabelRestart.md) counts logical slots. It is not a bound on the physical order.
+2 January 2027 UTC. **Open.** No unconditional absolute vertex ceiling or counterexample. We use n for the minimum order with minimum degree three, then minimize edges. N is the [one-defect minimum](../../astra63/terminal_comparison.md#exact-reduction), so \(N\le n\le2N-1\) if finite. M used in the [earlier front](../MabelRestart.md) counts logical slots. It is not a bound on the physical order.
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
+
+## The opposing jaw, retaining physical order
+
+[Choosing terminals in a prescribed pool](mass_terminals.md) gives one fixed list of \(\lfloor\theta |L|/16\rfloor\) sites when the ambient tested graph has expansion \(\theta\le1\). Every deletion of j up to a third of the list leaves all but j of these sites in the component retaining all but \((1+1/\theta)j\) physical vertices. The pool L may be a large genuine block. With the [extra terminal-majority inputs](expander_terminal_majority.md), set \(\eta=(\delta/4)^2/(8\cdot10^5)\) and \(A=1-1/(2+\eta)\) for the guarded path exponent \(\delta\). Any growing induced test of order u, low count \(o(u)\) and linear block with \(\theta\ge cu^{-A}\) forces \(d/(\theta u)\to\infty\). At either minimum the corresponding expansion is \(o(u^{-A})\). In the [extremal selection](opposing_blocks.md), the limiting difference of the upper and lower size exponents is now \(1/(1+\eta)\). The positive gap prevents a conclusion.
+
+The [full partition with prescribed terminals](terminal_partition.md) counts both removed sites and every repeated boundary. The [vanishing coefficient](terminal_endpoint.md) at a 2-connected minimum, or in a single qualifying lobe, gives \(f_k(J)=o(M(t/k^{1+\eta})^{1/(2+\eta)})\) for **any** simple minor on M sites with \(t=n/M\), \(k\to\infty\), \(k\le M\). Thus \(k\asymp t^{1/(1+\eta)}\) suffices for sublinear cost in M. The proof uses [one common union](expander_common_front.md). The separate [sparse high-degree case](quotient_core.md) has a finite incidence lemma. The outstanding lower task is to force the opposite cost in a real minor or force volume retention at the stated ratio.
+
+In the receiver, the second largest terminal price exceeds \(2P/3-64\) by [a discrete interval argument](radial_grid_tail.md). For actual simple cycles the [eighteen-ear test](shared_eighteen_ears.md) gives \(a>(13/18)m-4200(m-b)-72z-15300\) at consecutive lengths \(a<b\) and circumference m with z low sites. The latter uses computer-assisted arithmetic. These estimates constrain different objects.
 
 ## The opposing jaw, average physical cost
 

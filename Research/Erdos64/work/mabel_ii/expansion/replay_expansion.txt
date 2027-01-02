@@ -97,6 +97,14 @@ minor_checks PASS
 radial_central_check PASS
 shared_circular_check PASS
 expander_joint_checks PASS
+expander_front_checks PASS
+mass_check PASS
+quotient_check PASS
+radial_grid_check PASS
+shared_ten_verify PASS
+shared_fourteen_verify PASS
+shared_eighteen_verify PASS
+terminal_partition_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 101 failed 0
+Replays 109 failed 0

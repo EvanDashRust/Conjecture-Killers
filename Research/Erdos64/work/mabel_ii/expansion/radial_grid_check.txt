@@ -1,0 +1,6 @@
+actual reversed paths 3000
+contraction windows 33762
+distinct selected records 2092
+full indexed assignments 258532
+rounded pairing bounds 8000
+All checks passed

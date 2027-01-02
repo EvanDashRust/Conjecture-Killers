@@ -1,0 +1,11 @@
+ancestor price caps 1288
+coefficient bounds 2000
+one near label 1444
+open light subtrees 2768
+proper passages tested 18011
+rank under identifications 1500
+retained groups 298
+retained routes 2928
+same label depth controls 320
+skeletons 150
+All checks passed

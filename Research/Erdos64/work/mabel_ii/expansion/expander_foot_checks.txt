@@ -1,0 +1,2 @@
+Weighted hulls {'true span tests': 360, 'middle edge checks': 370, 'rigid gcd checks': 108}
+Passage choices {'licensed middle points': 1934, 'independent sums': 800, 'deletion checks': 800}

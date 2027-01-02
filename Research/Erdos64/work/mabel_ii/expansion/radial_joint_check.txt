@@ -1,0 +1,8 @@
+contracted attachment groups 602
+disjoint rails 1430
+individual attachment requests 5456
+linked-rail block lifts 500
+monotone zigzags 500
+nearest-root prefix sites 3958
+nonremote target splits 2000
+All checks passed

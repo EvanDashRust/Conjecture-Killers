@@ -1,0 +1,3 @@
+Arithmetic {'positive-step batches': 720, 'uneven price bins': 1000, 'reflected intervals': 4361}
+Contact accounting {'true tiles': 9625, 'shift charges': 2421}
+Pendant triples 146432

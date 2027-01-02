@@ -4,6 +4,12 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## Physical mass and reuse
+
+1. Use [the full coverage argument](full_mass_lower.md) with [its controls](full_mass_check.txt). The weak-split charge (2), the many-group restart and the global small-block bound are separate steps. The strongest version uses terminal majority and guarded price inputs. The low count is always in the induced block.
+2. Read [the adjustable neighborhood](adjustable_expansion.md) and [paired supports](expander_paired_cores.md). Look for a bound on the load of physical first-exit pairs. Use [the disjoint-rail upgrade](radial_joint_cut.md) if distant incidences are available and inspect [the corrected ear packing](expander_cut_torso.md#4-the-packing-bound-and-the-cut). An ear may hit the reference path outside the chosen interval. [Regression](rail_revisit_check.txt).
+3. At the common hub use [a physical block inside the arm](shared_arm_core.md), [the hole estimate](shared_price_holes.md), [the five-point argument](shared_five_stations.md), [the whole menu](shared_whole_half.md), [folded terminals](shared_folded_half.md), [label counts](shared_label_images.md), [linear span](expander_arm_long.md) and [the full hull](expander_foot_count.md). These are implications at the indicated price and star guards. An arbitrary terminal price cannot be combined with a competing option from the same support.
+
 ## Dense strips after Vivian 838–843
 
 Use [the five four-ear traversals](inversion_four.md), [the finite calculation](inversion_flux.md), [its two-shift refinement](inversion_log.md) and [the hole and headroom bounds](inversion_holes.md). Independently run the [permutation, path and finite sum controls](inversion_check.py). The outstanding issue is coverage on both rails with actual disjoint ears. [Vivian 843](https://github.com/EvanDashRust/Conjecture-Killers/blob/200ff6cb/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-843.md) instead constrains a single common destination.

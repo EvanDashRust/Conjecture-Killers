@@ -1,0 +1,5 @@
+actual shortcut substitutions 33464
+divisor normalizations 1500
+maximal span selections 17334
+right exclusions 939
+subset sum restorations 616

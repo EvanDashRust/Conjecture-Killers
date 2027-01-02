@@ -126,6 +126,18 @@ shared_growth_check PASS
 shared_power_check PASS
 trace_check PASS
 two_shores_check PASS
+inversion_check PASS
+expander_arm_checks PASS
+expander_foot_checks PASS
+expander_scale_checks PASS
+full_mass_check PASS
+rail_revisit_check PASS
+radial_incidence_check PASS
+radial_joint_check PASS
+shared_density_check PASS
+shared_five_check PASS
+shared_label_images_check PASS
+shared_whole_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 130 failed 0
+Replays 142 failed 0

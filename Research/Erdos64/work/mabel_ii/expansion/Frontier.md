@@ -4,6 +4,20 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## Real lower blocks at almost every site
+
+The [full-mass selection](full_mass_lower.md) obtains genuine induced 2-connected blocks with both a **fixed lower coefficient** and bounded defect ratio, covering all but \(o(n)\) actual vertices privately. At \(a=A=1-1/(2+\eta)\) and small fixed \(\gamma>0\), each has
+\[
+     n^{1/2+\xi}<v=o(n),\qquad
+     \alpha(K)\gtrsim n^{-(a-\gamma)}v^{-\gamma},\qquad
+     d(K)\ll\alpha(K)v,\qquad d(K)\le v^{1/2-\xi}.
+\]
+Here \(\xi>0\) is fixed. The number of blocks plus all repeated mark occurrences is below \(n^{1/2-\xi}\). This discharges the required low-count test on almost all sites. At \(v=n^\lambda\) the still-missing improvement in the **exponent** relative to a is \((a-\gamma)(1/\lambda-1)\). In particular the lower and upper coefficients alone cannot settle the size comparison.
+
+The [adjustable adjacency relation](adjustable_expansion.md) has expansion at least \(n^{-1/2+\delta/16}\) at price \(n^{1/2-\delta/16}\), even requiring any fixed k independent changes on each side. It includes original edges. A [complete product](expander_paired_cores.md) holds across every sufficiently small balanced separator. It counts distinct real port pairs, **not** disjoint exterior routes. Physical congestion is still a genuine gap.
+
+For [arbitrarily many labels](radial_incidence.md), the incidence cycle rank in the low-loss bounded-ratio case is at most of order [the number of private labels divided by the minimum price](radial_joint_cut.md). [Five stations](shared_five_stations.md) and [two reflecting powers](shared_whole_half.md) give a quantitative whole-menu test, forcing [many separate large logical circuits](shared_folded_half.md) in the high-hub alternative. [A log-free count](shared_label_images.md) controls the total real price partners across all powers.
+
 ## Broken Chain · removing the completeness hypothesis
 
 [The four-ear path](inversion_four.md) eliminates every connected inversion graph on four records under zero reversal. The nontrivial components of a full powered strip on a longest path are forced to be triples. Thus the extra completeness assumption of [Vivian 841](https://github.com/EvanDashRust/Conjecture-Killers/blob/8e85bca6/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-841.md) is discharged for the physical layout. [Two shifts](inversion_log.md) give a fully finite logarithmic growth law for the mean price truncated at S. The [robust transfer](inversion_holes.md#4-large-reversals-between-distant-bins) allows missing sites, sublinear headroom and **arbitrary matching order** at a fixed positive relative gap. It requires a genuine matching with disjoint interiors and near-full coverage, which need not follow from many arms at a shared vertex. The [checks](inversion_check.txt) cover both path geometry and finite arithmetic.

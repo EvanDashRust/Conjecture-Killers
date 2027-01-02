@@ -1,0 +1,3 @@
+Arbitrary residues {'progressions': 435, 'forbidden sites': 9289}
+Threshold cores {'new markers': 820, 'simple source prices': 15020, 'actual markers': 973}
+Short chords {'retention tests': 8689}

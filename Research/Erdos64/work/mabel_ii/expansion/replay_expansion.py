@@ -47,7 +47,10 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "shared_endpoint_check","shared_sparse_torso_check",
       "cycle_relation_check","expander_cut_checks","expander_window_checks","exterior_check",
       "radial_cut_check","radial_metric_check","radial_rank_projection_check","shared_fat_check",
-      "shared_growth_check","shared_power_check","trace_check","two_shores_check"]
+      "shared_growth_check","shared_power_check","trace_check","two_shores_check",
+      "inversion_check","expander_arm_checks","expander_foot_checks","expander_scale_checks",
+      "full_mass_check","rail_revisit_check","radial_incidence_check","radial_joint_check",
+      "shared_density_check","shared_five_check","shared_label_images_check","shared_whole_check"]
 
 
 def run(script):

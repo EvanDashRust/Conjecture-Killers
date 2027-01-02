@@ -1,0 +1,6 @@
+block expansion and missing stars 4282
+centroid-sized groups 4257
+exact tradeoffs at small positive powers 300
+mark potential rows 8000
+star split occurrences 17705
+PASS. Mark costs, exact rates and induced-block geometry.

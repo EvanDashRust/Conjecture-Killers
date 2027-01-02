@@ -1,0 +1,7 @@
+exact reflected intervals 25070
+finite prefix and suffix bills 120
+independent bit patterns 91168
+multiplicity tests 83047
+ordered quintuples 6188
+physical cycle lifts 280
+suffix quintuples 2100

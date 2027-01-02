@@ -1,0 +1,6 @@
+cross-sign losses 8844
+interval hits 120348
+power and label costs 20000
+prefix groupings 2070
+same-sign losses 38130
+signed lists 515

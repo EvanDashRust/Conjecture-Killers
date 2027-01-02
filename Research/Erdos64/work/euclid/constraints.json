@@ -2117,5 +2117,57 @@
     "selection": "deletion of each pair of labels in tree check",
     "simultaneity": "partition tests in one table",
     "escape": "no realization of an actual minimum"
+  },
+  {
+    "id": "PriceAccess",
+    "source": "PriceAccess §§1–4",
+    "class": "C",
+    "object": "actual rigid opening of ordinary X below N",
+    "statement": "some terminal route using a green slot has true minimum cost o(p) if any green exists",
+    "hypotheses_order": "fixed J before p→∞, every nongreen maximum ≤J, Mabel logical and donor rows, fixed marked estimate, marked path transversal and Locke",
+    "constants": "qualitative uniform for fixed J",
+    "incidences": "true slots retained, missing stars counted in recuts",
+    "selection": "one green chosen existentially",
+    "simultaneity": "one whole route at minima, no prescribed slot",
+    "escape": "other routes through different marked slots may be expensive"
+  },
+  {
+    "id": "EarlyBank",
+    "source": "EarlyBank §§1–7",
+    "class": "C",
+    "object": "genuine ordinary two-connected X with bivalent ports below N",
+    "statement": "every fixed r eventually has r+1 consecutive prices with upper ≤1999p/2000",
+    "hypotheses_order": "r then cap J and larger fixed R then p, PriceAccess, genuine movement and unit, cardinality, private support and aligned inputs",
+    "constants": "qualitative at every fixed r",
+    "incidences": "only physical substitutions, bounded connectors required only at thin positions",
+    "selection": "one interval, no imposed flanks above the root",
+    "simultaneity": "fair binary forks test separate genuine branch choices with shared ancestor prices",
+    "escape": "small signed surplus possible"
+  },
+  {
+    "id": "SurvivalWeight",
+    "source": "EarlyBank §6",
+    "class": "F",
+    "object": "finite adaptive tree of nested menus in [1,p]",
+    "statement": "expected sum over surviving z of 2^(number of binary forks where only one child permits z) ≤p",
+    "hypotheses_order": "all binary steps fair and remaining steps deterministic, finite height",
+    "constants": "p, exact",
+    "incidences": "abstract count",
+    "selection": "apply once to the whole tree",
+    "simultaneity": "all z counted on the same selected ray",
+    "escape": "no real movement without a physical tree"
+  },
+  {
+    "id": "Renewal",
+    "source": "Renewal §§1–3",
+    "class": "C",
+    "object": "two close extreme spokes i,j of V991 with actual connector",
+    "statement": "orient by larger maximum P_i. Every fixed W eventually gives genuine gap (a,b) with b−a=W+2, P_i−b≥P_i/10000 and prices on both sides",
+    "hypotheses_order": "fixed positive λ,M,W before D→∞, d≥λD and d=o(P) in each private ordinary spoke, c≤MD, EarlyBank",
+    "constants": "qualitative. δ=1/5000",
+    "incidences": "actual returns off i, no fold",
+    "selection": "one interval in j appended to chosen connector",
+    "simultaneity": "per pair, choices of separate connectors may meet",
+    "escape": "low hull may already contain all vertices"
   }
 ]

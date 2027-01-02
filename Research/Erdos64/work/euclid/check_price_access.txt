@@ -1,0 +1,2 @@
+Connected atlas graphs on 2 to 7 vertices. All unordered terminal pairs.
+[('all-covered', 22385), ('cuts', 65840), ('graphs', 995), ('mixed', 43455)]

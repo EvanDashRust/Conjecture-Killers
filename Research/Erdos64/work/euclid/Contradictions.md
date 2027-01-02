@@ -70,3 +70,7 @@ On the stated uniform estimates, [RestoredStar](RestoredStar.md) excludes even *
 [HubClosure §5](HubClosure.md#5-a-physical-single-site-obstruction-to-folding) forbids folding a gate next to any retained gate with a two-incidence branch end. [SaturatedRepairs](SaturatedRepairs.md) refutes the proposed sufficiency of the phase and density restrictions for a repair when arm interior degree is not enforced. It does not contradict original minimality.
 
 Under the indicated generator, local comparison and short-deletion inputs, [AlmostTight](AlmostTight.md) rules out a polynomial number k of nonroot components with a tight independent high separator of order \(k+2\), or even subpower total outside incidences at the extra labels. The fixed lower degree threshold of the split argument is separate from the elementary threshold five in HighCut.
+
+## All the fixed width at the top
+
+At a strict ordinary two-pole root with growing maximum p, the confinement of every r-step interval above .999p fails under the uniform inputs of [EarlyBank](EarlyBank.md). Each realized descent would have at least a positive fraction of p downstream prices forced at many independent binary choices, violating the exponential first moment of the total survival weight. [Renewal](Renewal.md) removes the nonrenewal branch of V991 at any fixed width in the larger-maximum orientation. It does not produce a complete-star descendant.

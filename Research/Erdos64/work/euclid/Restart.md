@@ -2,7 +2,9 @@
 
 Branch `research/erdos64-euclid-straitjacket`. Work only in this directory. Latest audited baseline and subsequent reads in [DependencyMap](DependencyMap.md). Refresh all seven remote refs without changing any collaborator's branch.
 
-**Newest step.** Read [HighCut](HighCut.md), [SplitCut](SplitCut.md) and [AlmostTight §4](AlmostTight.md#4-the-new-short-deletion-input-excludes-the-jump). The last step uses Mabel ap_turn at 1c4a4172 **inside the nonbridge block containing the home site**, not across a potentially disconnected deletion of a whole quotient. Attack excess vertices with many outside incidences, and the possibility of highly repeated labels on one ordinary component.
+**Newest step.** Read [PriceAccess](PriceAccess.md), [EarlyBank §§5–7](EarlyBank.md#5-the-descent-is-long-with-few-interruptions) and [Renewal](Renewal.md). Keep r fixed first, choose the larger R only after the actual nonbinary column cap is fixed. The fair descent sums exponential weights over all prices. For V991 the larger extreme spoke reopens with linear clearance. Attack the possibility that the gap is internal to its low hull. Seek start counts at the physical maximum independent of a common logical scale.
+
+**High cuts.** Read [HighCut](HighCut.md), [SplitCut](SplitCut.md) and [AlmostTight §4](AlmostTight.md#4-the-new-short-deletion-input-excludes-the-jump). The last step uses Mabel ap_turn at 1c4a4172 **inside the nonbridge block containing the home site**, not across a potentially disconnected deletion of a whole quotient. Attack excess vertices with many outside incidences, and the possibility of highly repeated labels on one ordinary component.
 
 **Common hub.** [HubClosure](HubClosure.md) and [SaturatedRepairs](SaturatedRepairs.md) answer the combined fold, shortcut and lead test around a high hub. The latter is an explicit Level 4 blocker to all new bounded connector prices. Address actual full-degree restrictions inside those arms. V986–994 track the nested branch and renewed bank.
 

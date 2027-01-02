@@ -176,5 +176,9 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | SplitCut | C | Euclid SplitCut §§1–5 | large internal avoidance jumps |
 | AlmostTight | C | Euclid AlmostTight and Mabel ap_turn at 1c4a4172 | one additional site may dominate W |
 | HighCutTests | V | Euclid check_high_cut | no realization of an actual minimum |
+| PriceAccess | C | PriceAccess §§1–4 | other routes through different marked slots may be expensive |
+| EarlyBank | C | EarlyBank §§1–7 | small signed surplus possible |
+| SurvivalWeight | F | EarlyBank §6 | no real movement without a physical tree |
+| Renewal | C | Renewal §§1–3 | low hull may already contain all vertices |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

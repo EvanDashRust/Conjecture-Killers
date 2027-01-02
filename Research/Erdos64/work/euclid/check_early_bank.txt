@@ -1,0 +1,2 @@
+Nested menus at depth 8, exact mean. Reflections across a power. Integer bank screens.
+[('adaptive trees', 500), ('already forbidden', 3), ('clean', 292711), ('lost', 100493), ('renewed', 50261), ('reverse', 49736)]

@@ -71,3 +71,7 @@
 **A fixed folded set leaves only the arrows of V985.** A folded neighbor can create a direct edge at a gate that still has an original branch. That edge and the branch together form a new cycle with zero core length. Deleting the folded sites from the tested path family without this additional same-gate comparison misses such a cycle.
 
 **Every simple cycle of the split graph projects to a simple cycle.** It can use both halves of one group with no split edge. In this case the incoming path must avoid the original high site. The outgoing pair uses that site itself. After shortcutting a split edge at an internal activation the full turn becomes available. An induced return cannot pass two halves separately, but may still meet the other half of a site of the retained prefix. This is precisely why SplitCut charges avoidance on that prefix.
+
+## Location, carrier and scale
+
+The denial of a width at the top in [EarlyBank](EarlyBank.md) gives one fixed r and one small fixed relative slack. Its proof does not automatically put an interval below every small fraction of p. If the final raw has maximum comparable to p throughout the available initial movement, reflecting all its prices at a single power need not land within that movement. Even an interval at sublinear cost does not by itself imply a missing *vertex* at that price cutoff. Use true minimum prices through the vertices separately from their maximum traversals.

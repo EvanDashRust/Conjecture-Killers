@@ -1,0 +1,8 @@
+// Pass 989: exact all-shallow folding and genuine path projection controls.
+const assert=(x,s)=>{if(!x)throw Error(s)},power=x=>x>=2&&Number.isInteger(Math.log2(x));
+function adj(n,E){let A=Array.from({length:n},()=>[]);for(let [a,b] of E){A[a].push(b);A[b].push(a)}return A}
+function cycle(A){for(let s=0;s<A.length;s++){function f(v,M,l){for(let w of A[v]){if(w===s&&l+1>=4&&power(l+1))return true;if(w>s&&!(M>>w&1)&&f(w,M|1<<w,l+1))return true}return false}if(f(s,1<<s,0))return true}return false}
+function proper(A,L){for(let s of L){function f(v,M,l){for(let w of A[v]){if(M>>w&1)continue;if(L.includes(w)){if(power(l+1))return true;continue}if(f(w,M|1<<w,l+1))return true}return false}if(f(s,1<<s,0))return true}return false}
+let n=7,L=[0,1,2],edges=[];for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)if(!(i<3&&j<3))edges.push([i,j]);let checked=0,dups=0,cyc=0,clean=0,partial=0;
+for(let mask=0;mask<(1<<edges.length);mask++){let E=edges.filter((_,j)=>mask>>j&1),A=adj(n,E);if(L.some(v=>A[v].length<1||A[v].length>2)||cycle(A))continue;for(let R of [L,[0,1],[0,2],[1,2]]){let es=[],seen=new Set(),dup=false;for(let [a,b] of E){a=R.includes(a)?R[0]:a;b=R.includes(b)?R[0]:b;let key=a+','+b;if(seen.has(key)){dup=true;continue}seen.add(key);es.push([a,b])}let z=cycle(adj(n,es));assert(proper(A,R)===(dup||z),'fold mismatch');if(R.length===3){checked++;dup?dups++:z?cyc++:clean++}else partial++}}
+console.log('Dyadic-free shallow-fold fixtures '+checked+'; duplicate '+dups+'; new power cycle '+cyc+'; clean '+clean);console.log('Partial-fold fixture comparisons '+partial);assert(dups&&cyc&&clean&&partial,'nonvacuity');console.log('All finite controls passed. Not true-minimum examples.');

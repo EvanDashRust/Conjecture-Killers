@@ -1,0 +1,3 @@
+fixtures 220 proper paths 7595 packing paths 528 true cut minima 11176
+retained vertices 1114 actual damaged hub sites 37
+PASS: actual concentration and retained-cut geometry; signed theorem not sampled.

@@ -63,5 +63,13 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | SparseAccess | C | M shared_anchor_local §§1–3 and activation_parity §2, f1e9df06 | no physical lifting of access paths assumed |
 | Activation | C | Euclid Activation §§1–9 | does not locate an exact integer or growing k |
 | ActivationTests | V | Euclid check_capacity and check_activation | no position-access test of a minimum |
+| CutFirst | U | Euclid CutActivation §1 | chosen pair may change |
+| CutActivation | C | Euclid CutActivation §§2–4, Activation | unbounded reachable external sites |
+| TreeProduct | U | Euclid TreeProduct §§1–3 | tree toll and V fragmented into many small excursions |
+| TwoBands | C | Euclid TreeProduct §4 | no location at a prescribed integer |
+| TreeControls | V | Euclid check_tree_product | no asymptotic inference |
+| FreePair | U | Euclid FreePair §§1–5 | not prescribed endpoints or prices |
+| TwoLists | U | Euclid TwoLists §§1–4 | endpoints may not be separator sites |
+| FreePairControls | V | Euclid check_free_pair, check_two_lists | no minimum hypothesis tested |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

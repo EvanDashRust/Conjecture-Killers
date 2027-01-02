@@ -1,0 +1,4 @@
+cycles 16
+first 3
+opposite 12
+second 1

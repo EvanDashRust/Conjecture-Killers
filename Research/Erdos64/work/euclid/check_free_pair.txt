@@ -1,0 +1,6 @@
+branches 37
+bypass 5
+chain 10
+cross 10
+physical_cycles 540
+least observed fraction 0.005682

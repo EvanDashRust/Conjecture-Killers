@@ -2,6 +2,8 @@
 
 Branch `research/erdos64-euclid-straitjacket`. Work only in this directory. Latest audited baseline and subsequent reads in [DependencyMap](DependencyMap.md). Refresh all seven remote refs without changing any collaborator's branch.
 
+**Product checkpoint.** [TwoLists](TwoLists.md) selects a free pair with a quadratic product even for populations fixed in advance. See [FreePair](FreePair.md) for the weighted argument and free_pair.py and two_lists.py for actual constructors. Now account for the ordinary stars lost by these supports. For small connected label sets use [CutActivation](CutActivation.md) and [TreeProduct](TreeProduct.md). Neither conclusion should be transferred to a preassigned pair without a new argument.
+
 **First read.** [ActiveExit §§3–5](ActiveExit.md) and [Activation §§3, 5, 7–9](Activation.md). The rank argument fixes actual destinations. The capacity test controls opposing positions through a fixed tower of resolutions. Verify every step against Mabel f1e9df06. Remaining issue is growth of k or using a preserved interval at different scales. [PowerMesh §§1, 5 and 7](PowerMesh.md) gives power control of the price gaps under the original metric bound. A gap bound alone does not provide unit adjustments.
 
 1. Read [the first finite pass](FoldCompression.md) and [the 16-site control](positive_bank.json). Reproduce with `python -B verify.py` after installing requirements.

@@ -26,3 +26,5 @@
 [PowerMesh §7](PowerMesh.md) improves the rate to a width proportional to \(u^{4/5}T^{2/5}\) with explicit constant and threshold. The earlier logarithmic estimate is retained as an independent test of the partition. A common forbidden price hole wider than this rate cannot straddle any band reached by the corresponding true label cut.
 
 [Activation](Activation.md) excludes denial of every legal k-adjustable occurrence in a fixed relative band at subpower metric and offer costs, under its stated uniform position-access hypothesis. This excludes a prescribed-pair escape with no unit interval of a **fixed** length anywhere in such a band. Widths growing as functions of the ambient order require additional arguments.
+
+[FreePair](FreePair.md) and [TwoLists](TwoLists.md) rule out a subquadratic upper bound on all unrestricted, freely placed compatible products as a statement of general 2-connected graph theory. A separator-specific upper bound can still hold under additional hypotheses. [TreeProduct](TreeProduct.md) gives a complementary exclusion for actual common cuts by taking the whole price rectangle with its two separate tree tails.

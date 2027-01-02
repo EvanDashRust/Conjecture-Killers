@@ -1,0 +1,6 @@
+cuts 1844
+extra_label 4247
+products 10126
+tree_cuts 278
+virtual 4352
+zero 6587

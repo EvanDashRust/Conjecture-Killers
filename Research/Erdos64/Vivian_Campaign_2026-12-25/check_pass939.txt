@@ -1,0 +1,1 @@
+{"cases":300,"intervals":22647,"parityChecks":22047,"high":10692}

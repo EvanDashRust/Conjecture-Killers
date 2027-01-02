@@ -4,6 +4,16 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## First read the retained linkage core
+
+Use [the current frontier](Frontier.md#a-small-graph-retaining-a-positive-fraction-of-a-costly-linkage) and keep the numerical hypotheses from the older entries. The following proofs address different alternatives.
+
+1. [Short returns together](return_volume.md) and [the clock core](clock_core.md) use [protected residue correction](shared_edit_reserve.md). [Directed interval moves](shared_full_clock.md) also apply on the earlier single-trajectory test. See [contacts across rails](shared_clock_chords.md) and [hanging activation](timed_hanging.md). Check [rank](return_volume_check.txt), [cores](clock_core_check.txt), [reserve](shared_edit_reserve_check.txt), [long moves](shared_full_clock_check.txt), [chords](shared_clock_chords_check.txt) and [balls](timed_hanging_check.txt).
+2. [Actual-low degree sums](expander_low_tail.md) use a finite history of removing whole parts and updating the boundary, with [controls](expander_low_tail_check.txt). [Disordered path contacts](expander_rail_distance.md) use [donor panels](expander_donor_panels.md) with [controls](expander_donor_check.txt).
+3. For a connected puncture use [the extra gate](radial_aligned_gate.md), [axis](radial_aligned_axis.md), [two-mark descent](shared_damaged_descent.md), [placement](radial_aligned_cover.md), [assembled conclusion](radial_turn_menus.md) and [the full scale](radial_turn_scale.md). See [two marks](shared_damaged_descent_check.txt), [alignment](radial_aligned_check.txt) and [price controls](radial_turn_scale_check.txt).
+
+Attack the alternatives in the original graph. On a narrow two-label private piece, investigate whether price-visible links force a turn after another small deletion. In the retained linkage graph, do not assume the signed comparison at arbitrary endpoints. The tested paths must still extend to the prescribed first and last rail sites. Simple paths in a part off those rails or a single passage on the same rail can have such extensions.
+
 ## Current entry through the low count and a single physical path
 
 Read [the current statement](Frontier.md#one-path-at-a-receiver-and-the-internal-low-count). Preserve the numerical guards in older entries.

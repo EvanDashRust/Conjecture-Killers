@@ -305,6 +305,17 @@ colored_savings_check PASS
 mixed_savings_check PASS
 timed_focus_check PASS
 radial_extreme_check PASS
+expander_low_tail_check PASS
+shared_damaged_descent_check PASS
+shared_edit_reserve_check PASS
+shared_full_clock_check PASS
+radial_aligned_check PASS
+return_volume_check PASS
+clock_core_check PASS
+timed_hanging_check PASS
+expander_donor_check PASS
+radial_turn_scale_check PASS
+shared_clock_chords_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 309 failed 0
+Replays 320 failed 0

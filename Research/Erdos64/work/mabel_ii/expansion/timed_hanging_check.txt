@@ -1,0 +1,3 @@
+distinct paid edges 894
+separate balls 447
+single joints 780

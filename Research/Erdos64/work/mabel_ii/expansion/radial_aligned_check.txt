@@ -1,0 +1,2 @@
+PASS  contact reversal and common image budget
+price_counts=18905  crossings=148995  middle_charges=7680  exponent_tests=300

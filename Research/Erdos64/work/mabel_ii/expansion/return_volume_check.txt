@@ -1,0 +1,5 @@
+boundary controls 9992
+core tests 2498
+excess controls 756
+excursion edges 13390
+private components 939

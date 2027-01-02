@@ -4,6 +4,21 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## A small graph retaining a positive fraction of a costly linkage
+
+Under the numerical and local inputs in [the clock core](clock_core.md), take the whole X and a minimum linkage of rank j between sets at subpower cross distances. Write M for its total order, H for its marginal cost, \(jH\le M n^{o(1)}\), \(H\ge n^\epsilon\). At \(L=\lceil H^{1/1000}\rceil\) either
+\[
+                  \sum_{\deg_X v\ge L^{1/20}}\deg_X v
+                                     \ge M L^{1/10}
+\]
+or after deleting at most \(M L^{-1/10+o(1)}\) vertices there is a real induced graph of order \(O(M L^{1/10})\) containing \(\Omega(M)\) old rail edges in at most \(M L^{-1/4+o(1)}\) paths. Outside components still incident with the graph have one joint, and almost all at different joints pass the individual fold. The [return-volume proof](return_volume.md) charges the actual short-cycle codimension after deletion. The [signed comparison](shared_full_clock.md) in the original time intervals gives [few direct and two-edge contacts](shared_clock_chords.md) even among many different rails. The [hanging result](timed_hanging.md) instead retains a single long list to one receiving site with true components behind the adjustments, at its own smaller powers. Do not assume the two selections coincide. Neither test bounds the number of low sites in the extracted graph by its exterior label count.
+
+The [polynomial degree sum](expander_low_tail.md) now holds **inside each tested region** G of polynomial width \(w\ge n^\beta\) and actual low count \(z=O(w)\), with the same \(\tau,\lambda\) as in the previous entry. At \(w\asymp n^b\) this requires a tail of size at least \(n^{b(1+\lambda)-o(1)}\) at degrees \(w^\tau\). This is compatible with total degree \(O(n)\) at the allowed widths.
+
+For a [long geodesic after a connected puncture](radial_turn_menus.md), the earlier alignment exception has a further reduction. On the [full-price inputs](radial_turn_scale.md), at length \(D\ge n^a\) one gets at least \(D^{2-o(1)}\) degree mass at degrees at least \(D^{1-\epsilon}\) for each fixed positive \(\epsilon\), with separate narrow private pieces or concentration on subpower labels. We have not forced such a turn at every growing minimum. For two paths with frequent short activated contacts, [arbitrary contact orders](expander_rail_distance.md) still force large distance if the landing multiplicities and total donor price satisfy its conditions.
+
+The [lower size comparison](timed_square.md#2-the-opposing-lower-extraction), trivial global lower and guarded upper rates are unchanged. The remaining alternatives include heavy real incidence concentration and width smaller than every fixed power. There is no absolute vertex ceiling here.
+
 ## One path at a receiver, and the internal low count
 
 The [square-root degree test](timed_square.md) now uses just the [actual low sites](expander_actual_lows.md). In the original 2-connected X with the specified inputs, for an arbitrary subgraph G let \(w=1+\operatorname{tw}(G)\) and \(z=|\{v:\deg_G v<3\}|\). Then

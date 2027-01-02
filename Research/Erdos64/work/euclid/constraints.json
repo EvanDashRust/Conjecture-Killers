@@ -2260,5 +2260,57 @@
     "selection": "all even choices independently tested",
     "simultaneity": "disconnected results excluded by cycle contraction and explicit graph test",
     "escape": "no large-size inference"
+  },
+  {
+    "id": "RigidReset",
+    "source": "RigidReset §§1–5",
+    "class": "C",
+    "object": "largest immediate raw in true strict unbounded rigid opening",
+    "statement": "independent W-step exterior with upper (1−δ/2)p if parent maximum O(p) or exterior after omitting g,h has order polynomial in p",
+    "hypotheses_order": "W then B then K,a before growing p, PriceAccess or Mabel diameter, uniform signed and true blocks",
+    "constants": "fixed positive δ, no order-dependent coefficient",
+    "incidences": "genuine outside cycles",
+    "selection": "same largest raw on all tests",
+    "simultaneity": "one cycle with real independent flanks",
+    "escape": "bare length Ω(P), p=o(P), v superpolynomial in p"
+  },
+  {
+    "id": "PunctureLinkage",
+    "source": "PunctureLinkage §§1–5",
+    "class": "U",
+    "object": "all deletions D covered by K(b+|D|) sets of intrinsic diameter r",
+    "statement": "rank j unpaired cost ≤[100K(r+2)]^j b, simultaneous f-loss support size ≤(b+t)[C_f K(r+2)]^(f+1)",
+    "hypotheses_order": "finite cover for each deletion, feasible linkage, t specified terminals",
+    "constants": "explicit rank, support constant at f",
+    "incidences": "residual directed rerouting, no prescribed pairing",
+    "selection": "one integral flow or one support",
+    "simultaneity": "all losses use same support, routes can intersect",
+    "escape": "growing rank"
+  },
+  {
+    "id": "PricedProduct",
+    "source": "PricedProduct §§1–2",
+    "class": "C",
+    "object": "Archimedes full-shore rectangle in one-defect minimum",
+    "statement": "all Cartesian prices ≤(1+h)n^o(1), count ≥4ab/(27 binom(|T|,2)), standard radius under E+",
+    "hypotheses_order": "PunctureCover, PairAllocation, fixed private markers, additional E+ for exponent",
+    "constants": "qualitative uniform",
+    "incidences": "whole components and real T sites",
+    "selection": "choice per marker",
+    "simultaneity": "all resulting opposing pairs compatible",
+    "escape": "congestion lower only"
+  },
+  {
+    "id": "SubpowerPath",
+    "source": "M 65f2c3b9 shared_damaged_paths §1",
+    "class": "C",
+    "object": "2-connected physical graph of order u≤2N with u^o(1) actual lows",
+    "statement": "maximum simple path order and circumference u^o(1)",
+    "hypotheses_order": "separate Mabel four_landings, common-price, reserve, donor and guarded inputs, any fixed exponent before u",
+    "constants": "asymptotic local scale",
+    "incidences": "uses actual defective host, fixed exceptional passages",
+    "selection": "individual paths",
+    "simultaneity": "all qualifying graphs at own order",
+    "escape": "no control by a fixed path price irrespective of volume"
   }
 ]

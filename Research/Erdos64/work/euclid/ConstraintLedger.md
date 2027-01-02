@@ -187,5 +187,9 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | MeshFinite | U | MeshCover §§1–4 | quadratic loss in number of bins |
 | MeshPrice | C | MeshCover §5 | smaller polynomial gaps remain |
 | ChordOrders | V | ChordOrders, check_chord_orders.py | no large-size inference |
+| RigidReset | C | RigidReset §§1–5 | bare length Ω(P), p=o(P), v superpolynomial in p |
+| PunctureLinkage | U | PunctureLinkage §§1–5 | growing rank |
+| PricedProduct | C | PricedProduct §§1–2 | congestion lower only |
+| SubpowerPath | C | M 65f2c3b9 shared_damaged_paths §1 | no control by a fixed path price irrespective of volume |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

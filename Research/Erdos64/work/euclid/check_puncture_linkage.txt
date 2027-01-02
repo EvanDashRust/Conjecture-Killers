@@ -1,0 +1,2 @@
+Connected atlas orders 3 through 6, 24 seeded graphs of order 11, 250 exact exponents.
+[('atlas', 141), ('augmentations', 448), ('intervals', 1158), ('pair certificate tests', 7644), ('support tests', 4488)]

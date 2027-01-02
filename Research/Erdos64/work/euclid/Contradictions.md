@@ -78,3 +78,7 @@ At a strict ordinary two-pole root with growing maximum p, the confinement of ev
 ## A quadratic restriction on a surviving gap
 
 [MeshCover](MeshCover.md) excludes \(m-l\ge \sqrt{m}\,n^\eta\) for any fixed \(\eta>0\) and large n under [AngularTransfer](AngularTransfer.md) and its inputs. The metric covering step can be replaced by an independent assumption on the two actual deletions. Testing all bins at once removes the need for a common lower bound on the number of distinct lengths offered by each high-degree label. This result is conditional.
+
+## Renewal failure at an unbounded atom
+
+[RigidReset](RigidReset.md) excludes failure at the largest child with either a comparable raw price or an exterior of polynomial order in that price. A large amount of ordinary cost in a serial chain cannot be charged to the remaining exterior when the slot of that chain has been set aside. The common circuit, the fixed genuine remainder and the two different signed estimates are essential to ruling out such a charge.

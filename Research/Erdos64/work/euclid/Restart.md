@@ -2,7 +2,9 @@
 
 Branch `research/erdos64-euclid-straitjacket`. Work only in this directory. Latest audited baseline and subsequent reads in [DependencyMap](DependencyMap.md). Refresh all seven remote refs without changing any collaborator's branch.
 
-**Newest step.** Start at [MeshCover](MeshCover.md), [BoundaryBall](BoundaryBall.md), [AngularTransfer](AngularTransfer.md) and [ChordOrders](ChordOrders.md). Check every use of a low count, ambient bisection and proper piece in the locality argument, especially the far end of the initial edge test. V1002 takes the remaining renewal issue to unbounded rigid openings. Investigate how the mesh acts on an exterior crossing and how many bin pairs are actually needed.
+**Newest step.** Read Mabel four_landings, shared_damaged_paths and radial_path_volume at 65f2c3b9. We need a lower bound, even in a small region with few low sites at its own order. [RigidReset](RigidReset.md) is the independent extension at the true exterior order. [PunctureLinkage](PunctureLinkage.md) and [PricedProduct](PricedProduct.md) use a different proof tree from the new subpower theorem.
+
+**Two covers.** Start at [MeshCover](MeshCover.md), [BoundaryBall](BoundaryBall.md), [AngularTransfer](AngularTransfer.md) and [ChordOrders](ChordOrders.md). Check every use of a low count, ambient bisection and proper piece in the locality argument, especially the far end of the initial edge test. V1002 takes the remaining renewal issue to unbounded rigid openings. Investigate how the mesh acts on an exterior crossing and how many bin pairs are actually needed.
 
 **Renewal.** Read [PriceAccess](PriceAccess.md), [EarlyBank §§5–7](EarlyBank.md#5-the-descent-is-long-with-few-interruptions) and [Renewal](Renewal.md). Keep r fixed first, choose the larger R only after the actual nonbinary column cap is fixed. The fair descent sums exponential weights over all prices. For V991 the larger extreme spoke reopens with linear clearance. Attack the possibility that the gap is internal to its low hull. Seek start counts at the physical maximum independent of a common logical scale.
 

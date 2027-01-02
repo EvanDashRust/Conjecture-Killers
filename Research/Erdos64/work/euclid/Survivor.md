@@ -74,3 +74,7 @@ Under [Renewal](Renewal.md), at each sufficiently large V991 close pair, orient 
 ## What the new distance budget permits
 
 In the guarded domain of [BoundaryBall](BoundaryBall.md) every h-site puncture is covered by \(O(1+z+h\log(2n))\) subpower-radius intrinsic balls. Different balls can have unrelated volumes and degrees. A genuine ordinary slot at any polynomial scale D can be tested against its whole exterior by a cover charging its two interface sites. If the exterior reaches \(4D\), every interval in the slot through D has width at most \(\sqrt D\,n^{o(1)}\) by [MeshCover §5](MeshCover.md#5-conditional-consequences-in-a-physical-graph). The lower exponent in radial_ap_interval can be smaller. A new owner need not exist at the gap.
+
+## New restriction on the whole minimum
+
+Using Mabel 65f2c3b9 with the complete extra four-round hypotheses, the longest path L obeys \(\ln^{3/2}n/\sqrt{\ln\ln n}\ll L\le n^{o(1)}\). A polynomial path in a smaller two-connected physical graph of order v within the comparison and with \(v^{o(1)}\) actual losses is also excluded. The product in [PricedProduct](PricedProduct.md) can have many markers at very few lengths. Its price upper bound is automatic on this stronger branch, while its short-radius argument with fewer premises remains separate.

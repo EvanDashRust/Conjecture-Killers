@@ -79,3 +79,7 @@ The denial of a width at the top in [EarlyBank](EarlyBank.md) gives one fixed r 
 ## Feasible omissions and marginal damage
 
 In [ChordOrders](ChordOrders.md) a complete graph of six detours between four bins still has an order in which all seven nonempty even selections make disconnected circuits. A local degree test does not imply a connected shortening. In [BoundaryBall](BoundaryBall.md) the whole collection of omitted contacts can be represented at one label only in the individually successful test. The boundary sphere can be arbitrarily large. Applying an unpunctured diameter or rank theorem with the old low count inside that ball is invalid.
+
+## A lower congestion bound remains a lower bound
+
+[PricedProduct](PricedProduct.md) brings the full compatible product into the shorter radius without relying on a universal short-path conclusion. It does not prove the desired strict moment inequality. On the newer four-round inputs even eliminating every polynomial path in an entire minimum would still require proving a polynomial lower bound somewhere with controlled losses. A large number of incident choices need not give that length.

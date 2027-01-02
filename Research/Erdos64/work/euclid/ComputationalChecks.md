@@ -148,3 +148,7 @@ Run `python -B check_price_access.py` for the 995 connected nontrivial atlas gra
 ## Puncture and path geometry
 
 Run `python -B check_boundary_ball.py` for 916 proper nonempty deletions, apex access and 29,000 radial separations. [Receipt](check_boundary_ball.txt). `python -B check_chord_orders.py` classifies every order on a complete four-bin instance and checks the three positive reconnections on 900 instances. [Receipt](check_chord_orders.txt). `python -B check_mesh_cover.py` checks separated ranks and the second deletion on 27,136 synthetic surviving links. [Receipt](check_mesh_cover.txt). The ordered lists implement the price and span comparisons only. None of these programs checks the entire unbounded angular transfer.
+
+## Restoring rigid complements and terminal protection
+
+Run `python -B check_rigid_reset.py` for 1,391 marker choices with a distinct selected link in the 52 eligible atlas skeletons through order seven. This checks the one-block, two-block and two-shore constructions, including a singleton shore, plus 4,000 arithmetic samples. [Receipt](check_rigid_reset.txt). Run `python -B check_puncture_linkage.py` for residual interval bounds, ranks, deletion certificates and whole supports on the connected atlas graphs of orders three through six and 24 additional deterministic graphs. Includes 250 rational exponent checks. [Receipt](check_puncture_linkage.txt). The tests do not assume any of the finite graphs are original minima.

@@ -1,0 +1,3 @@
+Atlas through order 7. Every cubic-ended marker and every other link.
+[('one block', 775), ('singleton', 544), ('skeletons', 52), ('two blocks', 62), ('two shores', 10)]
+Synthetic slot margin tests 4000

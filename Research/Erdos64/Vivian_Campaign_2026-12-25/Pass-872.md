@@ -1,0 +1,42 @@
+# Pass 872 — Leviathan: exact dyadic residue obstruction in a high-only witness system
+
+**A new phase incompatibility for actual smaller comparisons.** The bank-free folds force an exact powered proper path at a high-band survivor, and the odd-cycle closures force a compatible system with a strictly positive short real closure cost. Together they exclude an entire modular escape, with a stronger absolute gcd bound when the actual boundary degrees permit a star closure. The same proof forces a positive residue spread modulo every sufficiently large power of two below the actual minimum price. This is a restriction on true physical menus, not a construction of a forbidden cycle merely by combining unrelated extrema.
+
+## 1. The sharper connector cost count
+
+Use a connected actual high-only open test U with k true used labels, strict order including labels, original full ordinary stars and at most the original single defect. Let D₀ be its least proper price. Assume k=3 or k≥5, and use the arbitrary odd-cycle closure of [Pass 871 §2](Pass-871.md#2-a-different-smaller-comparison-with-all-contacts-retained). A forced dyadic witness with j actual proper excursions, ordinary supports disjoint, has artificial label-edge count h≥1 and total ordinary price sum p₁+⋯+p_j=D−h. In addition to h≤6j, the simple actual comparison cycle visits each label at most once; compress each of the j genuine nonempty proper excursions to a single edge between its real distinct boundary labels. Every remaining cycle edge is one of the h added label edges. Thus
+$$\boxed{j+h\le k,\qquad 1\le h\le\min(6j,k-j).}$$
+Even when two consecutive excursions share a genuine label and need no artificial connector, the compressed cyclic order counts exactly one visit to that site. Distinct labels are never identified in this closure comparison. No claim about simultaneous paths in independent comparisons is made.
+
+## 2. Positive dyadic residue spread is compulsory
+
+Let M be any dyadic modulus (a power of two), with k<M≤D₀. For each actual proper price p of U let r(p) be its least nonnegative residue modulo M. If all such residues were at most A=⌊(M−1)/k⌋, then A≥1 and on the forced witness of §1
+$$0<\sum_i r(p_i)+h\le jA+k-j\le kA<M.$$
+But D=Σp_i+h≥D₀+1>M is dyadic, hence divisible by M. This is a contradiction. Therefore
+$$\boxed{\max_{p\text{ actual proper}} r(p)\ge\lfloor(M-1)/k\rfloor+1
+\quad\text{for each dyadic }k<M\le D_0.}$$
+This excludes the regime in which *all* actual high prices occupy narrow nonnegative residue windows immediately above multiples of a large dyadic modulus. It does not exclude upper bands fragmented on many scales. The modulus premise and the genuine label count cannot be dropped, especially in a high-band child with an uncontrolled number of distinct true labels.
+
+There is a further exact constraint when D₀≥3. Distinct actual labels in such a full open test cannot have a common ordinary neighbor, since price two would violate D₀. Thus its boundary is conflict-free and all labels may be folded to one vertex (k≥3), as in Pass 871. The true smaller quotient forces one actual proper power price, so the gcd g of **all** proper prices is itself a power of two. The odd-cycle closure then forces that same divisor g to divide its positive connector cost h, since g divides each p_i and the dyadic D is greater than or equal to g. Hence
+$$\boxed{g\text{ is a power of two and }g\le k-1.}$$
+In particular the high-band survivor cannot have a large power-of-two common divisor simply because all original low prices have been removed. This uses both exact-power and below-power comparisons, not a density assumption on the terminal menu.
+
+## 3. A stronger star closure when actual label degrees permit it
+
+Assume the true strict test has |U|+k≤N−2, so one new site is licensed. If every genuine label degree in the open test is at least two, add one fresh hub v and one real new edge v-x to each exterior label x. All labels now have degree at least three, the hub has degree k≥3, and all ordinary stars remain unchanged with at most the original defect. The result is a simple genuinely smaller graph. The new-edge graph is a star, so it has no cycle by itself. Every forced dyadic cycle visits the hub and uses exactly two hub-edges: a cycle avoiding the hub would be an old original cycle. The remainder is a true simple path between distinct actual labels in the retained graph; it may visit additional old labels internally, which is why we split it into its proper excursions at every actual label visit. Their supports are genuinely compatible on this one path. They give
+$$\sum_{i=1}^j p_i=D-2,\qquad j\le k-1.$$
+Together with the exact-power fold (if D₀≥3), this proves
+$$\boxed{g\mid2\quad\text{and hence }g\le2.}$$
+This is an absolute endpoint-phase restriction independent of arity and all owner sizes, under the actual boundary-degree and one-order-unit slack hypotheses. It does not say that any nominated pair has price D−2; the path through other labels is deliberately not treated as a single proper passage.
+
+More generally let ℓ count the labels with exactly one incidence into the ordinary test. Add the same fresh hub adjacent to every actual label. Pair the ℓ low labels by adding a matching on them if ℓ is even. For odd ℓ either match the last one with one actual label having higher degree, or leave that one unmatched if no original defect is retained (so that it may be the sole bivalent). If neither applies do not invoke this variant. These new edges form a windmill of triangles sharing the hub, with possibly additional star leaves; the new-edge graph has no dyadic simple cycle. Every label qualifies in the one-defect class, the fresh hub has degree k≥3, and all ordinary stars are retained. Any dyadic witness must use one or more added edges, including at most two hub edges and at most ceil(ℓ/2) matching edges, since a simple cycle visits the hub at most once. Removing the added portions leaves genuine disjoint ordinary excursions on the actual comparison cycle. Thus for D₀≥3 the same gcd argument gives
+$$\boxed{g\le 2+\lceil\ell/2\rceil}$$
+under these explicit closure guards. In particular the obstruction pays for labels with only one true incidence, rather than charging all labels or their total degrees. The high-degree case ℓ=0 reduces to the absolute g≤2 conclusion. No additional low ordinary sites are manufactured or uncounted in the comparison. This is not a general bound on the gcd at a high-band child with unboundedly many single-incidence ports.
+
+## 4. Transfer back through a high-band removal
+
+Take the actual Mabel high-band child of Pass 871. Each new proper price p lifts to a true old high proper price p+t with fixed genuine approach price 0≤t≤2a_old for that actual pair. If the old high band, as a whole, lay in a dyadic residue strip [2a_old,A] modulo M and all such old prices were sufficiently above 2a_old to ensure D₀≥M for the selected child, then every new proper price has nonnegative residue at most A, with no wrap: subtract its actual t. If kA<M and A≥1, §2 excludes that scenario at k≥3, k≠4 (and M>k). In particular any attempted narrow *above-power* arithmetic model of this type must contain a high path in a genuinely different residue phase, or the selected actual child must have sufficient label count to defeat this inequality. This transfer explicitly allows different low-approach costs at different pairs and does not assemble multiple lifted paths simultaneously in the low union.
+
+These modular tests complement the earlier endpoint color clauses. They eliminate a concrete family of high-price spectral explanations; a broad set of large residues, very large numbers of single-incidence labels, or arbitrary phase separation can still survive. **BC-WEAK open; BC-STRONG open.** Strongest proven graph-independent class bound remains Pass 850 conditional; Pass 870's subpower restriction retains its guarded ambient dependence. No guarded signed-price hierarchy is required for these exact folding and closure residue arguments once the stated actual high-only open test is supplied. Mabel's high-band transfer into such a test remains at its own prior scope.
+
+[Finite controls](check_pass872.js) and [receipt](check_pass872.txt) check odd-cycle grouping counts, compressed connector bounds and modular impossibility arithmetic. The theorem itself uses the genuine physical comparisons in Pass 871 and the explicit star/windmill construction above; the controls are not a full minimum-counterexample proof.

@@ -1,0 +1,4 @@
+Physical 3 2 diameter 15 distinct prices 36 two largest [111, 120]
+Physical 3 4 diameter 21 distinct prices 61 two largest [213, 240]
+Rejected short degree patterns 44310
+Block turns 119028

@@ -1,0 +1,1 @@
+k=3, m=864, exact price loss 36

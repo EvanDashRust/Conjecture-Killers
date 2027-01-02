@@ -1,0 +1,3 @@
+Long-step donor tests 25
+End layouts: mixed, ordinary, split [8192, 24072, 504]
+Physical lifts to extra singleton and all strict shortenings (288, 506)

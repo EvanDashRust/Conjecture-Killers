@@ -1,0 +1,5 @@
+k, old steps, chords, forced discharges, eccentricity in mark hops
+(3, 144, 140, 48, 7)
+(9, 4320, 4304, 2304, 11)
+(27, 117936, 117884, 73008, 15)
+flow thresholds, permutation orders 585 12

@@ -1,0 +1,6 @@
+actual joint appendages 1224
+nearest source prefixes 720
+passage split identities 304
+true P crossings 2143
+true y approaches 1944
+All checks passed

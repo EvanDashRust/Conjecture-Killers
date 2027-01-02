@@ -223,6 +223,17 @@ shared_anchor_palette_check PASS
 shared_anchor_regions_check PASS
 shared_power_cut_check PASS
 shared_power_regions_check PASS
+cell_turns_check PASS
+metric_channel_check PASS
+shared_power_obstruction_check PASS
+expander_ladder_obstruction_check PASS
+shared_metric_hubs_check PASS
+shared_metric_screens_check PASS
+expander_minimum_ears_check PASS
+radial_active_augmentation_check PASS
+radial_angular_labels_check PASS
+radial_receiver_growth_check PASS
+expander_channel_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 227 failed 0
+Replays 238 failed 0

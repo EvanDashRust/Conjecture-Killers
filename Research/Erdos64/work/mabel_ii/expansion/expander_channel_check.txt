@@ -1,0 +1,4 @@
+two rectangles {'instances': 7680, 'initial circuits': 12000, 'need mergers': 3840, 'switches': 4320, 'both left first': 72, 'both right first': 72}
+larger layouts {'instances': 1800, 'initial circuits': 3708, 'need mergers': 1226, 'switches': 1908, 'both right first': 65, 'both left first': 62}
+no common cut {'instances': 720, 'initial circuits': 1844, 'need mergers': 568, 'switches': 1124, 'both right first': 32, 'both left first': 36}
+refined runs, recorded centers, interrupted projections, cuts 964 3001 42034 746

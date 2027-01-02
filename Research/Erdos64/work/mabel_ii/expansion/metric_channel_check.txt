@@ -1,0 +1,6 @@
+block recursions 11468
+certificate rows 12
+doubled-price conflict cases 10560
+price margins 3160
+separate component outcomes 4
+verified simple reroutings 16

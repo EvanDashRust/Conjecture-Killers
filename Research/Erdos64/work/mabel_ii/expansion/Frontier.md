@@ -4,6 +4,18 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## A two-thirds gap and one separator charge for many cells
+
+The [stronger price and edge-loss bound](expander_metric_optimal.md) at upper price m is
+\[
+                          O(m^{2/3} T\ln^{1/3}(2m)),
+\]
+where each geodesic is within distance T of every competing route. It holds through one specified edge, at ordinary pairs with the stated distance exception for **edits**, and at [compressed exterior cuts](shared_power_cut.md). At polynomial prices with bounded damage this gives \(m^{2/3+o(1)}\) on the fixed-power inputs. [Alternating fans](expander_ladder_obstruction.md) show the exponent cannot decrease from this metric information alone even under dyadic exclusion. Their many bivalent vertices make them ineligible as counterexamples. [Many private stars](shared_metric_hubs.md) and [joint geodesics after deletion](shared_metric_screens.md) are necessary at large gaps on the indicated scales.
+
+On every cycle through disjoint [physical cells](cell_turns.md) each actual turn has cheap intrinsic access between its prescribed inside ports. The sum of the large maxima except a **constant** number is charged to the other lengths. At an edge-minimized minimum, for induced 2-connected cells of circumference at least \(2n^a\) with \(O(n^\zeta)\) inside ports, \(\zeta<a/3\), the [cell contraction](cell_separator.md) has bounded circumference, even with arbitrary exterior degrees. At a parent F covered to at least three quarters with cells of order at most half its order, the number of **different** outside sites seeing the family plus \(O(n^\zeta)\) is at least \(\alpha(F)|F|/8\). This rules out hiding the entire boundary charge on fewer labels in that setting. Overlap at marked vertices and small individual circumferences remain real issues for the nested lower selection.
+
+At a polynomial turn of length D after deleting y, [a linear transversal](radial_direct_turn_degree.md) now gives \(\deg_X(y)\gtrsim D\) **without** a volume condition. [Punctured geodesic tests](radial_angular_mass.md) and [one passage in the return core](radial_portal_joint.md) locate many distinct full arms under the further quantitative assumptions there. For the narrow-width alternative [exchanging packed ears](expander_minimum_ears.md) reduces the number of actual possible repeated destinations.
+
 ## A power bound on missing prices and physical edits
 
 The [finite metric argument](metric_price_power.md) gives an absolute \(O(m^{4/5}T^{3/5})\) gap at actual upper price m when each geodesic stays within T of every path with the same ends. At ordinary pairs with \(m-\operatorname{dist}\) above this budget it gives a strict shortening dropping at most that many old edges. With a prescribed closing edge all sufficiently long paths have such a shortening. At polynomial m with bounded low count, [the original bisection inputs](metric_damage.md) give \(m^{4/5+o(1)}\). The [compressed cut and retraction](shared_power_cut.md) give the same rates on actual transverse prices in the specified settings.

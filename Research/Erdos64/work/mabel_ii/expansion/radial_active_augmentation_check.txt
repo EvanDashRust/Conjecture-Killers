@@ -1,0 +1,5 @@
+disjoint paid-interval bounds 1000
+paid distance inequalities 15711
+reverse advances 1535
+total old progress bounds 243
+All checks passed

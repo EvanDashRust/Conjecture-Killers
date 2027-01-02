@@ -1,0 +1,2 @@
+collars, repeated costs, triples (71047, 37538, 1533687)
+disjoint two-ear exchanges 27740

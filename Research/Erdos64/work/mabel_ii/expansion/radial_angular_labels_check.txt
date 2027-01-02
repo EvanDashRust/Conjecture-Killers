@@ -1,0 +1,4 @@
+core seeds and true short tails 1151
+fan continuations with retained alternatives 336
+ordered joint insertions 28000
+All checks passed

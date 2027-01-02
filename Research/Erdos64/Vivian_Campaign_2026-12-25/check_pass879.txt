@@ -1,0 +1,3 @@
+hulls 520, actual ordinary hull paths 44577, multi-block paths 2200, induced edges covered 2491
+migration price controls 20000, cold-arm extrema 20000, cutoff arithmetic 20000
+PASS: actual through-block coverage, hull path cap and price migration

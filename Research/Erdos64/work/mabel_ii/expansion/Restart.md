@@ -4,6 +4,10 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## First check the latest receiver branch
+
+Read [the single lost joint reduction](leviathan_mixed_block.md) with [its controls](leviathan_mixed_check.py). In an actual label subproblem retain every true incidence from the chosen open sites, including those at a restored parent articulation. The remaining high-ratio alternative may still have both prices above the gap.
+
 ## Distance exponents approaching one third
 
 * Start at [almost linear leaf counts via differences](price_difference_forest.md), [conversion and results](price_difference_seed.md) and [their finite checks](price_difference_check.txt). The sparse star is an obstruction to simply replacing differences by ordinary cardinality on one passage.

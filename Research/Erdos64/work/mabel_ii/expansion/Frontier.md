@@ -4,6 +4,10 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## Leviathan · no escape by the number of contact classes
+
+[The deepest mixed block](leviathan_mixed_block.md) removes the arity exception of [Vivian 860](https://github.com/EvanDashRust/Conjecture-Killers/blob/ae8f9e26/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-860.md). Within its protected short-span case, for every fixed R some **one true pair** from different classes has \(p_{xy}>R d_{xy}\) with maximum in the high band. The reduction loses at most one ordinary star, with no number of classes in the resulting price ratio \(6R^2\). The conclusion uses the prescribed-cut signed estimate. A long-span owner or a single unbounded-ratio pair still escapes. The [finite check](leviathan_mixed_check.txt) concerns the reduction only.
+
 ## A lower interval threshold through joint cycle rank
 
 The [difference-packet argument](price_difference_seed.md#3-iteration-consequence) now reaches **every fixed distance exponent above one third**. For prescribed u,v at distance d in an actual 2-connected host X of order \(v_X\le2N\), z low sites, or intrinsically in a [guarded induced test](expander_sphere_middle.md#1-statement-and-the-inductive-guard), the physical prices include

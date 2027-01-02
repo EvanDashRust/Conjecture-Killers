@@ -1,0 +1,8 @@
+block centers 599
+label systems 355
+multiple projections 209
+proper crossing pairs 5172
+single lost joints 2394
+site centers 2192
+systems with shared classes 88
+PASS. This tests the finite mixed-block reduction only.

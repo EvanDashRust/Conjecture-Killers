@@ -1,0 +1,6 @@
+covered actual edges 16535
+nonbridge fallbacks 734
+ordinary separators 309
+simultaneous cut tests 2060
+three-label price identities 1191
+PASS. Geometry only. No cycle-exclusion or comparison claim for the fixtures.

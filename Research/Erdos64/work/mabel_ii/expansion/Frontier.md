@@ -4,6 +4,12 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## Alternate crossing input and high-band phases
+
+The [unweighted-label transfer](restart_unweighted.md) gives a second route to every fixed rank power and every fixed positive distance exponent. It replaces the proposed weighted multiplicative crossing input by [the prescribed-cut price estimate](radial_cut_power.md) with its separate connected signed and local logical assumptions. The replacement works in the **summed** crossing test by charging the order of exceptionally large label lists. This is not a proof of a general weighted crossing theorem.
+
+At every actual high-only component of [Vivian 871–872](https://github.com/EvanDashRust/Conjecture-Killers/blob/dfc6ea45/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-872.md), the [proper price gcd divides two](leviathan_turn_gcd.md), even with an arbitrary number of single-incidence label sites. At sufficiently large minimum it equals one by the bounded private test, and each nontrivial label cut offers any prescribed fixed number of consecutive increments on one true pair. This does not supply an interval at an arbitrary prescribed pair.
+
 ## Long physical gaps and compact lower witnesses
 
 Under the [all fixed powers](restart_power.md) and [compressed support construction](expander_binary_intervals.md), along any geodesic in a physical 2-connected minimum, a bounded number of supporting paths can be used to [separate actual level intervals](expander_integral_routes.md) even against unrestricted detours. The [mass profile](radial_mass_profile.md) and [all-power transfer](radial_extended_profile.md#5-uniform-interface-for-any-further-fixed-exponent) force a polynomial-sized robust terminal set to concentrate near one small-diameter region. This conclusion allows arbitrary volume in that region.

@@ -4,6 +4,10 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## Two alternative checks
+
+Read [the actual label proof](restart_unweighted.md) alongside the strict crossing step and [the incidence fan](leviathan_turn_gcd.md) after high-band removal. The extra closure tests and the one-pair activation have different requirements. [Turn controls](leviathan_turn_check.txt).
+
 ## Metric concentration and physical routes
 
 Read [the two-point selection](expander_binary_intervals.md), [projected paths](expander_route_support.md), [integral cuts](expander_integral_routes.md), [arbitrary exterior labels](expander_label_strips.md) and [the all-exponent transfer](radial_extended_profile.md) after the restart argument below. For the finite calculations use [route checks](expander_route_checks.txt), [fixed stretch](radial_stretch_check.txt), [level recovery](radial_level_check.txt) and [terminal mass](radial_mass_check.txt). The stronger support theorem uses one fixed price packet system.

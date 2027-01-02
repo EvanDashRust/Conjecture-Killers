@@ -1,0 +1,1 @@
+{"comparisons":240,"cycles":247148,"noConflict":209932,"oneMerge":19724,"oneSplit":16352,"two":1140,"reserves":5456,"oldCycles":263500}

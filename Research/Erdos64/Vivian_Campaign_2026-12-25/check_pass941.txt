@@ -1,0 +1,1 @@
+{"banks":1000,"checks":310984,"greedy":24100,"adaptive":142,"sep":649480}

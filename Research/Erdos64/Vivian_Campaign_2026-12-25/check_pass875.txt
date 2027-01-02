@@ -1,0 +1,4 @@
+connected fixtures 1060, real endpoint/interior systems 56015, maximum packing 5
+binary-cut tests 2349, verified excursion hits 56015, high labels 4992
+signed collision arithmetic 20000
+PASS: universal ordinary separator, one-label children, distance and interval collisions

@@ -1,0 +1,3 @@
+debt/rank arithmetic checks 360 strict ordinary-rank fixtures 12
+multi-label fixtures 12 actual exterior lifts 408
+PASS: exact supports and signed debt only, not a proof of guarded cutoff inputs.

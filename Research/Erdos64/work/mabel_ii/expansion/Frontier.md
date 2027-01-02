@@ -4,6 +4,23 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## Selecting an actual pair at an arbitrary boundary
+
+For a connected open side with at least two true boundary sites, let z count losses inside after retaining the boundary incidences. Use strict order below N including all these labels. At **one and the same pair** x,y of different labels, with proper passage extrema \(d_{xy},p_{xy}\), a whole interval \([l,u]\) of those passages has
+\[
+            \boxed{u-2l\ \ge\ \gamma d_{xy}-\epsilon p_{xy}
+                                       -J_\epsilon(1+z)}
+\]
+by [the signed label proof, §5](label_signed.md#5-stronger-form-with-both-prices-at-the-selected-pair). Here \(\gamma>0\) is absolute under the guarded detour inputs, and \(\epsilon>0\) is arbitrary but fixed. It uses [a smallest open part](label_detour.md) and [the loss-maximizing omission](radial_same_detour.md). At bounded pair ratios and large relative separation, a selection from disjoint open components with the same external label set must form a **forest**. The label count and degree incur no error term. The result can be used at a genuine separator. A cut prescribing the colors of the ends is a different problem.
+
+At a terminal gap \(a<b\), let W be the maximum price minus b. If any high path has a site on no low path, the [finite pair estimate](radial_same_pair.md) gives \(W\ge b-a-8-3e\) at strict order with e low sites off the terminals. See also [frozen portions](radial_release.md). At any fixed \(a/b\le\nu<\gamma/(1+\gamma)\), \(b\to\infty,\ e=o(b)\), **every** component off the low paths has a pair with detour ratio tending to infinity under the signed inputs. A larger price elsewhere cannot pay this bill. This transfer permits the [large receivers](ring_receivers.md) to remain large in each individual component. It supplies no descent in order without a further bound on these maxima.
+
+## Tests against the entire hierarchy
+
+At \(\beta=1/(2+\eta)\) the [terminal depth reduction](shared_depth_endpoint.md) gives a deletion to tree-depth h with deletion plus every boundary occurrence costing \(o(n/h^{1+\eta})\) for growing h. [One common set of pairs](shared_sparse_torso.md) of cardinality \(o(n/h^\eta)\) must include at least \(h^2/49\) pairs of every subgraph with depth above \(4h\). A lower bound contradicting either would suffice. Neither is forced at present.
+
+For every prescribed two-coloring of the actual incidences of a sufficiently large open part relative to its boundary and losses, [one adjustable crossing](expander_colored_prices.md) has price at most the shortest crossing plus \(O_k(1+|Y|+z+n^{1/q}\ln^{(q-1)/q}(2n))\), for exterior Y and ambient z losses in a 2-connected host as there. This uses \(q=1+1/(1-\delta)>2\). It gives k independent unit adjustments at fixed k. The [edge result](expander_edge_tail.md) holds with a summed exceptional count and [the compact core charge](expander_front_rank.md) allows arbitrary overlaps. Do not infer a signed interval at that prescribed color cut from these adjustments.
+
 ## The opposing jaw, retaining physical order
 
 [Choosing terminals in a prescribed pool](mass_terminals.md) gives one fixed list of \(\lfloor\theta |L|/16\rfloor\) sites when the ambient tested graph has expansion \(\theta\le1\). Every deletion of j up to a third of the list leaves all but j of these sites in the component retaining all but \((1+1/\theta)j\) physical vertices. The pool L may be a large genuine block. With the [extra terminal-majority inputs](expander_terminal_majority.md), set \(\eta=(\delta/4)^2/(8\cdot10^5)\) and \(A=1-1/(2+\eta)\) for the guarded path exponent \(\delta\). Any growing induced test of order u, low count \(o(u)\) and linear block with \(\theta\ge cu^{-A}\) forces \(d/(\theta u)\to\infty\). At either minimum the corresponding expansion is \(o(u^{-A})\). In the [extremal selection](opposing_blocks.md), the limiting difference of the upper and lower size exponents is now \(1/(1+\eta)\). The positive gap prevents a conclusion.

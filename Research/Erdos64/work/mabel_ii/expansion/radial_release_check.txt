@@ -1,0 +1,6 @@
+minimum exchanges 3284
+positive released lengths 548
+protected components 3832
+released states 11492
+unbalanced release tests 181
+All checks passed

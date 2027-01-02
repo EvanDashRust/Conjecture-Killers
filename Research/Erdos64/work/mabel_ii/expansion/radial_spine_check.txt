@@ -1,0 +1,16 @@
+actual gap exits 3465
+bit-length comparisons 20000
+colored DFS trees 470
+constant per-label alignments 2400
+different low witnesses 233
+joined zigzag paths 945
+large branch selections 4
+paired minimum or maximum 128
+paired strip routes 41
+proper branch passages 1258
+rational weight deductions 1369
+retained component debts 760
+small branch selections 4
+two-contact arrival comparisons 1257
+weighted changes with strict forcing 5
+All checks passed

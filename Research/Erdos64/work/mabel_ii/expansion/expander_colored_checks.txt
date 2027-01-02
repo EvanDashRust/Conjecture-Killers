@@ -1,0 +1,2 @@
+Actual traces and lifts {'multiple traces': 23378, 'incidence cuts': 4640, 'parallel transfer': 6807, 'closed real lifts': 35945, 'direct reset': 38506, 'rank steps': 7787, 'ordinary transfer': 34855}
+Sparse generator costs {'rank girth fixtures': 500, 'sparse sums': 476}

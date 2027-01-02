@@ -105,6 +105,15 @@ shared_ten_verify PASS
 shared_fourteen_verify PASS
 shared_eighteen_verify PASS
 terminal_partition_check PASS
+expander_colored_checks PASS
+expander_edge_tail_checks PASS
+expander_front_rank_checks PASS
+free_label_check PASS
+label_topology PASS
+radial_release_check PASS
+radial_spine_check PASS
+shared_endpoint_check PASS
+shared_sparse_torso_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 109 failed 0
+Replays 118 failed 0

@@ -1,0 +1,3 @@
+Specified returns {'already on cycle': 2548, 'simple choices': 65543, 'proper return': 2727}
+Small class accounting {'incidence tests': 110, 'nonzero coordinates': 1651}
+Two-arc selection {'two contacts': 1840, 'extra block visits': 7391}

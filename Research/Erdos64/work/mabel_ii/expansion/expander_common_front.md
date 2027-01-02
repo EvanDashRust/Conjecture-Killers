@@ -2,9 +2,11 @@
 
 2 January 2027 UTC. This is a separate simplification of [the simultaneous compact comparison](expander_joint_compact.md). It allows the cores to share arbitrarily many vertices and edges. The charged quantity is their **actual union**, counted once. The proof does not require a common choice of endpoint orientations in all the cores or geometry between distant cores.
 
+**Shorter proof.** [The exact rank calculation](expander_front_rank.md) replaces §§4–6 and §8 below, improves the logarithmic factor, and needs no polynomial scale condition or strict intersection moment. The proofs here of §§1–3 and the shared-label interpretation in §7 are still used.
+
 ## 1. Statement
 
-Take a simple 2-connected dyadic-free G on \(n\le2N\) vertices with at most one site below degree three. Use the strict numerical one-defect cutoff N. Fix positive constants \(\epsilon_0,c\). Take \(h\to\infty\), \(h\ge n^c\). Let \(\{X_i\}\) be any family of physical subgraphs of G, each of order \(h_i\ge h\) and expansion at least \(\epsilon_0\) internally. No bound on their internal damage is required. Include extra edges on their sites if necessary.
+Take a simple 2-connected dyadic-free G on \(n\le2N\) vertices with at most one site below degree three. Use the strict numerical one-defect cutoff N. Fix positive constants \(\epsilon_0,c\). Take \(h\to\infty\), \(h\ge n^c\). Let \(\{X_i\}\) be any family of physical subgraphs of G, each of order \(h_i\ge h\) and expansion at least \(\epsilon_0\) internally. No bound on their internal damage is required. The core can be taken in the tested subgraph itself, without inserting further edges among its sites.
 
 Take in each \(X_i\) the fixed central block \(B_i\) of [the universal prescribed returns](expander_universal_return.md#1-the-return-statement). Each has order at least a fixed positive multiple of \(h_i\), fixed positive expansion and an associated bounded modulus \(H_i\). Put
 \[

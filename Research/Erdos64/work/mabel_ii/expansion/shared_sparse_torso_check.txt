@@ -1,0 +1,5 @@
+centroids 860
+edge assignments 27206
+multiple choices 20171
+private attachments 7200
+restrictions 600

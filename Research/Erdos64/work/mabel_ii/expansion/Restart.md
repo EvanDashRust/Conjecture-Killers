@@ -4,6 +4,12 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## Opposing jaw at the actual contact pair
+
+1. Read [the signed selection](label_signed.md) with [the ladder and separator proof](label_detour.md) and [the single-pair improvement](radial_same_detour.md). The necessary earlier comparison is [arbitrary physical terminals](radial_uniform_detour.md#4-the-two-deletions-and-the-actual-distance). Verify the [open tests](free_label_check.txt), [rail tests](label_topology.txt) and [retention tests](radial_spine_check.txt). Try to force a nonforest in §4 on disjoint interiors. For the finite branch start with [the constant loss](free_label_crossing.md) and [the label shifts](radial_same_pair.md), then [the released strips](radial_release.md). The two strict routes [through a strip](radial_pair_margin.md) and [through a tree](radial_label_spine.md) list their extra damaged-pole hypotheses. Compare [the rigid fan obstruction](radial_rigid_fans.md) with [Vivian 837](https://github.com/EvanDashRust/Conjecture-Killers/blob/c4edf996/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-837.md).
+2. Use [deletion to tree-depth](shared_depth_endpoint.md), [fractional tests](shared_pair_endpoint.md), then [the simultaneous pair set](shared_sparse_torso.md). A depth witness in a minor uses its full physical support. Try to exceed the bound without assuming any two such supports are vertex-disjoint.
+3. [The common union audit](expander_front_review.md) leads to [a direct interface rank calculation](expander_front_rank.md) and [a route through physical small tests](expander_anchored_cycle.md). For requested boundary colors take [sparse price sums](expander_sparse_prices.md) and [the cut construction](expander_colored_prices.md). Each one uses different supports in general.
+
 ## Retain the volume as well as the terminals
 
 * Begin with [the integral lower selection](mass_terminals.md), [checks](mass_check.txt), the [terminal partition](terminal_partition.md) and [the critical endpoint](terminal_endpoint.md). See [split controls](terminal_partition_check.txt). For an earlier degree argument read [the high-degree lemma](quotient_core.md) and its [verification](quotient_check.txt).

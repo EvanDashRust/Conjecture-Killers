@@ -1,0 +1,2 @@
+Exact interface tests {'partitions': 16984, 'disconnected fronts': 3313, 'wave inequalities': 67114, 'positive lower estimates': 64320, 'graphs': 79}
+Polynomial-to-geometric comparisons 15000

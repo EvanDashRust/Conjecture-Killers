@@ -1,0 +1,10 @@
+branched rail core 335
+chain routes avoid other labels 1536
+closed at one label 18000
+core single attachments 826
+distinct labels on fixed exterior 10900
+labelled legs 3496
+one rail contact 385
+plain bridges 3534
+rational final margins 3420
+PASS. Geometric tests include graphs with dyadics. No limiting input is inferred.

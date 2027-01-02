@@ -1,0 +1,8 @@
+atlas graphs 1253
+critical exponent checks 100
+mass contractions 377
+minimum deletions 3971
+pair charge checks 214
+restored majorities 540
+retired witnesses 851
+terminal deductions 375386

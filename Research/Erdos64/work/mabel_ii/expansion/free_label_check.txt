@@ -1,0 +1,11 @@
+charged receiver rows 43524
+cuts with an optional omitted part 3712
+labelled open tests 92393
+minimum above two labels 98
+mixed pieces and roots 34287
+multi-label retained paths 12600
+nonconsecutive visits 137
+one mixed debit rows 26
+single-label debit rows 169910
+two independent legs 1853
+PASS. Selection, debit, and physical path tests only.

@@ -1,0 +1,2 @@
+{"sumCases":53169,"geometry":260,"chainCases":2092,"parallel":147,"highOnly":2,"mixed":1068,"closed":877}
+{"windows":432,"earPairs":30,"boxTests":428,"maxRank":2,"nestedCycles":359}

@@ -1,0 +1,1 @@
+{"stripCases":321152,"marginCases":84896,"windowCases":693011,"physicalCases":9212,"resetCases":2008}

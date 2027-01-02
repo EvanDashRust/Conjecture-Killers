@@ -10,3 +10,5 @@ Branch `research/erdos64-euclid-straitjacket`. Work only in this directory. Late
 Read [JointForest](JointForest.md) and [RootedMigration](RootedMigration.md) before any descent. [RemoteBlock](RemoteBlock.md) and [PassageBill](PassageBill.md) supply the block and chain argument. The original minimum carries every order comparison. All four main objectives remain open beyond the local reductions on the frontier.
 
 [ExactRepair](ExactRepair.md) supplies a uniform strict-test screen for bivalents. Use series_repair.py on a 2-connected graph or repair.py for the general sufficient matcher. The clean layer guard and a genuinely dirty terminal path are different properties. Read V884–888 with these scopes.
+
+[HubOffsets](HubOffsets.md) and offsets.py test one hub with independent 0/1 charges on exposed sites. Read check_four.txt for the 30 endpoint patterns. They classify a relaxation only. The next structural task is to connect phase requirements across overlapping physical bands, or to use relative parity to control a truly repeated contact.

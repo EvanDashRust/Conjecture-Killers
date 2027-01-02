@@ -440,5 +440,31 @@
     "selection": "credit from either layer site",
     "simultaneity": "same receiver",
     "escape": "interconnected layers without the clean guard"
+  },
+  {
+    "id": "HubOffsets",
+    "source": "Euclid HubOffsets §1, V891 setup",
+    "class": "F",
+    "object": "actual dyadic-free base with ≥3 true sites, order plus one below N",
+    "statement": "Every legal identification/one-edge hub choice forces a simple path with true endpoints, avoiding intermediate zero sites, whose price plus endpoint bits is dyadic.",
+    "hypotheses_order": "Check base avoidance first. All other sites full except one allowed bivalent. Distances plus offsets ≥3.",
+    "constants": "exact",
+    "incidences": "all unmerged sites preserved",
+    "selection": "one path per assignment",
+    "simultaneity": "activation depends on interior flags",
+    "escape": "local returns can hit all choices"
+  },
+  {
+    "id": "FourMasks",
+    "source": "Euclid HubOffsets §§2–3",
+    "class": "V",
+    "object": "four distinct feet, other sites full, order slack",
+    "statement": "All 4 triple tests require one of 30 inclusion-minimal shadow types up to relabeling. Without across flags both inverse paired menu systems must hit all costs 0–3.",
+    "hypotheses_order": "Exhaustive 18-bit endpoint shadow only. Geometry proof separate, include duplicate digon for double merger.",
+    "constants": "exact finite domain",
+    "incidences": "verify each formation",
+    "selection": "shift per test",
+    "simultaneity": "two true disjoint paths when cross flags absent",
+    "escape": "physical realizability of the shadow"
   }
 ]

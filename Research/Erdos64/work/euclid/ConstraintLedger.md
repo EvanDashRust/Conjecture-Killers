@@ -47,5 +47,7 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | ScaleModel | V | Euclid ScaleModels §§1–5 | missing minimum degrees |
 | ExactRepair | U | Euclid ExactRepair §§1–5 | real bridge chains with no splittable joints |
 | CleanEnd | F | Euclid ExactRepair §8 with V884 | interconnected layers without the clean guard |
+| HubOffsets | F | Euclid HubOffsets §1, V891 setup | local returns can hit all choices |
+| FourMasks | V | Euclid HubOffsets §§2–3 | physical realizability of the shadow |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

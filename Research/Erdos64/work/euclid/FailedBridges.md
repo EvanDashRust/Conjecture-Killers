@@ -11,3 +11,5 @@
 **All binary obstructions imply all small comparisons are blocked.** The explicit series of [six-contact groups](ScaleModels.md) survives the one- and two-path price tests on the indicated families even as its high-band ratios diverge. A different assignment identifies corresponding contacts across three groups. This six-color quotient has no dyadic. Its bivalent interiors are still a genuine obstruction to using the quotient as an admissible smaller graph.
 
 **Single-split cleanliness composes.** False. The two transverse splits of \(K_{2,4}\) in check_series.py each avoid dirty projections alone, but together admit a dirty eight-cycle. Exact compensation of all canonical cycles supplies the additional four-path constraint in [ExactRepair §4](ExactRepair.md).
+
+**Unconditional edge masks characterize all folds.** False. An old path through an intermediate site that is itself identified at the hub does not give a simple new cycle. The exact formula in HubOffsets records the sites that must stay distinct. Its finite tests include three actual assignments where the distinction changes the decision.

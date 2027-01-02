@@ -11,7 +11,9 @@
 | A. Resolve the conjecture | No proof and no verified counterexample |
 | B. Absolute vertex ceiling | No unconditional bound. A graph-dependent subpower bound is insufficient |
 | C. Complete exhaustive reduction | Exact fold decision on finite input. Open-order parameters still uncontrolled |
-| D. Structural exclusions | [Fold compression](FoldCompression.md) and [the separated-scale exclusion](InjectiveClosures.md), with conditional price bounds below |
+| D. Structural exclusions | [Fold compression](FoldCompression.md), [the separated-scale exclusion](InjectiveClosures.md), [exact repair](ExactRepair.md) and [offset constraints](HubOffsets.md), with conditional price bounds below |
+
+**Seam test.** [One hub and three offsets](HubOffsets.md) converts subdivision repairs to one actual path with a mask on internal terminal visits. The four-site relaxation has 30 minimal patterns up to permutation. When there is no single across flag, paired tests require simultaneous two-path shifts through both alternative matching systems.
 
 **Exact surgery.** [ExactRepair](ExactRepair.md) gives the minimum residual bivalent count under length-preserving tree splits and suppressions, including multiple uses of one high vertex. The residual count is at least two on every strict dyadic-free 2-connected test. This rules out the specified clean layers at both ends of one strict block. A split system preserving every canonical length cannot have a dirty cycle. No analytic input enters this result.
 

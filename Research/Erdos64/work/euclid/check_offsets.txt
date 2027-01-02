@@ -1,0 +1,2 @@
+hub checks {"assignments": 16112, "bad_degree": 1903, "interior_mask_matters": 3, "mask_records": 4707, "models": 1263, "systems": 1398, "valid_fold": 3957, "weight": 30}
+local tests {"triple_tests": 256}

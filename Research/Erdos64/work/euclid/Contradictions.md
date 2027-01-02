@@ -18,3 +18,5 @@
 [InjectiveClosures §3](InjectiveClosures.md) eliminates a separated family whose possible high subtotals all miss the remaining price interval and whose low prices have a common odd divisor. A single ordinary bottleneck supplies the subtotal cap in the [three-scale case](ScaleModels.md). The proof quantifies over physical simultaneous subtotals and only invokes minimum order after the new vertex count and every degree are checked.
 
 [ExactRepair](ExactRepair.md) proves \(\sum_Q (b_Q-f_Q)_+\ge2\) on every 2-connected simple dyadic-free test strictly below N. It is an exact necessary count independent of any exposure rate. The two terminal clean guards cannot coexist on a block with bivalent ends and at most one extra bivalent.
+
+[HubOffsets §3](HubOffsets.md) excludes a clean four-foot band with no single across flags whenever the simultaneous alternate-pair menus fail any of the four required shifts. The double-identification case retains an explicit two-edge duplicate exception.

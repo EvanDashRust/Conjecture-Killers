@@ -1,0 +1,45 @@
+# Pass 944 — Leviathan: an uncovered fan station yields strict physical cut descent with the same exterior bank
+
+Pass943 gives a linear covered-fan bound in a wide all-pair bank. If a costly fan violates it, some real station of the shortest route has no cheap straddling bypass. Instead of merely reporting the high price of a surviving path after deleting that station, we can turn it into an actual smaller **connected open receiver with a prescribed transverse cut**, preserving the full exterior interval via the original rail. The only new degree damage is at neighbors of ONE omitted station. This gives a direct bridge from the finite fan obstruction back to Pass913–917 cut-normalized descent without an ambient polynomial-scale input.
+
+## 1. The parent test and its actual rail
+
+Let an actual connected open graph U in the original dyadic-free host have used true exterior labels w and R, with R nonempty disjoint from w. All test edges have at least one end in U; the low count z of U is measured with these retained incidences. Strict numerical comparison order is inherited if the original parent has it. We retain an actual two-fan from w to different R labels, internally in U and disjoint off w; paths stop at their first exterior label other than w. Thus the two-fan exists in this actual test, not merely in a quotient.
+
+Choose a genuine shortest proper w-to-R path J of price t, ending at r0, with its interior in U (hence at least one actual ordinary site on it). Assume every r∈R has an actual exterior w-r interval translating the same full integer interval [l,u] by a fixed e_r, with e_(r0)=0 and |e_r|<=sigma, as in Pass943. These exterior paths miss all U and meet parent labels only as allowed for closure with the indicated endpoints. No simultaneous use of several exterior menus is assumed.
+
+Introduce the zero-cost formal sink for the interval-cover test. Let j be an actual internal vertex of the extended J other than w and sink, including the possibility j=r0. Suppose j cannot be strictly straddled by any cheap bypass of price <h (where h>=2 is the chosen cutoff). Here a bypass is exactly an actual simple path with endpoints on the extended J and open interior off that extended J, and the sink only occurs as terminal. In particular every ordinary path starting at one actual J vertex before j, ending at one after j, and avoiding J internally, has price >=h. If it instead ends at a target r outside J, append its zero-cost sink incidence and obtain the same price condition. These are logical consequences of the *same actual uncovered site*, not a shortest numerical label projection.
+
+## 2. Extract a real connected region, with one neutral site omitted
+
+Let A be all actual vertices of J strictly before j. Let B be the actual J vertices strictly after j (not the sink), together with all R labels not on J. Omit j as a neutral site, and retain w in A. If j is the target r0, it is omitted from the new target label list. Both classes are nonempty where they are used: there is a real surviving w-to-R path avoiding j because the two-fan exists with distinct terminal sites and disjoint interiors.
+
+Take such a path, stop at its first R hit and split at its consecutive visits to the actual J. It starts in A and ends in B; hence there is a segment with endpoints in opposite classes and interior disjoint from J and R. Its price is >=h by the uncovered condition, so in particular a direct edge (price one in the physical unweighted graph) cannot be that segment. For actual integer weighted link use the same statement only after lifting to the physical unit-edge graph; a single weighted virtual link is not asserted to contain an actual ordinary interior. Work henceforth in the unweighted physical test. The intervening ordinary sites lie in an actual connected component Z of U minus the ordinary J sites.
+
+Use this component with all its retained true contacts in A union B, omitting unused labels, and omit all label-label edges. It meets both colors. Every genuine transverse proper path between these labels wholly in Z is an actual bypass straddling j (reverse it if necessary, and append the formal sink for targets not on J). Thus its new transverse minimum D' is at least h. This holds for *all* pairs across the new cut, not only for the selected path. The maximum P' may be arbitrarily large; it is not inferred from the fan-scale arithmetic.
+
+All ordinary vertices of Z retain their original parent incidences except possible edges to the omitted single neutral label j. There is no other loss: vertices of J are retained as labels on the corresponding side, all other original parent labels are retained if used, and other open components are nonadjacent by definition. Hence
+```
+             z' <= z + m_j
+```
+where m_j is the count of distinct actually newly low ordinary sites upon dropping incidences to j in this component. It is at most the parent degree of j, not necessarily uniformly bounded. In a degree-slack-reduced minimum, if j has true degree at most three, at most three new low sites are incurred. If j is high, the potential expense is real and cannot be swept into a constant. Since J contained at least one old ordinary vertex, the retained ordinary rank |Z| is strictly smaller than |U|. Its closed physical order is no larger than the old closed order, hence remains within strict comparison.
+
+## 3. Same actual exterior bank for every transverse pair
+
+Take any used a in A and b in B. If b is on the J suffix, join a backwards along the J prefix to w, use the true original exterior w-r0 family, then follow J backwards from r0 to b. The two retained rail subpaths have disjoint site sets because a precedes j and b follows j. The original exterior misses U and is disjoint from the rail except its intended ends. This is a new family of genuine simple a-b paths outside Z. It can pass through other labels of the new test, which is harmless because a proper transverse passage uses only its two endpoint labels. Its full interval is
+```
+             [l+e_ab,u+e_ab],     0<=e_ab<=t .
+```
+If b is another old R label, use instead the J prefix from a to w and the actual family from w to that b. This also is a real exterior connection disjoint from Z, with shift in [-sigma,t+sigma]. In a parent state with many exterior labels R the actual exterior path may contain other labels, but must avoid the retained open U as assumed; no proper path through Z has those other labels internally.
+
+Thus the child inherits every transverse exterior interval as one fixed actual translation of the SAME [l,u], of unchanged width W. All shifts lie in [-sigma,t+sigma], spread at most t+2sigma. In the suffix case the two prefix/suffix prices sum to at most t, not twice t. The signed excess can decrease by at most t+sigma: we do not assume it stays positive. Its absolute exterior price is at most u+t+sigma (or l+t+sigma for the minimum available price), rather than a function of the unknown receiver order.
+
+## 4. Descent triggered by a covered-fan contradiction
+
+Apply Pass943 in a parent satisfying its actual wide translated-bank cutoff conditions. If F>=5t-2E+2sigma, then for every h>=2(2t-E+sigma) with h+sigma<=W+1 the cheap bypasses cannot cover all J sites. Choose the largest admissible integer h or, more generally, a station maximizing the cheapest straddling bypass threshold b_* (defined in Pass941). At that station the new physical cut minimum satisfies D'>=h, or >=b_* using the threshold itself as the cheap cutoff.
+
+With h>=2(2t-E+sigma), and t>E>=0 by dyadic avoidance of the parent shortest interval, this is strictly more than 2t. So the fan obstruction produces a genuine increase of transverse minimum price and a strict decrease in ordinary region rank at the same time. It is not just a distant witness path. In a family where b_*/(t+W+sigma) tends to infinity, the inherited exterior minimum and all shifts are negligible relative to the new minimum (in an ordinary bank l<=W). A bounded next detour ratio P'/D' and small actual damage would then enter the guarded short-exterior physical matching test of Pass920. If next ratio is unbounded or the neutral high station incurs large damage, those are actual surviving branches. This comparison also works for an arbitrary uncovered finite-fan cutoff without the wide-bank condition; only the implication from the linear cost bound uses that condition.
+
+No assumption that the new source is a single label or that the next state meets the same linear-fan criterion is made. Its new near side A may contain many actual labels. Reapplying Pass943 requires a further licensed source or multi-source extension and degree bookkeeping, rather than simply recycling t and E. BC-WEAK and BC-STRONG remain open.
+
+[Controls](check_pass944.js) and [receipt](check_pass944.txt) verify transverse component extraction, actual path-price lower bounds, retained-degree accounting and fixed exterior-bank translations in small physical rail fixtures. The wide-bank trigger is the previously proved Pass943.

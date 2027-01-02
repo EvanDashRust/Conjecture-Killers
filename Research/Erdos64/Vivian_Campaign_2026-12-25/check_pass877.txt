@@ -1,0 +1,3 @@
+connected fixtures 1320, actual old hulls 1320, hub arms 470
+cross-arm ratio tests 623, arms above old class scale 121
+PASS: complete old hull, literal one-gate components, ratio transfer and high minimum

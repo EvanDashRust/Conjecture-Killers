@@ -1,0 +1,3 @@
+upper metric rounding checks 20250
+safe original windows 12 cap endpoints 216 shortening endpoints 48 donor failures 24 gap-shape checks 12
+PASS: exact arithmetic/rounding controls, synthetic menus not real graphs.

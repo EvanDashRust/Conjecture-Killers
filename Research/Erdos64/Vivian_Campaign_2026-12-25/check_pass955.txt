@@ -1,0 +1,1 @@
+{"hosts":410,"hulls":575,"strings":712,"ageChecks":1218,"same":1233,"mixed":7248,"cross":1578,"highPairs":545,"localized":377,"localizedMulti":103,"contracted":36,"projections":270}

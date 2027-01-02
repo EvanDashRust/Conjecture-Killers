@@ -1,0 +1,1 @@
+{'across_rails': 8748, 'cover_to_tree': 4, 'disjoint_exits': 81, 'dyadic_free_cycles': 3486, 'low_references': 84, 'same_rail': 4212, 'scale_checks': 1648}

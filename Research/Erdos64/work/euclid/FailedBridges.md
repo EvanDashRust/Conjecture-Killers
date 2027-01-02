@@ -51,3 +51,5 @@
 **An absent band below m supplies the two absent prices above m.** The first forbids earlier births. The second forbids small backtracking on paths through the new layer. They are separate hypotheses. Even a terminal price above m does not imply a higher vertex age.
 
 **A stalled exit need only be counted by its last contact.** In the two-rail control in check_moving_slabs.py the exits share a long portion. The right exit's first contact, read from the rail, gives a true simple reversal even when its last contact is far away. Charging a unique midpoint or assuming a single intersection would miss this case.
+
+**Separate failed bands charge different low sites automatically.** A failed test can extend arbitrarily far from its reference in graph distance. [SlabPacking §§4–6](SlabPacking.md#4-a-second-reference-cannot-reach-the-protected-part) require a first-nearness exclusion and an additional charge for boundary occurrences. In propagation there can be \(2b\) uncovered positions at each end of the enlarged range. Counting only \(3b\) in total would miss the last advance. The allowance of \(4b\) plus the index errors survives at the stated scales.

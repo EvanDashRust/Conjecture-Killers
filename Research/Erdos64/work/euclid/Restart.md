@@ -2,7 +2,7 @@
 
 Branch `research/erdos64-euclid-straitjacket`. Work only in this directory. Latest audited baseline and subsequent reads in [DependencyMap](DependencyMap.md). Refresh all seven remote refs without changing any collaborator's branch.
 
-**Newest step.** [MovingSlabs](MovingSlabs.md) and [SpreadCount](SpreadCount.md) remove the maximum-price cap from an initial-slack test. Try charging the exposed contacts on different cheap paths simultaneously, aiming to reduce the cost of a connected exterior for the whole label set. The order-free proof uses integer unit lengths. Keep k (the excess over the minimum) separate from W (the missing prices).
+**Newest step.** [AmplifiedSlabs](AmplifiedSlabs.md) and [CompactExterior](CompactExterior.md) give simultaneous packing and a connected representative for all lost sites. Use the strict finite linear variant at order below N. Try a pair of horizontal joins at different heights to turn the packing into a small cut. Then apply [RemoteBlock](RemoteBlock.md) to the dispersed arm joints of V971 within each cut region. The least incident excess at x bounds the spread of paths to every such joint from one true label. Separate all guarded signed conclusions.
 
 **Earlier step.** Read [PathVariation](PathVariation.md), [AccessTree](AccessTree.md) and [LayerSplits](LayerSplits.md). The whole first layer uses one physical tree metric at fixed cost, including the pendant length at each private lock. [PrivateLeaf](PrivateLeaf.md) gives a pruned region with just two actual contacts when other prices are narrow.
 

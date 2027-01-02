@@ -1623,5 +1623,70 @@
     "selection": "direct prices",
     "simultaneity": "only stated subclaims tested",
     "escape": "no order cutoff"
+  },
+  {
+    "id": "SlabCharges",
+    "source": "Euclid SlabPacking §§1–7",
+    "class": "F",
+    "object": "simple dyadic-free graph of order ≤N with each site on a low route",
+    "statement": "the number of pairwise >100L separated sites is O(1+(1+d/L)z/L)",
+    "hypotheses_order": "low prices through d+k, next W missing, 10^18(k+1)^2≤L≤min(d,W)/100",
+    "constants": "absolute effective",
+    "incidences": "restores all open stars, cuts charged per test",
+    "selection": "one reference through each initial site",
+    "simultaneity": "historical guards exclude reuse among failures in an upper bin",
+    "escape": "d/L can be large"
+  },
+  {
+    "id": "AmplifiedSlabs",
+    "source": "Euclid AmplifiedSlabs",
+    "class": "F",
+    "object": "same low graph with all degrees counted in that graph",
+    "statement": "the number of pairwise >100L separated sites is O(1+z/L)",
+    "hypotheses_order": "10^40(k+1)^2≤L, 10^10 L≤min(d,W), k is initial slack",
+    "constants": "absolute effective",
+    "incidences": "separation is in the whole low graph",
+    "selection": "individual exit samples have true low references through the same initial site",
+    "simultaneity": "one residue class of bins at once, no shared sample ball",
+    "escape": "scale must dominate slack squared"
+  },
+  {
+    "id": "StrictSlabs",
+    "source": "Astra site_deficit at 4f1a3192, V966 at f7b9acd5, CompactExterior §1",
+    "class": "C",
+    "object": "strict order below one-defect minimum",
+    "statement": "all three low-band results hold with k+1 in place of its square",
+    "hypotheses_order": "same slack and width assumptions with strict order and computer-assisted deficit inputs",
+    "constants": "same numerical constants",
+    "incidences": "all sites below degree three in any test counted",
+    "selection": "connected two-terminal test",
+    "simultaneity": "pointwise replacement before any sum",
+    "escape": "scope and finite proof inputs"
+  },
+  {
+    "id": "CompactExterior",
+    "source": "Euclid CompactExterior §§2–4",
+    "class": "C",
+    "object": "true low hull in full two-pole opening",
+    "statement": "t≳d distinct owner contacts, every t-site set spans a connected support of cost O(K(1+t)+z), q_R=O_R(K(1+t)/W) moderate label occurrences",
+    "hypotheses_order": "K=o(min(d,W)), K=(k+1)^2 or k+1 on strict inputs, R fixed, ExteriorBill guards for q_R",
+    "constants": "packing constants effective, exterior payment asymptotic",
+    "incidences": "all true names of each owner including repetitions across owners",
+    "selection": "one support through all lost contacts",
+    "simultaneity": "every owner at all but o(t) contacts has some high-ratio pair",
+    "escape": "one high-ratio owner may serve many sites"
+  },
+  {
+    "id": "SlabPackingCheck",
+    "source": "Euclid check_slab_packing",
+    "class": "V",
+    "object": "three unit-edge rails with a common return per rail",
+    "statement": "all simple cycle lengths avoid powers, all s,t prices 400 through 402, 81 disjoint sampled exits",
+    "hypotheses_order": "explicit private subdivisions and smaller geometric thresholds",
+    "constants": "1648 separate margin tests",
+    "incidences": "low subdivisions present",
+    "selection": "chosen real exits, all pairs of samples",
+    "simultaneity": "full low graph distance",
+    "escape": "no large-scale full degree claim"
   }
 ]

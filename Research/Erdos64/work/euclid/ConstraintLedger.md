@@ -138,5 +138,10 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | MovingSlabs | F | Euclid MovingSlabs §§1–6 | initial slack comparable to the square root or larger |
 | LinearSlabs | C | Euclid MovingSlabs §7 | linear excess or losses |
 | BandChecks | V | Euclid check_moving_slabs and check_spread | no order cutoff |
+| SlabCharges | F | Euclid SlabPacking §§1–7 | d/L can be large |
+| AmplifiedSlabs | F | Euclid AmplifiedSlabs | scale must dominate slack squared |
+| StrictSlabs | C | Astra site_deficit at 4f1a3192, V966 at f7b9acd5, CompactExterior §1 | scope and finite proof inputs |
+| CompactExterior | C | Euclid CompactExterior §§2–4 | one high-ratio owner may serve many sites |
+| SlabPackingCheck | V | Euclid check_slab_packing | no large-scale full degree claim |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

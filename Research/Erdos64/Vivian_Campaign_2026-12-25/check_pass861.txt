@@ -1,0 +1,4 @@
+Deterministic physical inherited-bank controls, Jan 2 2027 UTC.
+Run: node check_pass861.js
+{"debtChecks":19500,"intervalChecks":3777,"graphPaths":7588,"descents":540,"starsChecks":540}
+Synthetic nested graph fixtures test interval inheritance, not true-minimum existence or guarded estimates.

@@ -1,0 +1,3 @@
+Original dyadic-free private-path fixtures: 249; actual shortcut checks 1992; dyadic 1554; clean 438
+All three-label arrow/conflict/unary systems: 4096; unique original 2642
+All finite controls passed; fixtures are not true minima.

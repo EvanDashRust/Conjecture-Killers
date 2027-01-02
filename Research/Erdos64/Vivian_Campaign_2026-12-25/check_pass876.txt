@@ -1,0 +1,3 @@
+connected colored fixtures 1601, crossing excursion systems 80730
+minimum ordinary cut total 3533, tight 2q fixtures 7, residual components 2592, cheap classes 337
+PASS: color-respecting ordinary cut and actual component ownership

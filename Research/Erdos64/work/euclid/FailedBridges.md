@@ -49,3 +49,5 @@
 **A repeated tree image is a physical identification.** The tree of AccessTree records joint prices only. Two different geodesic alternatives can put different ordinary sites at exactly the same tree point. A switch using them requires actual connecting edges. The arrow argument of LayerSplits follows real paths and uses the tree only to certify that the proposed two tails miss each other.
 
 **An absent band below m supplies the two absent prices above m.** The first forbids earlier births. The second forbids small backtracking on paths through the new layer. They are separate hypotheses. Even a terminal price above m does not imply a higher vertex age.
+
+**A stalled exit need only be counted by its last contact.** In the two-rail control in check_moving_slabs.py the exits share a long portion. The right exit's first contact, read from the rail, gives a true simple reversal even when its last contact is far away. Charging a unique midpoint or assuming a single intersection would miss this case.

@@ -1,0 +1,1 @@
+{'bands': 1647, 'first_hit': 12, 'lists': 4000, 'margins': 996, 'obstructed': 12, 'right': 2185}

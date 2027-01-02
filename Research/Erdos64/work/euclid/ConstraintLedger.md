@@ -134,5 +134,9 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | LayerSplits | F | Euclid LayerSplits | one of two near prices or many later obligations |
 | PrivateLeaf | F | Euclid PrivateLeaf §§1–3 | large adjusted spread or true damage |
 | AccessTreeChecks | V | Euclid check_access_tree and check_private_leaf | no graph-order conclusion |
+| SpreadCount | F | Euclid SpreadCount and V833 | large spread or damage |
+| MovingSlabs | F | Euclid MovingSlabs §§1–6 | initial slack comparable to the square root or larger |
+| LinearSlabs | C | Euclid MovingSlabs §7 | linear excess or losses |
+| BandChecks | V | Euclid check_moving_slabs and check_spread | no order cutoff |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

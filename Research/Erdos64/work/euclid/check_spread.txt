@@ -1,0 +1,1 @@
+{'groups': 4164, 'literal': 6, 'menus': 36, 'outside_tips': 3610, 'pairs': 1586}

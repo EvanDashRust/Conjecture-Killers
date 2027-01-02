@@ -1571,5 +1571,57 @@
     "selection": "true paths enumerated",
     "simultaneity": "tested cases only",
     "escape": "no graph-order conclusion"
+  },
+  {
+    "id": "SpreadCount",
+    "source": "Euclid SpreadCount and V833",
+    "class": "F",
+    "object": "Connected simple dyadic-free test through order N",
+    "statement": "Longest terminal price m<=128(k+1)^2+5z where k=m-d and z is the actual number below three",
+    "hypotheses_order": "Unit edges. Use one spanning tree per assigned owner, distinct positions and private paths across owners.",
+    "constants": "explicit",
+    "incidences": "charges each low site once up to constant",
+    "selection": "disjoint chosen intervals plus one group per owner at cut",
+    "simultaneity": "no mixed witnesses in one tree",
+    "escape": "large spread or damage"
+  },
+  {
+    "id": "MovingSlabs",
+    "source": "Euclid MovingSlabs §§1–6",
+    "class": "F",
+    "object": "Connected test through order N as in SpreadCount, all sites on paths at most d+k",
+    "statement": "If the next W prices are absent then min(d,W)<10^14((k+1)^2+z)",
+    "hypotheses_order": "Choose reference shortest route before the moving bands, every uncharged interior site retains every incidence of G",
+    "constants": "explicit",
+    "incidences": "boundary terminals in packing and cut",
+    "selection": "right exits tested against a left list via first meeting",
+    "simultaneity": "overlapping barriers need not be simultaneously disjoint",
+    "escape": "initial slack comparable to the square root or larger"
+  },
+  {
+    "id": "LinearSlabs",
+    "source": "Euclid MovingSlabs §7",
+    "class": "C",
+    "object": "Same low-carrier test",
+    "statement": "min(d,W)=O(k+1+z)",
+    "hypotheses_order": "Additionally use the ordinary linear comparison or the signed connected input",
+    "constants": "absolute under named hypotheses",
+    "incidences": "as in MovingSlabs",
+    "selection": "fractions fixed in order before test",
+    "simultaneity": "no ambient order rate assumed",
+    "escape": "linear excess or losses"
+  },
+  {
+    "id": "BandChecks",
+    "source": "Euclid check_moving_slabs and check_spread",
+    "class": "V",
+    "object": "Small path geometry and arithmetic",
+    "statement": "1647 bands, 12 explicit first-hit reversals, 4164 ordering records",
+    "hypotheses_order": "Deterministic synthetic and atlas cases",
+    "constants": "finite",
+    "incidences": "not all fixtures are minima",
+    "selection": "direct prices",
+    "simultaneity": "only stated subclaims tested",
+    "escape": "no order cutoff"
   }
 ]

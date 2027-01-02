@@ -91,3 +91,7 @@ A free path through a 2-connected block can be much longer than its circumferenc
 ## The shared center and the two stems
 
 An earlier rigid fork can reach two competing links by tracks with substantial common prefixes. The actual closing cycle omits both copies of those prefixes. Even with the correct price, using a full restored passage in **both** competing links can repeat the single merged vertex. [MixedTwins](MixedTwins.md) permits it on one side. The ordinary mesh bound only applies before this loss of incidences when the full degree hypotheses hold. An uncontrolled upper end on the restored menu also prevents removing the cap in (2) solely from the measured gap calculation.
+
+## Why the crossing proof stops at the ordinary case
+
+The two actual connections through v are indispensable in [NoSharedTree](NoSharedTree.md). In an ordinary two-pole tree, a path that uses many alternating crossings can exhaust a separating pair. Closing it through an added vertex could create a dyadic absent before the addition. The argument also uses a different selection rule from MixedTwins. The two lines of descent cannot simply be equated.

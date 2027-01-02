@@ -90,3 +90,7 @@ For each nonempty S covering the lows and with \(n/|S|\to\infty\), [RelativeSqua
 ## Close to the squared-logarithm lower bound
 
 If \(\ln(n/s)\ge\lambda\sqrt L\) for fixed positive \(\lambda\), [NarrowForks](NarrowForks.md) supplies one actual tree of price scale \(q\asymp\sqrt L\) with branching rank \(\gtrsim q\) in any chosen fixed narrow relative band. The ordinary and the one-merged-vertex cases both satisfy [MixedTwins](MixedTwins.md). One occurrence with substantial branching **still ahead** has a common bound on all reflected measured-price collisions against full prices at each of linearly many earlier offsets. A second passage using the same merged vertex would not be a legal test.
+
+## After the test using both paths
+
+Under all of [NoSharedTree §1](NoSharedTree.md#1-scope-and-order-of-constants), the marked alternative in the preceding paragraph is impossible. Thus near equality with the squared logarithm requires an ordinary raw tree at the scale \(\sqrt L\). A family with faster path growth is unrestricted by this particular argument.

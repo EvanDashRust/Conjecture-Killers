@@ -2,7 +2,9 @@
 
 Branch `research/erdos64-euclid-straitjacket`. Work only in this directory. Latest audited baseline and subsequent reads in [DependencyMap](DependencyMap.md). Refresh all seven remote refs without changing any collaborator's branch.
 
-**Narrow tree.** Read [NarrowForks](NarrowForks.md), [MixedTwins](MixedTwins.md) and [TwinMenus](TwinMenus.md). Use one common merged v only once on a cycle. Attack repeated sibling crossings on two reference tracks closed through v. In the ordinary case the obstacle is the distribution of holes across scales despite many short consecutive runs. Compare Mabel fork_corridor at 6361e0ed.
+**First audit.** Read [NoSharedTree](NoSharedTree.md), in particular the four-mark compression in §3 and the two switch calculations in §§4–5. The strictly advancing reference paths are in [SharedCrossings §3](SharedCrossings.md#3-the-two-paths-past-the-forks-advance-strictly-on-both-sides). The shared-contact alternative is excluded conditionally. Next count how much genuine unmarked two-terminal volume is required in any near equality.
+
+**Narrow tree.** Read [NarrowForks](NarrowForks.md), [MixedTwins](MixedTwins.md) and [TwinMenus](TwinMenus.md). Use one common merged v only once on a cycle. In the ordinary case the obstacle is the distribution of holes across scales despite many short consecutive runs. Compare Mabel fork_corridor at 6361e0ed.
 
 **Volume.** Read [JointBlockCount](JointBlockCount.md) and [RelativeSquareLog](RelativeSquareLog.md) for the aggregate charge. At the initial cut any finite size is now allowed. The unresolved term is the binary traversal length at a small-circumference block. Check whether repeated large choices can force more than their actual summed prices on a single path, or can be bounded using genuine alternative prices. Compare V1004–1006.
 

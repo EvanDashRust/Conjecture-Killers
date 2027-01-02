@@ -94,3 +94,7 @@ Under the finite comparison in [SquareLog](SquareLog.md) a family with maximum s
 ## Simultaneous earlier forks
 
 [MixedTwins](MixedTwins.md) excludes a narrow tree of linear branching depth if all eligible middle occurrences with small measured gaps also offer intervals beginning below their measured maximum and much longer than those gaps, provided the small-gap and interval conditions hold throughout the indicated middle range. Equivalently one can use (2) directly at the selected occurrence. [TwinMenus](TwinMenus.md) excludes the ordinary alternative with only \(o(q)\) absent prices in runs comparable to its largest interval width, on the stated uniform inputs and with the comparison factor of §5. Both conclusions are conditional on the narrow structure. Neither excludes faster growth of the maximum free path.
+
+## A return closing many independent crossings
+
+[NoSharedTree](NoSharedTree.md) excludes every marked tree of linear subdivision depth in the narrow band, conditional on the comparison inputs of §1 and a bound \(O(q^2)\) on individual final tails. The loss of all measured price diversity is included. The chosen descent always follows the smaller maximum. Even when every rival has just one price, the maxima on that descent cannot repeat more than three times. A single fixed interval on one extra crossing or at an end is sufficient.

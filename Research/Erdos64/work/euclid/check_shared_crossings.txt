@@ -1,0 +1,2 @@
+First three (power, number of increments, seed offset) [(2147483648, 981, 7725), (2147483648, 981, 9830), (2147483648, 981, 6495)]
+[('greedy lists', 1000), ('rational constant checks', 496), ('reconstructed powers', 32), ('simple arm circuits', 97320), ('simple crossing circuits', 25952)]

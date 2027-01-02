@@ -2416,5 +2416,31 @@
     "selection": "Y and two lists on a common descent",
     "simultaneity": "Prices counted once per earlier fork",
     "escape": "Distributed holes can still coexist with vanishing relative gap"
+  },
+  {
+    "id": "SharedCrossings",
+    "source": "SharedCrossings §§1–6",
+    "class": "C",
+    "object": "Marked complete binary subdivision in a fixed narrow band of price q",
+    "statement": "First h=floor(δq/2) competing menus sum to at most 100q in consecutive widths and Oα(q) in cardinalities when ≥αq have a unit",
+    "hypotheses_order": "Prescribed fixed δ,α then large q, uniform short v accesses at the two ends",
+    "constants": "Finite after the access guard, asymptotic for the guarded detour input",
+    "incidences": "Both rails strictly advance even without leads",
+    "selection": "Any line, only disjoint adjacent pairs installed",
+    "simultaneity": "All subset sums with one visit to v",
+    "escape": "Can still have no unit or equal bounded menus before interval localization"
+  },
+  {
+    "id": "NoSharedTree",
+    "source": "NoSharedTree §§1–6",
+    "class": "C",
+    "object": "NarrowForks marked branch at ranking depth δq and single tail costs O(q²)",
+    "statement": "Impossible under the signed, cheap-run and fixed marked-slot hypotheses",
+    "hypotheses_order": "Fix δ and pulse width before slot cutoff and all order thresholds",
+    "constants": "Uniform conditional, four marks, no computed cutoff",
+    "incidences": "Real measured slots or real v attachments in one strict folded graph",
+    "selection": "Smaller maximum child at each branch, first two positions reserved for an interval",
+    "simultaneity": "All subsets of pair increments with a fixed closing choice, actual dyadic in successful test",
+    "escape": "No common return in ordinary tree, faster free paths"
   }
 ]

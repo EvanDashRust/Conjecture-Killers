@@ -38,6 +38,7 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | RootedMigration | C | Euclid RootedMigration §§2–6 | secondary hierarchy with cheap hub pairs |
 | RemoteBlock | C | Euclid RemoteBlock §§1–4 | unbounded marked-to-root maxima |
 | PassageBill | C | Euclid PassageBill §§1–7 | other labels or own large ratio |
-| ExteriorBill | T | Euclid ExteriorBill §§1–7 | a new large ratio at a small minimum |
+| ExteriorBill | C | Euclid ExteriorBill §§1–7 | a new large ratio at a small minimum |
+| ExteriorNames | C | Euclid ExteriorNames §§1–5 | high-ratio owner, many alternative paths |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

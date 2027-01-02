@@ -1,0 +1,3 @@
+hulls and span chains {"consecutive_joints": 146, "ear_covers": 10789, "hanging": 29, "hull_splits": 932, "long": 14, "several_ears": 3719}
+arm charges {"bad_projections": 970, "rows": 32768, "unpaid_names": 1212}
+old-label charges {"all_near_families": 21, "all_near_names": 105, "far": 756, "instances": 220, "near": 2, "shared": 607}

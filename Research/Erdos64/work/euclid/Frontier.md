@@ -2,7 +2,7 @@
 
 2 January 2027 UTC. **Open.** This archive tests simultaneous physical compatibility for Erdős–Gyárfás. All constants and strict comparisons are local to their stated domains.
 
-**Stopping checkpoint.** [ExteriorBill](ExteriorBill.md) records a provisional extension to a connected exterior and the many-contact high-band application. Its changes of domain still need independent audit. None of the conditional arguments is an unrestricted proof.
+**Current result.** [ExteriorBill](ExteriorBill.md) and [ExteriorNames](ExteriorNames.md) extend the marked calculation to an arbitrary connected exterior, subject to the specified signed and decomposition inputs. All label names, counted anew at every moderate owner, and their total numerical minimum-tree price are linear in the exterior size. The short-exterior application preserves all old names of a many-contact high-only receiver. None of these implications resolves the unrestricted problem.
 
 | Aim | Status |
 |---|---|
@@ -11,7 +11,7 @@
 | C. Complete exhaustive reduction | Exact fold decision on finite input. Open-order parameters still uncontrolled |
 | D. Structural exclusions | [Five-child selection, equal-power obstruction, incidence strengthening and the three-body sum theorem](FoldCompression.md) |
 
-**Current result.** [A linear price for all visits](PassageBill.md) under its explicit signed and decomposition inputs. At an actual shortest receiver spine of length d, for each fixed R, the sum of the minimum-tree weights on the contacts of all owners with every individual ratio at most R is \(O_R(d+1)\). Thus on a much longer actual terminal path nearly its entire price must sit inside owners having a true high-ratio pair. Arbitrary arity, branching depth, repeated visits and reversal on the spine are allowed. The ratio pair can differ from the traversed pair. See [RemoteBlock](RemoteBlock.md) for the metric estimate needed when many passages can visit a single block.
+[A linear price for all visits](PassageBill.md) is the spine version. At an actual shortest receiver spine of length d, for each fixed R, the sum of the minimum-tree weights on the contacts of all owners with every individual ratio at most R is \(O_R(d+1)\). Thus on a much longer actual terminal path nearly its entire price must sit inside owners having a true high-ratio pair. Arbitrary arity, branching depth, repeated visits and reversal on the spine are allowed. The ratio pair can differ from the traversed pair. See [RemoteBlock](RemoteBlock.md) for the metric estimate needed when many passages can visit a single block.
 
 [Rooted migration](RootedMigration.md) treats arbitrary hub counts. Subject to its named signed inputs, at most \(t+O_R(t/D)\) old classes are exceptional, with \(t\le2q\) by V876. Every remaining class has an expensive incidence and a true same-pair ratio exceeding a prescribed fixed R in *every* child meeting it. If no such ratio is between an old label and a hub, a rooted test of scale L has linearly many separate attachments with far hubs, intermediate scales, many physical feet and genuine hub-pair ratio violations. This leaves large branch hierarchies and increasing-minimum descent unresolved.
 

@@ -10,3 +10,5 @@
 [RootedMigration](RootedMigration.md) excludes a family with more than \(t+O_R(t/D)\) different old classes having even one all-pairs moderate child in the separated setup. If only old-to-hub ratios stay bounded in a surviving child, the price and loss conditions force a collection of many distinct rooted hub-to-hub violations.
 
 [PassageBill](PassageBill.md) excludes unbounded total-visit ratios paid by owners of uniformly bounded individual ratios at a genuine shortest two-terminal spine. It retains A's and M's explicit inputs. Even a hierarchy with no fixed bound on the number of mixed block generations is charged. There is no claim yet for arbitrary extra contacts off the spine.
+
+[ExteriorNames](ExteriorNames.md) rules out unbounded summed tree cost relative to the size of an actual connected exterior if every true pair is moderate in the selected components. The incidence of a single label with many feet is not counted as many independent adjustments.

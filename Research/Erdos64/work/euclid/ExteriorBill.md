@@ -1,6 +1,6 @@
 # Charging selected visits off an arbitrary connected exterior
 
-2 January 2027 UTC. **Provisional conditional argument, pending independent audit.** Extension of [PassageBill](PassageBill.md). The desired application is a pair of paths between two labels of a many-contact receiver. There may be arbitrarily many additional labels, repeated in many children. Here a connected exterior can be a tree with arbitrarily high degree. It need not be a geodesic. The six existing finite checks do not certify the changes of domain in §§3–5.
+2 January 2027 UTC. **Conditional argument using the named inputs.** Extension of [PassageBill](PassageBill.md). The desired application is a pair of paths between two labels of a many-contact receiver. There may be arbitrarily many additional labels, repeated in many children. Here a connected exterior can be a tree with arbitrarily high degree. It need not be a geodesic. See [the scope audit](#8-scope-audit) and [the subsequent full-name estimate](ExteriorNames.md). Independent review of the analytic inputs remains desirable.
 
 ## 1. Statement
 
@@ -92,3 +92,11 @@ An assigned name is near if in its assigned child it has a proper path of price 
 Absorb \(8 C_R(h+1)/D\) when at most one half. Since \(d\ge D\), this gives \(M=O_R(d)\) and the matching argument gives the claim. In particular if \(|P|/d\) diverges then almost all of its price is in children with their own high-ratio pairs. Edges of P wholly on Q cost at most d. A high-ratio pair can have a small minimum and need not be the traversed pair.
 
 This uses a region already above the hole. A least high passage in a parent admitting lows need not be shortest there. Transfer to a descendant or use the actual fixed approaches before invoking this statement. No claim of a preserved minimum for another generation is made.
+
+## 8. Scope audit
+
+* Every ordinary overlap in (2) is marked before DFS. Removing the marks as ordinary sites leaves disjoint true components with all edges to the separator or within their own tree. If only low sites, rather than all missing-incidence sites, are marked in this specific count, the deletion weight argument can fail.
+* In §3 the arity condition on an unretained DFS subtree is supplied by its bounded number of classes **times the bound on the names per class**. Bounded classes alone would not suffice. In §4 the pieces of bounded depth with a large list have only light child projections. No application to an arbitrary large projection class is made.
+* The extra vertices restored in §5 are real ancestor sites, never identified. Only edges into the one tested subtree are restored. With these choices no edge belongs to two restored tests. Mark each restored occurrence separately, even when the same ancestor is used many times. This accounts for the term proportional to \(\sum e_iD_i\) **before** selecting the large threshold \(K_1\).
+* The physical exterior size in §7 charges a distinct old label only once, while the active tree estimate charges an occurrence in one chosen owner. Full charge of all occurrences is proved separately in ExteriorNames.
+* [Finite controls](check_exterior.py) check the two-connectivity and pricing used for the bounded-hull bound, greedy spans including coincident joints and exact near/far arithmetic. They do not certify the analytic imports or provide numerical values of the thresholds.

@@ -327,14 +327,27 @@
   {
     "id": "ExteriorBill",
     "source": "Euclid ExteriorBill §§1–7",
-    "class": "T",
+    "class": "C",
     "object": "selected active contacts off a genuine connected exterior",
-    "statement": "Proposed bound for summed active minimum-tree cost O_R(s+k). Under that estimate, the many-contact transfer gives O_R(d) moderate price when h=o(D).",
-    "hypotheses_order": "Audit the changes of domain in §§3–5. Fix R first. D is the minimum over all proper pairs. h is an actual exterior path bound.",
-    "constants": "guarded, provisional",
+    "statement": "Summed active minimum tree cost O_R(s+k) under listed signed and chain inputs. Many-contact transfer gives O_R(d) moderate price with actual h=o(D).",
+    "hypotheses_order": "Use the explicit bounded-class and fixed-depth guards in §§3–5 and the scope audit in §8. Fix R first. D counts all proper pairs and h is an exterior length.",
+    "constants": "unevaluated, conditional",
     "incidences": "keep all old contacts",
     "selection": "one active occurrence per old name plus visit endpoints",
     "simultaneity": "one actual comparison path",
     "escape": "a new large ratio at a small minimum"
+  },
+  {
+    "id": "ExteriorNames",
+    "source": "Euclid ExteriorNames §§1–5",
+    "class": "C",
+    "object": "full components off an actual connected exterior F in H",
+    "statement": "All pair-moderate owners have total label count and total minimum-tree price O_R(1+|E(F)|), including repeated names between owners.",
+    "hypotheses_order": "Fixed R before the cuttable and signed thresholds. Distinct true labels are counted once per owner.",
+    "constants": "guarded uniform constants",
+    "incidences": "gate marks charged in total",
+    "selection": "a maximum-price partner can vary",
+    "simultaneity": "all members of the selected family",
+    "escape": "high-ratio owner, many alternative paths"
   }
 ]

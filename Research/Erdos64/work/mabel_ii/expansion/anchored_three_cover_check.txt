@@ -1,0 +1,9 @@
+cover budget 22963175920
+cycles in hub control 3892
+cycles in sharp example 5314
+gates 32888
+marked edges with two exits 123284
+middle reroutes 1708
+outer reroutes 2280
+two shared names 9
+OK

@@ -1,0 +1,10 @@
+largest tail and free ratio 3 2.0
+additional loss sets 39315
+lost slot incidences 21679
+nontrivial tails 757
+prescribed target systems 2985
+price schedules 697
+restored components 425
+suppression steps 2149
+unpriced free-path counterexample 1
+OK

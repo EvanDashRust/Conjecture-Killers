@@ -1,0 +1,10 @@
+compatible two-only triples 11999
+components with middle exits 1083
+gate approaches 276
+marker assignments 259
+nonroot gates 1201
+priced middle crossings 4534
+sole extreme bridges 40
+star tests 1880
+three-portion systems 43423
+OK

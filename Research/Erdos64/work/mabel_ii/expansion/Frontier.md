@@ -4,6 +4,19 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## Three adjustable links with a fixed marker, and the rooted loss estimate
+
+**A new finite dichotomy at any single rigid opening.** In a simple 3-connected T with a prescribed edge e whose two ends are trivalent and \(c(T-Z)\le 2|Z|+2\) for nonempty Z, either some one e-cycle uses at least three designated links, or all the designations are covered by at most \(10^{11}\) vertices. [Proof and sharpness](anchored_three_cover.md). The topology cannot force four even for an unbounded matching and a 2-degenerate opening. In a strict ordinary opening the component hypothesis holds. At true maximum p, all links of maximum above \(p/3\) therefore meet a bounded set of actual centers. An e-cycle here gives a single **terminal passage** after opening e. Closure still needs a genuine exterior.
+
+For \(t\le p\), the [rooted layer calculation](rooted_layer.md) yields the stronger count
+\[
+ \ln(2+\#\{f:p_f\ge t\})
+    \ll \sqrt{1+(p-2t)_+}+\ln^6(3+\ln(2p)).
+\]
+Thus a polynomial-size layer requires at least a squared-logarithm deficit from half. The new topological cover alone bounds only the number of centers. Their degrees can still be unbounded.
+
+The [root-to-target result](root_targets.md) works on separate components after actual losses S, with one chosen root per component and arbitrary target sets, using all its stated graph and order inputs. If D bounds all simple paths from each root to its targets, their total count t satisfies \(\ln(t/|S|)\ll\sqrt{1+D}+\ln^6(3+\ln(2L))\), with L a physical free path cap off S. The [retained-site theorem](retained_sites.md) allows D to count just steps after a two-contact reduction. A single long detour inside one omitted piece cannot supply those retained steps. The unrestricted ceiling remains open.
+
 ## Squared logarithm with arbitrary actual losses
 
 [The whole-side comparison](whole_pole_charge.md) removes the remaining triple-logarithm loss in the path lower test. For a simple dyadic-free graph of order \(v\le2N\) with a nonempty set S covering all actual low sites, every free path cap \(L\ge3\) off S satisfies

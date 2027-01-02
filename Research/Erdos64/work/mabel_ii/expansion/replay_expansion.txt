@@ -427,6 +427,9 @@ shared_phase_sum_check PASS
 radial_gate_half_check PASS
 whole_pole_charge_check PASS
 expander_gate_three_check PASS
+retained_sites_check PASS
+rooted_layer_check PASS
+anchored_three_cover_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 431 failed 0
+Replays 434 failed 0

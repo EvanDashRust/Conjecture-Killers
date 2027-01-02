@@ -1,0 +1,1 @@
+{"fixtures":124,"pathChecks":640,"cycleChecks":124,"chargeCases":12321,"contain":34650,"status":"PASS","scope":"real serial arm contraction, exact charge extrema and interval containment; no dyadic-free fixture premise"}

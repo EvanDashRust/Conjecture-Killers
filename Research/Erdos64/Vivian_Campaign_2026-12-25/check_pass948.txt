@@ -1,0 +1,1 @@
+{"cases":300,"licensed":2889,"cuts":2889,"lifts":24221,"intervals":59940,"separator":1998}

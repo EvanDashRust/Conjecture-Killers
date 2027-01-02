@@ -1,0 +1,38 @@
+# Pass 894 — Leviathan: close the one-sided aligned price-annulus band branch
+
+This combines Passes 892 and 893 into a genuine contradiction rather than an extra witness bound. Suppose a receiver contains sufficiently many matching seams whose intermediate physical bands have opposite-color pairs at both interfaces and a narrowly upper-sided actual price range anchored at their prescribed forced power. The bank can pay the fusion comparison, every local band cycle is explicitly excluded, and even the switched exterior crossing is eliminated by choosing a physically compatible canonical lane route. This is a conditional ceiling on a precise literal band family, not a universal series-class ceiling.
+
+## 1. Hypotheses and local closure
+
+Use q≥3 actual selected matching seams inside the receiver, with q−1 real intermediate bands and the exterior wrap band after deleting the actual bank J. Each intermediate band has the four distinct genuine boundary labels, private stars and fusion-distance guard of Pass 893. Every actual simple boundary path has consistent label parity, with the two labels at each same-side interface opposite. The label colorings agree across the original real seam edges (they flip color), as in an actual bipartite receiver. For each intermediate band i assume its entire adjusted cross-price menu is contained in
+$$[D_i,D_i+g_i],\quad 0\le g_i<D_i-2,$$
+where D_i≥4 is a power of two and the adjustment to an actual path price p is ε=1 if its endpoint colors differ and 0 otherwise. This is an upper-sided annulus, not a mere bounded-ratio maximum. The exact four-label test of Pass 893 forces each cross pair to attain the canonical price D_i−ε, since the interval contains no other dyadic. All other actual cross prices have the form D_i−ε+τ with 0≤τ≤g_i.
+
+Fuse the two midpoint contacts at each selected seam as in Pass 892, with distinct endpoints within each seam. Cost q new vertices, all real full stars retained. In a single intermediate band a new cycle through just one fused interface has a same-side old path plus two edges. That path is odd by opposite endpoint colors, so the cycle is odd. A new local two-hub cycle consists of two genuinely disjoint cross paths with prices p_1,p_2 plus four edges. In this band the parity indicators of the two cross pairs agree (the xor of all four label colors is zero), so
+$$2D_i+2\le p_1+p_2+4\le2D_i+4+2g_i<4D_i.$$
+Neither endpoint power 2D_i nor 4D_i is attained; there is no intervening power. Thus **every** local intermediate-band witness of Pass 892 is impossible, not just a selected crossing price. Cycles wholly inside a band were already old. No actual paths were combined unless they were the two disjoint paths of the one cycle under examination.
+
+For the actual exterior wrap band impose the following guard: its same-side pairs have odd return parity, and an actual bridge in that band separates the first seam's wrap-side labels from the last seam's wrap-side labels. Then its one-hub loops are odd too, and two disjoint cross paths cannot both traverse the bridge. In the genuine wholly bipartite cyclic series setting these conditions follow when the receiver end fragments are connected and retain the opposite-color labels, and the exterior arc between them includes a real series-class link. Rejoining the retained bank can flip the relative bipartition of one fragment, but it does not change odd parity within a fragment; verify this on the actual wrap band. We do not assume the wrap guard for arbitrary regions and do not regard the original receiver seams as cuts of the entire H.
+
+## 2. Repair every switched full crossing with a canonical actual route
+
+By the within-seam fusion of Pass 892, any remaining new cycle must cross the full cyclic band list exactly once. Keep its **actual old wrap-band path**, its fixed endpoint labels and all wrap prices unchanged. At the first and last seams these labels determine the true original matching-edge neighbors in the internal chain. The fused crossing may choose different interior neighbors; we reconstruct a genuine original matching traversal between the fixed required entry and exit.
+
+Let m=q−1 and let t be the number of opposite-color internal traversals in the particular new crossing. Let τ=Σ_i τ_i, with 0≤τ≤G=Σ_i g_i. The sum of its old intermediate-band path lengths is Σ_iD_i−t+τ. The canonical path matrix of §1 and the actual matching seams allow the original entry/exit choices to be connected with **every** t'∈[0,m] of the required parity, using prices D_i−ε_i (Pass 893 exact lane construction). Choose such a t' with |t'−t|≤1; there is always one for m≥1 (at a wrong-parity interval endpoint move inward). This is one simple actual route using each physical band once and avoiding the preserved wrap interior. The two real path families are not assumed simultaneously present within a band; we replace the new passage by a separate original one.
+
+The new full crossing traverses two hub incidences per seam, while the reconstructed old retained ring uses one real edge per seam. Relative to this reconstructed actual retained old cycle, its exact price gain is
+$$q+\tau+t'-t\in[q-1,q+G+1].$$
+The formula does not depend on independently selecting the same powers for unrelated witnesses: D_i is fixed for its own band by the actual annulus and Pass 893. The repair can correct every possible seam matching and every actual price in the allowed annuli.
+
+## 3. Bank payment and actual contradiction
+
+Choose h ordinary bounded-price pieces J from the existing bank, with previous finite unit/additive inputs, actual charged sums [A_J+K²,B_J−K²] attained. Put
+$$q=A_J+K^2+1,\qquad
+\Delta_J=B_J-A_J-2K^2.$$
+If q such internal matching seams and bands satisfy the preceding conditions and
+$$\boxed{G+2\le\Delta_J,}$$
+the complete interval [q−1,q+G+1] lies in the true deleted batch menu. The deleted physical order exceeds q (in fact B_J≥A_J+K²+G+2+K²≥q+1 for K≥1). Keep at least three original nonsingleton pieces and retain/delete the original defect according to the physical choice; fusion does not create another low site. Reinsert J at the actual charged price needed for the reconstructed cycle, which realizes exactly the new crossing cycle's price in the original H. It is therefore not dyadic. All local cycle possibilities were explicitly excluded by §1. The fused graph is a strictly smaller admissible dyadic-free graph, contradiction.
+
+This excludes a real branch of a long receiver: after fixing an available bounded bank batch, there cannot be q ordered matching seams with all intermediate bands in the stated anchored annuli and enough aggregate bank width to pay their total headroom. In particular for zero headroom G=0 the charge is just two units, available for a sufficiently large bounded bank batch under the earlier additive margin. More generally the receiver must escape by a lower-side actual cross price, too-large upper headroom in some band or aggregate, nonfixed parity, nonmatching seam structure or failure of the wrap guard. The proof gets a direct contradiction, not a larger receiver-order lower bound. The annulus premise and aggregate charge are substantive and not implied by Pass 893 alone. We have not shown that a general receiver has this structure, nor eliminated all alternative escapes. BC-WEAK, BC-STRONG and Erdős #64 remain open. No disputed uniform power estimate or BC-dependent premise enters.
+
+[Controls](check_pass894.js), [receipt](check_pass894.txt) check the parity repair for every possible lane count, endpoint colors, exact internal annulus cycle inequalities and the bank interval/order accounting; the physical fusion and path geometry are independently tested in Passes 892–893.

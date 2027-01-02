@@ -1,0 +1,1 @@
+{"graphCases":1561,"exchangeCases":15123,"isoChecks":15110,"monotoneChecks":1561,"physicalChecks":28614,"clusterChecks":8520}

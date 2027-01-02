@@ -1,0 +1,4 @@
+Deterministic proper-path menu and contact-class controls, Jan 2 2027 UTC.
+Run: node check_pass860.js
+{"fixtures":3500,"bandChecks":3881,"transitivity":175905,"pairUniform":472322,"metricMST":377,"crossCuts":2639,"mixedTransitions":10876,"treeClasses":377}
+Explicit open-graph and tree metrics are test fixtures, not true one-defect minima or proofs of guarded estimates.

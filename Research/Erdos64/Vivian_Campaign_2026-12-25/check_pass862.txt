@@ -1,0 +1,4 @@
+Deterministic physical separated-owner contraction controls, Jan 2 2027 UTC.
+Run: node check_pass862.js
+{"fixtures":51,"choices":189,"menus":3087,"depthChecks":3384,"qChecks":189,"degreeChecks":43353}
+Synthetic physical controls test quotient geometry and price preservation, not existence of the true minimum or the guarded signed inputs.

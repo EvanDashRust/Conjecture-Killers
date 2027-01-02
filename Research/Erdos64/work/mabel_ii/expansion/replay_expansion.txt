@@ -437,6 +437,7 @@ serial_pressure_check PASS
 spread_obstruction_check PASS
 rigid_transfer_check PASS
 bare_deficit_check PASS
+bare_or_row_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 441 failed 0
+Replays 442 failed 0

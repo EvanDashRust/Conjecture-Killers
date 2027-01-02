@@ -1,0 +1,67 @@
+# At the physical circumference scale, bare edges or an interrupted row
+
+2 January 2027 UTC. This combines [rigid transfer](rigid_transfer.md) and [the bare deficit bound](bare_deficit.md). The reduction to a row no longer requires a superlinear ratio of physical to logical prices. It applies also when the global maximum of the logical circumferences is comparable with the physical circumference, provided the local bare alternative fails.
+
+## 1. Precise alternative
+
+Use the bivalent branch of the one-defect minimum N and let C be its physical circumference. Take the full written inputs of the two notes above, and the additional movement and row estimates below. Fix \(0<\zeta<1/10\) and \(\eta=\min(\gamma/8,\zeta/2)\) from [rigid transfer §1](rigid_transfer.md#1-statement-and-inputs). At rigid raws y with true maximum q, signed excess \(E_y<\eta q/2\) and \(R(y)<(1+\eta)q\), let B be the **largest** b(y) in the genuine block derivations, using zero if there is none. Here b(y) is the fewest bare edges among maximizing routes at y.
+
+On any proposed growing sequence with \(B=o(C)\), there is a segment of one real maximizing descent with the following properties.
+
+* It has \(l=\Theta(C)\) plain parallel moves. Each parent and continuing child has true maximum comparable with C. The total maximum advance of all intervening nonplain steps is \(o(C)\).
+* All but \(o(l)\) of the true opposing maxima are \(o(l)\) uniformly. Thus this is the actual setting of [the parity restriction](../../astra63/plain_parity_images.md#1-data-and-claims) and [the uninterrupted run theorem](../../astra63/square_root_runs.md#1-setting-and-conclusions).
+* In particular there are unboundedly many forced odd interruptions, while all but \(o(l)\) plain sites belong to uninterrupted runs of sizes \(h_i\) with \(h_i/\sqrt C\to\infty\). A single genuine simple free path has length \(\omega(C^{3/2})\), meaning its length divided by \(C^{3/2}\) tends to infinity.
+
+Equivalently, for every fixed K, on graphs with longest free path at most \(KC^{3/2}\), a sufficiently large minimum in this branch forces \(B\ge c_{\eta,K} C\) for a fixed positive coefficient. The same holds if the number of forced odd interruptions per descent is bounded by K. Otherwise a sequence with \(B/C\to0\) would contradict the assertions. The latter condition concerns actual movements, with the [bipartite four-port obstruction](../../astra63/half_linear_prices.md#6-the-only-possible-parity-change) retained. A positive linear B gives one rigid opening of comparable terminal price with the whole-slot restrictions, having a positive linear bare count on every maximizing route.
+
+## 2. Expand through the rigid steps with small bare cost
+
+By [the ring test](spread_obstruction.md#4-at-the-scale-of-the-actual-physical-circumference) and the spread selection at \(\epsilon=\theta=\eta/8\), take an occurrence v with \(p\asymp C,\ R(v)<(1+\epsilon)p,\ E_v<\epsilon p/2\). Suppose \(B=o(C)\). Expand on maximizing routes as follows.
+
+* Stop at every raw below \(\theta p\). At or above that cutoff stop only at rigid raws with \(R\ge(1+\eta)\) times their own maximum.
+* At every other rigid raw choose a maximizing route with the fewest bare edges. The E guard holds here, at v by selection and elsewhere by the [uniform proper exterior](serial_pressure.md#3-uniform-physical-application), since all expanded maxima are at least \(\theta p\). Thus each such route uses at most B bare edges. At a parallel node choose any maximizing alternative. In both cases retain all immediate raw terms on the chosen template as children.
+
+Let m count expanded nodes, a and b the small and large leaves, A and F the respective summed maxima, and U the sum of bare edges at the expanded rigid nodes. The large leaves are at most \(1/\theta\) in number. Each expansion uses at least one child, since a purely bare maximizing route would have at least \(\theta p>B\) edges and a parallel alternative of price one cannot maximize. With j the total units,
+\[
+             p=A+F+j,\qquad j\le U+2(m+a+b-1).
+\]
+Every nonbare slot of k terms pays at most \(2k\) units. As in [the parallel-tree charge](rigid_transfer.md#3-a-parallel-selection-would-force-a-long-descent), insert the witnessing lists of all the large stops and use the small leaf menus themselves on the same template. Since \(A\ge2a\) and \(\gamma\ge 2\eta\),
+\[
+ \begin{aligned}
+ (1+\epsilon)p>R(v)&\ge (1+\eta)F+(1+\gamma)A+2a-\theta p\\
+   &\ge (1+\eta-\theta)p-(1+\eta)(U+2m+2b).
+ \end{aligned}                                                     \tag{1}
+\]
+In particular \(U+2m=\Omega(p)\).
+
+## 3. Nonplain charges on the whole truncated tree
+
+The expanded nodes alone form a tree with at most \(1/\theta\) leaves because their terminal maxima are simultaneously used on the maximizing template. Hence they are covered by boundedly many root-to-leaf paths. On each path consider steps between expanded nodes. The maxima decrease and the sum of their successive drops is at most p. A step of drop \(\Delta\) has this maximum true movement, and the selected parent's bare count is at most \(\Delta\).
+
+**Except for boundedly many steps on such a path, the sum of the nonplain maximum advances is \(o(p)\).** Here are the details including the parity exception.
+
+1. Nonplain moves without a unit change have total advance \(o(p)\) by [the thin-step estimate](../../astra63/half_linear_prices.md#2-the-total-cost-of-small-movements). Its [clock inequality (5)](../../astra63/no_raw_prices.md#the-clock-for-selected-positions) uses the bounded advances and bounded connector prices at just those steps, with total drop at most p. Skip the first step to work only at proper raws.
+2. Split the prices in \([\theta p,p]\) into a bounded number of bands of length at most \(\theta p/16\), omitting crossing steps. In any one remaining contiguous segment, the sum of the movements with a unit change has width \(o(p)\). Indeed freeze the other movements and use a genuine exterior of the first parent of length \(o(p)\). All the movement costs together are at most \(\theta p/16\). Subtract these choices and that exterior from a power in \([\theta p/4,\theta p/2]\). A full interval of width proportional to p leaves a reflected interval inside the range of the final child, which meets its menu by the [gap theorem](../../astra63/vanishing_gaps.md#theorem). This would close one simple cycle by the original nested substitutions.
+3. Each nonplain unit-change movement has linear excess cardinality in its maximum by [movement counting](../../astra63/ordinary_two_tracks.md#5-conclusion-and-ordinary-movement-menus). Apply the [independent list bound](../../astra63/width_rank_budget.md#1-bounded-rank-along-a-descent) with the width of the sum in step 2. Outside boundedly many moves the summed maxima are \(o(p)\), as asserted.
+
+The omitted steps and the last expanded node on each path contribute \(o(p)\) to U, since each rigid node used at most B. On all remaining steps the bare count is paid by nonplain movement. Thus \(U=o(p)\), and also only \(o(p)\) expanded nodes are rigid. By (1) some path contains \(\Omega(p)\) plain steps. Removing the boundedly many exceptional steps of the preceding proof leaves a contiguous segment with \(l=\Omega(p)\) plain steps and total nonplain maximum \(o(p)\). Trim both ends to plain steps.
+
+## 4. Either expensive opponents or actual interruptions
+
+At every plain site let \(A_i\) be the menu of the entire opposite branch. Write \(x_i\) for the preceding total advance with one permissible choice fixed per step. At two such sites \(i<j\) the lengths
+\[
+                        A_i+A_j+x_j-x_i
+\]
+are all genuine simple cycles. The same holds for every choice of intervening movements. At i close by the opposition and pay both leads into the chosen child. Use the nested movements inside it and take the actual opposite passage at j. In particular no parity of the intervening advances has been imposed.
+
+For any fixed \(a_0>0\), each opposition of maximum at least \(a_0p\) has width \(o(p)\). Indeed the immediate continuing child at this plain step has maximum at least the opposing maximum minus two. Add its whole menu and the two leads to the opposing interval as in [the individual width test](rigid_transfer.md#4-the-cost-of-the-opposing-alternatives). The small child minimum and gaps are uniform at this scale.
+
+The local quantity (1) of [the bare deficit theorem](bare_deficit.md#1-local-quantity-and-inequality) for every such opposition is at most B, since only descendants in the same physical derivation are counted. Consequently these menus have at least half their maxima minus \(o(p)\) prices. The [one-count estimate (2)](../count_fan.md#1-a-finite-local-estimate) on the bounded number of dyadic price bands in \([a_0p,p]\) gives only \(o(p)\) such sites, using position diameter \(O(p)\) and taking the uniform loss at least \(p^{3/4}\). Decrease \(a_0\) slowly. This gives the second property of §1. In particular the proof did not require the global logical scale to be \(o(p)\).
+
+Use any even movement available and the larger of an available pair differing by two at forced odd steps. A bounded number of forced odd steps would leave a segment with a positive fraction of the plain sites and only even advances between them. Divide the positions there by two after a translation. All skipped locations and all sites with opposing maxima above the slow cutoff together cost \(o(p)\) holes. A power just above this cutoff contradicts [the aligned U/E bound](../../astra63/mixed_aligned.md#counting-lemma). Here each opposition supplies a unit or a power by the ordinary comparison. For use of the [square-root run theorem](../../astra63/square_root_runs.md#1-setting-and-conclusions), each nonunit also offers an odd price one above a power of at least two by [the terminal edge comparison](../../astra63/interrupted_alignment.md#4-application-to-actual-nested-steps). All interruptions permit a change by one or two and the pair construction above permits these changes independently. Thus its hypotheses are met.
+
+Finally, in each sufficiently long uninterrupted run of h plain steps take a power in \([h/64,h/32]\). The aligned bound gives \(\Omega(h)\) opposite maxima at least \(h/64\), exactly as in [the parallel row](rigid_transfer.md#4-the-cost-of-the-opposing-alternatives). These prices can be traversed on **one free path** across the different runs. Fix actual tracks to the chosen child at every step, including at rigid interruptions. Concatenating the two exterior portions of nested simple terminal paths gives two disjoint rails, possibly with a stationary contact at an intervening identification. At every selected plain site both rails have real leads advancing to the next child. The selected tips therefore increase strictly on each rail and every opposite passage misses the rails internally. Cross at the selected sites in increasing order, using the intervening rail segments on alternating sides. This is the [alternating-path construction](fork_corridor.md#two-distinct-rails-for-the-free-path), with no third crossing on a cycle.
+
+On the runs guaranteed by the square-root theorem the sum of h is \(\Theta(C)\) and the minimum retained \(h/\sqrt C\) tends to infinity. This one path thus has length \(\Omega(\sum h^2)=\omega(C^{3/2})\). The known quadratic path allowance is still larger. The interrupted alternative and the rigid large-bare alternative are both open.
+
+[Checks](bare_or_row_check.py) and [receipt](bare_or_row_check.txt) test the tree inequality, the placement of a reflected interval and the lower charge per run. The parity and square-root estimates are cited inputs.

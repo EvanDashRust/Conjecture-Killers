@@ -4,6 +4,10 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## Start with the circumference-scale alternative
+
+Read [bare edges or an interrupted row](bare_or_row.md) and [the checks](bare_or_row_check.txt). Here physical circumference C is the outer scale even when the maximum logical circumference is comparable with C. On the row branch combine the [forced odd case](../../astra63/half_linear_prices.md#6-the-only-possible-parity-change) with the [actual runs](../../astra63/square_root_runs.md). On the large-bare branch preserve the R and E restrictions at the same opening. A path longer than every fixed multiple of the three-halves power is still consistent with the quadratic bound.
+
 ## Latest local deficit estimate
 
 Read [the simultaneous charge](bare_deficit.md) and its [receipt](bare_deficit_check.txt) first, then [the earlier access comparison](../credit.md). Use the one-correction inequality and the capped movement count separately. All small terms on the stopped frontier are simultaneous, but a choice of a large independent list at one stopped node need not maximize that node.

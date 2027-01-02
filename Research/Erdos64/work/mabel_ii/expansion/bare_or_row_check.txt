@@ -1,0 +1,4 @@
+positive charges 628
+reflected intervals 49489
+run charges 49489
+tree bills 4000

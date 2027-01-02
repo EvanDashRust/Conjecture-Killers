@@ -1,0 +1,49 @@
+"""Exact arithmetic for the mixed maximizing tree and the final run charge."""
+from collections import Counter
+from fractions import Fraction as F
+from random import Random
+
+rng = Random(640157)
+counts = Counter()
+
+
+def run():
+    for _ in range(4000):
+        gamma = F(1, rng.randint(1, 60))
+        eta = gamma/8
+        theta = eps = eta/8
+        a, b, m = (rng.randint(0, 4000) for j in range(3))
+        m += 1
+        U = rng.randint(0, 100000)
+        A = 2*a+rng.randint(0, 10000)
+        big = b*rng.randint(1, 100000)
+        j = U+rng.randint(0, 2*(a+b+m-1))
+        p = A+big+j
+        r = (1+eta)*big+(1+gamma)*A+2*a-theta*p
+        target = (1+eta-theta)*p-(1+eta)*(U+2*m+2*b)
+        assert r >= target
+        if r < (1+eps)*p:
+            assert (1+eta)*(U+2*m+2*b) > 3*eta*p/4
+            counts["positive charges"] += 1
+        counts["tree bills"] += 1
+    for t in range(512, 50001):
+        # t stands for theta*p. The exterior is at most t/16.
+        power = 1 << ((t-1).bit_length()-2)
+        assert t <= 4*power and 2*power <= t
+        assert 8*(power-2*(t//16)) >= t
+        counts["reflected intervals"] += 1
+        # t now stands for an uninterrupted run size.
+        S = 1 << (t.bit_length()-6)
+        assert S >= 8 and 32*S <= t <= 64*S
+        h = (t-8*S-6+13)//14
+        assert h*20 >= t
+        assert h*S*1280 >= t*t
+        counts["run charges"] += 1
+
+
+if __name__ == "__main__":
+    if not __debug__:
+        raise RuntimeError("Enable assertions")
+    run()
+    for key in sorted(counts):
+        print(key, counts[key])

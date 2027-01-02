@@ -4,6 +4,17 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## A physical alternative without a price-ratio assumption
+
+At the bivalent minimum write C for physical circumference. Among the rigid occurrences with the spread and E restrictions below, take the maximum B of the **fewest** bare links on a maximizing route. On the cited inputs [the interrupted-row reduction](bare_or_row.md) now gives
+\[
+                    B=o(C)\quad\Longrightarrow\quad
+                    L_{\rm path}/C^{3/2}\longrightarrow\infty .
+\]
+The path is one simple physical path. There is also one maximizing descent segment with a linear number of plain moves, sublinear total interruption cost and unboundedly many forced odd interruptions. Almost all its plain moves lie in uninterrupted runs of size growing faster than the square root of C. This reduction does not assume the global logical circumference is small relative to C.
+
+For any fixed bound on the path ratio above or on forced odd interruptions per descent, a large bivalent minimum must therefore have one selected rigid opening with a positive linear bare count on **every** maximizing route, measured against C. Neither extra bound is known in general. The unrestricted path upper bound still allows quadratic growth, and the large-bare possibility remains open.
+
 ## A local charge for missing prices
 
 [The bare deficit bound](bare_deficit.md) localizes the loss from half in a whole menu A. Write \(D=(p/2-(|A|-1))_+\) and w for consecutive width. At rigid occurrences y with the spread and signed excess restrictions below, take the smaller of their own D and the **fewest** bare edges on a maximizing route. Calling the largest of these numbers H, with an empty maximum zero, we obtain \(D\le C_\eta(1+w+H)\). The coefficient recurrence uses only a fixed number of increases from the ordinary linear count to half.

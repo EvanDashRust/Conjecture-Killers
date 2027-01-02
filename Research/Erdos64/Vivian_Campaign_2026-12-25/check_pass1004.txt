@@ -1,0 +1,1 @@
+{"flips":412,"switches":17850,"covers":199310,"dyadicCases":237,"smallGraphs":2}

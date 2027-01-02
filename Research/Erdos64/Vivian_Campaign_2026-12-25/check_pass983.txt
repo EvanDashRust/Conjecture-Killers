@@ -1,0 +1,4 @@
+Dyadic-free residual fixtures: 2592; shared-neighbor fixtures: 2592
+Exact path/quotient assignments: 20736; dyadic 18688; clean 2048
+Greedy capacity/independence fixtures: 3000; eligible 63520; kept 40811; subset load checks 378370
+All finite controls passed. No fixture is asserted to realize a true minimum.

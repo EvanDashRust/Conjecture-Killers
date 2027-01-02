@@ -1,0 +1,5 @@
+dirty selection charges 294
+distinct exterior labels 1600
+paired four-price identities 2584
+physical reversal triples 5168
+All checks passed

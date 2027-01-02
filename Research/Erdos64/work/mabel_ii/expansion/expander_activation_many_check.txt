@@ -1,0 +1,2 @@
+rank and orientation checks {'four-link': 288, 'same-rail': 96, 'cross-increasing': 96, 'cross-decreasing': 48}
+reserved passages {'unused': 144, 'used': 144}

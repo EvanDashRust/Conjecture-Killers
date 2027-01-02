@@ -4,6 +4,14 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## A power bound on missing prices and physical edits
+
+The [finite metric argument](metric_price_power.md) gives an absolute \(O(m^{4/5}T^{3/5})\) gap at actual upper price m when each geodesic stays within T of every path with the same ends. At ordinary pairs with \(m-\operatorname{dist}\) above this budget it gives a strict shortening dropping at most that many old edges. With a prescribed closing edge all sufficiently long paths have such a shortening. At polynomial m with bounded low count, [the original bisection inputs](metric_damage.md) give \(m^{4/5+o(1)}\). The [compressed cut and retraction](shared_power_cut.md) give the same rates on actual transverse prices in the specified settings.
+
+[Fixed activations at a cut](shared_anchor_cut.md) use the additional short-approach guard. [Disjoint open regions on one physical route](shared_anchor_regions.md) can supply [a single interval sweeping all but boundedly many maxima](shared_power_regions.md). Its initial polynomial width is essential. [A reserve with many rungs](expander_activation_many.md) can give polynomial width even if the opposite stretch disappears. The [degree and diameter estimate](expander_width_diameter.md) gives a separate quantitative alternative.
+
+[Contacts at the ends](radial_exterior_contact.md) and [actual maximal owner passages](radial_maximum_contact.md) extend the angular service argument. [A long bare approach](radial_prefix_service.md) gives further genuine private decorations. [An activated approach in the return core](radial_active_return.md) requires a large cost after one more deletion. The proofs do not exclude unlimited order or turn size in a minimum.
+
 ## Fixed independent changes at the prescribed scale
 
 [The new result](activation_band.md) settles the route question immediately below for every **fixed** k and relative tolerance. On a physical path of polynomial length m in a 2-connected host of order at most \(2N\) with bounded original damage, one can obtain a path with the same ends and k independent unit changes inside a bounded private network, with every resulting length \(m+o(m)\). This works through a specified closing edge or between the fixed contacts of a full two-contact opening with the working edges there. The fixed-power and private comparison inputs are recorded in the result. There is no maximum degree hypothesis.

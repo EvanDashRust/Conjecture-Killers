@@ -1,0 +1,3 @@
+Crossing or approach covers 650 blocked starts 124 two-fans 62 actual label endings 150
+Formal paths 9906 true lifted endpoint pairs 12802
+Two-label reserved switches 64

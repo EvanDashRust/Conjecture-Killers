@@ -68,7 +68,8 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "radial_sparse_check","radial_four_check","radial_signed_geometry_check","radial_private_bypass_check",
       "radial_nested_check","shared_anchor_check","shared_anchor_cut_check","shared_anchor_matching_check",
       "shared_anchor_hub_check","shared_anchor_portal_check","shared_anchor_rank_check",
-      "activation_band_check","shared_anchor_return_check","shared_anchor_landing_check","expander_rank_exits_check","radial_angular_check","radial_interior_check"]
+      "activation_band_check","shared_anchor_return_check","shared_anchor_landing_check","expander_rank_exits_check","radial_angular_check","radial_interior_check",
+      "metric_price_power_check","expander_activation_many_check","expander_width_diameter_check","radial_contact_sums_check","radial_prefix_service_check","radial_active_return_check","shared_anchor_palette_check","shared_anchor_regions_check","shared_power_cut_check","shared_power_regions_check"]
 
 
 def run(script):

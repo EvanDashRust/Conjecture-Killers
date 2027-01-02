@@ -1,0 +1,3 @@
+Chains and cycles 24 physical lifts 37376 coincident arrivals 58960
+Overlap and sharp failure tests 648
+Tier selections 1400 common-center examples 36

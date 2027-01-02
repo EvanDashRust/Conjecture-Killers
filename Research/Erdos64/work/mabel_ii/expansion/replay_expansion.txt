@@ -213,6 +213,16 @@ shared_anchor_landing_check PASS
 expander_rank_exits_check PASS
 radial_angular_check PASS
 radial_interior_check PASS
+metric_price_power_check PASS
+expander_activation_many_check PASS
+expander_width_diameter_check PASS
+radial_contact_sums_check PASS
+radial_prefix_service_check PASS
+radial_active_return_check PASS
+shared_anchor_palette_check PASS
+shared_anchor_regions_check PASS
+shared_power_cut_check PASS
+shared_power_regions_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 217 failed 0
+Replays 227 failed 0

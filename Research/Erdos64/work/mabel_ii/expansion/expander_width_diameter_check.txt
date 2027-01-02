@@ -1,0 +1,3 @@
+two arrivals avoiding old set 15520
+increasing zigzags 20
+rank comparisons and nested lifts (12621, 5778)

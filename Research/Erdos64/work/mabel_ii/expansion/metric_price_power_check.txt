@@ -1,0 +1,13 @@
+prescribed-end four-link orders checked 3
+envelope entries, full steps, peeled full steps, cores 270224 71575 43798 846
+nonidentity full layouts, multiple suppressions 1956 121
+mixed states unchanged, star, rung, both 2440 1170 692 1711
+branch joins on lifted path 342
+changed actual landing 21441
+coverage by real ears 3476
+first meeting joins 45222
+missing-degree controls 9
+numerical margins 18
+promoted links 6400
+rank inversions 3146
+strictly shorter lifted paths 1014

@@ -1,0 +1,6 @@
+actual nested prefix routes 94
+maximizing replacements 1128
+order contraction exponents 39
+prefixes beyond five maxima 81
+price and count margins 5406
+All checks passed

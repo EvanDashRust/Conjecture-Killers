@@ -1,0 +1,2 @@
+Full orders 689 conditional intervals 37517 price states 345934
+Growth orders 80 truncations 955 maximum 14 bound 30

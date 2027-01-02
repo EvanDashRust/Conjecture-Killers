@@ -1,0 +1,4 @@
+common surviving balls 153
+repairs starting on the earlier side 2710
+two surviving contacts 560
+All checks passed

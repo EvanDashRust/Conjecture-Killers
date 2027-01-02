@@ -1,0 +1,4 @@
+Monotone comparisons 1764
+Mixed cut inequalities 10715
+Three distinct bins False examples 25 surviving sites 592
+Three distinct bins True examples 25 surviving sites 2088

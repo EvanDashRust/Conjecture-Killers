@@ -4,6 +4,26 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## A lower test with order controlled by circumference
+
+[The new routing theorem](variation_routing.md) is purely graph theoretic. In a 2-connected graph of circumference p, take a robust terminal count h at least a fixed positive power of p. This can be a constant times bag size \(1+\operatorname{tw}\). On one simple cycle there are \(\Omega(h)\) terminals for which **every** balanced demand has at least \(\lfloor h p^{-\epsilon}\rfloor\) disjoint paths of lengths through \(p^{1+\epsilon}/h\), for each fixed \(\epsilon>0\) at sufficiently large order. The proof prices a small rank and counts record advances on a larger linkage. A new [cycle selection with repeated marks](cycle_local_groups.md) keeps the effects of repetition local to ordered intervals.
+
+Consequently [one induced 2-connected X](variation_lower.md#1-extracting-the-physical-region) can be chosen with
+\[
+                h p^{-o(1)}\le u=|X|\le p^{1+o(1)},\qquad
+                       \alpha(X)u\ge h p^{-o(1)} .
+\]
+In particular at \(p\le h^{\kappa+o(1)}\) with \(1\le\kappa<2\), the desired expansion lower bound holds at **any** fixed \(1-1/\kappa<a<1/2\). At \(\kappa=1\) the infimum drops from \(6/19\) to zero. The actual low count remains essential. Under [the sub-half test](expander_half.md) it must be at least a constant times \(\alpha(X)u\). Under [the block-ratio assumptions](block_ratio.md), if \(d=o(u)\) then \(d/(\alpha(X)u)\) must diverge. Neither the required relation of circumference to width nor sufficiently few internal losses is proved on arbitrary minima.
+
+In a 2-connected physical minimum on n sites, use the [small-deletion alternative](puncture_local.md#2-two-regimes). If all originally close surviving pairs stay at subpower distance after subpower deletions, [the degree and diameter comparison](expander_puncture_width.md#1-result) and the short supports give
+\[
+                    \boxed{1+\operatorname{tw}(X)
+                               \le (1+\Delta(X)) n^{o(1)}} .
+\]
+This version uses the stated inputs including the short-deletion assumption. On [the opposing descent](variation_lower.md#3-the-short-deletion-regime-gives-a-linear-degree-exponent) the coefficient on the degree exponent then drops from 2 to **one**. If the assumption fails, [the connected puncture](radial_time_menus.md) instead gives a polynomial turn and, under the indicated signed and placement inputs, many near-full-price private pieces. The [two-color argument](shared_rank_colors.md) requires different high internal receivers in them. A counterexample can still have subpower width or large degrees. The unconditional lower rate for the **whole** minimum is still of order \(1/n\). The [upper rates and finite guards](#finite-order-scope-update) have not been relaxed. No unrestricted absolute ceiling follows.
+
+In the short-deletion case the [rigid test](puncture_rigid.md) also localizes an entire disjoint path family in a narrow opening. A power-smaller set of logical vertices meets **all** marked paths between surviving rail positions. A [linear family of private exits](puncture_prices.md) can be priced at actual fixed labels. The [multi-rail signed test](shared_clock_aligned.md) concerns the separate time intervals at an expensive linkage.
+
 ## A small graph retaining a positive fraction of a costly linkage
 
 Under the numerical and local inputs in [the clock core](clock_core.md), take the whole X and a minimum linkage of rank j between sets at subpower cross distances. Write M for its total order, H for its marginal cost, \(jH\le M n^{o(1)}\), \(H\ge n^\epsilon\). At \(L=\lceil H^{1/1000}\rceil\) either

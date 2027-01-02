@@ -4,6 +4,17 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## Current starting point is the circumference-scale lower theorem
+
+Read [the geometric theorem](variation_routing.md) and [its lower consequences](variation_lower.md) first. Reproduce with the [gate and rank checks](variation_routing_check.txt), [growth and boundary controls](variation_lower_check.txt) and full replay. Keep the two paths of the proof separate. The small flow supplies the potential, the larger linkage supplies the representatives. The support uses disjoint paths **within** a matching, with actual congestion across rounds.
+
+1. [One path and a cycle](width_cycle.md), [price score](width_ladder.md), [common bands](expander_ladder_ranges.md), [cycle promotion](cycle_promotion.md), [local multiplicity](cycle_local_groups.md), [closing departures](ladder_promotion.md#2-closing-the-disjoint-approaches), [two ranks](ladder_all_ranks.md#2-two-inward-ranks), [three paths across a slab](expander_ladder_slab.md). There is an independent [displacement version](expander_ladder_promotion.md). Check [common bands](expander_ladder_ranges_check.txt), [promotion](cycle_promotion_check.txt), [local lists](cycle_local_groups_check.txt), [ranks](ladder_all_ranks_check.txt) and [slabs](expander_ladder_promotion_check.txt).
+2. For the short-deletion hypothesis read [the reduction](puncture_local.md), [linear activation](expander_root_forest.md), [common suffixes](expander_shared_trees.md), [the diameter result](expander_puncture_width.md) and [local root charges](expander_puncture_tail.md). See [metric checks](puncture_local_check.txt), [forest checks](expander_root_check.txt) and [density checks](expander_rail_density_check.txt). Use the new lower theorem for the final exponent.
+3. In the other branch use [the two-flow lemma](radial_time_dual.md), [support](radial_time_guard.md), [price access](radial_time_lift.md) and [near-linear pieces](radial_time_menus.md) with [controls](radial_time_dual_check.txt). At a narrow ordinary opening see [the bare core](puncture_rigid.md), [exit prices](puncture_prices.md) and [their](puncture_rigid_check.txt) [receipts](puncture_prices_check.txt). Keep a folded two-color test separate from a genuine marker.
+4. At the clock core use [tripods](shared_clock_tripods.md), [donor paths](shared_clock_donors.md), [intersection](shared_clock_overlap.md) and [alignment](shared_clock_aligned.md), with [tripod](shared_clock_tripods_check.txt), [overlap](shared_clock_overlap_check.txt) and [alignment](shared_clock_aligned_check.txt) controls.
+
+Next examine the actual defect charge required in a physical extension of the new small support. In particular, changing the selected terminal set across a width reduction does not transfer a mark budget automatically. The alternative is to eliminate or restart the large private terminal menus at almost the same scale.
+
 ## First read the retained linkage core
 
 Use [the current frontier](Frontier.md#a-small-graph-retaining-a-positive-fraction-of-a-costly-linkage) and keep the numerical hypotheses from the older entries. The following proofs address different alternatives.

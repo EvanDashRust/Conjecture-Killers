@@ -1,0 +1,4 @@
+private and external prefix placements 130 553
+removed trees and disjoint branching groups 11358 9543
+schedules and strict iteration steps 59 1771
+gate schedules 36

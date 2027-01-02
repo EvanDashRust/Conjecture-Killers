@@ -1,0 +1,6 @@
+No monotone triple at orders four and five (4, 0)
+Block chains and five-site orders (772, 92640)
+Feasible cut budgets and transfers (19198, 46)
+Initial sites, copies, large-cut sites, charges (517012, 136591, 47654, 862567)
+Tokens, selected starts, interior sites (4019, 29271, 54793)
+Physical spoke loss pairs 4005

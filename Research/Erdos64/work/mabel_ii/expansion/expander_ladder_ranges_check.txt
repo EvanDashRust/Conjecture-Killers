@@ -1,0 +1,3 @@
+paired rank-track traversals 2700
+Hall allocations 99
+strict ladder margins 4851

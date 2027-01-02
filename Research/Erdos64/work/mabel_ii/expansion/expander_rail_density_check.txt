@@ -1,0 +1,3 @@
+intact and transferred arcs 121182 8926
+sparse trimming and fragment bounds 41895
+density budgets 819

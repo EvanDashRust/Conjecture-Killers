@@ -1,0 +1,3 @@
+minimum and comparison linkages 489
+orientation tests 400
+rank-gap permutations 40320

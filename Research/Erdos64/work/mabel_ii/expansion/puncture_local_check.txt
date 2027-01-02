@@ -1,0 +1,4 @@
+edge-loss components 1504
+fixed rank supports 55
+long connected punctures 8
+surviving connections 485

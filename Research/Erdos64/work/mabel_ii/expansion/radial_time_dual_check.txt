@@ -1,0 +1,5 @@
+bounded removal / genuine cycle / second long prefix 24 8 4
+atlas capped skeletons / surviving disjoint pairs 157 7421
+direct / nonadjacent / marker witness 103 7381 33
+simple alternating paths 9837
+tier and exponent controls 144

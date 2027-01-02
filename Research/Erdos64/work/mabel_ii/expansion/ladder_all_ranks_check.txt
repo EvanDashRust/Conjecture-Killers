@@ -1,0 +1,3 @@
+decreasing diameter tests 303
+displaced tips 282240
+long jumps and opposite exits 12000

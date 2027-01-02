@@ -316,6 +316,22 @@ timed_hanging_check PASS
 expander_donor_check PASS
 radial_turn_scale_check PASS
 shared_clock_chords_check PASS
+expander_rail_density_check PASS
+expander_root_check PASS
+puncture_local_check PASS
+puncture_rigid_check PASS
+radial_time_dual_check PASS
+shared_clock_tripods_check PASS
+shared_clock_overlap_check PASS
+shared_clock_aligned_check PASS
+expander_ladder_ranges_check PASS
+expander_ladder_promotion_check PASS
+cycle_promotion_check PASS
+ladder_all_ranks_check PASS
+cycle_local_groups_check PASS
+variation_routing_check PASS
+variation_lower_check PASS
+puncture_prices_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 320 failed 0
+Replays 336 failed 0

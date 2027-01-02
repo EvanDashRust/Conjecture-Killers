@@ -1,0 +1,4 @@
+Small/large loss accounting cases: 39900/15036
+Uniform nonempty extreme-list checks: 32046; two-extreme checks: 31752
+Exact independent interval/connector checks: 1000000
+All arithmetic controls passed. Guarded geometric and signed theorems remain named inputs.

@@ -1,0 +1,9 @@
+ordered histories [(0, 1), (1, 9), (2, 28), (3, 70)]
+transitions [((1, 'hub'), 8), ((1, 'local'), 26), ((1, 'ok'), 9), ((2, 'hub'), 84), ((2, 'local'), 365), ((2, 'ok'), 28), ((3, 'hub'), 286), ((3, 'local'), 1436), ((3, 'ok'), 70), ((4, 'hub'), 564), ((4, 'local'), 4756)]
+independent lists identical 192
+inventory sha256 fbc57c76268d034bf4141d64e10fde86945536b56264a268cf78c12d09569111
+base growth [(0, 26), (1, 51), (2, 55), (3, 60)]
+slack reduced footprint [(3, 2), (4, 16), (5, 40), (6, 51), (7, 39), (8, 10)]
+contact menus and minimal pairs 477 19
+short contacts [(0, 0, 13), (2, 3, 8), (5, 6, 8), (8, 8, 13)]
+with spare seven none through twenty

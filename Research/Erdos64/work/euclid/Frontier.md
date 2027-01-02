@@ -2,6 +2,10 @@
 
 2 January 2027 UTC. **Open.** This archive tests simultaneous physical compatibility for Erdős–Gyárfás. All constants and strict comparisons are local to their stated domains.
 
+**Past sixteen on twelve-site bases.** [BeyondSixteen](BeyondSixteen.md) gives a strictly smaller comparison whose first possible power is 32 on an unbounded augmented bare bank in the reduced minimum. This uses [ClosedBases](ClosedBases.md), including at most three added sites, two independent finite inventories and a one-seventh selection at distance 21 off the hubs. The comparison removes cubic sites before restoring their actual neighbors. The cases without such a bank remain separate.
+
+**Hereditary density.** [HereditaryGap](HereditaryGap.md) gives \(e(X)\le(2-1/57)|X|\) for every subgraph of an edge-slack-reduced true one-defect minimum. Thus unrestricted two-neighbor growth from k sites has at most \(114k\) sites there. The narrower rule of V935 has the independent bound \(19k\) in any dyadic-free graph of order at most N. Neither statement assumes an asymptotic uniform exponent.
+
 **New finite price bound.** [AdditivePuncture](AdditivePuncture.md) gives \(m\le10^{4000}(k^{300}+s+z)\) for a true two-terminal network with 2-connected completion in a host of order at most N. Here s counts omitted exterior **sites**, z further ordinary losses, k distinct prices and m the maximum. No control of the lost edge count is needed. The two resolutions in [FinitePuncture](FinitePuncture.md) and AdditivePuncture keep that loss additive across all saturated branches.
 
 **Full switch cores.** [SharedCenter §6](SharedCenter.md#6-every-partial-switch-can-fail-in-that-very-graph) gives a Level 4 graph with every nonempty partial switch obstructed and an inclusion-minimal full-bank formula of unbounded size. All ports are full, all open spoke subdivisions low. [SwitchCores](SwitchCores.md) gives finite bounds when the paths are private. [ArmPacking](ArmPacking.md) eliminates the one-center arrangement from a true minimum and forces a linear family of independent connections after a small deletion. Their prices may differ.

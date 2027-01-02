@@ -1,0 +1,1 @@
+{'assignment_rows': 36526, 'cycle_cuts': 541, 'forests': 200, 'nonempty_cubic_cores': 69, 'reconstructions': 1008}

@@ -110,5 +110,11 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | DiagonalSpacing | F | Euclid DiagonalSpacing and V929–934 | single-cell turns |
 | PortRing | F | Euclid PortRing §§1–3 | single long cross-index path at sixteen |
 | PunctureArmChecks | V | Euclid check_puncture, check_arm_packing, check_diagonal and check_switch_cores | no unrestricted completeness |
+| ForestClosure | F | Euclid HereditaryGap §1 | more than one later neighbor |
+| HereditaryGap | F | Euclid HereditaryGap §§2–3 | many single incidences at an unbounded high set |
+| ClosedBases | V | Euclid ClosedBases and V936 | growth of the bank count |
+| SeparatedBases | F | Euclid ClosedBases §5 | connections using the hubs |
+| BeyondSixteen | F | Euclid BeyondSixteen §§1–7 | longer powers or not enough eight-step extensions |
+| ClosureControls | V | Euclid check_hereditary, check_base_closure, check_foot_costs and check_repairs | no complete true minimum classification |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

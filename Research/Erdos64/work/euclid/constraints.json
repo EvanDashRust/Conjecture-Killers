@@ -1259,5 +1259,83 @@
     "selection": "complete at enumerated model assignments",
     "simultaneity": "tests include two hub closures",
     "escape": "no unrestricted completeness"
+  },
+  {
+    "id": "ForestClosure",
+    "source": "Euclid HereditaryGap §1",
+    "class": "F",
+    "object": "Ordered dyadic-free graph at order at most N",
+    "statement": "At least two earlier and at most one later neighbor at every addition gives final size <=19 times the seed size",
+    "hypotheses_order": "Any fixed initial set and any such order, compare two and four projections independently",
+    "constants": "19 absolute, or b+9 binom(b,2) without order guard",
+    "incidences": "two earlier incidences retained per new vertex",
+    "selection": "integer length only on real paths",
+    "simultaneity": "separate private projections at each price",
+    "escape": "more than one later neighbor"
+  },
+  {
+    "id": "HereditaryGap",
+    "source": "Euclid HereditaryGap §§2–3",
+    "class": "F",
+    "object": "True vertex-minimal one-defect H with no high-high edge",
+    "statement": "e(X) <= (2-1/57)|X| on every subgraph. Full two-neighbor closure of b sites has size <=114b.",
+    "hypotheses_order": "Retain all original high sites even when currently isolated. Component assignment uses H deletion.",
+    "constants": "effective",
+    "incidences": "all omitted high incidences allowed",
+    "selection": "applies to every X in same H",
+    "simultaneity": "one spanning forest and two fixed-price projections",
+    "escape": "many single incidences at an unbounded high set"
+  },
+  {
+    "id": "ClosedBases",
+    "source": "Euclid ClosedBases and V936",
+    "class": "V",
+    "object": "At least 32 genuine disjoint extended bare bases in one host",
+    "statement": "Apart from one exception each full two-neighbor closure off the hubs adds at most three sites and has at least three degree-two sites including hub incidences",
+    "hypotheses_order": "Use literal hub supports before simultaneous elimination of eight-price exceptions. Ordered two-predecessor construction and all optional edges.",
+    "constants": "192 possible graphs, 158 with edge slack removed",
+    "incidences": "no shared external incidence at the closed set",
+    "selection": "all choices of four additions at once in the exception test",
+    "simultaneity": "any distinct nonexceptional closures disjoint",
+    "escape": "growth of the bank count"
+  },
+  {
+    "id": "SeparatedBases",
+    "source": "Euclid ClosedBases §5",
+    "class": "F",
+    "object": "Same physical list",
+    "statement": "At least (m-2)/7 closures at distance >=21 off hubs after exceptions",
+    "hypotheses_order": "At most six partner bases per index, even with arm intersections. Use exact matrix on 19 minimal pairs for closures.",
+    "constants": "effective",
+    "incidences": "uses actual s,y legs, at most one spare each time",
+    "selection": "one greedy independent sublist",
+    "simultaneity": "every short path in the original host off the hubs",
+    "escape": "connections using the hubs"
+  },
+  {
+    "id": "BeyondSixteen",
+    "source": "Euclid BeyondSixteen §§1–7",
+    "class": "F",
+    "object": "Edge-reduced true one-defect minimum with actual augmented bare subbank",
+    "statement": "For each even t>=6 if m>=256(t+512), the stated strictly smaller degree-admissible graph saves at least t sites, has no 4,8,16 cycles and forces a power >=32",
+    "hypotheses_order": "First choose common short-leg type and pay every exceptional arc type. Use the actual degree category for repairs.",
+    "constants": "explicit",
+    "incidences": "all old degrees restored or still admissible",
+    "selection": "common sublist, independent comparisons on any t indices",
+    "simultaneity": "one repaired graph at a time, no general simultaneous lift",
+    "escape": "longer powers or not enough eight-step extensions"
+  },
+  {
+    "id": "ClosureControls",
+    "source": "Euclid check_hereditary, check_base_closure, check_foot_costs and check_repairs",
+    "class": "V",
+    "object": "Finite construction tables and witnesses",
+    "statement": "Two complete lists of 192 augmented shapes coincide. 3135 arc tests and 46 short-route bounds, 16 repaired fixtures.",
+    "hypotheses_order": "Only enumerated inputs and conditional short arcs described in proofs",
+    "constants": "exact finite domains",
+    "incidences": "fixtures keep exterior defects",
+    "selection": "deterministic replay",
+    "simultaneity": "supports tested in literal cycles or singly as indicated",
+    "escape": "no complete true minimum classification"
   }
 ]

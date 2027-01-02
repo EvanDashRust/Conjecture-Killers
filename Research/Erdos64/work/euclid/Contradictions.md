@@ -42,3 +42,7 @@ The two simultaneous price bounds of [PolynomialClean](PolynomialClean.md) rule 
 [PortRing](PortRing.md) rules out any explanation of the actual diagonal-bank minimality solely by quotient squares and octagons. This includes the singleton octagon and mixtures of bare and singly collared cells on arbitrarily ordered rings. A witness on one new cubic vertex can still have length sixteen.
 
 At arbitrary loss multiplicity per exterior vertex, [AdditivePuncture](AdditivePuncture.md) rules out \(k=o(m^{1/300})\) at a completed two-pole network with \(s+z=o(m)\) in its finite order domain. This relies on the independent-spending argument for spread and minimum, without an ambient log or a bound on the number of adjacencies to S.
+
+A two-neighbor growth process in a reduced true minimum cannot inflate a small seed by an unbounded ratio, by [HereditaryGap §3](HereditaryGap.md#3-consequences-for-simultaneous-demands). On an actual twelve-site base, even the fourth added vertex is impossible after the one exceptional index in [ClosedBases](ClosedBases.md). This is a full closure, including sites whose original degrees are arbitrarily high.
+
+[The new comparisons](BeyondSixteen.md) exclude every power through sixteen as a compulsory explanation common to all the given reductions of a large augmented bare list. The proof uses different restored endpoint sets at high and cubic feet. Merely increasing the length of the ring on the original ports does not imply this exclusion.

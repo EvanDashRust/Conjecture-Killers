@@ -1,0 +1,1 @@
+{'arc_tests': 3135, 'gap_tests': 178, 'permitted': 234, 'route_rows': 46}

@@ -1,0 +1,1 @@
+{"seeds":118,"Q":12,"cases":500,"zones":5505,"exc":140748,"hit":5005,"extension":29502,"status":"PASS","scope":"finite coin seed, modular-zone partition and extension arithmetic; not actual minimum census"}

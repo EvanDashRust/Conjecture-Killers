@@ -1,0 +1,8 @@
+balance moves 439
+full unit optima 328
+graphs 541
+missed components 1546
+mixed colorings 469925
+nontrivial star tests 1254
+pocket merges 808
+positive threshold charge 1250

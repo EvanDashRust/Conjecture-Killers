@@ -1,0 +1,3 @@
+Hall systems, assignments, full failures 23585 306640 21980
+Joint optimum and maximal-cover checks 1200
+Exact exponent rows 1000

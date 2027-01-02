@@ -2,7 +2,25 @@
 
 Independent bridge work on Erdős problem 64. **Open.** The comparison object is the minimum in the one-defect class. In every asymptotic test, a threshold must be independent of its unknown order. The first snapshot is 2 January 2027 UTC.
 
-## Strategic dashboard
+## Operation Chokepoint
+
+**Winning inequality:** at a crossing matching scale \(n^\xi\), charge a positive fraction at contact load \(O(n^\theta)\) with \(\xi-\theta>1/2\). The three ledgers and the ceiling calculation are in [CeilingImplication](CeilingImplication.md). **None of the three routes has yet forced the strict surplus.**
+
+| Route | Auxiliary exponent | Guaranteed load on that many demands | Net | Deficit from \(1/2\) |
+|---|---|---|---|---|
+| A, all cycles | 1 | 1 as a power of n | 0 | \(1/2\) |
+| B, standard scale | \(1/2+\delta/16\) | trivial \(\theta=\xi\) in general | 0 | \(1/2\) |
+| C, assuming \(h=\sigma(H)\asymp n^\omega\) and BC-STRONG | attainable \(\omega+\theta\) through \(\theta\le\omega/2\) in the broad regime below the linear cap | \(\theta\) | \(\omega\) | \(1/2-\omega\) |
+
+The conditional row measures how much of a given capacity can be used. It supplies no lower power for h. At standard radius the required load exponent is strictly below \(\delta/16\) using the conservative connectivity rate. Long radii permit any exponent below \(1/2\) if they yield a linear matching.
+
+* [JointMatching](JointMatching.md) gives the exact partial Hall obstruction and the global triple cover. At the all-cycle radius a minimum separator is exactly saturable at unit capacity.
+* [SeparatorCongestion](SeparatorCongestion.md) converts a failed packing to a **physical** cut. At the standard radius the additional cut is \(O(n^{1/2-3\delta/16+\delta^2/32})\), counting no terminal degree twice. Saturated sites and used endpoints are paid separately.
+* [MixedCore](MixedCore.md) localizes unserved contacts to honest two-contact pieces and moves a minimum balanced separator off all small such pieces. It gives nearly full capacity under the listed BC assumptions. The surviving case is **many choices concentrated at the saturated contacts themselves**.
+* [CongestionMoments](CongestionMoments.md) gives an exact minimum square cost from the entire Hall profile. [ScaleOptimization](ScaleOptimization.md) retains the logarithmic guard and distinguishes auxiliary completeness from eligibility of every cycle. [CongestionObstructions](CongestionObstructions.md) records the negative controls.
+* The priority is a physical obstruction to serving many adjustable supports at **one fixed pair** of actual contacts, even when their approaches can share vertices. A cardinality bound on a putative matching inferred from h itself cannot close the proof.
+
+## Original radial dashboard
 
 | Question | Current answer |
 |---|---|

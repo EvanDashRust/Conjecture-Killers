@@ -1,0 +1,4 @@
+Deterministic high-band closure geometry controls, Jan 2 2027 UTC.
+Run: node check_pass871.js
+{"fixtures":160,"foldChecks":1376,"closureChecks":31318,"segments":114719,"dyadicChecks":2521,"degreeChecks":5570}
+Finite geometry checks only; no assertion of minimum-counterexample realizability.

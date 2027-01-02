@@ -1,0 +1,2 @@
+Witness splice controls 64; actual simple arc replacements 256; edge-growth ledgers 14800
+All controls passed. Short-rank and bounded private inputs remain conditional.

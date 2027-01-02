@@ -176,3 +176,7 @@ Run `python -B check_ordinary_volume.py` for connected atlas graphs of orders fo
 ## Equality in the path payment
 
 Run `python -B check_two_branch_length.py` for 21,844 ordered loss lists of lengths one through seven with each extra loss zero through three, 105 sampled runs around dyadic thresholds with 43,816 exact price reflections and 136 uncovered windows, and 722 stopping thresholds in 240 adaptive decision trees. Every lost window was near an interruption. [Receipt](check_two_branch_length.txt). These finite checks exercise the arithmetic and bit count only.
+
+## Arm supports
+
+Run `python -B check_common_arm_intervals.py` for eight synthetic three-level trees of private paths. It checks 5,824 individual common lengths by actual simple paths and 4,608 deletion sets on the trees, along with 23,437 successive exact integer sumsets for the interval bootstrap. [Receipt](check_common_arm_intervals.txt). These tests do not assert that the example arms are full ordinary bodies.

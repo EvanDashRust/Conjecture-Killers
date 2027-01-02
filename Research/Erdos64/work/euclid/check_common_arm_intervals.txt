@@ -1,0 +1,1 @@
+[('common paths', 5824), ('full sums', 23437), ('tree deletions', 4608)]

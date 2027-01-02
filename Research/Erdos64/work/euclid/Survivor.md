@@ -102,3 +102,7 @@ In the remaining near-equality case [OrdinaryVolume](OrdinaryVolume.md) gives on
 ## The constant on the uniform inputs
 
 [TwoBranchLength](TwoBranchLength.md) leaves \(L\ge(2+\eta)\log_2^2(n/s)\) eventually with \(\eta>0\), unevaluated. Comparability to the squared logarithm is still possible at a larger coefficient. No lower bound on the density of plain decisions in **every** short window follows in that range.
+
+## A common interval on the smaller supports
+
+[CommonArmIntervals](CommonArmIntervals.md) supplies an exponential family at the square-root scale with a single true interval from sublinear cost up to \(cL\). It is contained within a body of circumference \(O(\sqrt L)\). For a pair of selected terminals the set of sites needed for all the stored lengths is \(O(L)\), so every short return has to intersect that support internally or share an edge.

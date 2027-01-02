@@ -2,6 +2,8 @@
 
 2 January 2027 UTC. **Open.** This archive tests simultaneous physical compatibility for Erdős–Gyárfás. All constants and strict comparisons are local to their stated domains.
 
+**Common lengths for many actual pairs.** Under the near-equality assumptions [CommonArmIntervals](CommonArmIntervals.md) gives \(k\ge\exp(c\sqrt L)\) disjoint regions with one interval \([o(L),cL]\) of path lengths between any two of them. Their selected terminals are served on \(O(kL)\) sites. After d arbitrary vertex losses, all surviving prices persist within at most \(2d+1\) groups, discarding at most d regions. The construction does not give an independent return.
+
 **The leading constant.** [TwoBranchLength](TwoBranchLength.md) gives \(L\ge(2+\eta)\log_2^2(n/|S|)\) eventually for some fixed \(\eta>0\) on the specified uniform inputs. A join of paths from two children gives the factor two. Equality would make a single real price force a linear number of choices on too many possible descents. This threshold and the extra gain are unevaluated.
 
 **A single large ordinary body.** [OrdinaryVolume](OrdinaryVolume.md) conditionally gives \(n\le |S|F\exp(o(\sqrt L))\), with F the order of the largest ordinary body retaining every original open incidence outside S, floored at two. In particular the longest path off S grows faster than \(\ln^2(n/|S|)\) in a 3-connected host retaining every star outside S. In an actual rigid opening of terminal maximum p, the logical order has logarithm \(o(\sqrt p)\).

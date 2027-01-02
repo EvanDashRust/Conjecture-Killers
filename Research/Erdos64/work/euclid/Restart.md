@@ -2,7 +2,9 @@
 
 Branch `research/erdos64-euclid-straitjacket`. Work only in this directory. Latest audited baseline and subsequent reads in [DependencyMap](DependencyMap.md). Refresh all seven remote refs without changing any collaborator's branch.
 
-**Current target.** [TwoBranchLength](TwoBranchLength.md) excludes even equality at two squared binary logarithms, conditionally. The long lines that still survive can have a fixed positive density of missing parallel decisions. Study power restrictions on these omitted sites, including arbitrary large opposing maxima. Distinguish a binary choice in a price band from any other plain step.
+**Current construction.** [CommonArmIntervals](CommonArmIntervals.md) gives long actual intervals with a small common support. Test a weighted count for arbitrary targets, with activation on either input to each ordinary occurrence. Compare Mabel root_targets at 06b8b41a. Keep any exterior cost in the starting price.
+
+**Constant.** [TwoBranchLength](TwoBranchLength.md) excludes even equality at two squared binary logarithms, conditionally. The long lines that still survive can have a fixed positive density of missing parallel decisions. Study power restrictions on these omitted sites, including arbitrary large opposing maxima. Distinguish a binary choice in a price band from any other plain step.
 
 **First audit.** Read [NoSharedTree](NoSharedTree.md), in particular the four-mark compression in §3 and the two switch calculations in §§4–5. The strictly advancing reference paths are in [SharedCrossings §3](SharedCrossings.md#3-the-two-paths-past-the-forks-advance-strictly-on-both-sides). The shared-contact alternative is excluded conditionally. [OrdinaryVolume](OrdinaryVolume.md) then isolates a full-star body of order at least \((n/|S|)^{1-o(1)}\) near equality. Its §3 gives a small logical opening cost. The two-branch estimate above uses that opening cost.
 

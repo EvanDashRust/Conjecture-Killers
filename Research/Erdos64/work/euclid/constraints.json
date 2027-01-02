@@ -2481,5 +2481,18 @@
     "selection": "Count all records after fixing exit data and bit length",
     "simultaneity": "One z on each surviving prefix must be forced linearly often, z may vary with the line",
     "escape": "Positive proportion of irregular steps away from the limiting coefficient"
+  },
+  {
+    "id": "CommonArms",
+    "source": "CommonArmIntervals §§1–6",
+    "class": "C",
+    "object": "Near equality ln(n/s) ≥ λ√L in OrdinaryVolume",
+    "statement": "Exponential in √L many private bodies with all cross prices on one interval [o(L),cL], O(kL) sites for chosen ports",
+    "hypotheses_order": "λ fixed then band and rank, diagonal fixed run widths last",
+    "constants": "Unevaluated uniform price inputs",
+    "incidences": "Literal ordinary bodies, no loss at open sites",
+    "selection": "One path per price, all choices in each installed arm independent",
+    "simultaneity": "Same interval after d losses within ≤2d+1 classes, at most d discarded",
+    "escape": "A second path disjoint from those witnesses is missing"
   }
 ]

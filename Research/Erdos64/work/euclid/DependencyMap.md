@@ -231,3 +231,7 @@ The next seven-head read found [Vivian 8f2d00a06f72b7d6ca048aec261fbf387c5ffe1b]
 ## Volume at genuine two-contact pieces
 
 [OrdinaryVolume](OrdinaryVolume.md) uses NoSharedTree and the precise individual and simultaneous encodings in LocalBlockCount, SquareLog, JointBlockCount and RelativeSquareLog. For the logical scale only the path cover in PriceAccess §2 is needed. The cover is the ten cycles retaining each path edge at least four times in [Locke](https://www.sciencedirect.com/science/article/pii/0095895682900363), with the marker given weight zero. The three-contact compression marks the actual exterior contacts explicitly. No bounded price assumption at an arbitrary initial cut is made.
+
+## Two long arms and one price
+
+[TwoBranchLength](TwoBranchLength.md) uses OrdinaryVolume, the actual free path of ForkVolume §3, the closure argument at the first fork in TwinMenus §2, and the ordinary inputs linear_terminal_unbounded, consecutive, spare_unit and vanishing_gaps at [Astra 4f1a319211d98f46e67c367a7af6d2ab3ade29e9](https://github.com/EvanDashRust/Conjecture-Killers/tree/4f1a319211d98f46e67c367a7af6d2ab3ade29e9/Research/Erdos64/work/astra63). Compare binary_midpoints §§2 and 5 there for counting a forced direction and the use of reflected windows. Here the price profile and near-full spacing follow from equality in the length cost, and we count all records for each fixed set of descent instructions, allowing exceptional exits.

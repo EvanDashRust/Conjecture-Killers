@@ -2468,5 +2468,18 @@
     "selection": "One fixed logical completion",
     "simultaneity": "Compatible with separate large physical slots",
     "escape": "No price estimate from physical free paths hidden inside single links"
+  },
+  {
+    "id": "TwoBranch",
+    "source": "TwoBranchLength §§1–6",
+    "class": "C",
+    "object": "Physical X with losses in S, n/s growing, L maximal path off S",
+    "statement": "L ≥ (2+η) log₂²(n/s) eventually for fixed η>0",
+    "hypotheses_order": "OrdinaryVolume plus ordinary uniform gap, count, run and spare unit assumptions",
+    "constants": "η and threshold unevaluated",
+    "incidences": "Both children off S before joining, endpoints selected by the actual join",
+    "selection": "Count all records after fixing exit data and bit length",
+    "simultaneity": "One z on each surviving prefix must be forced linearly often, z may vary with the line",
+    "escape": "Positive proportion of irregular steps away from the limiting coefficient"
   }
 ]

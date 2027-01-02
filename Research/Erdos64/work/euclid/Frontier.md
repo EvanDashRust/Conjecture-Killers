@@ -2,6 +2,8 @@
 
 2 January 2027 UTC. **Open.** This archive tests simultaneous physical compatibility for Erdős–Gyárfás. All constants and strict comparisons are local to their stated domains.
 
+**The leading constant.** [TwoBranchLength](TwoBranchLength.md) gives \(L\ge(2+\eta)\log_2^2(n/|S|)\) eventually for some fixed \(\eta>0\) on the specified uniform inputs. A join of paths from two children gives the factor two. Equality would make a single real price force a linear number of choices on too many possible descents. This threshold and the extra gain are unevaluated.
+
 **A single large ordinary body.** [OrdinaryVolume](OrdinaryVolume.md) conditionally gives \(n\le |S|F\exp(o(\sqrt L))\), with F the order of the largest ordinary body retaining every original open incidence outside S, floored at two. In particular the longest path off S grows faster than \(\ln^2(n/|S|)\) in a 3-connected host retaining every star outside S. In an actual rigid opening of terminal maximum p, the logical order has logarithm \(o(\sqrt p)\).
 
 **The shared-contact tree is excluded on stated inputs.** [NoSharedTree](NoSharedTree.md) and [SharedCrossings](SharedCrossings.md) give a conditional contradiction in the marked alternative of NarrowForks. A single path down the tree has competing crossings with many distinct prices. Exactly two short arms at the shared vertex close cycles using arbitrary subsets of disjoint pairs of those crossings. One fixed interval then suffices to reach a power of two. The ordinary alternative has no such return. The proof retains the explicit signed, cheap-run and fixed marked-slot hypotheses.

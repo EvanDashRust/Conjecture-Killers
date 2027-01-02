@@ -203,5 +203,6 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | NoSharedTree | C | NoSharedTree §§1–6 | No common return in ordinary tree, faster free paths |
 | OrdinaryVolume | C | OrdinaryVolume §§1–5 | No bound when F itself has nearly all the order |
 | RigidVolume | C | OrdinaryVolume §3 | No price estimate from physical free paths hidden inside single links |
+| TwoBranch | C | TwoBranchLength §§1–6 | Positive proportion of irregular steps away from the limiting coefficient |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

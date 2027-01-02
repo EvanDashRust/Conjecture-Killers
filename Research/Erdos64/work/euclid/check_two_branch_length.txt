@@ -1,0 +1,1 @@
+[('adaptive trees', 240), ('exact reflections', 43816), ('forced thresholds', 722), ('monotone profiles', 21844), ('runs', 105), ('uncovered', 136)]

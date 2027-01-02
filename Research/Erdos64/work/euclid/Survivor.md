@@ -98,3 +98,7 @@ Under all of [NoSharedTree §1](NoSharedTree.md#1-scope-and-order-of-constants),
 ## Retaining the original stars
 
 In the remaining near-equality case [OrdinaryVolume](OrdinaryVolume.md) gives one literal ordinary body of order at least \((n/s)^{1-o(1)}\), with all nonport stars intact in X and avoiding S. This is simultaneous with an arbitrary initial cut containing all low sites. The body may depend on S.
+
+## The constant on the uniform inputs
+
+[TwoBranchLength](TwoBranchLength.md) leaves \(L\ge(2+\eta)\log_2^2(n/s)\) eventually with \(\eta>0\), unevaluated. Comparability to the squared logarithm is still possible at a larger coefficient. No lower bound on the density of plain decisions in **every** short window follows in that range.

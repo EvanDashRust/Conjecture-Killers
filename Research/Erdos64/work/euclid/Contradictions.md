@@ -102,3 +102,7 @@ Under the finite comparison in [SquareLog](SquareLog.md) a family with maximum s
 ## An actual separator is necessary at near equality
 
 [OrdinaryVolume](OrdinaryVolume.md) rules out every sequence with \(\ln(n/s)\gtrsim\sqrt L\) in which the full two-port bodies outside the cut all have order at most \((n/s)^{1-\sigma}\) for some fixed \(\sigma>0\), on the NoSharedTree inputs. In particular it rules out the regime in a simple 3-connected completion with all open stars retained.
+
+## Saturating the two-arm payment
+
+On the hypotheses of [TwoBranchLength](TwoBranchLength.md) a sequence with \(n/s\to\infty\) and \(L\le(2+o(1))\log_2^2(n/s)\) is impossible. The two actual branches used for the factor two are separate from the later descent on the cheaper branch. That descent counts the same terminal price at a linear number of earlier positions on each retained record.

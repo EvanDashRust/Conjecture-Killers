@@ -1,0 +1,1 @@
+{"fixtures":96,"removals":816,"poles":816,"pairs":3632,"folds":3632,"cycles":2880}

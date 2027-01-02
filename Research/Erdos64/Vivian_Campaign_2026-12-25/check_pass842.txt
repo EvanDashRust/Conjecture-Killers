@@ -1,0 +1,1 @@
+{"packing":72890,"collisions":106902,"strips":6000,"through":19656,"deficit":6000,"quota":1677,"loops":265,"duplicate":55,"cycles":3}

@@ -209,3 +209,7 @@ Run `python -B check_trapped_product.py` for every incompatible pair across the 
 ## A finite residue table for all-level service
 
 Run `python -B check_full_phase.py` to verify the whole 128-symbol word, both 256-point sum covers, 12,420 ordered low-price center separations, 4,761 two-branch center tests, 32,631 opposite-color checks, 65 high targets and 262,144 rounding trials at the first grid size. [Receipt](check_full_phase.txt). The 179 equal-power controls use level distances through 30 and the proof extends that bound. This certificate is arithmetic. The large graph is specified recursively in FullPhase.
+
+## Exterior repair of the all-level example
+
+Run `python -B check_phase_repair.py` for 355 exact integer endpoint checks on 71 grid sizes, four full branching periods and 560 examples of the exterior distance and component bound. [Receipt](check_phase_repair.txt). This tests the arithmetic of (1) and (2) independently of graph generation.

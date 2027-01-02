@@ -110,3 +110,7 @@ On the hypotheses of [TwoBranchLength](TwoBranchLength.md) a sequence with \(n/s
 ## No compatible return at the selected product
 
 On the guarded assumptions of [TrappedProduct](TrappedProduct.md), no x,y path at any price in (1) of that note can be closed by a disjoint return through the ambient graph. Even altering the path realization does not change the contradiction at these prices. This excludes one possible method of turning the intervals into forbidden cycles. It does not exclude the graph itself.
+
+## Repairs of the explicit all-level example
+
+[PhaseRepair](PhaseRepair.md) excludes a dyadic-free induced extension to minimum degree three by \(n^{1-\epsilon}\) new vertices at any fixed positive \(\epsilon\) for sufficiently large members. The proof uses an interval of actual path lengths in the old graph. Allowing new edges between old vertices changes the problem.

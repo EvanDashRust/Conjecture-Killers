@@ -126,3 +126,7 @@ On the tight-regime inputs, TrappedProduct selects two large actual families wit
 ## All-level physical control
 
 FullPhase serves all unary levels in the stress test while retaining the binary obstruction and exact physical cycles. Like PhaseTree it is a Level 4 object. Its high-cost alternatives are built with many low sites, so it is outside the admissible ordinary class.
+
+## The number of fresh neighbors
+
+Any induced completion of the all-level family must pay nearly linearly many actual new neighbors in exponent and satisfy their pairwise distance lower bounds. Almost every pair in that underdegree family already admits an interval to a fixed fraction of the free path scale. Uniformly short cycle lengths persist. This gives a concrete example of the geometric issue in TrappedProduct.

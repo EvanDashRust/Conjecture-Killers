@@ -261,3 +261,7 @@ The next seven-head refresh gave [Vivian 946ca64db78b28046847ee7af143e0e316980ed
 ## Full unary service
 
 [FullPhase](FullPhase.md) uses only the explicit finite coloring table, series and parallel lifting and the fixed-length and five-cycle components of PhaseTree §2. It does not use the conjecture, a finite minimum test or an analytic comparison. The contrast with the full-degree case uses Astra spare_unit at 4f1a319211d98f46e67c367a7af6d2ab3ade29e9.
+
+## Repair cost
+
+[PhaseRepair](PhaseRepair.md) depends only on the explicit FullPhase network and elementary path concatenation and counting. The arguments parallel CommonArmIntervals without importing its uniform inputs. No order comparison is used.

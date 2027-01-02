@@ -2,6 +2,8 @@
 
 2 January 2027 UTC. **Open.** This archive tests simultaneous physical compatibility for Erdős–Gyárfás. All constants and strict comparisons are local to their stated domains.
 
+**Repair cost in the explicit family.** [PhaseRepair](PhaseRepair.md) proves that a dyadic-free induced extension of FullPhase to minimum degree three would require \(n^{1-o(1)}\) distinct new neighbors. They must remain far apart inside the added graph. This is a lower bound for a particular repair method. In the same example almost every pair has a common interval up to a positive fraction of the longest path length while every cycle is much shorter.
+
 **A genuine alternative at every intervening position.** [FullPhase](FullPhase.md) strengthens the Level 4 construction. All continuing moves now have two real leads. Every unary step has a full price list in its private alternative, with a power and its two preceding prices. The two competing lists at a binary split differ on 14 integers. The grid certificate is finite. The full family is analytical and remains underdegree inside the price generators.
 
 **A large family where no return can work.** In the guarded regime \(\ln t\gtrsim\sqrt L\), \(t=n/|S|\), [TrappedProduct](TrappedProduct.md) gives two sets of at least \(t^{1-o(1)}\) targets each. Every cross pair offers one common interval of width above \(2\log_2^2 t\). Every cycle in X through that pair is shorter than the interval's first price. This answers the return issue of Vivian 1013 on a specific large product. A compatible family elsewhere remains possible.

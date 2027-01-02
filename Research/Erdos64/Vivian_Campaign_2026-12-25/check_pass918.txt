@@ -1,0 +1,3 @@
+fixtures 160 ordinary degree checks 9179 high constraints 137 low constraints 1037
+labels saved (including skipped) 3349 cycle fixtures 2400 actual lifted incidences 17751
+PASS: finite coloring and incidence controls only; fixtures may contain dyadic cycles.

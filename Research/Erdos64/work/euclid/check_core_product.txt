@@ -1,0 +1,5 @@
+nonconsecutive [8, 8, 9] -2
+color_arrays 1298
+tail_cancellations 5678
+two_tree_lifts 320
+whole_label_lifts 56

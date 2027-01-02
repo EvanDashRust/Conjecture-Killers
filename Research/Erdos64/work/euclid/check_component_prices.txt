@@ -1,0 +1,10 @@
+tree 4 labels 6 maximum 5 pair cardinality 1
+tree 12 labels 14 maximum 13 pair cardinality 1
+tree 20 labels 22 maximum 21 pair cardinality 1
+arrays 816
+exits 62676
+guarded 681
+overlap 11738
+paid_components 1883
+paths 15599
+power_arms 12

@@ -1,0 +1,6 @@
+branches 1301
+ears 4419
+full_residuals 1609
+new_joints 700
+site_oracles 3484
+trims 3809

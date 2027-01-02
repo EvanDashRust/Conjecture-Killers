@@ -71,5 +71,14 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | FreePair | U | Euclid FreePair §§1–5 | not prescribed endpoints or prices |
 | TwoLists | U | Euclid TwoLists §§1–4 | endpoints may not be separator sites |
 | FreePairControls | V | Euclid check_free_pair, check_two_lists | no minimum hypothesis tested |
+| CoreProduct | U | Euclid CoreProduct §§1–4 | high incidence load at omitted labels |
+| SmallCore | C | Euclid CoreProduct §5 and M radial_uniform_all §1 | many possible contact labels |
+| ThirdLabel | F | Euclid ComponentPrices §§1–2, V833 | large arity or many trivial prices |
+| CheapComponents | F | M radial_return §§1–3 at f1e9df06 | large maxima at many labels |
+| PerPairSites | F | A SaturatedPairGeometry §3 at 5f5e579e | large max does not require large marker price |
+| ShiftedCount | F | Euclid ComponentPrices §§5–6 | intermediate label shifts inside a nonconsecutive pair |
+| SupportDamage | C | Euclid SupportDamage §§1–3, S all_boundary_names at 4f1a3192 | near-linear incidence at omitted vertices |
+| LinearShiftedCount | C | S linear_terminal_unbounded §1 at 4f1a3192, Euclid ComponentPrices §7 | square-root growth does not force consecutive lengths |
+| SupportChecks | V | Euclid check_component_prices, check_core_product and check_damage | no exponent extrapolation |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

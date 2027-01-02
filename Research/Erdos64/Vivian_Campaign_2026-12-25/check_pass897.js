@@ -1,0 +1,11 @@
+"use strict";
+const ck=(x,m)=>{if(!x)throw Error(m||"check")};function G(n){return Array.from({length:n},()=>new Set())}function add(g,a,b){ck(a!==b&&!g[a].has(b));g[a].add(b);g[b].add(a)}
+function paths(g,s,t){let out=new Set;function dfs(v,seen,l){if(v===t){out.add(l);return}for(let w of g[v])if(!seen.has(w)){seen.add(w);dfs(w,seen,l+1);seen.delete(w)}}dfs(s,new Set([s]),0);return [...out].sort((a,b)=>a-b)}
+function cyc(g){let out=new Set;for(let s=0;s<g.length;s++){function dfs(v,seen,l){for(let w of g[v])if(w===s&&l>=2)out.add(l+1);else if(w>s&&!seen.has(w)){seen.add(w);dfs(w,seen,l+1);seen.delete(w)}}dfs(s,new Set([s]),0)}return [...out].sort((a,b)=>a-b)}
+let fixtures=0,pathChecks=0,cycleChecks=0,chargeCases=0,contain=0;
+for(let k=1;k<=5;k++)for(let mask=0;mask<(1<<(k+1));mask++){let n=4*k+2,g=G(n),s=n-2,t=n-1,edges=[];for(let i=0;i<k;i++){let [a,b,x,y]=[4*i,4*i+1,4*i+2,4*i+3];for(let [u,v] of [[a,x],[a,y],[b,x],[b,y],[x,y]])add(g,u,v)}
+edges.push([s,0]);for(let i=0;i<k-1;i++)edges.push([4*i+1,4*(i+1)]);edges.push([4*(k-1)+1,t]);let parent=Array.from({length:n},(_,i)=>i);function root(i){while(parent[i]!==i)i=parent[i];return i}let f=0;for(let i=0;i<edges.length;i++){let [a,b]=edges[i];if(mask&(1<<i)){parent[root(a)]=root(b);f++}else add(g,a,b)}
+let labels=[...new Set(parent.map((_,i)=>root(i)))],id=v=>labels.indexOf(root(v)),h=G(labels.length);for(let u=0;u<n;u++)for(let v of g[u])if(u<v)add(h,id(u),id(v));ck(h.length===n-f);let P=paths(h,id(s),id(t)),expected=Array.from({length:k+1},(_,j)=>3*k+1+j-f);ck(JSON.stringify(P)===JSON.stringify(expected));pathChecks+=P.length;ck(JSON.stringify(cyc(h))===JSON.stringify([3,4]));cycleChecks++;fixtures++}
+for(let a=0;a<=20;a++)for(let b=0;b<=20;b++)for(let f=0;f<=Math.min(a,5);f++)for(let g=0;g<=Math.min(b,5);g++){let x=f+b,y=g+a,lo=Math.min(x,y),hi=Math.max(x,y);ck(lo>=f+g&&hi<=a+b&&hi-lo===Math.abs((a-f)-(b-g)));chargeCases++}
+for(let A=3;A<=30;A++)for(let B=2*A;B<=2*A+10;B++)for(let L=0;L<=A;L++)for(let U=L;U<=B+2;U++){let lo=Math.max(0,B-U),hi=Math.min(A-L,4);if(lo<=hi){for(let f=lo;f<=hi;f++)ck(A-f>=L&&B-f<=U);contain++}}
+console.log(JSON.stringify({fixtures,pathChecks,cycleChecks,chargeCases,contain,status:"PASS",scope:"real serial arm contraction, exact charge extrema and interval containment; no dyadic-free fixture premise"}));

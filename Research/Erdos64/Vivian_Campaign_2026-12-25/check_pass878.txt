@@ -1,0 +1,3 @@
+connected fixtures 1290, separated multi-hull fixtures 390, residual components 390, lifted pair minima 801
+reference incidence choices 41525, distinct-arm exterior pairs 55076
+PASS: actual multi-hull separation and two-reference bank inheritance

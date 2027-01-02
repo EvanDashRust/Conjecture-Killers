@@ -1,0 +1,1 @@
+{"cases":7214,"ears":165,"equalTies":98,"bareEars":92,"independentChecks":136864,"greedyChecks":128}

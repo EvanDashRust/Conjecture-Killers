@@ -1,0 +1,1 @@
+{"trees":208,"parts":208,"groups":388,"branches":839,"edges":4045,"pairChecks":14343,"large":101,"merges":25,"strict":208}

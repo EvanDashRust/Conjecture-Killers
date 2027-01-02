@@ -1,0 +1,13 @@
+bounded growth checks 9695
+earlier bands paid 9395
+fixed rank increases 353
+insufficient initial separation 12
+largest displacement separations 32363
+online displacement choices 4151
+protected middle checks 142
+rational exponent targets 9
+scale reversals 1393
+separated arm tests 132
+short connections ruled out by a smaller ear 292
+whole root payments 300
+PASS. Fixed scales, order of allowances, turns and exact prices.

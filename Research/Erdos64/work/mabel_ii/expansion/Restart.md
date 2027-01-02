@@ -4,6 +4,12 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## New primary route
+
+1. Read [all fixed powers](restart_power.md). Its first clause is a bound using the **actual codimension at a single cutoff**, prior to any rate estimate. Check [the displacement argument](restart_spacing.md) at the largest scale after two branches diverge. Only the access prefixes have to be separated. The full tails are never added to the common parity test.
+2. Check [the earlier-band budget](restart_budget.md) at both price queries, in particular when a later ear is longer than the last one. The [controls](restart_check.txt) include both outcomes. A simpler intermediate case is [one reset](ear_power.md) with [the fixed middle](ear_restart.md) and [two scales](ear_price_budget.md).
+3. Follow [the bounded difference argument](price_difference_seed.md) for the capped use of short powers, packets, repeated interval amplification, and the aggregate transfer below. For the new rate start at the girth inequality with exponent one as in [§3](restart_power.md#3-a-hierarchy-of-rank-bounds-with-a-direct-start). Keep all exponents fixed before the order limit. Do not assume the constants have a uniform bound in those parameters.
+
 ## First check the latest receiver branch
 
 Read [the single lost joint reduction](leviathan_mixed_block.md) with [its controls](leviathan_mixed_check.py). In an actual label subproblem retain every true incidence from the chosen open sites, including those at a restored parent articulation. Use the [unrestricted label-count version](leviathan_pair_detour.md), then [the two low approaches at each pair](leviathan_high_band.md) and [all-contact inheritance](leviathan_all_contacts.md). Test the joint widths with [these finite controls](leviathan_high_check.txt). The remaining high-ratio alternative must also occur among high prices at a suitable saturation scale.

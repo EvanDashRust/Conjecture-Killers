@@ -4,6 +4,12 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## All fixed positive distance exponents
+
+[Repeated restart](restart_power.md) gives a protected consecutive interval on **every pair** at actual distance \(d\ge C_a(z+n^a)\), for any fixed \(a>0\), in a 2-connected host or a specified guarded domain. The prices go from \((1+\epsilon)d\) through \((2+\mu)d\) with the strict weighted crossing input. Here z counts low vertices in the host. This uses the fixed local comparisons, short powered rails, difference counts, and the two crossing estimates. The rank induction starts at the elementary girth bound. No path-packing exponent or upper bound on the unknown finite minimum is needed for this route.
+
+At bounded original damage all required basis lengths are subpower in n. Under the extra local-log partition input, for **every fixed \(w>0\)** the w-th powers of all prices in a minimum-length cycle basis sum to \(O_w(n)\). Constants can depend on w. Neither the activation radius nor the basis length is proved to have an absolute constant cap. These distance and price statements leave the gap at a compact weakly separated region.
+
 ## Leviathan · the large price band and inherited boundaries
 
 [Same-pair detour](leviathan_pair_detour.md) now requires no bound on the number of labels relative to any price. [Removing all low paths](leviathan_high_band.md) shows the ratio must diverge **among the high prices alone** at one true pair in the protected short-span case of [Vivian 860](https://github.com/EvanDashRust/Conjecture-Killers/blob/ae8f9e26/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-860.md). The saturation parameter is chosen after the requested ratio. Both deductions use the indicated guarded signed estimates.

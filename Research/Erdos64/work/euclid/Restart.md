@@ -2,7 +2,9 @@
 
 Branch `research/erdos64-euclid-straitjacket`. Work only in this directory. Latest audited baseline and subsequent reads in [DependencyMap](DependencyMap.md). Refresh all seven remote refs without changing any collaborator's branch.
 
-**Newest step.** Read Mabel four_landings, shared_damaged_paths and radial_path_volume at 65f2c3b9. We need a lower bound, even in a small region with few low sites at its own order. [RigidReset](RigidReset.md) is the independent extension at the true exterior order. [PunctureLinkage](PunctureLinkage.md) and [PricedProduct](PricedProduct.md) use a different proof tree from the new subpower theorem.
+**Newest step.** Audit [SquareLog](SquareLog.md) using [LocalBlockCount](LocalBlockCount.md) and [ForkVolume](ForkVolume.md). The steps giving a new lower bound charge only neighbors of one internal vertex, omit the projected power-path hitting set, and handle an occupied leaf at a parallel step with no leads. Mabel dbebc1a1 has the concurrent sibling argument, a relative order estimate and the new three-path, fan and measured-block results. Next target is a linear loss factor at arbitrary initial cuts, or a strict gain beyond the squared logarithm.
+
+**Previous step.** Read Mabel four_landings, shared_damaged_paths and radial_path_volume at 65f2c3b9. We need a lower bound, even in a small region with few low sites at its own order. [RigidReset](RigidReset.md) is the independent extension at the true exterior order. [PunctureLinkage](PunctureLinkage.md) and [PricedProduct](PricedProduct.md) use a different proof tree from the new subpower theorem.
 
 **Two covers.** Start at [MeshCover](MeshCover.md), [BoundaryBall](BoundaryBall.md), [AngularTransfer](AngularTransfer.md) and [ChordOrders](ChordOrders.md). Check every use of a low count, ambient bisection and proper piece in the locality argument, especially the far end of the initial edge test. V1002 takes the remaining renewal issue to unbounded rigid openings. Investigate how the mesh acts on an exterior crossing and how many bin pairs are actually needed.
 

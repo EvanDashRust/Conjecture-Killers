@@ -1,0 +1,2 @@
+Dyadic-free connected atlas orders 4 to 7. All cuts through 3. Synthetic unled forks and charges.
+[('blocks', 926), ('low-incidence levels', 28800), ('occupied series transitions', 16384), ('off-block hits', 213), ('successful induced folds', 6448)]

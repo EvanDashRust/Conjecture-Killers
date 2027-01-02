@@ -83,3 +83,7 @@ In [ChordOrders](ChordOrders.md) a complete graph of six detours between four bi
 ## A lower congestion bound remains a lower bound
 
 [PricedProduct](PricedProduct.md) brings the full compatible product into the shorter radius without relying on a universal short-path conclusion. It does not prove the desired strict moment inequality. On the newer four-round inputs even eliminating every polynomial path in an entire minimum would still require proving a polynomial lower bound somewhere with controlled losses. A large number of incident choices need not give that length.
+
+## The wrong diameter in a volume test
+
+A free path through a 2-connected block can be much longer than its circumference. In [LocalBlockCount](LocalBlockCount.md) only a path between distinct neighbors of w is charged directly against the circumference. Outside branches may force many new bivalent sites after deletion. Restoring them in a test requires the actual S incidences. The clipping argument uses the count of those incidences after the hitting-set test, not a claim of low damage at every subproblem.

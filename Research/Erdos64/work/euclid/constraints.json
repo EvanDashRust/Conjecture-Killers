@@ -2312,5 +2312,44 @@
     "selection": "individual paths",
     "simultaneity": "all qualifying graphs at own order",
     "escape": "no control by a fixed path price irrespective of volume"
+  },
+  {
+    "id": "NeighborBudget",
+    "source": "LocalBlockCount §2",
+    "class": "U",
+    "object": "nonbridge block D after deleting s physical or logical sites, all assumptions of §1",
+    "statement": "ln(2+ΔD) ≪ H+√(cH), c internal logical circumference and H=ln(2+s+L+ln(2+B))",
+    "hypotheses_order": "all cut counts (1), real slots through B, order through 2N, logical path through L",
+    "constants": "absolute at fixed component coefficient",
+    "incidences": "all applicable real stars restored in each heavy test",
+    "selection": "one chosen vertex, root a neighbor",
+    "simultaneity": "all accumulated extensions can reach a still active neighbor",
+    "escape": "other degree at the vertex uncontrolled"
+  },
+  {
+    "id": "LocalBlock",
+    "source": "LocalBlockCount §§1–7",
+    "class": "U",
+    "object": "same D",
+    "statement": "ln(2+|D|) ≪ √L+(H+√(cH))ln²(2L)",
+    "hypotheses_order": "same §1 assumptions then simultaneous hitting, strict ordinary comparison and skeleton degree",
+    "constants": "finite absolute at fixed component coefficient",
+    "incidences": "includes true contacts to S, avoids marked supports, respects occupied pole",
+    "selection": "one descending path code per node",
+    "simultaneity": "at most two separately paid segments on that descent",
+    "escape": "binary degree choices may cost √L"
+  },
+  {
+    "id": "SquareLog",
+    "source": "SquareLog §§1–4",
+    "class": "U",
+    "object": "simple dyadic-free X through 2N with S covering all original lows",
+    "statement": "n ≤ exp(C_A √L) whenever 1≤|S|≤L^A and L≥3 bounds all path lengths in X−S",
+    "hypotheses_order": "fixed A, strict comparison, finite applied structural theorems",
+    "constants": "C_A independent of N or order",
+    "incidences": "restore one joint and at most two other sites at light sides",
+    "selection": "lower length on some path off S",
+    "simultaneity": "uniform for every qualifying cut, no simultaneous packing claimed",
+    "escape": "lower remains polylogarithmic"
   }
 ]

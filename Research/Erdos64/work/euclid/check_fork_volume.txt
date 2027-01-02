@@ -1,0 +1,2 @@
+Cubic-ended markers, all joint-traversal failures, both choices and both entries.
+[('decoded', 25449), ('incompatible', 277), ('markers', 136), ('nontrivial source', 564), ('physical orientations', 2256), ('singleton source', 544)]

@@ -78,3 +78,7 @@ In the guarded domain of [BoundaryBall](BoundaryBall.md) every h-site puncture i
 ## New restriction on the whole minimum
 
 Using Mabel 65f2c3b9 with the complete extra four-round hypotheses, the longest path L obeys \(\ln^{3/2}n/\sqrt{\ln\ln n}\ll L\le n^{o(1)}\). A polynomial path in a smaller two-connected physical graph of order v within the comparison and with \(v^{o(1)}\) actual losses is also excluded. The product in [PricedProduct](PricedProduct.md) can have many markers at very few lengths. Its price upper bound is automatic on this stronger branch, while its short-radius argument with fewer premises remains separate.
+
+## Squared-logarithm corridor
+
+The logarithmic lower bound above is superseded at both minima by [SquareLog](SquareLog.md). A family satisfying all the separate lower and upper inputs has \(c\ln^2(2+n)\le L\le n^{o(1)}\). For every fixed A one can demand such a lower length after avoiding any \(\ln^A(2+n)\) specified sites, with a coefficient depending on A. This is a lower bound on some physical path, independent of whether it realizes a high terminal price at any specified pair.

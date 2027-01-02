@@ -82,3 +82,7 @@ At a strict ordinary two-pole root with growing maximum p, the confinement of ev
 ## Renewal failure at an unbounded atom
 
 [RigidReset](RigidReset.md) excludes failure at the largest child with either a comparable raw price or an exterior of polynomial order in that price. A large amount of ordinary cost in a serial chain cannot be charged to the remaining exterior when the slot of that chain has been set aside. The common circuit, the fixed genuine remainder and the two different signed estimates are essential to ruling out such a charge.
+
+## No loss of an iterated logarithm at the minima
+
+Under the finite comparison in [SquareLog](SquareLog.md) a family with maximum simple path \(o(\ln^2(2+n))\) is impossible at either actual minimum or even off a prescribed polylogarithmic set. In the count within a puncture, it is the upper bound on the length of a path **to a remaining neighbor of one fixed vertex**, measured inside its block, that permits the first improvement over charging the entire free path. The other independent improvement uses a single family of disjoint failed S openings to make all later pole tests simultaneously.

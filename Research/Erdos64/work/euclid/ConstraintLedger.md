@@ -191,5 +191,8 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | PunctureLinkage | U | PunctureLinkage §§1–5 | growing rank |
 | PricedProduct | C | PricedProduct §§1–2 | congestion lower only |
 | SubpowerPath | C | M 65f2c3b9 shared_damaged_paths §1 | no control by a fixed path price irrespective of volume |
+| NeighborBudget | U | LocalBlockCount §2 | other degree at the vertex uncontrolled |
+| LocalBlock | U | LocalBlockCount §§1–7 | binary degree choices may cost √L |
+| SquareLog | U | SquareLog §§1–4 | lower remains polylogarithmic |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

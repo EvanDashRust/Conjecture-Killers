@@ -1,0 +1,3 @@
+High-ratio chain fixtures 16288; top-confined arithmetic cases 56; normal forms 56
+Two-rich-block spread checks 418000
+All arithmetic controls passed; extraction inputs remain conditional.

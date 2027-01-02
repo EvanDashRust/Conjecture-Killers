@@ -1,0 +1,1 @@
+{"partial":15125,"cap":3,"mixes":105,"cycles":184020,"lifts":184020,"singletons":22660,"closures":160}

@@ -110,3 +110,7 @@ In the remaining near-equality case [OrdinaryVolume](OrdinaryVolume.md) gives on
 ## Almost all targets
 
 On the hypotheses of TypicalPairs, when \(L=O(\log^2 n)\), all but \(n^{2-\sigma}\) unordered pairs admit a true consecutive interval of width at least \((2+\kappa)\log_2^2 n\). For a connected graph with subpower initial losses, the actual paths sit on \(O(L)\) sites per pair. Their common lower endpoint may depend on the diameter. Having an actual long path at many endpoints need not create a long cycle in their common supporting set.
+
+## Shortest versus available lengths
+
+On [CutBalls](CutBalls.md)'s inputs, near the squared-logarithm scale a connected graph with subpower low count has maximal degree \(n^{o(1)}\). With its additional interval hypotheses almost every pair has distance above \((2+\zeta)\log_2 n\) for some fixed \(\zeta>0\), as well as the separate squared-logarithm width in TypicalPairs. The two maxima concern different physical resources.

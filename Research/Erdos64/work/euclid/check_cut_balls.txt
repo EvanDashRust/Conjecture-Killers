@@ -1,0 +1,1 @@
+[('discarded starts', 127), ('nested pairs', 1023), ('piece lists', 7673), ('retained starts', 71767), ('sampled pieces', 560), ('uneven sums', 101)]

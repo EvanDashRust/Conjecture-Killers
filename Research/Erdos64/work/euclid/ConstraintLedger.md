@@ -207,5 +207,7 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | CommonArms | C | CommonArmIntervals §§1–6 | A second path disjoint from those witnesses is missing |
 | TypicalTargets | C | TypicalPairs §§1–5 | Price of approach to the selected body may be high |
 | TypicalPairs | C | TypicalPairs §6 | No compatible complementary path implied |
+| CutGrowth | C | CutBalls §§1–2 | Subpower degrees compatible with the condition |
+| CutDistance | C | CutBalls §§3–5 | Positive density of missing decisions |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

@@ -184,3 +184,7 @@ Run `python -B check_common_arm_intervals.py` for eight synthetic three-level tr
 ## Arbitrary targets
 
 Run `python -B check_typical_pairs.py` for 1,952 centroid selections, 18,832 actual joins of paths at independently chosen attachment ports on small synthetic bodies, 25,600 occurrence records, and 56 exact storage inequalities above both size thresholds. [Receipt](check_typical_pairs.txt). At \(C_\alpha=20,\ K=4\), \(K^4/H\) alone can be arbitrarily small while the reserve exceeds \(H/4\) positions. The program retains four such controls. The proof explicitly requires \(K^3\ge8C_\alpha\) as well. The samples have no comparison or cycle-avoidance qualification.
+
+## Cut distances
+
+Run `python -B check_cut_balls.py` for all 1,023 nested pole pairs in a synthetic binary tree with real leads, 7,673 short mass lists, 560 skewed reference segments with 71,767 retained starts and 127 misses, and 101 nonempty integer windows under the uneven sumset test. [Receipt](check_cut_balls.txt). The binary example tests distances only.

@@ -2520,5 +2520,31 @@
     "selection": "One small supporting graph per eligible pair",
     "simultaneity": "Location may be chosen jointly with small diameter",
     "escape": "No compatible complementary path implied"
+  },
+  {
+    "id": "CutGrowth",
+    "source": "CutBalls §§1–2",
+    "class": "C",
+    "object": "S covering all lows, X through 2N, cap L off S",
+    "statement": "Ball radius r about S has order at most |S|2^(r+o(√L))",
+    "hypotheses_order": "OrdinaryVolume uniform hypotheses, L growing, every radius",
+    "constants": "Depth paid at unit distance, index and logical costs subleading",
+    "incidences": "All original open stars and distinct nested cuts",
+    "selection": "All centers or initial loss sets separately",
+    "simultaneity": "No cap on degrees around S",
+    "escape": "Subpower degrees compatible with the condition"
+  },
+  {
+    "id": "CutDistance",
+    "source": "CutBalls §§3–5",
+    "class": "C",
+    "object": "Same physical setting at r≥α√L",
+    "statement": "Growth bound |S|2^((1−β)r), leading to typical distance above twice the binary log at L=O(log² n), subpower low count",
+    "hypotheses_order": "Fix α>0, use TwoBranchLength and the extra movement and fixed-width run inputs",
+    "constants": "β positive depending on α and inputs",
+    "incidences": "Actual true movements and slot prices",
+    "selection": "Select one low-interruption piece per line, fix price on each such line",
+    "simultaneity": "Uniform error account for all record choices",
+    "escape": "Positive density of missing decisions"
   }
 ]

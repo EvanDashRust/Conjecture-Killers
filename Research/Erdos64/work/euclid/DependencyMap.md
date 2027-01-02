@@ -245,3 +245,7 @@ The next seven-head read found [Vivian 8f2d00a06f72b7d6ca048aec261fbf387c5ffe1b]
 ## Typical pairs
 
 [TypicalPairs](TypicalPairs.md) combines the target-weighted variant of OrdinaryVolume with TwoBranchLength's bit count, and uses cheap_consecutive_prices at Astra 4f1a319211d98f46e67c367a7af6d2ab3ade29e9 for its small storage bound. The optional common-location conclusion at order N needs the at-most-N physical detour estimate of physical_detour_diverges there, retaining any equality qualifications separately. The counting argument itself does not use that form. Compare Mabel root_targets at 06b8b41ad981aba3e796f38aa5f754c6bfc968a2, which counts short maxima with wider scale flexibility and does not enter the proof.
+
+## Distance from an arbitrary cut
+
+[CutBalls](CutBalls.md) uses the weighted count of TypicalPairs §2. Its first estimate needs only OrdinaryVolume. The strict coefficient also uses TwoBranchLength and Astra ordinary_two_tracks, logical_mark_pass (arbitrary-child audit), uneven_sumsets, linear_consecutive and binary_midpoints §5, all at 4f1a319211d98f46e67c367a7af6d2ab3ade29e9. The physical two-track inputs are applied to genuine ordinary occurrences with real flanks. U prices are conditioned on using the actual child.

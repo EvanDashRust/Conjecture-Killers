@@ -2,6 +2,8 @@
 
 2 January 2027 UTC. **Open.** This archive tests simultaneous physical compatibility for Erdős–Gyárfás. All constants and strict comparisons are local to their stated domains.
 
+**Distances near the squared-logarithm bound.** [CutBalls](CutBalls.md) gives \(|B_r(S)|\le |S|\,2^{r+o(\sqrt L)}\) on the OrdinaryVolume inputs. Under additional uniform movement and run inputs the coefficient of r is strictly below one when \(r\gtrsim\sqrt L\). Thus near equality with subpower losses, the maximum degree is subpower and almost all shortest distances exceed twice the binary logarithm of n by a fixed factor.
+
 **Almost every pair in the near-equality regime.** [TypicalPairs](TypicalPairs.md) gives a conditional interval longer than \(2\log_2^2 n\) for all but \(n^{2-\sigma}\) pairs in a connected graph with subpower losses and \(L=O(\log^2 n)\). The same location works if its diameter is \(o(L)\). One set of at most \(22L+2\) sites supports all the constructed paths for each pair. A separate root estimate counts failures of interval width D at a fixed fraction of L.
 
 **Common lengths for many actual pairs.** Under the near-equality assumptions [CommonArmIntervals](CommonArmIntervals.md) gives \(k\ge\exp(c\sqrt L)\) disjoint regions with one interval \([o(L),cL]\) of path lengths between any two of them. Their selected terminals are served on \(O(kL)\) sites. After d arbitrary vertex losses, all surviving prices persist within at most \(2d+1\) groups, discarding at most d regions. The construction does not give an independent return.

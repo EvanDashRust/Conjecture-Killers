@@ -2,7 +2,9 @@
 
 Branch `research/erdos64-euclid-straitjacket`. Work only in this directory. Latest audited baseline and subsequent reads in [DependencyMap](DependencyMap.md). Refresh all seven remote refs without changing any collaborator's branch.
 
-**Latest result.** Audit [TypicalPairs](TypicalPairs.md) §§2–6. It counts weighted targets before choosing either endpoint, so the connector can use either terminal. The upper regime remains unrestricted. Examine the weighted count with targets near the deleted sites and genuine outside incidences.
+**Cut growth.** [CutBalls](CutBalls.md) gives the distance and maximum-degree consequences. Check the order of choosing a small permitted cost fraction, then cutting only at sufficiently large movements and selecting one remaining piece of low relative cost. The missing case is an actual positive density of positions without a binary choice.
+
+**Interval count.** Audit [TypicalPairs](TypicalPairs.md) §§2–6. It counts weighted targets before choosing either endpoint, so the connector can use either terminal. The upper regime remains unrestricted.
 
 **Interval construction.** [CommonArmIntervals](CommonArmIntervals.md) gives long actual intervals with a small common support. Compare Mabel root_targets at 06b8b41a. Keep any exterior cost in the starting price.
 

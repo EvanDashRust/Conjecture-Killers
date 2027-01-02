@@ -1,0 +1,6 @@
+even junction systems 1047
+four-jump paths 12870
+new spanning paths 2361
+positive savings 1992
+private two by two choices 1254
+two new arms at a hub 367

@@ -1,0 +1,1 @@
+{"fixtures":4496,"subfamilies":19584,"quotaTests":47664,"feasible":36617}

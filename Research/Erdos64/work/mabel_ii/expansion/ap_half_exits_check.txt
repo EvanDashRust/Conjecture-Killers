@@ -1,0 +1,3 @@
+image collisions, step divisors, corrections 1152 4992 119808
+label exclusion cases 280
+packing and hitting, strict differences 5457 1320

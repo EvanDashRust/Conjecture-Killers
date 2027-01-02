@@ -4,6 +4,20 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## A lower witness with forced damage and many disjoint returns at a turn
+
+In the [width selection with a circumference penalty](variation_pressure.md), at polynomial width w one can arrange the induced 2-connected lower witness with \(\alpha(X)u\ge w n^{-o(1)}\) and an actual cycle of size \(u n^{-o(1)}\), even after deleting half its bag size. Under the specified [all-scale path input](radial_uniform_all.md), every induced extension to \(v\le u^{1+\nu}\) sites then needs **both** of the following at the original cycle scale. At least
+\[
+                        u^{1-\nu(1-\delta)/\delta-o(1)}
+\]
+disjoint paths go from the cycle to its actual internal low sites. A separate family of that size goes to distinct exterior vertices, for the original minimum, when \(0\le\nu<\delta/(1-\delta)\). At subpower enlargement even a lower exponent below one half leaves too much damage for the little-o low-count test at any fixed positive exponent. This sharpens the obstacle at the selected scale. It does not prohibit another qualifying region.
+
+If \(w\ge(1+\Delta)n^\sigma\), [many connected punctures](expander_private_turns.md) now yield [disjoint open pieces across punctures](expander_separate_turns.md), with the inputs there. For some fixed \(b>0\) the resulting private neighbor count is at least \(u n^{2b-o(1)}\). This gives a power saving in u relative to n even when the degrees at the new receivers are unrestricted.
+
+Given the [strengthened activation guard](radial_turn_gcd.md) at a polynomial turn, a bounded descent yields [one terminal occurrence](ap_terminal.md) still at the original exponent. It allows [a fixed rank after arbitrary power-smaller site deletions](expander_ap_losses.md). On an exposed bare part of \(m=D^{1-o(1)}\) steps, with D the terminal price scale, [every power-smaller set of sites](ap_half_exits.md#5-some-of-the-labels-can-be-on-q) leaves at least \(0.32m\) distinct starts with a proper return at power-smaller price. A separate packing has \(D^{1-o(1)}\) vertex-disjoint returns, at this point with no simultaneous bound on their prices. The calculation uses [two populations of powers](ap_mixed_images.md) and [four shifts](expander_ap_images.md). None of the individual arithmetic alternatives is inserted at a repeated vertex of a simple cycle.
+
+The [fixed-gap upper bounds](#finite-order-scope-update), unrestricted lower of order \(1/n\) and finite-order qualifications below still stand. There is no unconditional vertex ceiling or effective upper number. In particular large actual degree, the possibility of subpower width, and the internal defect budget in a lower witness remain unresolved.
+
 ## A lower test with order controlled by circumference
 
 [The new routing theorem](variation_routing.md) is purely graph theoretic. In a 2-connected graph of circumference p, take a robust terminal count h at least a fixed positive power of p. This can be a constant times bag size \(1+\operatorname{tw}\). On one simple cycle there are \(\Omega(h)\) terminals for which **every** balanced demand has at least \(\lfloor h p^{-\epsilon}\rfloor\) disjoint paths of lengths through \(p^{1+\epsilon}/h\), for each fixed \(\epsilon>0\) at sufficiently large order. The proof prices a small rank and counts record advances on a larger linkage. A new [cycle selection with repeated marks](cycle_local_groups.md) keeps the effects of repetition local to ordered intervals.

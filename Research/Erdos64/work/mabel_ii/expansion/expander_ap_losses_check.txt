@@ -1,0 +1,3 @@
+pairs, lists, nontrivial losses 221 466 621
+support tests, pieces hit, recovered paths 23 69 897
+two-flank references, moves 100 200

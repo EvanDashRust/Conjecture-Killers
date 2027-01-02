@@ -1,0 +1,4 @@
+cycle-site losses restored 1037
+exposure exponents 9009
+strictly smaller cuts rejected 16760
+two physical cut tests 800

@@ -1,0 +1,3 @@
+Triple congruences and crossing contradictions (33760, 64974)
+Two-column least count and instances by arms {1: (2, 60), 2: (3, 1650), 3: (4, 27500), 4: (5, 309375)}
+Pair comparisons over candidate offsets 780000

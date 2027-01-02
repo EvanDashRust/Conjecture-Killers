@@ -332,6 +332,19 @@ cycle_local_groups_check PASS
 variation_routing_check PASS
 variation_lower_check PASS
 puncture_prices_check PASS
+expander_private_turns_check PASS
+radial_ap_check PASS
+expander_ap_losses_check PASS
+shared_clock_images_check PASS
+shared_clock_owner_check PASS
+shared_clock_service_check PASS
+shared_clock_straddlers_check PASS
+variation_pressure_check PASS
+ap_terminal_check PASS
+ap_half_exits_check PASS
+expander_ap_gallai_check PASS
+expander_ap_images_check PASS
+radial_ap_expander_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 336 failed 0
+Replays 349 failed 0

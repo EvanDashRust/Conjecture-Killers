@@ -1,0 +1,2 @@
+finite feasibility classes 24655 mixed 21521
+maximal paired density on tested cyclic sets 5/8

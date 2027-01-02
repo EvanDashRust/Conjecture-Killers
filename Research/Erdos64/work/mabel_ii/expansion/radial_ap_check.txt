@@ -1,0 +1,5 @@
+bounded step deficits / four-tip cancellations 317128 495
+split markers / same-label extremes / preserved rail links 16 4 296
+changing two approaches, arbitrary / increasing / decreasing landings 100 100 100
+first contact from the open side 12960
+strict margins under fixed tolerance 249

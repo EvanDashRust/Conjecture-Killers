@@ -1,0 +1,5 @@
+const assert=(x)=>{if(!x)throw Error("failed")};const pow=x=>x>=4&&(x&(x-1))===0;
+let models=0, pairs=0,gaps=0,grid=0;
+for(let P=256;P<=4096;P*=2){const low=Array.from({length:Math.floor(P/24)},(_,i)=>3*(i+1)),mid=Array.from({length:3*P/4-9*P/16+1},(_,i)=>9*P/16+i),A=[...low,...mid,P];let sums=new Set();for(let x of A)for(let y of A){sums.add(x+y);if(pow(x+y))assert(x===P&&y===P)}for(let d=3;d<=P/32;d+=3)for(let s of sums){assert(!pow(s+d));pairs++}for(let j=1;j<A.length;j++){let a=A[j-1],b=A[j],W=P-b;assert(P<=2*a+3*W);assert(8*P<=16*a+23*W+40);if(j===A.length-1)assert(3*a>2*P-192);gaps++}assert(A.filter(pow).length===1);models++}
+for(let k=1;k<=8;k++)for(let l=1;l<=12;l++)for(let q=0;q<=12;q++)for(let D=4;D<=256;D*=2){let u=l+k*q;if((D-2*l)%k)continue;let a=Math.max(1,(D-2*u)/k),b=(D-2*l)/k;if(b<a)continue;for(let d=a;d<=b;d++){let t=(D-k*d-2*l)/k;assert(t>=0&&t<=2*q);let x=Math.min(q,t),y=t-x;assert(x>=0&&y>=0&&x<=q&&y<=q&&2*l+k*(x+y+d)===D);grid++}}
+console.log(JSON.stringify({models,pairs,gaps,grid}));

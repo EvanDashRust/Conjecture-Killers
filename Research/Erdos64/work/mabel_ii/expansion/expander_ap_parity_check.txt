@@ -1,0 +1,3 @@
+first hits, antipodes, larger blocks 4973 121 65
+supplementary image matches 586
+equal length path pairs, hits, inversions 73600 73000 60100

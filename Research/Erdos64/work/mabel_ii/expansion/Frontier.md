@@ -4,6 +4,19 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## A physical interval from long paths and a new requirement at every star branch
+
+[The path-section theorem](path_sections.md#5-the-full-interval-theorem) gives an absolute constant C under the stated local inputs. In a connected dyadic-free physical graph of order through \(2N\), with z sites of degree below three, for any fixed endpoints at distance d and maximum simple path length p, the menu contains
+\[
+         [d+C(c+z+1),\,p-C(c+z+1)]_{\mathbb Z},
+                     \qquad c=\max(3,\operatorname{circ}G).
+\]
+This handles a long tail ending inside a sequence of two-contact regions. One genuine changeover from a longest path to a shortest path pays for the two endpoint ranges. When \(p=O(c+z+1)\) this interval may be empty. [A related signed estimate](path_proper.md) allows arbitrarily many designated sites at mutual distance D. Charge only the low sites outside them. At strict order, one **proper** price menu between two of them has signed interval excess at least \(aD-\epsilon c-C_\epsilon(1+z)\), with a independent of \(\epsilon\). Internal visits to other designated sites are excluded in this version.
+
+I refreshed main through [Vivian 974](https://github.com/EvanDashRust/Conjecture-Killers/blob/b8b6c4ad/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-974.md). For the physical complete star of [967](https://github.com/EvanDashRust/Conjecture-Killers/blob/b8b6c4ad/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-967.md) at \(B\le(D-6)/3,\ D=m-a\to\infty\), [the new star theorem](path_star.md) forces a fixed multiple of the true maximum \(b_A\) of **each** other-label branch A in different original private arms. The same list has \(P_i/d_i\to\infty\) uniformly and vertex-disjoint cycles of length \(\Omega(P_i)\) wholly inside those arms. With [the fixed-power price inputs](path_signed_scale.md) each open order exceeds every fixed power of its own minimum \(d_i>D/3\) eventually. No bound on \(m/D\) or on the largest x-price is used. [Nested alternatives](path_spread.md) treat the case where \(b_A\) is much larger than D. This excludes the route where only an internal continuation pays the divergence in [973](https://github.com/EvanDashRust/Conjecture-Killers/blob/b8b6c4ad/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-973.md). Other costly-pair patterns, large genuine arm receivers and the first finite failure still remain.
+
+On the expansion front a [cubic-neighbor count](shared_cubic_load.md) places the cost of an expensive linkage on actual cubic neighbors. A [return packing without a narrow price guard](shared_cubic_return.md) is available under a separate sparsity condition on high receivers. At the earlier terminal occurrence, [the contact classification](radial_ap_start.md) and [owner bound](radial_ap_owner.md) remove arbitrary ordinary prices on most assignments, allowing remaining alignments and opposite-pole visits. [The nested pole comparison](expander_ap_chains.md) requires a product bound on label count and arm prices that is still missing for the full cut. The unrestricted expansion lower of order \(1/n\), the upper rates and their finite guards are unchanged. No absolute order ceiling follows.
+
 ## Circumference, actual cuts and the new packing exponent
 
 Under the separate inputs of [the circumference comparison](shared_linear_cycle.md), let p be the **physical** circumference at the ordinary minimum of order n. In the regime where all finite distances between originally subpower-close sites stay subpower after subpower deletions, the conclusion is now

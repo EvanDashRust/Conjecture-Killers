@@ -358,6 +358,19 @@ radial_ap_donors_check PASS
 shared_hierarchy_check PASS
 shared_advances_check PASS
 shared_linear_cycle_check PASS
+path_sections_check PASS
+path_receiver_check PASS
+radial_ap_start_check PASS
+expander_ap_poles_check PASS
+shared_cubic_load_check PASS
+shared_cubic_return_check PASS
+shared_positive_windows_check PASS
+shared_plain_donors_check PASS
+shared_plain_cycle_check PASS
+path_spread_check PASS
+shared_plain_tripods_check PASS
+shared_plain_alignment_check PASS
+expander_ap_parity_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 362 failed 0
+Replays 375 failed 0

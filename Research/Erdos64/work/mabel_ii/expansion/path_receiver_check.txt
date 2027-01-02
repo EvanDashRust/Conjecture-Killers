@@ -1,0 +1,9 @@
+actual cyclic arm choices 220
+bag selections 2400
+bridge and group charges 552
+choices over another marked joint 140
+dyadic closures 480
+minimal subproblems 89
+one-third endpoint checks 62708
+partner and order bounds 6000
+retained long strips 6114

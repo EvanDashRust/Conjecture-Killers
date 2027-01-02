@@ -1,0 +1,2 @@
+Changes, constituent cycles, assigned whole intervals (262, 429, 848)
+Finite density iteration depths 99

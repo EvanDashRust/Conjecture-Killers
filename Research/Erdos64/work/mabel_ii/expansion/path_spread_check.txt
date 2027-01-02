@@ -1,0 +1,7 @@
+band tops 5410
+branch margins 41745
+extreme pair spreads 1320
+independent switches on a cycle 1449
+interval extensions 3416
+no branching inside a band 148973
+scale margins 4172

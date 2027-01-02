@@ -1,0 +1,3 @@
+Short spans at interior sites 188244
+Density recursion margins 189
+Menu diameter and gcd comparisons 10000

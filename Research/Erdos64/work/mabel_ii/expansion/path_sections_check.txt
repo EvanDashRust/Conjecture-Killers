@@ -1,0 +1,14 @@
+actual turn choices 864
+all actual extensions 490
+biconnected changes 9
+both visits 2776
+common separator site 3112
+disconnected strip 11
+independent actual paths 2040
+large ladder changes 42
+long strips at every orientation 280
+moving interface inequalities 19200
+paired cuts 3514
+prefix to cheapest 391
+reserved interval additions 2600
+transitions 7416

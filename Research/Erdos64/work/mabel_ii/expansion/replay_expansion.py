@@ -92,7 +92,9 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "expander_private_turns_check","radial_ap_check","expander_ap_losses_check","shared_clock_images_check","shared_clock_owner_check","shared_clock_service_check","shared_clock_straddlers_check",
       "variation_pressure_check","ap_terminal_check","ap_half_exits_check","expander_ap_gallai_check","expander_ap_images_check","radial_ap_expander_check",
       "ap_mass_check","shared_rigid_marks_check","shared_body_width_check","shared_two_track_clock_check","shared_subpower_cycle_check","shared_ordinary_cycle_check",
-      "ap_panels_check","expander_ap_returns_check","expander_ap_free_check","radial_ap_donors_check","shared_hierarchy_check","shared_advances_check","shared_linear_cycle_check"]
+      "ap_panels_check","expander_ap_returns_check","expander_ap_free_check","radial_ap_donors_check","shared_hierarchy_check","shared_advances_check","shared_linear_cycle_check",
+      "path_sections_check","path_receiver_check","radial_ap_start_check","expander_ap_poles_check","shared_cubic_load_check","shared_cubic_return_check","shared_positive_windows_check","shared_plain_donors_check","shared_plain_cycle_check",
+      "path_spread_check","shared_plain_tripods_check","shared_plain_alignment_check","expander_ap_parity_check"]
 
 
 def run(script):

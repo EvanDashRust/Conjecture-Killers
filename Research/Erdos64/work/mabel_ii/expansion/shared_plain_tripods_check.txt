@@ -1,0 +1,3 @@
+Possible double-label records 1690
+Variable middle identities 29160
+Assignment and price margins 6

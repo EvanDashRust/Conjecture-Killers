@@ -1,0 +1,3 @@
+split fixtures 22, terminal paths 2178, clean 1844, dirty 334
+simple cycles 1248, crossing cycles 936, decomposed old cycles on dirty projected walks 334
+PASS: parity, exact shift, simple cycle projection and dirty path countercontrol

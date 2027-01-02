@@ -1,1 +1,1 @@
-[('dyadic endpoints', 355), ('external counts', 560), ('periods', 4)]
+[('dyadic endpoints', 355), ('external counts', 560), ('periods', 4), ('single-arm endpoints', 355), ('tree pairs', 40005)]

@@ -213,3 +213,5 @@ Run `python -B check_full_phase.py` to verify the whole 128-symbol word, both 25
 ## Exterior repair of the all-level example
 
 Run `python -B check_phase_repair.py` for 355 exact integer endpoint checks on 71 grid sizes, four full branching periods and 560 examples of the exterior distance and component bound. [Receipt](check_phase_repair.txt). This tests the arithmetic of (1) and (2) independently of graph generation.
+
+The same repair control now tests 355 single-arm endpoint values and 40,005 pairs of original bags across five tree-ball radii for the decomposition in RepairLocality.

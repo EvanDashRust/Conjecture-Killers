@@ -265,3 +265,7 @@ The next seven-head refresh gave [Vivian 946ca64db78b28046847ee7af143e0e316980ed
 ## Repair cost
 
 [PhaseRepair](PhaseRepair.md) depends only on the explicit FullPhase network and elementary path concatenation and counting. The arguments parallel CommonArmIntervals without importing its uniform inputs. No order comparison is used.
+
+## Unrestricted exterior distances for the model
+
+[RepairLocality](RepairLocality.md) uses the one-arm construction of PhaseRepair and elementary tree distances only. The latest seven-branch read found [V1014–1015 at cdf56fc3ef9250f6b9641ed1ca445a94b5489fd3](https://github.com/EvanDashRust/Conjecture-Killers/tree/cdf56fc3ef9250f6b9641ed1ca445a94b5489fd3/Research/Erdos64/Vivian_Campaign_2026-12-25) on eight attachments and the ordered exclusion of three-by-three owner rectangles at a maximum route. [Mabel 248d0f6122bfcedc7fc0d7dfe1a43649d13a2be3](https://github.com/EvanDashRust/Conjecture-Killers/blob/248d0f6122bfcedc7fc0d7dfe1a43649d13a2be3/Research/Erdos64/work/mabel_ii/expansion/spread_obstruction.md) selects a comparable-scale occurrence deficient in simultaneous spread for each compatible list, on the named uniform assumptions. These are new reference points, not inputs to the physical model. The five remaining heads are unchanged.

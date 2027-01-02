@@ -2,6 +2,8 @@
 
 2 January 2027 UTC. **Open.** This archive tests simultaneous physical compatibility for Erdős–Gyárfás. All constants and strict comparisons are local to their stated domains.
 
+**Even new edges between old vertices are localized.** [RepairLocality](RepairLocality.md) bounds distances in the original occurrence tree by 17,000 times the corresponding distances in **any** dyadic-free supergraph. Every possible old-site repair retains treewidth \(O(Q^{3/2})\) on the old vertices. The argument uses a single arm to a first entrance and applies to paths that repeatedly leave and reenter the original graph.
+
 **Repair cost in the explicit family.** [PhaseRepair](PhaseRepair.md) proves that a dyadic-free induced extension of FullPhase to minimum degree three would require \(n^{1-o(1)}\) distinct new neighbors. They must remain far apart inside the added graph. This is a lower bound for a particular repair method. In the same example almost every pair has a common interval up to a positive fraction of the longest path length while every cycle is much shorter.
 
 **A genuine alternative at every intervening position.** [FullPhase](FullPhase.md) strengthens the Level 4 construction. All continuing moves now have two real leads. Every unary step has a full price list in its private alternative, with a power and its two preceding prices. The two competing lists at a binary split differ on 14 integers. The grid certificate is finite. The full family is analytical and remains underdegree inside the price generators.

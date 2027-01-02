@@ -14,6 +14,12 @@ def checks():
         assert 8192*(w//16)==2*b
         assert 100*(6*b+6)*8300+404*q<=600*q
         assert 216*(q-4*b)>=200*q
+        assert 100*(3*b+3)*8500+303*q<=400*q
+        assert 308*(q-4*b)>=300*q
+        for j in [1,252*q-1,252*q,252*q+1,256*q]:
+            p=(256*q if j<=252*q else 512*q)-j
+            assert 4*q<=p<=300*q
+            cnt["single-arm endpoints"]+=1
         for j in [1,122*q-1,122*q,122*q+1,128*q]:
             p=(128*q if j<=122*q else 256*q)-j
             assert 6*q<=p<=200*q
@@ -44,6 +50,14 @@ def checks():
             assert all(not a&b for a,b in combinations(balls,2))
             assert n+(n-c)*r<=len(set().union(*balls))
             cnt["external counts"]+=1
+    T=nx.balanced_tree(2,6)
+    d=dict(nx.all_pairs_shortest_path_length(T))
+    for r in range(1,6):
+        balls={u:{v for v in T if d[u][v]<=r} for u in T}
+        assert all(nx.is_connected(T.subgraph(x)) for x in balls.values())
+        for a,b in combinations(T,2):
+            assert bool(balls[a]&balls[b])==(d[a][b]<=2*r)
+            cnt["tree pairs"]+=1
     print(sorted(cnt.items()))
 
 

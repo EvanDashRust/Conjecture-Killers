@@ -130,3 +130,5 @@ FullPhase serves all unary levels in the stress test while retaining the binary 
 ## The number of fresh neighbors
 
 Any induced completion of the all-level family must pay nearly linearly many actual new neighbors in exponent and satisfy their pairwise distance lower bounds. Almost every pair in that underdegree family already admits an interval to a fixed fraction of the free path scale. Uniformly short cycle lengths persist. This gives a concrete example of the geometric issue in TrappedProduct.
+
+For every dyadic-free supergraph of FullPhase even new edges joining two old sites must remain in bounded tree neighborhoods by RepairLocality. No condition that the old graph be induced is needed for this statement. Entirely local rewiring by adding edges remains open.

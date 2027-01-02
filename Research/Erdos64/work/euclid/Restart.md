@@ -4,6 +4,8 @@
 
 **Status.** Erdős #64 remains open. No absolute order bound, complete finite reduction or admissible counterexample. The archive separates finite comparisons from conditional statements. Keep the [ledger](ConstraintLedger.md), including the V804 guard, and the exact minimum and incidence conventions of [Survivor](Survivor.md).
 
+**Repair boundary.** [RepairLocality](RepairLocality.md) forces every added old-site edge to be local in the occurrence tree. The next target is a contradiction even with unrestricted repairs inside that radius. Recent V1014–1015 and Mabel spread_obstruction are indexed in DependencyMap.
+
 **Actual model.** Start with [PhaseTree](PhaseTree.md) and run its edge-only check. [FullPhase](FullPhase.md) gives a second family with genuine large alternatives at every unary position, a finite grid certificate and exact cycle avoidance. [PhaseRepair](PhaseRepair.md) rules out sparse new exterior hubs in an induced repair. Both families have too many bivalents. Attack new edges **inside** price generators, preserving each ordinary star. Test how the forced variation of replacement slots affects the two color classes. The equal-price hexagons cannot just be declared full.
 
 **Latest physical obstruction.** [TrappedProduct](TrappedProduct.md) §2 confines every ambient cycle through the chosen product of targets. The long arms at those sites cannot get a disjoint return, even after changing the selected price witnesses. Look for compatible products elsewhere. The conditional size argument uses [TypicalPairs](TypicalPairs.md), [TwoBranchLength](TwoBranchLength.md), [OrdinaryVolume](OrdinaryVolume.md) and [CutBalls](CutBalls.md). The larger subpower path regime remains unrestricted.

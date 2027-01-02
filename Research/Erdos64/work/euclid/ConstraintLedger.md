@@ -215,5 +215,6 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | TrappedProduct | C | TrappedProduct §§1,3–4 | Other compatible products can coexist |
 | FullPhase | U | FullPhase §§1–6 | Full degree at the generators is essential |
 | PhaseRepair | U | PhaseRepair §§1–3 | Does not treat internal added edges or changes to old regions |
+| RepairLocality | U | RepairLocality §§1–3 | Short-range completion still possible in this test |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

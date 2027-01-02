@@ -2624,5 +2624,18 @@
     "selection": "Any external path between distinct chosen low sites",
     "simultaneity": "Exactly one actual old path needed per external test",
     "escape": "Does not treat internal added edges or changes to old regions"
+  },
+  {
+    "id": "RepairLocality",
+    "source": "RepairLocality §§1–3",
+    "class": "U",
+    "object": "Any dyadic-free supergraph of the FullPhase example G",
+    "statement": "Tree distance of any two old sites ≤17000 times their distance in the extension. Old induced treewidth and degree O(Q^(3/2))",
+    "hypotheses_order": "Preserve every old edge, new sites and new old-site edges allowed",
+    "constants": "r=8500, tested cost through 256Q",
+    "incidences": "Only original G stars used to find first entrances",
+    "selection": "Split at all original visits, individual old arm per test",
+    "simultaneity": "All old site pairs, no degree assumption on the extension",
+    "escape": "Short-range completion still possible in this test"
   }
 ]

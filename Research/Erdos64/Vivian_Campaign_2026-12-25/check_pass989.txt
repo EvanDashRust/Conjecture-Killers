@@ -1,0 +1,3 @@
+Dyadic-free shallow-fold fixtures 24288; duplicate 21768; new power cycle 1776; clean 744
+Partial-fold fixture comparisons 72864
+All finite controls passed. Not true-minimum examples.

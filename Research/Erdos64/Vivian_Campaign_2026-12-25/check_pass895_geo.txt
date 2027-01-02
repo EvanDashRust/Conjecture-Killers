@@ -1,0 +1,1 @@
+{"fixtures":192,"local":6336,"full":4075264,"priceChecks":4075264,"status":"PASS","scope":"physical fused/split interface cycles; local spectra invariant under switch, full price increment exact"}

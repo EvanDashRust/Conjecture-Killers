@@ -1,0 +1,15 @@
+"use strict";
+const ck=(x,m)=>{if(!x)throw Error(m||"check")};function G(n){return Array.from({length:n},()=>new Set())}function add(g,a,b){ck(a!==b&&!g[a].has(b));g[a].add(b);g[b].add(a)}
+function clone(g){const h=G(g.length);for(let i=0;i<g.length;i++)for(const j of g[i])if(i<j)add(h,i,j);return h}
+function cycles(g){const out=[];for(let s=0;s<g.length;s++){function dfs(v,p,seen){for(const w of g[v])if(w===s&&p.length>=3&&p[1]<p.at(-1))out.push(p.slice());else if(w>s&&!seen.has(w)){seen.add(w);p.push(w);dfs(w,p,seen);p.pop();seen.delete(w)}}dfs(s,[s],new Set([s]))}return out}
+function groups(e){const n=e.length,k=e.reduce((a,b)=>a+b,0);if(k===0||n<3)return null;if(k%2)return [e.map((_,i)=>i)];if(n<6)return null;for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)for(let l=j+1;l<n;l++)if((e[i]+e[j]+e[l])%2){const a=[i,j,l],s=new Set(a);return [a,e.map((_,i)=>i).filter(x=>!s.has(x))]}throw Error("partition")}
+let parityPartitions=0;for(let q=6;q<=13;q++)for(let mask=1;mask<(1<<q);mask++){const e=Array.from({length:q},(_,i)=>(mask>>i)&1),p=groups(e);ck(p.every(a=>a.length>=3&&a.reduce((s,i)=>s+e[i],0)%2===1));parityPartitions++}
+let cases=0,cycleChecks=0,local=0,nonlocal=0,shortExcluded=0;
+for(let q of [3,4,5,6])for(let seed=0;seed<10;seed++){let lens=Array.from({length:q},(_,i)=>2+(seed+i*7)%3),n=2*q+lens.reduce((s,l)=>s+l-1,0)+4*q;let base=G(n),next=2*q;
+for(let i=0;i<q;i++){let p=2*i;for(let j=1;j<lens[i];j++){add(base,p,next);p=next++}add(base,p,2*i+1)}
+if(seed%2===0)for(let i=0;i<q-1;i++){let p=2*i+1;for(let j=0;j<3;j++){add(base,p,next);p=next++}add(base,p,2*(i+1))}
+const e=lens.map(l=>1-l%2),part=groups(e)||[lens.map((_,i)=>i)],h=clone(base),M=new Map(),groupOf=new Map;
+for(let gId=0;gId<part.length;gId++){let a=part[gId];for(let i=0;i<a.length;i++){let u=2*a[i],v=2*a[(i+1)%a.length]+1;add(h,u,v);M.set(u,v);M.set(v,u);groupOf.set(a[i],gId)}}
+for(let p of cycles(h)){let edges=p.map((x,i)=>M.get(x)===p[(i+1)%p.length]?i:-1).filter(i=>i>=0);if(!edges.length)continue;let segs=[];for(let i=0;i<edges.length;i++){let cur=(edges[i]+1)%p.length,end=edges[(i+1)%edges.length],start=cur,len=0;while(cur!==end){ck(M.get(p[cur])!==p[(cur+1)%p.length]);cur=(cur+1)%p.length;len++}segs.push([p[start],p[end],len])}
+if(segs.every(([a,b])=>(a>>1)===(b>>1))){local++;let gId=groupOf.get(segs[0][0]>>1);ck(edges.length===part[gId].length);ck(segs.every(([a,b])=>groupOf.get(a>>1)===gId));ck(p.length===edges.length+segs.reduce((s,a)=>s+a[2],0));if(groups(e))ck(p.length%2===1,"local parity");}else{nonlocal++;ck(segs.some(([a,b,l])=>(a>>1)!==(b>>1)&&l>=4));ck(p.length>=5);shortExcluded++}cycleChecks++}cases++}
+console.log(JSON.stringify({cases,cycleChecks,local,nonlocal,shortExcluded,parityPartitions,status:"PASS",scope:"physical repair matching controls and parity partitions; not dyadic-free minimum evidence"}));

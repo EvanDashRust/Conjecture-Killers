@@ -1,0 +1,8 @@
+{
+  "patterns": 22,
+  "cycles": 12,
+  "doubleTriangle": 10,
+  "signTests": 384,
+  "graphs": 74924,
+  "rectBoundTests": 74924
+}

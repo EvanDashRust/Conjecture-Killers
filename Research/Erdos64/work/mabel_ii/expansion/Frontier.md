@@ -4,6 +4,12 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## A lower bound on price freedom at a true physical distance
+
+In a 2-connected dyadic-free X of order \(v\le2N\) with z low sites, every actual pair at distance \(d\ge C(z+v^b)\), **for any fixed \(b>15/31\)**, has every integer price from \((1+\epsilon)d\) to \((2-\epsilon)d\), for each fixed \(\epsilon>0\) small enough. Under the additional [multiplicative physical comparison](../../astra63/weighted_damage.md#physical-conclusion) this goes **strictly above \(2d\)**. The [price count and amplification](cheap_seed.md) use only the trivial path estimate at this exponent, retaining the fixed local, marked and numerical comparison inputs. Constants depend on b and the tolerance. These are paths in both open endpoint balls, with [one actual pair across prescribed boundary incidences](protected_interval.md). An independent [weighted version](shared_weighted_spheres.md) retains more of the multiplicative margin. These are distance hypotheses. The transfer to a lower bound for the number of physical outside neighbors remains open.
+
+The [growing receiver cutoff](leviathan_exposure.md) gives a uniform fraction of positions of **every** shortest receiver path at which all nontrivial contact cuts in an attached component have available maximum above \(cd/\ln(2d)\). There is no width threshold for the exterior bank beyond the stated signed surplus. It improves the rate in [Vivian 854–855](https://github.com/EvanDashRust/Conjecture-Killers/blob/81942ede/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-855.md), with the damaged margin and ordinary price inputs. One owner with many contacts can still be used repeatedly.
+
 ## Through growing depth on the same physical vertices
 
 The [nested alternative](nested_lower.md) either returns one qualifying induced block or gives a hierarchy down to any sufficiently large threshold M. The [strongest ratio test](mass_terminals.md#2-lift-through-an-actual-block) excludes the first outcome at \(a=A>1/2\) under its additional dependencies. Choose \(0<\gamma<2a-1,\ 1/2<\nu<\mu<(a-\gamma)/(1-\gamma)\). Every retained child of a parent of order m has

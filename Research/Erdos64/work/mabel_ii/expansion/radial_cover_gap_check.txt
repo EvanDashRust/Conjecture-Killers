@@ -1,0 +1,6 @@
+actual arm options 510
+covered base edges 224367
+endpoint-color trims 62504
+residue checks 1002000
+trimmed global states 572
+All checks passed

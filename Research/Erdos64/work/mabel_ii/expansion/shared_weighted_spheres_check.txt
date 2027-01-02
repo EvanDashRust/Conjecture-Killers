@@ -1,0 +1,8 @@
+actual label lifts 1134
+exact weighted amplifications 24000
+first shortening before a distant hit 5563
+old crossings cut at a new label 10200
+opposite-end midpoint splices 437
+sharper slack budgets 6000
+two moved labels 630
+two-color open graphs 84

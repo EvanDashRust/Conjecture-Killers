@@ -4,6 +4,14 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## Price interpolation and Leviathan
+
+1. For a direct current application read [uniform exposure](leviathan_exposure.md). Compare [Vivian 850–856](https://github.com/EvanDashRust/Conjecture-Killers/tree/81942ede/Research/Erdos64/Vivian_Campaign_2026-12-25). The main open question at that scale is how many different expensive components own those contacts. At a shared station read [the entire narrow rail](shared_fair_core.md), [repeated poles](shared_fair_poles.md), [the pair count](shared_pair_sums.md), [the vine reduction](shared_vine_prefix.md) and [the two-arm consequence](shared_short_fan.md).
+2. For fixed-distance replacement read [the new seed](cheap_seed.md). Its lower count uses [small priced trees](cheap_tree_count.md), [branching](cheap_branches.md), [the geodesic start](cheap_geodesics.md), and [these controls](cheap_check.txt). The proportional gain uses [localizing bare bivalents](middle_spread.md), [a bounded rise](geodesic_rise.md), [the earlier seed interval](geodesic_interval.md) and [the damaged version](two_sphere_interval.md#2-starting-with-the-original-low-sites-still-charged).
+3. The [finite crossing proof](sphere_crossing.md) does not preserve the opposite ball automatically. See [the collar repair](two_sphere_interval.md) and [regression](interval_check.py). For smaller scales use [three children](expander_sphere_middle.md), [the centered-coordinate repair](expander_sphere_strict.md) and [the weighted endpoint alternative](shared_weighted_spheres.md). The positive excess needs the separate weighted slope. Only tile [protected intervals](protected_interval.md) when all overlaps and exterior costs are controlled.
+
+4. In each selected block there are [many new compulsory bivalents](expander_return_layers.md) through [simultaneous extensions](radial_contact_layers.md), with [additive metric repairs](radial_repair.md), [true two-path witnesses](radial_linkage.md) and [a sparse union of 2-connected subgraphs](radial_envelope.md). Those subgraphs need not be disjoint. [The high-damage obstruction](radial_cover_gap.md) checks why short pair coverage and independent changes without the original degree hypotheses still allow large top gaps.
+
 ## Hierarchy at genuine induced blocks
 
 1. Use [the nested proof](nested_lower.md) with [the single-step analysis](full_mass_lower.md). Verify the pooled small-block application in the actual minimum. [Finite checks](nested_check.txt). The inherited budget resets at every step or a lower certificate has already been returned. The stronger parameters use [terminal retention](mass_terminals.md).

@@ -1,0 +1,7 @@
+all cut maximum tests 2986
+entrance eccentricities 594
+ordered tree turns 248
+powered reversals 2609
+rational exponent checks 4949
+tree signatures 5006
+PASS. Tree, price, exposure and rate controls only.

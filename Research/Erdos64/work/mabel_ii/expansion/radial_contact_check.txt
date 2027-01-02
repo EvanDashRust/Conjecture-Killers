@@ -1,0 +1,9 @@
+2-connected seed enlargements 1114
+augmented two-edge tests 320
+connections after a deletion 4272
+cyclic metric repairs 150
+physical Steiner attachments 180
+prescribed attached edges 673
+simultaneous envelope ears 3872
+summed distortion tests 150
+All checks passed

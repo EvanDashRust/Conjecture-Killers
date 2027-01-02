@@ -142,6 +142,14 @@ nested_check PASS
 expander_cover_checks PASS
 radial_exterior_check PASS
 radial_banks_check PASS
+interval_check PASS
+cheap_check PASS
+expander_sphere_checks PASS
+radial_contact_check PASS
+radial_cover_gap_check PASS
+shared_fair_check PASS
+shared_short_fan_check PASS
+shared_weighted_spheres_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 146 failed 0
+Replays 154 failed 0

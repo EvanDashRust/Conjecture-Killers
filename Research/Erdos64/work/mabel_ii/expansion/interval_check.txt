@@ -1,0 +1,8 @@
+adjacent protected choices 4712
+collar arithmetic 3000
+opposite ball regression 1
+recombinations above cap 5704
+selected incidence projections 5435
+short collar joins 600
+unions at terminal caps 17688
+PASS. Rank, costs, path lengths and joins only.

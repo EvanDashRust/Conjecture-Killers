@@ -51,7 +51,9 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "inversion_check","expander_arm_checks","expander_foot_checks","expander_scale_checks",
       "full_mass_check","rail_revisit_check","radial_incidence_check","radial_joint_check",
       "shared_density_check","shared_five_check","shared_label_images_check","shared_whole_check",
-      "nested_check","expander_cover_checks","radial_exterior_check","radial_banks_check"]
+      "nested_check","expander_cover_checks","radial_exterior_check","radial_banks_check",
+      "interval_check","cheap_check","expander_sphere_checks","radial_contact_check",
+      "radial_cover_gap_check","shared_fair_check","shared_short_fan_check","shared_weighted_spheres_check"]
 
 
 def run(script):

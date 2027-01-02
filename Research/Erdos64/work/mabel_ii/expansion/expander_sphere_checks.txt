@@ -1,0 +1,3 @@
+Guarded trials {'changed hits': 490, 'two-hit tests': 575, 'third children': 384, 'nonempty middle trims': 180, 'opposite-ball failures without trim': 371, 'right caps': 264, 'active intrinsic cap': 60}
+Interval accounting {'reused middle': 35334, 'fixed crossing': 4666}
+Balanced levels {'paid slips': 3700, 'positive slack': 2544, 'half levels': 1438, 'open connectors': 252}

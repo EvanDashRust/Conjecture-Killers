@@ -1,0 +1,6 @@
+aligned remaining powers 33
+companion paths excluded 4225
+dyadic pair windows 1104
+open-ball paths kept 886
+self certifications 9967
+two-chain host tests 500

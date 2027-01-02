@@ -1,0 +1,13 @@
+actual powered fold openings 1767
+actual vines 2406
+backward access terminal paths 2656
+folded duplicates 57
+forward access terminal paths 64
+independent shortening lists 12659
+interior access extensions 16
+long weighted ladders 117
+nested actual zigzags 1386
+paired vine identities 1260
+positive vine lists 120
+progression budgets 1200
+simultaneous vine substitutions 18550

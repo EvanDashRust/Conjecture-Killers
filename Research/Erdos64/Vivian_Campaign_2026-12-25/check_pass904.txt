@@ -1,0 +1,1 @@
+{"cases":160,"checks":10332,"status":"PASS","scope":"actual finite menu fixed-unit lane interval and extrema costs; graph-level hypothesis supplied separately"}

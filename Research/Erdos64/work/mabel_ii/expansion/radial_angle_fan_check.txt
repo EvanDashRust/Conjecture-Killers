@@ -1,0 +1,2 @@
+PASS  compulsory site, target-preserving fan, off-joint separation
+trials=13840  fans=12836  proper-sites=2158  separate-pairs=998  signed-tripods=123904

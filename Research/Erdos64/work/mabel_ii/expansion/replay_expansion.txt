@@ -257,6 +257,21 @@ shared_far_reanchor_check PASS
 port_transition_check PASS
 radial_terminal_fan_check PASS
 shared_cell_count_check PASS
+angle_restart_check PASS
+port_induced_width_check PASS
+expander_ring_checks PASS
+radial_terminal_paths_check PASS
+shared_cell_count_global_check PASS
+shared_cell_transition_check PASS
+shared_port_return_check PASS
+shared_port_recursion_check PASS
+shared_port_weighted_check PASS
+angle_puncture_check PASS
+signed_halving_check PASS
+radial_angle_fan_check PASS
+shared_port_linear_check PASS
+shared_port_mixed_check PASS
+expander_port_pressure_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 261 failed 0
+Replays 276 failed 0

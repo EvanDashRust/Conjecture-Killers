@@ -1,0 +1,4 @@
+gcd reached by differences 8191
+small step on one compatible list 843
+stopped unions, allowing conflicts and repeats 81
+translation inequalities 41310

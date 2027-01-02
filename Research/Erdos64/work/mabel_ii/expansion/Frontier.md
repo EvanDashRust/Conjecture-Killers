@@ -4,6 +4,18 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## Overlapping cells and a finite descent at a long turn
+
+Three tests now handle different parts of the overlap problem.
+
+* For 2-connected **closed** cells let R bound the marks per cell including intersections and missing stars. Assume each order is at least a sufficiently large constant times \(1+R\). Let \(\Delta\) bound the degree within each block of the graph on cells linked by intersections or actual adjacency. At independent high sites [short metric bags and induced chains](port_induced_width.md) give a separator costing \(|S|+\Delta R^5 n^{o(1)}\), with S the different uncovered neighbors. Private interiors can be disconnected.
+* For 2-connected **private** regions with distinct feet at every exterior pair, [the weighted incidence estimate](shared_port_linear.md) costs \((R+|C|+|D_0|)n^{o(1)}\) on its size, loss and circumference hypotheses. C is the extra exterior cut, \(D_0\) covers interlabel edges and R bounds individual label counts. [The mixed estimate](shared_port_mixed.md) removes the circumference guard at a larger cost, still subpower if the individual label and low counts and both exterior charges are subpower. Label degrees are unrestricted.
+* Without either degree or private connectivity control, [the actual label graph](expander_port_pressure.md) charges short passages at their support width plus a cover of expensive pairs. Under its near-critical assumptions many real regions have long geodesics after genuine label deletions. The coverage, size and parent expansion conditions of these tests are substantive. The nested selection does not yet force the requisite comparison on a single scale.
+
+The [connected-label argument](angle_cluster.md) and [finite restart](angle_restart.md) apply to polynomially long geodesics between sites seeing a small connected deletion. At some possibly changed rail, still of length at least \(D^{1-\epsilon}\) for any fixed \(\epsilon>0\), almost all short adjustable approaches have to use genuine hanging pieces. A [disconnected omitted list](angle_puncture.md) is permitted at entry. A polynomial proper minimum d between externally connected labels of an open region with subpower label count forces one site to have at least \(d^{1-\eta}\) different neighbors inside that region at every fixed \(\eta>0\). The [interior contact test](radial_angle_fan.md) gives actual power arms under short two-sided access. A high power on an approach need not come from its final hanging piece.
+
+The [translation argument](signed_halving.md) excludes short signed relations across **all** surviving windows, even with repetitions in the obstruction test. Its cost for t terms is \(O(t\log(2+tM))\) windows at price cap M. With subpower label costs this gives one common divisor above any fixed threshold for local gains through \(D^{1/2-o(1)}\) on the cleaned rail. The graph realization still uses just one choice per window. Neither this nor the [long disjoint paths at growing modulus](radial_terminal_paths.md) closes the unrestricted vertex bound.
+
 ## Width, circumference and a separator with no common price scale
 
 **The new lower transfer.** In a 2-connected physical minimum with the strict numerical cutoff, let K be **any** genuine 2-connected subgraph, including one with many lost neighbors. Write \(w=1+\operatorname{tw}(K)\) and \(p=\operatorname{circ}(K)\). For **every fixed** B and every fixed \(\delta>0\),

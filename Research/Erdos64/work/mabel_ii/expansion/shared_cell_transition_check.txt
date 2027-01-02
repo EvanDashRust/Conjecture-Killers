@@ -1,0 +1,2 @@
+Minimum cycles and independent variations (160, 3328)
+Fixed-foot inequalities 20736 set-distance failure 1

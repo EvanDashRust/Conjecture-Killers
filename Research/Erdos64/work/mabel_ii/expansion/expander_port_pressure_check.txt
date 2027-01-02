@@ -1,0 +1,2 @@
+enlarged regions, groups, pairs; all bag cuts passed 152 367 518
+common-puncture turns 90

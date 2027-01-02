@@ -1,0 +1,5 @@
+forest fold rounds witnessed 800 353 353 1263
+ladder marker rounds 189
+proper triple cores 144
+window stages and actual independent insertions 3647 41368
+edit margins and powers ok

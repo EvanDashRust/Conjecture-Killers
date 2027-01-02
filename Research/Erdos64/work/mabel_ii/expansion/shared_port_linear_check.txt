@@ -1,0 +1,3 @@
+Roots tests, pairs and retained 33 35972 1659
+DFS trees and nontrivial bags 995 3986
+Weighted exponent budgets 315

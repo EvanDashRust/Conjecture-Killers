@@ -1,0 +1,7 @@
+arc and activation losses 900
+connected cell subtrees 2347
+induced paths returning to the bag 108
+longest illustrative path 37
+metric decompositions 142
+modeled adjacencies 17001
+one induced extension 2309

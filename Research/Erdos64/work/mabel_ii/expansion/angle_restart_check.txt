@@ -1,0 +1,6 @@
+actual closure prices with moving other contact 5000
+disjoint ball pairs 440
+exact depth and loss budgets 2401
+reserve placements 5000
+separate actual child balls 66
+two-difference choices 1000

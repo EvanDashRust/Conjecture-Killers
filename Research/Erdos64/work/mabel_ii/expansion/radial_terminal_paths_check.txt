@@ -1,0 +1,3 @@
+PASS  joint shortest transits, private reached sets, rooted paths
+fixtures=52  truncated-components=264  through-and-rooted=780
+PASS  signed visits=97056  rational power regimes=249

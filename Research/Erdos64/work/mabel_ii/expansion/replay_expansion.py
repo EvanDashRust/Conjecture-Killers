@@ -74,7 +74,9 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "cell_clip_check","width_cycle_check","expander_degree_check","radial_damage_check","radial_forest_damage_check","radial_shared_prices_check","radial_width_damage_check","radial_degree_width_check","shared_cell_diameter_check","shared_cell_portals_check","shared_metric_angles_check",
       "expander_damage_check","shared_cell_compact_check",
       "width_ladder_check","port_depth_check","expander_terminal_trial_check","radial_common_arms_check","shared_far_depth_check","shared_far_fold_check","shared_far_reanchor_check",
-      "port_transition_check","radial_terminal_fan_check","shared_cell_count_check"]
+      "port_transition_check","radial_terminal_fan_check","shared_cell_count_check",
+      "angle_restart_check","port_induced_width_check","expander_ring_checks","radial_terminal_paths_check","shared_cell_count_global_check","shared_cell_transition_check","shared_port_return_check","shared_port_recursion_check","shared_port_weighted_check",
+      "angle_puncture_check","signed_halving_check","radial_angle_fan_check","shared_port_linear_check","shared_port_mixed_check","expander_port_pressure_check"]
 
 
 def run(script):

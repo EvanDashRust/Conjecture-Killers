@@ -1,0 +1,4 @@
+disconnected clusters 54
+full stars and actual geodesic in block 4010
+off-block joint payments 181
+surviving segment checks 476

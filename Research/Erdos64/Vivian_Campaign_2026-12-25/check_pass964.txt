@@ -1,0 +1,1 @@
+{"fixtures":100,"prunes":100,"pathsChecked":200,"chains":500,"contain":330,"strict":330,"cyclesChecked":2000}

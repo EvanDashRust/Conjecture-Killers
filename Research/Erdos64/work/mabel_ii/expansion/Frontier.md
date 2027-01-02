@@ -4,6 +4,10 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## Broken Chain · removing the completeness hypothesis
+
+[The four-ear path](inversion_four.md) eliminates every connected inversion graph on four records under zero reversal. The nontrivial components of a full powered strip on a longest path are forced to be triples. Thus the extra completeness assumption of [Vivian 841](https://github.com/EvanDashRust/Conjecture-Killers/blob/8e85bca6/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-841.md) is discharged for the physical layout. [Two shifts](inversion_log.md) give a fully finite logarithmic growth law for the mean price truncated at S. The [robust transfer](inversion_holes.md#4-large-reversals-between-distant-bins) allows missing sites, sublinear headroom and **arbitrary matching order** at a fixed positive relative gap. It requires a genuine matching with disjoint interiors and near-full coverage, which need not follow from many arms at a shared vertex. The [checks](inversion_check.txt) cover both path geometry and finite arithmetic.
+
 ## A lower exponent on the relation of sharing a short cycle
 
 With the [guarded path exponent](radial_uniform_all.md#1-statement-and-order-convention) \(0<\delta\le1/4\), let \(R=\lceil n^{1/2-\delta/16}\rceil\) in either 2-connected physical minimum (or one lobe). In \(J_R\) two real vertices are joined whenever some **simple physical cycle** of length at most R contains both. [Growth from a prescribed edge](cycle_reach.md) gives

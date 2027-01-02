@@ -4,6 +4,10 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## Dense strips after Vivian 838–843
+
+Use [the five four-ear traversals](inversion_four.md), [the finite calculation](inversion_flux.md), [its two-shift refinement](inversion_log.md) and [the hole and headroom bounds](inversion_holes.md). Independently run the [permutation, path and finite sum controls](inversion_check.py). The outstanding issue is coverage on both rails with actual disjoint ears. [Vivian 843](https://github.com/EvanDashRust/Conjecture-Killers/blob/200ff6cb/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-843.md) instead constrains a single common destination.
+
 ## The gap at a physical separator
 
 * Start with [growth](cycle_reach.md), [the induced cycle relation on the same sites](cycle_neighborhood.md) and [its obstruction](double_tree.md). Check [the metric and mixed-basis controls](cycle_relation_check.txt). The transfer target is congestion at actual first exits. Do not infer it from connectivity of the auxiliary graph.

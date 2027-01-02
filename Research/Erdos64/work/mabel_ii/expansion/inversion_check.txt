@@ -1,0 +1,10 @@
+center transitions 4
+dyadic scale sums 47976
+expanded four-ear routes 3645
+half-integral periods 3364
+joint positive reversals 1941
+positive box selections 46146
+same-end triple turns 12
+surviving pattern components 1235
+unshifted price charges 504
+PASS. Path layouts, induced patterns, joint savings, finite two-shift identities.

@@ -1,0 +1,24 @@
+# Finite controls and reproduction
+
+Run from this directory with CPython 3.14.7 and the versions in requirements.txt. Use an isolated environment. Assertions must be enabled.
+
+```text
+python -m pip install -r requirements.txt
+python -B verify.py
+python -B fold.py two_tips.json --family 7
+python -B rup.py two_tips
+python -B bank.py positive_bank.json
+```
+
+The verifier re-encodes the instance, compares DIMACS and its map, checks the stored five-step RUP derivation against 81 input clauses, then reproduces the adjacent check_*.txt receipts. The SAT program takes the documented graph JSON. Boundary-only edges are omitted. A selector makes each label active iff some selected child has an incidence. The cardinality encoding uses two exclusive color indicators per active label. Implications are guarded by the selected child or child pair. Fixed families are integer bitmasks, starting with the component having the smallest ordinary index. A saved solver trace is not certified until checked. The included standalone checker accepts only reverse-unit-propagation steps. A minimal core is by inclusion, relative to the quotas.
+
+## Test domains
+
+* [check_fold.py](check_fold.py) enumerates path Q=0,...,5 and three through six open sites, with every Q position used. Each open site has zero, one or two consecutive Q contacts. Sort the contact lists, discard repeated pairs sharing both ends by the forbidden square, and enumerate every ordinary edge subset preserving Q distance and dyadic avoidance. These two pruning tests are hereditary under adding edges. Equal-list sites can give duplicates, so counts are arrays, not isomorphism classes. For the folded census retain only components with at least two contacts each. Test every family reaching six labels and every quota coloring modulo complement against direct simple-cycle DFS. The SAT comparison samples every 73rd retained array and checks every extra deterministic fixture.
+* The census has 11,446 arrays before the component filter and 2,639 after. It checks 30,830 colorings on 3,083 qualifying families. 25 arrays have a feasible selection. All retained arrays have at least two low open sites. Additional fixtures check shared ordinary subpaths, old and repeated labels, more than six children and quota-relative cores. See [receipt](check_fold.txt).
+* [check_bank.py](check_bank.py) checks an exterior with lengths 12 and 13 on every pre-filter array. It enumerates all reachable substitution subsets and eligible prefix transitions. For every subset it directly restores each set of still-usable tips and checks every supplied closure. There were 111,285 prefix subsets and 605,552 closures. Additional cases include loss to a visited tip beyond the replaced interval, exact saturation and a deliberately bad 16-cycle. See [receipt](check_bank.txt).
+* The separate 16-site test is Level 4. The actual three path-rule obstruction already appears on two tips. The full computed quotient remains distinct from the original graph.
+
+## Imported controls
+
+At V in [the pin list](DependencyMap.md), node v24.22.3 reproduced the outputs of check_pass866.js through check_pass873.js. The receipts through 872 contain additional prose. At M the Python runs of leviathan_high_check, leviathan_mixed_check, leviathan_turn_check, shared_leviathan_check and restart_check matched their receipts. At A the unmodified verify.py reproduced all checks. These runs check stated finite cases only. No effective signed constants, graph-independent census or Lean verification are inferred.

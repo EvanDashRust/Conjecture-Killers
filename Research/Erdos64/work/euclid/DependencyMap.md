@@ -1,0 +1,23 @@
+# Import dependencies and source commits
+
+Paths in this table are relative to Research/Erdos64. Source files remain on the respective branches. Commit links are immutable.
+
+| Key | Reference | Snapshot | Material |
+|---|---|---|---|
+| V | main | [41cc3eee94a0d88f32fcbb2e94e6ebd905167393](https://github.com/EvanDashRust/Conjecture-Killers/tree/41cc3eee94a0d88f32fcbb2e94e6ebd905167393/Research/Erdos64/Vivian_Campaign_2026-12-25) | Starting branch, index through 873, especially 804, 816–820, 850, 859–873 |
+| V+ | main | [19200f7687430483250fc678bab129c6d2ac3cde](https://github.com/EvanDashRust/Conjecture-Killers/tree/19200f7687430483250fc678bab129c6d2ac3cde/Research/Erdos64/Vivian_Campaign_2026-12-25) | 874 packing hub and 875 universal cut |
+| M | research/erdos64-mabel-ii-expansion | [4c22f73f65c1c46b7041893a6d451823f66eb16a](https://github.com/EvanDashRust/Conjecture-Killers/tree/4c22f73f65c1c46b7041893a6d451823f66eb16a/Research/Erdos64/work/mabel_ii/expansion) | Frontier and Restart, leviathan series incl. turn gcd, label_signed, restart_power and restart_unweighted |
+| A | research/erdos64-archimedes-bridge | [780a8f715445b8be8958b5f22e436a8c36dfe0ac](https://github.com/EvanDashRust/Conjecture-Killers/tree/780a8f715445b8be8958b5f22e436a8c36dfe0ac/Research/Erdos64/work/archimedes) | Frontier, DependencyMap, PairAllocation, PairCongestionMoments, EntranceDetour, TwoShoreMenus, CeilingImplication |
+| A+ | same | [241f8996fadc17e5253dbfc20388d70eece77d99](https://github.com/EvanDashRust/Conjecture-Killers/tree/241f8996fadc17e5253dbfc20388d70eece77d99/Research/Erdos64/work/archimedes) | HighRatioDescent |
+| S | research/erdos64-astra63 | [4f1a319211d98f46e67c367a7af6d2ab3ade29e9](https://github.com/EvanDashRust/Conjecture-Killers/tree/4f1a319211d98f46e67c367a7af6d2ab3ade29e9/Research/Erdos64/work/astra63) | terminal_comparison, numerical one-defect convention, terminal_forest_boxes audit target |
+| C | research/erdos64-clarence | [83e99751b8085c296490ca4aa04f5306bbf27ccf](https://github.com/EvanDashRust/Conjecture-Killers/tree/83e99751b8085c296490ca4aa04f5306bbf27ccf/Research/Erdos64/work/clarence) | Independent two-defect notation, finite bounds |
+| E | research/erdos64-eastern-front | [55ced8de339b97fe1ba9069918c8357455269cb4](https://github.com/EvanDashRust/Conjecture-Killers/tree/55ced8de339b97fe1ba9069918c8357455269cb4/Research/Erdos64/work/eastern_front) | Ordinary-minimum owner counting |
+| E+ | research/erdos64-eastern-unification-f4f6 | [fb78a85e9135fe1edbc5f3e470981d93cf4874cb](https://github.com/EvanDashRust/Conjecture-Killers/tree/fb78a85e9135fe1edbc5f3e470981d93cf4874cb/Research/Erdos64/work/eastern_front) | 28/15 ordinary-minimum density, written with finite certificates |
+
+## Logical separation
+
+S's order comparison → V867 plus V868 exact price compatibility → [FoldCompression](FoldCompression.md). The finite branch uses no analytic input. V874's hub theorem is credited to Vivian. M's high-band deletion has a finite geometric step and a separate signed step. No claim here certifies the whole external proof tree.
+
+V804's defect is a dependence on the unknown N. Replacing a linear loss by \(Cw^{1-\delta}\) for all \(w\le2N\) merely by boundedness could require \(C\ge (2N)^\delta\). Also a block in a host of size \(2N\) need not be strict. Mark large blocks or prove strict size on the actual domain. A corrected order test alone cannot furnish a uniform rate. Use V806's qualitative route or M's indicated repairs only with their own guards. M's restricted circumference step requires \(w^2<N\). M's expander_half uses a distinct finite-test route for each exponent below 1/2. V870's weighted crossing input is explicitly proposed. M's restart_unweighted supplies an alternative with the prescribed-cut inputs, leaving those inputs to be checked.
+
+A's connected detour under BC and every dependent transverse argument are excluded from a BC proof. A's physical product and the finite extraction inside EntranceDetour are separate. The transfer of a series class under V869 can alter every actual geodesic and bank. Recompute from the reduced graph before a price comparison.

@@ -1,0 +1,7 @@
+# Failed implications
+
+1. **The small Boolean core must be physically forbidden.** False without a full degree comparison. The [16-vertex bank fixture](positive_bank.json) has an inconsistent fold, actual independent triangle reserve, dyadic-free host and a genuine bank with zero signed surplus. It lacks full degrees.
+2. **A passing fold exists on six contacts whenever the family is large.** The five-child theorem preserves every active contact of each chosen child. No six-contact bound follows.
+3. **A high maximum propagates the next minimum.** A shortest passage in another pair can remain cheap even when a high passage exists. A descent must track the entire boundary and its actual approaches.
+4. **Every admissible pairing uses equal exponents.** Each new comparison quantifies its own witness. Only paths on a single forced cycle have automatic joint compatibility.
+5. **An \(N^\alpha\) bound for every fixed positive \(\alpha\) gives a constant.** Even \(\log N\) has these bounds. Any choice of exponent depending on N would require a separate uniform estimate.

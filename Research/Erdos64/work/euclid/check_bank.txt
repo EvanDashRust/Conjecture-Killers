@@ -1,0 +1,4 @@
+physical fixture {"B": 3, "E": 0, "T": 3, "W": 3, "counts": {"power_sum_pairs": 3, "prefix_sets": 8, "prefix_steps": 12, "verified_closures": 108}, "d": 6, "l": 3, "low_open": [7, 8, 9], "no_adjacent_high": true, "paths": 3, "u": 6, "violations": []}
+width-one controls {"bank_tests": 11446, "connector_tests": 152, "over_width": 2501, "power_sum_pairs": 24286, "powered": 10888, "prefix_sets": 111285, "prefix_steps": 147250, "verified_closures": 605552}
+absorbable external-tip visits 9
+negative 16-cycle control rejected

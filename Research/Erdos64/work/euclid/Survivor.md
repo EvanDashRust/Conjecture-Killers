@@ -1,0 +1,22 @@
+# One physical survivor
+
+A dyadic cycle has simple edge length \(4,8,16,\ldots\). Work with finite nonempty simple undirected graphs. No such survivor has been exhibited here.
+
+| Symbol | Object and permitted comparison |
+|---|---|
+| \(n\) | Ordinary least order with minimum degree three and no dyadic cycle. Minimize edges second when required |
+| \(N\) | Least order with all degrees at least two and at most one bivalent. Every admissible smaller comparison must have a dyadic. At equality only a stated tie-break can help |
+| \(M_2,M_{2,3}\) | Analogous minima allowing two bivalents, with the latter restricted to subcubic graphs. \(M_2\le N\) and \(M_2\le M_{2,3}\). Do not transfer lower bounds in the reverse direction |
+| \(m\) | Genuine maximal two-edge-cut equivalence class size. Its ring pieces are physical components, not logical slots |
+| \(U,L\) | Ordinary sites and all actual external neighbors. Use edges touching U. A retained test has strict size including L where required |
+| \(G,Q,d,p\) | Actual complementary receiver, shortest route and true shortest and maximum edge counts. \(R=p/d\) here, with fixed requested ratio denoted \(R_0\) |
+| \([l,u], W, E\) | One real independent exterior interval at these same endpoints. \(W=u-l,\ E=u-2l\) |
+| \(B,T_Q\) | \(B=\min\{2^i\ge d+l:i\ge2\}-d-u-1\), assuming the closed baseline avoids powers. \(T_Q\) counts distinct triangle-supported route edges |
+| \(z,h,F\) | Actual ordinary sites below three after the specified omissions, actual number of labels, and common upper bound on exterior debt \(2l_{xy}-u_{xy}\). Exterior path cost is written \(h_{\rm ext}\) |
+| \(D,q_{\rm pack}\) | Minimum price over **all** proper pairs in the current open test and maximum packing with pairwise disjoint ordinary interiors. The possible original bivalent is \(q_0\) |
+
+The ordinary minimum qualifies in the one-defect problem. If the one-defect minimum has a bivalent, identify that vertex in two copies. No simple cycle uses both copies. Thus \(N\le n\le2N-1\) when finite. H of order N is connected by component selection and 2-connected by taking a component off a cutvertex avoiding the possible defect, restoring the joint and pruning a leaf joint if necessary. This would otherwise give a smaller witness. Edge tie-breaks or an edge-reduced representative must be specified separately. No general degree cap follows.
+
+**Compatibility rule.** A proper path has distinct label ends, no intermediate label and nonempty ordinary interior. Separate pair banks can pass other external labels, so they cannot all be inserted together. Simultaneous claims cite either disjoint supports on a single prescribed cycle, a common comparison graph, or a proved selection argument. Induced regions may lose many incidences at a single dropped contact. Quotient vertices are never counted as original physical vertices by default.
+
+For the long series-class hypothesis keep the alternatives of V834 separate. A growing bank of bounded pieces supplies a wide real interval and a large unabsorbed gap. There need not be such a bank for every long class. A single high maximum or divergence at a variable pair supplies neither a large all-boundary minimum nor an iterable descent. The no-bank case, long coordinate spans and arbitrarily large short-span carriers remain under examination.

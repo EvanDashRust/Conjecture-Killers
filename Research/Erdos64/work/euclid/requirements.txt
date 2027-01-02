@@ -1,0 +1,4 @@
+networkx==3.7
+python-sat==1.9.dev28
+six==1.17.0
+z3-solver==5.5.0.0

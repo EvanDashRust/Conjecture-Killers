@@ -1,0 +1,4 @@
+Deterministic physical interval controls, Jan 2 2027 UTC.
+Run: node check_pass859.js
+{"cases":10378,"steps":22371,"absorbed":22371,"dyadicFound":7207,"fringe":10378,"gap":728,"metric":123500,"physicalPaths":22371}
+These controls test physical private-ear compatibility and arithmetic, not the guarded cutoff theorem or minimum-counterexample census.

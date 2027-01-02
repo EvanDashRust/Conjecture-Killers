@@ -106,3 +106,7 @@ Under the finite comparison in [SquareLog](SquareLog.md) a family with maximum s
 ## Saturating the two-arm payment
 
 On the hypotheses of [TwoBranchLength](TwoBranchLength.md) a sequence with \(n/s\to\infty\) and \(L\le(2+o(1))\log_2^2(n/s)\) is impossible. The two actual branches used for the factor two are separate from the later descent on the cheaper branch. That descent counts the same terminal price at a linear number of earlier positions on each retained record.
+
+## No compatible return at the selected product
+
+On the guarded assumptions of [TrappedProduct](TrappedProduct.md), no x,y path at any price in (1) of that note can be closed by a disjoint return through the ambient graph. Even altering the path realization does not change the contradiction at these prices. This excludes one possible method of turning the intervals into forbidden cycles. It does not exclude the graph itself.

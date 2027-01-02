@@ -2,6 +2,8 @@
 
 2 January 2027 UTC. **Open.** This archive tests simultaneous physical compatibility for Erdős–Gyárfás. All constants and strict comparisons are local to their stated domains.
 
+**A large family where no return can work.** In the guarded regime \(\ln t\gtrsim\sqrt L\), \(t=n/|S|\), [TrappedProduct](TrappedProduct.md) gives two sets of at least \(t^{1-o(1)}\) targets each. Every cross pair offers one common interval of width above \(2\log_2^2 t\). Every cycle in X through that pair is shorter than the interval's first price. This answers the return issue of Vivian 1013 on a specific large product. A compatible family elsewhere remains possible.
+
 **A physical adversary, still underdegree.** [PhaseTree](PhaseTree.md) gives a new Level 4 family with a linear-depth narrow tree, real independent opposite branches differing at just ten prices, different compulsory-looking powers, and vanishing relative gaps. The 492,388-vertex control has girth five and no dyadic cycle. It has 328,124 bivalent sites, all in strings of at most two. This is an obstruction to the price-only argument. The need for full interior degrees is decisive.
 
 **Distances near the squared-logarithm bound.** [CutBalls](CutBalls.md) gives \(|B_r(S)|\le |S|\,2^{r+o(\sqrt L)}\) on the OrdinaryVolume inputs. Under additional uniform movement and run inputs the coefficient of r is strictly below one when \(r\gtrsim\sqrt L\). Thus near equality with subpower losses, the maximum degree is subpower and almost all shortest distances exceed twice the binary logarithm of n by a fixed factor.

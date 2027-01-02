@@ -1,0 +1,1 @@
+[('ambient cycles', 1077), ('forests', 500), ('incompatible pairs', 495), ('lost-star failures', 495), ('ordinary nodes', 46430)]

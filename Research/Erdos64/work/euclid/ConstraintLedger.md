@@ -211,5 +211,7 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | CutDistance | C | CutBalls §§3–5 | Positive density of missing decisions |
 | PhaseTree | U | PhaseTree §§1–6 | No valid minimum or local comparison on all pieces |
 | PhaseReplay | V | check_phase_tree.py and phase_verify.py | Finite controls, not exhaustive graph-order search |
+| TrappedCycle | F | TrappedProduct §2 | Does not restrict an unrelated pair |
+| TrappedProduct | C | TrappedProduct §§1,3–4 | Other compatible products can coexist |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

@@ -2572,5 +2572,31 @@
     "selection": "Independent edge-only reduction compared to recurrence",
     "simultaneity": "All simple cycles at each parallel reduction",
     "escape": "Finite controls, not exhaustive graph-order search"
+  },
+  {
+    "id": "TrappedCycle",
+    "source": "TrappedProduct §2",
+    "class": "F",
+    "object": "Open stars full in X, two immediate raw children above half parent price P",
+    "statement": "Every X-cycle meeting both open interiors stays in the parent and has length at most 2P",
+    "hypotheses_order": "Full contacts, genuine children in a single ordinary opening",
+    "constants": "Exact",
+    "incidences": "All open X incidences required",
+    "selection": "Every pair simultaneously at these two open sides",
+    "simultaneity": "All realizations and exterior paths included",
+    "escape": "Does not restrict an unrelated pair"
+  },
+  {
+    "id": "TrappedProduct",
+    "source": "TrappedProduct §§1,3–4",
+    "class": "C",
+    "object": "Near equality with t=n/s, H=√L, ln t≥λH",
+    "statement": "Two sets ≥t^(1−o(1)) each have common cross interval above 2KH ending above 2log₂² t, with all cycles through a cross pair through 2KH",
+    "hypotheses_order": "TypicalPairs assumptions, fixed λ>0, K diverges arbitrarily slowly with K=o(H)",
+    "constants": "Unevaluated ε>0, 22L+2 sites per chosen pair",
+    "incidences": "Real full stars, all supports outside prescribed o(H) cut neighborhood",
+    "selection": "One common parent, two disjoint target lists, all pairs",
+    "simultaneity": "Cap applies to all ambient cycles regardless of realization",
+    "escape": "Other compatible products can coexist"
   }
 ]

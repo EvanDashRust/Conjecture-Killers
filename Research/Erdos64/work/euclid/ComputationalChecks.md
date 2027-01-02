@@ -201,3 +201,7 @@ python -B phase_verify.py example.edges
 ```
 
 The plain LF edge stream has SHA-256 `36ea9347f5c121ec3afe83585bdee363b2845e6fe66f9f2853c26f1e66a74a57`. The verifier has no code dependency on the generator. Its result concerns only the supplied graph. An earlier design with triangles instead of five-cycles gave 492,336 vertices and a longest bivalent run of three. The saved design improves both girth and the low-site chain bound.
+
+## Cycles in the whole graph
+
+Run `python -B check_trapped_product.py` for every incompatible pair across the eligible 2-connected atlas bodies on four through six sites with two chosen ports. In 495 cases all 1,077 tested cycles stay in the original body after an exterior path is installed. Adding one missing interior incidence breaks the bound in all 495 controls. A separate 500 abstract trees with 46,430 nodes test the two-child order cutoff. [Receipt](check_trapped_product.txt). These are topological and counting checks only.

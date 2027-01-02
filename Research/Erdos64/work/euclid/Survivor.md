@@ -118,3 +118,7 @@ On [CutBalls](CutBalls.md)'s inputs, near the squared-logarithm scale a connecte
 ## Physical stress test below full degree
 
 [PhaseTree](PhaseTree.md) is a Level 4 survivor with \(Q=64b^2\), a full subdivision of depth \(\Theta(Q)\), ordinary-looking menu tests, girth five, maximum degree three, and no adjacent triple of bivalents. A positive fraction of sites are bivalent. The rooted binary tests and actual prices survive, but the ordinary full-star input and the comparison on the elementary hexagons do not.
+
+## Genuine cross-pair incompatibility
+
+On the tight-regime inputs, TrappedProduct selects two large actual families with a common long interval but with every ambient cycle through any cross pair confined to one smaller parent. A hypothetical survivor must therefore have at least \(t^{2-o(1)}\) pairs with this separation between available and closable prices, \(t=n/|S|\). This is a lower bound on incompatible pairs, independent of compatible demands elsewhere.

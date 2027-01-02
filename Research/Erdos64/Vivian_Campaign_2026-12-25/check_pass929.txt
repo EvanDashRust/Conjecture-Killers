@@ -1,0 +1,1 @@
+{"menus":32,"common":25,"cross":256,"opposite":8,"degree":96}

@@ -1,0 +1,1 @@
+{"hosts":95,"hulls":232,"owners":273,"pairs":579,"lifts":2234,"collars":58,"phaseChecks":512,"unique":60,"nonuniqueGuard":452,"full":281,"crossoverPaths":20}

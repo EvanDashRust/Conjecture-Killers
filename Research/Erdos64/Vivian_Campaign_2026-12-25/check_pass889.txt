@@ -1,0 +1,1 @@
+{"fixtures":293,"oldCycles":6329,"bankCases":1900,"menuChecks":26800,"boundChecks":1900,"status":"PASS","scope":"exact triangle lifts and interval/order arithmetic, not a census of genuine minima"}

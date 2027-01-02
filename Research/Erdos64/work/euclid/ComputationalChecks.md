@@ -219,3 +219,7 @@ The same repair control now tests 355 single-arm endpoint values and 40,005 pair
 ## Long edges inside selectors
 
 Run `python -B check_long_repairs.py` to enumerate all 512 six-cycle chord sets, checking that the seven square-free augmentations all leave at least two internal sites at degree two. It also checks 2,000 interval packings with the actual coordinate savings and first overshoot bound. [Receipt](check_long_repairs.txt).
+
+## Ordered lists of owners
+
+Run `python -B check_owner_orders.py`. Of the 24 rectangle permutations exactly eight fail to reconnect. Only two have both rows increasing. Among 720 orders of a two-by-three array exactly 36 pass all the required exclusions, none in equal row order. The script also verifies six rectangle-free incidence sets. [Receipt](check_owner_orders.txt).

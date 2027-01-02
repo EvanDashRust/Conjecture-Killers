@@ -2650,5 +2650,18 @@
     "selection": "Old first leaf and complementary price interval on a different leaf",
     "simultaneity": "Disjoint shortenings realized on a single genuine cycle",
     "escape": "Long chords within bounded tree neighborhoods remain"
+  },
+  {
+    "id": "OwnerOrders",
+    "source": "OwnerOrders §§1–3",
+    "class": "U",
+    "object": "m disjoint bare links on genuine maximizing route in V1015",
+    "statement": "Ω(m^(2/3)) actual owner names, at most O(k^(3/2)) selected links with both endpoint choices available in any k names",
+    "hypotheses_order": "Strictly real slot privacy, no 4 or 8 cycle, ordered-list theorem 1.6",
+    "constants": "Absolute C from Janzer et al.",
+    "incidences": "All chosen off-route incidences real",
+    "selection": "Any assignment including overlapping left and right names",
+    "simultaneity": "One actual ear per owner in each switch",
+    "escape": "Chords count as owners, rectangle-free abstract examples saturate"
   }
 ]

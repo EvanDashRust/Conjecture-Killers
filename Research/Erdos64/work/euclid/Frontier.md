@@ -2,6 +2,8 @@
 
 2 January 2027 UTC. **Open.** This archive tests simultaneous physical compatibility for Erdős–Gyárfás. All constants and strict comparisons are local to their stated domains.
 
+**Sharper owner exponent.** [OwnerOrders](OwnerOrders.md) improves the V1015 lower bound from \(m^{3/5}\) to \(m^{2/3}\) for m disjoint bare links on a maximizing terminal route. Its ordered rectangles give linear lists that cannot share three symbols in the same order. No partition of left and right physical names is needed.
+
 **Two simultaneous repair costs.** [LongRepairs](LongRepairs.md) proves that a linear number of original bivalents in FullPhase need fresh neighbors or edges of old-graph distance \(\Omega(\sqrt Q)\). Together with RepairLocality, any repair using only old vertices needs linearly many edges that are long inside G but span only a bounded number of levels.
 
 **Even new edges between old vertices are localized.** [RepairLocality](RepairLocality.md) bounds distances in the original occurrence tree by 17,000 times the corresponding distances in **any** dyadic-free supergraph. Every possible old-site repair retains treewidth \(O(Q^{3/2})\) on the old vertices. The argument uses a single arm to a first entrance and applies to paths that repeatedly leave and reenter the original graph.

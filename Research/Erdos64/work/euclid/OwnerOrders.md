@@ -1,0 +1,38 @@
+# A two-thirds owner exponent on an actual maximizing route
+
+2 January 2027 UTC. **Finite improvement of [Vivian Pass 1015 §§1–4](https://github.com/EvanDashRust/Conjecture-Killers/blob/cdf56fc3ef9250f6b9641ed1ca445a94b5489fd3/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-1015.md).** A rectangle is ordered on the route. Retaining that information gives the full intersection restriction on lists, stronger than merely excluding a complete three-by-three subgraph.
+
+## 1. Statement and geometry
+
+Use that pass's actual maximum terminal route on the marker-deleted rigid opening with its real private slots. Assume the physical graph is simple and has no cycles of lengths four or eight. Select any m **vertex-disjoint** bare unit links of the route. Orient them along it. At each left and right end select any one off-route incidence as in V1015, with its genuine owner a component off the route or a distinct chord. Write \(L_i,R_i\) for the two names, and K for the number of different names in these choices. Then, for an absolute C,
+\[
+                   \boxed{\quad m\le C K^{3/2},\qquad
+                                 K\ge (m/C)^{2/3}.\quad}         \tag{1}
+\]
+This holds for **every** choice of owners, with no disjointness assumption on the sets of left and right names. It holds on every sublist too. In particular if \(o(m^{2/3})\) chord owners occur, then \(\Omega(m^{2/3})\) actual open components are required. For a maximizing route with M bare links one can retain at least M/2 by taking alternate links in their order.
+
+Here are the finite inputs of V1015. An owner joining two endpoints supplies a proper ear of maximum at least one, and distinct owners used once each have disjoint open supports. A single unit cannot have both ends at the same owner, since a longer alternative improves the maximum and a second direct unit is impossible. No ordered pair occurs twice. Otherwise the two ears reconnect the route through the reversed intermediate section. A strict increase violates maximality, and equality closes a four-cycle with the two removed units.
+
+For two rows u,v and two columns x,y with four distinct names, consider the four edges with pairs
+\[
+        a=(u,x),\quad b=(u,y),\quad c=(v,x),\quad d=(v,y).
+\]
+If all occur, their cyclic order on the route must be a rotation of \(a b d c\) or its reverse. Indeed deleting the four units and inserting the four private ears reconnects a single path in every other order, by the retained-sections matching of V1015 §2. Then either the price increases or the four ears have unit costs and close a genuine eight-cycle with the deleted units. The formal terminal closure is used only to test connectivity of the reconnection. [The check](check_owner_orders.py) recomputes the matchings without an order table.
+
+## 2. No three common symbols in the same linear order
+
+Make a list for each actual owner u by scanning all the pairs in route order and appending the right name whenever the left name is u. Include empty lists. These are K lists on K symbols with no repetitions by the ordered-pair exclusion.
+
+Take any two different rows u,v. Every common right symbol differs from both u and v since loops are absent. Thus the four-name requirement is automatic on **each** rectangle being tested. Suppose x,y occur in this order in both rows. The positions of these two names in one row must strictly enclose the two positions in the other. Indeed the four allowed cyclic rotations and their reversals leave only the two linear orders \(a c d b\) and \(c a b d\) when a precedes b and c precedes d. Equivalently the row in which x occurs first has y occurring last.
+
+If x,y,z occurred in the same order in both rows, the earlier row for x would be the later row for y and therefore the earlier row for z. Applying the same assertion to x,z directly makes it the later row for z, impossible. This proves the required list property without any random partition of the owner universe.
+
+Apply [B. Janzer, O. Janzer, A. Methuku and G. Tardos, *Tight bounds for intersection-reverse sequences, edge-ordered graphs and applications*, Theorem 1.6, p. 3](https://arxiv.org/pdf/2411.07188#page=3). The theorem bounds the sum of sizes of just such K linear orders by \(C K^{3/2}\). The sum here is exactly m. This proves (1).
+
+## 3. Selection and scope
+
+For any prescribed collection Z of k names, at most \(C k^{3/2}\) of the selected bare edges can have **an available owner in Z at each end**. Otherwise choose those two owners just on these edges and apply (1). This is a bound on the edges simultaneously coverable at both ends. It does not require the other incidences at an endpoint to vanish. For every fixed original assignment, the sum of its list lengths on rows and columns both restricted to Z obeys the same bound.
+
+No larger exponent on K in the lower bound follows from the pair and ordered-rectangle constraints alone. For a prime p, use \(p^2\) point names and \(p^2\) names of lines \(y=ax+b\) over the field of p elements, in disjoint roles. List all \(p^3\) incidences in any order. Two different lines have at most one common point, so there is no rectangle at all. This gives the \(3/2\) exponent for the purely combinatorial upper bound, with no claim that the incidence list can occur on a maximizing physical route.
+
+In the bare-link alternative of [Mabel spread_obstruction §5](https://github.com/EvanDashRust/Conjecture-Killers/blob/248d0f6122bfcedc7fc0d7dfe1a43649d13a2be3/Research/Erdos64/work/mabel_ii/expansion/spread_obstruction.md#5-bare-links-or-a-large-individual-term), at the indicated strict rigid occurrence and on its own inputs, linearly many bare links in terminal maximum p therefore force \(\Omega(p^{2/3})\) actual names. The route estimate itself needs no spread premise. The possibility of chord-rich supports and the physical realizability of large ordered owner systems remain distinct questions.

@@ -1,0 +1,1 @@
+{"bills":261330,"bridge":131070,"interval":1846}

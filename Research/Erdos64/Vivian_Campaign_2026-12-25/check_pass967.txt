@@ -1,0 +1,1 @@
+{"fixtures":100,"arms":500,"pairs":1500,"lifts":2001,"minWidth":500,"graphs":32767,"stars":171,"triangles":20,"disjoint":32576}

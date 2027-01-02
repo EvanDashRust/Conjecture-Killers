@@ -205,5 +205,7 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | RigidVolume | C | OrdinaryVolume §3 | No price estimate from physical free paths hidden inside single links |
 | TwoBranch | C | TwoBranchLength §§1–6 | Positive proportion of irregular steps away from the limiting coefficient |
 | CommonArms | C | CommonArmIntervals §§1–6 | A second path disjoint from those witnesses is missing |
+| TypicalTargets | C | TypicalPairs §§1–5 | Price of approach to the selected body may be high |
+| TypicalPairs | C | TypicalPairs §6 | No compatible complementary path implied |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

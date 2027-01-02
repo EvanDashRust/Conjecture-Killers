@@ -241,3 +241,7 @@ The next seven-head read found [Vivian 8f2d00a06f72b7d6ca048aec261fbf387c5ffe1b]
 [CommonArmIntervals](CommonArmIntervals.md) uses OrdinaryVolume, the paid-step part of TwoBranchLength §3 and the fixed-run and detour inputs there. Its tree and arm proof is independent of Mabel common_price, which uses a prescribed landings list on a polynomial-circumference skeleton.
 
 [Mabel update 06b8b41ad981aba3e796f38aa5f754c6bfc968a2](https://github.com/EvanDashRust/Conjecture-Killers/tree/06b8b41ad981aba3e796f38aa5f754c6bfc968a2/Research/Erdos64/work/mabel_ii/expansion) adds retained_sites and root_targets, giving a prescribed-root price count with an additional allowance in the physical path cap. Rooted_layer applies this to the price deficit from half. Anchored_three_cover gives a topological bounded cover of all designated links when no marker circuit uses three of them. The remaining six heads were unchanged.
+
+## Typical pairs
+
+[TypicalPairs](TypicalPairs.md) combines the target-weighted variant of OrdinaryVolume with TwoBranchLength's bit count, and uses cheap_consecutive_prices at Astra 4f1a319211d98f46e67c367a7af6d2ab3ade29e9 for its small storage bound. The optional common-location conclusion at order N needs the at-most-N physical detour estimate of physical_detour_diverges there, retaining any equality qualifications separately. The counting argument itself does not use that form. Compare Mabel root_targets at 06b8b41ad981aba3e796f38aa5f754c6bfc968a2, which counts short maxima with wider scale flexibility and does not enter the proof.

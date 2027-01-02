@@ -2494,5 +2494,31 @@
     "selection": "One path per price, all choices in each installed arm independent",
     "simultaneity": "Same interval after d losses within ≤2d+1 classes, at most d discarded",
     "escape": "A second path disjoint from those witnesses is missing"
+  },
+  {
+    "id": "TypicalTargets",
+    "source": "TypicalPairs §§1–5",
+    "class": "C",
+    "object": "S covering all low sites and αL ≤ D ≤ L",
+    "statement": "At most |S|2^((1−ν)√D) sites lack a full ordinary body off S of maximum o(L) with intervals of width D from each port to the site starting at o(L)",
+    "hypotheses_order": "Fix α>0, choose slow K and run widths before failures and all target choices",
+    "constants": "Uniform ν>0, ≤10L support per port",
+    "incidences": "Original open stars, either true entry",
+    "selection": "Same body, separate arms at either port",
+    "simultaneity": "After adding component roots, at most a constant factor in exceptions",
+    "escape": "Price of approach to the selected body may be high"
+  },
+  {
+    "id": "TypicalPairs",
+    "source": "TypicalPairs §6",
+    "class": "C",
+    "object": "Connected physical graph with subpower low count and global L ≤ C log₂² n",
+    "statement": "All but n^(2−σ) pairs have interval width ≥(2+κ)log₂² n, on ≤22L+2 sites",
+    "hypotheses_order": "Fixed C, TypicalTargets at α<1/(2+C), common location also requires diameter o(L)",
+    "constants": "σ,κ positive, unevaluated",
+    "incidences": "Independent port choices joined on a true shortest connection",
+    "selection": "One small supporting graph per eligible pair",
+    "simultaneity": "Location may be chosen jointly with small diameter",
+    "escape": "No compatible complementary path implied"
   }
 ]

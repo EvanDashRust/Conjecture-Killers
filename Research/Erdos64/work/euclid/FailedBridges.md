@@ -95,3 +95,7 @@ An earlier rigid fork can reach two competing links by tracks with substantial c
 ## Why the crossing proof stops at the ordinary case
 
 The two actual connections through v are indispensable in [NoSharedTree](NoSharedTree.md). In an ordinary two-pole tree, a path that uses many alternating crossings can exhaust a separating pair. Closing it through an added vertex could create a dyadic absent before the addition. The argument also uses a different selection rule from MixedTwins. The two lines of descent cannot simply be equated.
+
+## Arbitrary endpoint costs
+
+The first entrance into a body carrying a target can be at either port. A one-port estimate would not justify choosing that entrance by a shortest connection afterwards. [TypicalPairs](TypicalPairs.md) constructs the interval from both ports. The arbitrary access price still contributes to its location. In particular the common interval assertion at order N needs the additional diameter guard.

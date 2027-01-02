@@ -2,6 +2,8 @@
 
 2 January 2027 UTC. **Open.** This archive tests simultaneous physical compatibility for Erdős–Gyárfás. All constants and strict comparisons are local to their stated domains.
 
+**Almost every pair in the near-equality regime.** [TypicalPairs](TypicalPairs.md) gives a conditional interval longer than \(2\log_2^2 n\) for all but \(n^{2-\sigma}\) pairs in a connected graph with subpower losses and \(L=O(\log^2 n)\). The same location works if its diameter is \(o(L)\). One set of at most \(22L+2\) sites supports all the constructed paths for each pair. A separate root estimate counts failures of interval width D at a fixed fraction of L.
+
 **Common lengths for many actual pairs.** Under the near-equality assumptions [CommonArmIntervals](CommonArmIntervals.md) gives \(k\ge\exp(c\sqrt L)\) disjoint regions with one interval \([o(L),cL]\) of path lengths between any two of them. Their selected terminals are served on \(O(kL)\) sites. After d arbitrary vertex losses, all surviving prices persist within at most \(2d+1\) groups, discarding at most d regions. The construction does not give an independent return.
 
 **The leading constant.** [TwoBranchLength](TwoBranchLength.md) gives \(L\ge(2+\eta)\log_2^2(n/|S|)\) eventually for some fixed \(\eta>0\) on the specified uniform inputs. A join of paths from two children gives the factor two. Equality would make a single real price force a linear number of choices on too many possible descents. This threshold and the extra gain are unevaluated.

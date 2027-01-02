@@ -180,3 +180,7 @@ Run `python -B check_two_branch_length.py` for 21,844 ordered loss lists of leng
 ## Arm supports
 
 Run `python -B check_common_arm_intervals.py` for eight synthetic three-level trees of private paths. It checks 5,824 individual common lengths by actual simple paths and 4,608 deletion sets on the trees, along with 23,437 successive exact integer sumsets for the interval bootstrap. [Receipt](check_common_arm_intervals.txt). These tests do not assert that the example arms are full ordinary bodies.
+
+## Arbitrary targets
+
+Run `python -B check_typical_pairs.py` for 1,952 centroid selections, 18,832 actual joins of paths at independently chosen attachment ports on small synthetic bodies, 25,600 occurrence records, and 56 exact storage inequalities above both size thresholds. [Receipt](check_typical_pairs.txt). At \(C_\alpha=20,\ K=4\), \(K^4/H\) alone can be arbitrarily small while the reserve exceeds \(H/4\) positions. The program retains four such controls. The proof explicitly requires \(K^3\ge8C_\alpha\) as well. The samples have no comparison or cycle-avoidance qualification.

@@ -106,3 +106,7 @@ In the remaining near-equality case [OrdinaryVolume](OrdinaryVolume.md) gives on
 ## A common interval on the smaller supports
 
 [CommonArmIntervals](CommonArmIntervals.md) supplies an exponential family at the square-root scale with a single true interval from sublinear cost up to \(cL\). It is contained within a body of circumference \(O(\sqrt L)\). For a pair of selected terminals the set of sites needed for all the stored lengths is \(O(L)\), so every short return has to intersect that support internally or share an edge.
+
+## Almost all targets
+
+On the hypotheses of TypicalPairs, when \(L=O(\log^2 n)\), all but \(n^{2-\sigma}\) unordered pairs admit a true consecutive interval of width at least \((2+\kappa)\log_2^2 n\). For a connected graph with subpower initial losses, the actual paths sit on \(O(L)\) sites per pair. Their common lower endpoint may depend on the diameter. Having an actual long path at many endpoints need not create a long cycle in their common supporting set.

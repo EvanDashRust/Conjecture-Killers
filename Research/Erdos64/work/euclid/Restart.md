@@ -2,7 +2,9 @@
 
 Branch `research/erdos64-euclid-straitjacket`. Work only in this directory. Latest audited baseline and subsequent reads in [DependencyMap](DependencyMap.md). Refresh all seven remote refs without changing any collaborator's branch.
 
-**Current construction.** [CommonArmIntervals](CommonArmIntervals.md) gives long actual intervals with a small common support. Test a weighted count for arbitrary targets, with activation on either input to each ordinary occurrence. Compare Mabel root_targets at 06b8b41a. Keep any exterior cost in the starting price.
+**Latest result.** Audit [TypicalPairs](TypicalPairs.md) §§2–6. It counts weighted targets before choosing either endpoint, so the connector can use either terminal. The upper regime remains unrestricted. Examine the weighted count with targets near the deleted sites and genuine outside incidences.
+
+**Interval construction.** [CommonArmIntervals](CommonArmIntervals.md) gives long actual intervals with a small common support. Compare Mabel root_targets at 06b8b41a. Keep any exterior cost in the starting price.
 
 **Constant.** [TwoBranchLength](TwoBranchLength.md) excludes even equality at two squared binary logarithms, conditionally. The long lines that still survive can have a fixed positive density of missing parallel decisions. Study power restrictions on these omitted sites, including arbitrary large opposing maxima. Distinguish a binary choice in a price band from any other plain step.
 

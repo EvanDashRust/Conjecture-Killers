@@ -1,0 +1,1 @@
+[('actual joins', 18832), ('below initial reserve threshold', 8), ('centroids', 1952), ('cut budgets', 1052), ('oversized reserves', 4), ('records', 25600), ('storage inequalities', 56), ('weighted nodes', 51000)]

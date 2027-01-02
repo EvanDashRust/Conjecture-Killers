@@ -1,0 +1,1 @@
+{"fixtures":150,"repairs":1050,"legal":700,"degreeChecks":3958,"cycles":42819,"lifts":42819,"oneLock":188,"forcedPairs":205,"stringPathTypes":360}

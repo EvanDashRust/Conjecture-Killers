@@ -1,0 +1,1 @@
+{"tieCases":650,"tiePaths":1300,"turns":12,"mateTests":6,"bills":17000,"packingLists":5184,"packingSurvivors":1572,"sharedBoundaryLists":1177}

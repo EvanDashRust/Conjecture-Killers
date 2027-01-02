@@ -1,0 +1,2 @@
+Layouts and lifts (192, 672) strict ranks 19600
+Missing side condition, all prices [1, 4, 5, 6, 7, 100]

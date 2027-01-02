@@ -1,0 +1,3 @@
+tree roots, positions, direct, excursions (6780, 24727, 21437, 3290)
+tight price, extensions, subruns (42, 1280286, 6300)
+full-price fixtures and probes (108, 324)

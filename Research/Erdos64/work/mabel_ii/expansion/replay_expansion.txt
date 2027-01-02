@@ -207,6 +207,12 @@ shared_anchor_matching_check PASS
 shared_anchor_hub_check PASS
 shared_anchor_portal_check PASS
 shared_anchor_rank_check PASS
+activation_band_check PASS
+shared_anchor_return_check PASS
+shared_anchor_landing_check PASS
+expander_rank_exits_check PASS
+radial_angular_check PASS
+radial_interior_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 211 failed 0
+Replays 217 failed 0

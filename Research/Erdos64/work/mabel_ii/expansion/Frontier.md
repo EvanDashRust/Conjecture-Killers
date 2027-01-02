@@ -4,6 +4,14 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## Fixed independent changes at the prescribed scale
+
+[The new result](activation_band.md) settles the route question immediately below for every **fixed** k and relative tolerance. On a physical path of polynomial length m in a 2-connected host of order at most \(2N\) with bounded original damage, one can obtain a path with the same ends and k independent unit changes inside a bounded private network, with every resulting length \(m+o(m)\). This works through a specified closing edge or between the fixed contacts of a full two-contact opening with the working edges there. The fixed-power and private comparison inputs are recorded in the result. There is no maximum degree hypothesis.
+
+The key is [a subpath chosen using the original metric](activation_screen.md), [weighting the final landing](activation_bins.md) and keeping an extra approach to the **same vertex**. The [second switch](shared_anchor_landing.md) works if the opposite part is still present. If that part was skipped, two rungs let us use it directly. The relative mesh below now gives whole runs of every fixed width near every intermediate polynomial target. A growing width at a prescribed rate and an exact target are separate problems.
+
+At a single long angular turn, [the ordinary-price threshold](radial_angular_square.md) in the large-component alternative rises to \(D^{1/2-o(1)}\). When a whole component fits a clean four-price window, [interior contacts](radial_interior_contact.md) require private branches to a joint, with a genuine power approach to the apex. This leaves the two extreme contacts and longer components open.
+
 ## Polynomially many private offers in a missing adjustable band
 
 Fix k and a relative price tolerance \(\eta\). Under the [physical hypotheses](activation_parity.md) take an m-edge path with \(1+z+\tau_s=o(m)\), \(R=C_k s\ln(2n)\), \(M=m/R^2\to\infty\). If no permitted simple path has k independent unit changes within the band about m, then both of these are necessary.

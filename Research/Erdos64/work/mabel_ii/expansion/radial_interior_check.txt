@@ -1,0 +1,3 @@
+greedy disjoint interval allocations 29520
+rooted branch comparisons 2133
+All checks passed

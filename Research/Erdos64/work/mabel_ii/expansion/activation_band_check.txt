@@ -1,0 +1,11 @@
+direct choices 834
+double unit intervals 2136
+exponent budgets 32
+omitted interval lifts 4080
+paired rank counts 8400
+pointer assignments 18932
+real endpoint assignments 250
+retained interval lifts 4464
+root systems 2000
+weighted gaps with short physical remainder 42
+weighted intervals 31500

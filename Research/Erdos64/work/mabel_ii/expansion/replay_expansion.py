@@ -67,7 +67,8 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "ear_residual_check","activation_check","expander_ladder_checks","expander_mesh_checks",
       "radial_sparse_check","radial_four_check","radial_signed_geometry_check","radial_private_bypass_check",
       "radial_nested_check","shared_anchor_check","shared_anchor_cut_check","shared_anchor_matching_check",
-      "shared_anchor_hub_check","shared_anchor_portal_check","shared_anchor_rank_check"]
+      "shared_anchor_hub_check","shared_anchor_portal_check","shared_anchor_rank_check",
+      "activation_band_check","shared_anchor_return_check","shared_anchor_landing_check","expander_rank_exits_check","radial_angular_check","radial_interior_check"]
 
 
 def run(script):

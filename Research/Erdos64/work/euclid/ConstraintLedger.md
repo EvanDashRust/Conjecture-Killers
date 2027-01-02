@@ -87,5 +87,12 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | CleanPrice | F | Euclid CleanPrices, MarkedClean and CleanRate | growing k and many hanging sites |
 | PowerBlockers | C | Euclid PowerBlockers §§1–6 | nearly linear distinct hanging joints |
 | CleanControls | V | Euclid check_forks, check_rigid_fans, check_blockers | no census of all networks |
+| Hanging | F | Euclid HangingPrices §§1–3, S arm_complements at 4f1a3192 | one omitted label may repeat on many branches |
+| PeelFold | F | Euclid PeelFold, V918 at 93914552 | triangle closure may give a trivial short witness |
+| AgeMetric | U | Euclid ContactAges §§1–4, V915 at b85c89be | late-only attachments |
+| AgeDescent | F | Euclid ContactAges §§5–7 | unbounded degree and slow changes |
+| AccessCosts | F | Euclid AccessCosts §§1–5, V916 framework | extra arbitrary coloring or one-sided late old contacts |
+| AgeChecks | V | Euclid check_ages and check_access | 35 unlicensed access failures |
+| HangingChecks | V | Euclid check_hanging and check_peel | no large-order inference |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

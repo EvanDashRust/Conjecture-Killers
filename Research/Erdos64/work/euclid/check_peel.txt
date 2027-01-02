@@ -1,0 +1,7 @@
+triangle constraint, three attachment lengths (2, 3, 5)
+adjacent_high 129
+charged_after 1917
+colorings 2558
+degree_checks 3823
+inputs 6960
+pruned_sites 23590

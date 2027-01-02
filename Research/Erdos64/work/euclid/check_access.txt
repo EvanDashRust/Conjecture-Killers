@@ -1,0 +1,10 @@
+nonadditive 1 free 4 color 10
+nonadditive 3 free 12 color 30
+access_pairs 3716
+crossing_prices 2147
+forced_sites 261
+four_point 60
+hulls 1032
+order_splits 924
+rises 21
+unpaid_old_label 35

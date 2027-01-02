@@ -1,0 +1,5 @@
+double_placements 13611
+leaf 238
+products 11701
+two_poles 1071
+words 4537

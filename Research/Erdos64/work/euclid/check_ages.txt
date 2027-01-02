@@ -1,0 +1,13 @@
+compulsory_edges 140
+cross_components 90
+domination 30
+edge_ages 1795
+fixtures 195
+fresh_rooms 1070
+hulls 1062
+incidence_charges 30
+metric 1718
+pointwise 1162
+same_pair_lifts 30
+tree_tours 460
+two_incidences 30

@@ -1506,5 +1506,70 @@
     "selection": "independent path enumeration",
     "simultaneity": "checks all profiles within the finite loops",
     "escape": "not a complete conjecture reduction"
+  },
+  {
+    "id": "AccessPermanence",
+    "source": "Euclid AccessTree §1",
+    "class": "U",
+    "object": "Nonnegative edge costs and two original terminals",
+    "statement": "Optimal joint accesses never rise in alternating site and edge age going outward. Sum of outward rises on any pair is at most its excess above optimum.",
+    "hypotheses_order": "Distinct starts of finite age, disjoint, different pole assignments allowed. Add an expensive marked path only for the proof.",
+    "constants": "exact",
+    "incidences": "uses no artificial physical comparison",
+    "selection": "each arm has its own bound at optimum",
+    "simultaneity": "joint optimum remains available at every later hull",
+    "escape": "more expensive nonminimal flanks"
+  },
+  {
+    "id": "AccessTree",
+    "source": "Euclid AccessTree §§2–5",
+    "class": "U",
+    "object": "Unit graph F_a with at least three finite sites and next age m",
+    "statement": "D_m(x,y)=m-tau_xy is a tree metric. Pendant length (m-lambda_x)/2 where lambda is max(mu(x),largest incident height in F minus 2) off poles and largest minus two at poles.",
+    "hypotheses_order": "m>a. Closed hull at m permits zero segments. Current true edge heights only.",
+    "constants": "exact",
+    "incidences": "nonexpanding map on all owner edges",
+    "selection": "each tight path runs monotonically",
+    "simultaneity": "one tree across every contact",
+    "escape": "different physical sites can have identical images"
+  },
+  {
+    "id": "LayerSplits",
+    "source": "Euclid LayerSplits",
+    "class": "F",
+    "object": "Unit activation layer at m after a, with n new sites and B degree-two new sites",
+    "statement": "No m+1 or m+2 crossing through the layer, m-a>=3 implies B>=2 and n<=8B-2 per connected test, summed component charge as stated.",
+    "hypotheses_order": "Each edge in the layer graph is then on a tight traversal. In a full one-defect through test such a layer cannot be last.",
+    "constants": "absolute",
+    "incidences": "true external incidences needed for final-layer consequence",
+    "selection": "the tree separates the two chosen tails at a time",
+    "simultaneity": "counts repeated directions across the full layer graph",
+    "escape": "one of two near prices or many later obligations"
+  },
+  {
+    "id": "PrivateLeaf",
+    "source": "Euclid PrivateLeaf §§1–3",
+    "class": "F",
+    "object": "One true outside owner of strict or cutoff order in a dyadic-free host with at most one ordinary low",
+    "statement": "m-a<=80(H+1)^3+H+2 with H maximum adjusted excess over all proper passages and m the first age visiting that owner.",
+    "hypotheses_order": "Use all menus at all contacts and one fixed tail. Separate linear consequence uses Astra linear count.",
+    "constants": "finite cubic coefficient",
+    "incidences": "private component keeps all its open stars",
+    "selection": "other contacts have a common return core",
+    "simultaneity": "one arm carries all options with fixed exterior",
+    "escape": "large adjusted spread or true damage"
+  },
+  {
+    "id": "AccessTreeChecks",
+    "source": "Euclid check_access_tree and check_private_leaf",
+    "class": "V",
+    "object": "Weighted or unweighted finite networks",
+    "statement": "36870 approach pairs, 227 layer tests and 333 private arms",
+    "hypotheses_order": "Script seeds and indicated domains",
+    "constants": "finite deterministic",
+    "incidences": "low-degree models allowed",
+    "selection": "true paths enumerated",
+    "simultaneity": "tested cases only",
+    "escape": "no graph-order conclusion"
   }
 ]

@@ -2,7 +2,9 @@
 
 Branch `research/erdos64-euclid-straitjacket`. Work only in this directory. Latest audited baseline and subsequent reads in [DependencyMap](DependencyMap.md). Refresh all seven remote refs without changing any collaborator's branch.
 
-**Newest step.** Read [PathVariation](PathVariation.md) first. It removes both the ratio guard of V953 and the intra-string restriction of V955 for the first outside window. Run the age sweep on the example and replay the variation checks. Use [CycleVariation](CycleVariation.md) and [OwnerRank](OwnerRank.md) to count real exposures down a chain. [OpposingTrees](OpposingTrees.md) and [WindowProduct](WindowProduct.md) select actual pairs. Next attack long locking strings, growth of the next layer under the true degree restriction, and the case in which all sites have already appeared.
+**Newest step.** Read [PathVariation](PathVariation.md), [AccessTree](AccessTree.md) and [LayerSplits](LayerSplits.md). The whole first layer uses one physical tree metric at fixed cost, including the pendant length at each private lock. If there is no further price through m+2, the layer must pay many bivalents. Attack the case of repeated short gains, or charge their positions to the next bank gap. [PrivateLeaf](PrivateLeaf.md) gives a pruned region with just two actual contacts when other prices are narrow.
+
+**Filtration.** Compare V957–958 with [CycleVariation](CycleVariation.md) and [OwnerRank](OwnerRank.md). The single-excursion conclusion needs no price ratio. [OpposingTrees](OpposingTrees.md) and [WindowProduct](WindowProduct.md) select actual pairs. Keep an edge activation distinct from the first vertex price. Run the age sweep on the example and replay the variation checks.
 
 **Prescribed cuts.** [SharpHull](SharpHull.md), [JointSerial](JointSerial.md) and [OpenFan](OpenFan.md) handle the bank with a prescribed cut. The packing requires disjoint ordinary interiors only. Treat old contacts from a single two-pole access graph and abstract cross-only banks separately.
 

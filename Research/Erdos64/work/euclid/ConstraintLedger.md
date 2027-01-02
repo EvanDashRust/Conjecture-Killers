@@ -129,5 +129,10 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | OpposingTrees | U | Euclid OpposingTrees §§1–4 | inside and outside endpoints may differ |
 | WindowProduct | F | Euclid WindowProduct and PathVariation §5 | rank and arity uncontrolled |
 | VariationChecks | V | Euclid check_variation, check_cycle_variation, check_owner_rank, check_age_sweep, check_windows | not a complete conjecture reduction |
+| AccessPermanence | U | Euclid AccessTree §1 | more expensive nonminimal flanks |
+| AccessTree | U | Euclid AccessTree §§2–5 | different physical sites can have identical images |
+| LayerSplits | F | Euclid LayerSplits | one of two near prices or many later obligations |
+| PrivateLeaf | F | Euclid PrivateLeaf §§1–3 | large adjusted spread or true damage |
+| AccessTreeChecks | V | Euclid check_access_tree and check_private_leaf | no graph-order conclusion |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

@@ -1,0 +1,1 @@
+{'arm_identity': 4620, 'arrows': 272, 'four_point': 164120, 'geodesic_pairs': 5351, 'large_gap_layers': 25, 'layers': 227, 'optimal': 16639, 'outward_rise': 13037, 'pairs_of_arms': 36870, 'tests': 965}

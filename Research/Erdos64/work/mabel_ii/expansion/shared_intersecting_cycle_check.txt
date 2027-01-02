@@ -1,0 +1,9 @@
+different donors 1082
+large-terminal at center 529
+large-terminal on path 429
+parameter budgets 199
+private turns 6803
+same donor 449
+shared connected turns 15334
+turn identities 11440
+OK

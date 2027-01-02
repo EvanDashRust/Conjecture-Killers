@@ -1,0 +1,8 @@
+bounded first crossings 417
+proper off-root triangles 541
+rooted networks 107
+separated large jumps 94
+separated price lifts 290
+subtree price lifts 1102
+transverse block menus 94
+OK

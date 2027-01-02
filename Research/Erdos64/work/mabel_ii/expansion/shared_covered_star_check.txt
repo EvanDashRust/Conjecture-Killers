@@ -1,0 +1,10 @@
+disjoint branches 488
+excluded isolated matchings 63
+excluded triangles 34
+expensive graphs 33853
+maximum triangles 504
+multiple removed labels 96
+private components 315
+slope boundaries 89
+true continuations 1076
+OK

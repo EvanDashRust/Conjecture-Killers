@@ -94,7 +94,10 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "ap_mass_check","shared_rigid_marks_check","shared_body_width_check","shared_two_track_clock_check","shared_subpower_cycle_check","shared_ordinary_cycle_check",
       "ap_panels_check","expander_ap_returns_check","expander_ap_free_check","radial_ap_donors_check","shared_hierarchy_check","shared_advances_check","shared_linear_cycle_check",
       "path_sections_check","path_receiver_check","radial_ap_start_check","expander_ap_poles_check","shared_cubic_load_check","shared_cubic_return_check","shared_positive_windows_check","shared_plain_donors_check","shared_plain_cycle_check",
-      "path_spread_check","shared_plain_tripods_check","shared_plain_alignment_check","expander_ap_parity_check"]
+      "path_spread_check","shared_plain_tripods_check","shared_plain_alignment_check","expander_ap_parity_check",
+      "path_spoke_profile_check","path_colors_check","ap_rise_check","expander_ap_names_check",
+      "path_folds_check","shared_pair_graph_check","shared_colored_spread_check","shared_proper_power_check","shared_covered_star_check","shared_rooted_spread_check","expander_ap_external_check","radial_ap_joints_check",
+      "shared_intersecting_cycle_check"]
 
 
 def run(script):

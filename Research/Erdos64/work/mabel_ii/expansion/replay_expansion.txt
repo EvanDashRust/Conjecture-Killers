@@ -371,6 +371,19 @@ path_spread_check PASS
 shared_plain_tripods_check PASS
 shared_plain_alignment_check PASS
 expander_ap_parity_check PASS
+path_spoke_profile_check PASS
+path_colors_check PASS
+ap_rise_check PASS
+expander_ap_names_check PASS
+path_folds_check PASS
+shared_pair_graph_check PASS
+shared_colored_spread_check PASS
+shared_proper_power_check PASS
+shared_covered_star_check PASS
+shared_rooted_spread_check PASS
+expander_ap_external_check PASS
+radial_ap_joints_check PASS
+shared_intersecting_cycle_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 375 failed 0
+Replays 388 failed 0

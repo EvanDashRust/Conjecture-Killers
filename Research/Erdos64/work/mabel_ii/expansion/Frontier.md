@@ -4,6 +4,18 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## A common charge across a separator and a restriction on expensive pairs
+
+For any q different components of an actual vertex cut, each with two distinct specified sites, write b for the sum of maximum prices and h for the sum of spreads at these pairs. Let r count the distinct cut vertices and d count original low sites within the components. In a physical dyadic-free host of order \(v<N\), [the cut estimate](path_folds.md#6-a-consequence-for-a-weak-vertex-cut) gives
+\[
+     b\ \le\ C\{h+d+A(q+r(1+\log_2(v/r))^2)\}
+\]
+for \(r>0\) when each required private restoration can use a part with **maximum** price at most A to its first cut vertex. This includes the all-direct case \(A=1\). [A mixed test](path_hybrid.md) allows long signed intervals in arbitrary proportion with bounded arms. The proof splits a block only on a failed identification, keeping the two real ends even on a failure using one of the poles. No factor q multiplies the cut charge. At small spread and \(r+q\le b v^{-\sigma}\), a positive fraction of b sites must own private pieces at polynomial price. Weak expansion has yet to force small enough spread or forbid these pieces.
+
+On [Vivian's price alternatives](https://github.com/EvanDashRust/Conjecture-Killers/blob/4dde05a2/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-967.md), use the old-label cover Y and \(D=m-a\) of [the covered-pair theorem](shared_covered_star.md). With \(1\le|Y|\le\theta D\) and at least two remaining labels, require all remaining pair excesses at most \(\beta D\), for a fixed \(\beta>1/3\) from the damaged margin. For precisely two remaining labels any fixed fraction below one suffices. **One member of Y has excess superlinear in D to every remaining label.** There are also linearly many private pieces in every remaining branch with the stated order losses. At the original one-third threshold this excludes a triangle plus an isolated old label, and two disjoint expensive edges alone. It still allows a triangle on just three labels. [The simultaneous ranks](path_spoke_profile.md) handle a single hub even at bounded degree when there are two genuine intact arms. [The several-name count](path_colors.md) covers a small fixed multiple of D distinct exterior names, using physical nearest-center paths.
+
+The [terminal occurrence](ap_terminal.md) now requires [an almost full matching of sites](radial_ap_match.md) on the original path family. Each retained pair has a failed end and a receiving end with at least four incident edges and a single power value on the assigned support. This is a conditional obstruction inside the gap denial. It uses a maximum **number** of disjoint paths, with no individual longest-path requirement. These results leave the global expansion rates, the finite comparison qualification and the unrestricted ceiling open as stated below.
+
 ## A physical interval from long paths and a new requirement at every star branch
 
 [The path-section theorem](path_sections.md#5-the-full-interval-theorem) gives an absolute constant C under the stated local inputs. In a connected dyadic-free physical graph of order through \(2N\), with z sites of degree below three, for any fixed endpoints at distance d and maximum simple path length p, the menu contains

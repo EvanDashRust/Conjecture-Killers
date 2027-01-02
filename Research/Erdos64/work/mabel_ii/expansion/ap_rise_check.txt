@@ -1,0 +1,6 @@
+coloring reductions 3830
+laminar lists 2600
+large antichain leaves 126
+longer than span 22742
+maximal small nodes 14226
+reversal identities 21840

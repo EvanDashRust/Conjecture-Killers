@@ -1,0 +1,9 @@
+common joints 616
+dyadic low sums 83
+graphs 242
+middle chains 53
+mixed cuts 5242
+private first-hit paths 3630
+protected pairs 13205
+pure-end cuts 388
+OK

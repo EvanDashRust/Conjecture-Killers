@@ -1,0 +1,6 @@
+connected cells 5899
+forest charges 214
+minimum order margins 4240
+simultaneous simple turns 35
+single cell repetitions 1111
+split weights 57591

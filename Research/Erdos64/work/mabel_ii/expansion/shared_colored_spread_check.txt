@@ -1,0 +1,6 @@
+distinct-price bins 1068
+fair histories 65534
+four-arm returns 406
+signed interval finishes 16
+width doublings 32
+OK

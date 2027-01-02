@@ -1,0 +1,4 @@
+ranks and retained labels 14160 11712
+fixed threshold selections 4860
+retained incidences 940
+through cores and genuine cycles 873 23129

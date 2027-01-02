@@ -69,3 +69,5 @@ Indeed the number of different coordinates is charged per **chain** by (3). Ever
 By (4), \(R=O(m+(1+y\ln(2n))H)\) at sufficiently large g. Hence \(s=O(E)\). Since only \(O(E)\) sites remain outside the matching, \(m=O(E)\). Absorb the term \(O(m/g)\) by fixing g above the absolute coefficient. This proves (2), with the term \(H\) absorbed by bH on every nonempty instance.
 
 For the coverage formulation (1), already in the matching calculation one has \(f-h=O(E)\) with f the number of failures and h the number of opposite receivers, and only \(O(E)\) pairs were set aside in obtaining the matching. Thus \(f\le s+O(E)=O(E)\). The successful sites have the stated original offers, keeping one per site when several were assigned there. The uniform price allowance on these offers remains a hypothesis. This proof does not turn a power cap times a much larger set of all exterior labels into a small error.
+
+[Controls](expander_ap_names_check.py) and [receipt](expander_ap_names_check.txt) exercise disjoint chain openings, the simultaneous first-hit move and changing the direction of an access to test its last name.

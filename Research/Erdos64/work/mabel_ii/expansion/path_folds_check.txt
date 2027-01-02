@@ -1,0 +1,7 @@
+bare substitutions 482
+consecutive failures 1053
+dyadic depth and price sums 1639
+high assigned positions 176
+marks and spread 2400
+private supports 654
+rejected doublings at a common pole 1

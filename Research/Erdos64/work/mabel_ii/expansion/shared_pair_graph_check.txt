@@ -1,0 +1,5 @@
+alternating returns 3520
+charged gap 2309
+intact 420
+integer closings 1776
+OK

@@ -100,3 +100,21 @@ Take a power \(l/4\le Q\le l/2\). Suppose all but b plain oppositions have maxim
 In particular the error is \(o(C)\) simultaneously over these cuts and intervals on taking the slow cutoff of §4.
 
 Indeed put the cut at zero. To the right use distances to the later plain origins, including zero. To the left use backward distances to the earlier origins, including the first plain advance at the earlier end of each test. Each list has spacings two plus intervening nonplain advances and reaches at least \(2(l/3-1)\). On either side the number of origins in any integer interval of \([0,Q]\) is at least half its size minus \(J+3\), by inserting the missing length between successive origins and paying for the initial offset. For large l there is no terminal overrun. Shorten I at the right by H and omit the b exceptions. At every remaining origin add an actual opposing unit or dyadic. The right images belong to A, the left images to V. Each list is injective because a collision would give twice the larger power in the actual two-site cycle, and different distances preclude two equal units. This proves both lower bounds. For the upper bounds use disjointness of A and \(Q-V\), reflecting I inside \([0,Q]\). Thus one physical cut has two opposing half counts even if the maximum logical circumference elsewhere is comparable with C. The error is still too large to imply an integer intersection.
+
+## 7. A local budget for the actual third adjustment
+
+Take two cuts as in §6 at most \(l/16\) plain steps apart. Let V use the earlier cut, A the later one and U the sum of **all movement menus between the cuts**, including the fixed two-unit moves. Then every price in \(V+U+A\) is a simple cycle length. There is no restriction to one adjustable step. Put \(D_0=\sum_{\rm middle,\ nonplain}\Delta\), where each \(\Delta\) is the whole movement maximum. Write \(t=Q-\min U\), with Q as in §6. We have \(t\ge l/8-o(l)\) and \(D_0=o(l)\).
+
+Use the two outer coordinate lists of §6, right from the later cut and left from the earlier one. At every origin take the cheapest available unit or dyadic on its opposition. For each list separately count the origins at distances \(s\le t\) for which this price exceeds \(t-s\). Let e be the **sum of these two counts**. Let J now be just the total nonplain advances in the two exterior parts used to form those lists, **excluding the whole middle**. Then
+\[
+                            D_0\le C_*(1+e+J).                   \tag{4}
+\]
+Thus even if the middle has sublinear size, its true variation must be paid for on the two other portions. A direct bound on e is the number of exterior oppositions over H plus \(2H+2\), for any H, by counting origins near the two target ends. Neither the middle's own advance nor the number of its plain steps is included in e or J.
+
+Indeed the separate injections before trimming in §6 give
+\[
+               t+1-|A\cap[0,t]|-|V\cap[0,t]|\le 7+J+e.
+\]
+There is no repeated charge for a nonplain advance on the other side. The useful case has \(D_0>0\). For \(U'=U-\min U\) put \(d=\max U'\) and \(k=|U'|-1\). The movement count and ordinary independent addition give \(c'D_0\le k\le d\le D_0\) for some \(0<c'\le1\). The gcd of \(U'\) is at most two by the change of one or two in every nonplain movement. The menu V has a price \(o(l)\) using the nearest nonexceptional earlier opposition, since only \(o(l)\) plain origins are exceptional and total interruptions cost \(o(l)\). A offers a price of each parity at cost \(o(l)\) by [the fixed-fraction theorem](../../astra63/fixed_fraction_parity.md#1-theorem-and-reduction) on this actual raw of price comparable with l. Thus the congruence and distance hypotheses of [the third-menu inequality](../../astra63/half_addition.md#1-the-finite-estimate) both hold, since \(u=\lceil12d/k\rceil\le\lceil12/c'\rceil\).
+
+A hit at t would give Q. Its absence forces \(7+J+e\ge k^2/((2d-1)(2u+2))\), proving (4), for example with \(C_*=28(\lceil12/c'\rceil+1)/(c')^2\). This comparison is at the specified target and makes no statement that the two exterior parts themselves have negligible combined error relative to the middle. That strict inequality remains missing.

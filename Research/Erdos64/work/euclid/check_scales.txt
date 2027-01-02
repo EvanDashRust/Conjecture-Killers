@@ -1,0 +1,4 @@
+host {"bivalents": 8121, "cycle_prices": 528, "dyadics": [], "e": 8308, "largest_cycle": 2450, "n": 8241}
+host {"bivalents": 654091, "cycle_prices": 14112, "dyadics": [], "e": 654618, "largest_cycle": 187146, "n": 654431}
+six colors {"bivalents": 653783, "cycle_prices": 3137, "dyadics": [], "e": 654251, "largest_cycle": 186862, "n": 654089}
+checks {"atlas": 142, "blocked_selections": 16010, "high_pairs": 42, "old_pairs": 30, "scalar_stress": 3604}

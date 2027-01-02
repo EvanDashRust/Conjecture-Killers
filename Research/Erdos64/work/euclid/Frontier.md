@@ -11,7 +11,9 @@
 | A. Resolve the conjecture | No proof and no verified counterexample |
 | B. Absolute vertex ceiling | No unconditional bound. A graph-dependent subpower bound is insufficient |
 | C. Complete exhaustive reduction | Exact fold decision on finite input. Open-order parameters still uncontrolled |
-| D. Structural exclusions | [Five-child selection, equal-power obstruction, incidence strengthening and the three-body sum theorem](FoldCompression.md) |
+| D. Structural exclusions | [Fold compression](FoldCompression.md) and [the separated-scale exclusion](InjectiveClosures.md), with conditional price bounds below |
+
+**New exact result.** [Injective closures](InjectiveClosures.md) force a single simultaneous dyadic sum through any requested fixed number of different owners given sufficiently many bounded-arity owners. This excludes an explicit separated-scale escape under the stated compatible-subtotal condition, without any signed input. [The Level 4 family](ScaleModels.md) has genuine positive-surplus banks, high-band divergence at every residual pair and failed binary folds on two levels. Three owners admit a six-color comparison. Full ordinary degrees are missing. No member of this family is a counterexample.
 
 [A linear price for all visits](PassageBill.md) is the spine version. At an actual shortest receiver spine of length d, for each fixed R, the sum of the minimum-tree weights on the contacts of all owners with every individual ratio at most R is \(O_R(d+1)\). Thus on a much longer actual terminal path nearly its entire price must sit inside owners having a true high-ratio pair. Arbitrary arity, branching depth, repeated visits and reversal on the spine are allowed. The ratio pair can differ from the traversed pair. See [RemoteBlock](RemoteBlock.md) for the metric estimate needed when many passages can visit a single block.
 

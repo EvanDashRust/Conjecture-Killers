@@ -42,5 +42,8 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | ExteriorNames | C | Euclid ExteriorNames §§1–5 | high-ratio owner, many alternative paths |
 | RelativeParity | F | Euclid RelativeBanks §§1–2 | no common traversal needed |
 | RelativeBill | C | Euclid RelativeBanks §§3–5 | unbounded ratio or costly hierarchy |
+| Injective | F | Euclid InjectiveClosures §§1–2 | overlapping price phases or too few bodies |
+| ScaleExclusion | F | Euclid InjectiveClosures §3 | intermediate high options or repeated large transits |
+| ScaleModel | V | Euclid ScaleModels §§1–5 | missing minimum degrees |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

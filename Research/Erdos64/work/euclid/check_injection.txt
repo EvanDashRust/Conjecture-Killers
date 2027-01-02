@@ -1,0 +1,1 @@
+injection and trail {"aligned": 112, "allocations": 6211, "cross_cycles": 2016, "girth6": 5, "girth8": 12, "switches": 603, "unequal": 6184}

@@ -375,5 +375,44 @@
     "selection": "active labels counted per owner",
     "simultaneity": "whole frontier per fixed K",
     "escape": "unbounded ratio or costly hierarchy"
+  },
+  {
+    "id": "Injective",
+    "source": "Euclid InjectiveClosures §§1–2",
+    "class": "F",
+    "object": "disjoint full ordinary regions, label lists disjoint from all interiors",
+    "statement": "With max arity ≤h, total arity ≥3h and open order plus h <N, every qualifying owner-wise injection forces a powered sum crossing ≥2 owners. Girth 2g requires ≥g.",
+    "hypotheses_order": "Fix K,g first, then use explicit switch threshold. Real identity is maintained within each owner.",
+    "constants": "effective",
+    "incidences": "yes",
+    "selection": "one actual comparison cycle",
+    "simultaneity": "disjoint ordinary interiors and ownerwise linear forests",
+    "escape": "overlapping price phases or too few bodies"
+  },
+  {
+    "id": "ScaleExclusion",
+    "source": "Euclid InjectiveClosures §3",
+    "class": "F",
+    "object": "same comparison, low prices with a common odd divisor",
+    "statement": "Every nonzero compatible high subtotal cannot avoid all ordered completion intervals across the entire selected family.",
+    "hypotheses_order": "Guard the actual price minima, cumulative earlier high subtotals and low cap, then test every attainable high subtotal.",
+    "constants": "exact",
+    "incidences": "yes",
+    "selection": "take last high owner on one quotient cycle",
+    "simultaneity": "single joint witness",
+    "escape": "intermediate high options or repeated large transits"
+  },
+  {
+    "id": "ScaleModel",
+    "source": "Euclid ScaleModels §§1–5",
+    "class": "V",
+    "object": "explicit Level 4 host with 654431 vertices and six-color quotient",
+    "statement": "No dyadic in either graph. Blocked binary systems, genuine low gap and high variation. Both graphs have many ordinary bivalents.",
+    "hypotheses_order": "Explicit samples only. General family verified by the interval proof. No degree claim beyond stated checks.",
+    "constants": "exact",
+    "incidences": "ordinary losses remain",
+    "selection": "explicit graphs",
+    "simultaneity": "separate checks of actual menus and supports",
+    "escape": "missing minimum degrees"
   }
 ]

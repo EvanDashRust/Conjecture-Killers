@@ -14,3 +14,5 @@
 [ExteriorNames](ExteriorNames.md) rules out unbounded summed tree cost relative to the size of an actual connected exterior if every true pair is moderate in the selected components. The incidence of a single label with many feet is not counted as many independent adjustments.
 
 [RelativeBanks §5](RelativeBanks.md) excludes any all-moderate frontier reached with \(o(p)\) added length when it carries an original proper passage of price p growing without bound under the stated initial guards. The exclusion is simultaneous at arbitrary depth. There is no unconditional proof that such an inexpensive cut can always be chosen.
+
+[InjectiveClosures §3](InjectiveClosures.md) eliminates a separated family whose possible high subtotals all miss the remaining price interval and whose low prices have a common odd divisor. A single ordinary bottleneck supplies the subtotal cap in the [three-scale case](ScaleModels.md). The proof quantifies over physical simultaneous subtotals and only invokes minimum order after the new vertex count and every degree are checked.

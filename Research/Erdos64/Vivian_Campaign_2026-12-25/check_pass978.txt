@@ -1,0 +1,1 @@
+{"hosts":240,"pieces":300,"paths":29913,"retained":10627,"trim":22608,"through":990,"restore":990}

@@ -1,0 +1,4 @@
+Deterministic local carrier and protected signed interval controls, Jan 2 2027 UTC.
+Run: node check_pass870.js
+{"fixtures":1200,"lowBounds":1200,"connectedChecks":24516,"orderChecks":1200,"tilings":586,"arcs":5000}
+Finite controls are independent of the guarded strict-price theorem, not a complete proof.

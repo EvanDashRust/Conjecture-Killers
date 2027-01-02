@@ -1,0 +1,3 @@
+formal deletions and preserved rungs 7484 17132
+nested crossings and total construction order 35 2471
+directions, overlapping pairs, coincidences 1495 1103 660

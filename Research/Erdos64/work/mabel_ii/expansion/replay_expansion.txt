@@ -345,6 +345,19 @@ ap_half_exits_check PASS
 expander_ap_gallai_check PASS
 expander_ap_images_check PASS
 radial_ap_expander_check PASS
+ap_mass_check PASS
+shared_rigid_marks_check PASS
+shared_body_width_check PASS
+shared_two_track_clock_check PASS
+shared_subpower_cycle_check PASS
+shared_ordinary_cycle_check PASS
+ap_panels_check PASS
+expander_ap_returns_check PASS
+expander_ap_free_check PASS
+radial_ap_donors_check PASS
+shared_hierarchy_check PASS
+shared_advances_check PASS
+shared_linear_cycle_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 349 failed 0
+Replays 362 failed 0

@@ -1,0 +1,2 @@
+Phase placements with full edge costs 3520
+Uneven critical bisections 9

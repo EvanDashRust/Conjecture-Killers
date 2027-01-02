@@ -1,0 +1,3 @@
+Optimal pairs and pairs with positive waits (945, 849)
+Independent cap sets and sets admitting just one triple (114, 5)
+Through compositions and exact nonnegative sumsets (510, 50)

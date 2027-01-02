@@ -1,0 +1,3 @@
+single interval and color tests 2916
+rank two, one direct end, both direct 520 2424 1716
+price, panel and cut exponent checks 3600

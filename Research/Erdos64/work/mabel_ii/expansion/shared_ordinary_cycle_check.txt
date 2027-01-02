@@ -1,0 +1,2 @@
+Biconnected graphs 92
+Final nodes, merged dipoles, projected circuits, deep sides (548, 22, 1114, 154)

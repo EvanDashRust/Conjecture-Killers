@@ -4,6 +4,20 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## Circumference, actual cuts and the new packing exponent
+
+Under the separate inputs of [the circumference comparison](shared_linear_cycle.md), let p be the **physical** circumference at the ordinary minimum of order n. In the regime where all finite distances between originally subpower-close sites stay subpower after subpower deletions, the conclusion is now
+\[
+                         p\le (1+\Delta)n^{o(1)} .
+\]
+This extends the earlier estimate for width. It uses [one minimum cycle price for two specified sites](shared_two_track_clock.md) and [two actual closures per chain step](shared_advances.md). In particular [subpower degree](shared_ordinary_cycle.md) forces subpower circumference. If p exceeds the displayed scale by any fixed power of n, the other alternative is a polynomial turn behind a connected subpower set. No upper bound on that degree or lower power on p is assumed for an arbitrary minimum.
+
+At such a turn take [the terminal occurrence](ap_terminal.md). There is an [almost full exponent of disjoint bare returns](ap_mass_returns.md#3-select-the-packing-and-its-geometric-price-together). Take q maximal for disjoint paths at one length \(D^{1-o(1)}\), with the [path-count choice](expander_ap_returns.md#3-a-power-below-the-square-root). After losing the nonbare incidences along them and **any** \(qD^{1-\epsilon}\) additional sites, there are \(qD^{1-o(1)}\) disjoint proper returns of length through \(D^{1/2-\lambda/4}\) on a subsequence for some fixed \(\lambda>0\). All of them are physical unit-edge paths. The margin comes from the path-count profile. [The two-thirds bound](ap_mass_images.md) pays for arbitrary landing positions even on these rails. [Nested returns](expander_ap_nested.md) preclude a purely geometric claim of subpower length. [Two-direction images](expander_ap_directions.md) give a further test on such a layout with genuine powers.
+
+A common additional cut enforces [signed tests at all pairs of rail sites](expander_ap_free.md). A [different choice](expander_ap_segments.md) preserves unbroken intervals in the local tests. By [the simultaneous interval choice](ap_panels.md#4-the-same-two-exit-test-without-a-length-bound), at a division into as many as \(qD^{\gamma+o(1)}\) pieces one may exclude every surviving length-one or length-two crossing and every surviving tripod whose first edge is a unit and whose two further tips are off the starting piece. The cut is still power-smaller. The long packings therefore persist even in this setting. Connections with a local tip and components behind a compulsory joint remain possible.
+
+Unrestricted lower and upper expansion bounds, finite comparison guards and the lack of an absolute order ceiling are unchanged. These path results do not combine their members on one simple cycle.
+
 ## A lower witness with forced damage and many disjoint returns at a turn
 
 In the [width selection with a circumference penalty](variation_pressure.md), at polynomial width w one can arrange the induced 2-connected lower witness with \(\alpha(X)u\ge w n^{-o(1)}\) and an actual cycle of size \(u n^{-o(1)}\), even after deleting half its bag size. Under the specified [all-scale path input](radial_uniform_all.md), every induced extension to \(v\le u^{1+\nu}\) sites then needs **both** of the following at the original cycle scale. At least

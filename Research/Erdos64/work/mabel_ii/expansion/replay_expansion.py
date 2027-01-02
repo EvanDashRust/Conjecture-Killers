@@ -90,7 +90,9 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "expander_rail_density_check","expander_root_check","puncture_local_check","puncture_rigid_check","radial_time_dual_check","shared_clock_tripods_check","shared_clock_overlap_check","shared_clock_aligned_check",
       "expander_ladder_ranges_check","expander_ladder_promotion_check","cycle_promotion_check","ladder_all_ranks_check","cycle_local_groups_check","variation_routing_check","variation_lower_check","puncture_prices_check",
       "expander_private_turns_check","radial_ap_check","expander_ap_losses_check","shared_clock_images_check","shared_clock_owner_check","shared_clock_service_check","shared_clock_straddlers_check",
-      "variation_pressure_check","ap_terminal_check","ap_half_exits_check","expander_ap_gallai_check","expander_ap_images_check","radial_ap_expander_check"]
+      "variation_pressure_check","ap_terminal_check","ap_half_exits_check","expander_ap_gallai_check","expander_ap_images_check","radial_ap_expander_check",
+      "ap_mass_check","shared_rigid_marks_check","shared_body_width_check","shared_two_track_clock_check","shared_subpower_cycle_check","shared_ordinary_cycle_check",
+      "ap_panels_check","expander_ap_returns_check","expander_ap_free_check","radial_ap_donors_check","shared_hierarchy_check","shared_advances_check","shared_linear_cycle_check"]
 
 
 def run(script):

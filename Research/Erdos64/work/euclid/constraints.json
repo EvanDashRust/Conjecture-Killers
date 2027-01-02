@@ -323,5 +323,18 @@
     "selection": "one transition per panel on a circuit",
     "simultaneity": "original passage family, independent of witness circuits",
     "escape": "other labels or own large ratio"
+  },
+  {
+    "id": "ExteriorBill",
+    "source": "Euclid ExteriorBill §§1–7",
+    "class": "T",
+    "object": "selected active contacts off a genuine connected exterior",
+    "statement": "Proposed bound for summed active minimum-tree cost O_R(s+k). Under that estimate, the many-contact transfer gives O_R(d) moderate price when h=o(D).",
+    "hypotheses_order": "Audit the changes of domain in §§3–5. Fix R first. D is the minimum over all proper pairs. h is an actual exterior path bound.",
+    "constants": "guarded, provisional",
+    "incidences": "keep all old contacts",
+    "selection": "one active occurrence per old name plus visit endpoints",
+    "simultaneity": "one actual comparison path",
+    "escape": "a new large ratio at a small minimum"
   }
 ]

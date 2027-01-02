@@ -2,6 +2,8 @@
 
 2 January 2027 UTC. **Open.** This archive tests simultaneous physical compatibility for Erdős–Gyárfás. All constants and strict comparisons are local to their stated domains.
 
+**Stopping checkpoint.** [ExteriorBill](ExteriorBill.md) records a provisional extension to a connected exterior and the many-contact high-band application. Its changes of domain still need independent audit. None of the conditional arguments is an unrestricted proof.
+
 | Aim | Status |
 |---|---|
 | A. Resolve the conjecture | No proof and no verified counterexample |

@@ -1,0 +1,4 @@
+exact ordinary open-chain deletion controls 3936
+shifted two-rail dyadic checks 10277, forced old cycle 4373, truly imbalanced 5904
+bank-centered split count controls 2000
+PASS: real open-chain menu inclusion and cross-rail dyadic imbalance

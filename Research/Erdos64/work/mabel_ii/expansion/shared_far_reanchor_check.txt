@@ -1,0 +1,1 @@
+Final branches, moved, twice moved, multiple joints, fixture (2171, 85, 1, 564, [(1, 1), (2, 2), (4, 3)])

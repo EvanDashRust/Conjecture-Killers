@@ -1,0 +1,9 @@
+dropped-move mass bounds 4200
+increasing and decreasing rank tests 5913
+outer-bypass departures 618
+rank jump traversals 10395
+simultaneous left-only traversals 1800
+strict ladder exponent budgets 449
+support exponent budgets 530
+two orientations at a fixed far anchor 14140
+usable common far poles 4

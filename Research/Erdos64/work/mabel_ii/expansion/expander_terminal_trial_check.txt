@@ -1,0 +1,4 @@
+terminal averages 336
+interval covers and budgets 1242
+two contacts, including same-gate first solutions (12164, 11092)
+residue targets and additions (5128, 22312)

@@ -1,0 +1,7 @@
+centroid tests 646
+connected port occurrences 25113
+menu band tests 65519
+same-port ancestor tests 3348
+single-circuit bills 4292
+slope and threshold inequalities 1500
+wrong-order failures 19

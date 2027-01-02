@@ -1,0 +1,3 @@
+Shared-label parity ranks 2565
+Short joins with a single incidence 1000
+Real-pair complementary prices 4200

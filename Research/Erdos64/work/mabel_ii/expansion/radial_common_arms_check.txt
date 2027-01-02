@@ -1,0 +1,4 @@
+joint anchor-incidence ranks 350
+rooted path extensions 182
+subset frontier ranks 1400
+All checks passed

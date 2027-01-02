@@ -1,0 +1,2 @@
+Image collisions in the three tests (66, 12, 250)
+Physical zigzags 2000

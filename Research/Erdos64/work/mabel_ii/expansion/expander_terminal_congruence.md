@@ -1,0 +1,65 @@
+# Stabilized congruences on a terminal support with arbitrary outside passages
+
+2 January 2027 UTC. This extends [the compact exterior calculation](expander_compact_offers.md) to a terminal majority, allowing a growing modulus. The support's degree losses need not be bounded. The exterior can be arbitrarily large relative to the parameter h. The only costs here concern real sites in the support and the chosen exterior passages. Each offer includes a **witness subgraph**; the stabilization need not pay for all implicit discarded sites.
+
+## 1. Result
+
+Use the [terminal assumptions and scales](expander_terminal_trials.md), with \(r=\lceil h^{1/2-\xi/2}\rceil,\ L=\lceil\log_2(2h)\rceil\), fixed \(0<\xi<1/4\) and \(p\le h^{1+\xi/100}\). Thus U has order at most \(h^{3/2-\xi}\), circumference at most p, and \(\Theta(h)\) actual A terminals with the stated retention errors. Let the ambient simple G containing U be dyadic-free. There is no dependence on its order and no requirement that U be induced in G.
+
+There is a cleaned terminal majority P inside U, retaining all but \(O(h/L^4)\) of A, with the skeleton, protected giants and short connections in [the geometric step](expander_terminal_trials.md#2-the-skeleton-and-short-connections). It is induced relative to U. There is a set \(Z\subseteq V(G)-V(P)\) of size \(O(h/L^7)\), including all explicit losses of this selection, and integers
+\[
+                s\mid H,\qquad H\ll pL^3/h,
+                 \qquad s\text{ has an odd factor greater than one}.
+\]
+On the anchors there is a potential \(\phi\) modulo H with \(2\phi=0\); every simple P path between different anchors a,b has length \(\phi(a)+\phi(b)\bmod H\). A genuine P transit on a link is divisible by \(H/\gcd(H,2)\).
+
+Let Q be **any** simple G path of cost at most \(rL^2\) between distinct P anchors a,b. It may leave and reenter P, meeting the central block internally only in the open parts of up to two links, and using no edge of the central block outside those links. It can also use arbitrary sites of first-round hanging groups anywhere. Require a,b to be eligible in the sense of [the entrance construction](expander_terminal_closing.md#1-working-witnesses-and-free-joins) after suppressing those links and the touched hanging groups, leaving their joints when those survive. Its corrected price is
+\[
+                            \rho(Q)=|E(Q)|-\phi(a)-\phi(b).
+\]
+Then the following two rules hold.
+
+* If Q misses Z, \(\rho(Q)=0\bmod s\).
+* With **arbitrary** visits to Z, no integer \(M\in[2M_0,M_1/2]\) congruent to \(\rho(Q)\bmod s\) can be dyadic. In fact each such M is the length of a simple G cycle using Q.
+
+Here if \(p=O(h)\) one can take \(M_0=\lceil h/L^{180}\rceil,\ M_1=\lceil h/L^{160}\rceil\). At the more general power bound use \(M_0=\lceil h^{1-7\xi/8}\rceil,\ M_1=\lceil h^{1-3\xi/4}\rceil\). In particular a bounded s allows excluding any corrected residue attained by arbitrarily large powers of two, by periodicity on the odd part. For a growing s the interval on M in the second rule is essential.
+
+## 2. Stabilizing the ordinary integer
+
+In each current cleaned graph use the [genuine link integer](../short_routing.md#2-central-pieces-and-a-short-test-for-the-divisor) H of its simple 3-connected skeleton. Equivalently take the gcd of the lengths of its actual simple cycles using at least three anchors. The gcd is unchanged if we require lengths at most \(rL^2\).
+
+For precision the cited gcd proof applies with the following data. Every link option costs at most \(r+1\); one or two suppressed links leave the graph connected with diameter \(O(rL)\) by cleaning. Thus for any option on a link there is a short alternative avoiding that link, and short further alternatives also avoiding any one link of that alternative. The lattice argument on their intervals on the first alternative gives divisibility of the doubled price by the short gcd. Switching the initial option alone gives the same residue on all choices of that link. A shortest tree in the minimum link lengths has height \(O(rL)\) by physical projection. Its fundamental cycles are also inside the cutoff. Thus the anchor distances along the tree define the asserted potential with \(2\phi=0\) and the two-end residue on every passage. This proves the full gcd assertion without any order estimate for the private openings.
+
+The [long linked cycle](expander_terminal_trials.md#3-a-fresh-cycle-and-a-short-tree-of-prescribed-capacity) uses \(\Omega(h/L^3)\) genuine link transits. Each costs at least \(H/2\) and the whole cycle costs at most p. Hence \(H\ll pL^3/h\), besides the elementary \(H\le2(r+1)\). Under a further cleaned restriction the integer can only increase by divisibility, since later anchors were earlier anchors and every later cycle used in the definition was present before. The old potential still applies when the integer stays fixed.
+
+Use nested histories as in [the pruning rule](expander_terminal_trials.md#1-input-and-working-domains). At each operation allow explicit losses at most \(f_0=\lfloor h/L^8\rfloor\), including the cleanings and interleaved prunings in the sense that only **explicit** sites count toward this budget. If possible choose such a restriction raising H strictly. At most \(O(L)\) strict changes are possible. Stop at E. Keep all explicit losses previously made in a list Z. The potential on E will be used throughout.
+
+## 3. Stabilizing the exterior subgroup
+
+At a current graph J inside E with current exclusion list Z use the following offers. Take a simple G path \(Q'\) of price at most \(rL^2\), missing Z. Require a witness W induced inside J with at least \(a_*-h/L^3\) original terminals, where \(a_*=|A|\). The witness has the terminal skeleton and short demand conditions of [the closing proof](expander_terminal_closing.md#1-working-witnesses-and-free-joins), with the same fixed coefficients, including the expanded hanging allowance there. Require \(Q'\) to satisfy the opening and eligibility rule of §1 relative to W, with ends which are anchors of E as well. Offer \(\rho(Q')\bmod H\) using the fixed E potential.
+
+A witness may simply be a current cleaned terminal majority. We do **not** require a bound on the deletion budget from J to W, nor that the entire path avoid the sites implicitly absent from W or J. Thus the offers decrease by inclusion when J is restricted further and Z enlarged. Indeed exactly the same W and \(Q'\) are still valid in the earlier test, including all endpoint and suppression tests made in W. We do not test whether a passage in a tiny later opening had only a few visits to the earlier central block.
+
+Take the subgroup generated in \(\mathbb Z/H\mathbb Z\) by the current offers. Permit an operation listing up to \(f=\lfloor h/L^{12}\rfloor\) further sites **anywhere in G**. Explicitly delete those still present in J, prune and clean as before, and include in Z all listed sites and all further explicit losses. Charge their combined number to f. If possible strictly shrink the subgroup by such an operation. There are at most \(O(L)\) strict changes. Denote the final graph and list by P,Z and the final subgroup by \(s\mathbb Z/H\mathbb Z\). Every further single operation within this budget has the same subgroup.
+
+Indeed \(O(Lf)=o(f_0)\), including a further trial, and the full selection has \(O(L f_0)=O(h/L^7)\) explicit losses. Every actual pruned graph used here therefore misses at most \(O(h/L^4)\) original terminals, within the witness allowance. Cleanings at cost \(O(|U|/r)\) are negligible against f. The final Z is disjoint from P. Taking \(W=P\) proves the first rule. In particular all short paths from the allowed openings, even across previous implicit losses, are covered when they avoid the explicit list. If needed the surviving boundary of cumulative implicit losses has size \(O(|Z|+h^{1-\zeta})\) by [the recording argument](expander_terminal_trials.md#1-input-and-working-domains). This is a boundary count only.
+
+## 4. Actual exterior choices and cost of reservations
+
+Fix Q of §1, with no avoidance of Z, and \(M\in[2M_0,M_1/2]\) of the stated residue modulo s. Use [the temporary tree construction](expander_terminal_closing.md#2-an-initial-query-with-a-temporary-tree) to start the return off Q. Keep the two contacts. All subsequent requests use the [short exits and renewal](expander_terminal_closing.md#3-short-exits-at-subsequent-switches). At any such request take a fresh single operation from P for §3 listing the entire current held and new trees, Q and all previously committed sites in G, including every unused option still needed. The working graph for ordinary steps is its resulting pruned cleaned graph, with ordinary integer H. The optional offer tests may use their own witnesses inside this graph. Since every listed site was put into the trial exclusion list, the **whole** offered path misses all held trees, earlier commitments, and all new trees. Implicit losses are irrelevant to that disjointness. Each new request begins again at P with just its still necessary exclusions; earlier released trees need not stay unavailable.
+
+Use the optional requests first. Starting with the subset sum set \(\{0\}\) modulo H, install an offer that increases this set by union with its translate until it contains \(M-\rho(Q)\). This takes at most H steps. Otherwise the set would be invariant under the current offers and hence contain the whole stabilized subgroup, which already contains the desired element. Each enabled visit uses all of \(Q'\); a disabled visit stays in E.
+
+The resulting correction is the sum of the selected residues, including that of Q. In any provisional completion cut at the anchor ends of Q and of each enabled \(Q'\). The remaining portions are simple E paths between distinct E anchors and give the potential rule. Since \(2\phi=0\), length modulo H of the circuit is the sum of the corrected prices. The switches meet no previous path except at required contacts. In particular a visit to an old occupied site of G is not being used twice. Fix one subset giving the desired residue.
+
+## 5. Ordinary prices and exact finish
+
+At every ordinary step use all simple cycles of price through \(rL^2\) on at least three current anchors. From the three actual exits of [the short construction](expander_terminal_closing.md#3-short-exits-at-subsequent-switches), any pair gives an available difference of arc prices. On a cycle of price c the three signed differences sum to c, since the three intervening arcs partition the cycle. Thus the gcd of the positive absolute differences over the tests divides H. Conversely each difference is divisible by H. Provisionally complete the route with the indicated choice, disabling all exterior visits except Q. The two return paths between the E anchors at the ends of Q lie in E and have equal residue. This verifies the divisibility even at exits through nonanchor sites. It uses each candidate individually. Thus the available positive differences divided by H have gcd one.
+
+Put \(D=\lceil rL^{12}\rceil,\ d'=\lfloor D/H\rfloor\). The [online integer lemma](../linear_switches.md#2-obtaining-the-exact-required-step-online) supplies within \(71d'\) ordinary steps a baseline and every multiple of H through \(4D\) as an increase. Indeed \(H=o(D)\) and the lemma supplies \(5d'\) steps in the reduced units. All these choices have the same exposed contacts and the same residue effect. The cost before any extensions, counting both alternatives on each switch and the initial Q, is \(O(D^2)=o(M_0)\) by [the scales](expander_terminal_trials.md#4-scales). The comparison \(H\le2(r+1)\) alone suffices for this cost.
+
+Extend by positive no-switch steps until the current baseline, counting Q and still **before** closing, first reaches \(M-4D\). Each such step with its renewal adds less than D. The final join also costs less than D. Thus the remaining difference from M belongs to \([0,4D]\) and is divisible by H. Correct it using the installed choices on that same cycle. All off-tree commitments remain \(O(M_1)\): the short initial phase pays its full support, and an extension without alternatives adds only its actual length to this list. At every request, including provisional joins, the number of current trees is bounded, their total order is \(o(f)\), the actual commitments are \(o(f)\), and the fresh cleaning fits within f. No cost proportional to all discarded vertices of G is required. This justifies the budgets used in the preceding paragraphs.
+
+We have a simple cycle of length M containing Q. If s were a power of two, including one, take a true link passage in P for Q, with residue zero and its own link suppressed. Its ends meet the giant test by the one-edge suppression. Some dyadic in the indicated range is divisible by s since \(s\le H\ll M_0\). This contradicts dyadic exclusion. The claims of §1 follow.
+
+[Finite checks](expander_terminal_trial_check.py) and [receipt](expander_terminal_trial_check.txt) test the rank accounting, order and scale comparisons, and the two-target linkage. They do not certify the separate graph inputs.

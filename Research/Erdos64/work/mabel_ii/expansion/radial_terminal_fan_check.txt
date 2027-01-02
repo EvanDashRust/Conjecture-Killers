@@ -1,0 +1,3 @@
+PASS  genuine routes, old positions, orientation losses, tripod obstruction
+PASS  adaptive batches and signed-residue restrictions
+positions=50385  orientations=149100  tripods=4188  batches=9120  passages=5472  density=1368

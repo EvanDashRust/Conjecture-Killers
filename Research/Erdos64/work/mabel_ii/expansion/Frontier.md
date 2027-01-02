@@ -4,6 +4,23 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## Width, circumference and a separator with no common price scale
+
+**The new lower transfer.** In a 2-connected physical minimum with the strict numerical cutoff, let K be **any** genuine 2-connected subgraph, including one with many lost neighbors. Write \(w=1+\operatorname{tw}(K)\) and \(p=\operatorname{circ}(K)\). For **every fixed** B and every fixed \(\delta>0\),
+\[
+              p\le B w\quad\Longrightarrow\quad
+                                w=O_{B,\delta}(n^\delta).
+\]
+The [physical union estimate](width_wave.md) is stronger, with quantitative variant \(w\le\exp(C_B\ln^{3/4}(3n))\) at its additional inputs. In particular, **one** subgraph with \(w\ge n^\epsilon,\ p\le B w\) at fixed \(\epsilon>0,B\) would suffice for a ceiling. No control of its internal degree loss is needed. This is not known to be forced. Apply the result inside either one-defect lobe at a cutvertex.
+
+The [long-return estimate](width_ladder.md) excludes too many large paths between robust terminals on one maximizing path, by charging deep departures from nested rungs. For h growing terminals and \(p\le O(h^{1/(1-\eta)})\), \(0\le\eta<1/53\), the resulting [induced support](width_short_support.md) has order at most \(h^{3/2-\xi}\) for a fixed \(\xi>0\). At \(p=h^{1+o(1)}\) the lower expansion exponent on the selected induced region now reaches **every fixed value above \(6/19\)** and below \(1/2\), improving the threshold \(1/3\) by \(1/57\). Its internal low count still matters in the expansion test. In the separate congruence test, [an exterior return](expander_terminal_congruence.md) and [two orientations of a station](width_residue.md) force the stabilized modulus \(s=O(p/h)\), with no logarithmic loss. A bounded s is excluded at polynomial h by [growth using the original stars](width_wave.md#3-a-bounded-private-change-cannot-be-reached). In the smaller power range of that return theorem a growing s requires [a high vertex with many private arms](radial_terminal_fan.md).
+
+**The new separator.** For disjoint induced 2-connected cells strictly below N with order \(v_i\ge C_2(1+z_i)\) at actual internal low count \(z_i\), and inside port count \(b_i\) satisfying \(1+b_i+z_i\le C_1(1+\operatorname{tw}(K_i))\), put \(R=\max(1,\max b_i)\). Write S for the distinct exterior neighbors of their union. In an edge-minimized host as in [the interval proof](port_transition.md), the cost of balancing whole cells apart from components inside a single cell is
+\[
+                            (R+|S|)n^{o(1)}.
+\]
+Thus for at least three quarters coverage of an induced parent F by cells of at most half its order, \(\alpha(F)|F|\le (R+|S|)n^{o(1)}\). There is no comparison of one cell price scale to another. A [port order for depth-first search](port_depth.md) charges only one physical site at coincident visits. A [shortening with few new edges](port_asymmetric.md) gives a chain of different circuits. The difference circuits pay for deleted turns, and consecutive real price intervals overlap. This removes the exceptional-cell term of the port-order estimate. The [nested selection](nested_lower.md) meets the cell size and width conditions at growing orders, but gives disjoint **private sites**, possibly sharing the marked parts required for the closed traversals. It also need not give the requisite small exterior and R compared with the parent bill. Thus neither the global lower expansion gap nor the absolute vertex ceiling is closed.
+
 ## A lower exponent from one physical cycle
 
 Let a 2-connected induced K have h terminals retained up to a constant times each small vertex deletion, for example h comparable to its bag size. Write p for its circumference. We can [move a constant fraction of the terminals onto one simple cycle](width_cycle.md), preserving retention with a changed constant, with **all disjoint paths between the new terminals** costing at most \(p^{3/2+o(1)}\) in total. The terminal sites can change. No maximum degree or ratio between ambient order and p is required.

@@ -247,6 +247,16 @@ shared_cell_portals_check PASS
 shared_metric_angles_check PASS
 expander_damage_check PASS
 shared_cell_compact_check PASS
+width_ladder_check PASS
+port_depth_check PASS
+expander_terminal_trial_check PASS
+radial_common_arms_check PASS
+shared_far_depth_check PASS
+shared_far_fold_check PASS
+shared_far_reanchor_check PASS
+port_transition_check PASS
+radial_terminal_fan_check PASS
+shared_cell_count_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 251 failed 0
+Replays 261 failed 0

@@ -1,0 +1,8 @@
+circuit difference tests 4290
+entire old circuit exception 270
+largest number of pieces 13
+lost turns inherited unchanged 46078
+multiple simple pieces 4086
+overlap with either sign of price change 3000
+private simultaneous cycle prices 16117
+two-stage trimming and edit exponents 2970

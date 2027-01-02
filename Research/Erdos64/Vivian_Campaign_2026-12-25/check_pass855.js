@@ -1,0 +1,5 @@
+const assert=x=>{if(!x)throw Error("failed")};let fragment=0,finite=0,power=0;
+for(let C=1;C<=100;C++)for(let d=1;d<=100;d++){let alpha=1/(10*(C+1)),coeff=alpha*((C+1)/2+1);assert(coeff<=0.1);for(let z=1;z<=5;z++){let B=17,upper=coeff*(d+1)+B*((C+1)/2+1)*(z+1);if(d<=upper)assert(d<=2*(B*((C+1)/2+1)+1)*(z+1));finite++;}}
+for(let d=1;d<=30;d++)for(let z=1;z<=d;z++)for(let q=2;q<=8;q++){let kappa=1/q,L=4,C=2,delta=1/4,b=C*(2*L*(d+1))**(1-delta)*(1+z)**delta,bd=(1+1/kappa)*(b+3*z+1),constb=(1+1/kappa)*(C*(4*L)**(1-delta)*2**delta+4);assert(bd<=constb*L**(1-delta)*d**(1-delta)*z**delta+1e-7);power++;}
+for(let q=1;q<15;q++)for(let mask=0;mask<(1<<q);mask++){let intervals=[];for(let i=0;i<q;i++)if(mask>>i&1)intervals.push([i,i+1]);let seen=new Set();for(let [x,y] of intervals){assert(!seen.has(x));seen.add(x);}assert(seen.size===intervals.length);fragment++;}
+console.log(JSON.stringify({fragment,finite,power}));

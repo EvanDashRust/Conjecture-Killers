@@ -1,0 +1,3 @@
+colored core controls 12000, graph fixtures 90
+cycles: old 190, template internal 321, one cross 6761, one side 1930, two sides 2445
+PASS: exact single central-bank traversal or disjoint side cycle passages

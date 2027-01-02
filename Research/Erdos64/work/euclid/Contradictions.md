@@ -20,3 +20,5 @@
 [ExactRepair](ExactRepair.md) proves \(\sum_Q (b_Q-f_Q)_+\ge2\) on every 2-connected simple dyadic-free test strictly below N. It is an exact necessary count independent of any exposure rate. The two terminal clean guards cannot coexist on a block with bivalent ends and at most one extra bivalent.
 
 [HubOffsets §3](HubOffsets.md) excludes a clean four-foot band with no single across flags whenever the simultaneous alternate-pair menus fail any of the four required shifts. The double-identification case retains an explicit two-edge duplicate exception.
+
+[LogMesh §8](LogMesh.md) rules out a maximum of at least \(8u\) in the common cut-bank regime \(u-l\ge 8\cdot10^{12}u/\ln u\) when \(u\ge\max(T^{100},\exp(4\cdot10^{12}))\). This test has a relative width tending to zero. The argument is unconditional with an actual metric bound T. Replacing T by a function of low-site damage uses Mabel's guarded comparisons.

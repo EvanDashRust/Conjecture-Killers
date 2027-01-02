@@ -13,3 +13,5 @@
 **Single-split cleanliness composes.** False. The two transverse splits of \(K_{2,4}\) in check_series.py each avoid dirty projections alone, but together admit a dirty eight-cycle. Exact compensation of all canonical cycles supplies the additional four-path constraint in [ExactRepair §4](ExactRepair.md).
 
 **Unconditional edge masks characterize all folds.** False. An old path through an intermediate site that is itself identified at the hub does not give a simple new cycle. The exact formula in HubOffsets records the sites that must stay distinct. Its finite tests include three actual assignments where the distinction changes the decision.
+
+**Every assignment of admissible ears gives disjoint alternatives.** Consecutive ears can intersect on a chain of open sites. In [the finite gap proof](LogMesh.md) the destinations are fixed after grouping, with a strict price guard even for the sum over all chosen ears. When the same group is used twice it must serve both ends of a single internal join. Direct physical tests exercise both destination changes and joins omitting the originally indicated hub.

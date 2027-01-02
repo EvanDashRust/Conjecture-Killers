@@ -49,5 +49,11 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | CleanEnd | F | Euclid ExactRepair §8 with V884 | interconnected layers without the clean guard |
 | HubOffsets | F | Euclid HubOffsets §1, V891 setup | local returns can hit all choices |
 | FourMasks | V | Euclid HubOffsets §§2–3 | physical realizability of the shadow |
+| TwoRails | U | Euclid TwoRails §§1–2 | disconnected exterior or large T |
+| IsolatedCover | F | Euclid TwoRails §§3–4 | stars enter between the tips |
+| LogMesh | U | Euclid LogMesh §§1–6 | metric threshold and smaller gaps |
+| NarrowBank | F | Euclid LogMesh §8 | subthreshold bank or narrow pair |
+| DamageMesh | C | M metric_damage §4 at 1bbfa550 and Euclid LogMesh §7 | subpolynomial prices or large damage |
+| JunctionCheck | V | Euclid check_junction and check_rails | no census of extremal gaps |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

@@ -1,0 +1,9 @@
+All alternative-hub arrays at 2 to 4 hubs and 60 seeded arrays each at 5 to 7.
+assignments 369476
+collisions 1403
+retargeted 1161
+skip_hub 282
+spanning 2928
+systems 926
+virtual_left 564
+virtual_right 594

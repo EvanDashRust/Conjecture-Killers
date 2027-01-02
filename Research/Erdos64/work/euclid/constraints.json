@@ -466,5 +466,83 @@
     "selection": "shift per test",
     "simultaneity": "two true disjoint paths when cross flags absent",
     "escape": "physical realizability of the shadow"
+  },
+  {
+    "id": "TwoRails",
+    "source": "Euclid TwoRails §§1–2",
+    "class": "U",
+    "object": "one or two sections of an admissible price test",
+    "statement": "Every rail vertex lies at ambient distance at most 20T from any connected D containing the outside, rail ends and specified forbidden boundary",
+    "hypotheses_order": "Fix X, geodesic-to-path bound T, path with gap g and rail lengths summing below g/2. Include labels in D in the cut test.",
+    "constants": "20T explicit integer",
+    "incidences": "X whole",
+    "selection": "paths on different heights used to compare costs",
+    "simultaneity": "both sections at once",
+    "escape": "disconnected exterior or large T"
+  },
+  {
+    "id": "IsolatedCover",
+    "source": "Euclid TwoRails §§3–4",
+    "class": "F",
+    "object": "true rungs between two isolated trims in the selected interval",
+    "statement": "All rungs at cap q hit at most 11q+5 neighborhoods of radius 40q",
+    "hypotheses_order": "Boundary corners joined and one rung coarsely crossed. All contacts from trims real and to opposite larger rail, combined width below g/2. Use §3 guards.",
+    "constants": "q at least 400T",
+    "incidences": "full physical host",
+    "selection": "walk used only for locating tips",
+    "simultaneity": "all rung choices covered",
+    "escape": "stars enter between the tips"
+  },
+  {
+    "id": "LogMesh",
+    "source": "Euclid LogMesh §§1–6",
+    "class": "U",
+    "object": "finite geodesic host, path immediately above a gap",
+    "statement": "g ≤ 10^12 b/ln b at T ≤ b^(1/100), for b≥3",
+    "hypotheses_order": "Ordinary fixed pair with a lower route, specified edge cycle cut open or proper paths across a cut of labels with connected exterior. For every simple geodesic and every alternative path, T bounds distances of its sites to that path.",
+    "constants": "explicit, no order comparison",
+    "incidences": "X unchanged",
+    "selection": "one assignment after grouping open intersections",
+    "simultaneity": "every eligible test in X",
+    "escape": "metric threshold and smaller gaps"
+  },
+  {
+    "id": "NarrowBank",
+    "source": "Euclid LogMesh §8",
+    "class": "F",
+    "object": "actual dyadic-free host with connected exterior to a true open component",
+    "statement": "If all pairs across a cut admit [l,u] off the component and u-l≥8C u/ln u then proper maximum M<8u",
+    "hypotheses_order": "C=10^12, u≥max(T^100,exp(4C)), 0<l≤u and T as for LogMesh",
+    "constants": "explicit",
+    "incidences": "actual path incidences",
+    "selection": "one attained cut price paired with its own exterior",
+    "simultaneity": "all cuts individually, no simultaneous spanning family",
+    "escape": "subthreshold bank or narrow pair"
+  },
+  {
+    "id": "DamageMesh",
+    "source": "M metric_damage §4 at 1bbfa550 and Euclid LogMesh §7",
+    "class": "C",
+    "object": "dyadic-free 2-connected physical X of order n≤2N with z low sites",
+    "statement": "For bounded z and fixed δ>0 one has O(1/ln b) relative gaps at b≥n^δ in each LogMesh test",
+    "hypotheses_order": "strict numerical one-defect comparison and M guarded rank/aggregate premises, choose fixed power c<δ/100 first, n sufficiently large last",
+    "constants": "asymptotic in the upstream bound T=O_c(z+n^c)",
+    "incidences": "metric in original X",
+    "selection": "one physical price per crossing test",
+    "simultaneity": "uniform at polynomial prices, not simultaneous realizations",
+    "escape": "subpolynomial prices or large damage"
+  },
+  {
+    "id": "JunctionCheck",
+    "source": "Euclid check_junction and check_rails",
+    "class": "V",
+    "object": "synthetic physical moves and small atlas",
+    "statement": "2928 spanning choices lift simply on the exact tested instances",
+    "hypotheses_order": "all destination maps through four hubs and 180 seeded larger arrays with specified open-overlap fixtures",
+    "constants": "exact finite",
+    "incidences": "synthetic hosts",
+    "selection": "one path per mask",
+    "simultaneity": "independent enumeration through four hubs",
+    "escape": "no census of extremal gaps"
   }
 ]

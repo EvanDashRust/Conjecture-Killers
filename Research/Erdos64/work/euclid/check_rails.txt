@@ -1,0 +1,9 @@
+cut_brackets 5150
+inversions 731
+metric_atlas 141
+ordered_lists 700
+physical_1_rail 300
+physical_2_rail 27
+physical_four_jumps 1000
+possible_steps 15274
+walk_systems 55

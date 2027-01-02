@@ -1,0 +1,1 @@
+{"hosts":350,"parts":410,"traversals":1503,"tails":5924,"triangles":1500,"prices":4992}

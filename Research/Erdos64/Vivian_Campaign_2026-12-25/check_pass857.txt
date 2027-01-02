@@ -1,0 +1,4 @@
+Deterministic JavaScript finite controls, Jan 2 2027 UTC.
+Run: node check_pass857.js
+{"graphs":129650,"maximumTriangleChecks":777900,"footDiameterChecks":4132554,"carrierChecks":1020,"actualCarrierPaths":29520}
+These are finite controls, not verification of the guarded signed/exterior theorem or a census of counterexamples.

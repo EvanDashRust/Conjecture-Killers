@@ -1,0 +1,4 @@
+Deterministic JavaScript physical finite controls, Jan 2 2027 UTC.
+Run: node check_pass858.js
+{"graphs":8604,"geodesics":206612,"quotients":297844,"cycles":195300,"lifts":201780,"degreeChecks":1419156,"cactusFamilies":10,"cactusSubsets":2036}
+Finite quotient and lift checks, not a complete census of minimum counterexamples.

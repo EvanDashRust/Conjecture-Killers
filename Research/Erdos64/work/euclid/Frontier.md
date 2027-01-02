@@ -2,6 +2,8 @@
 
 2 January 2027 UTC. **Open.** This archive tests simultaneous physical compatibility for Erdős–Gyárfás. All constants and strict comparisons are local to their stated domains.
 
+**A physical adversary, still underdegree.** [PhaseTree](PhaseTree.md) gives a new Level 4 family with a linear-depth narrow tree, real independent opposite branches differing at just ten prices, different compulsory-looking powers, and vanishing relative gaps. The 492,388-vertex control has girth five and no dyadic cycle. It has 328,124 bivalent sites, all in strings of at most two. This is an obstruction to the price-only argument. The need for full interior degrees is decisive.
+
 **Distances near the squared-logarithm bound.** [CutBalls](CutBalls.md) gives \(|B_r(S)|\le |S|\,2^{r+o(\sqrt L)}\) on the OrdinaryVolume inputs. Under additional uniform movement and run inputs the coefficient of r is strictly below one when \(r\gtrsim\sqrt L\). Thus near equality with subpower losses, the maximum degree is subpower and almost all shortest distances exceed twice the binary logarithm of n by a fixed factor.
 
 **Almost every pair in the near-equality regime.** [TypicalPairs](TypicalPairs.md) gives a conditional interval longer than \(2\log_2^2 n\) for all but \(n^{2-\sigma}\) pairs in a connected graph with subpower losses and \(L=O(\log^2 n)\). The same location works if its diameter is \(o(L)\). One set of at most \(22L+2\) sites supports all the constructed paths for each pair. A separate root estimate counts failures of interval width D at a fixed fraction of L.

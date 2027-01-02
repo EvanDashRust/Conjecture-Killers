@@ -1,0 +1,7 @@
+negative control ('dyadic cycle', 64, 46137)
+order, edges, degree counts, longest low chain, series, parallel, girth, circumference, count, min, max
+literal 128 128 fork levels 1 4ffac02037bdad7983c32f4470e46d4fd2161a481cd2a20d5b409349ff9415f9 (98512, 114954, [(2, 65628), (3, 32884)], 2, 98510, 16443, 5, 16900, 350, 48, 8450)
+literal 128 256 fork levels 2 36ea9347f5c121ec3afe83585bdee363b2845e6fe66f9f2853c26f1e66a74a57 (492388, 574520, [(2, 328124), (3, 164264)], 2, 492386, 82133, 5, 33796, 695, 48, 16898)
+menu only 256 1024 4 2441 96 67586
+menu only 512 2048 8 8805 192 135170
+menu only 1024 4096 12 17281 384 270338

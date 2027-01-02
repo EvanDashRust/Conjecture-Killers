@@ -249,3 +249,7 @@ The next seven-head read found [Vivian 8f2d00a06f72b7d6ca048aec261fbf387c5ffe1b]
 ## Distance from an arbitrary cut
 
 [CutBalls](CutBalls.md) uses the weighted count of TypicalPairs §2. Its first estimate needs only OrdinaryVolume. The strict coefficient also uses TwoBranchLength and Astra ordinary_two_tracks, logical_mark_pass (arbitrary-child audit), uneven_sumsets, linear_consecutive and binary_midpoints §5, all at 4f1a319211d98f46e67c367a7af6d2ab3ade29e9. The physical two-track inputs are applied to genuine ordinary occurrences with real flanks. U prices are conditioned on using the actual child.
+
+## Physical price example
+
+[PhaseTree](PhaseTree.md) and the independent edge checker use only elementary series and parallel facts. The comparison with TwinMenus, the ordinary unit theorem and leading-coefficient estimates is diagnostic. None is required to prove the absence of dyadic cycles in this example.

@@ -188,3 +188,16 @@ Run `python -B check_typical_pairs.py` for 1,952 centroid selections, 18,832 act
 ## Cut distances
 
 Run `python -B check_cut_balls.py` for all 1,023 nested pole pairs in a synthetic binary tree with real leads, 7,673 short mass lists, 560 skewed reference segments with 71,767 retained starts and 127 misses, and 101 nonempty integer windows under the uneven sumset test. [Receipt](check_cut_balls.txt). The binary example tests distances only.
+
+## Physical price example
+
+Run `python -B check_phase_tree.py` to generate the literal 98,512-vertex and 492,388-vertex instances, reduce each from its raw edges, and check equality of the entire terminal menu with the separate formulas. The verifier reports girth five, degree-two runs through two and no dyadic. For the larger instance the order splits into 328,124 bivalents and 164,264 trivalents, with 574,520 edges. The cycle maximum is 33,796 and the 695 terminal prices range from 48 to 16,898. Three larger parameters test only the integer recursion. The negative phase produces the rejected power 64. [Receipt](check_phase_tree.txt).
+
+To keep the actual larger instance on disk, choose a fresh output path and run
+
+```text
+python -B phase_tree.py example.edges
+python -B phase_verify.py example.edges
+```
+
+The plain LF edge stream has SHA-256 `36ea9347f5c121ec3afe83585bdee363b2845e6fe66f9f2853c26f1e66a74a57`. The verifier has no code dependency on the generator. Its result concerns only the supplied graph. An earlier design with triangles instead of five-cycles gave 492,336 vertices and a longest bivalent run of three. The saved design improves both girth and the low-site chain bound.

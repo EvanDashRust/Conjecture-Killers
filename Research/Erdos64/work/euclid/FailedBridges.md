@@ -99,3 +99,7 @@ The two actual connections through v are indispensable in [NoSharedTree](NoShare
 ## Arbitrary endpoint costs
 
 The first entrance into a body carrying a target can be at either port. A one-port estimate would not justify choosing that entrance by a shortest connection afterwards. [TypicalPairs](TypicalPairs.md) constructs the interval from both ports. The arbitrary access price still contributes to its location. In particular the common interval assertion at order N needs the additional diameter guard.
+
+## Nearly equal alternatives can have different powers
+
+[PhaseTree](PhaseTree.md) shows that even with real independent closures, linearly many starts at every fixed run width, initial and internal gaps \(O(\sqrt Q)\), and power prices with both preceding values present in the main branches, the binary tree need not contradict dyadic avoidance. The terminal choices meet at actual poles. The missing ingredient is full internal degree, already violated inside the equal-length branches of hexagons. The phase \(b/4\) failed at the small power \(b/2\), despite nonzero residues modulo b.

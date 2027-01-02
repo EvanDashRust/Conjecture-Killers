@@ -114,3 +114,7 @@ On the hypotheses of TypicalPairs, when \(L=O(\log^2 n)\), all but \(n^{2-\sigma
 ## Shortest versus available lengths
 
 On [CutBalls](CutBalls.md)'s inputs, near the squared-logarithm scale a connected graph with subpower low count has maximal degree \(n^{o(1)}\). With its additional interval hypotheses almost every pair has distance above \((2+\zeta)\log_2 n\) for some fixed \(\zeta>0\), as well as the separate squared-logarithm width in TypicalPairs. The two maxima concern different physical resources.
+
+## Physical stress test below full degree
+
+[PhaseTree](PhaseTree.md) is a Level 4 survivor with \(Q=64b^2\), a full subdivision of depth \(\Theta(Q)\), ordinary-looking menu tests, girth five, maximum degree three, and no adjacent triple of bivalents. A positive fraction of sites are bivalent. The rooted binary tests and actual prices survive, but the ordinary full-star input and the comparison on the elementary hexagons do not.

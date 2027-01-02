@@ -2546,5 +2546,31 @@
     "selection": "Select one low-interruption piece per line, fix price on each such line",
     "simultaneity": "Uniform error account for all record choices",
     "escape": "Positive density of missing decisions"
+  },
+  {
+    "id": "PhaseTree",
+    "source": "PhaseTree §§1–6",
+    "class": "U",
+    "object": "Explicit dyadic-free graph family, Level 4",
+    "statement": "Subcubic and 2-connected with girth 5 and degree-two strings ≤2. Competing fork menus differ on ten integers, different powers, mesh and longest interval Θ(√Q), linear depth in Q",
+    "hypotheses_order": "Powers of two b≥256, h=b² and Q=64h",
+    "constants": "Explicit finite constructions at every scale",
+    "incidences": "Positive fraction of bivalents, full stars absent",
+    "selection": "Fresh private graphs in each parallel alternative",
+    "simultaneity": "True paths and all actual simple cycles checked by composition",
+    "escape": "No valid minimum or local comparison on all pieces"
+  },
+  {
+    "id": "PhaseReplay",
+    "source": "check_phase_tree.py and phase_verify.py",
+    "class": "V",
+    "object": "Two literal graph edge streams and three abstract price lists",
+    "statement": "492388 and 98512 vertices, correct entire menus, no dyadic cycles. Wrong phase gives a 64-cycle",
+    "hypotheses_order": "Regenerate in CPython with assertions, ports 0 and 1",
+    "constants": "Exact finite arithmetic, executable domain",
+    "incidences": "Reported degree histogram and maximum bivalent string",
+    "selection": "Independent edge-only reduction compared to recurrence",
+    "simultaneity": "All simple cycles at each parallel reduction",
+    "escape": "Finite controls, not exhaustive graph-order search"
   }
 ]

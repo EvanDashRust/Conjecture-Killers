@@ -152,5 +152,13 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | PrescribedPair | C | Euclid PrescribedPair §§1–4 | unbounded arity or high-ratio row |
 | ExceptionalCover | C | Euclid PrescribedPair §§5–6 | high-ratio stars, large matching, three-label triangle |
 | StarChecks | V | Euclid check_two_levels, check_star_spread, check_restored_star, check_prescribed_pair | no large-order reduction |
+| LadderLoss | U | Euclid LadderLoss §§1–6 | c can already be as large as the path |
+| LongPathSurplus | C | Euclid LongPathSurplus §§1–4 | one giant internal cycle |
+| CircSigned | C | Euclid LongPathSurplus §5 | circumference much larger than minimum |
+| ReturnedMarks | C | Euclid ReturnedMarks | long external returns |
+| ReturnedSpread | C | Euclid ReturnedSpread | height slack too large |
+| StarArmCount | C | Euclid StarArmCount | genuine high-ratio arms with no repeated core guarantee |
+| RigidSpokes | C | Euclid RigidSpokes and V977 at e6004b64 | high-ratio slots |
+| LadderChecks | V | Euclid check_ladder_loss and check_returned_marks | no uniform price input verified |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

@@ -1,0 +1,1 @@
+{'chain_bills': 2000, 'cycle_lifts': 5011, 'other_gate_reentry': 102, 'paths': 960, 'shortenings': 55, 'suppressed': 1282, 'terminal_sides': 593, 'tests': 353}

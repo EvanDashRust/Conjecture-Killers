@@ -1,0 +1,1 @@
+{'deep': 461, 'exchanges': 243, 'greedy_cycles': 118, 'greedy_rungs': 123, 'ladders': 120, 'modified_cycles': 1465, 'multiple_steps': 566, 'quadratic_cycles': 2919, 'shallow': 1662, 'ties': 4661}

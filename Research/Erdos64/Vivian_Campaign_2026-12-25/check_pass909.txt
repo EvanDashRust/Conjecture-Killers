@@ -1,0 +1,3 @@
+integer interval triples 91125 feasible 78904 exact minimum order matched
+metric donor pair bounds 60750 no connector upper reserve needed 33750
+PASS: interval/rounding optimizer only; no minimum graph existence claim.

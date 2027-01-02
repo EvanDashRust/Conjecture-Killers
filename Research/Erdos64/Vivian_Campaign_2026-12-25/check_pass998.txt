@@ -1,0 +1,3 @@
+Rigid skeleton fixtures 186; incompatible edges 384; rich-list coverage tests 89160
+Route spread accounting checks 54300
+All controls passed. Not true minima.

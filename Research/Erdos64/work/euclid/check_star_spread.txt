@@ -1,0 +1,1 @@
+{'arm_contacts': 1301, 'cores': 108, 'hub_pairs': 324, 'thresholds': 1400}

@@ -143,5 +143,14 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | StrictSlabs | C | Astra site_deficit at 4f1a3192, V966 at f7b9acd5, CompactExterior §1 | scope and finite proof inputs |
 | CompactExterior | C | Euclid CompactExterior §§2–4 | one high-ratio owner may serve many sites |
 | SlabPackingCheck | V | Euclid check_slab_packing | no large-scale full degree claim |
+| TwoLevels | F | Euclid TwoLevels §§1–3 | scale may be large |
+| MarkedSpread | C | Euclid MarkedSpread and StarSpread §5 | unbounded price tails to marks |
+| StarSpread | C | Euclid StarSpread and StarGeometry | long core continuations |
+| ArmMajority | C | Euclid ArmMajority §§1–3 | high-ratio genuine arms |
+| Avoidance | C | Euclid RestoredStar §2 | p large compared with d |
+| RestoredStar | C | Euclid RestoredStar §§3–5 | divergent incident ratios |
+| PrescribedPair | C | Euclid PrescribedPair §§1–4 | unbounded arity or high-ratio row |
+| ExceptionalCover | C | Euclid PrescribedPair §§5–6 | high-ratio stars, large matching, three-label triangle |
+| StarChecks | V | Euclid check_two_levels, check_star_spread, check_restored_star, check_prescribed_pair | no large-order reduction |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

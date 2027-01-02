@@ -1,0 +1,1 @@
+{'joint_prices': 262, 'other_prices': 250, 'proper_cuts': 432, 'restorations': 816, 'rows': 281, 'support_graphs': 33864, 'two_site_covers': 3277}

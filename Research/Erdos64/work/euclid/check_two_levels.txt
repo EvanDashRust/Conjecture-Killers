@@ -1,0 +1,1 @@
+{'compatible_pairs_of_graphs': 2322, 'cut_tests': 506, 'direct': 5081, 'false_direct_bound': 128, 'first_hits': 6687, 'isolated': 76, 'leaf_blocks': 742, 'marks': 1419, 'opposite_pole': 3439, 'paired': 32, 'pieces': 507, 'rail_lists': 28, 'sample_distances': 208}

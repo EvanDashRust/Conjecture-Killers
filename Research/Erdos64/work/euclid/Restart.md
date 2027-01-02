@@ -2,7 +2,9 @@
 
 Branch `research/erdos64-euclid-straitjacket`. Work only in this directory. Latest audited baseline and subsequent reads in [DependencyMap](DependencyMap.md). Refresh all seven remote refs without changing any collaborator's branch.
 
-**Newest step.** [AmplifiedSlabs](AmplifiedSlabs.md) and [CompactExterior](CompactExterior.md) give simultaneous packing and a connected representative for all lost sites. Use the strict finite linear variant at order below N. Try a pair of horizontal joins at different heights to turn the packing into a small cut. Then apply [RemoteBlock](RemoteBlock.md) to the dispersed arm joints of V971 within each cut region. The least incident excess at x bounds the spread of paths to every such joint from one true label. Separate all guarded signed conclusions.
+**Newest step.** Read [RestoredStar §§2–4](RestoredStar.md#2-an-avoidance-lemma-with-a-cost-for-shortening) and [PrescribedPair](PrescribedPair.md). The block argument gives a signed interval avoiding a specified set, with the exact cost of the larger minimum. At arbitrary owner arity, each label outside a bounded exceptional cover must have a high ratio to the cover. The triangle plus isolates escape is gone under those inputs. Attack the unbounded-cover case, or force genuinely high-ratio arms when the core excess is comparable to D. Compare V973 terminal-tail descent.
+
+**Metric step.** [ArmMajority](ArmMajority.md) handles \(B\le\gamma 10^{-60}D\) even for unlimited terminal tails. [TwoLevels](TwoLevels.md) and [MarkedSpread](MarkedSpread.md) localize marks with a spread bound from just one pole. [AmplifiedSlabs](AmplifiedSlabs.md) and [CompactExterior](CompactExterior.md) give the simultaneous packing and the connected exterior for all lost sites.
 
 **Earlier step.** Read [PathVariation](PathVariation.md), [AccessTree](AccessTree.md) and [LayerSplits](LayerSplits.md). The whole first layer uses one physical tree metric at fixed cost, including the pendant length at each private lock. [PrivateLeaf](PrivateLeaf.md) gives a pruned region with just two actual contacts when other prices are narrow.
 

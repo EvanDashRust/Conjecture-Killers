@@ -1,0 +1,1 @@
+{"intervalTests":82740,"spanTests":79632,"compatible":25464,"pairs":777600,"periods":80,"actual":24}

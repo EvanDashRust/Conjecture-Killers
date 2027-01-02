@@ -13,22 +13,26 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 
 | Key | Status | Source | Escape |
 |---|---|---|---|
-| Order | U | S terminal_comparison §Exact reduction | all finite tests |
-| Series | U | V816 §1 | one reassembly at a time |
-| Bank | F | V816 §3 | bank and disjoint complementary arc |
-| Audit | F | V804 §§1–3 | all guarded results |
-| Ratio | C | V850 §3 and M radial_incidence | after actual reassembly |
-| Saturation | F | V859 §3, V860 §1 | same run only |
-| Exposure | C | M leviathan_exposure §1 and V859 §§1–2 | pure incidence claims together under guards |
-| ClassTransfer | U | V869 §§1–3 | BC-STRONG only for class transfer |
-| Fold | F | V866–867 | each coloring separately |
-| Tips | F | V868 §§1–3 | same Q and bank |
-| Inherit | F | M leviathan_all_contacts §§1–2 | do not mix two bank systems |
-| High | C | M leviathan_high_band §§1–4 | no common choice of pairs |
-| Carrier | C | V870 §§3–5, M restart_power, restart_unweighted | same test domains |
-| Product | F | A PairAllocation §§3–4 | all cross choices, no same-side packing |
-| Ceiling | C | A CeilingImplication, M expander_half | no BC route in BC proof |
-| Eastern | C | E+ unification/Density | ordinary estimates only |
-| Fixture | V | Euclid FoldCompression §2 | same graph |
+| Order | U | S terminal_comparison §Exact reduction | possible bivalent |
+| Series | U | V816 §1 | large individual pieces |
+| Bank | F | V816 §3 | no bounded bank or giant gap |
+| Audit | F | V804 §§1–3 | unproven uniform constant |
+| Ratio | C | V850 §3 and M radial_incidence | unbounded ratio |
+| Saturation | F | V859 §3, V860 §1 | long span or price hole |
+| Exposure | C | M leviathan_exposure §1 and V859 §§1–2 | one long owner |
+| ClassTransfer | U | V869 §§1–3 | changed radial geometry |
+| Fold | F | V866–867 | incompatible cores |
+| Tips | F | V868 §§1–3 | unabsorbable gain |
+| Inherit | F | M leviathan_all_contacts §§1–2 | new minimum may be small |
+| High | C | M leviathan_high_band §§1–4 | unbounded high-band ratio |
+| Carrier | C | V870 §§3–5, M restart_power, restart_unweighted | superpolynomial order |
+| Product | F | A PairAllocation §§3–4 | many markers but few lengths |
+| Ceiling | C | A CeilingImplication, M expander_half | neither strict estimate proved |
+| Eastern | C | E+ unification/Density | density slack |
+| Fixture | V | Euclid FoldCompression §2 | three low open sites |
+| Packing | U | V876 §1, Mader S-path theorem | growing q |
+| Moment | C | M radial_cut_power §8 | large transverse ratio |
+| Joint | F | Euclid JointForest §§2–3 | debt too large |
+| JointCount | C | Euclid JointForest §§4–5 | unbounded hub distances |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

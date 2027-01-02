@@ -1,0 +1,3 @@
+packing {"distinct_masks": 42583, "tests": 1420, "tight": 1}
+one old joint {"atlas": 209, "hubs": 1260, "lifts": 461, "multi": 420, "multi_lifts": 6696, "positive_tolls": 420, "pruned_vertices": 1883}
+single-bank circuit lifts {"external": 882, "forest": 338, "internal": 551}

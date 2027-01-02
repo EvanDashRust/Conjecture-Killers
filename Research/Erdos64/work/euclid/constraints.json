@@ -219,5 +219,57 @@
     "selection": "all actual closures",
     "simultaneity": "same graph",
     "escape": "three low open sites"
+  },
+  {
+    "id": "Packing",
+    "source": "V876 §1, Mader S-path theorem",
+    "class": "U",
+    "object": "connected open test, arbitrary true classes",
+    "statement": "There is an ordinary hitting set S of size t≤2q for cross-class proper excursions with packing q.",
+    "hypotheses_order": "For every partition, paths may reuse labels across the packing, never ordinary sites.",
+    "constants": "exact",
+    "incidences": "restore S as child labels",
+    "selection": "one cut hits all",
+    "simultaneity": "one ordinary separator",
+    "escape": "growing q"
+  },
+  {
+    "id": "Moment",
+    "source": "M radial_cut_power §8",
+    "class": "C",
+    "object": "family of disjoint connected strict tests in common host ≤2N off common label union Y",
+    "statement": "For failures of E_xy≥(γ−ξ)d_xy at every transverse pair, Σ D_i^s≤C #Y on bounded transverse ratios with D_i≥A(1+z_i).",
+    "hypotheses_order": "Fix s,R,0<ξ<γ first. One actual cut per test. Guarded signed and local inputs.",
+    "constants": "unevaluated uniform constants",
+    "incidences": "low count in test",
+    "selection": "one pair per successful cut",
+    "simultaneity": "family charge",
+    "escape": "large transverse ratio"
+  },
+  {
+    "id": "Joint",
+    "source": "Euclid JointForest §§2–3",
+    "class": "F",
+    "object": "physical separated classes and ordinary cut S",
+    "statement": "A same-class boundary can be trimmed to one joint at toll ≤floor(a/2)+1 on a sufficiently deep crossing. Short and signed selected records form one forest.",
+    "hypotheses_order": "θ=γ/32, a+2≤θ²D, F≤θD. One actual record per different old class. Use lifted interval excess at least γ/4 times an actual comparison price.",
+    "constants": "effective for supplied intervals",
+    "incidences": "retained ordinary stars intact",
+    "selection": "one chosen virtual circuit",
+    "simultaneity": "at most one old exterior per cycle",
+    "escape": "debt too large"
+  },
+  {
+    "id": "JointCount",
+    "source": "Euclid JointForest §§4–5",
+    "class": "C",
+    "object": "same classes, arbitrarily many labels and hubs",
+    "statement": "At most t+C t/D^s classes have a short approach or any controlled cut. Every other class forces one hard incidence per child. Bounded-hub children force a same-pair ratio.",
+    "hypotheses_order": "Fix exponent s>0, R≥1, z_0≥3 and optional hub cap J before D. M moment and A finite extraction.",
+    "constants": "asymptotic",
+    "incidences": "at most two extra losses in extraction",
+    "selection": "per-class certificates",
+    "simultaneity": "one joint exception count",
+    "escape": "unbounded hub distances"
   }
 ]

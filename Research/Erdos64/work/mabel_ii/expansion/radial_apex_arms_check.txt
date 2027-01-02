@@ -1,0 +1,4 @@
+Positive tripod legs 5600
+True two-contact core and bypass checks 200
+Angular target placements 5000
+All checks passed

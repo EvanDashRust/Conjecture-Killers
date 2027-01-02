@@ -180,6 +180,11 @@ jump_switch_check PASS
 shared_jump_check PASS
 expander_restart_controls PASS
 radial_apex_modulus_check PASS
+physical_terminal_check PASS
+shared_jump_exits_check PASS
+expander_jump_hub_check PASS
+radial_apex_arms_check PASS
+shared_jump_actual_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 184 failed 0
+Replays 189 failed 0

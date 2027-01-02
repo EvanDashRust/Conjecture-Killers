@@ -4,6 +4,10 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## Lower volume and actual hubs
+
+Read [the terminal neighborhoods](physical_terminal_growth.md) and [their controls](physical_terminal_check.txt). The fixed outer layer controls the order of a true ball at each radius. Expansion and metric growth are separate. For the gap route, [proper exits](shared_jump_exits.md) extend the strict ratio, and [the stabilized matching](shared_jump_actual.md) gives an actual finite hub set in the ordinary case. Use [the multiple-hub test](expander_jump_hub.md) only with the stated first-exit guards. Then read [fresh positions](radial_apex_fresh.md) and [the two alternatives](radial_apex_arms.md). Additional controls are [proper paths](shared_jump_exits_check.txt), [actual destinations](shared_jump_actual_check.txt), [multiple hubs](expander_jump_hub_check.txt) and [last arms](radial_apex_arms_check.txt). The powered arms use a fixed shift at the chosen base.
+
 ## Equality and local scale
 
 For the fixed-pair and prescribed-edge coefficient read [three simultaneous jumps](shared_jump_equality.md), with the [switched ladder](jump_ladder.md) for the last case. The [circular proof](jump_circle.md) is independent of the full classification. Then use [the paired and fixed tips](jump_parity.md) at arbitrary relative gap. The matching and Hamiltonian path checks are [here](shared_jump_check.txt) and [here](jump_switch_check.txt). No claim that the whole spectrum of a cycle attains the powers follows from these ratio bounds.

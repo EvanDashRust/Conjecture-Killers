@@ -4,6 +4,16 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## A lower volume bound in the original metric
+
+For h robust terminals Y, every \(1\le R\le h^{1-\epsilon}\) now satisfies
+\[
+    |B_R(Y)|/R^p+|E_R\cap B_R(Y)|\gtrsim h,\qquad p=1/(1-\delta).
+\]
+Here \(E_R\) records original lows and sites where short cycles fail to join the incidences into one class. See [the fixed outer layer proof](physical_terminal_growth.md), including the [allocation at individual terminals](physical_terminal_growth.md#5-simultaneous-allocation-inside-each-neighborhood) and [localization on the nested blocks](physical_terminal_growth.md#6-the-actual-exposed-blocks). The cut lower bound needs the extra terminal-majority assumptions at the disjoint-path exponent. At polynomial R and bounded damage the exceptional charge is bounded by the rank argument. Volume in a physical neighborhood alone does not close the expansion gap.
+
+[Allowing third-label exits](shared_jump_exits.md) still gives a coefficient strictly below \(3/2\) for gaps on the union of proper prices, with the true exterior cost of one least high pair. At any fixed positive gap fraction the [actual landing argument](shared_jump_actual.md) and [multiple-hub test](expander_jump_hub.md) give a long shortest path after deleting boundedly many real vertices in the ordinary and prescribed-edge cases. For an unrestricted proper test retain the stated limitations on additional labels. At a single hub [fresh incidences](radial_apex_fresh.md) and [the arm alternatives](radial_apex_arms.md) require either many incidences at large components or many disjoint private terminal pieces whose shifted least powers are expensive even though their ordinary prices have nearly linear counts at intermediate scales.
+
 ## A strict ratio and an interval of repeated destinations
 
 [Three simultaneous jumps](shared_jump_equality.md) and [switched rails](jump_ladder.md) improve the coefficient on ordinary terminal gaps to **strictly below \(3/2\)** at the same additive threshold. The same holds for cycles through a prescribed edge and for [all cycle lengths](jump_circle.md), or with an exterior charge at exactly two labels. These deductions use the separately guarded arbitrary-multiple input. For any remaining fixed positive relative gap, [a parity argument](jump_parity.md) forces arbitrarily many separate tip pairs in the normalized limit, with no two movable pairs crossing, and a whole interval with a constant finite partner set. These facts concern limits of actual tips. A single limiting label need not yet be one physical vertex.

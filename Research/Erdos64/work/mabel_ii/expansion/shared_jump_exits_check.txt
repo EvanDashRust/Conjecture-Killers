@@ -1,0 +1,3 @@
+Jump count 2 connected orders 1 proper lifts 103 opening tests 103
+Jump count 3 connected orders 4 proper lifts 1159 opening tests 3477
+Separate full-rung substitutions at a common third label 1352

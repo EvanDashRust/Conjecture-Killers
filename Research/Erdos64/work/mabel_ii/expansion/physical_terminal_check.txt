@@ -1,0 +1,4 @@
+annular cuts 84
+block prefixes 318
+geometric exponents 8497
+terminal assignments 65

@@ -1,0 +1,3 @@
+Four-jump or direct reversals 640 positive subgap savings
+Positive residue repairs 65640 integer targets
+Repeated actual hub pairs 168 simple doubled powers

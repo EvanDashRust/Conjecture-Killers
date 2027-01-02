@@ -1,0 +1,8 @@
+pair interval checks 1533
+price bands 1994
+ray selections 450
+shared contacts 222
+simple pair cycles 82008
+thinned free path 75
+whole list free path 75
+OK

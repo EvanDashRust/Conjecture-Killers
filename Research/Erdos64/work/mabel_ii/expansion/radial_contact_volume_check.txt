@@ -1,0 +1,5 @@
+block intersection tests 84
+first entrances 1049
+light-side three-target tests 2998
+parallel gate payments 630
+relevant blocks 1507

@@ -4,6 +4,25 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## Two specific ways the physical order can still escape
+
+[The finite count](fork_rank.md) uses the raw maximum p at an opening and the number k of real slots of maximum at least t. Let B bound \(\ln k/\ln(2p/t)\) over these openings and take B at least one. Let r be the largest height of a **subdivided perfect binary tree** of incompatible choices in which the first child is the largest raw and exceeds half the parent price, while the other sits in the unique rival slot and attains at least \(p^{1-\eta}\), at some fixed \(0<\eta<1\). Unbranched steps are free. At the minimum of order N with a bivalent and free path cap L, the finite bound is
+\[
+            N\le 1+128 L^{q+1+r},\qquad
+  q=\max\{4\lceil B\rceil+6,\ 1+\lceil 2/\eta\rceil\}.
+\]
+Uniform bounded B and r would suffice for the unrestricted absolute ceiling on the path inputs. An unbounded number of forks on one descent would not suffice for unbounded r. The [fan test](fork_rank.md#5-what-an-unbounded-count-exponent-requires) interprets the other alternative. Every fixed-power subset of an exceptional layer needs growing fan size into its own actual endpoints. [A direct count near half](expander_half_layer.md) bounds \(\ln(2+k)\) by \(O(1+\max(0,p-\max_f p_f-t))\). [The two-label test](radial_gate_layers.md) gives four independent large sections in its second case.
+
+There is a [stronger nested alternative](fork_corridor.md) in a large actual strict block with \(D=\ln V/\ln(2P)\to\infty\), where V and P are its order and true maximum. If \(B=o(D)\) across its derivation, then after one initial selection, growing branching and growing depth are both mandatory, with **every selected child** of order \(V^{1-o(1)}\). All tested rival maxima on this tree have the same exponent in one selected Q. At every branching the rival slots have maxima in \([s,s+o(s)]\) at the local scale s. Every pair gives the full independent sum with its actual positive shift \(o(s)\) on one simple physical cycle. All these rivals on one list can also be visited on a separate simple path with free ends. On the stated additional signed and gap inputs each slot in these lists must have sublinear minimum and sublinear consecutive width. We have no contradiction from these requirements.
+
+### Current lower and upper path tests
+
+Use [repeated contacts](shared_phase_volume.md) at arbitrary degree. For a nonempty actual deletion S covering every original low, free path length L off S and order \(v\le 2N\), the bound on its stated inputs is
+\[
+             \ln(v/|S|)\ll\sqrt L\,\ln(2+\ln(2L)).
+\]
+In particular at either minimum we now require \(L\gg(\ln v/\ln\ln\ln v)^2\). At the one-defect minimum with \(\Delta\le L^C\) the [fork bound](fork_rank.md#7-an-improved-path-lower-bound-unless-a-large-fan-is-present) removes that denominator. These are still compatible with the guarded \(L=v^{o(1)}\). The universal expansion lower bound from connectivity and the matching whole-order upper exponent remain as below. No absolute or numerical order ceiling has been proved.
+
 ## A path meeting both sides of any real contact cut
 
 In a simple 3-connected graph, three pairwise disjoint paths of weight at least b under any nonnegative edge weights [force a simple path of weight at least \(16b/15\)](expander_three_paths.md). More generally when the neighbors of a connected open set with at least three contacts are divided into two nonempty classes, one proper passage across those classes retains at least a fifteenth of the weight of any given internal path. This applies before deleting other contacts. In a genuine rigid skeleton each selected passage can be lifted at fixed genuine prices. After one deletion the remaining graph need not be 3-connected. No iteration of the fifteenth gain under such deletions is used.

@@ -1,0 +1,3 @@
+trial paths, other edges charged 14051 83032
+opposite lists, private tests, permutations excluded 3706 4673 1242
+history budgets 210

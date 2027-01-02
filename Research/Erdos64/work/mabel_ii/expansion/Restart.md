@@ -4,6 +4,16 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## Resume at the two volume obstructions
+
+First read [the finite branching and rank calculation](fork_rank.md), [its controls](fork_rank_check.txt), [the physical rival systems at nearly full order](fork_corridor.md) and [their checks](fork_corridor_check.txt). The rival coordinates use paths **through** the third contact within each actual shore. Both suffixes have positive length. Allowing shared tips on an abstract rail can make the proposed free path nonsimple. The binary tree in the first count is permitted to skip levels. The synchronized families of the second count protect all actual volume losses, without claiming a cycle on more than two rivals.
+
+At a price layer first check [the additive half bound](expander_half_layer.md) and [its controls](expander_half_layer_check.txt), [one and two actual labels](radial_gate_layers.md) with [their tests](radial_gate_layers_check.txt), then [fan packing](shared_fan_packing.md) and [fans into whole regions](shared_fan_regions.md), with [the basic checks](shared_fan_packing_check.txt) and [region checks](shared_fan_regions_check.txt). The packing theorem uses a cap on **all path lengths**, which must be kept separate from the cap on visits to designated links.
+
+For the free path lower bound use [the small-deficit test](expander_near_packing.md) and [its finite checks](expander_near_packing_check.txt), [contact volume](radial_contact_volume.md), [aggregate skeleton orders](shared_shadow_volume.md), [common-pole choices](shared_pole_phases.md), [the transfer to all degrees](shared_phase_volume.md) and [the remaining summation](shared_phase_sum.md). Check [contacts](radial_contact_volume_check.txt), [skeletons](shared_shadow_volume_check.txt), [pole changes](shared_pole_phases_check.txt) and [the weighted sum](shared_phase_sum_check.txt). Measurements at a repeated pole are made only once per phase. The small-block estimate uses the preceding volume bound, with the improved lower rate used only downstream.
+
+[The gate estimate near half](radial_gate_half.md) and [its controls](radial_gate_half_check.txt) bound the logarithm of the entire high layer by \(O(\ln p+\sqrt{(1+d)\ln(3+d+\ln(2p))})\) at \(d=p-2t,\ p/4\le t\le p/2\). Its comparisons require actual private incidences. They use two disjoint connections in some pairing.
+
 ## Transverse weight
 
 For repeated separators use [the new three-path lemma](expander_three_paths.md) and [its finite controls](expander_three_paths_check.txt). The two outside path choices can be fixed first. In the colored reduction keep the two different original exterior names and allow a final change at the first hit on an inner passage. To use it inside earlier deletions, check all exterior exits of the actual open set. A marked balance only at the level of an earlier graph is insufficient. The [local slot proof](expander_local_slots.md) also allows dyadic rescaling separately in each surviving block with the indicated order test.

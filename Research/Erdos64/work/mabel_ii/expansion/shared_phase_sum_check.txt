@@ -1,0 +1,10 @@
+Arbitrary weighted Cauchy and unary codes 2000
+log2 L, classes, kept cost divided by sqrt(L) V
+48 2 0.0083970
+56 2 0.0080179
+64 3 0.0113496
+100 3 0.0099890
+200 4 0.0110606
+400 4 0.0089534
+800 4 0.0077549
+1500 5 0.0086839

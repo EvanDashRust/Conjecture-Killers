@@ -1,0 +1,3 @@
+weighted pairs, connectors 537 1831
+graph sets, simultaneous cut rounds 139 567
+three-loss light sides 18

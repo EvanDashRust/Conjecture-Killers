@@ -413,6 +413,18 @@ expander_light_check PASS
 radial_branch_volume_check PASS
 shared_fan_core_check PASS
 expander_three_paths_check PASS
+fork_rank_check PASS
+shared_fan_packing_check PASS
+shared_fan_regions_check PASS
+expander_near_packing_check PASS
+fork_corridor_check PASS
+expander_half_layer_check PASS
+radial_gate_layers_check PASS
+radial_contact_volume_check PASS
+shared_shadow_volume_check PASS
+shared_pole_phases_check PASS
+shared_phase_sum_check PASS
+radial_gate_half_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 417 failed 0
+Replays 429 failed 0

@@ -1,0 +1,11 @@
+marker tests 136
+necessary branch choices 270
+ranked nodes 112414
+serial tests 129
+several second-class children 136
+skeletons with eligible markers 52
+two active classes 622
+unbalanced chain length 1000
+unrestricted side steps 90226
+weight systems 808
+OK

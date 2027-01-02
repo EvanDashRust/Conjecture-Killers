@@ -1,0 +1,6 @@
+Color systems 256 orders served 2432 crossings 23024 changed entrance index 1120
+conflicts 3444
+immediate 422
+parallel power closures 19729
+prefix 888
+systems 12

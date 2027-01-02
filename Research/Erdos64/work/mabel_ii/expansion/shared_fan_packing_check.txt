@@ -1,0 +1,7 @@
+connectivity screens 2010
+fans 272
+graphs 210
+old noncenter starts 32
+residual blockers 619
+same-center pairs 146
+suffixes 333

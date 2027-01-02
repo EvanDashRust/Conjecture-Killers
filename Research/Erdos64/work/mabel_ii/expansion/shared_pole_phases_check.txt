@@ -1,0 +1,5 @@
+common-pole tests 37956
+independent-cut tests 36
+repeated gates 588
+terminal gates 1149
+weighted drop lists 1800

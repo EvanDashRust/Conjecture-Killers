@@ -108,7 +108,11 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "measured_blocks_check","radial_relative_volume_check","shared_three_orders_check",
       "expander_light_check",
       "radial_branch_volume_check","shared_fan_core_check",
-      "expander_three_paths_check"]
+      "expander_three_paths_check",
+      "fork_rank_check","shared_fan_packing_check","shared_fan_regions_check","expander_near_packing_check",
+      "fork_corridor_check","expander_half_layer_check","radial_gate_layers_check","radial_contact_volume_check","shared_shadow_volume_check","shared_pole_phases_check",
+      "shared_phase_sum_check",
+      "radial_gate_half_check"]
 
 
 def run(script):

@@ -1,0 +1,5 @@
+absorption 998
+components 2454
+heavy 6882
+light 752
+thresholds 44

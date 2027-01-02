@@ -4,6 +4,16 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## Squared logarithm with arbitrary actual losses
+
+[The whole-side comparison](whole_pole_charge.md) removes the remaining triple-logarithm loss in the path lower test. For a simple dyadic-free graph of order \(v\le2N\) with a nonempty set S covering all actual low sites, every free path cap \(L\ge3\) off S satisfies
+\[
+                  \ln(v/|S|)\le C\sqrt L .
+\]
+For \(t=|U|/(1+z+|\partial U|)\to\infty\), with z original lows in U, some simple path **wholly in U** has length \(\Omega(\ln^2 t)\). At either minimum the expansion lower bound as a function of L is \(\exp(-O(\sqrt L))\). The bound by connectivity is separate. This is an alternative proof of the same rate as [Euclid's independent derivation](https://github.com/EvanDashRust/Conjecture-Killers/blob/2d48230d51f9fa573d2d00e2781e64a00967930f/Research/Erdos64/work/euclid/RelativeSquareLog.md). At either minimum the remaining gap on the guarded inputs is \(\Omega(\ln^2 v)\) versus \(v^{o(1)}\) for paths. This does not give an absolute ceiling.
+
+At an opening of terminal maximum p the [two-label family of 16 gates](expander_gate_three.md) gives a true terminal route paying three of their indicated maxima. Thus at \(t>p/3\) a superpolynomial layer in p must use the one-center escape of [the gate test](radial_gate_layers.md). The count alone does not bound that star.
+
 ## Two specific ways the physical order can still escape
 
 [The finite count](fork_rank.md) uses the raw maximum p at an opening and the number k of real slots of maximum at least t. Let B bound \(\ln k/\ln(2p/t)\) over these openings and take B at least one. Let r be the largest height of a **subdivided perfect binary tree** of incompatible choices in which the first child is the largest raw and exceeds half the parent price, while the other sits in the unique rival slot and attains at least \(p^{1-\eta}\), at some fixed \(0<\eta<1\). Unbranched steps are free. At the minimum of order N with a bivalent and free path cap L, the finite bound is

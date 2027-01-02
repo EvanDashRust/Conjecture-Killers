@@ -4,6 +4,12 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## Whole-side projection with a fixed set of exterior labels
+
+Use [the no-loss lower proof](whole_pole_charge.md) and [its controls](whole_pole_charge_check.txt). Read the small-block and shadow calculations before the new two-pass count. All I sites are chosen before red sites are marked. Make at most three projections in each antichain. The extra invariant on a forbidden pole is necessary when paying repeated choices by a single path. For comparison see [the independent order calculation at Euclid 2d48230d](https://github.com/EvanDashRust/Conjecture-Killers/blob/2d48230d51f9fa573d2d00e2781e64a00967930f/Research/Erdos64/work/euclid/RelativeSquareLog.md). The earlier summation criteria are no longer needed for this rate.
+
+[Three actual marked turns](expander_gate_three.md) and [the assignment control](expander_gate_three_check.txt) exclude the large two-label alternative above one third. In cross-campaign comparisons use [Vivian 1002–1006](https://github.com/EvanDashRust/Conjecture-Killers/tree/772f8977f/Research/Erdos64/Vivian_Campaign_2026-12-25) on macroscopic renewal, the low hull and the residual isometric cycle. Keep the price-relative test separate from the volume-relative one.
+
 ## Resume at the two volume obstructions
 
 First read [the finite branching and rank calculation](fork_rank.md), [its controls](fork_rank_check.txt), [the physical rival systems at nearly full order](fork_corridor.md) and [their checks](fork_corridor_check.txt). The rival coordinates use paths **through** the third contact within each actual shore. Both suffixes have positive length. Allowing shared tips on an abstract rail can make the proposed free path nonsimple. The binary tree in the first count is permitted to skip levels. The synchronized families of the second count protect all actual volume losses, without claiming a cycle on more than two rivals.

@@ -425,6 +425,8 @@ shared_shadow_volume_check PASS
 shared_pole_phases_check PASS
 shared_phase_sum_check PASS
 radial_gate_half_check PASS
+whole_pole_charge_check PASS
+expander_gate_three_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 429 failed 0
+Replays 431 failed 0

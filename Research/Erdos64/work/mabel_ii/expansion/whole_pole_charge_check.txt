@@ -1,0 +1,14 @@
+binary weight budgets 19900
+bundle payments 2
+first small exceptions 19276
+free and independent exits 36
+genuine openings 450
+low pole pruned 27
+projection 1 20739
+projection 2 91544
+projection 3 6338
+shared-pole payments 16
+simple degree tests 270
+two-edge openings 810
+two-pass nodes 66253
+OK

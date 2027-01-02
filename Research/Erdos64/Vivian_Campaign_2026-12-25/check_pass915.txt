@@ -1,0 +1,3 @@
+fixtures 160 low hulls 696 color two-fans 4468 exclusive average bounds 2087
+least-high closure checks 246 gap-free age lifts 1176 debt cases 60
+PASS: actual paths and integer controls; fixtures not true minima.

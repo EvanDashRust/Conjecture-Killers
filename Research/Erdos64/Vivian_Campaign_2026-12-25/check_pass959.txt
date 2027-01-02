@@ -1,0 +1,1 @@
+{"hosts":869,"gaps":1397,"induced":2643,"rankOne":813,"ears":741,"basisCovers":2762,"arith":33191,"fullDeficit":408}

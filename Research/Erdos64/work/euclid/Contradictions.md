@@ -74,3 +74,7 @@ Under the indicated generator, local comparison and short-deletion inputs, [Almo
 ## All the fixed width at the top
 
 At a strict ordinary two-pole root with growing maximum p, the confinement of every r-step interval above .999p fails under the uniform inputs of [EarlyBank](EarlyBank.md). Each realized descent would have at least a positive fraction of p downstream prices forced at many independent binary choices, violating the exponential first moment of the total survival weight. [Renewal](Renewal.md) removes the nonrenewal branch of V991 at any fixed width in the larger-maximum orientation. It does not produce a complete-star descendant.
+
+## A quadratic restriction on a surviving gap
+
+[MeshCover](MeshCover.md) excludes \(m-l\ge \sqrt{m}\,n^\eta\) for any fixed \(\eta>0\) and large n under [AngularTransfer](AngularTransfer.md) and its inputs. The metric covering step can be replaced by an independent assumption on the two actual deletions. Testing all bins at once removes the need for a common lower bound on the number of distinct lengths offered by each high-degree label. This result is conditional.

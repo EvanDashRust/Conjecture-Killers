@@ -75,3 +75,7 @@
 ## Location, carrier and scale
 
 The denial of a width at the top in [EarlyBank](EarlyBank.md) gives one fixed r and one small fixed relative slack. Its proof does not automatically put an interval below every small fraction of p. If the final raw has maximum comparable to p throughout the available initial movement, reflecting all its prices at a single power need not land within that movement. Even an interval at sublinear cost does not by itself imply a missing *vertex* at that price cutoff. Use true minimum prices through the vertices separately from their maximum traversals.
+
+## Feasible omissions and marginal damage
+
+In [ChordOrders](ChordOrders.md) a complete graph of six detours between four bins still has an order in which all seven nonempty even selections make disconnected circuits. A local degree test does not imply a connected shortening. In [BoundaryBall](BoundaryBall.md) the whole collection of omitted contacts can be represented at one label only in the individually successful test. The boundary sphere can be arbitrarily large. Applying an unpunctured diameter or rank theorem with the old low count inside that ball is invalid.

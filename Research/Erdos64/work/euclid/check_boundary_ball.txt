@@ -1,0 +1,2 @@
+Biconnected dyadic-free atlas graphs through order 7 and all proper nonempty deletions.
+[('accesses', 583), ('annuli', 29000), ('atlas', 10), ('deletions', 916), ('failure at 2', 1000), ('failure at 4', 198), ('successful', 242)]

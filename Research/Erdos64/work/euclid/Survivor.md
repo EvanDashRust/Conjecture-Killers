@@ -70,3 +70,7 @@ For the independent high set S let k count components **not** containing q and l
 ## A genuine price gap remains at every close pair
 
 Under [Renewal](Renewal.md), at each sufficiently large V991 close pair, orient by the larger maximum P. Every requested fixed width W can be funded in the partner, with a missing window of W+1 integers and actual choices on both sides in this arm, leaving at least P/10000 above the first allowed upper price. This is a simultaneous assertion about availability in every pair. The pairs' different core connectors can intersect. The new low carrier may contain all vertices, or an outside owner's excesses can include two disjoint pairs. A new complete star has yet to be obtained.
+
+## What the new distance budget permits
+
+In the guarded domain of [BoundaryBall](BoundaryBall.md) every h-site puncture is covered by \(O(1+z+h\log(2n))\) subpower-radius intrinsic balls. Different balls can have unrelated volumes and degrees. A genuine ordinary slot at any polynomial scale D can be tested against its whole exterior by a cover charging its two interface sites. If the exterior reaches \(4D\), every interval in the slot through D has width at most \(\sqrt D\,n^{o(1)}\) by [MeshCover §5](MeshCover.md#5-conditional-consequences-in-a-physical-graph). The lower exponent in radial_ap_interval can be smaller. A new owner need not exist at the gap.

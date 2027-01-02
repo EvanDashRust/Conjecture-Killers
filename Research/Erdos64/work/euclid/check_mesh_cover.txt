@@ -1,0 +1,2 @@
+Synthetic ordered lists, both witness directions, separated ranks and second deletions
+[('active channels', 927), ('anchors', 6485), ('cleared', 27136), ('empty', 284)]

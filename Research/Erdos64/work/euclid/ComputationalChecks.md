@@ -144,3 +144,7 @@ The interval description records repeated positions compactly. The extreme cases
 ## Price access and reopening
 
 Run `python -B check_price_access.py` for the 995 connected nontrivial atlas graphs through order seven at every terminal pair and price cut. Among 65,840 cuts there are 43,455 mixed generator splices and 22,385 fully covered cases. `python -B check_early_bank.py` integrates 500 adaptive depth-eight trees exactly, tests the reflected grid with actual interruptions on both sides of a dyadic, and checks 100,000 integer orientations including reverse and immediate exclusions. See [access](check_price_access.txt) and [bank](check_early_bank.txt) receipts. These finite controls test the counting and geometry separately from the unbounded uniform comparisons.
+
+## Puncture and path geometry
+
+Run `python -B check_boundary_ball.py` for 916 proper nonempty deletions, apex access and 29,000 radial separations. [Receipt](check_boundary_ball.txt). `python -B check_chord_orders.py` classifies every order on a complete four-bin instance and checks the three positive reconnections on 900 instances. [Receipt](check_chord_orders.txt). `python -B check_mesh_cover.py` checks separated ranks and the second deletion on 27,136 synthetic surviving links. [Receipt](check_mesh_cover.txt). The ordered lists implement the price and span comparisons only. None of these programs checks the entire unbounded angular transfer.

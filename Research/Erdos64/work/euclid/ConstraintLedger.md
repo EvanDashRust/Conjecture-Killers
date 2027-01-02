@@ -180,5 +180,12 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | EarlyBank | C | EarlyBank §§1–7 | small signed surplus possible |
 | SurvivalWeight | F | EarlyBank §6 | no real movement without a physical tree |
 | Renewal | C | Renewal §§1–3 | low hull may already contain all vertices |
+| PunctureProjection | F | BoundaryBall §2 | a boundary sphere can have many low sites |
+| SphereSelection | U | BoundaryBall §3 | a few escaping sets possible |
+| AngularTransfer | C | AngularTransfer §§1–7 | large external proof tree and locality check require independent review |
+| PunctureCover | C | BoundaryBall §§1–5 | uncontrolled volume per ball |
+| MeshFinite | U | MeshCover §§1–4 | quadratic loss in number of bins |
+| MeshPrice | C | MeshCover §5 | smaller polynomial gaps remain |
+| ChordOrders | V | ChordOrders, check_chord_orders.py | no large-size inference |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

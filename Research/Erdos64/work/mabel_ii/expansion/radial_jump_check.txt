@@ -1,0 +1,9 @@
+compatible jump lists 4828
+forbidden intermediate prices on fixtures 448
+horizontal extremal projections 12
+physical reversals 500
+selected jump windows 2200
+three-element chain classifications 60
+trimmed two-contact cycles 328
+two-antichain covers 8441
+All checks passed

@@ -4,6 +4,10 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## Uniform scale and adjacent gaps
+
+Read [the depth proof](restart_amortized.md) with [the single threshold](restart_rate.md) before applying the [jump lemma](radial_jump_gap.md) and [strict improvement](radial_jump_strict.md). Track the chosen crossing input separately. For an approach at fixed scale use [one common base](expander_long_ear_bill.md) and [actual inward domains](expander_inward_cones.md). For loss after a true geodesic use [the cactus grammar](shared_geodesic_cactus.md), whose optional second algorithm runs with --dual. Added controls are [depth](restart_rate_check.txt), [reversals](radial_jump_check.txt), [ear histories](expander_ear_bill_checks.txt) and [cactus closure](shared_cactus_check.txt).
+
 ## Path power and deletion tests
 
 Read [the long chain](radial_long_chain.md), [the rate](radial_path_rate.md), [the long rung chain](radial_rung_chain.md), [the signed version](radial_signed_rate.md), and both controls [here](radial_path_rate_check.txt) and [here](radial_signed_rate_check.txt). Distinguish the path power fixed at the host from the tunable exponent on the distance. For the shortest-path deletion proof read [the finite core](shared_geodesic_core.md), [the packing](shared_geodesic_packing.md), [a chain](shared_leviathan_dense.md), [the one-loss test](shared_even_ladder.md) and [the offer grammar](shared_ladder_offers.md). Reproduce all 174 controls with the full replay below.

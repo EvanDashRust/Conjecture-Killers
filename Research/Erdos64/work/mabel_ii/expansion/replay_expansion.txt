@@ -170,6 +170,10 @@ shared_dense_check PASS
 shared_even_check PASS
 shared_geodesic_check PASS
 shared_geodesic_packing_check PASS
+restart_rate_check PASS
+radial_jump_check PASS
+shared_cactus_check PASS
+expander_ear_bill_checks PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 174 failed 0
+Replays 178 failed 0

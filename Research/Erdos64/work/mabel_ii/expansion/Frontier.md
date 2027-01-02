@@ -4,6 +4,16 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## One distance threshold and all adjacent price gaps
+
+With the explicit dependencies of [the quantitative restart](restart_rate.md), including the fixed weighted multiplicative crossing, put \(l=\ln(3n)\) and \(\Psi(n)=\exp(C l^{3/4}(\ln l)^{1/4})\). Every guarded intrinsic price test at distance \(d\ge C_\epsilon z+\Psi(n)\) has the full protected interval at slopes \(1+\epsilon,2+\mu\). At bounded damage this scale also bounds the largest basis length. The new [amortized charge](restart_amortized.md) counts all earlier displacement changes, including nonmonotone scales. It does not give uniform constants in the alternative label proof.
+
+At a prescribed pair, for all cycles, or even for cycles through one prescribed edge, [two families of shortcuts](radial_jump_gap.md) and [an extremal projection argument](radial_jump_strict.md) force **every** consecutive price pair \(a<b\) to satisfy \(b\le(2-\lambda')a+O(z+\Psi(n))\) for a fixed \(\lambda'>0\). With the separate [unweighted inputs](restart_unweighted.md) one can use \(O_c(z+n^c)\) at every fixed \(c>0\). The analogous result on a proper test needs an exterior cost and a gap across all true pairs. Price ratios alone do not give exact powers.
+
+In the [fixed-distance accounting](expander_long_ear_bill.md), shortest first returns to the same physical base pay for long histories. For genuine shortest nontrivial ears [the inward domains](expander_inward_cones.md) need a distance only slightly below half their length. This supplies the desired generator scale for unserved incidences at one positive depth. It leaves the cost of the initial tests and the restart depth open.
+
+A separate finite [540-state calculation](shared_geodesic_cactus.md) shows that every full component off a shortest path contains a theta, using just 4, 8 and 16. Its bounded-size linear packing version for a possibly disconnected receiver also needs the stated fragmentation, path and exterior-vertex inputs.
+
 ## Expansion and the cost of long path families
 
 Under the [long-chain majority proof](radial_path_rate.md), write \(\delta>0\) for a guarded disjoint-path exponent at the actual host. The upper bound is now \(\alpha=o(n^{-a})\) at the true minimum for every fixed \(a<1/(2-\delta)\). In the almost-full [lower selection](full_mass_lower.md), with the actual low count and bounded defect ratio in each retained block, the difference in the two order exponents can therefore approach \(1-\delta\). The new input also requires the arithmetic tests in [the one-apex chain](radial_long_chain.md). Under the separate [rung proof](radial_signed_rate.md) the after-deletion signed rate has the same range. No numerical value of \(\delta\) is assumed. The lower expansion bound for an arbitrary physical minimum still comes from connectivity.

@@ -1,0 +1,4 @@
+States 540 new counts [1, 3, 8, 19, 50, 58, 71, 109, 119, 71, 29, 2]
+Retained graph tests [('cap', 5582), ('leaf', 2519), ('pair', 757), ('ring', 835)]
+Rail words for lengths 2 to 26 [1305, 674, 580, 384, 314, 360, 354, 352, 334, 348, 338, 324, 320, 320, 320, 320, 320, 320, 320, 320, 320, 320, 320, 320, 320]
+All six-position centers direct, no one-gate cycles of orders 4 to 27

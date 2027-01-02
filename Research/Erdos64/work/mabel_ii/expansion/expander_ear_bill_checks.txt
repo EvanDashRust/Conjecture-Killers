@@ -1,0 +1,4 @@
+Prefix walks 9 paired 3 old 3 full 7565 cyclic steps 3483 protected sites
+Inward selection 90 arms 208 guarded tiles 18 ambient shortcuts
+Real low-union pairs 1984 unfolded two-ended approaches
+Branch histories 2002 surviving accesses 84 long first edges

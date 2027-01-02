@@ -1,0 +1,3 @@
+parameters 4..256; quarter steps 131054
+schedules 252 occupied scales 1004 maximum charged to one step 30
+sliding lists 42 simultaneous buffers 140

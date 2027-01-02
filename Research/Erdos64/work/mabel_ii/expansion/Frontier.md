@@ -4,6 +4,27 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## One path at a receiver, and the internal low count
+
+The [square-root degree test](timed_square.md) now uses just the [actual low sites](expander_actual_lows.md). In the original 2-connected X with the specified inputs, for an arbitrary subgraph G let \(w=1+\operatorname{tw}(G)\) and \(z=|\{v:\deg_G v<3\}|\). Then
+\[
+                     w\le (1+z+(1+\Delta(G))^2)n^{o(1)}.
+\]
+When \(w\ge n^\beta\) at fixed \(\beta>0\), \(z=O(w)\) suffices for the earlier two concentrations **inside one width block**, allowing any number of omitted incidences at sites still at degree three or above. The adjustment networks used for service have full stars relative to that block. Thus the test applies also to a region with \(z=O(\alpha(G)|G|)\). This places the high sites in the actual candidate for the lower bound.
+
+For the whole X, at \(w\ge n^\beta\) and every fixed \(0<\tau<\lambda<1/(16(\lceil32/\beta\rceil+5))\), [the total degree bound](expander_compact_tail.md#8-width-consequence) is
+\[
+                    \sum_{\deg_X v\ge w^\tau}\deg_X v
+                                      \ge w^{1+\lambda-o(1)} .
+\]
+This uses additional strict folded comparisons, two-color terminal widths, and the power-offer proof. It strengthens the earlier superlinear bill. At the edge tie-break at least a third as many different neighbors are charged.
+
+For an expensive linkage of total order M and marginal H, the [single-path result](timed_focus.md) now forces \(M n^{-o(1)}\) disjoint short adjustable arms off their receiving vertices, and at **each** such receiver one real simple path of length through \(4H\) supplies \(H^{1-o(1)}\) of its tips. The path misses its receiver. Different paths need not be disjoint. The proof uses [exact integer sums with no repeated labels](colored_savings.md) at intermediate scales and [a count of remaining label occurrences](mixed_savings.md) before assigning them to disjoint panels. Neither the edited cycle nor a physical option has to traverse a repeated label twice.
+
+For a high site inside a narrow two-contact opening see [the one-color and two-color price rates](shared_rank_rate.md). In the [punctured geodesic test](radial_extreme_end.md) one obstruction is now a positive density of short tripods with a specific equality on the first leg. Without this obstruction the [separate last-label comparison](shared_rank_colors.md) forces distinct high sites inside many different private pieces on its stated inputs.
+
+The expansion lower bound on X is still only of order \(1/n\) in the unrestricted case. The [previous size-gap calculation](timed_square.md#2-the-opposing-lower-extraction) remains valid. No upper test yet excludes the forced high stars or subpolynomial width, and no absolute ceiling is established.
+
 ## A square-root degree requirement inside the selected regions
 
 The [current degree theorem](timed_square.md) strengthens the previous sixth power. In a 2-connected physical minimum X of order n, under the specified rank, geometric and arithmetic inputs, take **any actual subgraph** G of polynomial width \(w=1+\operatorname{tw}(G)\) with \(O(w)\) sites missing any X incidence. In particular use X itself, or a [nested child](nested_lower.md) of polynomial width. For every fixed \(0<\tau<1/2\),

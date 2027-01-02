@@ -297,6 +297,14 @@ shared_rank_exposure_check PASS
 radial_angle_threshold_check PASS
 edit_prices_check PASS
 timed_prices_check PASS
+expander_actual_lows_check PASS
+shared_rank_colors_check PASS
+shared_rank_rate_check PASS
+expander_compact_tail_check PASS
+colored_savings_check PASS
+mixed_savings_check PASS
+timed_focus_check PASS
+radial_extreme_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 301 failed 0
+Replays 309 failed 0

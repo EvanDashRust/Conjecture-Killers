@@ -82,7 +82,9 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "timed_descent_check","expander_wired_check","shared_rank_three_check","shared_rank_arms_check",
       "expander_renewal_check","radial_light_star_check",
       "expander_local_reuse_check","radial_light_cuts_check","radial_light_descent_check","shared_rank_clock_check","shared_rank_exposure_check",
-      "radial_angle_threshold_check","edit_prices_check","timed_prices_check"]
+      "radial_angle_threshold_check","edit_prices_check","timed_prices_check",
+      "expander_actual_lows_check","shared_rank_colors_check","shared_rank_rate_check",
+      "expander_compact_tail_check","colored_savings_check","mixed_savings_check","timed_focus_check","radial_extreme_check"]
 
 
 def run(script):

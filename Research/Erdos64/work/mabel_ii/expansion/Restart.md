@@ -4,6 +4,17 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## Current entry through the low count and a single physical path
+
+Read [the current statement](Frontier.md#one-path-at-a-receiver-and-the-internal-low-count). Preserve the numerical guards in older entries.
+
+* [Releasing all exclusions](expander_divisor_exposure.md) and [actual lows](expander_actual_lows.md) give the localized square bound. Use one joint wave at one threshold in §6. [Rank checks](expander_actual_lows_check.txt).
+* Apply [colored savings](colored_savings.md) to [mixed windows](mixed_savings.md) and [the single-path contact theorem](timed_focus.md). Sample each label once across the whole clock. Check [savings](colored_savings_check.txt), [panels](mixed_savings_check.txt) and [prefixes](timed_focus_check.txt).
+* Read [the degree sum theorem](expander_compact_tail.md), including [long turns](expander_long_turns.md), [the price-width law](shared_rank_rate.md) and [last labels](shared_rank_colors.md). See also [hanging activation](expander_hanging_arms.md) and [all contacts](expander_compact_contacts.md). Check [cores](expander_compact_tail_check.txt), [folds](shared_rank_colors_check.txt) and [rates](shared_rank_rate_check.txt).
+* Use [extreme tripods](radial_extreme_chords.md), [simultaneous fans](radial_extreme_fans.md), [support](radial_extreme_support.md), [parts](radial_extreme_parts.md) and [the alignment exception](radial_extreme_end.md) with [checks](radial_extreme_check.txt).
+
+Next test return to the rails after removing straddlers, separating long turns from actual hanging pieces at one joint. Subpower width could escape both tests.
+
 ## Start with the square-root degree requirement
 
 Read [the current theorem and lower transfer](timed_square.md) before the older exponents below. Retain the old numerical and local inputs. The new dependencies are as follows.

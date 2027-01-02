@@ -1,0 +1,3 @@
+hosts, through cores and single-joint branches 180 967 1901
+disjoint initial distances 102
+strict exponent checks 6300

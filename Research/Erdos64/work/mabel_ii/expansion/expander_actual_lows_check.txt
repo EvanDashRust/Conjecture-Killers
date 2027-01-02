@@ -1,0 +1,3 @@
+combined mixed-rank controls 450
+weighted release rounds and repeated hits 1536 12950
+tripod charges 11025

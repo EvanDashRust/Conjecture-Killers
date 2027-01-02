@@ -1,0 +1,5 @@
+alternating trials 1000
+binary increments 7920
+cyclic tests 708
+integer triples 14012
+residue triples 27130

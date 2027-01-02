@@ -1,0 +1,5 @@
+free-mass tests 700
+idle ledgers 150
+scale checks 99
+uniform transcripts 2304
+uniformly good outcomes 7213

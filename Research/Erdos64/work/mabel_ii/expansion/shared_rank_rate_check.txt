@@ -1,0 +1,4 @@
+Ordinary thresholds 4000
+Two-color thresholds 2000
+Interpolation margins 1000
+Variable-depth margins 693

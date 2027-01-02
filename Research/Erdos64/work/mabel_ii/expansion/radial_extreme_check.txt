@@ -1,0 +1,1 @@
+PASS  signed chords=279072  image charges=11406  common intervals=5000

@@ -1,0 +1,5 @@
+ordered station pairs 6400
+owner cost inequalities 3200
+short interval payments 2544
+temporary off-rail prices 123858
+trimmed guard hits 2256

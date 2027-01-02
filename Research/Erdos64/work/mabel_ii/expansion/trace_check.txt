@@ -1,0 +1,9 @@
+binomial moments 2470
+dependent coordinates 493
+fractional single rows 518
+incidence parity crossings 13392
+internal rank restrictions 1998
+joint representatives 810
+noninitial thresholds 555
+paid exterior components 1834
+PASS. Local basis costs, small optimal supports, traces and sampling.

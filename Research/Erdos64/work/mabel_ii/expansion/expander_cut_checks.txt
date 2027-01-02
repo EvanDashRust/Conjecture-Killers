@@ -1,0 +1,3 @@
+Torso and true prices {'folded cores': 350, 'removed regions': 228, 'ends of intervals': 4126, 'residual tests': 4757, 'priced paths': 8386}
+Bounded cuts and far labels {'cut routes': 980, 'preserved geodesics': 1175, 'intermediate labels': 4, 'retained cut sites on Q': 1014}
+Power projections {'binary joins': 3947, 'trees': 525, 'shared-root joins': 3545}

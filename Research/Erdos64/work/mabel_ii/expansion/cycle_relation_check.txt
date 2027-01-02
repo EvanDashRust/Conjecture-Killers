@@ -1,0 +1,9 @@
+2-connected tests 71
+double-tree physical sites 5792
+edge distance first crossings 11150
+exponent rows 2000
+lifted common-lead witnesses 5208
+metric triangles 29240
+mixed generator chains 4412
+nonempty grey middle 276
+PASS. Geometry and arithmetic only. The double trees are negative controls.

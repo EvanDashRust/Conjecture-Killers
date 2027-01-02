@@ -1,0 +1,8 @@
+direct joins at shared access 198
+disjoint access joins 202
+dyadic weight sums 700
+exact slack tests 2200
+independently realized transverse prices 5418
+missed activation ranges 800
+support conflict bounds 300
+All checks passed

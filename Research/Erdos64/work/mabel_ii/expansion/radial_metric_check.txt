@@ -1,0 +1,8 @@
+digon tests 170
+fixed-foot restorations 1740
+geodesics using extra labels 13
+held blocks 412
+loop tests 111
+projected cycles 1071
+proper signed intervals 1753
+All checks passed

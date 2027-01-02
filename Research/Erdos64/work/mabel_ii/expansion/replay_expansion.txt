@@ -114,6 +114,18 @@ radial_release_check PASS
 radial_spine_check PASS
 shared_endpoint_check PASS
 shared_sparse_torso_check PASS
+cycle_relation_check PASS
+expander_cut_checks PASS
+expander_window_checks PASS
+exterior_check PASS
+radial_cut_check PASS
+radial_metric_check PASS
+radial_rank_projection_check PASS
+shared_fat_check PASS
+shared_growth_check PASS
+shared_power_check PASS
+trace_check PASS
+two_shores_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 118 failed 0
+Replays 130 failed 0

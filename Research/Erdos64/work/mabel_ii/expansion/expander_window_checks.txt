@@ -1,0 +1,2 @@
+Window markers {'moves': 900, 'independent routes': 800, 'geodesic triples': 100}
+Protected intervals {'dyadic sweeps': 3000, 'nontrivial interval': 2038}

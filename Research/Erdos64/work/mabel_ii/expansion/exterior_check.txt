@@ -1,0 +1,7 @@
+completed simple circuit lengths 43431
+cyclic exterior stars 8860
+extra label visits 5392
+nonnegative component circuits 2471
+strict price averages 2301
+surjective physical projections 2954
+PASS. Projection and lifting bookkeeping with synthetic prices.

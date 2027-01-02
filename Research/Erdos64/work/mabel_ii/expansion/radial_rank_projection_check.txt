@@ -1,0 +1,5 @@
+outside disconnected 1713
+proper metric strictly longer 24
+rank tests 14843
+split witnesses 45090
+All checks passed

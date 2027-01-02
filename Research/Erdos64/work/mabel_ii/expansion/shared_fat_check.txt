@@ -1,0 +1,6 @@
+four-ear paths and closures 5005
+index sum zigzags 797
+restored temporary exits 85
+rigid openings 3845
+rigid slots 2803
+two site tests 59436

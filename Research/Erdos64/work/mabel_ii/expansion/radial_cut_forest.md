@@ -1,0 +1,69 @@
+# An incidence forest after a single total charge for all exceptional regions
+
+2 January 2027 UTC. This continues [the full incidence test](expander_cut_forest.md) using [the shared projection](radial_cut_power.md#2-a-family-induction). A variable-scale weighting suggested in the independent review lets all regions use unrelated scales. The **sum of the minimum prices** of the exceptional regions is paid by all distinct label sites and losses together, with no individual bound on arity.
+
+## 1. Setting and result
+
+Take disjoint connected open sets \(Z_i\) off a common set T of actual labels. Test each on an actual connected graph on \(Z_i\) with actual incidences to some \(L_i\subseteq T\), each used, \(|L_i|\ge2\). Write \(F_i\) for that graph including these labels, no edges between labels. The common host is simple and dyadic-free of order at most \(2N\). Each \(F_i\) has order **strictly** below the numerical one-defect comparison N. Write \(z_i\) for the number of sites of \(Z_i\) below degree three in \(F_i\), and \(D_i,P_i\) for the least and greatest proper price between different labels through \(Z_i\).
+
+Fix R and keep the tests with \(P_i\le RD_i\). Call a test good if for **every** different pair of labels it supplies a route of positive value with fixed label visits, as in [the incidence argument](label_forest.md#2-a-route-with-fixed-behavior-at-every-label). This means one simple path in \(F_i\) with disjoint private variable sections having genuine integer interval options. All visits to other labels are fixed. The value is the sum of upper minus twice lower over the variable sections minus the total frozen length. Routes for different pairs in one region need not be simultaneous.
+
+Then
+\[
+           \boxed{\displaystyle
+                \sum_{i\ {\rm bad}} D_i
+                    \ll_R |T|+\sum_i z_i .}                    \tag{1}
+\]
+The bipartite incidence graph on the good indices and their **whole** label lists is a forest by [the single-circuit proof](label_forest.md#3-from-an-incidence-cycle-to-one-true-cycle). Thus one may drop at most \(O_R((|T|+\sum z_i)/d)\) region nodes for acyclicity among \(D_i\ge d\) at any \(d\ge1\). We do not assert an equal upper bound on deleted incidences.
+
+The total number of tests is \(O(|T|+\sum z_i)\), by the [batch ordering argument](radial_label_metric.md#4-actual-proper-distances-after-a-common-deletion). When \(|T|\le N/4\), set aside at most eight open regions larger than \(N/4\), and batch the others with summed open order at most \(N/2\). At most nine batches suffice by closing on first reaching \(N/4\). In each restore the actual labels. The first vertex of each fully supplied region in a 2-degeneracy order needs a preceding label neighbor. Each label has at most two later neighbors. At larger \(|T|\) the total order itself suffices. At infinite N the same order argument works directly. We will also use that a simple dyadic-free projection on r actual sites has at most \(Cr\) edges for an absolute C. At large N split into five classes as equally as possible. Any two classes together have strict order so are 2-degenerate, giving \(C=8\). At bounded N use simplicity.
+
+## 2. A bad region supplies linearly many private exits at its own scale
+
+If (1) fails take a sequence of lists of bad tests with
+\[
+                 |T|+\sum_i z_i=o(M),\qquad M=\sum_i D_i .
+\]
+We may keep \((1-o(1))M\) while assuming \(D_i\to\infty,\ z_i=o(D_i)\) uniformly. Indeed for any fixed A the sum on indices with \(D_i\le A(1+z_i)\) is \(o(M)\) by the count in §1. Then let A increase sufficiently slowly. The number of tests \(t=o(M)\).
+
+At such a test take two labels witnessing badness and a shortest path between them in \(F_i\), allowing intermediate labels. Its length is in \([D_i,RD_i]\). Call the labels within distance \(D_i/10\) of this path in \(F_i\) near. There are \(O_R(1)\), since all labels have mutual distance at least \(D_i\). There is a segment Q between successive labels on the path for which a linear number of disjoint paths in \(Z_i\) from the open Q sites reach neighbors of far labels, with labels themselves excluded.
+
+Indeed otherwise, along a subsequence of failing cases, use Menger on the boundedly many segments and restore the contacts of the full geodesic as in [the fixed-visits construction](expander_cut_forest.md#3-keeping-one-actual-geodesic-and-all-of-its-label-visits). With \(o(D_i)\) cut sites the retained graph contains the geodesic, has \(o(D_i)\) low sites and has only the bounded list of near labels. Every label-to-label maximum there is \(O_R(D_i)\) by splitting at these labels. In the block chain of that geodesic, freeze all blocks containing labels. The guarded arbitrary-terminal estimate makes their summed geodesic price \(o(D_i)\), since there are boundedly many and each has \(o(D_i)\) low sites by the one-joint count. The other boundedly many runs give independent signed intervals by [the connected bound](label_detour.md#1-statement-and-price-input). The total value is at least \(\gamma D_i-o(D_i)>0\), impossible. This also shows that the claimed lower coefficient on the exits is uniform.
+
+Use [the distant-label branch test](expander_cut_forest.md#2-separating-distant-labels-when-a-bounded-list-is-nearby) through its choice of test labels, prior to any count by powers. In detail put \(\kappa=1/10,\ \theta=\gamma\kappa/10^5\) and use [the central-ear transversal](expander_cut_torso.md#1-statement) with the whole ordinary Q as rail J. It applies with scale \(D_i\) since all proper prices are bounded by \(R D_i\). Take a separate bounded set \(S_i\) of private separator sites as there, and enlarge it to \(S_i'\) with the near labels. Its size is still \(O_R(1)\). The private branches \(U\) are disjoint connected open ordinary sets, missing the rail and attached at distinct bases v at ordinary distance at most \(\theta D_i\) from J. Their only other contacts belong to \(S_i'\) or are far labels. Each sees at least one far label. The [local cap](expander_cut_many.md#3-all-local-prices-are-bounded-before-any-label-fold) on a single proper passage through U is \(2R D_i\), using the bounded pruning there. Drop every U with an original low site.
+
+* If U has an \(S_i'\) contact at restored distance at most \(\kappa D_i/3\) from J, put v in its ordinary open set using just edges with an end in U. Split the other contacts by an empty gap in the \(S_i'\) distances between \(\kappa D_i/3\) and \(2\kappa D_i/3\), of length at least \(\kappa D_i/(3(1+|S_i'|))\). All far labels belong to the farther class. At least one near-side label is in \(S_i'\) and every near-side label is in that set. The diameter of the price range is immaterial. Every crossing between the classes costs at least this gap and at most \(4RD_i\) by splitting at v.
+* Otherwise keep v as the near label and all other contacts as the opposite labels. Then the minimum is at least \((\kappa/3-\theta)D_i\) by the distance from J, and the maximum at most \(2R D_i\).
+
+Use a more numerous type per original test. Thus we have \(\Theta(D_i)\) child tests there. Their ordinary losses are at most one each, and every chosen child is a subgraph of its original strict test. In each child the two class minima and maxima, meaning the least and greatest transverse prices, are between \(\rho D_i\) and \(4RD_i\) for a fixed \(\rho>0\). The total number of children over all parents is \(\Theta(M)\). Their common list of labels Y satisfies
+\[
+                     |Y|\le |T|+O_R(t+M)=O_R(M)
+\]
+since each parent has its own bounded separator and the additional bases are counted separately. The open sets remain disjoint across the entire list and avoid Y.
+
+## 3. A weighted failure count on the children
+
+We claim that, except for \(o(M)\) children, the ends of a chosen shortest transverse passage admit a proper price interval of excess at least half \(\gamma\) times their transverse minimum.
+
+We record a bookkeeping observation. In disjoint open regions with a common set Y of labels, a collection of positive-excess proper intervals, one per region, can use at most \(|Y|\) records. Their projection must be a forest by the [true-label cycle test](label_signed.md#4-a-forest-on-true-boundary-sites). There is a second version. In each group of records the starts instead reach one bin along a rail with short approaches, all off the open record sets and avoiding the final labels. Suppose different groups have disjoint connecting subgraphs and any two starts in a group can be joined there by a simple path costing less than the two corresponding excesses together. Then project the starts in each group to **one additional vertex**. The bipartite projection with one such vertex per group and one vertex per actual final label is again a forest. A simple circuit uses just two records at a visited group, joined by one of the short paths in that group. All these choices are together simple, including at a repeated pair giving a digon. The total excess remains positive. This second argument only charges one group per underlying rail when the available connecting subgraphs of several bins on that rail might intersect.
+
+Suppose a positive fraction of the children fail the claim. Apply to them the proof of [the family base case](radial_cut_power.md#2-a-family-induction), with their **individual** scales \(D_i\). In particular the constants for forming the second collection are uniform in \(\rho,R\). At each failing child we have \(\Omega_R(D_i)\) further branches after removing the bounded exceptions, since a sublinear exit count at a sufficiently small fixed interior tolerance gives the requested shortest-pair interval by [the retained component test](expander_cut_many.md#7-keeping-exactly-the-required-terminals). Give each further branch weight \(1/D_i\). Their total weight is \(\Omega_R(M)\).
+
+Add the bounded private separator of each child to Y, giving at most \(O_R(M)\) names in all. A failed [one-site fold](expander_cut_many.md#4-one-fold-and-two-true-incidences) at any further branch produces a power path of length \(p\le16RD_i\) between **different** label names. These supports are private outside those names by construction, even if the path uses its local base. At each power p the projection is simple and dyadic-free by doubling and lifting, so it has \(O_R(M)\) edges by §1. Writing \(D_*=\min_i D_i\to\infty\), the total weight of failed branches is therefore at most
+\[
+    O_R(M)\sum_{p=2,4,8,\ldots}\min(1/D_*,16R/p)
+                      =O_R(M\ln(2D_*)/D_*)=o(M).
+\]
+This summation by scale, suggested in the independent cut review, needs no comparison between the largest and smallest original prices.
+
+Each successful further branch offers an actual interval by [the two-incidence argument](expander_cut_many.md#5-a-fixed-true-label-and-a-full-interval-near-a-power), with excess at least \(\gamma\kappa' d'/2\), where \(d'\) is that child's true transverse minimum and \(\kappa'>0\) is the fixed interior tolerance for its rail. For the near-separator case of that argument, both labels are among the enlarged names, and a visit to its own base is private. Such records cost \(O_R(M)\) in number by the first forest observation. In the other case take just the most populated bin of approaches in each child, with length at most \(\theta'd'\) where \(\theta'=\gamma\kappa'/10^5\). This retains a fixed fraction in each child. The bin and its short approaches join the bases in pairs at cost at most \(3\theta'd'\), avoiding the final labels and open passages as in the [short approach proof](expander_cut_many.md). These connecting subgraphs lie in distinct child interiors. The second forest observation bounds the count by the sum of the enlarged name count and the child count, hence \(O_R(M)\). The entire successful weight is therefore \(O_R(M/D_*)=o(M)\). This contradicts the total weight, proving the claim.
+
+## 4. The first collection now costs only the original labels
+
+Use those successful children in the first collection. Their number is \(\Omega_R(M)\). In the first type of §2 each interval joins true sites of \(S_i'\cup L_i\), allowing the private base in the interior. All actual selected endpoints together number at most \(|T|+O_R(t)=o(M)\), so the first forest observation gives only \(o(M)\) such children.
+
+For the second type, the chosen base is the only label on its side. It has a short approach of cost at most \(\theta D_i\) to the ordinary rail in its parent, in the original ordinary graph without labels. No such approach can visit any of these second-type open branches. An entry and exit would require use of a separator site at restored distance greater than \(\kappa D_i/3\), since a simple path cannot repeat the sole base. These approaches also avoid the final labels, which are in T or at that large distance from the rail. Keep the most numerous bin of length at most \(\theta D_i\) of approach feet in each parent, retaining a fixed fraction. As before, any two bases in one bin have a simple connection of cost at most \(3\theta D_i\). The two interval excesses are at least \(\gamma(\kappa/3-\theta)D_i\) in total. The second forest observation gives at most \(|T|+O_R(t)=o(M)\) records, another contradiction. This proves (1).
+
+The construction is a weighted deletion estimate, not a bound on all arities. In particular enormous private regions with many incident labels can still be among the exceptional nodes. No unqualified inference of expansion or a vertex ceiling is made.
+
+[Finite controls](radial_cut_check.py) and [receipt](radial_cut_check.txt) cover the slack choices, disjoint count ranges, support conflicts, signed access joins and dyadic weights in these cut arguments. Run `python -B radial_cut_check.py` with NetworkX. They do not check the asymptotic input constants.

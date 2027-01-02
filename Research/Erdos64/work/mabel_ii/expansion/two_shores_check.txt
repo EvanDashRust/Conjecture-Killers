@@ -1,0 +1,7 @@
+block decompositions 13283
+full open strings 432
+intervals on one cycle 14
+multiblock strings 109
+simultaneous two-side choices 43688
+split interior of one block 2
+PASS. Mixed choices are topology tests only. The fixtures may have dyadics.

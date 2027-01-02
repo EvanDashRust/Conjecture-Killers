@@ -44,7 +44,10 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "shared_ten_verify","shared_fourteen_verify","shared_eighteen_verify","terminal_partition_check",
       "expander_colored_checks","expander_edge_tail_checks","expander_front_rank_checks",
       "free_label_check","label_topology","radial_release_check","radial_spine_check",
-      "shared_endpoint_check","shared_sparse_torso_check"]
+      "shared_endpoint_check","shared_sparse_torso_check",
+      "cycle_relation_check","expander_cut_checks","expander_window_checks","exterior_check",
+      "radial_cut_check","radial_metric_check","radial_rank_projection_check","shared_fat_check",
+      "shared_growth_check","shared_power_check","trace_check","two_shores_check"]
 
 
 def run(script):

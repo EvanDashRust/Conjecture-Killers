@@ -4,6 +4,30 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## A lower exponent on the relation of sharing a short cycle
+
+With the [guarded path exponent](radial_uniform_all.md#1-statement-and-order-convention) \(0<\delta\le1/4\), let \(R=\lceil n^{1/2-\delta/16}\rceil\) in either 2-connected physical minimum (or one lobe). In \(J_R\) two real vertices are joined whenever some **simple physical cycle** of length at most R contains both. [Growth from a prescribed edge](cycle_reach.md) gives
+\[
+           \boxed{\kappa(J_R)\ge n^{1/2+\delta/16},\qquad
+                         \alpha(J_R)\ge n^{-1/2+\delta/16}}
+\]
+for sufficiently large n by [the edge-distance proof](cycle_neighborhood.md). This is an auxiliary relation, with vertices at true distance up to \(R/2\). The lower bound on **physical** expansion remains only connectivity in general, at least \(1/\lfloor n/2\rfloor\), or twice that on a large 2-connected minimum. The [double-tree example](double_tree.md) has complete cycle adjacency already at logarithmic R and no growing induced region with physical expansion above order \(1/u\). It passes any fixed finite initial cycle test and proper-subgraph minimality, without a comparison to all new graphs.
+
+A sufficient missing condition is load \(O(n^\theta)\) for some \(\theta<\delta/16\) assigning the indicated number of outside sites to **actual first exits**, on one such host and every side as in [§4](cycle_neighborhood.md#4-what-a-physical-separator-now-has-to-support). The physical upper bound [below one half](expander_half.md) would then give a ceiling. At a balanced separator with the stronger [endpoint cost](terminal_endpoint.md), \(\beta=1/(2+\eta)\), at least one separator site necessarily takes load \(\omega(n^{1/2+\delta/16-\beta})\) for every matching realization in that section. Controlling this reuse using all forbidden powers is a remaining lower problem.
+
+## Two adjustable sides and complete boundary lists
+
+At a real cut \(A,S,B\) of a 2-connected minimum with \(\min(|A|,|B|)\gg_k 1+|S|\), [the joint theorem](two_shores.md) gives k independent changes in each open side on **one** simple cycle at price
+\[
+                       O_k\big(1+|S|+n^{1/q}\ln^{1-1/q}(2n)\big),
+                  \qquad q=1+1/(1-\delta).
+\]
+At a balanced endpoint cut this is \(o(n^\beta)\). The proof has a [bounded-slot local alternative](finite_private.md). The attainable length interval can still miss a dyadic. [Trace prices](trace_budget.md) give an exceptional count \(O(nR^{-q}\ln^{q-1}(2R))\) across disjoint physical regions for the [turn tests at every coloring](trace_turns.md).
+
+For disjoint interiors and exterior T, use [the incidence forest](label_forest.md), [its proper-price version](expander_cut_forest.md) and [the aggregate deletion](radial_cut_forest.md). Among components of bounded proper-price ratio, deletion of components whose **summed minimum price** is \(O_R(|T|+\sum z_i)\) suffices to leave an acyclic incidence graph even with unbounded arities. The individual order comparison is strict. Distinguish [payments inside](radial_label_rank.md) and [payments outside](exterior_forest.md). A [prescribed bipartition](radial_cut_power.md) costs any fixed small power of its number of labels when the pair may be chosen.
+
+At the upper end of the price range, [concentrated arms](shared_fat_growth.md) require \(\Delta\gtrsim_\epsilon m/(1+W)^2\) at a gap with fixed relative saving and headroom W as there. Even at \(1+W=o(\sqrt m/\ln(2m))\) a [common real hub and least power](shared_same_power.md) must support linearly many long offers. [Reflected offsets](shared_reflected.md) apply at each scale. This is an obstruction, without an unrestricted bound on those hubs.
+
 ## Selecting an actual pair at an arbitrary boundary
 
 For a connected open side with at least two true boundary sites, let z count losses inside after retaining the boundary incidences. Use strict order below N including all these labels. At **one and the same pair** x,y of different labels, with proper passage extrema \(d_{xy},p_{xy}\), a whole interval \([l,u]\) of those passages has

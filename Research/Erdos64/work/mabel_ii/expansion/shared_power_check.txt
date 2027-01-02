@@ -1,0 +1,5 @@
+complemented collisions 16724
+mixed collisions 1120
+residue covers 9198
+selected exclusion intervals 5149
+simultaneous reversal omissions 9497

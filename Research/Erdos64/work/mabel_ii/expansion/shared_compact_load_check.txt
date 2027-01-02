@@ -1,0 +1,4 @@
+block counts 1044
+centroid cuts 994
+simple cycles 1033
+OK

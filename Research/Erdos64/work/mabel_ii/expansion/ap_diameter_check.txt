@@ -1,0 +1,4 @@
+mixed power contradictions 8280
+strict order guards 1470
+strip closures 24840
+surviving components 222

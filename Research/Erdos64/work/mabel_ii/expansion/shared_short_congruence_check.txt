@@ -1,0 +1,7 @@
+gcd comparisons 699
+internal simple paths 5157
+many-band cases 4
+nonunit gcds 476
+proper cuts 18
+strict compressions 8444
+OK

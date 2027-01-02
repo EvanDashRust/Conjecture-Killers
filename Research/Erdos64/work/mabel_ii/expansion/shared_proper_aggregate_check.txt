@@ -1,0 +1,9 @@
+intrinsic margins 4571
+joint charges 819
+mixed blocks 1503
+nonempty middles 322
+one-ended blocks 2042
+proper lifted prices 2564
+shared end blocks 923
+volume thresholds 1716
+OK

@@ -1,0 +1,4 @@
+injective classes 900
+panel divisors 3600
+reversal identities 81081
+OK

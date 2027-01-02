@@ -1,0 +1,8 @@
+confined cycles 1581
+core intervals 14979
+private choices 10235
+pruned arrivals 38139
+reversed returns 37
+simple closures 320
+two-incidence branches 825
+OK

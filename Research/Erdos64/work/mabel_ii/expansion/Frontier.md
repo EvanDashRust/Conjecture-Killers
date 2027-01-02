@@ -4,6 +4,25 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## Renewal also when the prices are subpower in the physical order
+
+On the stated local inputs [the new proof at the scale of a single maximum](bank_all_prices.md) gives, in **every** strict ordinary body of true maximum p and at every fixed W, a width-W terminal interval beginning at most at \((1-\delta_W)p\) for large p. This is a different proof of the part of the earlier cheap-price claims needed for [Vivian 996](https://github.com/EvanDashRust/Conjecture-Killers/blob/890005e2/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-996.md). It uses the absolute ordinary counts, physical advance rules and fixed-size tests in §1. There is no requirement that p be polynomial in N. The proof stops a tree by total minimum extension cost, with the spread of **all** nonplain movements paid from one assumed top tail. At the stop one dyadic works throughout the reflection count.
+
+In the actual [991 pairing](https://github.com/EvanDashRust/Conjecture-Killers/blob/890005e2/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-991.md) this eliminates confinement at the top for all diverging maxima with the indicated two small ratios. A forbidden window reopens at each fixed required width. A new owner still has to exist off its low hull and satisfy the structural requirements to continue a physical descent. The proof does not establish a proportional width or a positive signed surplus on the partner.
+
+## Short diameter in the physical graph and after small losses
+
+On the stated inputs [the diameter of both physical minima](ap_diameter.md) is now \(n^{o(1)}\). This holds irrespective of degree. The [two-anchor comparison](radial_activation_anchor.md) gives [an interval of polynomial width below each polynomial cap](radial_ap_interval.md) up to the maximum of a strict private two-contact part. A long run of plain steps would have an opposite arm of polynomial maximum, and closing its interval at a suitable later or earlier position is impossible. The advance test handles the other steps. This bounds the depth, allowing many children per node. The earlier estimate on finite distances under small deletions now applies to **every pair still connected**, including after subpower edge losses.
+
+[The damaged version](shared_damaged_diameter.md) also gives intrinsic diameter \(u^{o(1)}\) for any 2-connected region of order \(u\le2N\) with \(u^{o(1)}\) vertices below degree three there, including regions of subpolynomial order relative to the full minimum. It uses its own order for the exponents and all its local guards. [Short prices already determine the full difference gcd](expander_local_modulus.md) under the stated metric test, without a maximum through-price bound. For a private arm whose exterior still attains four times its cap, [each short exterior band above the price gap](radial_gap_collars.md) requires polynomially many possible destinations. These are separate comparisons.
+
+Let \(\Lambda=1+\max_v|\{w\sim v:\deg(w)=3\}|\) in the tested graph. In a 2-connected region at the damaged diameter hypotheses, the [cubic-neighbor calculation](shared_compact_load.md) gives
+\[
+           \max_P |E(P)|,\quad 1+\operatorname{tw}(X),
+                       \quad \alpha(X)u\ \le\ \Lambda u^{o(1)}
+\]
+where P ranges over all simple paths. For a genuine strict two-terminal receiver at polynomial price P with subpower minimum, [the internal load](shared_full_receiver.md) forces a single interior vertex with at least \(P n^{-o(1)}\) cubic neighbors. This also locates the cost inside a true branch in [Vivian 986](https://github.com/EvanDashRust/Conjecture-Killers/blob/50e94284/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-986.md). The general expansion lower bound and the upper bound at all fixed sub-half exponents have not crossed. In particular a subpower-diameter lobe can still be separated at a single vertex for purposes of the metric estimates. No absolute ceiling is proved.
+
 ## The polynomial detour alternative closes on its guarded inputs
 
 [The short-deletion theorem and dependency map](ap_turn.md) exclude a polynomial finite detour around a connected subpower puncture. On its stated physical, signed, visibility and finite comparison inputs, for 2-connected dyadic-free X of order \(n\le2N\) with subpower original low count, any two surviving sites at subpower original distance that are still connected after **any** subpower vertex deletion have subpower distance there. This includes repeated high vertices in the deletion. [The two-lobe argument](shared_ordinary_cycle.md#6-ordinary-minima-with-and-without-a-cutvertex) handles a cutvertex at the ordinary minimum. The finite order and Pass 804 qualifications are in [§1](ap_turn.md#1-statement-and-guard).

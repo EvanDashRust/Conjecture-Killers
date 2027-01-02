@@ -388,6 +388,17 @@ expander_ap_uncross_check PASS
 expander_ap_span_check PASS
 ap_antichain_check PASS
 ap_grid_check PASS
+ap_diameter_check PASS
+radial_activation_anchor_check PASS
+shared_full_receiver_check PASS
+shared_proper_aggregate_check PASS
+shared_short_menus_check PASS
+expander_local_modulus_check PASS
+radial_gap_collars_check PASS
+shared_compact_load_check PASS
+shared_damaged_diameter_check PASS
+shared_short_congruence_check PASS
+bank_all_prices_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 392 failed 0
+Replays 403 failed 0

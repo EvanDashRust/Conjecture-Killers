@@ -98,7 +98,10 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "path_spoke_profile_check","path_colors_check","ap_rise_check","expander_ap_names_check",
       "path_folds_check","shared_pair_graph_check","shared_colored_spread_check","shared_proper_power_check","shared_covered_star_check","shared_rooted_spread_check","expander_ap_external_check","radial_ap_joints_check",
       "shared_intersecting_cycle_check",
-      "expander_ap_uncross_check","expander_ap_span_check","ap_antichain_check","ap_grid_check"]
+      "expander_ap_uncross_check","expander_ap_span_check","ap_antichain_check","ap_grid_check",
+      "ap_diameter_check","radial_activation_anchor_check","shared_full_receiver_check","shared_proper_aggregate_check","shared_short_menus_check",
+      "expander_local_modulus_check","radial_gap_collars_check","shared_compact_load_check","shared_damaged_diameter_check","shared_short_congruence_check",
+      "bank_all_prices_check"]
 
 
 def run(script):

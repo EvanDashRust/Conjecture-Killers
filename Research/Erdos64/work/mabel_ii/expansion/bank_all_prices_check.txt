@@ -1,0 +1,7 @@
+choice counts 4410
+movement sums 3000
+nonplain exclusions 1600
+physical translation identities 8580
+reflection lists 3200
+reopened gaps 37018
+upper tail cases 44278

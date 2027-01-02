@@ -1,0 +1,8 @@
+constant charges 397
+downward jumps 43309
+large-gcd charges 4
+physical closures 3409
+repeated stationary sites 2045
+residue covers 99
+target hits 685
+OK

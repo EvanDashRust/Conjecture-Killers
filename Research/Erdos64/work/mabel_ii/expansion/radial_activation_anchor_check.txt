@@ -1,0 +1,3 @@
+3-connected atlas graphs, anchors, eligible 2-edge paths, lone cuts 153 7390 10295 9
+graphs, pair suppressions, preferred parallels, traversed off-support steps 120 595 149 346
+fixed-width reserve and mixed step lists 15333

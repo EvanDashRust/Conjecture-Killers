@@ -1,0 +1,4 @@
+naive edge cover cutoff, short, full 3 [3] [3, 5]
+rigid roots, signed positives, cuts 228 996 6
+weighted terminal pairs and edges 1933 13867
+cost budgets checked through 499

@@ -1,0 +1,4 @@
+Deterministic series-cut transfer, triangle run and exact replacement-cycle controls, Jan 2 2027 UTC.
+Run: node check_pass869.js
+{"graphs":1233,"seriesPairs":928,"deletions":7848,"monotone":1939,"runChecks":10548,"powerCycles":7}
+Finite graph controls test local comparisons, not the full conjecture.

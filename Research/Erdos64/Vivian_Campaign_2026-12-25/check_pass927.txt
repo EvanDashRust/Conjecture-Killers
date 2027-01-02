@@ -1,0 +1,1 @@
+{"inventories":10,"skeletonCycles":320,"assignments":496,"typePaths":52,"typeCycles":12,"clauseTests":32}

@@ -1,0 +1,7 @@
+{
+  "cuts": 15840,
+  "intervals": 61248,
+  "groups": 60384,
+  "tail": 178560,
+  "unionTests": 15840
+}

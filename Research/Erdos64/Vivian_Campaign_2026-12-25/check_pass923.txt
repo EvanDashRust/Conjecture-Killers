@@ -1,0 +1,1 @@
+{"fixtures":380,"rejected":629,"stars":3184,"paths":1380,"armPairs":120,"clean":46}

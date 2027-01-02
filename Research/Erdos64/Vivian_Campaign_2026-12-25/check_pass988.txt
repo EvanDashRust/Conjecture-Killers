@@ -1,0 +1,3 @@
+Incidence matrices tested 87251; passed necessary local screens 4485
+Owner-subset escape checks 4875; two-root route checks 4680; triple cases 443; saturated cases 444
+All controls passed. No matrix is asserted to be a true minimum.

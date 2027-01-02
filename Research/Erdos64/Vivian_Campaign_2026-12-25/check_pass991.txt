@@ -1,0 +1,3 @@
+Exact original-safe interval/maximum cases 38926455; fresh crossing 37503085; top confinement 1423370; scale separation 26799617
+Greedy metric fixtures 592; close pairs 13873
+All arithmetic controls passed; physical inputs remain conditional.

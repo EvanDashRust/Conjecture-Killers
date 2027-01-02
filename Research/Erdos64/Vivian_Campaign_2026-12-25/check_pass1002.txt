@@ -1,0 +1,1 @@
+{"cycles":29316,"routes":6956,"clockCases":15744,"densities":12,"margin":150}

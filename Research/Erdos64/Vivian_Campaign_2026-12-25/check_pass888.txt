@@ -1,0 +1,1 @@
+{"pairs":288,"exactPreserved":392,"shifted":159,"retainedDefect":238,"status":"PASS","note":"fixture surgery; no claim fixtures avoid powers of two"}

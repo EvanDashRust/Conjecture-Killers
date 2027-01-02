@@ -1,0 +1,5 @@
+Nested degree-valid physical fixtures: 80; branches 905
+Literal complement vertex-deletion checks: 63599
+Branch pair checks: 4756; proper nesting 734; disjoint 4022
+Crossing union boundary controls: 20
+All finite controls passed. These layouts are not claimed dyadic-free minima.

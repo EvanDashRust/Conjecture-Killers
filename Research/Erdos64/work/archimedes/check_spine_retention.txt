@@ -1,0 +1,5 @@
+exposure slacks 11033
+loss allocations 20000
+removed blocks 1545
+residue decompositions 400
+retained deep sites 93440

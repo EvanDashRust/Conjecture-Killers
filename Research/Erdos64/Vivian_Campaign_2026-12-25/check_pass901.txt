@@ -1,0 +1,1 @@
+{"fixtures":72,"old":18,"one":72,"both":72,"nonpower":72,"counts":7500,"status":"PASS","scope":"physical two-end closure parity/length, common-residue counting; fixture minimum degree not assumed"}

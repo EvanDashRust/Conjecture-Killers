@@ -1,0 +1,4 @@
+peeling fixtures 12000, nonempty large cores 7974, chosen arms 65065
+star fixtures 60, cycles 2894, mixed 2508, internal template 367, old 19
+charged-menu sufficient fits 8788, strict order controls 2862
+PASS: sparse 3-core selection, single star passage per mixed cycle, exact charged price budget

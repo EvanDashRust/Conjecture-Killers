@@ -1,0 +1,47 @@
+# Pass 887 — Leviathan: collapse the clean parallel-rail branch by closing a single actual rail
+
+Pass 886 left a necessary imbalanced two-rail dyadic witness. There is a strictly stronger comparison: **do not split both rails. Remove the entire outside of one private rail, close that rail alone, and use its own splittable articulation sites to match an actual old outside path exactly.** This removes the proposed clean parallel-rail escape in the regime of Pass 886. It does not apply to the genuinely interconnected two-site bands of Passes 884–885.
+
+## 1. Exact private-side closure
+
+Let H be the true vertex-minimal graph with all degrees at least three except at most one bivalent site, and no power-of-two cycle. Let C be a genuine physical two-terminal side with distinct actual ports s,t. Every vertex of C other than s,t has its entire original star in C. There are no exterior incidences at these private interior vertices. Let the exterior contain a real simple s,t path of length p, disjoint from the interior of C, and let w count all vertices of H outside C. (An exterior edge st, if present, is allowed, but not an edge simultaneously counted in C.)
+
+Assume that C internal terminal degree is positive at both ports. If a port has degree one in C, trim that port and its single C edge. Let c be the number of trimmed ports (0, 1, or 2) and let s',t' be the resulting two terminal labels. Require that these are distinct and nonadjacent, and that the trimmed connected carrier retains every other star except the exactly removed port incidences. A trimmed ordinary neighbor then has degree at least two; if it was the original bivalent, its degree can be one. We will repair these degrees by one new closing edge. For an untrimmed terminal the internal degree was already at least two. If the conditions fail, the comparison is not licensed. In the long serial rails below they hold: any retained separating internal articulation between the new ports rules out adjacency.
+
+Suppose the trimmed carrier has f genuine **splittable** internal articulation sites separating s' from t', each with at least two actual incidences on each side and no additional sides. These are physical joints, not two-edge cuts counted twice. Separating articulations can be split independently, preserving the actual internal simple cycle spectrum and increasing every s',t' price by one for each split. Indeed every terminal passage traverses the new bridge once, and every original internal cycle stays on one side of each articulation. No new internal cycle can use a newly created bridge before the final closure.
+
+If
+$$w>p-1,\qquad f\ge p+c-1,$$
+trim the c ports, split exactly q=p+c-1 of those joints and add the actual edge s't'. Its endpoints are the repaired ports, not abstract new labels. Every retained ordinary vertex now has degree at least three, except at most the original possible bivalent. Every split copy has degree at least three. A new cycle either avoids the closing edge (an unchanged old actual internal cycle), or uses it once and traverses the trimmed carrier. In the latter case its price is
+$$|P_{\rm trimmed}|+q+1=|P_{\rm old}|+p,$$
+since the genuine old terminal path restores exactly c trimmed terminal edges. This is the price of an old simple cycle with the chosen actual exterior path. No assumption of a full outside interval is needed. The complete degree and cycle ledger therefore gives a smaller admissible dyadic-free graph:
+$$N'-N=q-c-w=p-1-w<0.$$
+Contradiction. Hence
+$$\boxed{ f<p+c-1}\quad(w>p-1)$$
+under precisely the indicated physical guards. If the original bivalent was discarded, or H was defect-free, there is one additional unit of exact shift credit: subdivide the newly added edge once and split q=p+c-2 joints instead, when q≥0. The new subdivision is the sole permitted bivalent. The order change remains p-1-w. This bonus is not available if any original low site is retained.
+
+The order guard is mild: if p is a shortest exterior passage and w=p-1, then every exterior vertex lies on it; by geodesicity and no other boundary labels the exterior interior is a bare path. This is impossible for p≥3 since at least two exterior vertices would be bivalent. The exceptional p=2 single-defect path and an exterior edge alone are not covered by the strict-order inference. Alternatively any discarded private ordinary bank disjoint from the chosen exterior path supplies the strict positive order difference directly.
+
+## 2. Parallel-side degree budget
+
+For k genuine disjoint connected private sides with common distinct ports s,t, each supplying at least one incidence to each port, there can be at most three such sides in a true minimum. In fact if k≥4, retain any three and discard a side with at least one interior vertex. The resulting simple subgraph has degree at least three at both ports; its private interior stars are unchanged, with at most the old defect. It is strictly smaller and all cycles were old. There is at most one possible side consisting only of the edge st in a simple graph, so a side with nonempty interior can always be discarded for k≥4.
+
+For k=3, whenever discarding a third side of positive order leaves two chosen sides with the original possible bivalent absent, the two retained sides must have **combined degree exactly two at both s and t**. Otherwise there is at most one bivalent and the retained union would itself be an admissible smaller graph. If the old bivalent is genuinely retained in a private interior, there must instead be at least one port with combined degree two, since both combined degrees at least three leave only that old bivalent. These incidence constraints count physical edges and use actual vertex deletion; a discarded single st edge by itself does not give a strict order reduction.
+
+In particular, the literal parallel receiver of Pass 886, if both rails consist all the way to s,t of the nonsingleton nonbridge blocks with bivalent end ports stipulated in that pass, cannot exist at all: the two rails supply four incidences at each port and removing the positive-order outside bank leaves a smaller graph with every site full except the original possible defect. That degree guard was more restrictive than necessary for the imbalance proof. The realistic clean parallel variant has single-incidence ends on one or both rails, and trimming those ends in §1 handles it without silently assuming the degree-four case. The previous price-imbalance implication is valid as a conditional ledger, but its literal original degree hypotheses already force this stronger contradiction.
+
+## 3. Eliminate the long clean parallel split witness with one rail
+
+Suppose instead that the two genuine internally disjoint rails inside the receiver have possibly single-incidence ports. They meet only at s,t, with no cross-rail edges or other exits, and the actual outside is the ordinary real-joined bank. Any one rail, after trimming at most two single-incidence ends, is a private carrier as above, with f actual splittable internal articulations. Choose p to be the **actual shortest bank passage**, not a lower endpoint manufactured independently of the graph. There is a whole other rail outside the chosen carrier as well as the bank; if that other rail has a private interior site, then w>p-1. In the long-joint case it certainly does.
+
+As the actual bank is real-joined, in the notation of Pass 886
+$$p=1+A_B.$$
+So each qualifying rail satisfies
+$$ f<p+c-1=A_B+c\le A_B+2.$$
+This uses no ratio bound, terminal cardinality, near-power cycle exclusion, dirty-loop estimate or common dyadic witness. In particular the Pass 886 split counts q≥1+A_B+K² already exceed the required p+c-1 for K≥1, so a rail with that many splittable joints contradicts minimum **by itself**. There is no need to examine any two-rail price imbalance. If one rail has a shorter actual outside path through the other rail than through the bank, choosing that exterior path instead gives the sharper inequality with its own p (provided the strict outside-order guard holds). Distinct alternative paths of the old exterior are not used simultaneously; each is a separate exact comparison.
+
+## Scope and remaining obstruction
+
+This eliminates the long-joint *literal* clean parallel-rail configuration rather than forcing a larger price separation within it. It gives a new exact upper bound on available price-credit sites in arbitrary private two-terminal serial carriers in terms of any actual short exterior path. It also independently rules out more than three internally separate full terminal sides. It does **not** bound the physical series class length: a remote receiver can have interconnected rails without an actual separable carrier or have arbitrarily many physical two-site layers with no single-site splittable joint. Those are the remaining cases for the every-subset and dirty-loop argument. The bound depends on a real exterior price, not an absolute bound on the unknown class. BC-WEAK, BC-STRONG and Erdős #64 remain open. This exact finite comparison uses no Pass 804-disputed uniform estimate and no other campaign's BC-dependent premise.
+
+[Controls](check_pass887.js), [receipt](check_pass887.txt): literal small serial nonbridge carriers with all four terminal trim patterns; independent joint splits and exhaustive simple path/cycle-price enumeration in the fixtures; exact exterior-order ledger including spare-defect credit. Fixtures check the surgery rather than assert existence of an admissible dyadic-free minimum.

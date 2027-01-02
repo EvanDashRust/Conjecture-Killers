@@ -1,0 +1,11 @@
+central prices 4116
+first-hit registrations 1576
+mean basis toll 209
+physical class-to-class transits 2174
+root-split groups 237
+seven-layer covers 209
+simultaneous overlapping cut systems 150
+three-layer covers 5852
+token charges on even sets 6842
+true cycles with three or more designations 1314
+All checks passed

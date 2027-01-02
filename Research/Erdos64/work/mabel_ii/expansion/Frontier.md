@@ -4,6 +4,18 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## Through growing depth on the same physical vertices
+
+The [nested alternative](nested_lower.md) either returns one qualifying induced block or gives a hierarchy down to any sufficiently large threshold M. The [strongest ratio test](mass_terminals.md#2-lift-through-an-actual-block) excludes the first outcome at \(a=A>1/2\) under its additional dependencies. Choose \(0<\gamma<2a-1,\ 1/2<\nu<\mu<(a-\gamma)/(1-\gamma)\). Every retained child of a parent of order m has
+\[
+       m^\mu\le v\le m/4,\quad
+       d\le b\lesssim\alpha(K)v,\qquad b/v\le m^{-\nu},\qquad
+       \alpha(K)\gtrsim m^{-(a-\gamma)}v^{-\gamma}.
+\]
+Here b pays for all inherited marks and all missing incidences at their actual sites. At least \(n-O(nM^{-\xi})\) original sites survive privately **through the first child below M**, for some fixed \(\xi>0\). The minimum depth grows with \(\ln(\ln n/\ln M)\).
+
+At every such scale [repeated demands](nested_activation.md) force polynomial reuse of at least one actual separator pair. A [single sparse set of paths](expander_inherited_cover.md#5-one-global-set-of-short-paths-through-the-hierarchy) serves the whole hierarchy. Each remaining edge incident to a surviving site lies on a short true return ear at every step. Several demands may share the same exterior. At \(v=m^\lambda\) the residual exponent gap is \((a-\gamma)(1/\lambda-1)\). A bound on [the number of independent supports served by one fixed pair](expander_cycle_cover.md#6-a-missing-lower-inequality-at-this-scale) would suffice.
+
 ## Real lower blocks at almost every site
 
 The [full-mass selection](full_mass_lower.md) obtains genuine induced 2-connected blocks with both a **fixed lower coefficient** and bounded defect ratio, covering all but \(o(n)\) actual vertices privately. At \(a=A=1-1/(2+\eta)\) and small fixed \(\gamma>0\), each has

@@ -1,0 +1,3 @@
+Actual edge balls {'product entries': 4451, 'ball covers': 401, 'proper returns': 2654}
+Demands {'forest tests': 3083, 'assigned pairs': 45377, 'changed pairs': 5190, 'spanner tests': 3083, 'return ears': 15505}
+Inherited price exponents 3000

@@ -1,0 +1,4 @@
+incomparable node counts 84335
+reset and activation tuples 1497
+root bands 2774
+PASS. Finite rate and antichain controls. No threshold computation.

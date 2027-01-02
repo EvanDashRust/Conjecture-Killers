@@ -138,6 +138,10 @@ shared_density_check PASS
 shared_five_check PASS
 shared_label_images_check PASS
 shared_whole_check PASS
+nested_check PASS
+expander_cover_checks PASS
+radial_exterior_check PASS
+radial_banks_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 142 failed 0
+Replays 146 failed 0

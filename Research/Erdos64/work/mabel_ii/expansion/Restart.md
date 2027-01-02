@@ -4,6 +4,12 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## Hierarchy at genuine induced blocks
+
+1. Use [the nested proof](nested_lower.md) with [the single-step analysis](full_mass_lower.md). Verify the pooled small-block application in the actual minimum. [Finite checks](nested_check.txt). The inherited budget resets at every step or a lower certificate has already been returned. The stronger parameters use [terminal retention](mass_terminals.md).
+2. Read [the damaged ball and repeated requests](nested_activation.md), [sparse cover](expander_cycle_cover.md), [all-level return ears](expander_inherited_cover.md) and [controls](expander_cover_checks.txt). Count actual open supports at real terminals. Individual changes may be on different competing passages.
+3. For shared exterior connections compare [weighted lower prices](radial_exterior.md), [separated clusters](radial_label_clusters.md), [short exterior connections](radial_banks.md) and [the joint rank inequality](radial_rank_cover.md). The last proof pays by a fractional family of genuine cycles. It cannot place all independent switches on one member of the family.
+
 ## Physical mass and reuse
 
 1. Use [the full coverage argument](full_mass_lower.md) with [its controls](full_mass_check.txt). The weak-split charge (2), the many-group restart and the global small-block bound are separate steps. The strongest version uses terminal majority and guarded price inputs. The low count is always in the induced block.

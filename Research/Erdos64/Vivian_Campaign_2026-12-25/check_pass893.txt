@@ -1,0 +1,1 @@
+{"fixtures":192,"count":8464,"unch":1552,"edge":2240,"fuse":2848,"both":1824,"parity":1824,"laneCases":52,"status":"PASS","scope":"prescribed fusion/edge disjoint path ledger and exact lane parity progression; graph fixtures not minimum witnesses"}

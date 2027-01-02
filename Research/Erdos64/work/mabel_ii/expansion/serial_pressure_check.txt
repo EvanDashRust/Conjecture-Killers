@@ -1,0 +1,7 @@
+activation thresholds 330
+integer additions 20958
+nontrivial width credits 4026
+pressure inequalities 14604
+rational parameters 110
+unequal diameters 4021
+OK

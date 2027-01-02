@@ -4,6 +4,12 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## Bounded depth for simultaneous price choices
+
+[The new integer inequality](serial_pressure.md) allows unequal menus and an arbitrary number of summands. At a genuine through selection in an ordinary body of maximum p, let S be the sum of the true maxima of the independent raw terms and M the largest of those maxima. At every step require \(2S-M\ge(1+\epsilon)p\) for a fixed \(\epsilon>0\). Repetition through a fixed number of levels with large raw maxima forces a terminal interval of width above half the maximum, hence positive proportional signed excess. On the cited uniform inputs a further initial step with one macroscopic child is then impossible by a real short return.
+
+Consequently all actual raw occurrences can be given one of a bounded number of integer ranks with these properties. At an opening of rank j at most two slots contain children of rank at least j and maximum at least \((1+\epsilon)p/3\), and the slots containing such children at \((1+\epsilon)p/7\) are covered by an absolute number of stars. The latter conclusion uses [the strict four-link test](marker_four.md). These are prices of individual raw terms. The quarter threshold below remains the direct result for whole slots of arbitrary rank. The rank can increase again after a different choice. This rules out deep repetition of a specific compatible pattern, without excluding the two volume obstructions or proving a vertex ceiling.
+
 ## Matching size and the loss below one quarter
 
 [The new estimate](quarter_loss.md) bounds the minimum vertex cover \(\tau\) of the slots at maximum at least t in a strict rigid opening of actual through maximum p. With \(d=(p-4t)_+\) one has

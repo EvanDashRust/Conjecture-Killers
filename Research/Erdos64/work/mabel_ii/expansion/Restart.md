@@ -4,6 +4,10 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## New price and rank test
+
+Read [the depth test](serial_pressure.md) and [the arithmetic receipt](serial_pressure_check.txt). First add the interval lengths on odd and even **disjoint** pairs separately, then telescope the imbalance term in integer addition. The parent width pays only once for these pair tests. Keep the numerical \(\rho\) hypotheses and the graph-theoretic thresholds distinct. All the first \(m+l+1\) layers give an interval at the root. An additional exterior argument is needed for a cycle. The price of an individual raw inside a large slot must be established before using the rank coloring.
+
 ## Price deficit from one quarter
 
 Read [the quantitative transfer](quarter_loss.md) and [its checks](quarter_loss_check.txt) after the four-link argument. Only the number of **marked visits** bounds the powers in the cut and cover counts. The path from one gate to another in the remaining component can replace the whole spare, since the two primary approaches are already fixed. At two high centers one can instead use just three disjoint paths between their neighbor sets to contradict the price bound, even if a deleted site itself is a gate.

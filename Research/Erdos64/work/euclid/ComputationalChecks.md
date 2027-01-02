@@ -126,3 +126,15 @@ Run `python -B free_pair.py graph.json` on a JSON object with edges as pairs of 
 [Paired-rung controls](check_paired_rungs.py) check 31,200 simultaneous paths with 103 coincident tips, 144 real closures and 18,657 integer grid targets. [Receipt](check_paired_rungs.txt). [End-access controls](check_apex_sections.py) include 1,114 genuine one-edge bypasses, 240 paired returns, 52,000 offer-image pairs, 21 periodic spacing selections and 249 exact exponent margins. [Receipt](check_apex_sections.txt).
 
 [Common puncture controls](check_punctured_circ.py) include 274 demands with 2,901 paths, 4,047 deletion sets, 3,848 failed folds, 1,594 opened dyadics and 540 incidence comparisons. [Receipt](check_punctured_circ.txt). An unordered neighborhood sample initially varied with Python hash randomization. The saved version orders its samples and the receipt was reproduced at hash seeds 1, 89 and 352. These tests concern topology, arithmetic and disjointness. They do not establish the uniform matching and activation inputs.
+
+[Hub controls](check_hub_repair.py) compare all 2,592 three-state choices on six actual graphs to literal contractions and cycle enumeration. The search checks 816 seeded or unseeded least closures. In [one graph](hub_escape.json) no shortcut-only edit works but the three adjacent folds 1,2,3 do. In [another](hub_blocked.json) no mixed assignment passes. Its [134 rejection cases](hub_blocked_proof.json) are rebound to the actual graph in the checker. Both tests retain the stated control degree floor only. A separate explicit cross-path expansion has 262 through paths and 1,555 cycles. The exact interval tests cover 741,699 pairs of prices or intervals, 194 gate pairs and 1,202 unary tests. [Receipt](check_hub_repair.txt).
+
+```text
+python -B probe_hub.py
+python -B hub_repair.py hub_blocked.json --control --certificate replay_hub.json
+python -B hub_repair.py hub_escape.json --control
+python -B saturated_repairs.py --cycle 9 --cap 13 --ratio 1000000
+python -B check_hub_repair.py
+```
+
+The interval description records repeated positions compactly. The extreme cases are verified by endpoint arithmetic, without expanding a graph of quadratic order in the top price. The explicit smaller expansion is separate. The Python search for small cycles fixes seeds and is not an exhaustive search over cores.

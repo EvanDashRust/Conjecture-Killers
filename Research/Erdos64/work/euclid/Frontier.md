@@ -2,6 +2,10 @@
 
 2 January 2027 UTC. **Open.** This archive tests simultaneous physical compatibility for Erdős–Gyárfás. All constants and strict comparisons are local to their stated domains.
 
+**All core repairs at a price cap.** [HubClosure](HubClosure.md) tests merged gates, shortened arms and retained arms in one physical comparison. [SaturatedRepairs](SaturatedRepairs.md) constructs graphs enforcing the exact complement of the old price set for every core pair at one common power. They survive the mixed edits and contractions of the two leads in each arm. This is a **Level 4** obstruction with many low sites inside its arms. [hub_repair.py](hub_repair.py) implements the closure search and [saturated_repairs.py](saturated_repairs.py) the interval construction.
+
+**Payment across a separator.** [VisitCircumference](VisitCircumference.md) charges a whole family of disjoint visits by one count of the deleted labels. The length bound uses the internal circumferences of the visited components and the true exterior cost. Repetition of a single support on different marker demands does not increase this charge.
+
 **Global punctures.** On the stated chain and price inputs [PuncturedCircumference](PuncturedCircumference.md) gives \(c(G)\ll_\epsilon n^\epsilon(1+h+z)c(G-Y)\) for every fixed positive exponent and arbitrary h deleted sites. Order is at most \(2N\), z is measured **before** deletion and c is floored at three. [PuncturedInterval](PuncturedInterval.md) gives full middle price coverage in each remaining component, with error controlled by its own internal circumference, even for specified entry incidences. [ApexSections](ApexSections.md) and [EndAccessChain](EndAccessChain.md) handle the degree losses at one site. The new analytic argument is conditional and would benefit from independent review.
 
 **Two rungs at a time.** [PairedRungs](PairedRungs.md) gives the separate order-independent \(O(c^{599/300}+z)\) endpoint loss after one omission when the remaining graph is 2-connected. This method uses a finite polynomial price bound with an unevaluated ordinary unit and count input. It needs no power-of-order guarantee.

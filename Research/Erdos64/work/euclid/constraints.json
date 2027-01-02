@@ -2000,5 +2000,57 @@
     "selection": "literal positions and choices",
     "simultaneity": "same cycles or disjoint families per test",
     "escape": "no comparison scale or analytic dependency verified"
+  },
+  {
+    "id": "VisitCircumference",
+    "source": "Euclid VisitCircumference §§1–4",
+    "class": "C",
+    "object": "k prescribed visits to components after deleting h labels, ordinary interiors disjoint",
+    "statement": "independent intervals E_e≥a p_e−b_e with sum b_e/c_i=Oε(n^ε(h+k+Σz_i)), one maximum-total realization",
+    "hypotheses_order": "ApexSections inputs, order ≤2N, fixed endpoints and optional prescribed incidence edges, fixed ε",
+    "constants": "guarded fixed powers",
+    "incidences": "all original incidence losses paid once per component",
+    "selection": "one maximizer with fixed labels",
+    "simultaneity": "all chosen section prices coexist off labels",
+    "escape": "alternative passages with overlapping interiors"
+  },
+  {
+    "id": "HubClosure",
+    "source": "Euclid HubClosure and V983–985 at 701cf54a",
+    "class": "F",
+    "object": "true defect block with original hub and full private branches",
+    "statement": "after fixing folded set, least shortcut closure suffices, including punctured paths and actual residual degrees",
+    "hypotheses_order": "distinct bivalent gates, q outside, inward counts one or two, no further leaf pruning",
+    "constants": "≤2^t−1+t closure calls for t gates, before enumerating paths",
+    "incidences": "duplicates simplified, q unchanged or degree fails",
+    "selection": "one actual state per gate",
+    "simultaneity": "every mixed nonempty admissible edit obstructed",
+    "escape": "unbounded implications or real branch restrictions"
+  },
+  {
+    "id": "SaturatedRepairs",
+    "source": "Euclid SaturatedRepairs",
+    "class": "U",
+    "object": "explicit graphs behind any dyadic-free core and finite cap",
+    "statement": "exact complementary dyadic tests for every new effective connector price, with dense arbitrarily high arm maxima",
+    "hypotheses_order": "B≥|C|+4, labels distinct, any smaller-core edits with the specified lead changes",
+    "constants": "finite explicit, arbitrary cap",
+    "incidences": "ordinary arm interiors have many bivalents",
+    "selection": "one private arm per gate, same key power for all pair tests",
+    "simultaneity": "all bounded repairs tested in same graph",
+    "escape": "full stars and minimality missing"
+  },
+  {
+    "id": "HubCheck",
+    "source": "Euclid check_hub_repair, hub_blocked_proof",
+    "class": "V",
+    "object": "six physical controls and arithmetic families",
+    "statement": "2592 state tests, 816 least closures and 741699 interval pairs, independent verification of one finite rejection",
+    "hypotheses_order": "full enumerated domains in script, declared control degrees",
+    "constants": "exact",
+    "incidences": "literal contraction, no assumed ordinary degree",
+    "selection": "witness paths for each closure",
+    "simultaneity": "same core on all repairs",
+    "escape": "no Level 5 assertion"
   }
 ]

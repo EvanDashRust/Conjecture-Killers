@@ -1,0 +1,1 @@
+{'closures': 816, 'degree_pass': 490, 'exact_pairs': 194, 'fixtures': 6, 'internal_cycles': 1555, 'interval_pairs': 741699, 'literal': 2592, 'literal_arm_paths': 262, 'unary': 1202}

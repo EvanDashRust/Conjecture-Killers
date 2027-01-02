@@ -167,5 +167,9 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | PuncturedCircumference | C | Euclid PuncturedCircumference | large surviving circumference or many deleted sites |
 | PuncturedInterval | C | Euclid PuncturedInterval §§1–5 | error depends on internal circumference |
 | PunctureSectionChecks | V | Euclid check_apex_sections, check_paired_rungs, check_punctured_circ | no comparison scale or analytic dependency verified |
+| VisitCircumference | C | Euclid VisitCircumference §§1–4 | alternative passages with overlapping interiors |
+| HubClosure | F | Euclid HubClosure and V983–985 at 701cf54a | unbounded implications or real branch restrictions |
+| SaturatedRepairs | U | Euclid SaturatedRepairs | full stars and minimality missing |
+| HubCheck | V | Euclid check_hub_repair, hub_blocked_proof | no Level 5 assertion |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

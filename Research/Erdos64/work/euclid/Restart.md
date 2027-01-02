@@ -2,7 +2,9 @@
 
 Branch `research/erdos64-euclid-straitjacket`. Work only in this directory. Latest audited baseline and subsequent reads in [DependencyMap](DependencyMap.md). Refresh all seven remote refs without changing any collaborator's branch.
 
-**Newest step.** [PuncturedCircumference](PuncturedCircumference.md) and [PuncturedInterval](PuncturedInterval.md) give global and terminal bounds with losses measured before an arbitrary puncture. Audit [EndAccessChain](EndAccessChain.md) and [ApexSections](ApexSections.md), especially the two-access cap, sparse grid and mixed offers count. [PairedRungs](PairedRungs.md) is a separate 2-connected calculation. Try charging the whole family of prescribed visits and the surviving giant cycles at one common separator.
+**Newest step.** [HubClosure](HubClosure.md) and [SaturatedRepairs](SaturatedRepairs.md) answer the combined fold, shortcut and lead test around a high hub. The latter is an explicit Level 4 blocker to all new bounded connector prices. Address actual full-degree restrictions inside those arms. Inspect V986–988 on the laminar high-hub forest and the high-label deletion.
+
+**Large path step.** [PuncturedCircumference](PuncturedCircumference.md), [PuncturedInterval](PuncturedInterval.md) and [VisitCircumference](VisitCircumference.md) give simultaneous estimates after vertex deletion. Keep the specific dependencies of [EndAccessChain](EndAccessChain.md) and [ApexSections](ApexSections.md), especially the two-access cap, sparse grid and mixed offers count. [PairedRungs](PairedRungs.md) is a separate 2-connected calculation.
 
 **Arm result.** [LadderLoss](LadderLoss.md), [LongPathSurplus](LongPathSurplus.md), [StarArmCount](StarArmCount.md) and [RigidSpokes](RigidSpokes.md) eliminate bounded arm ratios with no square-root guard. [ReturnedMarks](ReturnedMarks.md) and [ReturnedSpread](ReturnedSpread.md) use real exterior paths to pay for long final portions. Compare Mabel path_star and path_signed_scale at 183f2213.
 

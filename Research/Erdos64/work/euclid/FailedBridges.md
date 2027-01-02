@@ -65,3 +65,7 @@
 **A positive fraction of dense offers can be concatenated alone.** The intervening physical portions might cost most of that new path. In ApexSections §7 the two-image estimate is instead on the entire actual baseline in each macroscopic interval. Once the other classes have vanishing density, unarmed ordinary sections of positive total width have to intervene. They supply the adjustment at the two selected end offers.
 
 **A linkage maximum is also maximum on each path.** In general another path can obstruct an improvement. PuncturedCircumference §2 first clears every other path, then uses the bound from the fixed-pairing total on that particular section. The linear component count needs a pruned tree on the contracted path names, with all unnamed leaves removed.
+
+**Some mixture of folds and shortcuts must always work if the menus are dense.** [SaturatedRepairs](SaturatedRepairs.md) refutes this for the degree-relaxed problem, even with one common large power price per arm, a whole dense interval up to the maximum, and simultaneous contractions of the two leads allowed. The test cannot certify a true graph at any order without handling the low ordinary sites.
+
+**A fixed folded set leaves only the arrows of V985.** A folded neighbor can create a direct edge at a gate that still has an original branch. That edge and the branch together form a new cycle with zero core length. Deleting the folded sites from the tested path family without this additional same-gate comparison misses such a cycle.

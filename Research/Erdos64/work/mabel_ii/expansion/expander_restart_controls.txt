@@ -1,0 +1,5 @@
+Forward geometry 4638 repeated scales 127432 contiguous ranges 250 rational products
+Historical minima 852 before extensions 11 current and 61 earlier collisions
+Regularity 3912 bad blocks covered 33560 separated pairs
+Terminal displacement 128 disjoint clean sections
+Projection 119 short-cycle returns to a source

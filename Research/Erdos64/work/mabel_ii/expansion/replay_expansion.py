@@ -60,7 +60,8 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "expander_hub_checks","leviathan_turn_check","radial_path_rate_check","radial_signed_rate_check",
       "shared_dense_check","shared_even_check","shared_geodesic_check","shared_geodesic_packing_check",
       "restart_rate_check","radial_jump_check","shared_cactus_check","expander_ear_bill_checks",
-      "jump_cover_check","radial_local_prices_check"]
+      "jump_cover_check","radial_local_prices_check",
+      "jump_switch_check","shared_jump_check","expander_restart_controls","radial_apex_modulus_check"]
 
 
 def run(script):

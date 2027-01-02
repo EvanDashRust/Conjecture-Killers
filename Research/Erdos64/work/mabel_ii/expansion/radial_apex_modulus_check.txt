@@ -1,0 +1,5 @@
+edge-overlap transfers off the apex 2939
+finite positive generators 2047
+genuine single-apex cycles 230
+greedy payment margins 4421
+All checks passed

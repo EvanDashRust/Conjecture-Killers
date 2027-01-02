@@ -4,6 +4,14 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## A strict ratio and an interval of repeated destinations
+
+[Three simultaneous jumps](shared_jump_equality.md) and [switched rails](jump_ladder.md) improve the coefficient on ordinary terminal gaps to **strictly below \(3/2\)** at the same additive threshold. The same holds for cycles through a prescribed edge and for [all cycle lengths](jump_circle.md), or with an exterior charge at exactly two labels. These deductions use the separately guarded arbitrary-multiple input. For any remaining fixed positive relative gap, [a parity argument](jump_parity.md) forces arbitrarily many separate tip pairs in the normalized limit, with no two movable pairs crossing, and a whole interval with a constant finite partner set. These facts concern limits of actual tips. A single limiting label need not yet be one physical vertex.
+
+The [simpler spacing proof](expander_forward_spacing.md) improves the quantitative term to \(\Psi_0(n)=\exp(C\ln^{3/4}(3n))\) and the local rank volume term to \(n\exp(-c\ln^{4/3}(2s))\), with the original uniform crossing choice. [Using failed windows at the terminal step](expander_terminal_restart.md) still drops to a smaller scale. [Collisions among separate bases](expander_root_projection.md) require a true projection of high girth or a charge to actual failed tests.
+
+At any long geodesic after deleting a single hub, [the local divisibility obstruction](radial_apex_modulus.md) shows that almost all short changes on a central interval have a common divisor greater than any prescribed fixed number. Its prices and exceptions have different cutoffs.
+
 ## Intermediate lengths and the occupied path
 
 The [arbitrary-multiple argument](radial_arbitrary_slope.md) gives all protected lengths from \(1+\epsilon\) to **any fixed multiple** of the intrinsic distance, beyond \(C_{A,c,\epsilon}(z\ln^2(2n)+n^c)\) for every fixed \(c>0\). The quantitative threshold uses \(\Psi(n)\) in place of \(n^c\). It needs the additional strict-order detour bound.

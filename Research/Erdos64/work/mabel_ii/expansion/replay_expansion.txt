@@ -176,6 +176,10 @@ shared_cactus_check PASS
 expander_ear_bill_checks PASS
 jump_cover_check PASS
 radial_local_prices_check PASS
+jump_switch_check PASS
+shared_jump_check PASS
+expander_restart_controls PASS
+radial_apex_modulus_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 180 failed 0
+Replays 184 failed 0

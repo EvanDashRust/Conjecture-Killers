@@ -4,6 +4,12 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## Equality and local scale
+
+For the fixed-pair and prescribed-edge coefficient read [three simultaneous jumps](shared_jump_equality.md), with the [switched ladder](jump_ladder.md) for the last case. The [circular proof](jump_circle.md) is independent of the full classification. Then use [the paired and fixed tips](jump_parity.md) at arbitrary relative gap. The matching and Hamiltonian path checks are [here](shared_jump_check.txt) and [here](jump_switch_check.txt). No claim that the whole spectrum of a cycle attains the powers follows from these ratio bounds.
+
+Read [forward spacing](expander_forward_spacing.md) with [the smaller failure charge](expander_terminal_restart.md), [the projection across roots](expander_root_projection.md) and [the checks](expander_restart_controls.txt). Only forward spacing and simultaneous regularity are needed to remove the nested logarithm in the quantitative rate. For deletion read [the angular modulus](radial_apex_modulus.md) and [the controls](radial_apex_modulus_check.txt). The modulus only applies to the tested short prices.
+
 ## Intermediate prices
 
 For [arbitrary fixed slopes](radial_arbitrary_slope.md), check the single-scale application of the integral separators and the strict small-block test. The original factor-two gap input precedes this proof. Use the enhanced slope only afterwards in [the two-end cover](jump_projection.md) and [the limit transfer](jump_prices.md). The two-label and many-label proper gaps have different guards. Read [the difference proof](radial_local_differences.md) and [the ordinary counts](radial_local_prices.md) separately. Added controls are [grid minima and reversals](jump_cover_check.txt) and [physical price caps](radial_local_prices_check.txt).

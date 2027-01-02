@@ -1,0 +1,8 @@
+discarded rungs 4008
+ladder lists 1525
+large selected lists 1472
+other paths 1520
+parity instances 826
+positive detours 49258
+repeated hub turns 335
+strict circular lifts 249

@@ -1,0 +1,1 @@
+PASS  signed chord comparisons=104720  joint retirements=2000

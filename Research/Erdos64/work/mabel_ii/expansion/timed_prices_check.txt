@@ -1,0 +1,8 @@
+actual ear options 4460
+auxiliary prefixes 889
+degree and lower exponents 404
+partial exchanges 574
+repeated ends 1019
+simple trajectories 1298
+strict timing budgets 772
+weighted covers 800

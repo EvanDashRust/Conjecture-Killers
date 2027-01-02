@@ -4,6 +4,21 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## A square-root degree requirement inside the selected regions
+
+The [current degree theorem](timed_square.md) strengthens the previous sixth power. In a 2-connected physical minimum X of order n, under the specified rank, geometric and arithmetic inputs, take **any actual subgraph** G of polynomial width \(w=1+\operatorname{tw}(G)\) with \(O(w)\) sites missing any X incidence. In particular use X itself, or a [nested child](nested_lower.md) of polynomial width. For every fixed \(0<\tau<1/2\),
+\[
+          \boxed{\,w\le (1+\Delta(G))^2 n^{o(1)},\qquad
+          \sum_{\deg_G v\ge w^\tau}\deg_G v=\omega(w).\,}
+\]
+In the expensive linkage case the second lower bound reaches \(w^{1+\lambda-o(1)}\) for any chosen \(\tau<\lambda<1/2\) at which the demand fails. Otherwise [an internal fan](expander_local_reuse.md) and [its total degree](expander_receiver_mass.md) apply already at degree \(c w/\ln^3(2w)\). The dyadic-free graph has at least \(w^{2-o(1)}\) distinct unordered pairs sharing a high neighbor in G. All these results allow unbounded degree. At a cutvertex use the actual minimum lobes.
+
+The new [path pricing](timed_prices.md) remembers visited auxiliary vertices across many time intervals. When exchanging two prefixes would revisit a vertex, a new private ear runs back to the earlier visit. Distinct tips give many actual prices. The [coarse edit](edit_prices.md) pays its entire remaining difference from a dyadic using such prices in surviving windows. The proof only closes one physical path.
+
+For the [lower transfer](timed_square.md#2-the-opposing-lower-extraction), at \(d=\limsup\log(1+\Delta(X))/\log n\) we can now guarantee the nested alternative whenever \(2d<\sigma\mu(1-\mu)\), with \(a\) sufficiently close to \(\mu\) from above. At the root the order-exponent gap can approach \((1-\sqrt{1-8d})/2\) from above for \(d<1/8\). For subpower degree the gap tends to zero as the requested expansion exponent approaches **one**. The elementary global lower rate \(1/\lfloor n/2\rfloor\) and the upper \(8(1+\Delta(X))^2n^{-1+o(1)}\) remain compatible. The [sub-half upper bound](expander_half.md) and the stronger guarded upper tests below remain in force. We still lack one unconditionally well-connected large physical region at the desired exponent, or an obstruction to all high stars and small widths. No numerical or existential absolute ceiling follows.
+
+Two more restrictions on high vertices are [a nearly full price of arms to one actual vertex](shared_rank_clock.md) in a narrow terminal passage, with [the exposure descent](shared_rank_exposure.md), and [the angular alternative](radial_angle_threshold.md). In the latter, an accessible interior contact can force many large private components even with unbounded terminal maxima. Many stations admitting only extreme contacts can still escape.
+
 ## Polynomial width forces high physical degree
 
 For a 2-connected physical minimum X of order n, under the numerical and local inputs below and **without any degree assumption**, put \(w=1+\operatorname{tw}(X)\). The new result is

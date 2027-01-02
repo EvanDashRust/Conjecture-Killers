@@ -289,6 +289,14 @@ shared_rank_three_check PASS
 shared_rank_arms_check PASS
 expander_renewal_check PASS
 radial_light_star_check PASS
+expander_local_reuse_check PASS
+radial_light_cuts_check PASS
+radial_light_descent_check PASS
+shared_rank_clock_check PASS
+shared_rank_exposure_check PASS
+radial_angle_threshold_check PASS
+edit_prices_check PASS
+timed_prices_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 293 failed 0
+Replays 301 failed 0

@@ -1,0 +1,2 @@
+PASS  common paths, one or two edge losses and retained alternatives
+graphs=614  small_cuts=1501  bridges=160  surviving_pairs=5438

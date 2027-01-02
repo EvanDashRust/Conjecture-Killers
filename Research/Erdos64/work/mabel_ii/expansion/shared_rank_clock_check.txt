@@ -1,0 +1,3 @@
+Pairs of linkages 120
+Cycles, repeated third boundary, switched roles 2868 388 1240
+Scale margins 990

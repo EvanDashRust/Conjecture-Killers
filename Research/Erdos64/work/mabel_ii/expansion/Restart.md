@@ -4,6 +4,17 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## Start with the square-root degree requirement
+
+Read [the current theorem and lower transfer](timed_square.md) before the older exponents below. Retain the old numerical and local inputs. The new dependencies are as follows.
+
+1. Use [tunable edits](edit_target.md) and [uneven sums](../../astra63/uneven_sumsets.md) in [the coarse edit and price count](edit_prices.md), including [distinct ear tips](../../astra63/short_path_changes.md). Check [window receipts](edit_prices_check.txt).
+2. Apply [the remembered visits](timed_prices.md) in place of the final gate estimate in [localized time](timed_inside.md). Verify the two separate matching weights, the new loops and actual ear support, using [the controls](timed_prices_check.txt). Do not try to use multiple arrivals at the same vertex on one path.
+3. On the short-demand branch use [releasing old zero barriers](expander_local_reuse.md) and [the upper degree tail](expander_receiver_mass.md). This keeps the large site **inside** every physical G with exposure \(O(w)\). See [the release controls](expander_local_reuse_check.txt).
+4. For a remaining large receiver, read [the clock proof](shared_rank_clock.md) and [visibility and descent](shared_rank_exposure.md), with [clock](shared_rank_clock_check.txt) and [exposure](shared_rank_exposure_check.txt) controls. On an angular path read [cut bounds](radial_light_cuts.md), [near occurrences](radial_light_occurrence.md), [one large child](radial_light_descent.md) and [the threshold alternative](radial_angle_threshold.md). Check [cut](radial_light_cuts_check.txt), [descent](radial_light_descent_check.txt) and [threshold](radial_angle_threshold_check.txt) receipts.
+
+Attack the long-duration sites still spanning almost a full linkage, and the compact support with many approaches to high vertices. The latest time test permits any strict margin below the linkage price exponent. Separately, look for a descent or an exclusion of subpolynomial width that does not require a positive expansion exponent on every induced side. The older sections below preserve the intermediate bounds and sharper guards on their own inputs.
+
 ## First read the width and high-degree dichotomy
 
 Read [the current result](Frontier.md#polynomial-width-forces-high-physical-degree) and [the actual lower transfer](timed_descent.md). The main dependency chain is as follows.

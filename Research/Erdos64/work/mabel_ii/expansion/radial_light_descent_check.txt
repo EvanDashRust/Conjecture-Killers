@@ -1,0 +1,1 @@
+PASS  rigid assignments=45770  nested lists=900  price and service bounds=79

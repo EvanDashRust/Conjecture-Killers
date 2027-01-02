@@ -1,0 +1,4 @@
+connected fixtures 1320, true excursion endpoint/mask systems 57092
+packing-one fixtures 477, packing-one with at least four labels 151
+three-label triangle exception checked
+PASS: maximum packing, concentrated contacts, exceptional labels and universal hub

@@ -1,4 +1,6 @@
+parity block cover charges 191568
 positive charges 628
 reflected intervals 49489
 run charges 49489
 tree bills 4000
+unit pair odd shifts 8190

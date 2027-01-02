@@ -1,6 +1,7 @@
 """Exact arithmetic for the mixed maximizing tree and the final run charge."""
 from collections import Counter
 from fractions import Fraction as F
+from itertools import product
 from random import Random
 
 rng = Random(640157)
@@ -41,9 +42,35 @@ def run():
         counts["run charges"] += 1
 
 
+def cover_charge():
+    for n in range(1, 16):
+        for cuts in product((False, True), repeat=n-1):
+            groups = [1]
+            for cut in cuts:
+                if cut:
+                    groups.append(1)
+                else:
+                    groups[-1] += 1
+            covered = lower = 0
+            for g, k in enumerate(sorted(groups, reverse=True), 1):
+                covered += k
+                lower += (2*k-1)*k
+                assert lower*g >= covered*covered
+                if covered*2 >= n:
+                    assert 4*g*lower >= n*n
+                    counts["parity block cover charges"] += 1
+    for mask in range(1, 1 << 12):
+        S = [j for j in range(12) if mask >> j & 1]
+        for offset in (0, 1):
+            A = {i+offset+j for i in S for j in (0, 1)}
+            assert 2*len({x for x in A if x % 2}) >= len(S)
+            counts["unit pair odd shifts"] += 1
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Enable assertions")
     run()
+    cover_charge()
     for key in sorted(counts):
         print(key, counts[key])

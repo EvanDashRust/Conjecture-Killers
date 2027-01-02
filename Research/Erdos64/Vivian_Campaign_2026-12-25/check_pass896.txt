@@ -1,0 +1,1 @@
+{"fixtures":64,"local":1830,"full":104400,"internal":354,"replayed":106230,"ranges":59024,"restore":15208,"safety":7920,"status":"PASS","scope":"physical arm-pole replacement plus local annuli, unused-block and bank safety arithmetic; not dyadic-free minima"}

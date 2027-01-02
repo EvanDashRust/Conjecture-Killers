@@ -1,0 +1,9 @@
+actual sum packets 5000
+decimal obstructions 4
+finite rank iterations 1643
+physical paths 27353
+rank allocations 2812
+rational guard targets 155
+straddling reversals 146
+surviving shifted lists 567
+PASS. No claim of a finite ceiling.

@@ -53,7 +53,8 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "shared_density_check","shared_five_check","shared_label_images_check","shared_whole_check",
       "nested_check","expander_cover_checks","radial_exterior_check","radial_banks_check",
       "interval_check","cheap_check","expander_sphere_checks","radial_contact_check",
-      "radial_cover_gap_check","shared_fair_check","shared_short_fan_check","shared_weighted_spheres_check"]
+      "radial_cover_gap_check","shared_fair_check","shared_short_fan_check","shared_weighted_spheres_check",
+      "price_difference_check","radial_thin_check","shared_cheap_check","radial_rung_check"]
 
 
 def run(script):

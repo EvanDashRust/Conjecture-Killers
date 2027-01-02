@@ -1,0 +1,9 @@
+common side trims 1
+disjoint geodesic interiors 4100
+nonzero localized parities 177
+restored bands 100
+separated geodesic sides 200
+simple physical returns 225
+two-side trims 224
+wide local annuli 6
+All checks passed

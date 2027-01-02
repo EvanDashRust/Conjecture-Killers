@@ -150,6 +150,10 @@ radial_cover_gap_check PASS
 shared_fair_check PASS
 shared_short_fan_check PASS
 shared_weighted_spheres_check PASS
+price_difference_check PASS
+radial_thin_check PASS
+shared_cheap_check PASS
+radial_rung_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 154 failed 0
+Replays 158 failed 0

@@ -1,0 +1,9 @@
+actual forest paths 23338
+actual odd diagonal paths 4092
+balanced split coefficients 601
+centroid signed changes 6682
+exact depth and exponent checks 300
+physical reversals against fixed pivot 526
+simultaneous owner partitions 108
+sparse star comparisons 59850
+two-record equal-span switches 4470

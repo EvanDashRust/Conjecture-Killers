@@ -1,0 +1,7 @@
+bracketed true cycles 359
+disjoint inversions 130
+forced contacts on the connector 3287
+intersecting inversions 10
+ordinary distance tests 2304
+shared opposite hub 152
+All checks passed

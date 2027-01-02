@@ -4,6 +4,13 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## Distance exponents approaching one third
+
+* Start at [almost linear leaf counts via differences](price_difference_forest.md), [conversion and results](price_difference_seed.md) and [their finite checks](price_difference_check.txt). The sparse star is an obstruction to simply replacing differences by ordinary cardinality on one passage.
+* Use [the centroid estimates](shared_cheap_tree.md), [power rails at a fixed cap](shared_cheap_full.md) and [the full-component count](shared_cheap_forest.md) with [their controls](shared_cheap_check.txt). For the final rate replace the leaf estimate there by the difference argument. Only a fixed number of independent sections are grouped before uneven addition.
+* Use [the common error bill](aggregate_intervals.md) and [rank iteration](quotient_iteration.md) at each fixed step. Global logarithms suffice for a single distance bound. Local logs for many small tests use the extra finite partition.
+* For actual geometry see [thin polygons](expander_thin_triangles.md), [direct triangle proof](radial_thin.md), [all roots at once](radial_thin_packing.md), [crossings](radial_transverse.md) and [the price of approaches to a shortest cycle](radial_rungs.md). The unresolved transfers concern repeated tips and tiny true separators.
+
 ## Price interpolation and Leviathan
 
 1. For a direct current application read [uniform exposure](leviathan_exposure.md). Compare [Vivian 850–856](https://github.com/EvanDashRust/Conjecture-Killers/tree/81942ede/Research/Erdos64/Vivian_Campaign_2026-12-25). The main open question at that scale is how many different expensive components own those contacts. At a shared station read [the entire narrow rail](shared_fair_core.md), [repeated poles](shared_fair_poles.md), [the pair count](shared_pair_sums.md), [the vine reduction](shared_vine_prefix.md) and [the two-arm consequence](shared_short_fan.md).

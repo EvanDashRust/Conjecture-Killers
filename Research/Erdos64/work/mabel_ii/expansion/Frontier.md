@@ -4,6 +4,17 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## A lower interval threshold through joint cycle rank
+
+The [difference-packet argument](price_difference_seed.md#3-iteration-consequence) now reaches **every fixed distance exponent above one third**. For prescribed u,v at distance d in an actual 2-connected host X of order \(v_X\le2N\), z low sites, or intrinsically in a [guarded induced test](expander_sphere_middle.md#1-statement-and-the-inductive-guard), the physical prices include
+\[
+              \boxed{[(1+\epsilon)d,(2+\mu)d]_{\mathbb Z}}
+           \quad\text{when}\quad d\ge C_{a,\epsilon}(z+v_X^a),\quad a>1/3 .
+\]
+The paths can stay in both open endpoint balls with the two ends restored. Here \(\mu>0\) uses the weighted physical margin. We use strict comparison, the fixed local alternatives, signed escape at the trivial-path input, the positive slope, the rail count and additive steps in the [dependency map](Restart.md). No power saving for disjoint paths is needed for this route.
+
+For each fixed \(2<Q<3\), in a 2-connected minimum or actual lobe the codimension of all cycles through price s is \(O_Q(ns^{-Q}\ln^{A_Q}(2s))\) for \(3\le s\le n\) (use the low-site term in the general bound). The stronger metric costs force [many disjoint transverse paths between any two separated crossings](radial_transverse.md) at long bands. They also force [almost ordered short approaches](radial_rungs.md) on a shortest cycle through two marked edges. Tips on the opposite side can repeat. None of these is an unconditional lower bound on physical expansion at a closing exponent.
+
 ## A lower bound on price freedom at a true physical distance
 
 In a 2-connected dyadic-free X of order \(v\le2N\) with z low sites, every actual pair at distance \(d\ge C(z+v^b)\), **for any fixed \(b>15/31\)**, has every integer price from \((1+\epsilon)d\) to \((2-\epsilon)d\), for each fixed \(\epsilon>0\) small enough. Under the additional [multiplicative physical comparison](../../astra63/weighted_damage.md#physical-conclusion) this goes **strictly above \(2d\)**. The [price count and amplification](cheap_seed.md) use only the trivial path estimate at this exponent, retaining the fixed local, marked and numerical comparison inputs. Constants depend on b and the tolerance. These are paths in both open endpoint balls, with [one actual pair across prescribed boundary incidences](protected_interval.md). An independent [weighted version](shared_weighted_spheres.md) retains more of the multiplicative margin. These are distance hypotheses. The transfer to a lower bound for the number of physical outside neighbors remains open.

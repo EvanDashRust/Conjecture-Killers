@@ -1,0 +1,3 @@
+Late moderate-slot price checks 23677680; fixed unrich cap checks 2145
+Marked-order count checks 19850
+All controls passed; actual marked and skeleton theorems remain explicit inputs.

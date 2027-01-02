@@ -1,0 +1,1 @@
+{"cyclePairs":38,"minGeneral":39,"minSingle":42,"orientChecks":8,"twoRailChecks":1793,"pathCount":39}

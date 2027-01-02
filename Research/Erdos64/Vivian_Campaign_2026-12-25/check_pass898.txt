@@ -1,0 +1,1 @@
+{"fixtures":75,"loops":306,"both":75,"unch":109,"parity":284,"seedChecks":1770,"cases":1770,"modular":3160,"status":"PASS","scope":"bipartite local closure parity and finite unit-seed/periodic arithmetic countercontrol; fixtures not dyadic-free minima"}

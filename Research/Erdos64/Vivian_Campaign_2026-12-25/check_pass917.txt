@@ -1,0 +1,2 @@
+fixtures 300 bottleneck classes 892 adjacency checks 774 cross contact pairs 1821 proper lifts 6842
+PASS: physical hull geometry, not guarded detour theorem.

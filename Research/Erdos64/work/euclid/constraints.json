@@ -349,5 +349,31 @@
     "selection": "a maximum-price partner can vary",
     "simultaneity": "all members of the selected family",
     "escape": "high-ratio owner, many alternative paths"
+  },
+  {
+    "id": "RelativeParity",
+    "source": "Euclid RelativeBanks §§1–2",
+    "class": "F",
+    "object": "weighted multigraph with terminal set, liftable variable sections",
+    "statement": "Sum of weights on eligible edges ≤2Λ where Λ is maximum terminal forest debt. Remove circuits before splitting at every old label.",
+    "hypotheses_order": "Every circuit nonpositive, every path with no internal terminal weight ≤its debt. Hidden terminal visits require simultaneous expansion.",
+    "constants": "exact",
+    "incidences": "geometric counting only",
+    "selection": "one bank per proper path",
+    "simultaneity": "forest produced by one even-on-ordinary set",
+    "escape": "no common traversal needed"
+  },
+  {
+    "id": "RelativeBill",
+    "source": "Euclid RelativeBanks §§3–5",
+    "class": "C",
+    "object": "strict open U with pair banks, full components off a rooted physical subgraph K",
+    "statement": "At fixed R, sum of all moderate label counts and minimum-tree weights is O_R(|E(K)|) for growing initial D and F≤c_R D. No depth charge.",
+    "hypotheses_order": "Original minimum and complete old label list. Inputs of ExteriorBill and ExteriorNames. Every K component meets original labels.",
+    "constants": "guarded thresholds independent of order",
+    "incidences": "all incidences restored at current children",
+    "selection": "active labels counted per owner",
+    "simultaneity": "whole frontier per fixed K",
+    "escape": "unbounded ratio or costly hierarchy"
   }
 ]

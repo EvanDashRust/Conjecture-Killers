@@ -40,5 +40,7 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | PassageBill | C | Euclid PassageBill §§1–7 | other labels or own large ratio |
 | ExteriorBill | C | Euclid ExteriorBill §§1–7 | a new large ratio at a small minimum |
 | ExteriorNames | C | Euclid ExteriorNames §§1–5 | high-ratio owner, many alternative paths |
+| RelativeParity | F | Euclid RelativeBanks §§1–2 | no common traversal needed |
+| RelativeBill | C | Euclid RelativeBanks §§3–5 | unbounded ratio or costly hierarchy |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

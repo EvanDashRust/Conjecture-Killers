@@ -12,3 +12,5 @@
 [PassageBill](PassageBill.md) excludes unbounded total-visit ratios paid by owners of uniformly bounded individual ratios at a genuine shortest two-terminal spine. It retains A's and M's explicit inputs. Even a hierarchy with no fixed bound on the number of mixed block generations is charged. There is no claim yet for arbitrary extra contacts off the spine.
 
 [ExteriorNames](ExteriorNames.md) rules out unbounded summed tree cost relative to the size of an actual connected exterior if every true pair is moderate in the selected components. The incidence of a single label with many feet is not counted as many independent adjustments.
+
+[RelativeBanks §5](RelativeBanks.md) excludes any all-moderate frontier reached with \(o(p)\) added length when it carries an original proper passage of price p growing without bound under the stated initial guards. The exclusion is simultaneous at arbitrary depth. There is no unconditional proof that such an inexpensive cut can always be chosen.

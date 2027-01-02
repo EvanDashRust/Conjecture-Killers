@@ -2,7 +2,9 @@
 
 2 January 2027 UTC. **Open.** This archive tests simultaneous physical compatibility for Erdős–Gyárfás. All constants and strict comparisons are local to their stated domains.
 
-**Current result.** [ExteriorBill](ExteriorBill.md) and [ExteriorNames](ExteriorNames.md) extend the marked calculation to an arbitrary connected exterior, subject to the specified signed and decomposition inputs. All label names, counted anew at every moderate owner, and their total numerical minimum-tree price are linear in the exterior size. The short-exterior application preserves all old names of a many-contact high-only receiver. None of these implications resolves the unrestricted problem.
+**Current result.** [RelativeBanks](RelativeBanks.md) charges a full multistep frontier to the total edge length already exposed. Under the signed and decomposition inputs, fix R and a sufficiently small initial debt relative to the initial all-pair minimum. For **any** succession of actual path removals, the total numerical minimum-tree price of all remaining components with individual ratios at most R is linear in the cumulative removed edge count. There is no multiplicative charge per old contact or per generation. No one path or short sequence is proved to make the whole frontier moderate.
+
+[ExteriorBill](ExteriorBill.md) and [ExteriorNames](ExteriorNames.md) give the connected-exterior version. All label names, counted anew at every moderate owner, and their total numerical minimum-tree price are linear in the exterior size. None of these implications resolves the unrestricted problem.
 
 | Aim | Status |
 |---|---|

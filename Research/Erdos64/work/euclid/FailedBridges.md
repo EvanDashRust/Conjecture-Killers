@@ -5,3 +5,5 @@
 3. **A high maximum propagates the next minimum.** A shortest passage in another pair can remain cheap even when a high passage exists. A descent must track the entire boundary and its actual approaches.
 4. **Every admissible pairing uses equal exponents.** Each new comparison quantifies its own witness. Only paths on a single forced cycle have automatic joint compatibility.
 5. **An \(N^\alpha\) bound for every fixed positive \(\alpha\) gives a constant.** Even \(\log N\) has these bounds. Any choice of exponent depending on N would require a separate uniform estimate.
+
+**Aggregate bank paths through old labels.** In the 41-site example in [RelativeBanks §2](RelativeBanks.md), interior and exterior 0-to-2 paths of length 16 both use vertex 1. Their sum is dyadic but the graph has no dyadic cycle. Split at old labels after first removing cycles. A separate hazard is to charge the cheapest spanning tree of debts. The residual forest can use different pairs, so the finite payment takes the **maximum** forest cost.

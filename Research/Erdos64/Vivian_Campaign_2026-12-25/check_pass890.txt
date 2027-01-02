@@ -1,0 +1,1 @@
+{"fixtures":48,"pathChecks":10548,"switchedPaths":9043,"cycleChecks":1271,"bounceChecks":666,"restore":666,"localSquares":48,"status":"PASS","note":"small physical seam fixtures; not assumed dyadic-free"}

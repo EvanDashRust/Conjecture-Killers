@@ -1,0 +1,359 @@
+{
+  "tests": 44,
+  "crossPairDistances": 843,
+  "negativeControls": 36,
+  "results": [
+    {
+      "D": 72,
+      "t": 3,
+      "pruned": 12,
+      "admissible": 0,
+      "crossPairs": 36,
+      "negative": true
+    },
+    {
+      "D": 72,
+      "t": 4,
+      "pruned": 12,
+      "admissible": 0,
+      "crossPairs": 36,
+      "negative": true
+    },
+    {
+      "D": 72,
+      "t": 5,
+      "pruned": 12,
+      "admissible": 8,
+      "crossPairs": 36,
+      "negative": true
+    },
+    {
+      "D": 72,
+      "t": 6,
+      "pruned": 12,
+      "admissible": 8,
+      "crossPairs": 36,
+      "negative": true
+    },
+    {
+      "D": 72,
+      "t": 7,
+      "pruned": 12,
+      "admissible": 8,
+      "crossPairs": 36,
+      "negative": true
+    },
+    {
+      "D": 72,
+      "t": 8,
+      "pruned": 12,
+      "admissible": 8,
+      "crossPairs": 36,
+      "negative": true
+    },
+    {
+      "D": 72,
+      "t": 9,
+      "pruned": 16,
+      "admissible": 4,
+      "crossPairs": 16,
+      "negative": true
+    },
+    {
+      "D": 72,
+      "t": 10,
+      "pruned": 16,
+      "admissible": 4,
+      "crossPairs": 16,
+      "negative": true
+    },
+    {
+      "D": 72,
+      "t": 11,
+      "pruned": 16,
+      "admissible": 4,
+      "crossPairs": 16,
+      "negative": true
+    },
+    {
+      "D": 72,
+      "t": 12,
+      "pruned": 20,
+      "admissible": 0,
+      "crossPairs": 4,
+      "negative": true
+    },
+    {
+      "D": 72,
+      "t": 13,
+      "pruned": 20,
+      "admissible": 0,
+      "crossPairs": 4,
+      "negative": true
+    },
+    {
+      "D": 72,
+      "t": 14,
+      "pruned": 20,
+      "admissible": 0,
+      "crossPairs": 4,
+      "negative": true
+    },
+    {
+      "D": 72,
+      "t": 15,
+      "pruned": 24,
+      "admissible": 0,
+      "crossPairs": 0,
+      "negative": false
+    },
+    {
+      "D": 72,
+      "t": 16,
+      "pruned": 24,
+      "admissible": 0,
+      "crossPairs": 0,
+      "negative": false
+    },
+    {
+      "D": 72,
+      "t": 17,
+      "pruned": 24,
+      "admissible": 0,
+      "crossPairs": 0,
+      "negative": false
+    },
+    {
+      "D": 72,
+      "t": 3,
+      "pruned": 10,
+      "admissible": 0,
+      "crossPairs": 49,
+      "negative": true
+    },
+    {
+      "D": 72,
+      "t": 4,
+      "pruned": 12,
+      "admissible": 4,
+      "crossPairs": 36,
+      "negative": true
+    },
+    {
+      "D": 72,
+      "t": 5,
+      "pruned": 12,
+      "admissible": 10,
+      "crossPairs": 36,
+      "negative": true
+    },
+    {
+      "D": 72,
+      "t": 6,
+      "pruned": 12,
+      "admissible": 10,
+      "crossPairs": 36,
+      "negative": true
+    },
+    {
+      "D": 72,
+      "t": 7,
+      "pruned": 12,
+      "admissible": 10,
+      "crossPairs": 36,
+      "negative": true
+    },
+    {
+      "D": 72,
+      "t": 8,
+      "pruned": 12,
+      "admissible": 10,
+      "crossPairs": 36,
+      "negative": true
+    },
+    {
+      "D": 72,
+      "t": 9,
+      "pruned": 16,
+      "admissible": 8,
+      "crossPairs": 16,
+      "negative": true
+    },
+    {
+      "D": 72,
+      "t": 10,
+      "pruned": 16,
+      "admissible": 8,
+      "crossPairs": 16,
+      "negative": true
+    },
+    {
+      "D": 72,
+      "t": 11,
+      "pruned": 16,
+      "admissible": 8,
+      "crossPairs": 16,
+      "negative": true
+    },
+    {
+      "D": 72,
+      "t": 12,
+      "pruned": 18,
+      "admissible": 4,
+      "crossPairs": 9,
+      "negative": true
+    },
+    {
+      "D": 72,
+      "t": 13,
+      "pruned": 20,
+      "admissible": 0,
+      "crossPairs": 4,
+      "negative": true
+    },
+    {
+      "D": 72,
+      "t": 14,
+      "pruned": 22,
+      "admissible": 0,
+      "crossPairs": 1,
+      "negative": true
+    },
+    {
+      "D": 72,
+      "t": 15,
+      "pruned": 24,
+      "admissible": 0,
+      "crossPairs": 0,
+      "negative": false
+    },
+    {
+      "D": 72,
+      "t": 16,
+      "pruned": 24,
+      "admissible": 0,
+      "crossPairs": 0,
+      "negative": false
+    },
+    {
+      "D": 72,
+      "t": 17,
+      "pruned": 24,
+      "admissible": 0,
+      "crossPairs": 0,
+      "negative": false
+    },
+    {
+      "D": 71,
+      "t": 3,
+      "pruned": 10,
+      "admissible": 2,
+      "crossPairs": 49,
+      "negative": true
+    },
+    {
+      "D": 71,
+      "t": 4,
+      "pruned": 11,
+      "admissible": 5,
+      "crossPairs": 42,
+      "negative": true
+    },
+    {
+      "D": 71,
+      "t": 5,
+      "pruned": 12,
+      "admissible": 10,
+      "crossPairs": 36,
+      "negative": true
+    },
+    {
+      "D": 71,
+      "t": 6,
+      "pruned": 13,
+      "admissible": 10,
+      "crossPairs": 30,
+      "negative": true
+    },
+    {
+      "D": 71,
+      "t": 7,
+      "pruned": 13,
+      "admissible": 10,
+      "crossPairs": 30,
+      "negative": true
+    },
+    {
+      "D": 71,
+      "t": 8,
+      "pruned": 14,
+      "admissible": 10,
+      "crossPairs": 24,
+      "negative": true
+    },
+    {
+      "D": 71,
+      "t": 9,
+      "pruned": 14,
+      "admissible": 10,
+      "crossPairs": 24,
+      "negative": true
+    },
+    {
+      "D": 71,
+      "t": 10,
+      "pruned": 15,
+      "admissible": 7,
+      "crossPairs": 20,
+      "negative": true
+    },
+    {
+      "D": 71,
+      "t": 11,
+      "pruned": 18,
+      "admissible": 3,
+      "crossPairs": 9,
+      "negative": true
+    },
+    {
+      "D": 71,
+      "t": 12,
+      "pruned": 19,
+      "admissible": 2,
+      "crossPairs": 6,
+      "negative": true
+    },
+    {
+      "D": 71,
+      "t": 13,
+      "pruned": 20,
+      "admissible": 0,
+      "crossPairs": 4,
+      "negative": true
+    },
+    {
+      "D": 71,
+      "t": 14,
+      "pruned": 21,
+      "admissible": 0,
+      "crossPairs": 2,
+      "negative": true
+    },
+    {
+      "D": 71,
+      "t": 15,
+      "pruned": 24,
+      "admissible": 0,
+      "crossPairs": 0,
+      "negative": false
+    },
+    {
+      "D": 71,
+      "t": 16,
+      "pruned": 24,
+      "admissible": 0,
+      "crossPairs": 0,
+      "negative": false
+    }
+  ]
+}

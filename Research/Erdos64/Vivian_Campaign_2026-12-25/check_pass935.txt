@@ -1,0 +1,1 @@
+{"paths":68,"pairs":100,"tally":{"7,6":17,"7,14":22,"15,6":6,"15,14":55},"forests":633,"cuts":14017,"sinks":3147,"siteChecks":13384,"degreeCases":1020,"bad":48}

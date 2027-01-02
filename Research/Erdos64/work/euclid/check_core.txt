@@ -1,0 +1,2 @@
+rooted atlas {"all_group_subsets": 799, "arm_paths": 852, "coalesced": 24, "farther_than_prefix": 11, "gates": 206, "hub_pair_lifts": 1076, "metric_checks": 3408, "positive": 210, "tests": 568}
+shared attachment {"all_group_subsets": 126, "arm_paths": 84, "coalesced": 21, "farther_than_prefix": 42, "gates": 21, "hub_pair_lifts": 168, "metric_checks": 36, "positive": 42, "tests": 6}

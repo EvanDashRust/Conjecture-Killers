@@ -271,5 +271,31 @@
     "selection": "per-class certificates",
     "simultaneity": "one joint exception count",
     "escape": "unbounded hub distances"
+  },
+  {
+    "id": "RootedCount",
+    "source": "A HubDescent §7",
+    "class": "C",
+    "object": "disjoint rooted regions off S with at most one gate loss each, at least 3 incidences",
+    "statement": "Among regions with all true proper ratios ≤R, the count is O_R(#S).",
+    "hypotheses_order": "Fix R before thresholds. Strict tests. No other ordinary loss. Simultaneous signed and bounded-price projection inputs.",
+    "constants": "asymptotic",
+    "incidences": "one gate loss",
+    "selection": "one charge per region",
+    "simultaneity": "disjoint ordinary region family",
+    "escape": "unbounded price ratio in a branch"
+  },
+  {
+    "id": "RootedMigration",
+    "source": "Euclid RootedMigration §§2–6",
+    "class": "C",
+    "object": "JointForest setup in the true H, arbitrary hub and old label counts",
+    "statement": "At most t+O_R,A(t/D) exceptional classes. Every remaining child has an old-to-hub ratio >R or Ω_R,A(L) disjoint high-ratio hub branches with many feet and far hub distances >A L.",
+    "hypotheses_order": "Fix R,A before D. Use joint forest inputs, M connected signed and A HubDescent §7.",
+    "constants": "asymptotic",
+    "incidences": "all true incidences or counted gate losses",
+    "selection": "one failed demand per old class",
+    "simultaneity": "ratio and hard entrance separately at every surviving child",
+    "escape": "secondary hierarchy with cheap hub pairs"
   }
 ]

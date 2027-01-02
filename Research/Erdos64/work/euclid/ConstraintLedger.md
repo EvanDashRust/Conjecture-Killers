@@ -34,5 +34,7 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | Moment | C | M radial_cut_power §8 | large transverse ratio |
 | Joint | F | Euclid JointForest §§2–3 | debt too large |
 | JointCount | C | Euclid JointForest §§4–5 | unbounded hub distances |
+| RootedCount | C | A HubDescent §7 | unbounded price ratio in a branch |
+| RootedMigration | C | Euclid RootedMigration §§2–6 | secondary hierarchy with cheap hub pairs |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

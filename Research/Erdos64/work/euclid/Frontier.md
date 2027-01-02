@@ -9,7 +9,9 @@
 | C. Complete exhaustive reduction | Exact fold decision on finite input. Open-order parameters still uncontrolled |
 | D. Structural exclusions | [Five-child selection, equal-power obstruction, incidence strengthening and the three-body sum theorem](FoldCompression.md) |
 
-**Current result.** [The joint and forest theorem](JointForest.md) counts short approaches and moderate cuts together. Under the specified Mabel moment input, among arbitrarily many true classes at most \(t+O_s(t/D^s)\) admit these witnesses, for each fixed \(s>0\). Here \(t\le2q\) by V876. This upper bound removes the label-count restriction on the hard-entrance test. Every remaining class has an expensive incidence in *every* child meeting it. When the number of hubs in a child is bounded, the same joint exception count gives a high ratio at one actual pair. General hub count and increasing-minimum descent remain unresolved.
+**Current result.** [Rooted migration](RootedMigration.md) treats arbitrary hub counts. Subject to its named signed inputs, at most \(t+O_R(t/D)\) old classes are exceptional, with \(t\le2q\) by V876. Every remaining class has an expensive incidence and a true same-pair ratio exceeding a prescribed fixed R in *every* child meeting it. If no such ratio is between an old label and a hub, a rooted test of scale L has linearly many separate attachments with far hubs, intermediate scales, many physical feet and genuine hub-pair ratio violations. This leaves large branch hierarchies and increasing-minimum descent unresolved.
+
+[The joint and forest theorem](JointForest.md) gives the sharper exception count \(t+O_s(t/D^s)\) for moderate cuts and hard entrances, for every fixed \(s>0\).
 
 **Finite baseline.** The selected-family search needs at most five children under full arity, with no bound yet on the labels of a single child. Any three ordinary defect-free two-contact children force at least one powered pair sum. Two distinct triangle tips automatically block the binary fold. A physical dyadic-free receiver with a genuine bank and full reserve saturation realizes this obstruction at Level 4. Its three low open sites remain decisive.
 

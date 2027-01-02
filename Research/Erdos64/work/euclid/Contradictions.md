@@ -6,3 +6,5 @@
 * No item here closes the unrestricted conjecture. Finite UNSAT is attached to the precise formula and test domain in [ComputationalChecks](ComputationalChecks.md).
 
 [JointForest](JointForest.md) rules out a cycle of the selected interval records even after identifying old labels, with one genuine exterior bank per visit to the virtual root. This gives at most t successful records instead of paying separately for short old labels, transverse offers and unordered hub pairs. At any fixed s>0 the remaining failures number at most \(O_s(t/D^s)\) under M's simultaneous theorem.
+
+[RootedMigration](RootedMigration.md) excludes a family with more than \(t+O_R(t/D)\) different old classes having even one all-pairs moderate child in the separated setup. If only old-to-hub ratios stay bounded in a surviving child, the price and loss conditions force a collection of many distinct rooted hub-to-hub violations.

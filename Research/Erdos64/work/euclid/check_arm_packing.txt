@@ -1,0 +1,1 @@
+{'cubic_restorations': 18, 'disjoint_paths': 1506, 'port_rings': 54, 'quotients': 420, 'trees': 1498}

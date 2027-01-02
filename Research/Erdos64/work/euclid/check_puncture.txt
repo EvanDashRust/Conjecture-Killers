@@ -1,0 +1,1 @@
+{'budget_rows': 300, 'fork_mass_traces': 3150, 'partial_partitions': 57856, 'second_saturation': 248, 'separate_routes': 2465, 'unary_intervals': 2000}

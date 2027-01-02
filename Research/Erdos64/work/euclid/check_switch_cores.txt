@@ -1,0 +1,1 @@
+{'alternating_prices': 24, 'assignments': 6318, 'choices_of_subset': 448, 'inconsistent': 5797, 'indispensable_clauses': 72, 'join_checks': 14416, 'opposite_hubs': 8, 'physical_star_cycles': 15331734, 'same_hub_closures': 8, 'same_port_cycles': 363, 'spokes': 216}

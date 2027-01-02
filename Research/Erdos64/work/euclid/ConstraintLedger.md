@@ -102,5 +102,13 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | WeightedSkeleton | U | Euclid WeightedSkeleton §§1–5 | logical order not controlled |
 | InteriorAlphabet | U | Euclid InteriorAlphabet §§1–3 | unbounded vertices at small circumference |
 | PowerAndWeightsChecks | V | Euclid check_switch_depth, check_second_packing, check_clean_budget, check_alphabet, check_weighted | no unrestricted classification |
+| FinitePuncture | F | Euclid FinitePuncture §§1–4 | price count can grow |
+| AdditivePuncture | F | Euclid AdditivePuncture §§1–5 | one-joint omissions still count |
+| SwitchCores | U | Euclid SwitchCores and V927 | other prices or shared interiors |
+| SharedCenter | U | Euclid SharedCenter §§2–6 | excluded in true minimum by ArmPacking |
+| ArmPacking | F | Euclid ArmPacking §§1–3 | many unpriced connections |
+| DiagonalSpacing | F | Euclid DiagonalSpacing and V929–934 | single-cell turns |
+| PortRing | F | Euclid PortRing §§1–3 | single long cross-index path at sixteen |
+| PunctureArmChecks | V | Euclid check_puncture, check_arm_packing, check_diagonal and check_switch_cores | no unrestricted completeness |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

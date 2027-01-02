@@ -1,0 +1,3 @@
+reserves [3, 6] survivors [('cc', 3), ('pp', 3), ('uz', 10), ('zu', 10)]
+reserves [3, 6, 7] survivors [('uz', 10), ('zu', 10)]
+{'contraction_gaps': 19, 'hub_prices': 40, 'long_reserve': 9, 'ring_gaps': 136, 'short_connectors': 500, 'tip_overlap': 81, 'turns': 23}

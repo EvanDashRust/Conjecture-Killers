@@ -1,0 +1,1 @@
+{"caps":3285,"term":330,"negative":478,"linear":330}

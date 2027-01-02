@@ -1,0 +1,1 @@
+{"fragment":32766,"finite":50000,"power":3255}

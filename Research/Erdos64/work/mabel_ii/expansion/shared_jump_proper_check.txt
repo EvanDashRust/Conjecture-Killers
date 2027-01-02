@@ -1,0 +1,3 @@
+Spanning endpoint assignments 2410 changed 2406 repeated new arrivals 2050 third-label starts 2103
+Mixed changes through a virtual and a real incidence 805
+Ambient collar returns, including distant third labels 224

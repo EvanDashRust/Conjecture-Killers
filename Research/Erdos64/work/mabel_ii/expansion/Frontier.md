@@ -4,6 +4,24 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## Price gaps at the actual length and all label cuts
+
+For every fixed \(\eta,c>0\), consecutive prices at one prescribed pair or through one prescribed edge now satisfy
+\[
+             b\le(1+\eta)a+O_{\eta,c}((1+z)n^c).
+\]
+[The proof](metric_jump_mesh.md) does not measure the error against a possibly much larger terminal maximum. The stronger rate replaces \(n^c\) by \(\exp(C\ln^{3/4}(3n))\) on the fixed weighted crossing inputs. It uses [a bisection bound linear in damage](metric_damage.md), [one short longitudinal route](metric_jump_crossing.md) and [the ordered bracket test](metric_jump_bands.md). There is a separate [linear damage charge for integral separators](metric_separator.md).
+
+The same estimate holds for [proper prices through a connected open set](shared_jump_proper.md) with its actual exterior vertices connected off the set, even [across a prescribed partition of the labels](metric_jump_cut.md). Thus the graph of eligible pairs in every fixed relative band from the additive threshold through half the maximum is connected on all the labels. A common exterior interval across one cut can give an exact power on one true cycle. There is no general guarantee of such a bank. For comparison with fewer exterior hypotheses see [two end spans](shared_jump_six.md).
+
+The rate controls the largest missing fraction in one gap. The total number of missing integers in a long interval can still be large. The exact dyadic and expansion problems remain open.
+
+## Physical growth at already damaged blocks
+
+Use [the stronger capacity calculation](expander_terminal_scars.md) and [disjoint height strips](expander_terminal_slabs.md) inside a selected block of order v and inverse expansion t. With \(k=v/t\) and \(O(k)\) actual losses one can assign order \(\Omega(t)\) at radius \(O(t^{1/p})\) to all but a small fixed fraction of the selected terminal list, even when its terminals are among the damaged sites. The assigned sets are disjoint. For [arbitrary deletion](expander_punctured_slabs.md), [reconnecting actual pairs](expander_joint_repair.md) and [one shared support](expander_shared_metric.md) force an [additional volume cost](expander_strip_volume.md) when genuinely long passages after deletion have close original ends. These are lower requirements on surviving physical regions. The remaining size comparison with their own expansion is unchanged.
+
+An expensive private arm whose low prices have very small consecutive width requires [a large rigid skeleton](radial_affordable_rigid.md) with [a marked-ear restriction](radial_affordable_ears.md). [Changing two deleted sites at each obstruction](radial_moving_hubs.md) still gives a joint bill on disjoint small pieces. The signed inputs are needed for that joint bill.
+
 ## A lower volume bound in the original metric
 
 For h robust terminals Y, every \(1\le R\le h^{1-\epsilon}\) now satisfies

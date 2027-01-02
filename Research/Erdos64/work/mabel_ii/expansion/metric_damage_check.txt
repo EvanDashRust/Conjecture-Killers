@@ -1,0 +1,6 @@
+actual high pairs 4080
+bisection prefixes 26250
+exact shift margins 300
+height sweeps 1600
+level lists 2250
+time steps 6541

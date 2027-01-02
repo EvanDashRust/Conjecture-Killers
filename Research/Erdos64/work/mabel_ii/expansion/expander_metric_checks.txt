@@ -1,0 +1,3 @@
+Actual block paths 1909 visits 1577 with deletions
+Shared incidence repair 3684 pairs 8298 old label visits 1092 demands 3 omitted loops
+Extra cuts 16 overlaps 84 retained distances 208 separated pairs

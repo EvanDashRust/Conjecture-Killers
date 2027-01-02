@@ -62,7 +62,8 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "restart_rate_check","radial_jump_check","shared_cactus_check","expander_ear_bill_checks",
       "jump_cover_check","radial_local_prices_check",
       "jump_switch_check","shared_jump_check","expander_restart_controls","radial_apex_modulus_check",
-      "physical_terminal_check","shared_jump_exits_check","expander_jump_hub_check","radial_apex_arms_check","shared_jump_actual_check"]
+      "physical_terminal_check","shared_jump_exits_check","expander_jump_hub_check","radial_apex_arms_check","shared_jump_actual_check",
+      "metric_damage_check","metric_jump_check","metric_prior_check","shared_jump_proper_check","expander_terminal_slab_checks","expander_metric_checks","radial_affordable_check"]
 
 
 def run(script):

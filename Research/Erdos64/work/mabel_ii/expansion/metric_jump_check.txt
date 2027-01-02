@@ -1,0 +1,9 @@
+actual label cuts 1425
+band projections 3064
+bounded route checks 70
+bracket cycles 4212
+equal opposite tips 2064
+missing outer connections 70
+one-step rounding failures 18
+ordered traverses 300
+power complements 9189

@@ -1,0 +1,4 @@
+Serial clipping 439 changes 226 disjoint ranges 52 label segments
+Two-ended cuts 24 strips 1151 restored stars 452 shared-label edges
+Minimum-square allocation 486 ranked reachable closures
+Exact products 13482 parameter rows

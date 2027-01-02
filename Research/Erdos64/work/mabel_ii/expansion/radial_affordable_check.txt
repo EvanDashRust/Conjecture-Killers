@@ -1,0 +1,11 @@
+active ancestor sums 1022
+actual marked zigzags 42
+direct terminal lifts 11
+inseparable old site lists 3192
+moving deletion ball tests 225
+parallel width margins 5000
+physical cycle projections 150
+strict chain bin counts 5913
+surjective rank calculations 11
+two-site repairs 2520
+All checks passed

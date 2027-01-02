@@ -185,6 +185,13 @@ shared_jump_exits_check PASS
 expander_jump_hub_check PASS
 radial_apex_arms_check PASS
 shared_jump_actual_check PASS
+metric_damage_check PASS
+metric_jump_check PASS
+metric_prior_check PASS
+shared_jump_proper_check PASS
+expander_terminal_slab_checks PASS
+expander_metric_checks PASS
+radial_affordable_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 189 failed 0
+Replays 196 failed 0

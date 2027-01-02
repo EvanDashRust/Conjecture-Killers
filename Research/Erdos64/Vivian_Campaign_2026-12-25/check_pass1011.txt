@@ -1,0 +1,177 @@
+{
+  "rows": [
+    {
+      "M": "02 14 35",
+      "badInteriorInterior": [],
+      "badInteriorAttachment": [
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "opposedHubCrossPairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "M": "03 14 25",
+      "badInteriorInterior": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "badInteriorAttachment": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "opposedHubCrossPairs": []
+    },
+    {
+      "M": "03 15 24",
+      "badInteriorInterior": [],
+      "badInteriorAttachment": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "opposedHubCrossPairs": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "M": "04 13 25",
+      "badInteriorInterior": [],
+      "badInteriorAttachment": [
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "opposedHubCrossPairs": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ]
+      ]
+    }
+  ],
+  "counts": {
+    "matchings": 15,
+    "valid": 4,
+    "singleTypes": 204,
+    "singleToggles": 816,
+    "nonAntipodalCrosses": 6,
+    "antipodalCrosses": 3,
+    "antipodalSamePairCrosses": 3
+  }
+}

@@ -1337,5 +1337,83 @@
     "selection": "deterministic replay",
     "simultaneity": "supports tested in literal cycles or singly as indicated",
     "escape": "no complete true minimum classification"
+  },
+  {
+    "id": "SparseArms",
+    "source": "Euclid SparseArms §§1–6",
+    "class": "F",
+    "object": "m cleaned arms or diagonal cells in simple dyadic-free X of order at most N",
+    "statement": "A sublist of size at least m^epsilon/C has pair distances >=18 or >=40 respectively after dropping the two hubs and <=2^520 other sites",
+    "hypotheses_order": "Use one type for the diagonal spare. Quantitative selection only after branch counting. Every additional midpoint has at least one neighbor per retained index.",
+    "constants": "effective absolute epsilon,C",
+    "incidences": "projections on distinct physical sites, no minimum claim for puncture",
+    "selection": "breadth-first forests and selected private paths",
+    "simultaneity": "one or two alternating paths across different indices",
+    "escape": "extra common centers or larger prices"
+  },
+  {
+    "id": "SharpDistance",
+    "source": "Euclid SparseArms §7",
+    "class": "U",
+    "object": "Degree-deficient actual arm banks with bare cells optionally",
+    "statement": "No next larger separation on a growing sublist off bounded deletions in the displayed subdivided clique families",
+    "hypotheses_order": "Any family size, private stems 3 and links 12 or stems 8 and links 24",
+    "constants": "exact local examples",
+    "incidences": "many low sites",
+    "selection": "every possible cycle classified",
+    "simultaneity": "actual graph, no formal comparison cycles",
+    "escape": "missing full degree"
+  },
+  {
+    "id": "SharpHull",
+    "source": "Euclid SharpHull §§1–2",
+    "class": "U",
+    "object": "Proper transverse crossings with old labels combined only at the ends",
+    "statement": "For a>=3 a first price p>a in the induced low hull satisfies p<=3a-4. At equality a>=4 all middle witnesses use two fixed boundary jump positions.",
+    "hypotheses_order": "Actual unit edges. First high price inside the hull. At a=2 use p<=3.",
+    "constants": "sharp with a true surplus-two exterior",
+    "incidences": "no degree input",
+    "selection": "any left-middle low witness",
+    "simultaneity": "two jumps on the same short path",
+    "escape": "equality ladder has low vertices"
+  },
+  {
+    "id": "OpenFan",
+    "source": "Euclid OpenFan §§1–4",
+    "class": "U",
+    "object": "Two ordinary-interior-disjoint proper crossings with endpoints allowed to agree",
+    "statement": "If finite the minimum pair cost is <= t+p+max(0,floor((p-t)/2)-2). Every minimum pair visits a shortest rail in order.",
+    "hypotheses_order": "Use price extrema of the same graph. In a subgraph use its own extrema.",
+    "constants": "sharp three-bypass construction",
+    "incidences": "combined endpoint labels reopened on each path",
+    "selection": "three realizations using reversals",
+    "simultaneity": "all starts on disjoint ordinary parts in the original min pair",
+    "escape": "no bound on the label-disjoint cost"
+  },
+  {
+    "id": "JointSerial",
+    "source": "Euclid JointSerial §§2–5 and V949",
+    "class": "F",
+    "object": "Actual serial chain with two variable end slots and true pair-dependent translations",
+    "statement": "Total initial-cluster gain S<=g+sigma-1. Slot i inherits common width W+S-Delta_i-2sigma. At most two difficult slots when W>=max(2sigma,g+3sigma-2,t+2sigma).",
+    "hypotheses_order": "Keep full Cartesian choices at all consecutive separators, true shifts relative to shortest pair, no independent shift assumption",
+    "constants": "integer effective",
+    "incidences": "ordinary components retain every incidence",
+    "selection": "one slot reserved at a time",
+    "simultaneity": "a child is not used in its own exterior",
+    "escape": "dominant hard slot or later open packing"
+  },
+  {
+    "id": "ScaleHullChecks",
+    "source": "Euclid check_rail_scales, check_sharp_hull, check_open_fan, check_joint_serial",
+    "class": "V",
+    "object": "Finite scale certificates, atlas and product controls",
+    "statement": "183512 nonexceptional price rows, 14923 hulls, 2750 minimum pairs, 4749 serial products",
+    "hypotheses_order": "Ranges and examples fixed in scripts",
+    "constants": "exact enumerated domains",
+    "incidences": "degree-deficient examples kept separate",
+    "selection": "finite assertions only",
+    "simultaneity": "all checks against one physical graph when claimed",
+    "escape": "no complete reduction of order"
   }
 ]

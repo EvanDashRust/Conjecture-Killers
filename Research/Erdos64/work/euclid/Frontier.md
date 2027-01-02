@@ -2,6 +2,10 @@
 
 2 January 2027 UTC. **Open.** This archive tests simultaneous physical compatibility for Erdős–Gyárfás. All constants and strict comparisons are local to their stated domains.
 
+**Low prices and separators.** [SharpHull](SharpHull.md) proves the exact \(3a-4\) threshold for \(a\ge3\) with equality contacts forced for \(a\ge4\). [OpenFan](OpenFan.md) gives the sharp disjoint-ordinary-interior bound \(F_o\le t+p+\max(0,\lfloor(p-t)/2\rfloor-2)\). These paths may reuse a true end label. [JointSerial](JointSerial.md) charges the entire product once, including both end slots at their actual pair-dependent shifts. At comparable width at most two serial slots can escape the stated high-minimum alternative.
+
+**Arms and true distances.** [SparseArms](SparseArms.md) selects a fixed-power fraction in the sense of cardinality at least \(m^\epsilon/C\), with distance at least eighteen between arms or forty between diagonal cells after deleting a bounded number of actual additional midpoint sites off the two hubs. Each extra site has a different neighbor per retained index. The local bounds on separation have matching physical examples with degree losses. [ArmPacking](ArmPacking.md) can be applied afresh on the selected indices.
+
 **Past sixteen on twelve-site bases.** [BeyondSixteen](BeyondSixteen.md) gives a strictly smaller comparison whose first possible power is 32 on an unbounded augmented bare bank in the reduced minimum. This uses [ClosedBases](ClosedBases.md), including at most three added sites, two independent finite inventories and a one-seventh selection at distance 21 off the hubs. The comparison removes cubic sites before restoring their actual neighbors. The cases without such a bank remain separate.
 
 **Hereditary density.** [HereditaryGap](HereditaryGap.md) gives \(e(X)\le(2-1/57)|X|\) for every subgraph of an edge-slack-reduced true one-defect minimum. Thus unrestricted two-neighbor growth from k sites has at most \(114k\) sites there. The narrower rule of V935 has the independent bound \(19k\) in any dyadic-free graph of order at most N. Neither statement assumes an asymptotic uniform exponent.

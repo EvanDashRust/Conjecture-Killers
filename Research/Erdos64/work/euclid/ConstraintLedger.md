@@ -116,5 +116,11 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | SeparatedBases | F | Euclid ClosedBases §5 | connections using the hubs |
 | BeyondSixteen | F | Euclid BeyondSixteen §§1–7 | longer powers or not enough eight-step extensions |
 | ClosureControls | V | Euclid check_hereditary, check_base_closure, check_foot_costs and check_repairs | no complete true minimum classification |
+| SparseArms | F | Euclid SparseArms §§1–6 | extra common centers or larger prices |
+| SharpDistance | U | Euclid SparseArms §7 | missing full degree |
+| SharpHull | U | Euclid SharpHull §§1–2 | equality ladder has low vertices |
+| OpenFan | U | Euclid OpenFan §§1–4 | no bound on the label-disjoint cost |
+| JointSerial | F | Euclid JointSerial §§2–5 and V949 | dominant hard slot or later open packing |
+| ScaleHullChecks | V | Euclid check_rail_scales, check_sharp_hull, check_open_fan, check_joint_serial | no complete reduction of order |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

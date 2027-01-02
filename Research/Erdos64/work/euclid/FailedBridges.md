@@ -35,3 +35,9 @@
 **A longer ring at the original ports suffices for sixteen.** In the two-leg example in [BeyondSixteen §7](BeyondSixteen.md#7-quantifiers-limits-and-a-control) every pair of cells after removing the arm interiors admits genuine returns of prices fourteen and fifteen. Both types of earlier reconnection can then create a sixteen. The example has bivalent ordinary sites. The new proof shifts the ends using the exact cubic degrees in the real minimum.
 
 **Only low current degrees matter in deletion.** When pruning a proper subgraph, a vertex of low current degree may be high in the original host. [HereditaryGap §2](HereditaryGap.md#2-hereditary-theorem) retains every such site, including isolates. Its assignment cost on deleting a cubic component is charged using the original degree. Losing that information can let a payer be used too many times.
+
+**All optimal bypasses fit on one reversed route.** At three spans in [OpenFan §5](OpenFan.md#5-a-sharp-three-bypass-example-with-surplus-two), the first right end is also the third left end. Installing both reversals repeats a true station. Three choices omitting successive residue classes give the sharp alternative.
+
+**Reinvest a widened bank without freezing its support.** At prices \(\{0,1,5\}\) and \(\{0,3\}\) with a base interval \(\{0,1\}\), the first gain one lets the second list absorb three. The latter width then appears sufficient to include five on the first list. But the full product plus the interval misses seven. [JointSerial](JointSerial.md) spends only the initial clusters of other slots as a complementary bank.
+
+**Any separation above the local cost is automatic.** The two examples in [SparseArms §7](SparseArms.md#7-sharpness-as-local-geometry) retain physical costs 18 or 40 across a complete set of indices outside any bounded deletion up to a bounded number of indices. Their old cycles avoid powers. They remain subject to severe ordinary degree losses.

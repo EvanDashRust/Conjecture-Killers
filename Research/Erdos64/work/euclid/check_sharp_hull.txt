@@ -1,0 +1,1 @@
+{'forced_jumps': 22, 'hulls': 14923, 'nonclosed': 4640, 'positive_surplus': 32, 'steps': 83860}

@@ -1,0 +1,6 @@
+types 2 spare (3,) last distance 17 largest link count 60 exceptions []
+types 3 spare (3, 6) last distance 39 largest link count 248 exceptions [(39, 7, 8, 2, 2), (39, 8, 7, 2, 2)]
+types 5 spare (3, 6, 7) last distance 39 largest link count 248 exceptions [(39, 7, 8, 2, 2), (39, 8, 7, 2, 2)]
+model (3, 12) repeating power residues [4, 8]
+model (8, 24) repeating power residues [8, 16]
+{'double': 5921, 'literal_cycles': 13429, 'projection': 24702, 'single': 152889}

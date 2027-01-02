@@ -1,0 +1,1 @@
+{'minimum_pairs': 2750, 'reversals': 19, 'sharp_rows': 41, 'tests': 2141}

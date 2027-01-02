@@ -88,3 +88,15 @@ Take any g parity blocks covering a fixed positive fraction of the row. Keep onl
              \ge a_C\sum_I k_I^2\ge a_C(\sum_I k_I)^2/g .
 \]
 This proves (2) and the covering form. In particular a fixed upper bound on this product ratio would force the positive linear bare alternative. No such upper bound for the unrestricted graph is asserted.
+
+## 6. An actual cut with matching half counts on both sides
+
+Cut just before any plain site having at least \(l/3\) plain sites before it and at least \(l/3\) from it onwards. Use a common frame of actual advances. Let A be **all** terminal prices of the raw at the cut and V the actual exterior prices obtained by closing back at any earlier plain opposition, allowing the intervening movements. Every member of \(A+V\) is a simple cycle length. Neither of the two menus is an artificial completion.
+
+Take a power \(l/4\le Q\le l/2\). Suppose all but b plain oppositions have maximum at most H and the total nonplain advance is at most J in the chosen frame. For either \(Y=A,V\), every integer interval I in \([0,Q]\) satisfies
+\[
+              \big||Y\cap I|-|I|/2\big|\le b+H+J+4.             \tag{3}
+\]
+In particular the error is \(o(C)\) simultaneously over these cuts and intervals on taking the slow cutoff of §4.
+
+Indeed put the cut at zero. To the right use distances to the later plain origins, including zero. To the left use backward distances to the earlier origins, including the first plain advance at the earlier end of each test. Each list has spacings two plus intervening nonplain advances and reaches at least \(2(l/3-1)\). On either side the number of origins in any integer interval of \([0,Q]\) is at least half its size minus \(J+3\), by inserting the missing length between successive origins and paying for the initial offset. For large l there is no terminal overrun. Shorten I at the right by H and omit the b exceptions. At every remaining origin add an actual opposing unit or dyadic. The right images belong to A, the left images to V. Each list is injective because a collision would give twice the larger power in the actual two-site cycle, and different distances preclude two equal units. This proves both lower bounds. For the upper bounds use disjointness of A and \(Q-V\), reflecting I inside \([0,Q]\). Thus one physical cut has two opposing half counts even if the maximum logical circumference elsewhere is comparable with C. The error is still too large to imply an integer intersection.

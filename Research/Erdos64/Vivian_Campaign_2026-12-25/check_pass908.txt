@@ -1,0 +1,3 @@
+strict unequal-ratio contained packets 60 pair comparisons 60 central-fringe checks 17520
+identical packet transfers 30 incomparable equal-ratio countercontrols 24
+PASS: exact sumset controls, not physical realizability.

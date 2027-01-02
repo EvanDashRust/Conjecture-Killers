@@ -1,0 +1,1 @@
+{'closures': 144, 'even_closures': 70, 'grid_checks': 18657, 'simultaneous': 31200, 'ties': 103}

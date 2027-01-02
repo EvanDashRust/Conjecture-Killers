@@ -1,0 +1,1 @@
+{'charges': 4691, 'deletion_sets': 4047, 'demand_sets': 274, 'failed_folds': 3848, 'foot_tests': 540, 'paths': 2901, 'removed': 2239, 'survivors': 1398, 'unfolded': 1594}

@@ -1,0 +1,1 @@
+{'bypasses': 1114, 'collisions': 1156, 'exponents': 249, 'image_pairs': 52000, 'increases': 21, 'point_selections': 21, 'returns': 240}

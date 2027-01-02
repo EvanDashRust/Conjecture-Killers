@@ -160,5 +160,12 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | StarArmCount | C | Euclid StarArmCount | genuine high-ratio arms with no repeated core guarantee |
 | RigidSpokes | C | Euclid RigidSpokes and V977 at e6004b64 | high-ratio slots |
 | LadderChecks | V | Euclid check_ladder_loss and check_returned_marks | no uniform price input verified |
+| PairedRungs | C | Euclid PairedRungs §§1–6 | no linear estimate by this method after deletion |
+| EndAccessChain | C | Euclid EndAccessChain | long accesses require descent |
+| ApexSections | C | Euclid ApexSections | circumference comparable or order not polynomial |
+| VisitSeparation | U | Euclid PuncturedCircumference §2 | nearby sections on one path |
+| PuncturedCircumference | C | Euclid PuncturedCircumference | large surviving circumference or many deleted sites |
+| PuncturedInterval | C | Euclid PuncturedInterval §§1–5 | error depends on internal circumference |
+| PunctureSectionChecks | V | Euclid check_apex_sections, check_paired_rungs, check_punctured_circ | no comparison scale or analytic dependency verified |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

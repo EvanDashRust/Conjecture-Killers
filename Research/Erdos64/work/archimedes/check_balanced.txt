@@ -1,0 +1,3 @@
+Balanced cut, cover and damage checks: 1488 graphs
+Descent histories and prefix checks: 108640 196122
+Exponential and explicit integer budget checks passed

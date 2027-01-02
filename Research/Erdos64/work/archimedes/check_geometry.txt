@@ -1,0 +1,6 @@
+Halin ball comparisons (all roots, heights 1..8): 21443
+Petersen minus vertex, exact transit menus: [[3, 4, 6, 7], [3, 4, 6, 7], [3, 4, 6, 7]]
+Three equal minimum transits verified at heights 3..10
+Two-level distance lift, checked all three port pairs
+Atlas two-connected graphs and vertex-cover comparisons: 539 31965
+Strict identification reallocations: 13680

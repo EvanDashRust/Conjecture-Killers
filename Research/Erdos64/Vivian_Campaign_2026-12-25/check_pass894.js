@@ -1,0 +1,5 @@
+"use strict";const ck=(x,m)=>{if(!x)throw Error(m||"check")};let lane=0,repair=0,local=0,bank=0;
+for(let m=1;m<=12;m++)for(let s=0;s<2;s++)for(let e=0;e<2;e++){const p=s^e^((m-1)&1);for(let t=0;t<=m;t++){let t0=t;if((t&1)!==p)t0=t===0?1:t-1;ck(t0>=0&&t0<=m&&(t0&1)===p&&Math.abs(t0-t)<=1);lane++;for(let G=0;G<2*m;G++){let q=m+1,price=q+G+t0-t;ck(price>=q-1&&price<=q+G+1);repair++}}}
+for(let D=4;D<=1024;D*=2)for(let g=0;g<D-2;g++)for(let a of [0,g])for(let b of [0,g])for(let eps=0;eps<=1;eps++){let length=2*D+a+b+4-2*eps;ck(length>2*D&&length<4*D);local++;}
+for(let K=4;K<=60;K++)for(let h=K*K+1;h<=K*K+20;h++){let A=2*h,B=2*A+2*h,q=A+K*K+1,w=B;let delta=B-A-2*K*K;for(let G of [0,Math.max(0,delta-2)]){ck(q-1>=A+K*K&&q+G+1<=B-K*K);ck(w>q);bank++}}
+console.log(JSON.stringify({lane,repair,local,bank,status:"PASS",scope:"exact parity repair, annular local-cycle bounds, deleted-bank interval/order arithmetic; not physical census"}));

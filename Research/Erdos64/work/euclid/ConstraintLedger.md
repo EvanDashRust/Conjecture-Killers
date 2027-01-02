@@ -194,5 +194,7 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | NeighborBudget | U | LocalBlockCount §2 | other degree at the vertex uncontrolled |
 | LocalBlock | U | LocalBlockCount §§1–7 | binary degree choices may cost √L |
 | SquareLog | U | SquareLog §§1–4 | lower remains polylogarithmic |
+| JointDegree | U | JointBlockCount §§1–3 | uncontrolled external degree |
+| RelativeSquare | U | RelativeSquareLog §§1–3 | no common cycle, still polylogarithmic |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

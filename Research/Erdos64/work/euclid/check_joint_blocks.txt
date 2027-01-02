@@ -1,0 +1,2 @@
+All nonempty block lists on connected atlas graphs from order 3 to 6. Windmills exercise repeated entrances.
+[('highest repeated entrance', 50), ('lists', 679), ('projections', 2673), ('target closings', 2113)]

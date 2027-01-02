@@ -156,3 +156,7 @@ Run `python -B check_rigid_reset.py` for 1,391 marker choices with a distinct se
 ## Block volume
 
 Run `python -B check_fork_volume.py` for every cubic-ended marker on all eligible rigid skeletons of order through seven. For each of 277 incompatible pairs the program changes orientations, checks 2,256 choices of ends, leads and identifications and independently tests a depth and index encoding on 25,449 abstract nodes. [Receipt](check_fork_volume.txt). Run `python -B check_local_blocks.py` to test projected obstructions on 926 blocks in the connected dyadic-free order 4 through 7 atlas graphs with all cuts of one to three sites. It checks 6,448 folds away from the projected hitting sets and 16,384 transitions through the occupied-end constructions, with separate incidence-budget controls. [Receipt](check_local_blocks.txt). The last two controls use abstract counts or synthetic unit paths, with no minimum-degree assertion. No asymptotic or induction claim is inferred from their size.
+
+## Incidences across blocks
+
+Run `python -B check_joint_blocks.py` for 679 nonempty block lists on the connected atlas graphs of orders three to six and four families of windmills with up to 50 blocks at one site. The tests include 2,673 projections to distinct sites in their respective blocks and 2,113 realizations of the target closing, checking that no exterior component can serve two different selected blocks after the connected cuts. [Receipt](check_joint_blocks.txt). These are geometric tests only.

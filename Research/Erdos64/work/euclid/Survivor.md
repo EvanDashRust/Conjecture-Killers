@@ -82,3 +82,7 @@ Using Mabel 65f2c3b9 with the complete extra four-round hypotheses, the longest 
 ## Squared-logarithm corridor
 
 The logarithmic lower bound above is superseded at both minima by [SquareLog](SquareLog.md). A family satisfying all the separate lower and upper inputs has \(c\ln^2(2+n)\le L\le n^{o(1)}\). For every fixed A one can demand such a lower length after avoiding any \(\ln^A(2+n)\) specified sites, with a coefficient depending on A. This is a lower bound on some physical path, independent of whether it realizes a high terminal price at any specified pair.
+
+## The lower bound now survives arbitrary cuts
+
+For each nonempty S covering the lows and with \(n/|S|\to\infty\), [RelativeSquareLog](RelativeSquareLog.md) forces an actual path of length at least \(c\ln^2(n/|S|)\) wholly off S. This is a uniform statement with one absolute c, including when S was chosen to hit other specified paths.

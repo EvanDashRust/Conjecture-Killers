@@ -86,3 +86,7 @@ At a strict ordinary two-pole root with growing maximum p, the confinement of ev
 ## No loss of an iterated logarithm at the minima
 
 Under the finite comparison in [SquareLog](SquareLog.md) a family with maximum simple path \(o(\ln^2(2+n))\) is impossible at either actual minimum or even off a prescribed polylogarithmic set. In the count within a puncture, it is the upper bound on the length of a path **to a remaining neighbor of one fixed vertex**, measured inside its block, that permits the first improvement over charging the entire free path. The other independent improvement uses a single family of disjoint failed S openings to make all later pole tests simultaneously.
+
+## Relative version
+
+[RelativeSquareLog](RelativeSquareLog.md) excludes \(L=o(\ln^2(n/|S|))\) at unbounded volume ratio after arbitrary nonempty S covering every initial low site. The common aggregate degree bound and high-degree charge in JointBlockCount are needed for the linear factor at large S.

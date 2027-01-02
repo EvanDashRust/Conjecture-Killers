@@ -4,6 +4,12 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## Latest local deficit estimate
+
+Read [the simultaneous charge](bare_deficit.md) and its [receipt](bare_deficit_check.txt) first, then [the earlier access comparison](../credit.md). Use the one-correction inequality and the capped movement count separately. All small terms on the stopped frontier are simultaneous, but a choice of a large independent list at one stopped node need not maximize that node.
+
+The large-price access case has one rigid opening with a proportional bare count, a count deficit, width small against the bare count and a substantial outside movement at every nonbare slot. Try to convert the movement counts to a simultaneous contribution on a terminal route here. Keep the finite intermediate band in §4 separate. The earlier direct circumference-scale selection still needs its own dominance test.
+
 ## First use the rigid transfer
 
 Read [the rigid transfer and dependency list](rigid_transfer.md#1-statement-and-inputs) and its [control receipt](rigid_transfer_check.txt). This strengthens the preceding checkpoint by settling the parallel exception to the selection. Use the one-count forward-pair bound on the opposing alternatives only after constructing the real pair cycles. The deficit argument in §2 uses only their individual widths, not a width cap on the initial minimum.

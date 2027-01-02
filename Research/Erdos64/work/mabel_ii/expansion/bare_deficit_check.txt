@@ -1,0 +1,4 @@
+actual template trees 1500
+frontier cost bounds 4784
+induction steps 3876
+simultaneous witness bounds 432

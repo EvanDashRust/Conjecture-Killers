@@ -4,6 +4,14 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## A local charge for missing prices
+
+[The bare deficit bound](bare_deficit.md) localizes the loss from half in a whole menu A. Write \(D=(p/2-(|A|-1))_+\) and w for consecutive width. At rigid occurrences y with the spread and signed excess restrictions below, take the smaller of their own D and the **fewest** bare edges on a maximizing route. Calling the largest of these numbers H, with an empty maximum zero, we obtain \(D\le C_\eta(1+w+H)\). The coefficient recurrence uses only a fixed number of increases from the ordinary linear count to half.
+
+This strengthens [the disjoint access alternatives](bare_deficit.md#4-consequences-for-accesses-from-the-original-logical-circuit). The intermediate band still permits only the basic rigid conclusion. In the large-price branch the **same rigid witness** has a fixed deficit fraction, linearly many bare edges on every maximizing route, a comparable marker-free logical cycle here, and a fixed positive fraction of the price available as maximum outside movement at each nonbare slot. All these fractions concern the accessed slot's true price. The ratio of width to bare count can be required arbitrarily small in advance. The access coefficient can depend on the fixed cheap-price cutoff.
+
+A finite price band remains in the comparison, and a maximum outside movement is not a full interval. Neither a qualifying induced region nor a vertex ceiling follows. The separate direct selection below applies at the actual circumference scale even if the access argument terminates in the intermediate band.
+
 ## The selected obstruction can be required to be rigid
 
 [The rigid transfer](rigid_transfer.md) removes the parallel exception below on the stated uniform inputs. At the bivalent minimum, for any sufficiently small fixed positive slack, a **rigid** occurrence of price q comparable with the physical circumference simultaneously fails the all-list spread lower test and has small signed excess. Its one-third and one-seventh restrictions therefore concern whole slots in a genuine rigid opening. At zero fixed slack no conclusion is claimed.

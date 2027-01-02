@@ -97,7 +97,8 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "path_spread_check","shared_plain_tripods_check","shared_plain_alignment_check","expander_ap_parity_check",
       "path_spoke_profile_check","path_colors_check","ap_rise_check","expander_ap_names_check",
       "path_folds_check","shared_pair_graph_check","shared_colored_spread_check","shared_proper_power_check","shared_covered_star_check","shared_rooted_spread_check","expander_ap_external_check","radial_ap_joints_check",
-      "shared_intersecting_cycle_check"]
+      "shared_intersecting_cycle_check",
+      "expander_ap_uncross_check","expander_ap_span_check","ap_antichain_check","ap_grid_check"]
 
 
 def run(script):

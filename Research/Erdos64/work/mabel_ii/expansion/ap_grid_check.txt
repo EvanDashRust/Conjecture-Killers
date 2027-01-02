@@ -1,0 +1,7 @@
+common packet divisors 350
+different step joins 538490
+late nondropping gcd 500
+physical end approaches 1020
+strict packet gcd increases 242
+terminal residue classes 36
+whole-grid corrections 11280

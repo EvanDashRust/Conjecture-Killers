@@ -4,6 +4,19 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## The polynomial detour alternative closes on its guarded inputs
+
+[The short-deletion theorem and dependency map](ap_turn.md) exclude a polynomial finite detour around a connected subpower puncture. On its stated physical, signed, visibility and finite comparison inputs, for 2-connected dyadic-free X of order \(n\le2N\) with subpower original low count, any two surviving sites at subpower original distance that are still connected after **any** subpower vertex deletion have subpower distance there. This includes repeated high vertices in the deletion. [The two-lobe argument](shared_ordinary_cycle.md#6-ordinary-minima-with-and-without-a-cutvertex) handles a cutvertex at the ordinary minimum. The finite order and Pass 804 qualifications are in [§1](ap_turn.md#1-statement-and-guard).
+
+The proof forces an almost complete [laminar matching](expander_ap_uncross.md), then charges the [sum of the maxima on any antichain](ap_antichain.md) by replacing those intervals on the original physical paths. With [both pole prices](expander_ap_span.md) and the **same path packing profile** at another scale, the [product of each span and its replacement maximum](ap_product.md) is at most \(D^{1-\rho}\) outside a vanishing exceptional fraction, for fixed \(\rho>0\). This is enough to [fill the savings on a cell](ap_grid.md). The last [physical closure](ap_close.md) allows different arithmetic steps in different cells. It changes an approach at a cell where the running gcd does not drop. There is one true passage between actual labels per successful parent.
+
+On the separate [logical-to-physical comparison](shared_linear_cycle.md) the deletion hypothesis is now discharged. In particular, with the degree test there, for either physical minimum of order n
+\[
+                 1+\operatorname{tw}(G)\le O(p+1)
+                            \le (1+\Delta(G))n^{o(1)}
+\]
+at physical circumference p. Each polynomial-size failure still requires large degree, and subpower width or circumference is still possible. [Vivian 986](https://github.com/EvanDashRust/Conjecture-Killers/blob/50e94284/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-986.md) gives a laminar forest at high hubs of the one-defect minimum. [988](https://github.com/EvanDashRust/Conjecture-Killers/blob/50e94284/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-988.md) controls their simultaneous deletion. Neither this forest nor the new finite-distance conclusion pays for a disconnected pair. The lower expansion test and the absolute vertex ceiling remain open.
+
 ## A common charge across a separator and a restriction on expensive pairs
 
 For any q different components of an actual vertex cut, each with two distinct specified sites, write b for the sum of maximum prices and h for the sum of spreads at these pairs. Let r count the distinct cut vertices and d count original low sites within the components. In a physical dyadic-free host of order \(v<N\), [the cut estimate](path_folds.md#6-a-consequence-for-a-weak-vertex-cut) gives

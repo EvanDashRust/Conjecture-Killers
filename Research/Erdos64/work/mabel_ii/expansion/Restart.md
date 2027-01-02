@@ -4,6 +4,12 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## Start at the detour exclusion
+
+Read [the full transfer and metric result](ap_turn.md) first for the order of constants. The [matching](radial_ap_match.md) is on the original maximum **number** of paths. Use [uncrossing](expander_ap_uncross.md), [two powers and one additional entry](expander_ap_span.md), [one simultaneous replacement family](ap_antichain.md), [the packing profile at a second exponent](ap_product.md), [interpolation](ap_grid.md) and [the end adjustment](ap_close.md). Run [crossing](expander_ap_uncross_check.txt), [pole](expander_ap_span_check.txt), [antichain and product](ap_antichain_check.txt) and [step and endpoint](ap_grid_check.txt) checks. In particular the product bound needs the original limiting profile retained before choosing either exponent. At fixed g the margins may be very small. No margin is used to choose g again.
+
+The metric alternative of [the circumference comparison](shared_linear_cycle.md) now holds on the detour inputs. Main was refreshed through [Vivian 988](https://github.com/EvanDashRust/Conjecture-Killers/tree/50e94284/Research/Erdos64/Vivian_Campaign_2026-12-25), the primary research branch through 4f1a3192. Test a minimum lift of a large logical circumference with subpower distances, including finite distances after further short deletions. Charge actual high neighbors and the arithmetic still available when only one common high endpoint is used. A compact cycle may be much larger than an individual carrier of independent changes.
+
 ## A common cut, covered pairs and an almost complete matching
 
 1. Start at [mixed arms](path_hybrid.md) and [the cut transfer](path_folds.md). The private change test needs one more independent unit than the fixed cap on a short arm. Test the entire passing group after adjoining a block, even along a chain of bridges. Run [the topology and price controls](path_folds_check.txt). Try to bound the overlap costs without any dependence on the total order at bounded arm prices.

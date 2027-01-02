@@ -384,6 +384,10 @@ shared_rooted_spread_check PASS
 expander_ap_external_check PASS
 radial_ap_joints_check PASS
 shared_intersecting_cycle_check PASS
+expander_ap_uncross_check PASS
+expander_ap_span_check PASS
+ap_antichain_check PASS
+ap_grid_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 388 failed 0
+Replays 392 failed 0

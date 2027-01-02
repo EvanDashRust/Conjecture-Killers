@@ -1,0 +1,5 @@
+closed antichain changes 19711
+exact averages over middle gaps 2341
+integrated antichains 625
+nested alternating paths 22203
+net extra images 80

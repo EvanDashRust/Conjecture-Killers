@@ -1,0 +1,1 @@
+{"fixtures":415,"reject":485,"diag":56,"off":144,"mixed":308,"spectra":272,"distanceChecks":44,"diagPathValid":44,"diagPathReject":20}

@@ -1,0 +1,4 @@
+Deterministic mixed-center physical price controls, Jan 2 2027 UTC.
+Run: node check_pass865.js
+{"fixtures":812,"thresholds":812,"arms":3803,"crosses":5780,"localizations":154,"vertexHigh":3128}
+Synthetic fixtures test the finite geometry, not the guarded signed theorem or true-minimum existence.

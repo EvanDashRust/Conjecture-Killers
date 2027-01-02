@@ -297,5 +297,31 @@
     "selection": "one failed demand per old class",
     "simultaneity": "ratio and hard entrance separately at every surviving child",
     "escape": "secondary hierarchy with cheap hub pairs"
+  },
+  {
+    "id": "RemoteBlock",
+    "source": "Euclid RemoteBlock §§1–4",
+    "class": "C",
+    "object": "marked 2-connected blocks with appendages, real exterior Q",
+    "statement": "At separation D_i and O_K(D_i) price caps to a root and labels, sum (|Y_i|−1)_+D_i ≤ C_K(s+Σz_i+Σ_{k_i≥3}k_iD_i).",
+    "hypotheses_order": "Fix K first. Strict tests. Frozen sharing, two-path rail cut, arbitrary terminal detour. For large D_i.",
+    "constants": "guarded threshold",
+    "incidences": "charge all low or shared sites",
+    "selection": "one remote point per selected subtree",
+    "simultaneity": "private variable supports",
+    "escape": "unbounded marked-to-root maxima"
+  },
+  {
+    "id": "PassageBill",
+    "source": "Euclid PassageBill §§1–7",
+    "class": "C",
+    "object": "true shortest receiver spine, full component tests off Q without other labels",
+    "statement": "Σ M_Z=O_R(d+1) if every actual pair in each selected owner is R-moderate. Any disjoint family using each name ≤2 per owner costs O_R(d+1).",
+    "hypotheses_order": "Fixed R, actual shortest Q. A rooted-count and partition, signed inputs, M leaf estimates and RemoteBlock. Strict individual tests.",
+    "constants": "asymptotic uniform in d under inputs",
+    "incidences": "whole initial stars and counted gate or hull losses",
+    "selection": "one transition per panel on a circuit",
+    "simultaneity": "original passage family, independent of witness circuits",
+    "escape": "other labels or own large ratio"
   }
 ]

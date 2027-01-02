@@ -1,0 +1,1 @@
+block trees and panels {"branch_blocks": 111, "branch_sites": 389, "cyclic_spokes": 645, "even_sets": 726, "interior_portal": 8595, "owners": 289, "panel_groups": 147776, "panels": 426, "repeated_exit": 10276, "repeated_names": 710, "segments": 15414}

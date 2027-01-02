@@ -1,0 +1,1 @@
+early reconnection {"coincident": 430, "eligible": 5053, "first_block_pays": 1004, "reconnected": 71, "second_exterior": 581, "short_first_block": 281, "trials": 1285}

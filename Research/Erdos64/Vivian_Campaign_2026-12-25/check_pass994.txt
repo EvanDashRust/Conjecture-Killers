@@ -1,0 +1,3 @@
+Five-site rigid skeleton fixtures 6; incompatible pairs 12; route checks 42; third-slot checks 48
+Fixed-budget arithmetic checks 30800
+All controls passed. No skeleton fixture represents a true minimum.

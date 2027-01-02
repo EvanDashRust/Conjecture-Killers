@@ -1,0 +1,3 @@
+strict deletion spectra 5675, ordinary 4266, inserted sole bivalent 1409
+independent internal split price/order translations 679
+PASS: exact ring menu inclusion and linear identification credit bound

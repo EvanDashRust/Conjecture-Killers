@@ -1,0 +1,1 @@
+{"hosts":96,"folds":1248,"cycles":22056,"unfold":10072,"pairs":2288,"support":19683,"bill":10584}

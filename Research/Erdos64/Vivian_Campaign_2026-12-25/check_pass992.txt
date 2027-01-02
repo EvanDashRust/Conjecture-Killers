@@ -1,0 +1,3 @@
+Physical private-network fixtures 64; actual visits 64; replacement choices 160
+Safe age-threshold arithmetic checks 241939
+All controls passed. Local extraction and true minimum not asserted by fixtures.

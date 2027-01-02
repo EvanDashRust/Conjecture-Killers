@@ -1,0 +1,4 @@
+Deterministic receiver-only geodesic folding controls, Jan 2 2027 UTC.
+Run: node check_pass866.js
+{"fixtures":200,"folds":520,"degreeChecks":25578,"cycleChecks":47069,"pathChecks":133453,"dyadicChecks":26584,"alignedChecks":415,"oneOwnerInjective":0}
+Finite synthetic controls check graph quotient and witness compatibility, not a complete true-minimum census.

@@ -1,0 +1,3 @@
+atlas incidence audit {"binary_systems": 446839, "graphs": 538, "identities": 10, "multi_gate": 0, "new_repairs": 0}
+two clean splits can be jointly dirty [1, 1, 2, 2, 1, 1]
+synthetic audit {"binary_systems": 11163, "graphs": 24, "identities": 114, "multi_gate": 8, "new_repairs": 7}

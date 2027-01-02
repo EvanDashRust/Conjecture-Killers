@@ -414,5 +414,31 @@
     "selection": "explicit graphs",
     "simultaneity": "separate checks of actual menus and supports",
     "escape": "missing minimum degrees"
+  },
+  {
+    "id": "ExactRepair",
+    "source": "Euclid ExactRepair §§1–5",
+    "class": "U",
+    "object": "2-connected simple J, canonical tree splits, selected bivalent suppressions",
+    "statement": "Minimum remaining bivalents equals Σ_Q max(0,b_Q−f_Q). All exact systems are clean. A dyadic-free strict test has at least two remaining.",
+    "hypotheses_order": "One signature per bivalent series class. All canonical cycles individually unchanged, all replacement-tree sites degree ≥3. No assumption of minimality for the split classification.",
+    "constants": "exact",
+    "incidences": "old edges retained, except suppressed pairs",
+    "selection": "one unit per high site per eligible signature",
+    "simultaneity": "all classes simultaneously",
+    "escape": "real bridge chains with no splittable joints"
+  },
+  {
+    "id": "CleanEnd",
+    "source": "Euclid ExactRepair §8 with V884",
+    "class": "F",
+    "object": "strict dyadic-free 2-connected receiver with bivalent ports s,t, at most one additional bivalent",
+    "statement": "The specified left-clean and right-clean guards cannot coexist. With no interior defect neither occurs.",
+    "hypotheses_order": "Literal two-site layers, two incidences each way. Additional localization of the defect requires actual full receiver and one exterior s edge.",
+    "constants": "exact",
+    "incidences": "retained or explicitly split",
+    "selection": "credit from either layer site",
+    "simultaneity": "same receiver",
+    "escape": "interconnected layers without the clean guard"
   }
 ]

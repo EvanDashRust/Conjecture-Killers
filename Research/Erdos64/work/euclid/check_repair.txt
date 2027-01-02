@@ -1,0 +1,2 @@
+atlas {"adjacent_suppressions": 0, "cycle_multisets": 594, "exact_repairs": 2, "free": 1, "graphs": 583, "matches": 10, "nonempty_credit_graphs": 10, "several": 0}
+splits {"adjacent_suppressions": 13, "cycle_multisets": 639, "exact_repairs": 343, "free": 10, "graphs": 57, "matches": 62, "nonempty_credit_graphs": 41, "rail_pairs": 36, "several": 16}

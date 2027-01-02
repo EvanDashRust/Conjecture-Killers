@@ -16,3 +16,5 @@
 [RelativeBanks §5](RelativeBanks.md) excludes any all-moderate frontier reached with \(o(p)\) added length when it carries an original proper passage of price p growing without bound under the stated initial guards. The exclusion is simultaneous at arbitrary depth. There is no unconditional proof that such an inexpensive cut can always be chosen.
 
 [InjectiveClosures §3](InjectiveClosures.md) eliminates a separated family whose possible high subtotals all miss the remaining price interval and whose low prices have a common odd divisor. A single ordinary bottleneck supplies the subtotal cap in the [three-scale case](ScaleModels.md). The proof quantifies over physical simultaneous subtotals and only invokes minimum order after the new vertex count and every degree are checked.
+
+[ExactRepair](ExactRepair.md) proves \(\sum_Q (b_Q-f_Q)_+\ge2\) on every 2-connected simple dyadic-free test strictly below N. It is an exact necessary count independent of any exposure rate. The two terminal clean guards cannot coexist on a block with bivalent ends and at most one extra bivalent.

@@ -8,3 +8,5 @@ Branch `research/erdos64-euclid-straitjacket`. Work only in this directory. Late
 4. Revisit the Archimedes compatible-product ceiling on the actual disjoint shores. Every use of an expansion exponent or signed-price estimate must carry its guards. No Broken Chain-dependent theorem enters an argument for Broken Chain.
 
 Read [JointForest](JointForest.md) and [RootedMigration](RootedMigration.md) before any descent. [RemoteBlock](RemoteBlock.md) and [PassageBill](PassageBill.md) supply the block and chain argument. The original minimum carries every order comparison. All four main objectives remain open beyond the local reductions on the frontier.
+
+[ExactRepair](ExactRepair.md) supplies a uniform strict-test screen for bivalents. Use series_repair.py on a 2-connected graph or repair.py for the general sufficient matcher. The clean layer guard and a genuinely dirty terminal path are different properties. Read V884–888 with these scopes.

@@ -1,0 +1,1 @@
+{"fixtures":120,"arms":600,"pairs":1320,"lifts":2250,"ageChecks":3300,"rankChecks":334,"coreChecks":1320}

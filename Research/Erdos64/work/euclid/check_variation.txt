@@ -1,0 +1,1 @@
+{'minimum_at_a_site': 109111, 'multi_rise': 149719, 'outside_splits': 55419, 'recursive_exchanges': 1291, 'sharp': 123231, 'simple_paths': 366117}

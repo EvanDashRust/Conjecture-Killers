@@ -1,0 +1,1 @@
+{'graphs': 192, 'joint_costs': 1290, 'layers': 427, 'owner_restrictions': 386, 'ties': 32, 'unreachable': 356, 'window_paths': 1414}

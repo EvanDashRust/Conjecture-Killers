@@ -1,0 +1,1 @@
+{'disconnected': 249, 'global_forest': 193, 'nested': 153, 'nested_hosts': 159, 'nodes': 347, 'qualified_rows': 643, 'retained': 456, 'shadow_rows': 15, 'two_sided': 696}

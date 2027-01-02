@@ -2,7 +2,9 @@
 
 Branch `research/erdos64-euclid-straitjacket`. Work only in this directory. Latest audited baseline and subsequent reads in [DependencyMap](DependencyMap.md). Refresh all seven remote refs without changing any collaborator's branch.
 
-**Newest step.** [SharpHull](SharpHull.md), [JointSerial](JointSerial.md) and [OpenFan](OpenFan.md) handle the bank with a prescribed cut. The packing needs disjoint ordinary interiors only. Next address the old same-color conflicts of V951, the narrow-window exact shifts of V952, and Mabel d4afcbc8's hanging components. Preserve the distinction between old contacts from a single two-pole access graph and abstract cross-only banks.
+**Newest step.** Read [PathVariation](PathVariation.md) first. It removes both the ratio guard of V953 and the intra-string restriction of V955 for the first outside window. Run the age sweep on the example and replay the variation checks. Use [CycleVariation](CycleVariation.md) and [OwnerRank](OwnerRank.md) to count real exposures down a chain. [OpposingTrees](OpposingTrees.md) and [WindowProduct](WindowProduct.md) select actual pairs. Next attack long locking strings, growth of the next layer under the true degree restriction, and the case in which all sites have already appeared.
+
+**Prescribed cuts.** [SharpHull](SharpHull.md), [JointSerial](JointSerial.md) and [OpenFan](OpenFan.md) handle the bank with a prescribed cut. The packing requires disjoint ordinary interiors only. Treat old contacts from a single two-pole access graph and abstract cross-only banks separately.
 
 **Repeated arms.** [SparseArms §8](SparseArms.md#8-a-joint-conclusion-at-the-true-minimum) reselects disjoint connections after the metric separation. Extra midpoints carry all surviving indices. [BeyondSixteen](BeyondSixteen.md), [ClosedBases](ClosedBases.md) and [HereditaryGap](HereditaryGap.md) are the earlier closure checkpoint. [SharedCenter §6](SharedCenter.md) remains the full-switch control.
 

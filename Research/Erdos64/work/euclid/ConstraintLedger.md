@@ -122,5 +122,12 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | OpenFan | U | Euclid OpenFan §§1–4 | no bound on the label-disjoint cost |
 | JointSerial | F | Euclid JointSerial §§2–5 and V949 | dominant hard slot or later open packing |
 | ScaleHullChecks | V | Euclid check_rail_scales, check_sharp_hull, check_open_fan, check_joint_serial | no complete reduction of order |
+| PathVariation | U | Euclid PathVariation §§1–4 | high price may be wholly inside a low hull |
+| SingleExcursion | U | Euclid PathVariation §§4–7 and AccessCosts | paths at or beyond 2m-a may repeat |
+| CycleVariation | U | Euclid CycleVariation §§2–4 | few late locks or a basis with long cycles |
+| OwnerRank | U | Euclid OwnerRank §§1–5 | large codimension or loss denominator |
+| OpposingTrees | U | Euclid OpposingTrees §§1–4 | inside and outside endpoints may differ |
+| WindowProduct | F | Euclid WindowProduct and PathVariation §5 | rank and arity uncontrolled |
+| VariationChecks | V | Euclid check_variation, check_cycle_variation, check_owner_rank, check_age_sweep, check_windows | not a complete conjecture reduction |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

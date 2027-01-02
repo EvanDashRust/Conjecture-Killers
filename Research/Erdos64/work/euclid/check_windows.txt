@@ -1,0 +1,1 @@
+{'multiple_open': 72, 'multiple_shifts': 96, 'old_guard_fails': 477, 'pairs': 637, 'windows': 477}

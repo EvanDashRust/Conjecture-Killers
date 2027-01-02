@@ -1,0 +1,1 @@
+{'alternating': 1984, 'cycles': 5214, 'linear_exchanges': 283, 'locks': 289, 'networks': 218, 'threshold_moments': 5646, 'tight': 1351}

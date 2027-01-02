@@ -1,0 +1,1 @@
+[('clean sides', 1403), ('completed hosts', 643), ('eligible', 649), ('joined arms', 500), ('reaching cut', 8896)]

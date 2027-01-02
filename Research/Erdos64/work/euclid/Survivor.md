@@ -94,3 +94,7 @@ If \(\ln(n/s)\ge\lambda\sqrt L\) for fixed positive \(\lambda\), [NarrowForks](N
 ## After the test using both paths
 
 Under all of [NoSharedTree §1](NoSharedTree.md#1-scope-and-order-of-constants), the marked alternative in the preceding paragraph is impossible. Thus near equality with the squared logarithm requires an ordinary raw tree at the scale \(\sqrt L\). A family with faster path growth is unrestricted by this particular argument.
+
+## Retaining the original stars
+
+In the remaining near-equality case [OrdinaryVolume](OrdinaryVolume.md) gives one literal ordinary body of order at least \((n/s)^{1-o(1)}\), with all nonport stars intact in X and avoiding S. This is simultaneous with an arbitrary initial cut containing all low sites. The body may depend on S.

@@ -2442,5 +2442,31 @@
     "selection": "Smaller maximum child at each branch, first two positions reserved for an interval",
     "simultaneity": "All subsets of pair increments with a fixed closing choice, actual dyadic in successful test",
     "escape": "No common return in ordinary tree, faster free paths"
+  },
+  {
+    "id": "OrdinaryVolume",
+    "source": "OrdinaryVolume §§1–5",
+    "class": "C",
+    "object": "X through 2N, S nonempty covering lows, free path cap L off S",
+    "statement": "n ≤ |S| F exp(o(√L)) for maximum strict ordinary body order F with all nonport X stars retained off S, floored at 2",
+    "hypotheses_order": "NoSharedTree uniform inputs and finite comparisons, L growing",
+    "constants": "Uniform asymptotic, unquantified thresholds",
+    "incidences": "Original physical open incidences preserved",
+    "selection": "Largest body may depend on S",
+    "simultaneity": "Light sides attach only before clean stops, one factor F",
+    "escape": "No bound when F itself has nearly all the order"
+  },
+  {
+    "id": "RigidVolume",
+    "source": "OrdinaryVolume §3",
+    "class": "C",
+    "object": "Ordinary rigid skeleton R at physical terminal maximum p",
+    "statement": "ln(2+|R|)=o(√p)",
+    "hypotheses_order": "As above, whole-slot cap 5p from the ten-cycle cover",
+    "constants": "Asymptotic, uniform as p grows",
+    "incidences": "No missing unmarked skeleton incidences",
+    "selection": "One fixed logical completion",
+    "simultaneity": "Compatible with separate large physical slots",
+    "escape": "No price estimate from physical free paths hidden inside single links"
   }
 ]

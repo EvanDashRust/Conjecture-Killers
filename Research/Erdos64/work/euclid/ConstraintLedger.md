@@ -201,5 +201,7 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | TwinMenus | C | TwinMenus §§1–6 | Distributed holes can still coexist with vanishing relative gap |
 | SharedCrossings | C | SharedCrossings §§1–6 | Can still have no unit or equal bounded menus before interval localization |
 | NoSharedTree | C | NoSharedTree §§1–6 | No common return in ordinary tree, faster free paths |
+| OrdinaryVolume | C | OrdinaryVolume §§1–5 | No bound when F itself has nearly all the order |
+| RigidVolume | C | OrdinaryVolume §3 | No price estimate from physical free paths hidden inside single links |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

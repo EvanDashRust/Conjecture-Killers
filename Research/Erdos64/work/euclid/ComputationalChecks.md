@@ -168,3 +168,7 @@ Run `python -B check_narrow_forks.py` for all 16,475 attainable height, leaf cou
 ## Independent pairs of crossings
 
 Run `python -B check_shared_crossings.py` for 1,000 lists with ties and skipped price levels, 97,320 simple cycles with variation on an end arm and 25,952 with variation on a crossing. The graph checks use both tracks, the shared center once, and all crossing pair choices on the sampled short chains. On 32 larger synthetic price instances at q equal to one million with 16,000 toggles each, the program reconstructs actual indices and the residual interval offset giving a cycle price of 2³¹. It recomputes that length from individual rival costs and track gaps. These instances use an adaptive gap width, with 496 separate exact rational checks of the coarser proof constants. [Receipt](check_shared_crossings.txt). The large instances are arithmetic, and no synthetic graph is offered as a strict full-degree test.
+
+## Open stars and two disjoint passages
+
+Run `python -B check_ordinary_volume.py` for connected atlas graphs of orders four through six with one to three chosen marks. This checks 1,403 clean sides, 8,896 sides with an exterior incidence, 649 eligible pairs with choices of open material and direct edge, and no eligible piece in 643 completed 3-connected hosts with three marks. It also checks 500 joins of paths through two synthetic bodies with zero through four joining edges. [Receipt](check_ordinary_volume.txt). The finite graphs need not be dyadic-free. These tests isolate geometry and accounting.

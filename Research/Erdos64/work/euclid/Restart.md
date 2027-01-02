@@ -2,7 +2,7 @@
 
 Branch `research/erdos64-euclid-straitjacket`. Work only in this directory. Latest audited baseline and subsequent reads in [DependencyMap](DependencyMap.md). Refresh all seven remote refs without changing any collaborator's branch.
 
-**First audit.** Read [NoSharedTree](NoSharedTree.md), in particular the four-mark compression in §3 and the two switch calculations in §§4–5. The strictly advancing reference paths are in [SharedCrossings §3](SharedCrossings.md#3-the-two-paths-past-the-forks-advance-strictly-on-both-sides). The shared-contact alternative is excluded conditionally. Next count how much genuine unmarked two-terminal volume is required in any near equality.
+**First audit.** Read [NoSharedTree](NoSharedTree.md), in particular the four-mark compression in §3 and the two switch calculations in §§4–5. The strictly advancing reference paths are in [SharedCrossings §3](SharedCrossings.md#3-the-two-paths-past-the-forks-advance-strictly-on-both-sides). The shared-contact alternative is excluded conditionally. [OrdinaryVolume](OrdinaryVolume.md) then isolates a full-star body of order at least \((n/|S|)^{1-o(1)}\) near equality. Its §3 gives a small logical opening cost. Next use two branches on a single path and audit the possibility that almost the entire branching cost is paid by plain parallel decisions.
 
 **Narrow tree.** Read [NarrowForks](NarrowForks.md), [MixedTwins](MixedTwins.md) and [TwinMenus](TwinMenus.md). Use one common merged v only once on a cycle. In the ordinary case the obstacle is the distribution of holes across scales despite many short consecutive runs. Compare Mabel fork_corridor at 6361e0ed.
 

@@ -98,3 +98,7 @@ Under the finite comparison in [SquareLog](SquareLog.md) a family with maximum s
 ## A return closing many independent crossings
 
 [NoSharedTree](NoSharedTree.md) excludes every marked tree of linear subdivision depth in the narrow band, conditional on the comparison inputs of §1 and a bound \(O(q^2)\) on individual final tails. The loss of all measured price diversity is included. The chosen descent always follows the smaller maximum. Even when every rival has just one price, the maxima on that descent cannot repeat more than three times. A single fixed interval on one extra crossing or at an end is sufficient.
+
+## An actual separator is necessary at near equality
+
+[OrdinaryVolume](OrdinaryVolume.md) rules out every sequence with \(\ln(n/s)\gtrsim\sqrt L\) in which the full two-port bodies outside the cut all have order at most \((n/s)^{1-\sigma}\) for some fixed \(\sigma>0\), on the NoSharedTree inputs. In particular it rules out the regime in a simple 3-connected completion with all open stars retained.

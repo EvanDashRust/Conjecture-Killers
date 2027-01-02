@@ -42,7 +42,7 @@ Consequently in a large extreme central block there must be a pair violating (2)
 
 The following is deliberately a synthetic countercontrol, not a realizable graph or a counterexample to Erdős #64. Its purpose is to avoid spending indefinitely on the independent interval, cap and packet algebra after that algebra alone has been exhausted.
 
-Give every bank h identical charged synthetic menus X=[3,8]_Z, h>=8, hence its pair extrema A=6h,B=16h. This type has a unit pair and finite additive margin b-2a=2. Assign the same L menu to every left pair, and same R menu to every right pair, so both endpoint arrays satisfy triangle inequalities. Choose power-of-two L>=64h, put L2=16L, M_L=floor(8 L2/5), and use left menu
+Give every bank h identical charged synthetic menus X=[3,8]_Z, h>=16, hence its pair extrema A=6h,B=16h. This type has a unit pair and finite additive margin b-2a=2. Assign the same L menu to every left pair, and same R menu to every right pair, so both endpoint arrays satisfy triangle inequalities. Choose power-of-two L>=64h, put L2=16L, M_L=floor(8 L2/5), and use left menu
 ```
 [L,floor(8L/5)] union [L2-B-4,M_L].
 ```

@@ -1,0 +1,1 @@
+Anchor trials {'downstream': 8850, 'joins': 3560, 'lifts': 32612, 'new from end': 200, 'new from internal': 1050, 'new groups': 1284, 'upstream': 8850}

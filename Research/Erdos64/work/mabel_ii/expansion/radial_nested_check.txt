@@ -1,0 +1,5 @@
+actual nested weaves 10456
+individual edge targets 338
+marker-preserving extensions 396
+weaves after interior hits 8300
+All checks passed

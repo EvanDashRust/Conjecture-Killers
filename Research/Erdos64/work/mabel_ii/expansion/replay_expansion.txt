@@ -192,6 +192,21 @@ shared_jump_proper_check PASS
 expander_terminal_slab_checks PASS
 expander_metric_checks PASS
 radial_affordable_check PASS
+ear_residual_check PASS
+activation_check PASS
+expander_ladder_checks PASS
+expander_mesh_checks PASS
+radial_sparse_check PASS
+radial_four_check PASS
+radial_signed_geometry_check PASS
+radial_private_bypass_check PASS
+radial_nested_check PASS
+shared_anchor_check PASS
+shared_anchor_cut_check PASS
+shared_anchor_matching_check PASS
+shared_anchor_hub_check PASS
+shared_anchor_portal_check PASS
+shared_anchor_rank_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 196 failed 0
+Replays 211 failed 0

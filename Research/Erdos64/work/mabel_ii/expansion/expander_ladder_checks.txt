@@ -1,0 +1,3 @@
+Strict selection 2332 steps 2332 within-list ties 120 simple paths
+Persistence 52 surviving protected blocks 534 removed edges
+Lighter-side filter 6334 gaps 1720 available real switches

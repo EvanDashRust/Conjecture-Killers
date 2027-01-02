@@ -1,0 +1,11 @@
+descent scale margins 400
+marked arm augmentations 1050
+median hitting-edge cells 3056
+physical two-rail cycles 92577
+price image separation tests 12275
+private pre-stop traces 1050
+repeated labels 82740
+reversed flow arcs 877
+reversed label pairs 9837
+single-deletion repairs 4200
+All checks passed

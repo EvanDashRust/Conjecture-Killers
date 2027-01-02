@@ -63,7 +63,11 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "jump_cover_check","radial_local_prices_check",
       "jump_switch_check","shared_jump_check","expander_restart_controls","radial_apex_modulus_check",
       "physical_terminal_check","shared_jump_exits_check","expander_jump_hub_check","radial_apex_arms_check","shared_jump_actual_check",
-      "metric_damage_check","metric_jump_check","metric_prior_check","shared_jump_proper_check","expander_terminal_slab_checks","expander_metric_checks","radial_affordable_check"]
+      "metric_damage_check","metric_jump_check","metric_prior_check","shared_jump_proper_check","expander_terminal_slab_checks","expander_metric_checks","radial_affordable_check",
+      "ear_residual_check","activation_check","expander_ladder_checks","expander_mesh_checks",
+      "radial_sparse_check","radial_four_check","radial_signed_geometry_check","radial_private_bypass_check",
+      "radial_nested_check","shared_anchor_check","shared_anchor_cut_check","shared_anchor_matching_check",
+      "shared_anchor_hub_check","shared_anchor_portal_check","shared_anchor_rank_check"]
 
 
 def run(script):

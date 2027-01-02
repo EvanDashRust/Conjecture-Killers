@@ -1,0 +1,12 @@
+blue initial paths 252
+disjoint ordered groups 22757
+early meetings 252
+exact primal-dual tests 84
+exact thresholds 450
+fractional optima 7
+integral marked ears 345
+intersecting lifts 23
+restored deletions 796
+reversals in common network 126
+scan graphs 1251
+vertex deletion comparisons 34409

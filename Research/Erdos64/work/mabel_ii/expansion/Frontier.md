@@ -4,6 +4,17 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## Polynomially many private offers in a missing adjustable band
+
+Fix k and a relative price tolerance \(\eta\). Under the [physical hypotheses](activation_parity.md) take an m-edge path with \(1+z+\tau_s=o(m)\), \(R=C_k s\ln(2n)\), \(M=m/R^2\to\infty\). If no permitted simple path has k independent unit changes within the band about m, then both of these are necessary.
+
+* [A single actual hub](shared_anchor_portal.md) has degree \(\Omega_{k,\eta}(m)\), with the same lower bound on the transversal of active approaches off that hub.
+* [A separate matching](activation_matching.md) contains \(\lfloor M^\lambda\rfloor\) privately adjustable ears for a fixed \(\lambda>0\). Every two tips have P distance at least \(10mM^{-1/4}\). On two short intervals many are [oppositely ordered](shared_anchor_matching.md), with [a metric cost per unit of rank](shared_anchor_rank.md) away from boundedly many actual exits.
+
+Both apply at every polynomial path scale at bounded original damage. The exponent \(\lambda\) here is separate from the exponent in the disjoint-path estimate. Simultaneous use on the required path is open. [The additive damage refinement](expander_mesh.md) gives \(b\le(1+\epsilon)a+O_\epsilon(z+n^c)\) on the extra four-pair inputs there. This still allows a price gap near a power.
+
+At a true two-contact occurrence with maximum at least polynomial D and no interval of width \(n^{o(1)}\) through D, [nested marked returns](radial_nested_volume.md) sharpen the order alternative in [the balanced cost test](ear_volume_balance.md). For \(q>2\) from the deletion estimate, a descendant at scale \(d\ge D^{1-\epsilon}\), with \(m\ge d^{1-\epsilon}\), requires physical order at least \(m d^{q^2/(2q-1)-\epsilon}\) or the [private arms](radial_affordable_descent.md) with restricted prices. The latter possibility remains. [The four-price test](radial_four_prices.md) also forces short exits across very long spans or to excluded sites on almost a full flank. Neither consequence supplies the required internal expansion.
+
 ## Price gaps at the actual length and all label cuts
 
 For every fixed \(\eta,c>0\), consecutive prices at one prescribed pair or through one prescribed edge now satisfy

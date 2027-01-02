@@ -1,0 +1,7 @@
+balanced exponent identities 300
+connected middle pairs 1497
+independent geodesic window substitutions 1041
+middle distance inequalities 1809
+optimal covers 247
+surviving covered requests 453
+All checks passed

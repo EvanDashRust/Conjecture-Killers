@@ -1,0 +1,6 @@
+isolated deviations from a signed collision 1710
+laminar representative tests 1680
+normalized grouped sums 132
+single reversal identities 46376
+tripod four-price identities 16807
+All checks passed

@@ -1,0 +1,4 @@
+forced slack {'pairings': 371, 'all-longitudinal assignments': 83007}
+routes, edges, guards (1862, 579474, 32400)
+blocks and new losses (180, 1530)
+price budgets 6000

@@ -1,0 +1,8 @@
+interlacing residue pairs 31667
+laminar chord-layer bounds 2640
+physical walk splits 10127
+private gaps on simple cycles 10235
+separate backtracks 1449
+shortest chains of label cycles 7533
+signed common-baseline corrections 4068
+All checks passed

@@ -1,0 +1,3 @@
+Bin choices 33866 tested interior bins 35035
+Rounded budget cases 180
+Maximal-cover forced endpoint tests 1154

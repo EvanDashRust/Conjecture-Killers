@@ -1,0 +1,9 @@
+endpoint data 650
+full color triangles 11702
+little simplices 55240
+merged gaps 311
+nonidentity assignments 1656
+passive and active lifts 1558
+pruning order bounds 120
+root systems 2500
+tuple thinnings 2000

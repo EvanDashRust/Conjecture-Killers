@@ -1,0 +1,1 @@
+{"hosts":275,"paths":509742,"cycles":295252,"components":636,"pairs":1010,"lifts":25250}

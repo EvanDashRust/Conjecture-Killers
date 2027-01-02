@@ -1,0 +1,4 @@
+Deterministic closure residue arithmetic controls, Jan 2 2027 UTC.
+Run: node check_pass872.js
+{"residues":775689,"gcd":776,"bounds":32204,"partition":97}
+Exact finite arithmetic checks; physical degree guards and closures are those of the written proof.

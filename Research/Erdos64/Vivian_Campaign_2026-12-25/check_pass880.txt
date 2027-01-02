@@ -1,0 +1,3 @@
+connected gapped fixtures 180, actual proper paths 9057, high paths 8246
+ordinary induced low components 530, least-high carrier checks 389
+PASS: no high path in induced low union, actual high-component min and mass migration

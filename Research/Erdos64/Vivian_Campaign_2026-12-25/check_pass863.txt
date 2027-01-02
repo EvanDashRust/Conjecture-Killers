@@ -1,0 +1,4 @@
+Deterministic nested physical ear/return controls, Jan 2 2027 UTC.
+Run: node check_pass863.js
+{"fixtures":3000,"selected":4287,"priceChecks":3000,"deepChecks":122221,"fanChecks":4515,"spanChecks":10548}
+Synthetic fixtures check physical compatibility, not the true-minimum or guarded exposure estimate.

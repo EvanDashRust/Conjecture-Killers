@@ -1,0 +1,1 @@
+{"fixtures":80,"cycles":214889,"aligned":12207,"mismatch":202682,"local":371,"ring":75376,"segments":787148,"status":"PASS","scope":"exact paired-cut fusion and physical local-segment decomposition on explicit fixtures; not a minimum census"}

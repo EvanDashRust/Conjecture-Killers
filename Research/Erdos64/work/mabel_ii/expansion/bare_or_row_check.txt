@@ -1,3 +1,4 @@
+cut interval charges 474714
 parity block cover charges 191568
 positive charges 628
 reflected intervals 49489

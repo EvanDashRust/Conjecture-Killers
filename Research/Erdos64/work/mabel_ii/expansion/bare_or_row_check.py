@@ -67,10 +67,36 @@ def cover_charge():
             counts["unit pair odd shifts"] += 1
 
 
+def cut_intervals():
+    # The spacing and trimming part of (3), both sides of the same cut.
+    r = Random(641174)
+    for length in range(16, 101):
+        Q = 1 << (length.bit_length()-2)
+        assert length/4 <= Q <= length/2
+        for _ in range(9):
+            extra = [0 if r.random() > .08 else r.randrange(1, 8)
+                     for _ in range(length-1)]
+            x = [0]
+            for d in extra:
+                x.append(x[-1]+2+d)
+            H = r.randrange(1, 6)
+            b = r.randrange(0, 4)
+            missing = set(r.sample(range(length), b))
+            i = r.randrange((length+2)//3, 2*length//3+1)
+            for origins in ([x[i]-x[j] for j in range(i) if j not in missing],
+                            [x[j]-x[i] for j in range(i, length) if j not in missing]):
+                for u in range(Q+1):
+                    for v in range(u, Q+1):
+                        count = sum(u <= s <= v-H for s in origins)
+                        assert 2*(count+sum(extra)+b+H+4) >= v-u+1
+                        counts["cut interval charges"] += 1
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Enable assertions")
     run()
     cover_charge()
+    cut_intervals()
     for key in sorted(counts):
         print(key, counts[key])

@@ -1,0 +1,4 @@
+Sparse interpolation 7581 small lists 32 median schedules 523 exceptional pairs
+Projection 994 atlas banks 2169 disjoint paths 2626 last visits 666 strict drops
+Physical detours 4 simple cycles of length 4096 568 modified windows 354 trimmed steps
+Exact dyadic interpolation 750 shifts

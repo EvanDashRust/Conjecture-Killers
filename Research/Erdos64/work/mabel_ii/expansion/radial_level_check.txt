@@ -1,0 +1,5 @@
+disjoint interval parities 60
+lost connections 116
+odd witness length checks 69
+transfer exponent checks 1000
+All checks passed

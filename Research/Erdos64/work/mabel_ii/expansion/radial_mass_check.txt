@@ -1,0 +1,5 @@
+centroid projections 110
+disjoint tree bands 425
+heavy-subtree counts 120
+projected retention inequalities 4332
+All checks passed

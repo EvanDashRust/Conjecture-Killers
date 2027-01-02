@@ -1,0 +1,10 @@
+actual simple connector cycles 1044
+additive time lifts 1167
+cube induction inequalities 7000
+cube parameter checks 9959
+directed time costs 4272
+dyadic rounding tests 5994
+exact cube boundary tests 65812
+gap recursion checks 1700
+trimmed contacts 16857
+All checks passed

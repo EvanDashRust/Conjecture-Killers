@@ -154,6 +154,14 @@ price_difference_check PASS
 radial_thin_check PASS
 shared_cheap_check PASS
 radial_rung_check PASS
+leviathan_mixed_check PASS
+leviathan_high_check PASS
+restart_check PASS
+expander_route_checks PASS
+radial_level_check PASS
+radial_mass_check PASS
+radial_stretch_check PASS
+shared_leviathan_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 158 failed 0
+Replays 166 failed 0

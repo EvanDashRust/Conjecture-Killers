@@ -1,0 +1,4 @@
+Actual cycles 70 hosts 1578 turns 373 parity classes 569 net links 1040 proper returns
+Separated controls 40 close records 40 disjoint open balls 80 closures
+Sampled levels 275 disjoint bills 288 open components 2015 external labels
+Contact restoration 166 rounds 453 ears 849 private bivalents

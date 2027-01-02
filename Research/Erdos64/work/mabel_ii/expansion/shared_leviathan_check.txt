@@ -1,0 +1,13 @@
+block splits 1157
+inherited moderate pairs 3674
+leaf-tree bounds 630
+nonempty label-free stems 414
+percolation parameters 1400
+physical tree zigzags 200
+prescribed matching extensions 1050
+restored distances 731
+rounded-cut paths 61746
+sole-projection passages 1679
+stem attachments at true labels 3918
+two distinct block projections 3306
+weighted tree sums 320

@@ -4,6 +4,14 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## Long physical gaps and compact lower witnesses
+
+Under the [all fixed powers](restart_power.md) and [compressed support construction](expander_binary_intervals.md), along any geodesic in a physical 2-connected minimum, a bounded number of supporting paths can be used to [separate actual level intervals](expander_integral_routes.md) even against unrestricted detours. The [mass profile](radial_mass_profile.md) and [all-power transfer](radial_extended_profile.md#5-uniform-interface-for-any-further-fixed-exponent) force a polynomial-sized robust terminal set to concentrate near one small-diameter region. This conclusion allows arbitrary volume in that region.
+
+For a retained induced lower block K with \(v\) vertices and \(t=1/\alpha(K)\) the [intrinsic opening](expander_intrinsic_opening.md) supplies \(O(v/t)\) true marked sites, including its old contacts. Every edge meeting an unmarked site lies on a path between different marks at cost \(O(t^{1-\delta})\). A 2-connected exterior of order \(O(vt^{-\delta})\) also contains the marks and supports short closures for every remaining component. These statements hold simultaneously through growing depth with the stated extra inputs, including guarded path growth and the signed estimate after deletion. The same labels may support many demands.
+
+For Leviathan, arbitrary-depth series along one [actual block chain](shared_leviathan_chain.md) and [any fixed depth of branching](shared_leviathan_depth.md) have further costs. Neither is a bound uniform in branching depth. There is also a separate [volume charge on prescribed disjoint excursions](shared_leviathan_volume.md).
+
 ## All fixed positive distance exponents
 
 [Repeated restart](restart_power.md) gives a protected consecutive interval on **every pair** at actual distance \(d\ge C_a(z+n^a)\), for any fixed \(a>0\), in a 2-connected host or a specified guarded domain. The prices go from \((1+\epsilon)d\) through \((2+\mu)d\) with the strict weighted crossing input. Here z counts low vertices in the host. This uses the fixed local comparisons, short powered rails, difference counts, and the two crossing estimates. The rank induction starts at the elementary girth bound. No path-packing exponent or upper bound on the unknown finite minimum is needed for this route.

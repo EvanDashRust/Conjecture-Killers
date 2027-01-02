@@ -4,6 +4,14 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## Metric concentration and physical routes
+
+Read [the two-point selection](expander_binary_intervals.md), [projected paths](expander_route_support.md), [integral cuts](expander_integral_routes.md), [arbitrary exterior labels](expander_label_strips.md) and [the all-exponent transfer](radial_extended_profile.md) after the restart argument below. For the finite calculations use [route checks](expander_route_checks.txt), [fixed stretch](radial_stretch_check.txt), [level recovery](radial_level_check.txt) and [terminal mass](radial_mass_check.txt). The stronger support theorem uses one fixed price packet system.
+
+For each selected block use [worst turns](expander_hub_moment.md), [edge covers](expander_all_scale_returns.md), [one nested exterior](expander_sparse_enclosure.md) and [the intrinsic opening](expander_intrinsic_opening.md). The [turn and restoration control](expander_hub_checks.txt) is separate from the 166-suite replay. Keep the path-packing power distinct from an arbitrarily high rank power.
+
+For the receiver use [physical leaf trees](shared_leviathan_tree.md), [the cross-segment test](shared_leviathan_ears.md), [one center](shared_leviathan_centers.md), [iterated mixed depth](shared_leviathan_depth.md), [a full chain](shared_leviathan_chain.md), [the volume variant](shared_leviathan_volume.md) and [the controls](shared_leviathan_check.txt).
+
 ## New primary route
 
 1. Read [all fixed powers](restart_power.md). Its first clause is a bound using the **actual codimension at a single cutoff**, prior to any rate estimate. Check [the displacement argument](restart_spacing.md) at the largest scale after two branches diverge. Only the access prefixes have to be separated. The full tails are never added to the common parity test.

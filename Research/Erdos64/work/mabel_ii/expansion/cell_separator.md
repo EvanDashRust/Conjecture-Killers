@@ -4,7 +4,7 @@
 
 ## 1. The contraction has bounded circumference
 
-Use X and the fixed parameters \(0<a<1,\ 0\le\zeta<a/3\) of [the pricing argument](cell_turns.md#2-the-hypotheses-on-the-physical-cells). Assume in addition that the vertices of degree at least four in X are independent, as holds at either order minimum when minimizing edges second. The high sites of an actual lobe at an ordinary cutvertex retain this property also. No edge tie-break is needed if all the intercell edges have at least one end with a single external incidence.
+Use X and the fixed parameters \(0<a<1,\ 0\le\zeta<a\) of [the pricing argument](cell_turns.md#2-the-hypotheses-on-the-physical-cells). Assume in addition that the vertices of degree at least four in X are independent, as holds at either order minimum when minimizing edges second. The high sites of an actual lobe at an ordinary cutvertex retain this property also. No edge tie-break is needed if all the intercell edges have at least one end with a single external incidence.
 
 Take **vertex-disjoint induced 2-connected cells** \(K_i\), of order at most N, with at most \(r\le C n^\zeta\) internal boundary sites each in X, including any original low sites in the budget. Require circumference at least \(2n^a\) in each. Equivalently for this application it suffices to have internal minimum degree two and
 \[

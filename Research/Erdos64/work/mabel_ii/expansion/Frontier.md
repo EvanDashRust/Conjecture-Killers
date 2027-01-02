@@ -4,15 +4,36 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## A lower exponent from one physical cycle
+
+Let a 2-connected induced K have h terminals retained up to a constant times each small vertex deletion, for example h comparable to its bag size. Write p for its circumference. We can [move a constant fraction of the terminals onto one simple cycle](width_cycle.md), preserving retention with a changed constant, with **all disjoint paths between the new terminals** costing at most \(p^{3/2+o(1)}\) in total. The terminal sites can change. No maximum degree or ratio between ambient order and p is required.
+
+If \(p\le h^b,\ 1\le b<4/3\), a [small induced support](width_support.md) now forces an induced 2-connected X of order \(u\gtrsim h/\log^3 h\) with
+\[
+        \alpha(X)\gtrsim h/(u\log^4 h)\ge c u^{-a}
+                    \qquad (1-2/(3b)<a<1/2).
+\]
+For \(p=h^{1+o(1)}\) this reaches every such a above **one third**. The selection does not preserve degree. Under [the sub-half upper theorem](expander_half.md) the actual low count in X is at least \(\Omega(h/\log^4 h)\). For any \(3b/2<\kappa<2\) every induced extension J of the support to at most \(h^\kappa\) sites must carry at least \(h^{1-\rho}\) disjoint paths from these terminals to actual J-low sites for every fixed \(\rho>0\). A single smaller cut would suffice for a contradiction. The stronger [terminal-width inputs](expander_width_carrier.md) give \(\Omega(h/\log^3 h)\) such paths. Neither growing width with the indicated circumference nor failure of this packing has yet been established in every minimum. These are local lower results. The unconditional global lower bound and the open gap below are unchanged.
+
+## Improved boundary costs on actual cells
+
+At greatest relevant price m and actual damage z, [packing distant bisection failures](expander_damage_packing.md) gives [the edit and gap estimate](expander_damage_gap.md)
+\[
+              O_c\big((m^{2/3}+\sqrt{m(1+z)})n^c\big)
+\]
+for every fixed \(c>0\), with the stated endpoint, block and return rules. Thus in [the bounded contraction](cell_separator.md) the full range \(0\le\zeta<a\) of boundary exponents now works. A separate [clipped test](cell_scale_free.md) gives subpower contraction circumference at a sufficiently large **constant** cell size for bounded numbers of inside ports and at strict order. [Overlapping cells](shared_cell_compact.md) admit a related test when all the extra labels have short connections in the prescribed graph, even at unbounded contact multiplicity. [Many contact diameters](radial_shared_prices.md) can be paid together with the distinct external labels charged only once.
+
+There are additional tests at high degree. At bounded local degree the [square-root bound](expander_metric_degree.md) improves the exponent for gaps, and [angular paths](shared_metric_angles.md) are necessary for the larger gaps. At proper two-contact openings [a polynomial interval](radial_degree_width.md) through a polynomial price D is now forced unless high sites have a large aggregate of real cubic neighbors in the opening. These implications do not assume a degree bound on the entire minimum.
+
 ## A two-thirds gap and one separator charge for many cells
 
 The [stronger price and edge-loss bound](expander_metric_optimal.md) at upper price m is
 \[
-                          O(m^{2/3} T\ln^{1/3}(2m)),
+                          O(m^{2/3} T^{2/3}\ln^{1/3}(2m)),
 \]
 where each geodesic is within distance T of every competing route. It holds through one specified edge, at ordinary pairs with the stated distance exception for **edits**, and at [compressed exterior cuts](shared_power_cut.md). At polynomial prices with bounded damage this gives \(m^{2/3+o(1)}\) on the fixed-power inputs. [Alternating fans](expander_ladder_obstruction.md) show the exponent cannot decrease from this metric information alone even under dyadic exclusion. Their many bivalent vertices make them ineligible as counterexamples. [Many private stars](shared_metric_hubs.md) and [joint geodesics after deletion](shared_metric_screens.md) are necessary at large gaps on the indicated scales.
 
-On every cycle through disjoint [physical cells](cell_turns.md) each actual turn has cheap intrinsic access between its prescribed inside ports. The sum of the large maxima except a **constant** number is charged to the other lengths. At an edge-minimized minimum, for induced 2-connected cells of circumference at least \(2n^a\) with \(O(n^\zeta)\) inside ports, \(\zeta<a/3\), the [cell contraction](cell_separator.md) has bounded circumference, even with arbitrary exterior degrees. At a parent F covered to at least three quarters with cells of order at most half its order, the number of **different** outside sites seeing the family plus \(O(n^\zeta)\) is at least \(\alpha(F)|F|/8\). This rules out hiding the entire boundary charge on fewer labels in that setting. Overlap at marked vertices and small individual circumferences remain real issues for the nested lower selection.
+On every cycle through disjoint [physical cells](cell_turns.md) each actual turn has cheap intrinsic access between its prescribed inside ports. The sum of the large maxima except a **constant** number is charged to the other lengths. At an edge-minimized minimum, for induced 2-connected cells of circumference at least \(2n^a\) with \(O(n^\zeta)\) inside ports, \(\zeta<a\), the [cell contraction](cell_separator.md) has bounded circumference, even with arbitrary exterior degrees. At a parent F covered to at least three quarters with cells of order at most half its order, the number of **different** outside sites seeing the family plus \(O(n^\zeta)\) is at least \(\alpha(F)|F|/8\). This rules out hiding the entire boundary charge on fewer labels in that setting. Overlap at marked vertices and small individual circumferences remain real issues for the nested lower selection.
 
 At a polynomial turn of length D after deleting y, [a linear transversal](radial_direct_turn_degree.md) now gives \(\deg_X(y)\gtrsim D\) **without** a volume condition. [Punctured geodesic tests](radial_angular_mass.md) and [one passage in the return core](radial_portal_joint.md) locate many distinct full arms under the further quantitative assumptions there. For the narrow-width alternative [exchanging packed ears](expander_minimum_ears.md) reduces the number of actual possible repeated destinations.
 

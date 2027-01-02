@@ -1,0 +1,4 @@
+gate tests, realized patterns, need selection (600, 5995, 136)
+radius drops, strict improvements (420, 137)
+same-segment and colored edge subsets (76800, 2876)
+constants and adjusted end groups 507

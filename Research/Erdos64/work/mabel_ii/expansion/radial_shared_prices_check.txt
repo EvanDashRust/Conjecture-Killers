@@ -1,0 +1,6 @@
+class forests 648
+inward terminal pairs 4982
+multi-label exterior tests 1410
+several label classes 471
+true exterior class tests 2494
+All checks passed

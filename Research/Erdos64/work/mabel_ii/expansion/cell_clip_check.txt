@@ -1,0 +1,6 @@
+clipped bills 350
+distance margin 2129
+factor-two crossings 156740
+fixed seed fractions 19
+insufficient seed controls 69
+integer two-option overlaps 72079

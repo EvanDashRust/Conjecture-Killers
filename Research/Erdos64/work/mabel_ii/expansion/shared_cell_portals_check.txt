@@ -1,0 +1,3 @@
+Omitted-edge exterior pairs 2190
+Maximum proper passages 426 strict reductions in low count 75
+Long and cheap fixed pairs across cuts 2035

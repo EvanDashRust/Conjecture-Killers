@@ -1,0 +1,7 @@
+exact power comparisons 3861
+nested through failures 6
+rooted DFS majority intersections 1073
+subdivided clique projections 598
+true cycle and terminal linkages 4
+two-rail first child checks 5912
+weighted simple 3-connected path tests 471

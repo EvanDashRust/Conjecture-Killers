@@ -1,0 +1,4 @@
+Endpoint comparisons 499 omitted label turns 723
+Third label required, unrestricted and proper maxima 33 15
+Third label required, unrestricted and proper maxima 69 15
+Third label required, unrestricted and proper maxima 159 15

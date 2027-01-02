@@ -234,6 +234,19 @@ radial_active_augmentation_check PASS
 radial_angular_labels_check PASS
 radial_receiver_growth_check PASS
 expander_channel_check PASS
+cell_clip_check PASS
+width_cycle_check PASS
+expander_degree_check PASS
+radial_damage_check PASS
+radial_forest_damage_check PASS
+radial_shared_prices_check PASS
+radial_width_damage_check PASS
+radial_degree_width_check PASS
+shared_cell_diameter_check PASS
+shared_cell_portals_check PASS
+shared_metric_angles_check PASS
+expander_damage_check PASS
+shared_cell_compact_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 238 failed 0
+Replays 251 failed 0

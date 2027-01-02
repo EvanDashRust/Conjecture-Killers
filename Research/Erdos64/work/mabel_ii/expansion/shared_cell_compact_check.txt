@@ -1,0 +1,3 @@
+Covered internal positions 1160391 strict tree triples 30600
+Fixed pairs 145 unused third-label controls 290
+Density-to-class thresholds 99

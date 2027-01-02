@@ -1,0 +1,3 @@
+Price-threshold combinations 48
+Plateau tests, equal landings, reversed pairs (7215, 385, 6830)
+Exponents up to two thirds 66

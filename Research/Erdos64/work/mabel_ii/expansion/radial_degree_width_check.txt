@@ -1,0 +1,7 @@
+actual cubic-neighbor charges 1200
+all-site pair losses 8214
+backups through outside sites 644
+connected support repairs 96
+high-tail margins 100
+rational exponent margins 30000
+All checks passed

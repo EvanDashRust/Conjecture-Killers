@@ -1,0 +1,5 @@
+blocked physical ear pairs 2925
+integral gate flow mixtures 176
+private off-block components 4394
+vertices restored only on the old cycle 938
+All checks passed

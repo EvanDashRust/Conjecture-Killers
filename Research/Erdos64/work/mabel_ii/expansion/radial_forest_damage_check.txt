@@ -1,0 +1,8 @@
+disconnected survivors 45
+paid edges on cycles 87
+positive repairs 37
+profitable inter-tree exchanges 207
+simultaneous old and repaired forests 360
+subsets checked for exact optima 141997
+whole segment checks 1234
+All checks passed

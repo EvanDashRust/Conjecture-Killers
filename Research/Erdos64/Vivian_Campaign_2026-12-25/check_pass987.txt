@@ -1,0 +1,4 @@
+Dyadic-free core fixtures: 6; old clean weighted arm assignments 19
+Literal split-hub shortcut checks: 3600; dyadic 2758; clean 842; two-hub-only 481; clean-old band straddles 12
+Complement of degree-two contact graph fixtures: 2152; edge covers 2152; near-perfect/perfect 2111
+All controls passed. Weighted private paths and layouts are not true minimum fixtures.

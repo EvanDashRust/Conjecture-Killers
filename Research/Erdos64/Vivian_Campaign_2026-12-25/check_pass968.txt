@@ -1,0 +1,1 @@
+{"hosts":80,"joints":520,"checks":240,"folds":520,"cycleChecks":669}

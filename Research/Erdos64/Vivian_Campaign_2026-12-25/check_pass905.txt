@@ -1,0 +1,1 @@
+{"parityCases":1536,"windows":282,"exact":282,"seeds":382,"status":"PASS","scope":"finite parity-window algebra, power-window spacing and exact step-two seeds; physical closure assumptions in proof"}

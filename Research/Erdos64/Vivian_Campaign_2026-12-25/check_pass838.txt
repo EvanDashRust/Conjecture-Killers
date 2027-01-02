@@ -1,0 +1,2 @@
+{"tests":69991,"positiveH":144823,"perfect":14,"good":42634,"maxSlack":223}
+{"bills":19316130}

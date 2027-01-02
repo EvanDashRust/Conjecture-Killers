@@ -1,0 +1,1 @@
+{"rails":80,"comparisons":145,"ledger":3594,"status":"PASS","note":"fixtures test exact price, cycles, degree and order; not dyadic-free minimum witnesses"}

@@ -1,0 +1,12 @@
+consumed 985
+discarded 1072
+flat 2
+freeze_left 2185
+from_right 3099
+large 41832
+settled 1113
+short 13052
+splice 176
+star_free 4403
+supplied_cover 396
+systems 14167

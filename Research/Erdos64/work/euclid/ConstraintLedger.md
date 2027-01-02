@@ -55,5 +55,8 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | NarrowBank | F | Euclid LogMesh §8 | subthreshold bank or narrow pair |
 | DamageMesh | C | M metric_damage §4 at 1bbfa550 and Euclid LogMesh §7 | subpolynomial prices or large damage |
 | JunctionCheck | V | Euclid check_junction and check_rails | no census of extremal gaps |
+| PowerMesh | U | Euclid PowerMesh §§1–6 | growing holes, high T |
+| PowerBank | F | Euclid PowerMesh §7 | smaller bank or low price |
+| PowerControls | V | Euclid check_power_mesh | no inference on unknown metric thresholds |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

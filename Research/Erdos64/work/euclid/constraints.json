@@ -544,5 +544,44 @@
     "selection": "one path per mask",
     "simultaneity": "independent enumeration through four hubs",
     "escape": "no census of extremal gaps"
+  },
+  {
+    "id": "PowerMesh",
+    "source": "Euclid PowerMesh §§1–6",
+    "class": "U",
+    "object": "finite graph with geodesic-to-path bound T",
+    "statement": "g ≤ 10^12 b^(4/5) T^(2/5) for each of the three LogMesh tests",
+    "hypotheses_order": "T≥1 integer, ordinary fixed ends require a shorter path, cut-open specified edge excluded in path or full true labels with connected exterior and a prescribed partition",
+    "constants": "explicit finite",
+    "incidences": "original X, all true contacts",
+    "selection": "one physical path with provisional ends kept only on surviving gaps",
+    "simultaneity": "all gaps in X individually",
+    "escape": "growing holes, high T"
+  },
+  {
+    "id": "PowerBank",
+    "source": "Euclid PowerMesh §7",
+    "class": "F",
+    "object": "dyadic-free physical host and independent exterior intervals",
+    "statement": "u-l≥8C u^(4/5) T^(2/5) implies M<8u for a bank [l,u] common across one label cut",
+    "hypotheses_order": "u≥(4C)^5 T² with C=10^12, l positive, connected exterior, M overall proper maximum",
+    "constants": "effective with actual T",
+    "incidences": "original X",
+    "selection": "one price in one band and its exterior complement",
+    "simultaneity": "different cuts can use different realized prices",
+    "escape": "smaller bank or low price"
+  },
+  {
+    "id": "PowerControls",
+    "source": "Euclid check_power_mesh",
+    "class": "V",
+    "object": "ordered cell motions and two splice families",
+    "statement": "14167 cell tests and 176 explicit shortest-path splices",
+    "hypotheses_order": "all six-motion words of length four with nine star flags plus seeded and flat controls, synthetic star-free cover assumed",
+    "constants": "finite",
+    "incidences": "only splices use whole paths",
+    "selection": "reservations tested against later cuts",
+    "simultaneity": "all surviving cells checked",
+    "escape": "no inference on unknown metric thresholds"
   }
 ]

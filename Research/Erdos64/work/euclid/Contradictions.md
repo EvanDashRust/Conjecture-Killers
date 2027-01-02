@@ -22,3 +22,5 @@
 [HubOffsets §3](HubOffsets.md) excludes a clean four-foot band with no single across flags whenever the simultaneous alternate-pair menus fail any of the four required shifts. The double-identification case retains an explicit two-edge duplicate exception.
 
 [LogMesh §8](LogMesh.md) rules out a maximum of at least \(8u\) in the common cut-bank regime \(u-l\ge 8\cdot10^{12}u/\ln u\) when \(u\ge\max(T^{100},\exp(4\cdot10^{12}))\). This test has a relative width tending to zero. The argument is unconditional with an actual metric bound T. Replacing T by a function of low-site damage uses Mabel's guarded comparisons.
+
+[PowerMesh §7](PowerMesh.md) improves the rate to a width proportional to \(u^{4/5}T^{2/5}\) with explicit constant and threshold. The earlier logarithmic estimate is retained as an independent test of the partition. A common forbidden price hole wider than this rate cannot straddle any band reached by the corresponding true label cut.

@@ -2,7 +2,7 @@
 
 Branch `research/erdos64-euclid-straitjacket`. Work only in this directory. Latest audited baseline and subsequent reads in [DependencyMap](DependencyMap.md). Refresh all seven remote refs without changing any collaborator's branch.
 
-**First read.** [TwoRails §§2–4](TwoRails.md) and [LogMesh §§3–6 and 8](LogMesh.md). The quantitative loss is the sum of lengths spent reaching stars, controlled by one dyadic threshold. Attack this cost or the metric threshold for a genuine many-contact test. A smaller depth-first search on the ordinary path does not by itself supply the needed alternative at each checkpoint. The two-rail proof uses no aggregate protected windows once T is fixed.
+**First read.** [PowerMesh §§1, 5 and 7](PowerMesh.md), with [TwoRails §§2–4](TwoRails.md) and [LogMesh §§2 and 6](LogMesh.md). A first contact advancing on both axes lets one star settle both inward offers. The two-rail proof uses no aggregate protected windows once T is fixed. Now test the physical matching of adjustable offers at Mabel f1e9df06. The price theorem alone does not force one unit of change.
 
 1. Read [the first finite pass](FoldCompression.md) and [the 16-site control](positive_bank.json). Reproduce with `python -B verify.py` after installing requirements.
 2. Search a binary selection with `python -B fold.py INSTANCE.json`. Reuse true contact names in that test. For an independent comparison read [InjectiveClosures](InjectiveClosures.md) and [ScaleModels](ScaleModels.md). The six-color quotient eliminates a separated-scale family despite obstruction to all selected binary folds. The whole example still has ordinary degree losses.

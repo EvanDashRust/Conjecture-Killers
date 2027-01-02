@@ -1,0 +1,1 @@
+{"cycleArithmetic":6521415,"routeArithmetic":517395,"evenCover":1068,"menuChecks":672,"fixtures":192}

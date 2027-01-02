@@ -1,0 +1,1 @@
+{"cases":960,"transitions":51360,"windowChecks":8648,"loc":7958,"bigG":66,"spanCharges":51360,"status":"PASS","scope":"actual finite pair-menu convolution, lane-hypercube overlap and bank interval arithmetic; physical realization not assumed"}

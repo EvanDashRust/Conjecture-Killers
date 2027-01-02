@@ -1,0 +1,2 @@
+Rank absorption and growth checks 850680; bounded-window schedules 68250
+All arithmetic checks passed; rank and local extraction are guarded hypotheses.

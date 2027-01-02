@@ -1,0 +1,10 @@
+block caps 106
+downward intervals 31
+dyadic spacing 700
+fixed powers 1099
+ordinary edges covered 1032
+pendant maxima 458
+private side branches 341
+proper crossings 5902
+smaller chain tests 905
+tree payment 5725

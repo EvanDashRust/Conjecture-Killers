@@ -4,6 +4,14 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## The selected obstruction can be required to be rigid
+
+[The rigid transfer](rigid_transfer.md) removes the parallel exception below on the stated uniform inputs. At the bivalent minimum, for any sufficiently small fixed positive slack, a **rigid** occurrence of price q comparable with the physical circumference simultaneously fails the all-list spread lower test and has small signed excess. Its one-third and one-seventh restrictions therefore concern whole slots in a genuine rigid opening. At zero fixed slack no conclusion is claimed.
+
+If the first selection stays parallel without handing over a rigid failure on a maximizing branch, a near-complete row of actual plain steps forces a linear number of opposing slots of comparable price. Their individual widths are sublinear. A linear number have a fixed deficit from half by the forward-pair counting bound. That deficit descends to **disjoint rigid failures** at comparable price. The alternative uses a free path through many oppositions but only two of them in any cycle comparison.
+
+For every fixed \(\lambda>0\) below one we may select the slack small enough that every maximizing route at the final rigid opening either pays at least \(\gamma\lambda q/16\) bare edges or uses an actual child with maximum at least \((1-\lambda)q\). Here \(\gamma\) is the ordinary two-unit margin coefficient. It remains to eliminate these possibilities or force the reverse spread inequality at the relevant rigid occurrences. Neither an expansion lower bound of the required exponent nor an unrestricted order ceiling has been deduced.
+
 ## A necessary failure at the physical circumference scale
 
 Use the bivalent minimum at N and all the guarded inputs in [the spread obstruction](spread_obstruction.md). At each fixed \(0<\epsilon<1\), a sufficiently large such graph requires a genuine raw of maximum p at least a fixed positive fraction of its **physical circumference**. The raw has signed interval excess below \(\epsilon p/2\), and every simultaneously adjustable list of proper raw descendants, including all serial terms down to a unit of variation, has

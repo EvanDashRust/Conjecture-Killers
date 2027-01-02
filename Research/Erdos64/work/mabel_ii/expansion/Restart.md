@@ -4,6 +4,12 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## First use the rigid transfer
+
+Read [the rigid transfer and dependency list](rigid_transfer.md#1-statement-and-inputs) and its [control receipt](rigid_transfer_check.txt). This strengthens the preceding checkpoint by settling the parallel exception to the selection. Use the one-count forward-pair bound on the opposing alternatives only after constructing the real pair cycles. The deficit argument in §2 uses only their individual widths, not a width cap on the initial minimum.
+
+Next attack the dominance alternative in §5. An almost full-price child leaves very little outside movement in the rigid opening. Keep the actual two-track totals and the opposing cut if present. For the large-bare case, the one-seventh cover is on whole slots at that **same** opening. The selected price is comparable to physical circumference. A comparable local logical circumference has yet to be forced there.
+
 ## Start with the selected spread failure
 
 Read [the all-size spread restriction](spread_obstruction.md), [its control](spread_obstruction_check.txt) and [the integer inequality](serial_pressure.md). The iteration is at a fixed \(\epsilon\). In the truncation use all small terms together, then lift the resulting interval, or retain enough large terms to continue. Keep the selected price fraction \(\delta\tau\) relative to physical circumference via the actual bivalent ring. The extra E comparison and the passage to whole slots use the guarded short exterior separately. The no-bivalent alternative is separate.

@@ -1,0 +1,5 @@
+exact threshold tests 4000
+interval and gap tests 5989
+parallel tree bills 4000
+simple alternating paths 2511
+simple pair cycles 7290

@@ -399,6 +399,13 @@ shared_compact_load_check PASS
 shared_damaged_diameter_check PASS
 shared_short_congruence_check PASS
 bank_all_prices_check PASS
+expander_reserve_check PASS
+expander_sparse_check PASS
+common_price_check PASS
+four_landings_check PASS
+shared_joint_price_check PASS
+shared_damaged_paths_check PASS
+radial_path_volume_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 403 failed 0
+Replays 410 failed 0

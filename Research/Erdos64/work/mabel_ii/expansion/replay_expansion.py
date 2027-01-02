@@ -101,7 +101,10 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "expander_ap_uncross_check","expander_ap_span_check","ap_antichain_check","ap_grid_check",
       "ap_diameter_check","radial_activation_anchor_check","shared_full_receiver_check","shared_proper_aggregate_check","shared_short_menus_check",
       "expander_local_modulus_check","radial_gap_collars_check","shared_compact_load_check","shared_damaged_diameter_check","shared_short_congruence_check",
-      "bank_all_prices_check"]
+      "bank_all_prices_check",
+      "expander_reserve_check","expander_sparse_check","common_price_check","four_landings_check","shared_joint_price_check",
+      "shared_damaged_paths_check",
+      "radial_path_volume_check"]
 
 
 def run(script):

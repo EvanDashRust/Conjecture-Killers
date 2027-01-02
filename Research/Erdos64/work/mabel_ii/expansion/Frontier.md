@@ -4,6 +4,28 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## A quantitative lower bound on actual path length
+
+The [new physical block count](radial_path_volume.md) gives, for the largest number of vertices \(L_X\) in a simple path of either minimum,
+\[
+        L_X\gg \frac{\ln^{3/2}(2+n)}{\sqrt{\ln\ln(8+n)}} .
+\]
+Here the controls are independent of the four-round argument. The proof uses strict comparison, a treedepth bound in 2-connected blocks and two different cut lengths on a single accumulating path. It also works with any fixed polylogarithmic number of low sites, with constants depending on that power. The log power improves to two with a denominator of order \(\ln\ln(8+n)\) if the maximum degree is at most a fixed power of \(L_X\). The unrestricted gap is between this logarithmic lower bound and the subpower upper bound on the stated inputs. Neither estimate supplies a polynomial lower bound.
+
+## How long must a path be somewhere in an actual block?
+
+**The new necessary condition.** On the complete written hypotheses of [the four-round proof](four_landings.md#4-consequence-at-the-physical-minima), a minimum X of physical order n has maximum simple path order \(L_X=n^{o(1)}\). Thus every cycle, and the width plus one, are also subpower. The same proof gives for **every induced U** of order \(u\ge2\), even if there are many losses there,
+\[
+             \alpha(U)u\le 8L_X.
+\]
+The strongest general elementary lower bound on a connected U used here is \(1/\lfloor u/2\rfloor\). Hence on the whole graph and on all connected regions of any polynomial order in n, \(\alpha(U)=u^{-1+o(1)}\). The whole-order upper and lower exponents agree. They do not contradict each other. At the requested exponent \(a<1/2\) the elementary lower estimate still lacks a factor of order \(u^{1-a}\).
+
+**Much smaller regions count.** Use [the local extension](shared_damaged_paths.md) and its additional inputs. In any actual 2-connected dyadic-free region at its own order \(v\le 2N\), \(d=v^{o(1)}\) true low sites force \(L=v^{o(1)}\). A growing path of m vertices in a single block, inside a true graph of order at most \(m^A\) with \(m^{o(1)}\) lows, would already suffice for a ceiling at any fixed A. This holds even if v is subpower in N. At each fixed A there is an unevaluated positive admissible exponent for the lows. No lower estimate on that exponent relative to \(1/A\) is proved. The conclusion does not extend as stated to open chains of blocks. One must exhibit the large path and pay for the true low sites **on the same graph**.
+
+The proof of the path restriction first gives a [small graph with adjustable lengths at all pairs](expander_reserve.md) and [one common interval for many prescribed pairs](common_price.md). The [weighted count for individual returns](expander_sparse_donor.md) with [short shared final portions](expander_sparse_fan.md) forces most of a long path to reach few actual names. Repeating after deleting the previous names gives four disjoint lists. Two lists survive the loss of the two contacts in the prescribed-pair proof. One suitably spaced pair of starts then gives an exact power of two on a single simple physical cycle. No simultaneous choice of four families of disjoint approaches is required.
+
+These are implications of the guarded earlier results, including the [finite-order qualification](#finite-order-scope-update). Controls cover finite steps and possible failure modes. The analytical dependencies have not been formally verified. An unconditional order ceiling and an effective numerical threshold both remain open.
+
 ## Renewal also when the prices are subpower in the physical order
 
 On the stated local inputs [the new proof at the scale of a single maximum](bank_all_prices.md) gives, in **every** strict ordinary body of true maximum p and at every fixed W, a width-W terminal interval beginning at most at \((1-\delta_W)p\) for large p. This is a different proof of the part of the earlier cheap-price claims needed for [Vivian 996](https://github.com/EvanDashRust/Conjecture-Killers/blob/890005e2/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-996.md). It uses the absolute ordinary counts, physical advance rules and fixed-size tests in §1. There is no requirement that p be polynomial in N. The proof stops a tree by total minimum extension cost, with the spread of **all** nonplain movements paid from one assumed top tail. At the stop one dyadic works throughout the reflection count.

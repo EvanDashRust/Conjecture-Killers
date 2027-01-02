@@ -1,0 +1,6 @@
+ear gives distinct torso link 120
+incompatible anchors 6
+new markers 255
+one-ear parallel priority 10
+prescribed pairs and rich edges 1257
+short flanks with common location 820

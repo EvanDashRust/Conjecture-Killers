@@ -1,0 +1,5 @@
+charged exceptional links 704
+disjoint stops 6866
+single-block paths 1536
+true closures 1988
+OK

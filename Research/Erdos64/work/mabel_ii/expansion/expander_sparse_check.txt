@@ -1,0 +1,4 @@
+rational stage choices 512
+variable-price monotone triples 1600
+two-edge correction and residue tests 3000
+matched paths, retained, truncated, whole 4631 5738 3072 2666

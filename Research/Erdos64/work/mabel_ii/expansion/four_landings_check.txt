@@ -1,0 +1,6 @@
+atlas centroid tests 995
+exact closing shifts 6480
+first shorter portions 7000
+single physical cycles 6156
+unaffected round pairs 324
+weighted cross-hit budgets 8360

@@ -1,0 +1,7 @@
+first saving legs 48
+four-link orders 6
+rank and order budgets 4000
+rank inversions 13672
+reversed prescribed edges 120
+two-tip lists 5000
+OK

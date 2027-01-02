@@ -1,0 +1,2 @@
+graphs, pairs, adjacent, independent, cut misses 7 851 2326 5255 24
+all tested physical pairs on three shared parts 417

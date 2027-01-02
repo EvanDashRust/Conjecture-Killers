@@ -1,0 +1,1 @@
+{"cases":5366700,"extrema":19434,"counts":3576,"status":"PASS","scope":"mixed parity normalization and safe enlarged extension budget; no graph census"}

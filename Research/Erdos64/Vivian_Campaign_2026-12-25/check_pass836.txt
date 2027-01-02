@@ -1,0 +1,2 @@
+{"hosts":55,"disconnected":11,"variants":7920,"spectra":31680,"internal":88704,"one":246650,"two":148992,"unique":1172,"coverage":358}
+{"triples":6630,"minOverlap":60,"minSurplus":109}

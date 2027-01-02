@@ -1,0 +1,9 @@
+chains 686
+external 22
+external_switch 45
+incompatible 2042
+internal_switch 1013
+negative 141
+path_caps 7240
+systems 369
+using_omission 269

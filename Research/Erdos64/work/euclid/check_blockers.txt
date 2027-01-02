@@ -1,0 +1,7 @@
+six-cycle control blocked 0 and 3, all interiors marked
+collapsed_feet 1189
+contacts 3456
+graphs 691
+packed 1049
+projections 834
+unsafe_unblock 9

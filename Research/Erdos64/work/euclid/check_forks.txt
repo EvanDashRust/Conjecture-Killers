@@ -1,0 +1,7 @@
+admissible 301
+forced_choices 3339
+nonempty_levels 1459
+opposite_parity 896796
+seeded_admissible 354
+trees 17122
+two_sided_words 66420

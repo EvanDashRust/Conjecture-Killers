@@ -80,5 +80,12 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | SupportDamage | C | Euclid SupportDamage §§1–3, S all_boundary_names at 4f1a3192 | near-linear incidence at omitted vertices |
 | LinearShiftedCount | C | S linear_terminal_unbounded §1 at 4f1a3192, Euclid ComponentPrices §7 | square-root growth does not force consecutive lengths |
 | SupportChecks | V | Euclid check_component_prices, check_core_product and check_damage | no exponent extrapolation |
+| CleanStrands | F | Astra clean_strands at 4f1a3192 | new bivalents require accounting |
+| ForkDepth | U | Euclid ForkDepth §1 | steps of zero length |
+| ForkPair | F | Euclid ForkDepth §2 | unblocked requirement and common shifts |
+| RigidFans | U | Euclid RigidFans §§1–2 | many options at a single pair |
+| CleanPrice | F | Euclid CleanPrices, MarkedClean and CleanRate | growing k and many hanging sites |
+| PowerBlockers | C | Euclid PowerBlockers §§1–6 | nearly linear distinct hanging joints |
+| CleanControls | V | Euclid check_forks, check_rigid_fans, check_blockers | no census of all networks |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

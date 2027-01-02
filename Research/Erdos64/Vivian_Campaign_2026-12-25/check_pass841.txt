@@ -1,0 +1,1 @@
+{"gapTests":4752,"tieTests":81,"mateTests":3570,"periodTests":19,"Epatterns":19,"fluxTests":304,"nodes":8491,"max":24,"example":[[1,2],[1,2],[1,8],[5,5],[1,4],[1,4],[1,4],[1,4],[3,3],[1,8],[1,4],[1,8],[1,4],[5,5]]}

@@ -2,6 +2,10 @@
 
 2 January 2027 UTC. **Open.** This archive tests simultaneous physical compatibility for Erdős–Gyárfás. All constants and strict comparisons are local to their stated domains.
 
+**Polynomial step.** [PolynomialClean](PolynomialClean.md) gives explicit polynomial maxima and minima in the count of terminal prices. [SwitchDepth](SwitchDepth.md) uses independent sibling turns on a run whose two sides advance by one. [PolynomialMarked](PolynomialMarked.md) handles the blocked poles under an extra path test, supplied physically by [SecondPacking](SecondPacking.md). This improves the price lower bound in a linear support with power-small outside names and exceptions to order \((\ln n)^{1/600}\) under the indicated uniform inputs. The earlier exponential statement remains in force without the extra test.
+
+**Arbitrary positive weights.** [InteriorAlphabet](InteriorAlphabet.md) and [WeightedSkeleton](WeightedSkeleton.md) bound the longest logical path of a simple 3-connected skeleton by \(10^{120}(k+2)^{134}\) with k actual prices avoiding one marker. This bound needs no order guard, physical width estimate or positive integer gap. A logical edge can still cost arbitrarily much.
+
 **Current receiver tests.** [ContactAges](ContactAges.md) forces two different fresh incidences at every early ordinary contact with a short return, and controls jumps from each cubic site. The second descent there permits a larger debt coefficient. [AccessCosts](AccessCosts.md) keeps a single original exterior bank and actual minimum access charges. A charged gap transfers at an additive split unless the short residual graph is confined to one old side with an explicit toll increase. Arbitrary extra colorings can fail.
 
 [PeelFold](PeelFold.md) removes the high-degree guard from the three-color comparison. It pays all removed trees at one common exterior. [HangingPrices](HangingPrices.md) gives actual power arms and counts the compatible split at a repeated label. Almost linearly many omitted joints in the low-price case must still have cyclic branches.

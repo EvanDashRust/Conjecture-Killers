@@ -1,0 +1,4 @@
+dyadic_lifts 70
+intervals 40
+long_ranges 188
+physical 2116

@@ -1,0 +1,5 @@
+budget_rows 820
+cardinality_sums 22956
+constant_remainders 29
+nominal 980
+saturated 2

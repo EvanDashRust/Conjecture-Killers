@@ -1,0 +1,7 @@
+blocked_paths 183
+first_insufficient 323
+nonempty_second 323
+picked 389
+projections 349
+second_free 78
+systems 875

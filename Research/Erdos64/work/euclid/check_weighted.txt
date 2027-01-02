@@ -1,0 +1,7 @@
+approaches 76858
+last_shortening 135980
+negative 309
+other_contacts 1274
+paths 471
+routes_at_marker 2078
+supports 353

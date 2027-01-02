@@ -94,5 +94,13 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | AccessCosts | F | Euclid AccessCosts §§1–5, V916 framework | extra arbitrary coloring or one-sided late old contacts |
 | AgeChecks | V | Euclid check_ages and check_access | 35 unlicensed access failures |
 | HangingChecks | V | Euclid check_hanging and check_peel | no large-order inference |
+| SwitchDepth | F | Euclid SwitchDepth and ForkDepth §1 | incomplete depth or unmarked leaves |
+| RigidRemainder | F | Euclid RigidRemainder and RigidFans | large variable links |
+| PolynomialClean | F | Euclid PolynomialClean §§1–4 | many prices need not form an interval |
+| PolynomialMarked | F | Euclid PolynomialMarked | no polynomial claim for arbitrary blocked poles |
+| SecondPacking | C | Euclid SecondPacking §§1–4 | many omitted branches with different joints |
+| WeightedSkeleton | U | Euclid WeightedSkeleton §§1–5 | logical order not controlled |
+| InteriorAlphabet | U | Euclid InteriorAlphabet §§1–3 | unbounded vertices at small circumference |
+| PowerAndWeightsChecks | V | Euclid check_switch_depth, check_second_packing, check_clean_budget, check_alphabet, check_weighted | no unrestricted classification |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

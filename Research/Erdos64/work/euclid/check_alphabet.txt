@@ -1,0 +1,6 @@
+differences 3928
+four_arcs 40
+proper_cuts 4
+strip_assignments 90
+tests 365
+through_pair 5158

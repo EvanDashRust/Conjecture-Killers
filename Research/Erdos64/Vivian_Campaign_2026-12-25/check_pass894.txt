@@ -1,0 +1,1 @@
+{"lane":360,"repair":5824,"local":16208,"bank":2280,"status":"PASS","scope":"exact parity repair, annular local-cycle bounds, deleted-bank interval/order arithmetic; not physical census"}

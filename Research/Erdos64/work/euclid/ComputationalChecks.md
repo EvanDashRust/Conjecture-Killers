@@ -225,3 +225,5 @@ Run `python -B check_long_repairs.py` to enumerate all 512 six-cycle chord sets,
 Run `python -B check_owner_orders.py`. Of the 24 rectangle permutations exactly eight fail to reconnect. Only two have both rows increasing. Among 720 orders of a two-by-three array exactly 36 pass all the required exclusions, none in equal row order. The script also verifies six rectangle-free incidence sets. [Receipt](check_owner_orders.txt).
 
 Run `python -B check_paired_rectangles.py` for all 4,480 interleavings and orientations of two individually failing rectangles on disjoint owners. Exactly 1,536 reconnect the entire route, and four interleavings succeed for all 64 internal orders. [Receipt](check_paired_rectangles.txt).
+
+Run `python -B check_owner_cycles.py` to check the explicit 27-incidence SAT witness in OwnerOrders §5. Its 1,023 nonempty supports exhaust all admissible one-ear-per-owner switches since the underlying graph is cubic. The smallest of the 62 connected switches has ten occurrences. [Receipt](check_owner_cycles.txt).

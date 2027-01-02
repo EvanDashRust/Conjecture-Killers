@@ -107,3 +107,5 @@ The first entrance into a body carrying a target can be at either port. A one-po
 ## Supplying a price at every unary step
 
 [FullPhase](FullPhase.md) removes the long fixed-length jumps between the main forks of PhaseTree. Even enforcing a real powered alternative at every one of those steps, plus complete menus of vanishing relative gap, does not preclude the tree with degree losses. The obstruction is now in the interior of each supplier. The two-arm estimate cannot be applied to the degree-two sites by assuming their missing incidences have been restored.
+
+OwnerOrders §5 gives a rectangle-free incidence order satisfying all the six- and eight-edge tests yet forbidden at ten for genuine open component owners. No universal upper bound on the size of the first forbidden switch follows.

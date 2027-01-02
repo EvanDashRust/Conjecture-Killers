@@ -49,3 +49,17 @@ Each rectangle separately must have one of the eight cyclic or reversed orders o
 Thus the **combined** switch gives one terminal path using an ear in each of eight disjoint owners. A longer inserted ear increases the maximum. If all are unit links then either single rectangle gives an actual eight-cycle on its four old units and four inserted edges, regardless of the failed single reconnection. Both alternatives are impossible. The condition on eight distinct owners avoids requiring two simultaneous passages in the same component. Among the full 4480 order choices with individually failing rectangles, 1536 give this joint reconnection, and these four interleavings are precisely those which always do.
 
 In particular take four disjoint consecutive intervals in route order. Consider any collection of rectangles having two occurrences in each of intervals one and three, and any collection having two in each of intervals two and four. If both collections are nonempty, the four owners of any rectangle on one side hit **every** rectangle on the other side. There is no claim that the single-rectangle bound is numerically improved on rectangle-free examples.
+
+## 5. The six- and eight-edge tests together do not capture all switches
+
+Take the 27 incidences of the affine example in §3 at prime three, ordered by lexicographic index \(9a+3b+x\) for the incidence of \(y=ax+b\) with the point of first coordinate x. Here is a permutation, indexed from zero, found by SAT.
+~~~text
+0 3 5 17 20 18 13 7 19 14 6 24 15 16 26 25 4 2 8 23 11 9 10 12 21 22 1
+~~~
+An eligible switch selects a nonempty subgraph in which every used owner has degree exactly two. The two occurrences give the contacts of its single ear. In the usual matching test **none** of the 18 six-edge and 54 eight-edge subgraphs reconnects, yet six ten-edge subgraphs do. One example uses the subsequence
+~~~text
+3 5 17 13 7 16 8 23 12 22
+~~~
+Thus if these names were actual component owners on a maximum route, this longer switch would already rule out the order. Each component ear has price at least two. We are testing the ordering predicate, without claiming an actual graph supplies these ears.
+
+The incidence graph is connected cubic on 18 sites. Thus eligibility is exactly nonzero membership in its ordinary binary cycle space of dimension \(27-18+1=10\). [check_owner_cycles.py](check_owner_cycles.py) enumerates all 1,023 supports by summing a basis, verifies every degree and tests the endpoint matching both by direct connectivity and by alternating traversal. There are 62 successful reconnections in total. No abstract cycle-space sum is itself lifted as a simple path. The second connectivity check at the actual order is indispensable.

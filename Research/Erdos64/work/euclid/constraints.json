@@ -2676,5 +2676,18 @@
     "selection": "One actual passage per owner",
     "simultaneity": "Both individual switches may fail, joint switch succeeds",
     "escape": "No such obstruction without rectangles"
+  },
+  {
+    "id": "SixEight",
+    "source": "OwnerOrders §5",
+    "class": "V",
+    "object": "27 ordered affine incidences at prime three",
+    "statement": "All 72 six- and eight-edge switches fail to reconnect, six ten-edge switches reconnect",
+    "hypotheses_order": "Specific permutation, only supports with every used owner appearing twice",
+    "constants": "1023 eligible nonempty supports tested in two ways",
+    "incidences": "Abstract support, not an actual maximum route",
+    "selection": "One ear per owner",
+    "simultaneity": "62 combined switches reconnect in all",
+    "escape": "No bound on first reconnecting size for arbitrary incidence orders"
   }
 ]

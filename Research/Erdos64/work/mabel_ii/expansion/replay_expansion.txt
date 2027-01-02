@@ -272,6 +272,23 @@ radial_angle_fan_check PASS
 shared_port_linear_check PASS
 shared_port_mixed_check PASS
 expander_port_pressure_check PASS
+timed_linkage_check PASS
+expander_bag_checks PASS
+expander_fan_choices_check PASS
+radial_angle_compact_check PASS
+radial_angle_rail_check PASS
+radial_fan_dual_check PASS
+shared_port_runs_check PASS
+edit_target_check PASS
+expander_timed_gates_check PASS
+radial_light_blocks_check PASS
+shared_port_forest_check PASS
+timed_descent_check PASS
+expander_wired_check PASS
+shared_rank_three_check PASS
+shared_rank_arms_check PASS
+expander_renewal_check PASS
+radial_light_star_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 276 failed 0
+Replays 293 failed 0

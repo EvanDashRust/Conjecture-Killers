@@ -76,7 +76,11 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "width_ladder_check","port_depth_check","expander_terminal_trial_check","radial_common_arms_check","shared_far_depth_check","shared_far_fold_check","shared_far_reanchor_check",
       "port_transition_check","radial_terminal_fan_check","shared_cell_count_check",
       "angle_restart_check","port_induced_width_check","expander_ring_checks","radial_terminal_paths_check","shared_cell_count_global_check","shared_cell_transition_check","shared_port_return_check","shared_port_recursion_check","shared_port_weighted_check",
-      "angle_puncture_check","signed_halving_check","radial_angle_fan_check","shared_port_linear_check","shared_port_mixed_check","expander_port_pressure_check"]
+      "angle_puncture_check","signed_halving_check","radial_angle_fan_check","shared_port_linear_check","shared_port_mixed_check","expander_port_pressure_check",
+      "timed_linkage_check","expander_bag_checks","expander_fan_choices_check","radial_angle_compact_check","radial_angle_rail_check","radial_fan_dual_check","shared_port_runs_check",
+      "edit_target_check","expander_timed_gates_check","radial_light_blocks_check","shared_port_forest_check",
+      "timed_descent_check","expander_wired_check","shared_rank_three_check","shared_rank_arms_check",
+      "expander_renewal_check","radial_light_star_check"]
 
 
 def run(script):

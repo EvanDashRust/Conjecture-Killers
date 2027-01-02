@@ -1,0 +1,4 @@
+Weighted False graphs 139 ranks 2,3,4 1513 558 56
+Weighted True graphs 139 ranks 2,3,4 449 127 16
+Price separations 1440
+Disjoint marked pairs 743

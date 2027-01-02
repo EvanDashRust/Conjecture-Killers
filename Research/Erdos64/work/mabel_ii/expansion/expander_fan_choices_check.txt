@@ -1,0 +1,3 @@
+translate intersections and thinnings 38772 95040
+all targets and disjoint triples 351 4628471
+mixing and alternative budgets ok

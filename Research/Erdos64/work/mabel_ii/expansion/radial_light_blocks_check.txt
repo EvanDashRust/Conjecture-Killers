@@ -1,0 +1,2 @@
+PASS  ordered bands, diamond prices and block counts
+block_graphs=238  torso_pairs=2202  excluded=11  gate_prices=81030

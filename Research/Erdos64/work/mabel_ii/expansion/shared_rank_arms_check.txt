@@ -1,0 +1,3 @@
+Ordered occupied pairs 18045
+Strict scale and bin budgets 4851
+Thinned support lists 1000

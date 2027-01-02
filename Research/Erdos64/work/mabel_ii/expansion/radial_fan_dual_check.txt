@@ -1,0 +1,2 @@
+PASS  interval dual, true path after removal, simultaneous support
+dual=320  retained=24  uncovered=24  supports=25  scales=81

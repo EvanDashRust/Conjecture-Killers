@@ -1,0 +1,3 @@
+Two live contacts 999
+Strict feasible tests 9634 outside condition 4766
+Subpower-degree scale choices 998

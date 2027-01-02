@@ -1,0 +1,2 @@
+PASS  actual cuts after projected losses=5460
+PASS  rooted three-cut linear forests=2202  scales=81

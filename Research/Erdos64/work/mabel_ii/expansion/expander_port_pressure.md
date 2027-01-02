@@ -1,6 +1,6 @@
 # A physical separator from short passages, without a degree bound on the name graph
 
-2 January 2027 UTC. This complements [induced paths of closed cells](port_induced_width.md). An arbitrarily large clique created by one shared site is harmless for the present projection. We keep the real labels, not the clique of cells. We also allow an arbitrary number of components and cutvertices in each private interior. The new costs are the order of a true subgraph made of short passages and a vertex cover of pairs which cannot be represented cheaply.
+2 January 2027 UTC. This complements [induced paths of closed cells](port_induced_width.md). An arbitrarily large clique created by one shared site is harmless for the present projection. We keep the real labels, not the clique of cells. We also allow an arbitrary number of components and cutvertices in each private interior. At every polynomial expansion bill, a compact physical support forces a fan at one high site, or a small common deletion exposes many disjoint long angles. The new costs are the order of a true subgraph made of short passages and a vertex cover of pairs which cannot be represented cheaply.
 
 ## 1. The finite construction
 
@@ -39,24 +39,30 @@ For each nonbridge block Q of F take a separate copy of this decomposition restr
 For **each** U form one more bag consisting of all \(Y_U\), and for each label y form a bag \(\{y\}\). Attach each such bag once to the copy of each incident block, at a bag containing the corresponding clique or site. This is a forest since the incidence graph of blocks and sites is a forest. Join trees arbitrarily. Occurrences of each y are connected. In particular any occurrence at the bag of U is joined through the block of their incidence to the singleton bag of y. The maximum size is at most \(|Z|+\max\{R,B_{w(P)}\}\). This construction handles an articulation U connecting quite different classes of labels with **no** short interior route required between classes.
 
 For arbitrary nonnegative weights on V allocate each label's weight to its own bag, and the total weight of each U to the bag of \(Y_U\). Delete the actual labels of a centroid bag and also S. An outside component cannot meet V. A surviving component in V either lies wholly in one U or sees a surviving label. In the latter case its surviving labels project to one branch since each label edge and each passage through a U has a common bag for its two labels. Every U it meets has its own mass bag in that branch as well, by the incidence to a surviving label. Thus its weight is at most half. With unit weights and the size bounds, all surviving components have order at most \(m/2\). Unless at least \(m/4\) sites were deleted one can take a union of components of size between \(m/4\) and \(m/2\), grouping smaller ones if necessary. The exterior of this union in H was removed. This proves (2) since always \(\alpha(H)\le2\) by testing a set of order \(\lfloor m/2\rfloor\).
-## 3. Width of the short physical support
+## 3. A compact support or a fan at one site
 
-Use a 2-connected simple dyadic-free ambient X of order \(n\le2N\) under strict numerical comparison, with at most one site low in X. Here P may be **any** subgraph of X, with arbitrary losses. Let \(\delta\le1/4\) be a fixed [all-scale path exponent](radial_uniform_all.md#1-statement-and-order-convention), and take
+Use a 2-connected simple dyadic-free ambient X of order \(n\le2N\) under strict numerical comparison, with at most one site low in X. Here P may be **any** subgraph of X, with arbitrary losses. Take
 \[
-      0<\xi<\delta/4,\qquad a=1+\xi/100,\qquad
-               q=1+\frac{1-\xi}{1-\delta}>2+\delta/2 .
+                      0<\xi<1/4,\qquad a=1+\xi/100.
 \]
-Use the full hypotheses of [long paths from terminal support](radial_terminal_paths.md#1-result), including the arithmetic choices, [the bounded divisor wave](width_wave.md#3-a-bounded-private-change-cannot-be-reached), and subpower short generation in X. Then
+Use the full hypotheses of [long paths from terminal support](radial_terminal_paths.md#1-result), including the arithmetic choices, [the bounded divisor wave](width_wave.md#3-a-bounded-private-change-cannot-be-reached), and subpower short generation in X. If \(w=w(P)\ge n^{c_0}\) for fixed \(c_0>0\), put \(h=\lfloor w/3\rfloor\). At \(|P|\le h^a\) the following **must** hold.
+
+* A single true site y receives at least \(\Omega(h/\ln^4(2h))\) paths of subpower length from different sites in P. These paths are disjoint except at y, even including the alternatives. For any fixed k each has k independent unit changes in a bounded private network.
+* At least \(\Omega(h/\ln^3(2h))\) disjoint true paths starting in P have length at least \(h^{1-\xi}/20\). The two claims need not use the same starts.
+
+To see this, work in a block of P attaining width w, by gluing smaller block decompositions at cut sites otherwise. Take h [robust terminals](expander_width_carrier.md#1-a-width-lower-test-always-gives-terminals) in that block. The block itself meets [the terminal support requirements](expander_terminal_trials.md#1-input-and-working-domains). Its order and circumference are at most \(h^a\), smaller than \(h^{3/2-\xi}\). Its terminals lose at most j after any deletion of \(j\le h/10\) sites in the stated majority sense. Thus one can work there without adding any long paths to the support.
+
+In the stabilizations of that test use X as ambient graph, so one original low site and the ambient short span suffice. A bounded divisor along a subsequence is excluded by the bounded divisor wave. This uses the fixed private test at just one k greater than that bound. The finite number of seed cycles is immaterial, since a single nonempty block grows for \(O(\ln(2n))\) rounds at the subpower generator scale, inside the allowed cost by polynomial h. No assumption \(p=O(h)\) is required once the divisor is bounded. At a divisor tending to infinity apply [the short activated fan](radial_terminal_fan.md#1-result-and-scales), taking one arm per indicated old link at the most frequent actual label, and separately the long-path result. The fan's starting positions lie in the tested block of P. The ambient generator bound gives its stated rank and price hypotheses at any polynomial h.
+
+For comparison only, if \(0<\xi<\delta/4\) for an [all-scale path exponent](radial_uniform_all.md#1-statement-and-order-convention) \(\delta\le1/4\), then the long-path branch forces
+\[
+           n\gtrsim h^{1+(1-\xi)/(1-\delta)}/\ln^3(2h).
+\]
+Consequently one also has
 \[
                   w(P)\ll_\xi 1+|P|^{1/a}+n^{1/(2+\delta/2)} .    \tag{3}
 \]
-
-Indeed suppose \(w=w(P)> 3n^{1/(2+\delta/2)}\), put \(h=\lfloor w/3\rfloor\), and suppose \(|P|\le h^a\). Work in a block of P attaining width w, by gluing smaller block decompositions at cut sites otherwise. Take h [robust terminals](expander_width_carrier.md#1-a-width-lower-test-always-gives-terminals) in that block. The block itself meets [the terminal support requirements](expander_terminal_trials.md#1-input-and-working-domains). Its order and circumference are at most \(h^a\), smaller than \(h^{3/2-\xi}\). Its terminals lose at most j after any deletion of \(j\le h/10\) sites in the stated majority sense. Thus one can work there without adding any long paths to the support.
-In the stabilizations of that test use X as ambient graph, so one original low site and the ambient short span suffice. A bounded divisor along a subsequence is excluded by the bounded divisor wave. This uses the fixed private test at just one k greater than that bound. The finite number of seed cycles is immaterial, since a single nonempty block grows for \(O(\ln(2n))\) rounds at the subpower generator scale, inside the allowed cost by polynomial h. No assumption \(p=O(h)\) is required once the divisor is bounded. At a divisor tending to infinity the long-path result yields
-\[
-                    n\gtrsim h^q/\ln^3(2h),
-\]
-contradicting \(n=O(h^{2+\delta/2})\). This proves (3). For hosts of higher order relative to h, (2) remains valid in its original form. In particular the [bounded ratio theorem](width_wave.md#1-the-comparison-to-be-proved) alone gives \(w(P)=o(|P|)\) whenever \(|P|\ge n^c\) for a fixed \(c>0\). A bounded ratio of support order to its width would give the same contradiction directly in a width-attaining block.
+This numerical comparison is redundant under [the stronger global width inputs](physical_terminal_growth.md#2-a-cheap-cut-gives-a-lower-witness). They already rule out that high ambient width. The transfer below uses the fan without any such threshold. The [bounded ratio theorem](width_wave.md#1-the-comparison-to-be-proved) alone gives \(w(P)=o(|P|)\) whenever \(|P|\ge n^c\) for a fixed \(c>0\). A bounded ratio of support order to its width would give the same contradiction directly in a width-attaining block.
 
 ## 4. A bound in actual low sites after removing the shared marks
 
@@ -73,17 +79,21 @@ edges. Adding the actual boundary incidences and all labels, we may select a sim
 
 For independent degree-at-least-four sites one has an elementary version with \(O(s(z_*+M))\) sites, where s is the short generator bound. In each selected U count the sites touching Y. A site seeing a high label is low in U by degree independence, and the other labels together have at most \(3|Y|\) incidences. Thus the total is at most \(z_*+3M\). Use the [inside forests](expander_cell_wave.md#1-an-inside-forest-for-all-substitutions) in these U, including each touching site even if its tree is trivial. Every requested pair of feet lies in the same tree because of its exterior connection. Adding Y gives the claimed support. In particular the estimate does not need a restriction on the number of components incident with one cell or label.
 
-Consequently when the right hand side of (3), evaluated at such a support order, has index j satisfying \(B_{\lceil j\rceil}=o(\alpha(H)m)\) including the constant factor of (3), a cover with \(|S|=o(\alpha(H)m)\) is impossible. One may instead use the simpler upper bound \(B_j\le jR\). These are **actual ordinary low sites after deletion**, counted without assuming that an omitted high label has a bounded number of incidences into one cell.
+If the support is small enough that \(M,z_*\le h^{1+o(1)}\) at \(h=\alpha(H)m\ge n^\beta\), fixed \(\beta>0\), \(R=n^{o(1)}\) and \(|S|\le h/32\), (2) forces \(w(P)\ge h^{1-o(1)}\), so §3 applies. These are **actual ordinary low sites after deletion**, counted without assuming that an omitted high label has a bounded number of incidences into one cell.
 
-## 5. Many genuine angular turns at a single simultaneous scale
+## 5. The fan or a simultaneous list of genuine angular turns
 
-Here is one application of (1)–(3) without any bound at all on \(z_*\). For fixed \(\beta>1/(2+\delta/2)\), suppose a sequence of parents satisfies
+Here is one application without any bound at all on \(z_*\). For fixed \(\beta>0\), suppose a sequence of parents satisfies
 \[
      h=\alpha(H)m\ge n^\beta,\qquad |S|\le h/32,\qquad
                        R\le n^{o(1)},\quad M\le h n^{o(1)} .
 \]
-Then for **every** fixed \(0<\lambda<a-1\), set \(D=\lfloor h^\lambda\rfloor\). The bound (1) is at most \(h^{1+\lambda+o(1)}\), so \(R\, w(P)=o(h)\) by (3). Formula (2) forces a vertex cover number of at least \(h/16\) in the bad-pair graph. Hence there are at least \(h/32\) such pairs with pairwise distinct end labels, by taking a maximal matching. One may keep at least \(h/(32R)\) of these pairs with witnesses in **different** cells, since at most R disjoint pairs use one cell.
-We strengthen this to **one common deletion** of polynomially smaller order than h, preserving the disjoint witnesses. The following construction simultaneously gives a second version in which each turn can instead be exposed by deleting a **connected** set of subpower order depending on that turn.
+For any fixed
+\[
+         0<\lambda<a-1,\qquad 0<\chi<1-\frac{1+\lambda}{a},
+              \qquad D=\lfloor h^\lambda\rfloor ,
+\]
+one of the two alternatives below must hold. In one there is a compact physical support of order at most \(h^{1+\lambda+o(1)}\) carrying the fan of §3 with parameter \(\gtrsim h^{1-\chi}/R\). In the other a single deletion of \(O(h^{1-\chi})\) labels exposes \(\Omega(h/R)\) disjoint angular geodesics, each of length at least \(cD/R\). There is no upper bound on n relative to h except polynomial dependence.
 
 ### One block and its actual hanging pieces
 
@@ -103,13 +113,14 @@ Let \(J_D\) retain a J edge exactly when it is an original label edge or it has 
 \[
                         w(J_D)\le R w(P').
 \]
-Every added interior site can be charged to the cell of its unique original U name, since all paths using that site stay in that one enlargement and have both labels in that original cell. Thus (3) gives \(w(J_D)=O(h^{1-\chi})\) for any fixed
+Every added interior site can be charged to the cell of its unique original U name, since all paths using that site stay in that one enlargement and have both labels in that original cell. If \(w(J_D)>h^{1-\chi}\), use the first alternative. Indeed \(w(P')>h^{1-\chi}/R\), and \(|P'|\le h^{1+\lambda+o(1)}\) by (1). For the parameter in §3 this gives \(|P'|\le \lfloor w(P')/3\rfloor^a\). In particular the number of short disjoint arms to one y is at least
 \[
-         0<\chi<\min\left(1-\frac{1+\lambda}{a},
-                            1-\frac1{\beta(2+\delta/2)}\right).
+                           \Omega\left(\frac{h^{1-\chi}}{R\ln^4(2h)}\right).
 \]
 
-Take \(t=\lfloor h/40\rfloor\) robust terminals in J by [the elementary width test](expander_width_carrier.md#1-a-width-lower-test-always-gives-terminals). A centroid bag \(Z_0\subseteq Y'\) in this decomposition of \(J_D\), with the terminals as weights, has order \(O(h^{1-\chi})\). Give each component of \(J_D-Z_0\) a different color, so each has at most \(t/2\) terminals. The edges of J crossing colors have a matching of order \(\Omega(h)\). Indeed deleting both ends of a maximal matching together with \(Z_0\) would otherwise cost at most \(t/10\), yet every remaining J component would be monochromatic. This contradicts retention in J.
+The fan center y lies in Y or outside V. Indeed every enlarged \(U^+\) contains at most \(D\binom R2\) sites of \(P'\). A center inside it can receive at most that many arms starting inside, and at most R more by the actual boundary. Other components of \(X[V-Y]\) have no sites of \(P'\), unless absorbed in one of those enlargements, and also have at most R contacts. If \(H=X\) and \(|S|=o(h^{1-\chi}/(R\ln^4(2h)))\), the center must even lie in \(Y\cup S\). Each arrival at y outside V visits V first, since any start outside V lies in an enlargement with boundary in \(Y'\) and y cannot belong to that same enlargement. If y were outside \(V\cup S\), the paths would need different sites of S.
+
+Otherwise \(w(J_D)\le h^{1-\chi}\). Take \(t=\lfloor h/40\rfloor\) robust terminals in J by [the elementary width test](expander_width_carrier.md#1-a-width-lower-test-always-gives-terminals). A centroid bag \(Z_0\subseteq Y'\) in this decomposition of \(J_D\), with the terminals as weights, has order \(O(h^{1-\chi})\). Give each component of \(J_D-Z_0\) a different color, so each has at most \(t/2\) terminals. The edges of J crossing colors have a matching of order \(\Omega(h)\). Indeed deleting both ends of a maximal matching together with \(Z_0\) would otherwise cost at most \(t/10\), yet every remaining J component would be monochromatic. This contradicts retention in J.
 
 Each matched crossing has a witnessing \(U^+\) with the two endpoints among \(A_U\). Keep just one crossing per original cell, still \(\Omega(h/R)\) witnesses. All of them have different \(U^+\). At each of these sets choose the color of one endpoint as left, all other colors as right. **Every** proper left-to-right price through this enlargement exceeds D. Otherwise the two colors would be joined in \(J_D-Z_0\). In particular this restriction is valid on the enlarged open set even when it is much larger than the original component.
 ## 6. Two kinds of actual punctured geodesics
@@ -142,7 +153,14 @@ In fact the [restart's disjoint neighborhoods](angle_restart.md#3-reopening-insi
 
 ## 7. Scope of the pressure bound
 
-For the exponent of [terminal-majority expansion](mass_terminals.md#2-lift-through-an-actual-block), the scale \(n^{1/(2+\eta)}\) is larger than \(n^{1/(2+\delta/2)}\) using the same underlying path exponent. The gain in (3) is on a compact support only. The incidence projection demonstrates what must pay when such a support fails. At smaller values of h the terminal bound in (3) need not suffice. More generally, in §§5–6 the width hypothesis after choosing the support can be imposed directly as \(B_{w(P')}=o(h)\), \(R=o(h)\), with \(|S|\le h/32\). Then the common deletion has order \(o(h)\), and the angle construction still applies when \(D/(sR)\to\infty\), using the actual order of that deletion in the degree estimate.
+Under §5 both alternatives give, with no restriction on degree in the name graph,
+\[
+         \max_{v\in X}\deg_X v
+                 \ge h^{\lambda+\chi-o(1)} .
+\]
+In the fan alternative the actual lower bound is \(h^{1-\chi-o(1)}\), larger since \(a<1+1/400\). In the other it follows from (4). Thus in the indicated mark regime at a polynomial parent bill some **actual** high vertex is necessary, even if a single high name could otherwise have arisen from the geometry of a cell. For each fixed \(\tau<1/400\) one can choose \(\xi,\lambda,\chi\) so that \(\lambda+\chi>\tau\), using the allowed terminal support parameters of §3. When \(V=V(X)\) this high vertex is a marked label in either case.
+
+More generally for the angular alternative alone one can impose \(B_{w(P')}=o(h)\), \(R=o(h)\) and \(|S|\le h/32\) directly. The common deletion then has order \(o(h)\), and the angle construction works when \(D/(sR)\to\infty\), using the actual order of that deletion in the degree estimate. Formula (3) is not used for the two alternatives at polynomial h. The earlier high-threshold application of (3) alone is redundant under the stronger global width comparison identified in §3.
 
 A [nested lower selection](nested_lower.md#1-physical-statement-and-the-returned-alternative) supplies the privacy assumptions on closed cells. It need not give the mark bounds of §5 or the needed expansion scale at every parent. In particular polynomially many genuine angular turns caused by a few high labels have not been excluded. These arguments do not establish an absolute vertex ceiling.
 [Finite checks](expander_port_pressure_check.py) and [receipt](expander_port_pressure_check.txt) test 152 enlargements, 367 block groups, 518 required pairs, the bag projection at every tested cut, and angular witnesses after both kinds of deletion. Dyadic exclusion and the asymptotic inputs are separate mathematical steps.

@@ -1,0 +1,2 @@
+PASS  ordered intervals, shared destinations, actual route prices
+families=50548  replacements=89221  recycled=1472  access=2160

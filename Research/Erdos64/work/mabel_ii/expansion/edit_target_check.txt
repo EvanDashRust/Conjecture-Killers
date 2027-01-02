@@ -1,0 +1,4 @@
+changing-ratio steps 113363
+intact-window counts 427
+strict survival margins 2871
+total insertion controls 884

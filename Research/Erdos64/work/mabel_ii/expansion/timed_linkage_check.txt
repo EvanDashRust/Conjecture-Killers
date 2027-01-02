@@ -1,0 +1,9 @@
+loop changes 2645
+minimal arc covers 400
+minimum-cost ranks 729
+positive delays 1310
+single physical lifts with selected options 47132
+straddling sites 5151
+threshold and energy tests 3000
+two-way swaps 2532
+width and fan exponent checks 5742

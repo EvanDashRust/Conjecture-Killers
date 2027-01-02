@@ -1,0 +1,2 @@
+individual paths, swaps, loop changes 765 2247 1924
+short boundary gates 51240

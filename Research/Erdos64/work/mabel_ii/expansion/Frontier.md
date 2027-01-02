@@ -4,6 +4,20 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## Polynomial width forces high physical degree
+
+For a 2-connected physical minimum X of order n, under the numerical and local inputs below and **without any degree assumption**, put \(w=1+\operatorname{tw}(X)\). The new result is
+\[
+                  \boxed{w\le(1+\Delta(X))^6 n^{o(1)}} .
+\]
+At \(w\ge n^\beta\) for fixed \(\beta>0\), [two-end renewal](expander_double_renewal.md#4-return-and-consequences) gives a stronger alternative for every fixed \(0<\lambda<1/2,\ 0<\tau<\lambda/3\). Either one actual site receives \(\gtrsim w/\ln^3(2w)\) private short adjustable approaches, or sites of degree at least \(w^\tau\) receive at least \(w^{1+\lambda-o(1)}\) such approaches in total with distinct final neighbors. The latter receivers have duration at least \(w^\tau\) in a minimum-cost linkage. At the edge tie-break all but possibly one of the paid neighbors are cubic. Paths ending together are separate possibilities. The width and expansion estimates transfer across an articulation using the actual minimum lobes.
+
+The [linkage argument](timed_linkage.md) uses time intervals on a genuine minimum family. At subpower maximum degree any two disjoint terminal sets at subpower cross distances admitting p disjoint paths can be joined by a fixed fraction of p in disjoint paths of subpower length. At unrestricted degree [long gates](expander_timed_gates.md) account for the obstruction. [The probability calculation](timed_completion.md) uses only one final trajectory on a physical cycle. [Adaptive shortening](edit_target.md) permits active windows at any exponent below one third of the cycle exponent. Keeping [the actual matching paths](expander_wired_support.md) and renewing both endpoints makes the other side work for any matching length exponent below one half.
+
+For every subgraph F, \(\alpha(F)|F|\le8w\). The [localized version](timed_inside.md) bounds its bag size by \((1+b+(1+\Delta(F))^6)n^{o(1)}\) at b genuine missing-star sites. At subpower maximum degree the host expansion is at most \(n^{-1+o(1)}\), compatible with the elementary lower rate of order \(1/n\). [The lower dichotomy](timed_descent.md) lets the nested order-exponent gap approach zero in that case, but at an expansion exponent approaching **one**. The unrestricted sub-half target and absolute ceiling remain open.
+
+The [short-passage application](expander_port_pressure.md) now uses either a high fan or a small common puncture at every polynomial parent bill in its mark regime. Its former sufficient high-width threshold alone was already excluded under stronger global width inputs. At a long angle there are [tests on small connected supports](radial_angle_compact.md), [further restarts](radial_angle_support.md), and [a restriction on three light incidences](radial_light_star.md). [A narrow ordinary opening](shared_rank_arms.md) requires many short activated arms to internal high vertices.
+
 ## Overlapping cells and a finite descent at a long turn
 
 Three tests now handle different parts of the overlap problem.

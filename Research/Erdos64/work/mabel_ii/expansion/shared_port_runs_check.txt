@@ -1,0 +1,3 @@
+Open-core tests 1335
+Cyclic charges 4989
+Admissible lists and disjoint packings 1608 179

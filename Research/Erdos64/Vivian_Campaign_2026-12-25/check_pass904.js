@@ -1,0 +1,6 @@
+"use strict";const ck=(x,m)=>{if(!x)throw Error(m||"check")};const uniq=a=>[...new Set(a)].sort((x,y)=>x-y);const sum=(a,b)=>uniq(a.flatMap(x=>b.map(y=>x+y)));
+let cases=0,checks=0;
+for(let K=3;K<=10;K++)for(let seed=0;seed<5;seed++){let n=4*K+5,menus=[],offers=[];for(let i=0;i<n;i++){let P=Array.from({length:2},(_,a)=>Array.from({length:2},(_,b)=>uniq([1+((i+seed+a+2*b)%K),1+((i*3+seed*5+a*7+b*11)%K)])));if(i%2===1&&offers.length<2*K){let a=(i+seed)%2,b=(i+seed+1)%2,d=1+((i+seed)%(K-1));P[a][b]=uniq(P[a][b].concat([d,d+1]));offers.push({i,a,b,d})}menus.push(P)}
+function dp(f,t,fix){let s=[[0],[]];if(f)s=[[],[0]];for(let i=0;i<n;i++){let z=[[],[]];for(let a=0;a<2;a++)for(let b=0;b<2;b++){let P=menus[i][a][b];if(fix&&fix.has(i)){let o=fix.get(i);if(a!==o.a||b!==o.b)continue;P=[o.d,o.d+1]}z[b]=uniq(z[b].concat(sum(s[a],P)))}s=z}return s[t]}
+let fixed=new Map(offers.map(o=>[o.i,o]));for(let f=0;f<2;f++)for(let t=0;t<2;t++){let A=dp(f,t,null),B=dp(f,t,fixed);ck(B.length);ck(B.at(-1)-B[0]+1===B.length,"not full");let k=offers.length;ck(B[0]-A[0]<=3*K*k&&A.at(-1)-B.at(-1)<=3*K*k);checks+=B.length;cases++}}
+console.log(JSON.stringify({cases,checks,status:"PASS",scope:"actual finite menu fixed-unit lane interval and extrema costs; graph-level hypothesis supplied separately"}));

@@ -1,0 +1,1 @@
+{"cases":40,"cycleChecks":490,"local":50,"nonlocal":440,"shortExcluded":440,"parityPartitions":16312,"status":"PASS","scope":"physical repair matching controls and parity partitions; not dyadic-free minimum evidence"}

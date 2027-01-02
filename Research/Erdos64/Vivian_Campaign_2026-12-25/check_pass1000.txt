@@ -1,0 +1,3 @@
+Bounded reset traces 48; exact steps 192000; initial-safe window tests 191810
+Reflected-stop arithmetic checks 556
+All finite arithmetic controls passed; analytic inputs not certified.

@@ -2,7 +2,7 @@
 
 Branch `research/erdos64-euclid-straitjacket`. Work only in this directory. Latest audited baseline and subsequent reads in [DependencyMap](DependencyMap.md). Refresh all seven remote refs without changing any collaborator's branch.
 
-**First read.** [PowerMesh §§1, 5 and 7](PowerMesh.md), with [TwoRails §§2–4](TwoRails.md) and [LogMesh §§2 and 6](LogMesh.md). A first contact advancing on both axes lets one star settle both inward offers. The two-rail proof uses no aggregate protected windows once T is fixed. Now test the physical matching of adjustable offers at Mabel f1e9df06. The price theorem alone does not force one unit of change.
+**First read.** [ActiveExit §§3–5](ActiveExit.md) and [Activation §§3, 5, 7–9](Activation.md). The rank argument fixes actual destinations. The capacity test controls opposing positions through a fixed tower of resolutions. Verify every step against Mabel f1e9df06. Remaining issue is growth of k or using a preserved interval at different scales. [PowerMesh §§1, 5 and 7](PowerMesh.md) gives power control of the price gaps under the original metric bound. A gap bound alone does not provide unit adjustments.
 
 1. Read [the first finite pass](FoldCompression.md) and [the 16-site control](positive_bank.json). Reproduce with `python -B verify.py` after installing requirements.
 2. Search a binary selection with `python -B fold.py INSTANCE.json`. Reuse true contact names in that test. For an independent comparison read [InjectiveClosures](InjectiveClosures.md) and [ScaleModels](ScaleModels.md). The six-color quotient eliminates a separated-scale family despite obstruction to all selected binary folds. The whole example still has ordinary degree losses.

@@ -1,0 +1,5 @@
+comparisons 76603
+concentration 14720
+instances 39366
+mixed 9792
+tight_positive 33744

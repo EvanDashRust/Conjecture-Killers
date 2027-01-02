@@ -1,0 +1,6 @@
+partially used mate control [20, 21, 22]
+absent 284
+initial_paths 284
+retained 254
+reversed 337
+variations 4304

@@ -58,5 +58,10 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | PowerMesh | U | Euclid PowerMesh §§1–6 | growing holes, high T |
 | PowerBank | F | Euclid PowerMesh §7 | smaller bank or low price |
 | PowerControls | V | Euclid check_power_mesh | no inference on unknown metric thresholds |
+| ActiveRank | F | M shared_anchor_matching §§1–4 and shared_anchor_rank §§1–3 at f1e9df06 | common actual exit vertices |
+| ActiveExit | F | Euclid ActiveExit §§3–5 | site used partially on the opposite box |
+| SparseAccess | C | M shared_anchor_local §§1–3 and activation_parity §2, f1e9df06 | no physical lifting of access paths assumed |
+| Activation | C | Euclid Activation §§1–9 | does not locate an exact integer or growing k |
+| ActivationTests | V | Euclid check_capacity and check_activation | no position-access test of a minimum |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

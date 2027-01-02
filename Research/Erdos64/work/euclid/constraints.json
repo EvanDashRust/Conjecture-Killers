@@ -583,5 +583,70 @@
     "selection": "reservations tested against later cuts",
     "simultaneity": "all surviving cells checked",
     "escape": "no inference on unknown metric thresholds"
+  },
+  {
+    "id": "ActiveRank",
+    "source": "M shared_anchor_matching §§1–4 and shared_anchor_rank §§1–3 at f1e9df06",
+    "class": "F",
+    "object": "denied adjustable band, private matching in two short bins",
+    "statement": "Ordinary links through 2d move at most 3 matched ranks within one rail and 2 across rails. Matching open supports have off-P distance above 20d.",
+    "hypotheses_order": "Ordered true path, d=ηm/100, entire private two-contact networks, full choices at price ≤R≤d/100, closed matching disjoint, no allowed near-band adjustment",
+    "constants": "explicit",
+    "incidences": "real working graph and full private networks",
+    "selection": "one variable arm kept",
+    "simultaneity": "within each fixed matching",
+    "escape": "common actual exit vertices"
+  },
+  {
+    "id": "ActiveExit",
+    "source": "Euclid ActiveExit §§3–5",
+    "class": "F",
+    "object": "crossed active matching in two small boxes with ambient bound T",
+    "statement": "Every block of 1000T ranks has an exit. For t/T large a direction with Ωη(t/T) disjoint reservations leads to one of a bounded physical list of destinations.",
+    "hypotheses_order": "ActiveRank, 100T≤R, both boxes avoided by crossing tips, crossing price≤10R, ordinary, edge or two-contact opening",
+    "constants": "explicit block size, finite direction list",
+    "incidences": "original X including exterior on geodesic test",
+    "selection": "either rail can supply a start and four rungs on each side",
+    "simultaneity": "common destination list over all queries for a bin pair",
+    "escape": "site used partially on the opposite box"
+  },
+  {
+    "id": "SparseAccess",
+    "source": "M shared_anchor_local §§1–3 and activation_parity §2, f1e9df06",
+    "class": "C",
+    "object": "actual position graph through R, sites Z blocked only off P",
+    "statement": "For I missing all active starts and ends, size ≤ A(1+z+τ_s+R|Z|+|∂I|). Gives linear bounded-step access from every fixed fraction when errors sublinear.",
+    "hypotheses_order": "Strict numerical one-defect host and all original incidences at ordinary sites. Fixed k,η and no near activation. M finite_private and frontier wave premises, R sufficiently large C_k s ln(2n).",
+    "constants": "uniform fixed coefficients, upstream guards",
+    "incidences": "full ordinary area and original rank",
+    "selection": "Menger paths disjoint in positions",
+    "simultaneity": "all sets Z with sublinear cost individually",
+    "escape": "no physical lifting of access paths assumed"
+  },
+  {
+    "id": "Activation",
+    "source": "Euclid Activation §§1–9",
+    "class": "C",
+    "object": "actual long simple path in original physical host",
+    "statement": "For every fixed k and η a legal path with all k private unit changes lies in [m−ηm,m+ηm].",
+    "hypotheses_order": "Assume ActiveExit graph conventions, T and R subpower in m, and uniform position access under denial after blocking at most sqrt(m) off-P sites. Fix access constants before all exponents.",
+    "constants": "asymptotic, many fixed scale choices",
+    "incidences": "requires access for the true ordinary sites",
+    "selection": "one assignment and one protected turn",
+    "simultaneity": "separate path per price, all changes within it simultaneous",
+    "escape": "does not locate an exact integer or growing k"
+  },
+  {
+    "id": "ActivationTests",
+    "source": "Euclid check_capacity and check_activation",
+    "class": "V",
+    "object": "capacitated incidence systems and actual changed paths",
+    "statement": "76603 cover comparisons, 4304 lifts with k=3 and one invalid partial control",
+    "hypotheses_order": "3×3 coarse/fine arrays at two capacities, seeded path systems with a two-contact network on each rung",
+    "constants": "finite",
+    "incidences": "physical links for lifts only",
+    "selection": "one reserved exit at a time",
+    "simultaneity": "every prescribed choice tested in each selected lift",
+    "escape": "no position-access test of a minimum"
   }
 ]

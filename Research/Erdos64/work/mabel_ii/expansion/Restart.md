@@ -4,6 +4,18 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## Price deficit from one quarter
+
+Read [the quantitative transfer](quarter_loss.md) and [its checks](quarter_loss_check.txt) after the four-link argument. Only the number of **marked visits** bounds the powers in the cut and cover counts. The path from one gate to another in the remaining component can replace the whole spare, since the two primary approaches are already fixed. At two high centers one can instead use just three disjoint paths between their neighbor sets to contradict the price bound, even if a deleted site itself is a gate.
+
+Recent independent comparisons are [Vivian 1007–1010](https://github.com/EvanDashRust/Conjecture-Killers/tree/8f2d00a06/Research/Erdos64/Vivian_Campaign_2026-12-25) and [Euclid through fa621b4cd](https://github.com/EvanDashRust/Conjecture-Killers/tree/fa621b4cd/Research/Erdos64/work/euclid). Neither is needed by the marker argument. A large common interval for free endpoint pairs in a binary family does not by itself provide the required closing path.
+
+## Latest marker threshold
+
+Start with [the price-ratio count](marked_cost_only.md), [its controls](marked_cost_only_check.txt), [four genuine designations](marker_four.md) and [the graph tests](marker_four_check.txt). The graph-only count uses the nonzero-path transversal and restores a real mark on each continued entrance. The four-link result adds the strict two-low-site test on the marker-free opening. This is where one can remove all common receiving labels and still obtain two disjoint approaches.
+
+The endpoint above one quarter now replaces the earlier one-third restriction at genuine strict openings. The sharp examples use two different choices of marker on the same graph. The ring marker meets the two-low-site test and shows why a further step needs physical input. The remaining problem includes bounding an individual high star with connected outer contacts. Its two-center cut is an unweighted consequence of an actual cost inequality. Pay every excursion explicitly before making a physical cycle claim.
+
 ## Start with the marker, the real degree cost and the surviving order question
 
 1. [A constant cover of all designations](anchored_three_cover.md) uses [the topological two-name argument](rooted_layer.md#4-a-two-terminal-reduction-with-no-unlicensed-internal-color-visit). In a graph with the required component bound, four marked positions together with the marker are already too much to hope for from topology alone. Both negative families and the positive moves have [finite controls](anchored_three_cover_check.txt). The marker is an actual edge of the topological theorem and may be formal at a price application. Open it before pricing.

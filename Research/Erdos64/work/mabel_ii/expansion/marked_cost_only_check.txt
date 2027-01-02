@@ -1,0 +1,9 @@
+bridges 539
+component calls 1600
+cycle cuts 627
+earlier uncharged sites 367
+four independent passages 204
+marked gates 1394
+marked hung sides 228
+verified covers 843
+OK

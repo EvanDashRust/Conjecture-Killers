@@ -4,6 +4,26 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## Matching size and the loss below one quarter
+
+[The new estimate](quarter_loss.md) bounds the minimum vertex cover \(\tau\) of the slots at maximum at least t in a strict rigid opening of actual through maximum p. With \(d=(p-4t)_+\) one has
+\[
+       \ln(2+\tau)\ll\min\{1+d,\ \sqrt{1+d}+\ln^6(3+\ln(2p))\}.
+\]
+Hence at \(t\ge p/4-o(\ln^2 p)\) a polynomial number of slots requires almost the full count exponent at a single center. A matching of fixed positive power size requires a squared-logarithm deficit from one quarter. The [half-price test](rooted_layer.md) has the corresponding estimate for the **entire count** with \(p-2t\) instead. Neither test bounds repeated use of a single center independently of the price.
+
+For comparison, [Euclid's two-branch calculation](https://github.com/EvanDashRust/Conjecture-Killers/blob/fa621b4cd/Research/Erdos64/work/euclid/TwoBranchLength.md) improves the coefficient of the squared-logarithm free-path lower bound to \(2+\eta\) in base two on its extra uniform inputs. Its [common intervals](https://github.com/EvanDashRust/Conjecture-Killers/blob/fa621b4cd/Research/Erdos64/work/euclid/CommonArmIntervals.md) run on free paths. A disjoint closing return through the same support remains a separate requirement. The stronger coefficient is not used for the finite marker or matching bounds.
+
+## Four with the marker, and separation of different expensive centers
+
+The strict order test improves the topological three-link threshold below. In a genuine rigid opening every nonempty subgraph with at least two sites has at least two vertices of degree at most two, by lifting a putative violation and pruning a possible leaf. On this additional hypothesis [the four-link theorem](marker_four.md) gives a single terminal path through four whole designated slots whenever their vertex cover exceeds the explicit constant in its (1). There is a sharp example against raising four to five under that graph hypothesis alone.
+
+Thus **all slots with maximum strictly above \(p/4\)** in an opening of true maximum p are covered by a bounded number of actual vertices. [Two-site separation](marker_four.md#6-a-separation-of-the-marked-neighbors-at-any-two-centers) also holds for the r- and s-neighbors of different nonmarker centers after removing those centers and the marker, whenever \(2r+2s>p\). [One bounded cut](marker_four.md#7-a-single-active-center-per-remaining-region) now leaves only one active center per component for the common quarter threshold. An unbounded layer there requires a positive fraction of its links at one center and with their other ends in a single connected component. The cover constant is enormous and is not a bound on the number of links.
+
+At **every fixed positive ratio** \(t/p\), [the marked-link count](marked_cost_only.md) forces either a polynomial-size star of the designated links or polynomially many internally disjoint paths between the same two actual labels, each carrying two such links. The power is relative to the number of designations, with constants fixed by the ratio alone. The proof charges only marked path visits in the recursive step. Each two of the latter paths support one true cycle with four independent choices. Joining more than two paths at the same labels would repeat vertices.
+
+These narrow the count obstruction in [the finite inequality](fork_rank.md#6-unrestricted-reduction-at-the-numerical-minimum). They do not bound the degree at a single active center or exclude a large family in the lower price ranges. The lower expansion and free-path rates are unchanged.
+
 ## Three adjustable links with a fixed marker, and the rooted loss estimate
 
 **A new finite dichotomy at any single rigid opening.** In a simple 3-connected T with a prescribed edge e whose two ends are trivalent and \(c(T-Z)\le 2|Z|+2\) for nonempty Z, either some one e-cycle uses at least three designated links, or all the designations are covered by at most \(10^{11}\) vertices. [Proof and sharpness](anchored_three_cover.md). The topology cannot force four even for an unbounded matching and a 2-degenerate opening. In a strict ordinary opening the component hypothesis holds. At true maximum p, all links of maximum above \(p/3\) therefore meet a bounded set of actual centers. An e-cycle here gives a single **terminal passage** after opening e. Closure still needs a genuine exterior.

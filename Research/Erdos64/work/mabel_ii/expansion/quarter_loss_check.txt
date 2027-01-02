@@ -1,0 +1,7 @@
+depth tests 1073
+local replacement 0 305
+local replacement 1 529
+local replacement 2 673
+simple turn systems 38160
+spare replacements 878
+OK

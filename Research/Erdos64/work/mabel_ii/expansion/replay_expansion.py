@@ -116,7 +116,9 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "whole_pole_charge_check","expander_gate_three_check",
       "retained_sites_check",
       "rooted_layer_check",
-      "anchored_three_cover_check"]
+      "anchored_three_cover_check",
+      "marked_cost_only_check","marker_four_check",
+      "quarter_loss_check"]
 
 
 def run(script):

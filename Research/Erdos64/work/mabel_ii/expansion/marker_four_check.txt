@@ -1,0 +1,10 @@
+exact (H) tests 1251
+four available 5825
+loss and pruning systems 2000
+ring marker routes 14709
+separators 164
+suffix splices 110
+three singleton paths 38
+trapped many-neighbor pairs 30
+two marker choices 8
+OK

@@ -1,0 +1,1 @@
+{"table":{"p":[[4,5],[2,6,7]],"c":[[2,6,7],[4,5]],"w":[[3],[3]]},"legCases":42,"nearHubCases":2,"flanks":26,"routeChecks":54}

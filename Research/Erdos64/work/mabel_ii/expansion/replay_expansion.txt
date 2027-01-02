@@ -434,6 +434,7 @@ marked_cost_only_check PASS
 marker_four_check PASS
 quarter_loss_check PASS
 serial_pressure_check PASS
+spread_obstruction_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 438 failed 0
+Replays 439 failed 0

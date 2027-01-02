@@ -1,0 +1,6 @@
+corrections incurred 1322
+single correction inequalities 7855
+small terms 107036
+truncation thresholds 39
+whole chain invoices 2200
+OK

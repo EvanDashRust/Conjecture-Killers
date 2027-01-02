@@ -4,6 +4,19 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## A necessary failure at the physical circumference scale
+
+Use the bivalent minimum at N and all the guarded inputs in [the spread obstruction](spread_obstruction.md). At each fixed \(0<\epsilon<1\), a sufficiently large such graph requires a genuine raw of maximum p at least a fixed positive fraction of its **physical circumference**. The raw has signed interval excess below \(\epsilon p/2\), and every simultaneously adjustable list of proper raw descendants, including all serial terms down to a unit of variation, has
+\[
+           2\sum_i(\max A_i-\min A_i)
+                    -\max_i(\max A_i-\min A_i)<(1+\epsilon)p.
+\]
+The omitted fixed cost must be the cost of an actual supporting route. The proof uses only one equal-diameter correction in the sumset calculation, independently of list size. The [ring comparison](spread_obstruction.md#4-at-the-scale-of-the-actual-physical-circumference) specifies the fraction and the additional comparison inputs.
+
+At this selected occurrence, when rigid, [the one-third and one-seventh restrictions](spread_obstruction.md#6-whole-slots-at-the-selected-witness) now apply to **whole slot maxima** with arbitrary fixed positive slack, without a rank hypothesis. In particular above the one-seventh threshold the remaining large slots in any one component off a bounded cut belong to a single actual center. The earlier one-quarter result still applies at every strict rigid opening.
+
+For a ceiling it suffices to reverse the displayed inequality by a fixed margin on every possible witness in the stated price range. No such reverse bound is proved. A large bare contribution, a dominant child, and a parallel witness remain possible. This is a price criterion at the unrestricted physical minimum, not a polynomial expansion lower bound or an evaluated ceiling.
+
 ## Bounded depth for simultaneous price choices
 
 [The new integer inequality](serial_pressure.md) allows unequal menus and an arbitrary number of summands. At a genuine through selection in an ordinary body of maximum p, let S be the sum of the true maxima of the independent raw terms and M the largest of those maxima. At every step require \(2S-M\ge(1+\epsilon)p\) for a fixed \(\epsilon>0\). Repetition through a fixed number of levels with large raw maxima forces a terminal interval of width above half the maximum, hence positive proportional signed excess. On the cited uniform inputs a further initial step with one macroscopic child is then impossible by a real short return.

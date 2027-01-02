@@ -4,6 +4,12 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## Start with the selected spread failure
+
+Read [the all-size spread restriction](spread_obstruction.md), [its control](spread_obstruction_check.txt) and [the integer inequality](serial_pressure.md). The iteration is at a fixed \(\epsilon\). In the truncation use all small terms together, then lift the resulting interval, or retain enough large terms to continue. Keep the selected price fraction \(\delta\tau\) relative to physical circumference via the actual bivalent ring. The extra E comparison and the passage to whole slots use the guarded short exterior separately. The no-bivalent alternative is separate.
+
+A priority test is to force sufficient total spread on a single terminal template of the selected witness, permitting cuts at different depths. If one expands the unique large child, preserve all the other terms on the same route. A comparison with only a large logical skeleton somewhere else does not discharge this test.
+
 ## New price and rank test
 
 Read [the depth test](serial_pressure.md) and [the arithmetic receipt](serial_pressure_check.txt). First add the interval lengths on odd and even **disjoint** pairs separately, then telescope the imbalance term in integer addition. The parent width pays only once for these pair tests. Keep the numerical \(\rho\) hypotheses and the graph-theoretic thresholds distinct. All the first \(m+l+1\) layers give an interval at the root. An additional exterior argument is needed for a cycle. The price of an individual raw inside a large slot must be established before using the rank coloring.

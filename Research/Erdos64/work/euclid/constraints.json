@@ -2637,5 +2637,18 @@
     "selection": "Split at all original visits, individual old arm per test",
     "simultaneity": "All old site pairs, no degree assumption on the extension",
     "escape": "Short-range completion still possible in this test"
+  },
+  {
+    "id": "LongRepairs",
+    "source": "LongRepairs §§1–3",
+    "class": "U",
+    "object": "Arbitrary dyadic-free supergraph of FullPhase in which every old site reaches degree three",
+    "statement": "Ω(n) different old bivalents need a fresh neighbor or a new incidence to an old vertex at original distance greater than b/4096",
+    "hypotheses_order": "w→∞, original edges retained",
+    "constants": "Absolute constant, physical chord bound w/16",
+    "incidences": "Internal stars counted site by site",
+    "selection": "Old first leaf and complementary price interval on a different leaf",
+    "simultaneity": "Disjoint shortenings realized on a single genuine cycle",
+    "escape": "Long chords within bounded tree neighborhoods remain"
   }
 ]

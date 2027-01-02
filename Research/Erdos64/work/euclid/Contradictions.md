@@ -114,3 +114,7 @@ On the guarded assumptions of [TrappedProduct](TrappedProduct.md), no x,y path a
 ## Repairs of the explicit all-level example
 
 [PhaseRepair](PhaseRepair.md) excludes a dyadic-free induced extension to minimum degree three by \(n^{1-\epsilon}\) new vertices at any fixed positive \(\epsilon\) for sufficiently large members. The proof uses an interval of actual path lengths in the old graph. Allowing new edges between old vertices changes the problem.
+
+## Short old-site repairs
+
+LongRepairs excludes old-site repair of FullPhase by chords of original length through b/4096 even with a sublinear number of exceptional chords. It also excludes repairing only within the hexagons, by the exact square test.

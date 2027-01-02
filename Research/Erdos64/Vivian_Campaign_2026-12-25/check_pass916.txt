@@ -1,0 +1,3 @@
+debt/damage/translation checks 225 34768 225 common interval checks 333
+actual access fixtures 42 unblocked cycles 504 blocked by internal label 126
+PASS: finite integer and actual route controls; no true-minimum graph sampled.

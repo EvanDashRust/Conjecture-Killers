@@ -218,5 +218,6 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | RepairLocality | U | RepairLocality §§1–3 | Short-range completion still possible in this test |
 | LongRepairs | U | LongRepairs §§1–3 | Long chords within bounded tree neighborhoods remain |
 | OwnerOrders | U | OwnerOrders §§1–3 | Chords count as owners, rectangle-free abstract examples saturate |
+| PairedRectangles | F | OwnerOrders §4 | No such obstruction without rectangles |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

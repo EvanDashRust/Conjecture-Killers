@@ -118,3 +118,5 @@ On the guarded assumptions of [TrappedProduct](TrappedProduct.md), no x,y path a
 ## Short old-site repairs
 
 LongRepairs excludes old-site repair of FullPhase by chords of original length through b/4096 even with a sublinear number of exceptional chords. It also excludes repairing only within the hexagons, by the exact square test.
+
+[OwnerOrders §4](OwnerOrders.md#4-two-failing-rectangles-can-force-a-successful-reconnection) forbids two rectangles on disjoint physical names in the cyclic pattern AABBAABB, even when both single switches separately fail. The proof permits no repeated owner across the two simultaneous ear systems.

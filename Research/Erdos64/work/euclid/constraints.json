@@ -2663,5 +2663,18 @@
     "selection": "Any assignment including overlapping left and right names",
     "simultaneity": "One actual ear per owner in each switch",
     "escape": "Chords count as owners, rectangle-free abstract examples saturate"
+  },
+  {
+    "id": "PairedRectangles",
+    "source": "OwnerOrders §4",
+    "class": "F",
+    "object": "Eight disjoint route units and two owner rectangles on eight distinct names",
+    "statement": "Cyclic AABBAABB is impossible. In four consecutive windows a rectangle on alternate windows covers every rectangle on the other two by its four names",
+    "hypotheses_order": "Same real maximizing route as V1015, no 4 or 8 cycle",
+    "constants": "256 universal cases in 4480 order choices",
+    "incidences": "Eight genuine independent ears",
+    "selection": "One actual passage per owner",
+    "simultaneity": "Both individual switches may fail, joint switch succeeds",
+    "escape": "No such obstruction without rectangles"
   }
 ]

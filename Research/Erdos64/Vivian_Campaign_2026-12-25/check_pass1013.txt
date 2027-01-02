@@ -1,0 +1,7 @@
+{
+  "graphs": 1024,
+  "bodyCases": 102400,
+  "negativeMissingIncidenceCases": 76800,
+  "treeCases": 1984,
+  "pairChecks": 15744
+}

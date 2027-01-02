@@ -33,3 +33,9 @@ The three revisions were fetched separately. A file on a different branch need n
 ## Interpreting asymptotic tests
 
 A conditional contradiction on arbitrary large candidates abbreviates uniform inequalities or an extraction in a finite-test class, with constants chosen before the order. There is only one actual minimum order for the original problem if a counterexample exists. A vacuous sequence at that fixed order cannot justify an absolute bound. In particular a geometric premise must itself have uniform witnesses or a stated rate. A proof that \(u\to\infty\) suffices needs a guaranteed choice of u growing with the candidate, or a finite threshold on u attainable past a uniform cutoff. The bounds here do not change a fixed finite comparison into an unconditional resolution.
+
+## First refresh
+
+* [V through 843](https://github.com/EvanDashRust/Conjecture-Killers/tree/200ff6cb09ca493c675586fdc1d094371de17548/Research/Erdos64/Vivian_Campaign_2026-12-25). V841 treats complete inversion components and updates the arithmetic controls. V842–843 give low-witness protection, repeated hub projections and the repeated fan-word obstruction. None asserts BC-STRONG.
+* [M at f0461c2](https://github.com/EvanDashRust/Conjecture-Killers/tree/f0461c2905b7ec0d24708909d65f00f0ccace195/Research/Erdos64/work/mabel_ii/expansion). New short-cycle relation, two adjustable sides, and the incidence forest with proper prices. The auxiliary adjacency relation does not preserve physical expansion. See [the update](MabelIntegration.md#short-cycle-update) for a balanced-only transfer.
+* [The separator closure](SeparatorClosure.md) uses an extra boundary-name estimate. Its two versions keep the incidence and bin hypotheses. [The cut counts](CutAccounting.md) are combinatorial except for the conditional rates in §5 and the explicit restriction to an actual minimum in §6.

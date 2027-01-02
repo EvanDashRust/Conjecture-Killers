@@ -46,3 +46,22 @@ The [nested examples](Obstructions.md#4-even-two-sided-polynomial-growth-and-a-l
 ## Real terminal pairs
 
 M/radial_same_pair.md gives \(p_{xy}\ge2d_{xy}-8-3z\) at **some** proper label pair. It uses lengths, not a full interval. M/label_signed.md §5 under its additional guarded inputs gives a full interval of excess at least \(\gamma d_{xy}-\epsilon p_{xy}-J_\epsilon(1+z)\) at one actual pair. On disjoint open components with a common exterior label set, nonnegative offers form a forest including exclusion of parallel pairs. A single component cannot be reused on that circuit. This is useful at a separator with many components, but a single connected child of unbounded detour ratio remains possible. V841 now records that the broadened two-receiver numerical example fails the newer eligible comparison. The single-receiver window example survives the listed scalar tests. Neither numerical outcome decides physical realizability.
+
+## Short-cycle update
+
+This uses M at [f0461c2](https://github.com/EvanDashRust/Conjecture-Killers/tree/f0461c2905b7ec0d24708909d65f00f0ccace195/Research/Erdos64/work/mabel_ii/expansion), files cycle_neighborhood.md, cycle_reach.md and double_tree.md. Take the exact path, generator and quotient hypotheses there. At \(R=\lceil n^r\rceil\), \(1/q<r<1\), put
+\[
+        q=1+1/(1-\delta),\quad \rho=\delta q/(q+1-\delta),
+        \quad g(r)=r+\rho((1+1/q)r-1/q).
+\]
+For any \(\xi<\min(1,g(r))\) the relation of lying on a common physical cycle of length at most R has vertex connectivity at least \(n^\xi\) eventually. For \(g(r)>1\) the proof of §2 there actually gives completeness at sufficiently large n. A missing pair would be a separation with both sides singletons and would require more than n intervening sites.
+
+**It suffices to control load at one most economical balanced physical separation.** Take \(G=H\), \(n=N\), and \(S\) attaining \(\sigma(H)\). If \(|S|\ge n/8\) the balanced theorem already applies at large n. Otherwise group the components of \(H-S\) into two nonadjacent sides A,B with \(|A|\ge n/4\), \(|A|\le n/2\), \(|B|\ge3n/8\). Fix \(1/2<\xi<\min(1,g(r))\). Unless \(|S|\ge n^\xi/2\), the bipartite cycle relation between A and B has a matching of at least \(n^\xi/2\) pairs. Indeed a smaller cover plus S would disconnect that relation on H while leaving both sides nonempty. Either arc of each realizing cycle crosses S. If just a constant fraction of this matching can be assigned first S sites with load \(O(n^\theta)\), for **one** minimizing S and grouping and \(\theta<\xi-1/2\), then
+\[
+                  \sigma(H)\gtrsim n^{\xi-\theta}.
+\]
+Choose \(1-\xi+\theta<b<1/2\) (positive) and apply [Corollary 5](BridgeTheorems.md#5-a-single-balanced-cut-price-is-equivalent-to-the-primary-target) and E. This relaxes the scope of the all-sets first-exit test. It needs no T or T+ estimate. At \(r=1/2-\delta/16\) one can take \(\xi=1/2+\delta/16\) directly from M. Increasing r allows a larger exponent for load at the cost of longer cycles. In the complete regime take a linear matching and any \(\theta<1/2\). Even a fixed positive fraction of all the needed pairs is not a claim of disjoint cycles.
+
+A separator load test formulated only at the selected S must also confront the elementary converse. If \(\sigma(H)=o(n^{\xi-\theta})\), **every** assignment of those pairs overloads by pigeonholing. A derivation from the physical cycles, independent of this cut count, is still missing. The construction in M/double_tree.md shows that the cycle relation by itself cannot give it.
+
+M/two_shores.md instead finds a single actual cycle with any fixed number of independent unit changes on each side when both sides are large relative to the cut. Its cost includes \(|S|\) and an \(n^{1/q}\) term up to logs. M/radial_cut_forest.md removes components of total minimum price \(O_R(|T|+\sum z_i)\) under a bounded ratio \(P_i\le R D_i\), leaving a forest on the entire incidence lists. The other components can have unbounded ratio. Neither result yet gives the necessary matching load. These are further written inputs and are distinct from the purely combinatorial [cut catalogue](CutAccounting.md#4-all-arities).

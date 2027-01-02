@@ -1,0 +1,8 @@
+essential sites 243045
+graphs 1401
+minimal cuts at excess 0 2148
+minimal cuts at excess 1 678
+minimal cuts at excess 2 268
+minimal cuts at excess 3 52
+surviving label tests 2000864
+two-terminal-set tests 167934

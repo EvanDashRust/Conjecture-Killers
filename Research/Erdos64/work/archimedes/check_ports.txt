@@ -1,0 +1,3 @@
+Complete Hall and mixed offset truth tables: 512
+Legal seam comparisons: 4472 all-edge comparisons: 726
+Overestimates from independent paths after identification: 21

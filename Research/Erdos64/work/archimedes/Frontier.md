@@ -28,3 +28,9 @@ Changes on this branch are confined to Research/Erdos64/work/archimedes. No chan
 ## Reproduction
 
 Use Python 3.10 or later with the dependency in requirements.txt (tested on Python 3.14 with NetworkX 3.7). Run `python -B verify.py` from this directory. The adjacent text files record the exact deterministic outputs. The scripts test finite witnesses and inequalities. They do not prove a uniform theorem by sampling. A source refresh through [V841](https://github.com/EvanDashRust/Conjecture-Killers/blob/a6d32a8487d7498b73de48544ee6e4c5fef24ed4/Research/Erdos64/Vivian_Campaign_2026-12-25/Pass-841.md) updates the numerical obstruction status in MabelIntegration. All other source pins remain as in the ledger.
+
+## New separator results
+
+* [All near-minimum separators](SeparatorClosure.md). For a fixed pair of terminal sets, every inclusion-minimal separator within a fixed additive allowance of a sublinear minimum lies in a single sublinear set under the listed path and contact hypotheses. In particular the union of **all** fixed-order minimal cuts with two large full sides is sparse, even across crossing families. The full-host version does not need Broken Chain.
+* [Cut accounting](CutAccounting.md). A cycle of length L meets at most \(4K^2L\) distinct three-edge cuts. This allows an unrestricted sum of prescribed turn costs, including repeated physical edges. A common list of actual returns also works in laminar hierarchies of arbitrary arity. The three-port comparison tests every shorter seam assignment.
+* [Short-cycle update](MabelIntegration.md#short-cycle-update). At the new M revision it suffices to control first-exit load on one minimum balanced physical separator. The short-cycle relation is an auxiliary graph. The required load is unproved.

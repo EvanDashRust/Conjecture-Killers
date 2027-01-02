@@ -1,0 +1,4 @@
+Deterministic all-contact selected-family folding controls, Jan 2 2027 UTC.
+Run: node check_pass867.js
+{"fixtures":240,"families":1920,"colorChecks":20612,"degreeChecks":51308,"cycles":23992,"witnessPaths":46256,"oldContacts":7816,"logicChecks":1920}
+Finite physical controls do not establish the guarded margin or existence of the true minimum.

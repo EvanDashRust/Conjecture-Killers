@@ -1,0 +1,1 @@
+{"hosts":480,"hulls":824,"diamChecks":12502,"pathChecks":15524,"forests":1244,"routeChecks":22999,"maxDiameter":21,"selectedChecks":20,"smallFoot":11}

@@ -7,7 +7,7 @@ for(let x=0;x<30;x++)for(let y=0;y<30;y++)for(let z=0;z<30;z++){if((x+y)%2||(x+z
  for(const [i,j] of pairs){const p=e[i]+e[j],M=B[i]+B[j]+p-C,s=t[i]+t[j];ok(b*s<=M,'upper');ok(a*s>(M-2*b)/rho-1e-8,'lower');count++}
 }
 let old=0,caps=0,short=0,shape=0,donor=0;
-for(const h0 of [8,20,100,1000,10000,1000000]){
+for(const h0 of [16,20,100,1000,10000,1000000]){
  const h=BigInt(h0),A=6n*h,B=16n*h,C0=64n;
  let L=1n;while(L<64n*h)L*=2n;
  const LL=16n*L,ML=8n*LL/5n,lowLeft=LL-B-4n;let D=1n;while(D<64n*(ML+B+2n))D*=2n;

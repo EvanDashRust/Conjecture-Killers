@@ -1,0 +1,4 @@
+High-hub degree-valid rooted fixtures: 729; genuine gate branches 6804
+Exact exterior degree and root-block checks: 6804; exclusive support checks 6804
+Large-incidence branch negative degree controls: 18
+All controls passed; no fixture represents a dyadic-free minimum.

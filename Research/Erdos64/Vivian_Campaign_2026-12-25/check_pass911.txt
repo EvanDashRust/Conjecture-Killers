@@ -1,0 +1,3 @@
+fixtures 108 diameter checks 5544 disjoint fans 216
+proper-band path transfers 216 nested components 108 actual upper loss sites 36 future injections 36
+PASS: physical hull and loss tracking controls; guarded label-detour inequality not numerically certified.

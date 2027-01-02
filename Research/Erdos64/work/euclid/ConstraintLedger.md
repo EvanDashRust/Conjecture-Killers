@@ -171,5 +171,10 @@ The [machine-readable record](constraints.json) is authoritative for individual 
 | HubClosure | F | Euclid HubClosure and V983–985 at 701cf54a | unbounded implications or real branch restrictions |
 | SaturatedRepairs | U | Euclid SaturatedRepairs | full stars and minimality missing |
 | HubCheck | V | Euclid check_hub_repair, hub_blocked_proof | no Level 5 assertion |
+| HighCut | F | Euclid HighCut §§1–2 and V988 | many extra labels or small separator |
+| HighEquality | F | Euclid HighCut §§3–4 | mixed orders of pieces |
+| SplitCut | C | Euclid SplitCut §§1–5 | large internal avoidance jumps |
+| AlmostTight | C | Euclid AlmostTight and Mabel ap_turn at 1c4a4172 | one additional site may dominate W |
+| HighCutTests | V | Euclid check_high_cut | no realization of an actual minimum |
 
 Any application must meet the complete JSON row and its cited guards. Archive listings are not independent certifications. The original n, the least one-defect N, strict comparisons, and limited-domain tests require separate rows whenever a transfer changes the attached hypotheses.

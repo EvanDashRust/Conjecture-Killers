@@ -2052,5 +2052,70 @@
     "selection": "witness paths for each closure",
     "simultaneity": "same core on all repairs",
     "escape": "no Level 5 assertion"
+  },
+  {
+    "id": "HighCut",
+    "source": "Euclid HighCut §§1–2 and V988",
+    "class": "F",
+    "object": "independent high separator in vertex-minimal one-defect H with q",
+    "statement": "r≥2 parts of deletion components have at least r+1 crossing labels, still a distinct-label tree after prohibiting any two sites",
+    "hypotheses_order": "degrees ≥5, same H for chosen partition, arbitrary aggregation",
+    "constants": "exact",
+    "incidences": "positive complementary counts only",
+    "selection": "one distinct site per link, different tree per prohibited pair",
+    "simultaneity": "all charged crossings of the partition are real",
+    "escape": "many extra labels or small separator"
+  },
+  {
+    "id": "HighEquality",
+    "source": "Euclid HighCut §§3–4",
+    "class": "F",
+    "object": "s=k+2 high sites, k components off the root plus one containing q",
+    "statement": "at most three irregular nonroot groups, each regular group restores one home vertex to a genuine two-bivalent pole with distinct incoming cubic feet",
+    "hypotheses_order": "independent high set, true minimum, all assignment choices at once",
+    "constants": "exact, unit pair uses Astra spare_unit",
+    "incidences": "restored home site omits its two out-edges",
+    "selection": "one ordinary turn per component in a simple circuit",
+    "simultaneity": "all directed-circuit power choices concatenate",
+    "escape": "mixed orders of pieces"
+  },
+  {
+    "id": "SplitCut",
+    "source": "Euclid SplitCut §§1–5",
+    "class": "C",
+    "object": "tight cut with sufficiently large fixed lower degree and k≥n^σ",
+    "statement": "polynomially many disjoint regular poles with a polynomial rise in distance on losing the home vertex",
+    "hypotheses_order": "each σ fixed, uniform short generator, local price, cubic circumference theorem",
+    "constants": "ρ absolute, θ=σρ/20",
+    "incidences": "avoiding transit used at repeated projected vertex",
+    "selection": "one split cycle with an independently adjustable prefix",
+    "simultaneity": "the repeated halves use disjoint physical paths",
+    "escape": "large internal avoidance jumps"
+  },
+  {
+    "id": "AlmostTight",
+    "source": "Euclid AlmostTight and Mabel ap_turn at 1c4a4172",
+    "class": "C",
+    "object": "independent high-site separator with k≥n^σ nonroot components",
+    "statement": "the extra labels require ≥n^(σρ/100) incidences off their best components for every finest assignment",
+    "hypotheses_order": "fixed σ, lower degree D0, SplitCut and all ap_turn hypotheses on the actual short block",
+    "constants": "uniform asymptotic, ρ from cubic circumference",
+    "incidences": "zero-cost extras restored fully inside their homes",
+    "selection": "a contradiction in the single nonbridge block at the split vertex",
+    "simultaneity": "every assignment, no common deletion assumed",
+    "escape": "one additional site may dominate W"
+  },
+  {
+    "id": "HighCutTests",
+    "source": "Euclid check_high_cut",
+    "class": "V",
+    "object": "abstract incidence matrices and integer scanner",
+    "statement": "all 33186 degree-five equality assignments with one through three nonroot components and mixed near-equality samples",
+    "hypotheses_order": "recorded canonical root swap, fixed seeds, tree and split tests on indicated subset",
+    "constants": "exact finite",
+    "incidences": "no asserted ordinary graph",
+    "selection": "deletion of each pair of labels in tree check",
+    "simultaneity": "partition tests in one table",
+    "escape": "no realization of an actual minimum"
   }
 ]

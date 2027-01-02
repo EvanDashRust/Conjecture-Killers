@@ -1,0 +1,1 @@
+{'admitted': 2947, 'equality': 2566, 'exponents': 240, 'extra': 381, 'partitions': 52737, 'prefix_bounds': 21099, 'rainbow': 12531, 'split_tests': 723, 'tables': 33186, 'tested_cuts': 18124}

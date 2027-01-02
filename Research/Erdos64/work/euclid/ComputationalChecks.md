@@ -138,3 +138,5 @@ python -B check_hub_repair.py
 ```
 
 The interval description records repeated positions compactly. The extreme cases are verified by endpoint arithmetic, without expanding a graph of quadratic order in the top price. The explicit smaller expansion is separate. The Python search for small cycles fixes seeds and is not an exhaustive search over cores.
+
+[High-cut controls](check_high_cut.py) generate all 33,186 degree-five assigned equality tables through three nonroot components up to the single root-label swap. The two-sided screen retains 2,566. Separate near-equality samples give 381 further admitted tables. The fuller geometric tests on 723 instances include 18,124 cuts on the collapsed and split graphs together and 12,531 distinct-label spanning tree choices after two prohibitions. Also checked 21,099 arithmetic prefix bounds with enough available unit increases and 240 exact exponent rows. [Receipt](check_high_cut.txt). The tables are incidence models only. The clock test isolates the price arithmetic, with no postulate that a particular high-degree graph exists.

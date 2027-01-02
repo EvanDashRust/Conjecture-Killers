@@ -2,7 +2,9 @@
 
 Branch `research/erdos64-euclid-straitjacket`. Work only in this directory. Latest audited baseline and subsequent reads in [DependencyMap](DependencyMap.md). Refresh all seven remote refs without changing any collaborator's branch.
 
-**Newest step.** [HubClosure](HubClosure.md) and [SaturatedRepairs](SaturatedRepairs.md) answer the combined fold, shortcut and lead test around a high hub. The latter is an explicit Level 4 blocker to all new bounded connector prices. Address actual full-degree restrictions inside those arms. Inspect V986–988 on the laminar high-hub forest and the high-label deletion.
+**Newest step.** Read [HighCut](HighCut.md), [SplitCut](SplitCut.md) and [AlmostTight §4](AlmostTight.md#4-the-new-short-deletion-input-excludes-the-jump). The last step uses Mabel ap_turn at 1c4a4172 **inside the nonbridge block containing the home site**, not across a potentially disconnected deletion of a whole quotient. Attack excess vertices with many outside incidences, and the possibility of highly repeated labels on one ordinary component.
+
+**Common hub.** [HubClosure](HubClosure.md) and [SaturatedRepairs](SaturatedRepairs.md) answer the combined fold, shortcut and lead test around a high hub. The latter is an explicit Level 4 blocker to all new bounded connector prices. Address actual full-degree restrictions inside those arms. V986–994 track the nested branch and renewed bank.
 
 **Large path step.** [PuncturedCircumference](PuncturedCircumference.md), [PuncturedInterval](PuncturedInterval.md) and [VisitCircumference](VisitCircumference.md) give simultaneous estimates after vertex deletion. Keep the specific dependencies of [EndAccessChain](EndAccessChain.md) and [ApexSections](ApexSections.md), especially the two-access cap, sparse grid and mixed offers count. [PairedRungs](PairedRungs.md) is a separate 2-connected calculation.
 

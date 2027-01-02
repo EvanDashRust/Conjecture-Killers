@@ -1,0 +1,1 @@
+{"pairMenus":30,"tableEntries":25,"seedCases":1500,"rigidCases":254}

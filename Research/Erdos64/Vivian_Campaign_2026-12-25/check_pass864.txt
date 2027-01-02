@@ -1,0 +1,4 @@
+Deterministic actual return scale and two-child fan controls, Jan 2 2027 UTC.
+Run: node check_pass864.js
+{"bounds":50000,"bins":7137,"repeats":12534,"fixtures":2500}
+These test finite inequalities and actual path compatibility; not the guarded signed theorem or true-minimum existence.

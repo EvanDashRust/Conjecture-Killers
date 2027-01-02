@@ -1,0 +1,2 @@
+Actual-prefix synthetic ledgers 100; dyadic plain-run counts 26200; inherited-tail checks 16380
+All finite arithmetic controls passed; guarded asymptotic inputs not certified.

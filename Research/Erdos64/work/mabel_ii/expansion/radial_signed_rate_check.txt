@@ -1,0 +1,9 @@
+actual sum intervals 300
+cycles at a single true label 3806
+interpolation width steps 2390
+nonpower stale approaches 2011
+powered restored approaches 2011
+rational margin tests 1404
+residue growth steps 887
+selected-row zigzags 250
+All checks passed

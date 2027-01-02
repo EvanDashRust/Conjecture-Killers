@@ -1,0 +1,5 @@
+Root states 80 layers [1, 1, 3, 6, 7, 12, 9, 14, 11, 16] leaf trials 431
+Maximum forks 2 and nearest retained contact at most 3
+Linear station words [80, 320, 332, 362, 328, 308] central two always direct
+No triangle or pentagon of decorated stations
+Direct difference words [24, 12, 8, 4] last [(-2, 0, -2, 0, -2), (0, -2, 0, -2, 0), (0, 2, 0, 2, 0), (2, 0, 2, 0, 2)]

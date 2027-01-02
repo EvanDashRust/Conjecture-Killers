@@ -104,3 +104,54 @@ A site surviving privately off the old exceptional list and these A therefore ha
                                  v^{\gamma(1-\delta)}.
 \]
 The ratio \(R|B'|/v\ll t^{-\delta}\) is paid against the actual child rate. This does not bound the number of ordinary sites that may use one prescribed pair of B' labels, or guarantee a disjoint closing for two different demands at once.
+
+## 4. Arbitrarily slow price scales in the original minimum
+
+There is a global conclusion even when the desired prices are **smaller than every fixed power** of n. Assume the nested and lower-exclusion inputs of §3 on the original 2-connected minimum X, or on one true minimum lobe, of order n. Fix the constants of that selection with
+\[
+   1/2<\nu<\mu<(a-\gamma)/(1-\gamma),\qquad
+                  1/\nu<J<1/(1-a).
+\]
+One may and will take \(J<3\). There is \(\xi>0\) such that for every integer \(1\le R\le D\le n\), there are actual vertex sets \(T\subseteq Y\) satisfying
+\[
+ \boxed{\displaystyle
+       |T|\ll 1+n R^{-p},\qquad
+                   |Y|\ll n\big(D^{-\xi}+R^{-p\delta}\big).}      \tag{6}
+\]
+All constants are uniform in both R and D. They give the following physical assertions.
+
+1. Every edge meeting \(X-T\) belongs to a proper T passage of price at most R. The same holds at every marking containing T.
+2. Every component U of \(X-Y\) has order at most \(D^J\), ambient diameter \(O(D)\), and its **whole label set** M lies in one induced 2-connected subgraph of \(X[Y]\), with all those labels at intrinsic distances \(O(D)\) in that subgraph.
+3. In particular every edge meeting U is on a proper passage across U of price at most R whose two ends admit a simultaneous outside closing in \(X[Y]\) of price \(O(D)\). Any pair in M, even without a prescribed quick passage, has the same exterior guarantee. The full X incidence list of an ordinary site of U is present in \(U\cup M\).
+
+We may include the original low site, if present, in both T and Y. For bounded parameters increase the constants and use \(Y=V(X)\) if needed. For large parameters take T to contain all endpoints of the global cyclic R-cover of [the uniform packing bound](expander_all_scale_returns.md#1-a-uniform-scale-bound); no use of a conditional estimate at the order of a retained subgraph enters this first step. It uses the original order n. This gives assertion 1.
+
+Set \(d=\min(D,n^{1/J})\) and use [the nested selection](nested_lower.md#1-physical-statement-and-the-returned-alternative) with \(M_0=\lfloor d^J\rfloor\). Keep the **first children below \(M_0\)**, at possibly different depths. Call each K of order v and with marks B of size b. Their interiors off B are disjoint in X and have full X stars. Their summed orders are \(O(n)\) since \(b/v=o(1)\). The number of vertices not in any such unmarked interior is \(O(n d^{-\xi_0})\) at some fixed \(\xi_0>0\), by the total loss of the nested result. The lower return in its alternative is excluded by hypothesis.
+
+The parent of each K has order at least \(M_0\). Thus
+\[
+  c d^{J\mu}\le v\le d^J,\qquad
+  z_K\le b\le v^{1-a}\le d^{J(1-a)},\qquad
+                              b/v\ll d^{-J\nu}.                 \tag{7}
+\]
+The two strict inequalities \(J(1-a)<1<J\nu\) are used for **different purposes**. In the connected enclosure of [§§2–4 there](expander_sparse_enclosure.md#2-sampling-the-actual-level-tree) at \(\lfloor d\rfloor\), the first inequality pays for the intrinsic low count of K and its logarithms. The input \(Q=4\) suffices by \(J<3\), using the [fixed-power extension](expander_sparse_enclosure.md#6-all-fixed-powers-and-a-2-connected-graph-at-the-original-size). The second inequality pays for the **order** of the installed paths with all original sites B prescribed. We get a connected graph \(S_K\) containing B with
+\[
+                |S_K|\ll v\big(d^{1-J\nu}+d^{1-p}\big)
+                                \ll v d^{-\xi_1}
+\]
+at some fixed \(\xi_1>0\). The term d alone is paid since \(J\mu>J\nu\).
+
+Use [the 2-connected enlargement](expander_sparse_enclosure.md#5-preserve-the-paths-while-enforcing-2-connectivity), also prescribing **every site of T** in \(K-B\). Write \(t_K\) for the number of these sites. Their total is at most \(|T|\), regardless of repetitions at the marks. The enlargement \(A_K\) has order
+\[
+            O\big(v^{1-\delta}(1+z_K+|S_K|+t_K)^\delta\big)
+\]
+and preserves the contact and diameter bounds at \(O(d)\). Hölder gives
+\[
+              \sum_K |A_K|\ll n d^{-\xi_1\delta}
+                                  +n^{1-\delta}|T|^\delta .
+\]
+This step lets R be much smaller than D. We never charged D separate steps at every marker.
+
+Put into Y the sites outside the unmarked interiors and every \(A_K\). Formula (6) follows using \(d\ge D^{1/J}\) and decreasing \(\xi\) also below \(\delta\). Every remaining component is in exactly one \(K-A_K\), with all outside neighbors in \(A_K\), since its sites have their full X stars in K. This proves 2. Split the passages of 1 at consecutive Y visits to obtain 3. The chosen cycle closes at its actual two labels in \(A_K\); there is no contracted vertex in this comparison.
+
+In particular one may fix any \(0<\rho<1\) and take \(R=\lceil D^\rho\rceil\), paying a fixed power saving in D in (6). One may instead let both scales grow independently and arbitrarily slowly, retaining \(|Y|=o(n)\). These are simultaneous small-volume and return statements for the original minimum, not lower bounds on the expansion of the exposed open components. A large fraction of their edges could still use the very same exterior names.

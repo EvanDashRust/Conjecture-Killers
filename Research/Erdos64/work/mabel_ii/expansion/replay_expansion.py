@@ -56,7 +56,9 @@ CORE=["check_clean_boundary","check_two_events","expander_checks",
       "radial_cover_gap_check","shared_fair_check","shared_short_fan_check","shared_weighted_spheres_check",
       "price_difference_check","radial_thin_check","shared_cheap_check","radial_rung_check",
       "leviathan_mixed_check","leviathan_high_check","restart_check","expander_route_checks",
-      "radial_level_check","radial_mass_check","radial_stretch_check","shared_leviathan_check"]
+      "radial_level_check","radial_mass_check","radial_stretch_check","shared_leviathan_check",
+      "expander_hub_checks","leviathan_turn_check","radial_path_rate_check","radial_signed_rate_check",
+      "shared_dense_check","shared_even_check","shared_geodesic_check","shared_geodesic_packing_check"]
 
 
 def run(script):

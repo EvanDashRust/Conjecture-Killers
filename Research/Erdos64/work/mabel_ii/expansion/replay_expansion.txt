@@ -162,6 +162,14 @@ radial_level_check PASS
 radial_mass_check PASS
 radial_stretch_check PASS
 shared_leviathan_check PASS
+expander_hub_checks PASS
+leviathan_turn_check PASS
+radial_path_rate_check PASS
+radial_signed_rate_check PASS
+shared_dense_check PASS
+shared_even_check PASS
+shared_geodesic_check PASS
+shared_geodesic_packing_check PASS
 check_shallow_spare PASS
 radial_vivian PASS
-Replays 166 failed 0
+Replays 174 failed 0

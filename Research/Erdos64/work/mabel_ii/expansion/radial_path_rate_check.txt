@@ -1,0 +1,10 @@
+independent end accesses 3264
+longest passage checks 30
+paired-offer image bounds 179700
+rational exponent choices 900
+signed-list bounds 1280
+simple zigzags 300
+single physical price cycles 7800
+three-row gain identities 19904
+two-image collisions 2396
+All checks passed

@@ -4,6 +4,12 @@
 
 [Restart and dependency map](Restart.md) · [Replays](replay_expansion.txt) · [Earlier front](../MabelRestart.md)
 
+## Expansion and the cost of long path families
+
+Under the [long-chain majority proof](radial_path_rate.md), write \(\delta>0\) for a guarded disjoint-path exponent at the actual host. The upper bound is now \(\alpha=o(n^{-a})\) at the true minimum for every fixed \(a<1/(2-\delta)\). In the almost-full [lower selection](full_mass_lower.md), with the actual low count and bounded defect ratio in each retained block, the difference in the two order exponents can therefore approach \(1-\delta\). The new input also requires the arithmetic tests in [the one-apex chain](radial_long_chain.md). Under the separate [rung proof](radial_signed_rate.md) the after-deletion signed rate has the same range. No numerical value of \(\delta\) is assumed. The lower expansion bound for an arbitrary physical minimum still comes from connectivity.
+
+There is an independent finite [loss of a geodesic test](shared_geodesic_core.md). Even after deleting any shortest path, a minimum retains binary cycle rank at least \(n/30888\), using only absence of lengths 4, 8, 16 and the original full degrees. A [version after arbitrary further deletions](shared_geodesic_packing.md) gives a linear feedback-vertex requirement without bounding degrees. The receiver analysis also has an [arbitrary-length block-chain cost](shared_leviathan_dense.md) and a [sharp one-loss obstruction](shared_even_ladder.md).
+
 ## Alternate crossing input and high-band phases
 
 The [unweighted-label transfer](restart_unweighted.md) gives a second route to every fixed rank power and every fixed positive distance exponent. It replaces the proposed weighted multiplicative crossing input by [the prescribed-cut price estimate](radial_cut_power.md) with its separate connected signed and local logical assumptions. The replacement works in the **summed** crossing test by charging the order of exceptionally large label lists. This is not a proof of a general weighted crossing theorem.

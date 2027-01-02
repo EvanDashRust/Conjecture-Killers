@@ -1,0 +1,5 @@
+Coin trials 11013 covered residuals 203450 compatible phases 20998
+Signed-coordinate first crossings 144
+Packet lifts 13832 repeated endpoints 4872 power hits 903
+Matching image rails 600 entries removed 879 pairs 145366 greedy lifts 3323
+Strip tests 300 whole cells 3000

@@ -4,6 +4,10 @@
 
 **First read [the finite-order qualification](Frontier.md#finite-order-scope-update).** Use [every fixed exponent below one half](expander_half.md) for a rate proved without the two disputed dependencies. The explicit one-third rate and qualitative marked bounds are separate routes.
 
+## Path power and deletion tests
+
+Read [the long chain](radial_long_chain.md), [the rate](radial_path_rate.md), [the long rung chain](radial_rung_chain.md), [the signed version](radial_signed_rate.md), and both controls [here](radial_path_rate_check.txt) and [here](radial_signed_rate_check.txt). Distinguish the path power fixed at the host from the tunable exponent on the distance. For the shortest-path deletion proof read [the finite core](shared_geodesic_core.md), [the packing](shared_geodesic_packing.md), [a chain](shared_leviathan_dense.md), [the one-loss test](shared_even_ladder.md) and [the offer grammar](shared_ladder_offers.md). Reproduce all 174 controls with the full replay below.
+
 ## Two alternative checks
 
 Read [the actual label proof](restart_unweighted.md) alongside the strict crossing step and [the incidence fan](leviathan_turn_gcd.md) after high-band removal. The extra closure tests and the one-pair activation have different requirements. [Turn controls](leviathan_turn_check.txt).
@@ -12,7 +16,7 @@ Read [the actual label proof](restart_unweighted.md) alongside the strict crossi
 
 Read [the two-point selection](expander_binary_intervals.md), [projected paths](expander_route_support.md), [integral cuts](expander_integral_routes.md), [arbitrary exterior labels](expander_label_strips.md) and [the all-exponent transfer](radial_extended_profile.md) after the restart argument below. For the finite calculations use [route checks](expander_route_checks.txt), [fixed stretch](radial_stretch_check.txt), [level recovery](radial_level_check.txt) and [terminal mass](radial_mass_check.txt). The stronger support theorem uses one fixed price packet system.
 
-For each selected block use [worst turns](expander_hub_moment.md), [edge covers](expander_all_scale_returns.md), [one nested exterior](expander_sparse_enclosure.md) and [the intrinsic opening](expander_intrinsic_opening.md). The [turn and restoration control](expander_hub_checks.txt) is separate from the 166-suite replay. Keep the path-packing power distinct from an arbitrarily high rank power.
+For each selected block use [worst turns](expander_hub_moment.md), [edge covers](expander_all_scale_returns.md), [one nested exterior](expander_sparse_enclosure.md) and [the intrinsic opening](expander_intrinsic_opening.md). The [turn and restoration control](expander_hub_checks.txt) is included in the 174-suite replay. Keep the path-packing power distinct from an arbitrarily high rank power.
 
 For the receiver use [physical leaf trees](shared_leviathan_tree.md), [the cross-segment test](shared_leviathan_ears.md), [one center](shared_leviathan_centers.md), [iterated mixed depth](shared_leviathan_depth.md), [a full chain](shared_leviathan_chain.md), [the volume variant](shared_leviathan_volume.md) and [the controls](shared_leviathan_check.txt).
 

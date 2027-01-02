@@ -1,0 +1,2 @@
+Atlas graphs 91 geodesics 2161 layer trials 6483 strip tests 1722
+Layer coefficients 6 and 162, projection c=8 coefficient 20015433

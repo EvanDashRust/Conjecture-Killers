@@ -1,0 +1,55 @@
+# Pass 953 — Leviathan: the original two-pole hull eliminates the shifted-label conflict, even at a narrow absolute gap
+
+Pass951 left a same-color conflict graph in a cut descendant. That graph is real for a general retained cut, but is not necessary when the original ordinary-bank receiver is still available. Keep the *entire actual low-path hull of the original two poles* as a shared access graph. This gives all-pair physical minima with no shift-spread penalty, retains full stars, and gives mutually private exterior collars at every dyadic scale, without requiring that the hull is closed to high paths.
+
+## 1. Original two-pole state
+
+Let C be an actual two-contact receiver inside H, with genuine original poles s,t, exterior bank [l,u] of actual s,t paths internally off C, width W=u-l. Assume C has strict physical order <N and full original ordinary stars (or explicitly count any inherited low sites). Use the actual physical C, not a quotient or a newly asserted global minimum. Require every relevant vertex of C to lie on some simple s,t path; this is satisfied for an actual two-terminal 2-connected completion, and one can otherwise restrict the argument to owners visited by such paths without declaring arbitrary hanging components admissible.
+
+For any integer a with a low s,t path, let F_a consist of all sites on all actual s,t paths of price <=a, including both poles. Include induced actual edges of C. For distinct sites x,y in F_a, let tau_xy be the least total cost of two real vertex-disjoint approaches in F_a from x,y to opposite poles s,t. A pole start uses a trivial path; every approach stops at its first pole. By the two-fan proof of Pass915 / Euclid [AccessCosts §2](https://github.com/EvanDashRust/Conjecture-Killers/blob/cf1002ae10e6fec357ed1764adfa59f7e35b1de3/Research/Erdos64/work/euclid/AccessCosts.md), tau_xy<=a. This is a common *physical* access graph, not unrelated bank shifts. Choices for different pairs are independent, not installed simultaneously.
+
+If there is some actual s,t path with an ordinary site outside F_a, let m be the least price of such an outside-visiting path. Then m>=a+1 even if F_a itself contains other high s,t paths. For every real connected component Z outside F_a, retain **all** its actual contacts M in F_a. For every pair of distinct such contacts and every actual proper passage of length q inside Z, attach its optimal two approaches. The result is an actual simple old s,t path that visits an outside site, so
+
+    q+tau_xy >= m,       q>=m-a=:D0,       q<=P.
+
+Here P is the old actual maximum s,t path price; when referring to a proper passage we require a nonempty ordinary interior in Z and use no contact-contact edge. The external bank inherited at this pair is [l+tau_xy,u+tau_xy]. This all-pair lower bound holds for **all** contacts without independent-set selection, old-color conflicts, or dropped labels. Every ordinary Z star is retained. A visited Z has at least two contacts; under the through-completion assumption every Z does (any old s,t path through an ordinary site of it has a proper excursion with two distinct labels).
+
+In particular take a=T-u-1 for any dyadic T with at least one low s,t path and some outside site. The entire actual s,t spectrum avoids [T-u,T-l], because the original independently real bank closes to T at a matching price. Thus m>=T-l+1 and
+
+    D0=m-a >= W+2.
+
+No 3a wide-gap condition or bound on spread is required. If F_a is already the whole receiver, this descent is not available; it is not evidence of a contradiction. The first high path can be wholly inside F_a, as the sharp Pass952 control shows. At later scales one may recompute the original actual hull globally rather than assume a restricted cut's unrelated shifts preserve this invariant. The precise older same-color conflict result remains useful for states lacking this common original access graph.
+
+## 2. Exact phase of the first OUTSIDE-visiting path
+
+Every nonempty outside excursion of an actual transverse old path costs at least D0. Therefore an s,t path of price p visiting outside F_a uses at most floor(p/D0) outside excursions. Count **visits**, including repeated visits to one owner, not distinct components. This does not rely on bounding low stretches inside F_a.
+
+If m>2a, equivalently 2D0>m, an actual least outside-visiting path has exactly one excursion. Its actual two outer flanks lie wholly in F_a and are disjoint. For that excursion pair, minimizing the joint access could not increase its total adjusted price beyond m; it cannot decrease it below m because the new path still visits outside. Hence the selected owner's minimum charged price, using the true least tau at **every** pair, is exactly m. This establishes exact phase with zero spread loss even if the first high path wholly inside F_a occurs below m. The sufficient wider window is m>Delta+2a for all outside-visiting offers in [m,m+Delta] to have exactly one excursion. For these offers the actual original flanks, with their actual costs (not necessarily the minimum), transfer the entire outside spectrum in that window into the union of genuine one-owner spectra with these access variants. Conversely every such variant is an actual lift. This is an alternative to Pass952's arbitrary-cut transport, available only for the common original two-pole hull.
+
+When m<=2a, there can be several excursions on a path; we use the exact visit-count bound, not an asserted general one-excursion theorem. For a minimal outside-visiting path fix all its actual F_a stretches and the ordered contacts of its excursions. In each owner, the given simultaneous proper linkage has **minimum total length among jointly attainable collections for that ordered contact pairing**: a shorter such collection, internally disjoint and avoiding the other fixed owner passages, replaces exactly those segments to produce a shorter actual s,t path still visiting an outside site. In particular an owner visited just once uses a genuine shortest proper path at its chosen pair. This remains true even when another old high path (wholly inside F_a) has smaller price. The corresponding minimum optimization must use a joint linkage for repeated visits, never independent minima. A path-union control below demonstrates that simply swapping prefixes and suffixes at an intermediate shared site is not a valid general simultaneous split into two simple paths.
+
+## 3. Private collars separated at every absolute forbidden window
+
+Assume D0>=4 and put r=floor((D0-2)/2). Every owner contact has an ordinary radius-r collar: take all ordinary sites reachable from that contact by paths of length <=r with nonempty interior in that owner and no other contact. In each owner these collars for different contact sites are disjoint and nonadjacent. Otherwise a shared site or a joining edge, with the two access paths in the owner, supplies a real proper passage between distinct contacts of cost at most 2r or 2r+1<D0, after loop erasure. Each collar has at least r ordinary sites, from the initial segment of a shortest route to a different contact. Collars of different owners have disjoint ordinary sites by the owner decomposition. If one root contact touches multiple owners, its ordinary collars are still genuinely separate. Thus there are at least
+
+    r * sum_Z |M_Z|
+
+different ordinary outside sites, each collar containing one actual path of r vertices; no repeated endpoint is paid twice as an ordinary vertex. This separation and the degree-star preservation have no bound on the proper maximum or individual degree.
+
+A simple path with both endpoints in F_a that uses an outside site must contain a nonempty excursion between different hull contacts of length >=D0. Hence every shortest connection between hull sites of distance <D0 lies in F_a. Also no outside vertex has two distinct neighbors in F_a when D0>2. In the physical reduced representative of Euclid [HereditaryGap](https://github.com/EvanDashRust/Conjecture-Killers/blob/cf1002ae10e6fec357ed1764adfa59f7e35b1de3/Research/Erdos64/work/euclid/HereditaryGap.md) this is already a closed two-neighbor seed; no need to presume that completing a closure keeps all witnesses cheap. The hereditary theorem alone does not bound the size of such a closed seed. This observation avoids a false inference from the new density gap.
+
+## 4. Conditional incidence charge without old-label damage
+
+For any selected family of real outside owners with bounded ratio P_Z/D_Z<=R and D_Z>=A_R(1+z_Z), use Mabel's guarded [radial_exterior §1(2)](https://github.com/EvanDashRust/Conjecture-Killers/blob/d4afcbc8f3b136955d3666d575ef2952e6b52500/Research/Erdos64/work/mabel_ii/expansion/radial_exterior.md). All owner labels are connected outside their bodies by the original common F_a (every defining witness runs to both poles). All labeled incidences are cyclic in the true incidence quotient. All-pair minima are genuine by §1 and no old-label pair selection has been made. Thus for a constant C_R,
+
+    sum_Z |M_Z| D_Z <= C_R sigma(F_a).
+
+If k is the number of distinct contact sites used by selected owners, a simple actual connected representative for them can be assembled from each site's shorter defining tail of length <=floor(a/2) to a pole, and one old shortest s,t path of length t. So
+
+    D0 * sum_Z |M_Z| <= C_R (t + floor(a/2) k).
+
+One may use the actual smaller number of edges arising from overlapping tails. In particular when many contacts lie on one physical short witness, all selected owners with their whole contact list on that witness have aggregate arity <= C_R a/D0. Do not apply this bound to an owner with only some contacts on that witness. In the original width-comparable case this gives a bounded number of bounded-ratio incidences supported wholly on a single low route, and an exact constraint on how much genuinely separate low exterior support the rest must purchase. When D0/a grows, it instead excludes bounded-ratio owners, as the earlier two-pole top-band argument suggests. It leaves the unbounded-ratio branch and bounded D0/a cases unresolved. Neither this nor the private collars is an absolute ceiling.
+
+## 5. Controls and scope
+
+[Controls](check_pass953.js) and [receipt](check_pass953.txt) enumerate global low hulls, all-pair shortest joint access, outside phase lifts, contact collars and the exact visit count. For the crossover caution the two paths on shared ordered vertices 0..5 are Q=0,1,2,3,4,5 and P=0,2,4,1,3,5, with physical edge copies kept distinct. Even though they share sites between the marked Q edges (1,2) and (3,4), no two edge-disjoint simple 0,5 paths in their union split those two marked Q edges. The test is on a graph of path copies, not an asserted original dyadic-free minimum; it only warns against a generic crossover lemma. No claim is made that a first outside-visiting path with several excursions actually occurs in a true counterexample. BC-WEAK, BC-STRONG and Erdős #64 remain open. The all-pair and collar deductions are finite; §4 retains its precise guarded analytic inputs.

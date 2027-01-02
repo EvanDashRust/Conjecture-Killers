@@ -1,0 +1,5 @@
+hub fixtures 97, mixed closures 10076, dyadic-positive 9578
+matching blocker graphs 32834, blockers 7973
+triple controls 6000, blockers 2454
+general physical pattern fixtures 65, matching closures 1245, recorded patterns 697
+PASS: all mixed-closure, overlap and matching-cover controls

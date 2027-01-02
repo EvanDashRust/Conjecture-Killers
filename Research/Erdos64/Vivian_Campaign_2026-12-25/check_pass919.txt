@@ -1,0 +1,2 @@
+rich class fixtures 1254 robust donations 4 weak donations 200 moves 204
+PASS: finite conflict-color balancing, not minimum graph certification.

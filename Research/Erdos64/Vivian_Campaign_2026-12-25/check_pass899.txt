@@ -1,0 +1,1 @@
+{"cases":72,"exact":72,"residues":100,"status":"PASS","scope":"degree-two end trimming and odd modular period controls, not genuine minima"}

@@ -1,0 +1,10 @@
+applicable asymmetric tests 489
+first-hit-only counterexamples 1
+joint product thinnings 400
+one-joint pockets 83
+reroutes from three or more 987
+rooted compatible requests 1344
+second-side common sets 417
+singleton orientations 68
+star tests 3052
+tested mask families 390

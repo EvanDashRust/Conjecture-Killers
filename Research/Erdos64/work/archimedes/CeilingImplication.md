@@ -37,3 +37,16 @@ With the additional bounded network test the complete product at M/expander_pair
 In the all-cycle regime [the pocket move](MixedCore.md#4-capacity-is-asymptotically-attained-in-the-broad-regime) gives nearly full load capacity for one minimizing separator at \(K=o(\sqrt h)\), \(h\to\infty\), \(Kh=o(n)\) under BC-STRONG. Fixed K needs only BC-RADIAL under its listed inputs. At \(h\asymp n^\omega\) the net is \(\omega\) at that capacity and the deficit is \(1/2-\omega\). The calculation cannot establish \(\omega>1/2\). At bounded h use the explicit pocket test where it applies or the unit test. The additional detour and price statements carry their own inputs. None yet eliminates a single pair of real labels with many alternative high-ratio passages.
 
 The current mathematical task is the saturated case. The existence of many demands permits neither replacing alternative paths by disjoint interiors nor assigning D different energies to D copies of the same cycle. A contradiction must use an independent consequence of minimum order or physical lengths.
+
+## Convergence and a sufficient local alternative
+
+[PairCongestionMoments](PairCongestionMoments.md) gives \(h\ge c'n^\omega\) with \(\omega=\xi-\nu/2\), \(c'=\sqrt{2c/C}\), when \(D\ge c n^{2\xi}\) and \(\sum m_{xy}^2\le CD n^\nu\) on the retained demands. Thus the same ceiling formula applies with this c' and exponent. At the full scale R equal to n the unrestricted ordinary product is available with no path input. Its adjustable version needs the fixed-k private network test. At M's standard radius the additional adjustable product assumptions are required.
+
+**New sufficient premise using [PairAllocation](PairAllocation.md).** In the true minimum take just its largest component A at one minimum half-balanced S, \(T=N_H(A)\), and the other components behind T. Consider two true terminals x,y in T, an arbitrary union W of the other components seeing x,y, and the exterior \(H-W\). Count \(a_*\) marked A sites individually accessible on x,y paths in this exterior, and \(b_*\) marked sites individually accessible through a member of W with no other label. If for some fixed \(\tau<1\) one proves \(a_*b_*\le C n^\tau\) **for these actual disjoint interiors** whenever both lists count the selected kind of marker, then (2) there gives
+\[
+                   h\ge \sqrt{8ab/(27 C n^\tau)}
+                        \gtrsim n^{1-\tau/2}.
+\]
+Thus E at any \(b_{\rm exp}\in(\tau/2,1/2)\) yields an absolute ceiling. Here a,b are the two linear original list sizes. It is enough to have the bound for unions produced by the proof, or for witnesses of a fixed positive fraction of the initial linear product with the same avoidance property. One can use the local network input for any **fixed** k first. There is no premise on all vertices in one matching, on routing short cycles, or on the maximum load before the two shores are made compatible. The independent physical upper bound remains open.
+
+Conversely at any fixed \(\epsilon>0\) the E estimate forces, in a surviving large candidate, such a genuinely compatible rectangle with \(a_* b_*\gtrsim_\epsilon n^{1-\epsilon}\) at this pair. The direction is a constraint on the witness. It does not force its impossibility.

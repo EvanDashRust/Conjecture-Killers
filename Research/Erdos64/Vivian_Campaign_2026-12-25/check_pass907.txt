@@ -1,0 +1,4 @@
+physical hosts 16 cap graphs 256 pair menu entries 432 equal witness lifts 1296
+metric triples 836 paired checks 698896
+synthetic cap windows 360 old safe windows 20 gap shape checks 10
+PASS: physical interface and exact numerical controls; no graph existence or signed-input certification.

@@ -1,0 +1,3 @@
+colored fixtures 45 ordered pair fans 423 same-color old pairs 45
+actual transverse high lifts 228 cut half-max checks 1590 signed-debt cases 216
+PASS: geometric and integer controls; no graph existence or signed-input certification.
